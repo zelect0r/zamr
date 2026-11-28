@@ -29,10 +29,10 @@ Do not enter `repo.json` or `json/modules.json`; MMRL loads the module index fro
 | Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS |
 | KernelSU | SUSFS for KernelSU, Hybrid Mount |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk |
-| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, ospl-fix, Android LUKS Mounter, TermuxSu, imgdrive |
+| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, ospl-fix |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix |
 
 ## Included modules
 
@@ -59,7 +59,7 @@ The MMRL index currently publishes 39 modules:
 - StevenBlock
 - AshReXcue Bootloop Protector
 - DT2W Fix
-- ospl-fix
+- OSPL-Fix
 - MSD
 - Frosty
 - CPU Screen Off

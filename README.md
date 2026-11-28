@@ -85,7 +85,7 @@ If a module in this repository has been archived, paused, moved to a new upstrea
 
 If you find ZAMR useful and would like to support its development and maintenance, you can support me on Ko-fi.
 
-[☕ Support zelect0r/zamr on Ko-fi](https://ko-fi.com/zelect0r)
+[☕️ Support zelect0r/zamr on Ko-fi](https://ko-fi.com/zelect0r)
 
 Your support helps me continue developing and maintaining ZAMR. Thank you! ❤️
 

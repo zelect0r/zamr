@@ -2016,6 +2016,54 @@
           "size": 207793420
         }
       ]
+    },
+    {
+      "id": "ospl-fix",
+      "name": "ospl-fix",
+      "version": "1.0",
+      "versionCode": 100,
+      "author": "zelect0r",
+      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
+      "added": 1795867679,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/zelect0r/ospl-fix",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 7823,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.RESETPROP",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "resetprop": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1795867679,
+        "source": "https://github.com/zelect0r/ospl-fix",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ospl-fix/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1795867669.0,
+          "version": "1.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.0/ospl-fix-v1.0.zip",
+          "changelog": "",
+          "size": 7823
+        }
+      ]
     }
   ]
 }

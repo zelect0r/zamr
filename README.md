@@ -32,11 +32,11 @@ Do not enter `repo.json` or `json/modules.json`; MMRL loads the module index fro
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, Mount Mask For Userspace |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch, DNS Over TLS Switch |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch |
 
 ## Included modules
 
-The MMRL index currently publishes 42 modules:
+The MMRL index currently publishes 41 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), and [Meow Zygisk](https://github.com/MeowDump/MeowZygisk)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -62,7 +62,6 @@ The MMRL index currently publishes 42 modules:
 - [DT2W Fix](https://github.com/zelect0r/dt2w-fix)
 - [OSPL-Fix](https://github.com/zelect0r/ospl-fix)
 - [Root Disable Enable Switch](https://github.com/zelect0r/rdes)
-- [DNS Over TLS Switch](https://github.com/zelect0r/dots)
 - [MSD](https://github.com/chenxiaolong/MSD)
 - [Frosty](https://github.com/Drsexo/Frosty)
 - [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff)

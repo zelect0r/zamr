@@ -67,6 +67,7 @@ The MMRL index currently publishes 40 modules:
 - [Android LUKS Mounter](https://github.com/rexackermann/android-luks-mounter)
 - [TermuxSu](https://github.com/mariayuno/TermuxSu-Magisk)
 - [imgdrive](https://github.com/rexackermann/imgdrive)
+
 The complete index is available at [`json/modules.json`](json/modules.json).
 
 ## Automatic updates

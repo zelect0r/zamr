@@ -2115,8 +2115,8 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v1.5",
-      "versionCode": 106,
+      "version": "v1.4",
+      "versionCode": 105,
       "author": "zelect0r",
       "description": "Disable root with a stock boot.img; OrangeFox restores apatch*.img automatically.",
       "added": 1795962775,
@@ -2153,9 +2153,9 @@
       },
       "versions": [
         {
-          "timestamp": 1795975846.0,
-          "version": "v1.5",
-          "versionCode": 106,
+          "timestamp": 1795972885.0,
+          "version": "v1.4",
+          "versionCode": 105,
           "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.4.0/rdes.zip",
           "changelog": "",
           "size": 154193

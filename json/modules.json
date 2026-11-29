@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1795954444.5064473
+    "timestamp": 1795956251.6959376
   },
   "modules": [
     {
@@ -2083,7 +2083,7 @@
       "homepage": "https://github.com/zelect0r/mmfu",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 749899,
+      "size": 749897,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ZYGISK",
@@ -2103,12 +2103,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795954431.0,
+          "timestamp": 1795956238.0,
           "version": "v1.0",
           "versionCode": 100,
           "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.0/mmfu-v1.0.zip",
           "changelog": "",
-          "size": 749899
+          "size": 749897
         }
       ]
     }

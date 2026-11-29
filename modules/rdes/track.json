@@ -3,7 +3,6 @@
   "enable": true,
   "verified": true,
   "update_to": "https://github.com/zelect0r/rdes.git",
-  "license": null,
   "homepage": "https://github.com/zelect0r/rdes",
   "source": "https://github.com/zelect0r/rdes",
   "maxApi": 37,
@@ -25,6 +24,6 @@
     }
   },
   "added": 1795962775,
-  "last_update": 1795964647.0,
-  "versions": 2
+  "last_update": 1795965650.0,
+  "versions": 1
 }

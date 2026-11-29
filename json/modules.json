@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1795965788.3551495
+    "timestamp": 1795967453.0438385
   },
   "modules": [
     {
@@ -2134,7 +2134,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 32935,
+      "size": 33497,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI",
@@ -2158,7 +2158,7 @@
           "versionCode": 102,
           "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.2.0/rdes.zip",
           "changelog": "",
-          "size": 32935
+          "size": 33497
         }
       ]
     }

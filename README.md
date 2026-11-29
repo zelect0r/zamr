@@ -29,14 +29,14 @@ Do not enter `repo.json` or `json/modules.json`; MMRL loads the module index fro
 | Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS |
 | KernelSU | SUSFS for KernelSU, Hybrid Mount |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
-| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive |
+| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, Mount Mask For Userspace |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch |
 
 ## Included modules
 
-The MMRL index currently publishes 40 modules:
+The MMRL index currently publishes 41 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), and [Meow Zygisk](https://github.com/MeowDump/MeowZygisk)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -61,6 +61,7 @@ The MMRL index currently publishes 40 modules:
 - [AshReXcue Bootloop Protector](https://github.com/RipperHybrid/AshLooper)
 - [DT2W Fix](https://github.com/zelect0r/dt2w-fix)
 - [OSPL-Fix](https://github.com/zelect0r/ospl-fix)
+- [Root Disable Enable Switch](https://github.com/zelect0r/rdes)
 - [MSD](https://github.com/chenxiaolong/MSD)
 - [Frosty](https://github.com/Drsexo/Frosty)
 - [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff)
@@ -81,10 +82,6 @@ OPCamera is tracked from [juliazero/OPCamera-source](https://github.com/juliazer
 ## Outdated or removed modules
 
 If a module in this repository has been archived, paused, moved to a new upstream, deleted, or is no longer maintained, please report it via [GitHub Issues](https://github.com/zelect0r/zamr/issues) so the index can be updated or the module removed. Pull requests that update the affected `modules/<id>/track.json` are welcome too.
-
-## Other projects
-
-- [Root Disable Enable Switch (rdes)](https://github.com/zelect0r/rdes) — disable root with a stock `boot.img` and restore it automatically by booting OrangeFox. Designed for A/B devices with APatch, KernelSU or Magisk; verified on OnePlus 8T / KB2003.
 
 ## Support
 

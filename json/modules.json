@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1795969765.6672945
+    "timestamp": 1795973039.2660828
   },
   "modules": [
     {
@@ -1146,8 +1146,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "ßeta-7",
-      "versionCode": 48300,
+      "version": "ßeta 8",
+      "versionCode": 48400,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -1162,7 +1162,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 3806905,
+      "size": 3811084,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1189,12 +1189,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795810460.0,
-          "version": "ßeta-7",
-          "versionCode": 48300,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R7/Integrity-Box-Beta-7.zip",
+          "timestamp": 1795971338.0,
+          "version": "ßeta 8",
+          "versionCode": 48400,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
           "changelog": "",
-          "size": 3806905
+          "size": 3811084
         }
       ]
     },
@@ -2020,8 +2020,8 @@
     {
       "id": "ospl-fix",
       "name": "OTA Security Patch Level Fix",
-      "version": "1.0",
-      "versionCode": 100,
+      "version": "v1.1",
+      "versionCode": 101,
       "author": "zelect0r",
       "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
       "added": 1795867679,
@@ -2034,7 +2034,7 @@
       "homepage": "https://github.com/zelect0r/ospl-fix",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 7792,
+      "size": 16696,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.RESETPROP",
@@ -2056,20 +2056,20 @@
       },
       "versions": [
         {
-          "timestamp": 1795867669.0,
-          "version": "1.0",
-          "versionCode": 100,
-          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.0/ospl-fix-v1.0.zip",
+          "timestamp": 1795972885.0,
+          "version": "v1.1",
+          "versionCode": 101,
+          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.1/ospl-fix.zip",
           "changelog": "",
-          "size": 7792
+          "size": 16696
         }
       ]
     },
     {
       "id": "mmfu",
       "name": "Mount Mask For Userspace",
-      "version": "v1.1",
-      "versionCode": 101,
+      "version": "v1.2",
+      "versionCode": 102,
       "author": "zelect0r",
       "description": "No-hook Zygisk module that masks module-owned mounts in the private mount namespace of every app except skip_packages.",
       "added": 1795951674,
@@ -2083,7 +2083,7 @@
       "homepage": "https://github.com/zelect0r/mmfu",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 735521,
+      "size": 736314,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ZYGISK",
@@ -2103,20 +2103,20 @@
       },
       "versions": [
         {
-          "timestamp": 1795969623.0,
-          "version": "v1.1",
-          "versionCode": 101,
-          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.1/mmfu-v1.1.zip",
+          "timestamp": 1795972885.0,
+          "version": "v1.2",
+          "versionCode": 102,
+          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.2/mmfu-v1.2.zip",
           "changelog": "",
-          "size": 735521
+          "size": 736314
         }
       ]
     },
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v1.3",
-      "versionCode": 104,
+      "version": "v1.4",
+      "versionCode": 105,
       "author": "zelect0r",
       "description": "Disable root with a stock boot.img; OrangeFox restores apatch*.img automatically.",
       "added": 1795962775,
@@ -2134,7 +2134,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 125858,
+      "size": 154193,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI",
@@ -2153,12 +2153,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795969167.0,
-          "version": "v1.3",
-          "versionCode": 104,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.3.0/rdes.zip",
+          "timestamp": 1795972885.0,
+          "version": "v1.4",
+          "versionCode": 105,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.4.0/rdes.zip",
           "changelog": "",
-          "size": 125858
+          "size": 154193
         }
       ]
     }

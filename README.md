@@ -28,18 +28,19 @@ Do not enter `repo.json` or `json/modules.json`; MMRL loads the module index fro
 | Customization | iOS Emoji, LiveBoot, OPCamera |
 | Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS |
 | KernelSU | SUSFS for KernelSU, Hybrid Mount |
-| Root Hide | Zygisk Assistant, HMA-OSS Zygisk |
+| Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
-| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix |
+| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, Mount Mask For Userspace |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace |
 
 ## Included modules
 
-The MMRL index currently publishes 39 modules:
+The MMRL index currently publishes 40 modules:
 
 - Zygisk Next, NeoZygisk, ReZygisk, and Meow Zygisk
 - Zygisk Assistant and zygisk-detach
+- Mount Mask For Userspace
 - Play Integrity Fix and Play Integrity Fork
 - AlwaysStrong (Fork, Inject, and Lite variants)
 - Integrity Box

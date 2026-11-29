@@ -2064,6 +2064,53 @@
           "size": 7792
         }
       ]
+    },
+    {
+      "id": "mmfu",
+      "name": "Mount Mask For Userspace",
+      "version": "v1.0",
+      "versionCode": 100,
+      "author": "zelect0r",
+      "description": "No-hook Zygisk module that masks module-owned mounts in the private mount namespace of every app except skip_packages.",
+      "added": 1795951674,
+      "maxApi": 37,
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Zygisk",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/zelect0r/mmfu",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 410381,
+      "permissions": [
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.ZYGISK",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "post_fs_data": true,
+        "zygisk": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1795951674,
+        "source": "https://github.com/zelect0r/mmfu",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/mmfu/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1795951674.0,
+          "version": "v1.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.0/mmfu-v1.0.zip",
+          "changelog": "",
+          "size": 410381
+        }
+      ]
     }
   ]
 }

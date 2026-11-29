@@ -82,6 +82,10 @@ OPCamera is tracked from [juliazero/OPCamera-source](https://github.com/juliazer
 
 If a module in this repository has been archived, paused, moved to a new upstream, deleted, or is no longer maintained, please report it via [GitHub Issues](https://github.com/zelect0r/zamr/issues) so the index can be updated or the module removed. Pull requests that update the affected `modules/<id>/track.json` are welcome too.
 
+## Other projects
+
+- [Root Disable Enable Switch (rdes)](https://github.com/zelect0r/rdes) — disable root with a stock `boot.img` and restore it automatically by booting OrangeFox. Designed for A/B devices with APatch, KernelSU or Magisk; verified on OnePlus 8T / KB2003.
+
 ## Support
 
 If you find ZAMR useful and would like to support its development and maintenance, you can support me on Ko-fi.

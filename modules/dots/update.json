@@ -1,0 +1,14 @@
+{
+  "id": "dots",
+  "timestamp": 1795973969.0,
+  "versions": [
+    {
+      "timestamp": 1795973969.0,
+      "version": "v1.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/zelect0r/dots/releases/download/v1.0/dots.zip",
+      "changelog": "",
+      "size": 38609
+    }
+  ]
+}

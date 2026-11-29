@@ -38,36 +38,35 @@ Do not enter `repo.json` or `json/modules.json`; MMRL loads the module index fro
 
 The MMRL index currently publishes 40 modules:
 
-- Zygisk Next, NeoZygisk, ReZygisk, and Meow Zygisk
-- Zygisk Assistant and zygisk-detach
-- Mount Mask For Userspace
-- Play Integrity Fix and Play Integrity Fork
-- AlwaysStrong (Fork, Inject, and Lite variants)
-- Integrity Box
-- Oh My Keymint
-- TEESimulator and TEESimulator-RS
-- Tricky Addon Enhanced and Tricky Addon Target List
-- Tricky Store and Tricky Store OSS
-- SUSFS for KernelSU
-- Vector
-- iOS Emoji
-- LiveBoot
-- OPCamera for OnePlus 8T / 9R (kebab, lemonades), tracked from [juliazero/OPCamera-source](https://github.com/juliazero/OPCamera-source)
-- YouTube Morphe and Music Morphe
-- HMA-OSS Zygisk
-- Hybrid Mount
-- bindhosts
-- StevenBlock
-- AshReXcue Bootloop Protector
-- DT2W Fix
-- OSPL-Fix
-- MSD
-- Frosty
-- CPU Screen Off
-- Android LUKS Mounter
-- TermuxSu
-- imgdrive
-
+- [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), and [Meow Zygisk](https://github.com/MeowDump/MeowZygisk)
+- [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
+- [Mount Mask For Userspace](https://github.com/zelect0r/mmfu)
+- [Play Integrity Fix](https://github.com/KOWX712/PlayIntegrityFix) and [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork)
+- [AlwaysStrong Fork](https://gitlab.com/Evokerr/AlwaysStrong), [AlwaysStrong Inject](https://gitlab.com/Evokerr/AlwaysStrong), and [AlwaysStrong Lite](https://gitlab.com/Evokerr/AlwaysStrong)
+- [Integrity Box](https://github.com/MeowDump/Integrity-Box)
+- [Oh My Keymint](https://github.com/qwq233/OhMyKeymint)
+- [TEESimulator](https://github.com/JingMatrix/TEESimulator) and [TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS)
+- [Tricky Addon Enhanced](https://github.com/Enginex0/tricky-addon-enhanced) and [Tricky Addon Target List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
+- [Tricky Store](https://github.com/5ec1cff/TrickyStore) and [Tricky Store OSS](https://github.com/beakthoven/TrickyStoreOSS)
+- [SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module)
+- [Vector](https://github.com/JingMatrix/Vector)
+- [iOS Emoji](https://github.com/Keinta15/Magisk-iOS-Emoji)
+- [LiveBoot](https://github.com/symbuzzer/livebootmodule)
+- [OPCamera](https://github.com/juliazero/OPCamera-source) for OnePlus 8T / 9R (kebab, lemonades), tracked from [juliazero/OPCamera-source](https://github.com/juliazero/OPCamera-source)
+- [YouTube Morphe](https://github.com/j-hc/revanced-magisk-module) and [Music Morphe](https://github.com/j-hc/revanced-magisk-module)
+- [HMA-OSS Zygisk](https://github.com/frknkrc44/HMA-OSS)
+- [Hybrid Mount](https://github.com/Hybrid-Mount/meta-hybrid_mount)
+- [bindhosts](https://github.com/bindhosts/bindhosts)
+- [StevenBlock](https://github.com/mikropsoft/StevenBlock)
+- [AshReXcue Bootloop Protector](https://github.com/RipperHybrid/AshLooper)
+- [DT2W Fix](https://github.com/zelect0r/dt2w-fix)
+- [OSPL-Fix](https://github.com/zelect0r/ospl-fix)
+- [MSD](https://github.com/chenxiaolong/MSD)
+- [Frosty](https://github.com/Drsexo/Frosty)
+- [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff)
+- [Android LUKS Mounter](https://github.com/rexackermann/android-luks-mounter)
+- [TermuxSu](https://github.com/mariayuno/TermuxSu-Magisk)
+- [imgdrive](https://github.com/rexackermann/imgdrive)
 The complete index is available at [`json/modules.json`](json/modules.json).
 
 ## Automatic updates

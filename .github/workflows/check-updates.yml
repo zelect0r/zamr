@@ -1,0 +1,32 @@
+name: Check upstream releases
+
+on:
+  schedule:
+    # GitHub can delay scheduled jobs for hours. Poll cheaply every five
+    # minutes and dispatch the full index rebuild only when something changed.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: check-upstream-releases
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check all enabled tracks for new release assets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python .github/check_updates.py

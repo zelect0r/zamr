@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796026704.1943238
+    "timestamp": 1796039344.6695726
   },
   "modules": [
     {
@@ -1347,8 +1347,8 @@
     {
       "id": "android_luks_mounter",
       "name": "Android LUKS Mounter",
-      "version": "v1.5.87",
-      "versionCode": 1587,
+      "version": "v1.5.88",
+      "versionCode": 1588,
       "author": "Rex Ackermann",
       "description": "Professional storage management for LUKS and plain drives on Android. Supports auto-mounting, Termux integration, and more.",
       "added": 1794104428,
@@ -1361,7 +1361,7 @@
       "license": "MIT",
       "verified": false,
       "readme": "https://raw.githubusercontent.com/rexackermann/android-luks-mounter/main/README.md",
-      "size": 47641,
+      "size": 47642,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1383,12 +1383,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795429793.0,
-          "version": "v1.5.87",
-          "versionCode": 1587,
-          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.87/android-luks-mounter-v1.5.87.zip",
+          "timestamp": 1796037505.0,
+          "version": "v1.5.88",
+          "versionCode": 1588,
+          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.88/android-luks-mounter-v1.5.88.zip",
           "changelog": "",
-          "size": 47641
+          "size": 47642
         }
       ],
       "note": {

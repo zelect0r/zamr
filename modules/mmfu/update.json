@@ -1,14 +1,14 @@
 {
   "id": "mmfu",
-  "timestamp": 1795972885.0,
+  "timestamp": 1796012769.0,
   "versions": [
     {
-      "timestamp": 1795972885.0,
-      "version": "v1.2",
-      "versionCode": 102,
-      "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.2/mmfu-v1.2.zip",
+      "timestamp": 1796012769.0,
+      "version": "v1.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.3/mmfu-v1.3.zip",
       "changelog": "",
-      "size": 736314
+      "size": 738363
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "id": "ospl-fix",
-  "timestamp": 1796011333.0,
+  "timestamp": 1796012769.0,
   "versions": [
     {
-      "timestamp": 1796011333.0,
-      "version": "v1.1",
-      "versionCode": 101,
-      "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.1/ospl-fix-v1.1",
+      "timestamp": 1796012769.0,
+      "version": "v1.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.2/ospl-fix-v1.2.zip",
       "changelog": "",
-      "size": 16714
+      "size": 18896
     }
   ]
 }

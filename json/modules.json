@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796009132.080524
+    "timestamp": 1796011173.561625
   },
   "modules": [
     {
@@ -2034,7 +2034,7 @@
       "homepage": "https://github.com/zelect0r/ospl-fix",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 16696,
+      "size": 16714,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.RESETPROP",
@@ -2056,12 +2056,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795972885.0,
+          "timestamp": 1796011159.0,
           "version": "v1.1",
           "versionCode": 101,
           "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.1/ospl-fix.zip",
           "changelog": "",
-          "size": 16696
+          "size": 16714
         }
       ]
     },

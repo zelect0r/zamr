@@ -17,7 +17,7 @@ In MMRL, open **Repositories → Add** and enter this base URL:
 https://zelect0r.github.io/zamr/
 ```
 
-Do not enter `repo.json` or `json/modules.json`; MMRL loads the module index from the base URL automatically.
+Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index from the base URL automatically.
 
 ## Categories
 
@@ -75,7 +75,7 @@ The complete index is available at [`json/modules.json`](json/modules.json).
 
 GitHub Actions checks for new upstream GitHub releases every hour. The MMRL index and each module's update metadata are rebuilt automatically. After an upstream release, it can take a few minutes before the new version appears in MMRL and on the repository page.
 
-AlwaysStrong is tracked from its GitLab releases. Its three variants are published as separate entries in MMRL — **AlwaysStrong** (PlayIntegrityFork), **AlwaysStrong [Inject]** and **AlwaysStrong [Lite]** (PIF-less) — so you can pick the one that matches your setup. Every published release of each variant is listed in the index, so older builds remain installable instead of being replaced by the newest one.
+AlwaysStrong is tracked from its GitLab releases. Its three variants are published as separate entries in MMRL - **AlwaysStrong** (PlayIntegrityFork), **AlwaysStrong [Inject]** and **AlwaysStrong [Lite]** (PIF-less) - so you can pick the one that matches your setup. Every published release of each variant is listed in the index, so older builds remain installable instead of being replaced by the newest one.
 
 OPCamera is tracked from [juliazero/OPCamera-source](https://github.com/juliazero/OPCamera-source) like the other GitHub projects: every new upstream release is synchronized automatically, so MMRL installs the ZIP directly from the upstream release.
 

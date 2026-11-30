@@ -2118,7 +2118,7 @@
       "version": "v1.7.1",
       "versionCode": 112,
       "author": "zelect0r",
-      "description": "Disable root with a stock boot.img; OrangeFox restores apatch*.img automatically.",
+      "description": "Disable root with a stock boot.img. OrangeFox restores apatch*.img automatically.",
       "added": 1795962775,
       "maxApi": 37,
       "category": "Utility",

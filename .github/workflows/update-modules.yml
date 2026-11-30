@@ -107,7 +107,7 @@ jobs:
           done
 
       - name: Verify published download links resolve
-        # MMRL installs versions[0]; if that upstream link is dead (repository
+        # MMRL installs versions[0], if that upstream link is dead (repository
         # moved or release deleted), the module cannot be installed at all and
         # no other assertion in this workflow would notice. Fail before the
         # commit so a broken index never reaches GitHub Pages.

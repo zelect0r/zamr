@@ -206,7 +206,7 @@ def pick_asset(module_id: str, assets, hint: str = "", variant: str = "default")
         if "release" in name:
             score += 10
         elif "debug" in name:
-            # Prefer release builds; debug zips can be much larger than the
+            # Prefer release builds, debug zips can be much larger than the
             # release artifact for the very same tag (e.g. TA_enhanced).
             score -= 10
         if module_id in ("music-morphe", "youtube-morphe") and ("-all" in name or "arm64" in name):
@@ -311,7 +311,7 @@ def main():
                 continue
 
             update_json = load_json(update_file)
-            # A failed HEAD request yields size 0; keep the size we already
+            # A failed HEAD request yields size 0, keep the size we already
             # published for that release instead of churning the index.
             previous = {
                 version.get("version"): version

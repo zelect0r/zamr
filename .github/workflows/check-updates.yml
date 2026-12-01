@@ -2,9 +2,9 @@ name: Check upstream releases
 
 on:
   schedule:
-    # GitHub can delay scheduled jobs for hours. Poll cheaply every five
-    # minutes and dispatch the full index rebuild only when something changed.
-    - cron: "*/5 * * * *"
+    # Poll four times per hour, away from the busiest hour-boundary minute.
+    # Dispatch the full index rebuild only when something changed.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:

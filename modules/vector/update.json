@@ -1,14 +1,14 @@
 {
   "id": "vector",
-  "timestamp": 1794735915.0,
+  "timestamp": 1796073316.0,
   "versions": [
     {
-      "timestamp": 1794735915.0,
-      "version": "v2.2 (3119-6f6b976e-JingMatrix-Vector)",
-      "versionCode": 3119,
-      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Release.zip",
+      "timestamp": 1796073316.0,
+      "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
+      "versionCode": 3120,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
       "changelog": "",
-      "size": 7458120
+      "size": 7534147
     }
   ]
 }

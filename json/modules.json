@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796053466.2337728
+    "timestamp": 1796092114.5520782
   },
   "modules": [
     {
@@ -618,8 +618,8 @@
     {
       "id": "teesimulator",
       "name": "TEESimulator",
-      "version": "v4.0 (76-06f9f2e-release)",
-      "versionCode": 76,
+      "version": "v4.0 (77-83f75fc-release)",
+      "versionCode": 77,
       "author": "JingMatrix",
       "description": "Redirects key attestation for selected apps to an in-process reference KeyMint trusted application.",
       "added": 1786750000,
@@ -631,7 +631,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 18160200,
+      "size": 18262223,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -652,12 +652,12 @@
       },
       "versions": [
         {
-          "timestamp": 1792777536.0,
-          "version": "v4.0 (76-06f9f2e-release)",
-          "versionCode": 76,
-          "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-76/TEESimulator-v4.0-76-06f9f2e-Release.zip",
+          "timestamp": 1796072452.0,
+          "version": "v4.0 (77-83f75fc-release)",
+          "versionCode": 77,
+          "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
           "changelog": "",
-          "size": 18160200
+          "size": 18262223
         }
       ]
     },
@@ -820,8 +820,8 @@
     {
       "id": "vector",
       "name": "Vector",
-      "version": "v2.2 (3119-6f6b976e-JingMatrix-Vector)",
-      "versionCode": 3119,
+      "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
+      "versionCode": 3120,
       "author": "JingMatrix",
       "description": "A modern, Xposed-compatible framework for Android application hooking. (Android 8.1 ~ 17)",
       "added": 1786750000,
@@ -833,7 +833,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 7458120,
+      "size": 7534147,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.RESETPROP",
@@ -858,12 +858,12 @@
       },
       "versions": [
         {
-          "timestamp": 1794735915.0,
-          "version": "v2.2 (3119-6f6b976e-JingMatrix-Vector)",
-          "versionCode": 3119,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Release.zip",
+          "timestamp": 1796073316.0,
+          "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
+          "versionCode": 3120,
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
           "changelog": "",
-          "size": 7458120
+          "size": 7534147
         }
       ]
     },
@@ -1146,8 +1146,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "ßeta 8",
-      "versionCode": 48400,
+      "version": "v49",
+      "versionCode": 49000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -1162,7 +1162,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 3811084,
+      "size": 3823913,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1189,12 +1189,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795971338.0,
-          "version": "ßeta 8",
-          "versionCode": 48400,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
+          "timestamp": 1796062051.0,
+          "version": "v49",
+          "versionCode": 49000,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v49/v49-Integrity-Box-01-12-2026.zip",
           "changelog": "",
-          "size": 3811084
+          "size": 3823913
         }
       ]
     },
@@ -1972,8 +1972,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "1.1.0",
-      "versionCode": 117,
+      "version": "1.1.1",
+      "versionCode": 118,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -1989,7 +1989,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 318813221,
+      "size": 348084473,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2008,12 +2008,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795995584.0,
-          "version": "1.1.0",
-          "versionCode": 117,
-          "zipUrl": "https://github.com/juliazero/OPCamera-source/releases/download/v1.1.0/OPCamera-v1.1.0-8T-9R.zip",
+          "timestamp": 1796057921.0,
+          "version": "1.1.1",
+          "versionCode": 118,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.1/OPCamera-v1.1.1-8T-9R.zip",
           "changelog": "",
-          "size": 318813221
+          "size": 348084473
         }
       ]
     },

@@ -1,14 +1,14 @@
 {
   "id": "integrity-box",
-  "timestamp": 1795971338.0,
+  "timestamp": 1796062051.0,
   "versions": [
     {
-      "timestamp": 1795971338.0,
-      "version": "ßeta 8",
-      "versionCode": 48400,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
+      "timestamp": 1796062051.0,
+      "version": "v49",
+      "versionCode": 49000,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v49/v49-Integrity-Box-01-12-2026.zip",
       "changelog": "",
-      "size": 3811084
+      "size": 3823913
     }
   ]
 }

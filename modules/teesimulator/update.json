@@ -1,14 +1,14 @@
 {
   "id": "teesimulator",
-  "timestamp": 1792777536.0,
+  "timestamp": 1796072452.0,
   "versions": [
     {
-      "timestamp": 1792777536.0,
-      "version": "v4.0 (76-06f9f2e-release)",
-      "versionCode": 76,
-      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-76/TEESimulator-v4.0-76-06f9f2e-Release.zip",
+      "timestamp": 1796072452.0,
+      "version": "v4.0 (77-83f75fc-release)",
+      "versionCode": 77,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
       "changelog": "",
-      "size": 18160200
+      "size": 18262223
     }
   ]
 }

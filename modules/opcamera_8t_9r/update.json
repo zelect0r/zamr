@@ -1,14 +1,14 @@
 {
   "id": "opcamera_8t_9r",
-  "timestamp": 1795995584.0,
+  "timestamp": 1796057921.0,
   "versions": [
     {
-      "timestamp": 1795995584.0,
-      "version": "1.1.0",
-      "versionCode": 117,
-      "zipUrl": "https://github.com/juliazero/OPCamera-source/releases/download/v1.1.0/OPCamera-v1.1.0-8T-9R.zip",
+      "timestamp": 1796057921.0,
+      "version": "1.1.1",
+      "versionCode": 118,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.1/OPCamera-v1.1.1-8T-9R.zip",
       "changelog": "",
-      "size": 318813221
+      "size": 348084473
     }
   ]
 }

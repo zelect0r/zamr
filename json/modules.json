@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796140170.3854063
+    "timestamp": 1796219975.954668
   },
   "modules": [
     {
@@ -268,8 +268,8 @@
     {
       "id": "msd",
       "name": "MSD",
-      "version": "v2.7",
-      "versionCode": 132864,
+      "version": "v2.8",
+      "versionCode": 133120,
       "author": "chenxiaolong",
       "description": "Emulate mass storage devices over USB",
       "added": 1785000000,
@@ -282,7 +282,7 @@
       "homepage": "https://github.com/chenxiaolong/MSD",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 3863102,
+      "size": 3873857,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -302,12 +302,12 @@
       },
       "versions": [
         {
-          "timestamp": 1795223224.0,
-          "version": "v2.7",
-          "versionCode": 132864,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.7/MSD-2.7-release.zip",
+          "timestamp": 1796180881.0,
+          "version": "v2.8",
+          "versionCode": 133120,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
           "changelog": "",
-          "size": 3863102
+          "size": 3873857
         }
       ]
     },
@@ -1146,8 +1146,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "v49",
-      "versionCode": 49000,
+      "version": "v50",
+      "versionCode": 50000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -1162,7 +1162,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 3823913,
+      "size": 3825084,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1189,12 +1189,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796062051.0,
-          "version": "v49",
-          "versionCode": 49000,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v49/v49-Integrity-Box-01-12-2026.zip",
+          "timestamp": 1796155308.0,
+          "version": "v50",
+          "versionCode": 50000,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v50/v50-Integrity-Box-02-12-2026.zip",
           "changelog": "",
-          "size": 3823913
+          "size": 3825084
         }
       ]
     },
@@ -1972,8 +1972,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "1.1.1",
-      "versionCode": 118,
+      "version": "1.1.4",
+      "versionCode": 121,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -1989,7 +1989,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 348084473,
+      "size": 348110308,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2008,12 +2008,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796057921.0,
-          "version": "1.1.1",
-          "versionCode": 118,
-          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.1/OPCamera-v1.1.1-8T-9R.zip",
+          "timestamp": 1796174806.0,
+          "version": "1.1.4",
+          "versionCode": 121,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.4/OPCamera-v1.1.4-8T-9R.zip",
           "changelog": "",
-          "size": 348084473
+          "size": 348110308
         }
       ]
     },
@@ -2115,8 +2115,8 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v1.8.1",
-      "versionCode": 131,
+      "version": "v1.8.2",
+      "versionCode": 132,
       "author": "zelect0r",
       "description": "Disable root with a stock boot.img. OrangeFox restores apatch*.img automatically.",
       "added": 1795962775,
@@ -2134,7 +2134,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 2901966,
+      "size": 2995384,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI",
@@ -2153,12 +2153,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796139286.0,
-          "version": "v1.8.1",
-          "versionCode": 131,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.8.1/rdes-v1.8.1.zip",
+          "timestamp": 1796201472.0,
+          "version": "v1.8.2",
+          "versionCode": 132,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.8.2/rdes-v1.8.2.zip",
           "changelog": "",
-          "size": 2901966
+          "size": 2995384
         }
       ]
     }

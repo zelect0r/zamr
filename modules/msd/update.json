@@ -1,14 +1,14 @@
 {
   "id": "msd",
-  "timestamp": 1795223224.0,
+  "timestamp": 1796180881.0,
   "versions": [
     {
-      "timestamp": 1795223224.0,
-      "version": "v2.7",
-      "versionCode": 132864,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.7/MSD-2.7-release.zip",
+      "timestamp": 1796180881.0,
+      "version": "v2.8",
+      "versionCode": 133120,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
       "changelog": "",
-      "size": 3863102
+      "size": 3873857
     }
   ]
 }

@@ -2,7 +2,7 @@
 """Trigger the full module update workflow when an upstream release changes.
 
 The hourly job in update-modules.yml is the safety net, but GitHub can delay
-scheduled runs for hours. This lightweight check runs every five minutes, uses
+scheduled runs for hours. This lightweight check runs four times per hour, uses
 the same asset selection as update_urls.py, and only dispatches the expensive
 sync/index job when a published release ZIP no longer matches the one tracked
 in modules/<id>/update.json. It covers every enabled track, not just rdes.

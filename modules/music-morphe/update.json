@@ -1,14 +1,14 @@
 {
   "id": "music-morphe",
-  "timestamp": 1795968395.0,
+  "timestamp": 1796400489.0,
   "versions": [
     {
-      "timestamp": 1795968395.0,
-      "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
-      "versionCode": 20221131,
-      "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221131/googlephotos-devanced-module-v7.92.0.977185651-all.zip",
+      "timestamp": 1796400489.0,
+      "version": "v21.35.448 (patches 2.5.0.mpp)",
+      "versionCode": 20221133,
+      "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/music-morphe-module-v9.35.54-arm64-v8a.zip",
       "changelog": "",
-      "size": 233792842
+      "size": 73119670
     }
   ]
 }

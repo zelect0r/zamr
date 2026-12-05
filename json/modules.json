@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796440249.0627813
+    "timestamp": 1796475055.4793546
   },
   "modules": [
     {
@@ -2115,8 +2115,8 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v2.0.0",
-      "versionCode": 200,
+      "version": "v2.1.2",
+      "versionCode": 212,
       "author": "zelect0r",
       "description": "Disable root with a stock boot.img. OrangeFox restores apatch*.img automatically.",
       "added": 1795962775,
@@ -2134,7 +2134,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 3431917,
+      "size": 3539612,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI",
@@ -2153,12 +2153,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796440260,
-          "version": "v2.0.0",
-          "versionCode": 200,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.0/rdes-v2.0.zip",
+          "timestamp": 1796474236,
+          "version": "v2.1.2",
+          "versionCode": 212,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.1.2/rdes-v2.1.2.zip",
           "changelog": "",
-          "size": 3431917
+          "size": 3539612
         }
       ]
     }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796491017.5271559
+    "timestamp": 1796491961.975514
   },
   "modules": [
     {
@@ -2014,6 +2014,95 @@
           "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.6/OPCamera-v1.1.6-8T-9R.zip",
           "changelog": "",
           "size": 348112983
+        }
+      ]
+    },
+    {
+      "id": "ospl-fix",
+      "name": "OTA Security Patch Level Fix",
+      "version": "v2.0",
+      "versionCode": 200,
+      "author": "zelect0r",
+      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade. Includes a checker WebUI.",
+      "added": 1795867679,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/zelect0r/ospl-fix",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 28176,
+      "permissions": [
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1795867679,
+        "source": "https://github.com/zelect0r/ospl-fix",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ospl-fix/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796438948,
+          "version": "v2.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.0/ospl-fix-v2.0.zip",
+          "changelog": "",
+          "size": 28176
+        }
+      ]
+    },
+    {
+      "id": "mmfu",
+      "name": "Mount Mask For Userspace",
+      "version": "v2.0",
+      "versionCode": 200,
+      "author": "zelect0r",
+      "description": "Mount Mask For Userspace (formerly Mount Unveil). No-hook Zygisk module, default all=1: cleans module-owned mounts in the private namespace of every app except skip_packages. Live config + WebUI, no rebuild, new apps and other profiles covered. Needs ZygiskNext, tested on APatch. APatch Exclude self-heal and diagnose script included.",
+      "added": 1795951674,
+      "maxApi": 37,
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Zygisk",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/zelect0r/mmfu",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 751028,
+      "permissions": [
+        "magisk.permission.POST_FS_DATA",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "post_fs_data": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1795951674,
+        "source": "https://github.com/zelect0r/mmfu",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/mmfu/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796439887,
+          "version": "v2.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v2.0/mmfu-v2.0.zip",
+          "changelog": "",
+          "size": 751028
         }
       ]
     },

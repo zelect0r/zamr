@@ -1,0 +1,28 @@
+{
+  "id": "mmfu",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/zelect0r/mmfu.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/zelect0r/mmfu",
+  "source": "https://github.com/zelect0r/mmfu",
+  "maxApi": 37,
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Zygisk",
+    "WebUI"
+  ],
+  "arch": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1795951674,
+  "last_update": 1796439887.0,
+  "versions": 1
+}

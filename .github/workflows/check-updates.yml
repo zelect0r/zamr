@@ -2,9 +2,23 @@ name: Check upstream releases
 
 on:
   schedule:
-    # Poll four times per hour, away from the busiest hour-boundary minute.
-    # Dispatch the full index rebuild only when something changed.
-    - cron: "7,22,37,52 * * * *"
+    # Poll four times per hour. GitHub delays or drops a large share of
+    # scheduled runs, so use separate entries instead of one combined cron
+    # line: each entry is an independent chance to run.
+    - cron: "7 * * * *"
+    - cron: "22 * * * *"
+    - cron: "37 * * * *"
+    - cron: "52 * * * *"
+  # Lets an external cron or an upstream release hook kick off the check
+  # without waiting for GitHub's scheduler.
+  repository_dispatch:
+    types: [upstream-release]
+  # Run immediately when the checker itself changes.
+  push:
+    branches: [main]
+    paths:
+      - ".github/check_updates.py"
+      - ".github/workflows/check-updates.yml"
   workflow_dispatch:
 
 permissions:

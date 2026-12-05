@@ -229,10 +229,16 @@ def fetch_latest_release(gh: str, repo: str, module_id: str, token: str, hint: s
         return None
     if not releases:
         return None
-    asset = pick_asset(module_id, releases[0].get("assets") or [], hint)
+    release_data = releases[0]
+    asset = pick_asset(module_id, release_data.get("assets") or [], hint)
     if asset is None:
         return None
-    return {"zipUrl": asset["browser_download_url"], "size": asset.get("size", 0)}
+    return {
+        "zipUrl": asset["browser_download_url"],
+        "size": asset.get("size", 0),
+        "tag": release_data.get("tag_name") or "",
+        "published_at": release_data.get("published_at") or "",
+    }
 
 
 def patch_versions(versions):
@@ -391,6 +397,23 @@ def main():
                 changed = True
                 entry["zipUrl"] = url
                 entry["size"] = size
+                # If the newest tracked entry was stale (e.g. a previous sync
+                # step failed before rewriting it), refresh the timestamp of the
+                # release we are now pointing at. We deliberately do NOT
+                # fabricate version/versionCode from the tag: module version
+                # codes come from the module's module.prop and cannot be derived
+                # reliably (e.g. tag v2.0 -> code 200, but v1.8.3 -> 133).
+                # Instead, warn loudly so a degraded run is visible and a full
+                # mmrl-util sync (which parses the real ZIP) can repair it.
+                if release.get("published_at"):
+                    entry["timestamp"] = parse_timestamp(release["published_at"])
+                tag = release.get("tag") or ""
+                if tag and entry.get("version") != tag:
+                    print(
+                        f"  WARNING [{module_id}] version "
+                        f"{entry.get('version')!r} does not match release tag "
+                        f"{tag!r}; run mmrl-util sync to refresh metadata"
+                    )
                 dump_json(update_file, update_json)
                 print(f"[{module_id}] update.json  -> {url}")
             else:

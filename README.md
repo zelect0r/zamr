@@ -54,7 +54,7 @@ The MMRL index currently publishes 41 modules:
 - [Vector](https://github.com/JingMatrix/Vector)
 - [iOS Emoji](https://github.com/Keinta15/Magisk-iOS-Emoji)
 - [LiveBoot](https://github.com/symbuzzer/livebootmodule)
-- [OPCamera](https://github.com/juliazero/OPCamera-source) for OnePlus 8T / 9R (kebab, lemonades), tracked from [juliazero/OPCamera-source](https://github.com/juliazero/OPCamera-source)
+- [OPCamera](https://github.com/juliazero/OPCamera-8t-9r) for OnePlus 8T / 9R (kebab, lemonades), tracked from [juliazero/OPCamera-8t-9r](https://github.com/juliazero/OPCamera-8t-9r)
 - [YouTube Morphe](https://github.com/j-hc/revanced-magisk-module) and [Music Morphe](https://github.com/j-hc/revanced-magisk-module)
 - [HMA-OSS Zygisk](https://github.com/frknkrc44/HMA-OSS)
 - [Hybrid Mount](https://github.com/Hybrid-Mount/meta-hybrid_mount)
@@ -79,7 +79,7 @@ GitHub Actions checks for new upstream GitHub releases every hour. The MMRL inde
 
 AlwaysStrong is tracked from its GitLab releases. Its three variants are published as separate entries in MMRL - **AlwaysStrong** (PlayIntegrityFork), **AlwaysStrong [Inject]** and **AlwaysStrong [Lite]** (PIF-less) - so you can pick the one that matches your setup. Every published release of each variant is listed in the index, so older builds remain installable instead of being replaced by the newest one.
 
-OPCamera is tracked from [juliazero/OPCamera-source](https://github.com/juliazero/OPCamera-source) like the other GitHub projects: every new upstream release is synchronized automatically, so MMRL installs the ZIP directly from the upstream release.
+OPCamera is tracked from [juliazero/OPCamera-8t-9r](https://github.com/juliazero/OPCamera-8t-9r) like the other GitHub projects: every new upstream release is synchronized automatically, so MMRL installs the ZIP directly from the upstream release.
 
 ## Outdated or removed modules
 

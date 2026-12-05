@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796432148.6562095
+    "timestamp": 1796440249.0627813
   },
   "modules": [
     {
@@ -2020,8 +2020,8 @@
     {
       "id": "ospl-fix",
       "name": "OTA Security Patch Level Fix",
-      "version": "v1.2",
-      "versionCode": 102,
+      "version": "v2.0",
+      "versionCode": 200,
       "author": "zelect0r",
       "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
       "added": 1795867679,
@@ -2034,7 +2034,7 @@
       "homepage": "https://github.com/zelect0r/ospl-fix",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 18896,
+      "size": 28176,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.RESETPROP",
@@ -2056,20 +2056,20 @@
       },
       "versions": [
         {
-          "timestamp": 1796012769.0,
-          "version": "v1.2",
-          "versionCode": 102,
-          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.2/ospl-fix-v1.2.zip",
+          "timestamp": 1796438900.0,
+          "version": "v2.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.0/ospl-fix-v2.0.zip",
           "changelog": "",
-          "size": 18896
+          "size": 28176
         }
       ]
     },
     {
       "id": "mmfu",
       "name": "Mount Mask For Userspace",
-      "version": "v1.3",
-      "versionCode": 103,
+      "version": "v2.0",
+      "versionCode": 200,
       "author": "zelect0r",
       "description": "No-hook Zygisk module that masks module-owned mounts in the private mount namespace of every app except skip_packages.",
       "added": 1795951674,
@@ -2083,7 +2083,7 @@
       "homepage": "https://github.com/zelect0r/mmfu",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 738363,
+      "size": 751028,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ZYGISK",
@@ -2103,20 +2103,20 @@
       },
       "versions": [
         {
-          "timestamp": 1796012769.0,
-          "version": "v1.3",
-          "versionCode": 103,
-          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.3/mmfu-v1.3.zip",
+          "timestamp": 1796439879.0,
+          "version": "v2.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v2.0/mmfu-v2.0.zip",
           "changelog": "",
-          "size": 738363
+          "size": 751028
         }
       ]
     },
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v1.8.3",
-      "versionCode": 133,
+      "version": "v2.0.0",
+      "versionCode": 200,
       "author": "zelect0r",
       "description": "Disable root with a stock boot.img. OrangeFox restores apatch*.img automatically.",
       "added": 1795962775,
@@ -2134,7 +2134,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 3042870,
+      "size": 3431917,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI",
@@ -2153,12 +2153,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796268918.0,
-          "version": "v1.8.3",
-          "versionCode": 133,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.8.3/rdes-v1.8.3.zip",
+          "timestamp": 1796440260,
+          "version": "v2.0.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.0/rdes-v2.0.zip",
           "changelog": "",
-          "size": 3042870
+          "size": 3431917
         }
       ]
     }

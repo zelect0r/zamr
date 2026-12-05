@@ -2111,56 +2111,6 @@
           "size": 751028
         }
       ]
-    },
-    {
-      "id": "rdes",
-      "name": "Root Disable Enable Switch",
-      "version": "v2.1.2",
-      "versionCode": 212,
-      "author": "zelect0r",
-      "description": "Disable root with a stock boot.img. OrangeFox restores apatch*.img automatically.",
-      "added": 1795962775,
-      "maxApi": 37,
-      "category": "Utility",
-      "categories": [
-        "Utility",
-        "WebUI",
-        "APatch",
-        "KernelSU",
-        "Magisk"
-      ],
-      "homepage": "https://github.com/zelect0r/rdes",
-      "license": null,
-      "verified": true,
-      "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
-      "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 3539612,
-      "permissions": [
-        "magisk.permission.ACTION",
-        "kernelsu.permission.WEBUI",
-        "mmrl.permission.WEBUI_CONFIG"
-      ],
-      "features": {
-        "action": true,
-        "webroot": true
-      },
-      "track": {
-        "type": "GIT",
-        "added": 1795962775,
-        "source": "https://github.com/zelect0r/rdes",
-        "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamr/modules/rdes/track.json"
-      },
-      "versions": [
-        {
-          "timestamp": 1796474236,
-          "version": "v2.1.2",
-          "versionCode": 212,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.1.2/rdes-v2.1.2.zip",
-          "changelog": "",
-          "size": 3539612
-        }
-      ]
     }
   ]
 }

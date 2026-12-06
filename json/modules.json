@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796534050.9577324
+    "timestamp": 1796555788.3057983
   },
   "modules": [
     {
@@ -1146,8 +1146,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "v51",
-      "versionCode": 51000,
+      "version": "v52",
+      "versionCode": 52000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -1162,7 +1162,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 4411240,
+      "size": 4414302,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1189,12 +1189,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796402555.0,
-          "version": "v51",
-          "versionCode": 51000,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v51/v51-Integrity-Box-04-12-2026.zip",
+          "timestamp": 1796551782,
+          "version": "v52",
+          "versionCode": 52000,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v52/v52-Integrity-Box-06-12-2026.zip",
           "changelog": "",
-          "size": 4411240
+          "size": 4414302
         }
       ]
     },
@@ -1972,8 +1972,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "1.1.6",
-      "versionCode": 123,
+      "version": "1.1.7",
+      "versionCode": 124,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -1989,7 +1989,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 348112983,
+      "size": 348115113,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2008,12 +2008,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796408155.0,
-          "version": "1.1.6",
-          "versionCode": 123,
-          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.6/OPCamera-v1.1.6-8T-9R.zip",
+          "timestamp": 1796547906,
+          "version": "1.1.7",
+          "versionCode": 124,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.7/OPCamera-v1.1.7-8T-9R.zip",
           "changelog": "",
-          "size": 348112983
+          "size": 348115113
         }
       ]
     },

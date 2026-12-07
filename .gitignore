@@ -8,6 +8,10 @@ out/
 *.tmp
 *.bak
 
+# Python
+__pycache__/
+*.pyc
+
 # IDE
 .idea/
 repo.json

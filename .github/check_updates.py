@@ -66,7 +66,14 @@ def latest_zip_url(track: dict, module_id: str, hint: str, token: str):
     if not releases:
         return None, "no GitHub releases found"
 
-    asset = pick_asset(module_id, releases[0].get("assets") or [], hint)
+    asset = pick_asset(
+        module_id,
+        releases[0].get("assets") or [],
+        hint,
+        require_module_match=bool(
+            ((track.get("options") or {}).get("github") or {}).get("multi_app")
+        ),
+    )
     if asset is None:
         return None, "no matching release asset"
     return asset["browser_download_url"], None

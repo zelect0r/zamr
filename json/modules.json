@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796650770.960335
+    "timestamp": 1796653322.527362
   },
   "modules": [
     {
@@ -314,7 +314,7 @@
     {
       "id": "music-morphe",
       "name": "Music Morphe",
-      "version": "v21.35.448 (patches 2.5.0.mpp)",
+      "version": "v9.35.54 (patches 2.5.0.mpp)",
       "versionCode": 20221133,
       "author": "j-hc",
       "description": "Music Morphe module",
@@ -348,7 +348,7 @@
       "versions": [
         {
           "timestamp": 1796400489.0,
-          "version": "v21.35.448 (patches 2.5.0.mpp)",
+          "version": "v9.35.54 (patches 2.5.0.mpp)",
           "versionCode": 20221133,
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/music-morphe-module-v9.35.54-arm64-v8a.zip",
           "changelog": "",

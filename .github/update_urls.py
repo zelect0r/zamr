@@ -27,9 +27,11 @@ import argparse
 import json
 import os
 import re
+import struct
 import subprocess
 import sys
 import time
+import zlib
 from datetime import datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -174,8 +176,25 @@ def module_keywords(module_id: str):
     return [k.lower() for k in candidates if k]
 
 
-def pick_asset(module_id: str, assets, hint: str = "", variant: str = "default"):
-    """Choose the best release asset for a module, preferring a brand match."""
+def pick_asset(
+    module_id: str,
+    assets,
+    hint: str = "",
+    variant: str = "default",
+    require_module_match: bool = False,
+):
+    """Choose the best release asset for a module, preferring a brand match.
+
+    An asset is only accepted when it actually matches the module (by
+    id-derived keywords or, unless `require_module_match` is set, the
+    previously tracked artifact name). Multi-app upstream repositories (e.g.
+    j-hc/revanced-magisk-module publishes YouTube, YouTube Music, Reddit and
+    Google Photos builds in one release) must NEVER fall back to an arbitrary
+    sibling asset: when the dev releases only one app, every other module
+    would otherwise be offered the foreign app as an update. Tracks that set
+    `options.github.multi_app` require a module-keyword match (the hint is
+    ignored) because their upstream asset names always carry the app prefix.
+    """
     zips = [a for a in assets if (a.get("name") or "").lower().endswith(".zip")]
     if module_id.startswith("alwaysstrong"):
         # Releases ship three variants (default, -inject, -nopif) that only
@@ -195,7 +214,7 @@ def pick_asset(module_id: str, assets, hint: str = "", variant: str = "default")
         return None
 
     keywords = module_keywords(module_id)
-    if hint:
+    if hint and not require_module_match:
         keywords.append(hint.lower())
     scored = []
     for asset in zips:
@@ -203,21 +222,165 @@ def pick_asset(module_id: str, assets, hint: str = "", variant: str = "default")
         score = 0
         if any(k in name for k in keywords):
             score += 100
+            if module_id in ("music-morphe", "youtube-morphe") and (
+                "-all" in name or "arm64" in name
+            ):
+                score += 5
         if "release" in name:
             score += 10
         elif "debug" in name:
             # Prefer release builds, debug zips can be much larger than the
             # release artifact for the very same tag (e.g. TA_enhanced).
             score -= 10
-        if module_id in ("music-morphe", "youtube-morphe") and ("-all" in name or "arm64" in name):
-            score += 5
         scored.append((score, asset.get("updated_at", ""), asset))
 
     scored.sort(key=lambda t: (t[0], t[1]), reverse=True)
+    if scored[0][0] <= 0:
+        # No evidence this asset belongs to the module: never pick a sibling
+        # app's artifact from a shared upstream release.
+        return None
     return scored[0][2]
 
 
-def fetch_latest_release(gh: str, repo: str, module_id: str, token: str, hint: str = ""):
+def github_multi_app(track: dict) -> bool:
+    """Whether a track's upstream publishes several apps in one GitHub release."""
+    return bool(((track.get("options") or {}).get("github") or {}).get("multi_app"))
+
+
+VERSION_IN_NAME_RE = re.compile(r"(?:^|[_-])(v?\d+(?:\.\d+)+(?:-(?:beta|alpha|rc)\.[\w.]+)?)")
+ZIP_EOCD_SIG = b"\x50\x4b\x05\x06"
+ZIP_CEN_SIG = b"\x50\x4b\x01\x02"
+ZIP_LOC_SIG = b"\x50\x4b\x03\x04"
+
+
+def version_token_from_name(asset_name: str):
+    """First semver-ish token in an asset name, e.g. `v9.35.54`."""
+    m = VERSION_IN_NAME_RE.search(asset_name or "")
+    return m.group(1) if m else None
+
+
+def _probe_total(url: str):
+    """Total byte size of url via a `bytes=0-0` range request."""
+    req = Request(
+        url, headers={"Range": "bytes=0-0", "User-Agent": USER_AGENT}
+    )
+    try:
+        with urlopen(req, timeout=60) as resp:
+            if resp.status != 206:
+                return None
+            content_range = resp.headers.get("Content-Range", "")
+            if not content_range.startswith("bytes "):
+                return None
+            try:
+                return int(content_range.split("/")[-1])
+            except ValueError:
+                return None
+    except (HTTPError, URLError, OSError):
+        return None
+
+
+def _http_range(url: str, start: int, end: int):
+    """Fetch bytes [start, end] (inclusive) of url."""
+    req = Request(
+        url,
+        headers={"Range": f"bytes={start}-{end}", "User-Agent": USER_AGENT},
+    )
+    try:
+        with urlopen(req, timeout=60) as resp:
+            if resp.status != 206:
+                return None
+            data = resp.read()
+            if len(data) < end - start + 1:
+                return None
+            return data
+    except (HTTPError, URLError, OSError):
+        return None
+
+
+def read_module_prop_from_zip(zip_url: str):
+    """Read `module.prop` from a remote release ZIP without downloading it.
+
+    The ZIP is inspected through HTTP range requests: the end-of-central-
+    directory record, then the central directory, then the local header and
+    the deflated/stored bytes of the `module.prop` entry. Returns the file
+    text, or None if it cannot be extracted.
+    """
+    total = _probe_total(zip_url)
+    if total is None or total <= 0:
+        return None
+    tail = _http_range(zip_url, max(0, total - 131072), total - 1)
+    if tail is None:
+        return None
+    data = tail
+    idx = data.rfind(ZIP_EOCD_SIG)
+    if idx < 0 or idx + 22 > len(data):
+        return None
+    cd_offset = struct.unpack("<I", data[idx + 16 : idx + 20])[0]
+    cd_size = struct.unpack("<I", data[idx + 12 : idx + 16])[0]
+    if cd_size <= 0 or cd_size > 8 * 1024 * 1024:
+        return None
+
+    cd = _http_range(zip_url, cd_offset, cd_offset + cd_size - 1)
+    if cd is None:
+        return None
+
+    pos = 0
+    while pos + 46 <= len(cd):
+        if cd[pos : pos + 4] != ZIP_CEN_SIG:
+            break
+        method = struct.unpack("<H", cd[pos + 10 : pos + 12])[0]
+        csize = struct.unpack("<I", cd[pos + 20 : pos + 24])[0]
+        nlen = struct.unpack("<H", cd[pos + 28 : pos + 30])[0]
+        elen = struct.unpack("<H", cd[pos + 30 : pos + 32])[0]
+        clen = struct.unpack("<H", cd[pos + 32 : pos + 34])[0]
+        loff = struct.unpack("<I", cd[pos + 42 : pos + 46])[0]
+        name = cd[pos + 46 : pos + 46 + nlen].decode("utf-8", "replace")
+        if name == "module.prop":
+            lh = _http_range(zip_url, loff, loff + 29)
+            if lh is None or len(lh) < 30:
+                return None
+            local_method = struct.unpack("<H", lh[8:10])[0]
+            local_csize = struct.unpack("<I", lh[18:22])[0]
+            local_nlen = struct.unpack("<H", lh[26:28])[0]
+            local_elen = struct.unpack("<H", lh[28:30])[0]
+            data_start = loff + 30 + local_nlen + local_elen
+            raw = _http_range(zip_url, data_start, data_start + local_csize - 1)
+            if raw is None:
+                return None
+            if method == 0 and local_method == 0:
+                return raw.decode("utf-8", "replace")
+            if method == 8 and local_method == 8:
+                try:
+                    return zlib.decompress(raw, -15).decode("utf-8", "replace")
+                except zlib.error:
+                    return None
+            return None
+        pos += 46 + nlen + elen + clen
+    return None
+
+
+def committed_update_json(root: Path, module_id: str):
+    """The last committed update.json for a module, if any."""
+    try:
+        out = subprocess.check_output(
+            ["git", "show", f"HEAD:modules/{module_id}/update.json"],
+            text=True,
+            cwd=str(root),
+            stderr=subprocess.DEVNULL,
+        )
+        return json.loads(out)
+    except Exception:
+        return None
+
+
+def fetch_latest_release(
+    gh: str,
+    repo: str,
+    module_id: str,
+    token: str,
+    hint: str = "",
+    require_module_match: bool = False,
+):
     url = f"https://api.github.com/repos/{gh}/{repo}/releases?per_page=1"
     try:
         releases = api_get(url, token)
@@ -230,7 +393,12 @@ def fetch_latest_release(gh: str, repo: str, module_id: str, token: str, hint: s
     if not releases:
         return None
     release_data = releases[0]
-    asset = pick_asset(module_id, release_data.get("assets") or [], hint)
+    asset = pick_asset(
+        module_id,
+        release_data.get("assets") or [],
+        hint,
+        require_module_match=require_module_match,
+    )
     if asset is None:
         return None
     return {
@@ -379,12 +547,47 @@ def main():
             hint = prev_url.rstrip("/").rsplit("/", 1)[-1]
             if hint.lower().endswith(".zip"):
                 hint = hint[:-4]
-        release = fetch_latest_release(owner, repo, module_id, token, hint)
+        require_match = github_multi_app(track)
+        release = fetch_latest_release(
+            owner,
+            repo,
+            module_id,
+            token,
+            hint,
+            require_module_match=require_match,
+        )
         # Be gentle with the unauthenticated rate limit (60 req/h).
         if not token:
             time.sleep(3)
         if release is None:
-            print(f"[{module_id}] no latest release/asset found, leaving as-is")
+            # No asset that belongs to this module exists in the newest
+            # release. If mmrl-util's sync pulled in a sibling app's artifact
+            # from a shared upstream release (e.g. j-hc/revanced-magisk-module
+            # publishing only Google Photos), restore the last committed
+            # metadata so MMRL never offers a foreign app as an update for
+            # this module.
+            entry0 = prev_versions[0] if prev_versions else None
+            if entry0 is not None:
+                name0 = (
+                    (entry0.get("zipUrl") or "").rstrip("/").rsplit("/", 1)[-1].lower()
+                )
+                if name0 and not any(k in name0 for k in module_keywords(module_id)):
+                    committed = committed_update_json(root, module_id)
+                    if committed is not None and committed.get("versions") != prev_versions:
+                        changed = True
+                        dump_json(update_file, committed)
+                        print(
+                            f"[{module_id}] restored prior metadata "
+                            "(no matching asset in latest release)"
+                        )
+                        entry = patch_versions(committed.get("versions"))
+                        mod = index_modules.get(module_id)
+                        if mod is not None and entry is not None:
+                            mod["versions"] = committed.get("versions", [])
+                            mod["version"] = entry.get("version", mod.get("version"))
+                            mod["versionCode"] = entry.get("versionCode", mod.get("versionCode"))
+                            mod["size"] = entry.get("size", mod.get("size"))
+                            print(f"[{module_id}] modules.json -> restored")
             continue
 
         url = release["zipUrl"]
@@ -393,18 +596,56 @@ def main():
         update_json = load_json(update_file)
         entry = patch_versions(update_json.get("versions"))
         if entry is not None:
+            local_changed = False
+            # Verify the stored version label against the module's own
+            # module.prop. mmrl-util can parse the wrong ZIP when one upstream
+            # release contains several apps (it may pick a sibling build), and
+            # the label then describes another app entirely (e.g. YouTube's
+            # version on the Music track). We only repair when the label does
+            # not even reference the version in the asset name, so unrelated
+            # formatting differences are left untouched.
+            asset_name = url.rstrip("/").rsplit("/", 1)[-1]
+            token = version_token_from_name(asset_name)
+            stored_version = entry.get("version") or ""
+            if token and token not in stored_version and token.lstrip("v") not in stored_version:
+                prop = read_module_prop_from_zip(url)
+                if prop:
+                    prop_version = ""
+                    prop_code = None
+                    for line in prop.splitlines():
+                        if line.startswith("version="):
+                            prop_version = line.split("=", 1)[1].strip()
+                        elif line.startswith("versionCode="):
+                            try:
+                                prop_code = int(line.split("=", 1)[1].strip())
+                            except ValueError:
+                                prop_code = None
+                    if prop_version and prop_version != entry.get("version"):
+                        local_changed = True
+                        print(
+                            f"[{module_id}] version {entry.get('version')!r} "
+                            f"-> {prop_version!r}"
+                        )
+                        entry["version"] = prop_version
+                    if prop_code is not None and prop_code != entry.get("versionCode"):
+                        local_changed = True
+                        print(f"[{module_id}] versionCode {entry.get('versionCode')!r} -> {prop_code!r}")
+                        entry["versionCode"] = prop_code
+                else:
+                    print(
+                        f"  WARNING [{module_id}] could not read module.prop "
+                        f"of {asset_name}"
+                    )
+
             if entry.get("zipUrl") != url or entry.get("size") != size:
-                changed = True
+                local_changed = True
                 entry["zipUrl"] = url
                 entry["size"] = size
                 # If the newest tracked entry was stale (e.g. a previous sync
                 # step failed before rewriting it), refresh the timestamp of the
-                # release we are now pointing at. We deliberately do NOT
-                # fabricate version/versionCode from the tag: module version
-                # codes come from the module's module.prop and cannot be derived
-                # reliably (e.g. tag v2.0 -> code 200, but v1.8.3 -> 133).
-                # Instead, warn loudly so a degraded run is visible and a full
-                # mmrl-util sync (which parses the real ZIP) can repair it.
+                # release we are now pointing at. Module version strings come
+                # from the module's module.prop (verified above) and cannot be
+                # derived reliably from the tag alone.
                 if release.get("published_at"):
                     entry["timestamp"] = parse_timestamp(release["published_at"])
                 tag = release.get("tag") or ""
@@ -414,8 +655,14 @@ def main():
                         f"{entry.get('version')!r} does not match release tag "
                         f"{tag!r}; run mmrl-util sync to refresh metadata"
                     )
+            if local_changed:
+                changed = True
                 dump_json(update_file, update_json)
-                print(f"[{module_id}] update.json  -> {url}")
+                print(
+                    f"[{module_id}] update.json  -> {url}"
+                    if entry.get("zipUrl") == url
+                    else f"[{module_id}] update.json  metadata fixed"
+                )
             else:
                 print(f"[{module_id}] update.json   unchanged")
 

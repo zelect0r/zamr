@@ -16,7 +16,8 @@
   ],
   "options": {
     "github": {
-      "source": "releases"
+      "source": "releases",
+      "multi_app": true
     }
   },
   "added": 1786750000,

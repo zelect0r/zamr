@@ -17,15 +17,197 @@ from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from update_urls import (  # noqa: E402
+    VERSION_IN_NAME_RE,
     api_get,
     fetch_gitlab_versions,
     gitlab_repo_pair,
     pick_asset,
     repo_pair,
+    version_token_from_name,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
 UPDATER_WORKFLOW = "update-modules.yml"
+WATCHDOG_PREFIX = "[watchdog]"
+
+
+def watchdog_enabled() -> bool:
+    """Feature toggle backed by the WATCHDOG_ENABLED repo variable.
+
+    Defaults to enabled. Set the repository variable to "false", "0",
+    "off" or "no" (on GitHub: Settings -> Secrets and variables -> Actions
+    -> Variables) to disable the watchdog without touching the code.
+    """
+    value = os.getenv("WATCHDOG_ENABLED", "").strip().lower()
+    return value not in ("0", "false", "off", "no")
+
+
+def _version_tuple(value: str):
+    """Dotted version string -> comparable tuple of ints, or None."""
+    match = VERSION_IN_NAME_RE.search(value)
+    if not match:
+        return None
+    try:
+        return tuple(int(part) for part in match.group(1).lstrip("v").split("."))
+    except ValueError:
+        return None
+
+
+def watchdog_findings(token: str) -> list:
+    """Report multi-app tracks that have a newer matching upstream asset but
+    were not offered an update (e.g. the newest release contains only a
+    sibling app, or asset matching silently stopped working)."""
+    findings = []
+    for track_file in sorted((ROOT / "modules").glob("*/track.json")):
+        try:
+            track = json.load(track_file.open("r", encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        module_id = track.get("id")
+        options = track.get("options") or {}
+        github_options = options.get("github") or {}
+        if not module_id or not github_options.get("multi_app"):
+            continue
+        pair = repo_pair(track.get("update_to") or "")
+        if not pair:
+            continue
+        url = (
+            f"https://api.github.com/repos/{pair[0]}/{pair[1]}/releases"
+            "?per_page=10"
+        )
+        try:
+            releases = api_get(url, token)
+        except (HTTPError, URLError, OSError, ValueError) as exc:
+            print(f"[{module_id}] watchdog: cannot fetch releases: {exc}")
+            continue
+        update_file = track_file.parent / "update.json"
+        if not update_file.is_file():
+            continue
+        try:
+            current = (
+                json.load(update_file.open("r", encoding="utf-8")).get("versions") or [{}]
+            )[0]
+        except (OSError, ValueError):
+            continue
+        tracked_version = (current.get("version") or "").strip()
+        if not tracked_version:
+            continue
+        matched = None
+        for release in releases:
+            asset = pick_asset(
+                module_id, release.get("assets") or [], require_module_match=True
+            )
+            if asset is not None:
+                matched = (release, asset)
+                break
+        if matched is None:
+            continue
+        release, asset = matched
+        available = (version_token_from_name(asset.get("name") or "") or "").strip()
+        if not available:
+            continue
+        tracked_tuple = _version_tuple(tracked_version)
+        available_tuple = _version_tuple(available)
+        if tracked_tuple is None or available_tuple is None:
+            continue
+        if available_tuple > tracked_tuple:
+            findings.append(
+                {
+                    "module_id": module_id,
+                    "tracked": tracked_version,
+                    "available": available,
+                    "tag": release.get("tag_name") or release.get("name") or "",
+                    "url": asset.get("browser_download_url") or "",
+                }
+            )
+    return findings
+
+
+def _gh_request(method: str, url: str, payload: dict, token: str):
+    request = Request(
+        url,
+        data=json.dumps(payload).encode("utf-8") if payload is not None else None,
+        method=method,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "zamr-watchdog",
+        },
+    )
+    with urlopen(request, timeout=60) as response:
+        return json.load(response)
+
+
+def _open_watchdog_issues(repository: str, token: str) -> list:
+    url = f"https://api.github.com/repos/{repository}/issues?state=open&per_page=100"
+    try:
+        issues = api_get(url, token)
+    except (HTTPError, URLError, OSError, ValueError) as exc:
+        print(f"could not list watchdog issues: {exc}")
+        return []
+    return [
+        issue
+        for issue in issues
+        if (issue.get("title") or "").startswith(WATCHDOG_PREFIX)
+        and not issue.get("pull_request")
+    ]
+
+
+def sync_watchdog_issues(repository: str, token: str, findings: list) -> None:
+    """Open an issue per stale module and close ones that are resolved."""
+    if not token:
+        return
+    if updater_is_running(repository, token):
+        print("updater queued or running; skipping watchdog issue updates")
+        return
+    issues = _open_watchdog_issues(repository, token)
+    stale_modules = {finding["module_id"] for finding in findings}
+    for finding in findings:
+        if any(finding["module_id"] in (issue.get("title") or "") for issue in issues):
+            continue
+        title = (
+            f"{WATCHDOG_PREFIX} {finding['module_id']}: {finding['available']} "
+            f"upstream, {finding['tracked']} tracked"
+        )
+        body = (
+            "A newer version is available upstream but was not offered as an "
+            "update by the automatic module checker.\n\n"
+            f"- Module: `{finding['module_id']}`\n"
+            f"- Tracked version: `{finding['tracked']}`\n"
+            f"- Available version: `{finding['available']}` "
+            f"(release tag `{finding['tag']}`)\n"
+            f"- Asset: {finding['url']}\n\n"
+            "This issue is created and closed automatically by the watchdog; "
+            "it disappears once the tracked version catches up."
+        )
+        try:
+            _gh_request(
+                "POST",
+                f"https://api.github.com/repos/{repository}/issues",
+                {"title": title, "body": body},
+                token,
+            )
+            print(
+                f"[watchdog] opened issue for {finding['module_id']}: "
+                f"{finding['available']}"
+            )
+        except (HTTPError, URLError, OSError) as exc:
+            print(f"could not open watchdog issue: {exc}")
+    for issue in issues:
+        title = issue.get("title") or ""
+        if any(module_id in title for module_id in stale_modules):
+            continue
+        try:
+            _gh_request(
+                "PATCH",
+                f"https://api.github.com/repos/{repository}/issues/{issue['number']}",
+                {"state": "closed"},
+                token,
+            )
+            print(f"[watchdog] closed issue #{issue['number']} ({title[:40]}…)")
+        except (HTTPError, URLError, OSError) as exc:
+            print(f"could not close watchdog issue: {exc}")
 
 
 def tracked_zip_url(update_file: Path) -> str:
@@ -148,6 +330,19 @@ def main() -> None:
         if latest_url != current_url:
             stale.append((module_id, current_url, latest_url))
             print(f"[{module_id}] new release asset: {latest_url.rsplit('/', 1)[-1]}")
+
+    if watchdog_enabled():
+        findings = watchdog_findings(token)
+        for finding in findings:
+            print(
+                f"[{finding['module_id']}] watchdog: {finding['available']} "
+                f"upstream (tag {finding['tag']}), tracked "
+                f"{finding['tracked']} — not offered"
+            )
+        if findings and token and repository:
+            sync_watchdog_issues(repository, token, findings)
+    else:
+        print("watchdog disabled (WATCHDOG_ENABLED)")
 
     if not stale:
         print("all enabled modules point at their current release asset")

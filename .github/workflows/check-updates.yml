@@ -24,6 +24,7 @@ on:
 permissions:
   contents: read
   actions: write
+  issues: write
 
 concurrency:
   group: check-upstream-releases
@@ -43,4 +44,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          # Feature toggle for the staleness watchdog. Set the repository
+          # variable WATCHDOG_ENABLED to "false" to disable it.
+          WATCHDOG_ENABLED: ${{ vars.WATCHDOG_ENABLED }}
         run: python .github/check_updates.py

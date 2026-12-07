@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796577351.5247447
+    "timestamp": 1796650770.960335
   },
   "modules": [
     {
@@ -1347,8 +1347,8 @@
     {
       "id": "android_luks_mounter",
       "name": "Android LUKS Mounter",
-      "version": "v1.5.88",
-      "versionCode": 1588,
+      "version": "v1.5.89",
+      "versionCode": 1589,
       "author": "Rex Ackermann",
       "description": "Professional storage management for LUKS and plain drives on Android. Supports auto-mounting, Termux integration, and more.",
       "added": 1794104428,
@@ -1383,10 +1383,10 @@
       },
       "versions": [
         {
-          "timestamp": 1796037505.0,
-          "version": "v1.5.88",
-          "versionCode": 1588,
-          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.88/android-luks-mounter-v1.5.88.zip",
+          "timestamp": 1796641924,
+          "version": "v1.5.89",
+          "versionCode": 1589,
+          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
           "changelog": "",
           "size": 47642
         }
@@ -2109,8 +2109,8 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v2.4.2",
-      "versionCode": 242,
+      "version": "v2.5.0",
+      "versionCode": 250,
       "author": "zelect0r",
       "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
       "added": 1795962775,
@@ -2128,7 +2128,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 1926309,
+      "size": 2000728,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI"
@@ -2146,12 +2146,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796567657,
-          "version": "v2.4.2",
-          "versionCode": 242,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.4.2/rdes-v2.4.2.zip",
+          "timestamp": 1796642507,
+          "version": "v2.5.0",
+          "versionCode": 250,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.5/rdes-v2.5.zip",
           "changelog": "",
-          "size": 1926309
+          "size": 2000728
         }
       ]
     }

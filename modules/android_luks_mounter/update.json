@@ -1,12 +1,12 @@
 {
   "id": "android_luks_mounter",
-  "timestamp": 1796037505.0,
+  "timestamp": 1796641924.0,
   "versions": [
     {
-      "timestamp": 1796037505.0,
-      "version": "v1.5.88",
-      "versionCode": 1588,
-      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.88/android-luks-mounter-v1.5.88.zip",
+      "timestamp": 1796641924,
+      "version": "v1.5.89",
+      "versionCode": 1589,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
       "changelog": "",
       "size": 47642
     }

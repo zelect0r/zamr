@@ -33,14 +33,14 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
-| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace |
+| Zygisk | Zygisk Next, NyaZygisk, NeoZygisk, ReZygisk, Meow Zygisk, Mount Mask For Userspace |
 | WebUI | NyaZygisk, AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch |
 
 ## Included modules
 
 The MMRL index currently publishes 42 modules:
 
-- [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), and [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk)
+- [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), and [Meow Zygisk](https://github.com/MeowDump/MeowZygisk)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
 - [Mount Mask For Userspace](https://github.com/zelect0r/mmfu)
 - [Play Integrity Fix](https://github.com/KOWX712/PlayIntegrityFix) and [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork)

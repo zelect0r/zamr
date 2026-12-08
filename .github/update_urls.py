@@ -605,9 +605,9 @@ def main():
             # not even reference the version in the asset name, so unrelated
             # formatting differences are left untouched.
             asset_name = url.rstrip("/").rsplit("/", 1)[-1]
-            token = version_token_from_name(asset_name)
+            name_version = version_token_from_name(asset_name)
             stored_version = entry.get("version") or ""
-            if token and token not in stored_version and token.lstrip("v") not in stored_version:
+            if name_version and name_version not in stored_version and name_version.lstrip("v") not in stored_version:
                 prop = read_module_prop_from_zip(url)
                 if prop:
                     prop_version = ""

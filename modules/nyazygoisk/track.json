@@ -1,7 +1,7 @@
 {
   "id": "nyazygoisk",
   "enable": true,
-  "verified": true,
+  "verified": false,
   "update_to": "https://github.com/HSSkyBoy/NyaZygisk.git",
   "license": "GPL-3.0",
   "homepage": "https://github.com/HSSkyBoy/NyaZygisk",

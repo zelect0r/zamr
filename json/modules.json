@@ -2170,7 +2170,7 @@
       ],
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
-      "verified": true,
+      "verified": false,
       "size": 2035835,
       "permissions": [
         "magisk.permission.SERVICE",

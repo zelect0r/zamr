@@ -1,0 +1,28 @@
+{
+  "id": "nyazygoisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/HSSkyBoy/NyaZygisk.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
+  "source": "https://github.com/HSSkyBoy/NyaZygisk",
+  "maxApi": 36,
+  "category": "Zygisk",
+  "categories": [
+    "Zygisk"
+  ],
+  "arch": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "riscv64",
+    "x86_64"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1796717065,
+  "last_update": 1796574339.0,
+  "versions": 1
+}

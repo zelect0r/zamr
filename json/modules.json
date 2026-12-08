@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796716869.8879182
+    "timestamp": 1796717136.7055337
   },
   "modules": [
     {
@@ -2152,6 +2152,55 @@
           "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.6/rdes-v2.6.zip",
           "changelog": "",
           "size": 2012985
+        }
+      ]
+    },
+    {
+      "id": "nyazygoisk",
+      "name": "NyaZygisk",
+      "version": "v2.7 (439-1bb0d70-release)",
+      "versionCode": 439,
+      "author": "JingMatrix, NkBe",
+      "description": "Zygote injection with ptrace.",
+      "added": 1796717065,
+      "maxApi": 36,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk"
+      ],
+      "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 2035835,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.SEPOLICY",
+        "kernelsu.permission.WEBUI",
+        "kernelsu.permission.POST_MOUNT"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "sepolicy": true,
+        "webroot": true,
+        "post_mount": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1796717065,
+        "source": "https://github.com/HSSkyBoy/NyaZygisk",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/nyazygoisk/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796574339,
+          "version": "v2.7 (439-1bb0d70-release)",
+          "versionCode": 439,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
+          "changelog": "",
+          "size": 2035835
         }
       ]
     }

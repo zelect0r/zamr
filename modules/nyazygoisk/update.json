@@ -1,0 +1,14 @@
+{
+  "id": "nyazygoisk",
+  "timestamp": 1796574339.0,
+  "versions": [
+    {
+      "timestamp": 1796574339,
+      "version": "v2.7 (439-1bb0d70-release)",
+      "versionCode": 439,
+      "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
+      "changelog": "",
+      "size": 2035835
+    }
+  ]
+}

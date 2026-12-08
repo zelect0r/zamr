@@ -404,6 +404,53 @@
       ]
     },
     {
+      "id": "nyazygisk",
+      "name": "NyaZygisk",
+      "version": "v2.7",
+      "versionCode": 439,
+      "author": "JingMatrix, NkBe",
+      "description": "Zygote injection with ptrace.",
+      "added": 1796715460,
+      "maxApi": 37,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk"
+      ],
+      "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
+      "license": "GPL-3.0",
+      "verified": false,
+      "size": 2035835,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.SEPOLICY",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "sepolicy": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1796715460,
+        "source": "https://github.com/HSSkyBoy/NyaZygisk",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/nyazygisk/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796574339,
+          "version": "v2.7",
+          "versionCode": 439,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
+          "changelog": "",
+          "size": 2035835
+        }
+      ]
+    },
+    {
       "id": "playintegrityfix",
       "name": "Play Integrity Fix [INJECT]",
       "version": "v4.9-inject-s",
@@ -2152,53 +2199,6 @@
           "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.5/rdes-v2.5.zip",
           "changelog": "",
           "size": 2000728
-        }
-      ]
-    },
-    {
-      "id": "nyazygisk",
-      "name": "NyaZygisk",
-      "version": "v2.7",
-      "versionCode": 439,
-      "author": "JingMatrix, NkBe",
-      "description": "Zygote injection with ptrace.",
-      "added": 1796715460,
-      "maxApi": 37,
-      "category": "Zygisk",
-      "categories": [
-        "Zygisk"
-      ],
-      "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
-      "license": "GPL-3.0",
-      "verified": false,
-      "size": 2035835,
-      "permissions": [
-        "magisk.permission.SERVICE",
-        "magisk.permission.POST_FS_DATA",
-        "magisk.permission.SEPOLICY",
-        "kernelsu.permission.WEBUI"
-      ],
-      "features": {
-        "service": true,
-        "post_fs_data": true,
-        "sepolicy": true,
-        "webroot": true
-      },
-      "track": {
-        "type": "GIT",
-        "added": 1796715460,
-        "source": "https://github.com/HSSkyBoy/NyaZygisk",
-        "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamr/modules/nyazygisk/track.json"
-      },
-      "versions": [
-        {
-          "timestamp": 1796574339,
-          "version": "v2.7",
-          "versionCode": 439,
-          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
-          "changelog": "",
-          "size": 2035835
         }
       ]
     }

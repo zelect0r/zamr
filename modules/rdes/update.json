@@ -1,14 +1,14 @@
 {
   "id": "rdes",
-  "timestamp": 1796660530.0,
+  "timestamp": 1796719824.0,
   "versions": [
     {
-      "timestamp": 1796660530,
-      "version": "v2.6.0",
-      "versionCode": 260,
-      "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.6/rdes-v2.6.zip",
+      "timestamp": 1796719824,
+      "version": "v2.7.1",
+      "versionCode": 271,
+      "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.7.1/rdes-v2.7.1.zip",
       "changelog": "",
-      "size": 2012985
+      "size": 2036988
     }
   ]
 }

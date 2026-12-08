@@ -34,7 +34,7 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NyaZygisk, NeoZygisk, ReZygisk, Meow Zygisk, Mount Mask For Userspace |
-| WebUI | NyaZygisk, AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch |
 
 ## Included modules
 

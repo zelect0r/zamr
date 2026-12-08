@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796653322.527362
+    "timestamp": 1796716869.8879182
   },
   "modules": [
     {
@@ -770,8 +770,8 @@
     {
       "id": "tricky-addon-target-list",
       "name": "Tricky Addon - Update Target List",
-      "version": "5.0-beta.4",
-      "versionCode": 5004,
+      "version": "v5.0-beta.4",
+      "versionCode": 729,
       "author": "KOWX712",
       "description": "A WebUI to conifgure tricky store target.txt",
       "added": 1786750000,
@@ -808,8 +808,8 @@
       },
       "versions": [
         {
-          "version": "5.0-beta.4",
-          "versionCode": 5004,
+          "version": "v5.0-beta.4",
+          "versionCode": 729,
           "zipUrl": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/download/v5.0-beta.4/TrickyAddonModule-v5.0-beta.4.zip",
           "changelog": "Release v5.0-beta.4",
           "timestamp": 1786750000,
@@ -2109,8 +2109,8 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v2.5.0",
-      "versionCode": 250,
+      "version": "v2.6.0",
+      "versionCode": 260,
       "author": "zelect0r",
       "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
       "added": 1795962775,
@@ -2128,7 +2128,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 2000728,
+      "size": 2012985,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI"
@@ -2146,12 +2146,12 @@
       },
       "versions": [
         {
-          "timestamp": 1796642507,
-          "version": "v2.5.0",
-          "versionCode": 250,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.5/rdes-v2.5.zip",
+          "timestamp": 1796660530,
+          "version": "v2.6.0",
+          "versionCode": 260,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.6/rdes-v2.6.zip",
           "changelog": "",
-          "size": 2000728
+          "size": 2012985
         }
       ]
     }

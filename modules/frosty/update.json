@@ -1,14 +1,14 @@
 {
   "id": "frosty",
-  "timestamp": 1794353017.0,
+  "timestamp": 1796811863.0,
   "versions": [
     {
-      "timestamp": 1794353017.0,
-      "version": "4.6",
-      "versionCode": 46,
-      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.6/Frosty-4.6.zip",
+      "timestamp": 1796811863,
+      "version": "4.7",
+      "versionCode": 47,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip",
       "changelog": "",
-      "size": 861599
+      "size": 396647
     }
   ]
 }

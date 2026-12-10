@@ -2,12 +2,13 @@
   "id": "bindhosts",
   "versions": [
     {
-      "timestamp": 1791504000,
+      "timestamp": 1787535828,
       "version": "v2.1.5",
       "versionCode": 215,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip",
       "changelog": "",
-      "size": 258303
+      "size": 258303,
+      "sha256": "sha256:1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
     },
     {
       "version": "v2.1.4",

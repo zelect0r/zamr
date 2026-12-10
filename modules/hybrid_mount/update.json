@@ -3,12 +3,13 @@
   "timestamp": 1794656373.0,
   "versions": [
     {
-      "timestamp": 1794656373.0,
+      "timestamp": 1794656373,
       "version": "6.2.6",
       "versionCode": 602006999,
       "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
       "changelog": "",
-      "size": 5453903
+      "size": 5453903,
+      "sha256": "sha256:c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172"
     }
   ]
 }

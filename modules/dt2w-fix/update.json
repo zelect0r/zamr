@@ -3,12 +3,13 @@
   "timestamp": 1788783312.0,
   "versions": [
     {
-      "timestamp": 1788783312.0,
+      "timestamp": 1788783312,
       "version": "1.1",
       "versionCode": 2,
       "zipUrl": "https://github.com/zelect0r/dt2w-fix/releases/download/v1.1/dt2w-fix-v1.1.zip",
       "changelog": "",
-      "size": 889
+      "size": 889,
+      "sha256": "sha256:3b5cdb8f6d0948531a7d626531937da4f24d33c1c4eb9fcd63ce34200567c222"
     }
   ]
 }

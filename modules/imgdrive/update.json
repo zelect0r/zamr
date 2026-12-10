@@ -8,7 +8,8 @@
       "versionCode": 31,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v4.0/imgdrive-v4.0.zip",
       "changelog": "",
-      "size": 180676
+      "size": 180676,
+      "sha256": "sha256:7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
     }
   ]
 }

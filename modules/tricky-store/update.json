@@ -8,7 +8,8 @@
       "versionCode": 245,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip",
       "changelog": "",
-      "size": 2840600
+      "size": 2840600,
+      "sha256": "sha256:2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9"
     }
   ]
 }

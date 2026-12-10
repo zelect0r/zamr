@@ -8,7 +8,8 @@
       "versionCode": 52000,
       "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v52/v52-Integrity-Box-06-12-2026.zip",
       "changelog": "",
-      "size": 4414302
+      "size": 4414302,
+      "sha256": "sha256:203d401120a7c6cbd1d0c8440b32c914e0c2c2fa5034d5fad32ff750077c8c60"
     }
   ]
 }

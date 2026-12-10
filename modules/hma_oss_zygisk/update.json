@@ -3,12 +3,13 @@
   "timestamp": 1795034400.0,
   "versions": [
     {
-      "timestamp": 1795034400.0,
+      "timestamp": 1795034400,
       "version": "oss-177",
       "versionCode": 7304660,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
       "changelog": "",
-      "size": 2597526
+      "size": 2597526,
+      "sha256": "sha256:fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
     }
   ]
 }

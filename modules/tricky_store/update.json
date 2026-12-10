@@ -8,7 +8,8 @@
       "versionCode": 172,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.1.0/Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip",
       "changelog": "",
-      "size": 1289252
+      "size": 1289252,
+      "sha256": "sha256:f1df8a04d2d020b9c4dda304d22c69ac62be8bdd6187a7bf0a3b94ec2152c9c3"
     }
   ]
 }

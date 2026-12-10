@@ -3,12 +3,13 @@
   "timestamp": 1786750000,
   "versions": [
     {
-      "timestamp": 1786750000,
+      "timestamp": 1786215827,
       "version": "2.4",
       "versionCode": 289,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip",
       "changelog": "",
-      "size": 2401208
+      "size": 2401208,
+      "sha256": "sha256:93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1"
     }
   ]
 }

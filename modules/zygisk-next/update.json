@@ -3,12 +3,13 @@
   "timestamp": 1794069352.0,
   "versions": [
     {
-      "timestamp": 1794069352.0,
+      "timestamp": 1794069352,
       "version": "1.5.3 (880-22a1bf5-release)",
       "versionCode": 880,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
       "changelog": "",
-      "size": 6638473
+      "size": 6638473,
+      "sha256": "sha256:186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
     }
   ]
 }

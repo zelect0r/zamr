@@ -8,7 +8,8 @@
       "versionCode": 200,
       "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.0/ospl-fix-v2.0.zip",
       "changelog": "",
-      "size": 28176
+      "size": 28176,
+      "sha256": "sha256:5c19de46a30c623f2ffb3ca0bdfd83ac2e9d2868ac0648afffe621ae23b8c15f"
     }
   ]
 }

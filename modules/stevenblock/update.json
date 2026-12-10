@@ -3,12 +3,13 @@
   "timestamp": 1794382981,
   "versions": [
     {
-      "timestamp": 1794382981,
+      "timestamp": 1794382985,
       "version": "v2.0",
       "versionCode": 2000,
       "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v2.0/StevenBlock.zip",
       "changelog": "",
-      "size": 459862
+      "size": 459862,
+      "sha256": "sha256:322fff0cc708cb331a5f918a27e8b2674d8337c2e6d1516c8c92be2405e890f7"
     },
     {
       "timestamp": 1793180380,

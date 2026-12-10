@@ -3,12 +3,13 @@
   "timestamp": 1793671301.0,
   "versions": [
     {
-      "timestamp": 1793671301.0,
+      "timestamp": 1793671301,
       "version": "v19",
       "versionCode": 190000,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip",
       "changelog": "",
-      "size": 341951
+      "size": 341951,
+      "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
     }
   ]
 }

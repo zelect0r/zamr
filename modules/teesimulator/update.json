@@ -3,12 +3,13 @@
   "timestamp": 1796072452.0,
   "versions": [
     {
-      "timestamp": 1796072452.0,
+      "timestamp": 1796072452,
       "version": "v4.0 (77-83f75fc-release)",
       "versionCode": 77,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
       "changelog": "",
-      "size": 18262223
+      "size": 18262223,
+      "sha256": "sha256:797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
     }
   ]
 }

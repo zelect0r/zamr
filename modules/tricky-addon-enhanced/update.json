@@ -2,12 +2,13 @@
   "id": "tricky-addon-enhanced",
   "versions": [
     {
-      "timestamp": 1777653186.0,
+      "timestamp": 1777653186,
       "version": "v5.53.1",
       "versionCode": 50058,
       "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip",
       "changelog": "",
-      "size": 11346217
+      "size": 11346217,
+      "sha256": "sha256:f2a4c511cf210a96adadea313f983c06a9f8c3762bf6365eda1aa69bf1a67fef"
     },
     {
       "version": "v5.53.1",

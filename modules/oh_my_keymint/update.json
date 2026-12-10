@@ -3,12 +3,13 @@
   "timestamp": 1795339529.0,
   "versions": [
     {
-      "timestamp": 1795339529.0,
+      "timestamp": 1795339529,
       "version": "1.3.0-7742865",
       "versionCode": 182,
       "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip",
       "changelog": "",
-      "size": 4511524
+      "size": 4511524,
+      "sha256": "sha256:8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8"
     }
   ]
 }

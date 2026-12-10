@@ -8,7 +8,8 @@
       "versionCode": 18,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.7/TermuxSu-v2.7.zip",
       "changelog": "",
-      "size": 25865
+      "size": 25865,
+      "sha256": "sha256:ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
     }
   ]
 }

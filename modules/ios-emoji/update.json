@@ -2,12 +2,13 @@
   "id": "ios-emoji",
   "versions": [
     {
-      "timestamp": 1782413177.0,
+      "timestamp": 1782413177,
       "version": "v26.4",
       "versionCode": 26400,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
       "changelog": "",
-      "size": 34470804
+      "size": 34470804,
+      "sha256": "sha256:6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
     },
     {
       "version": "26.4",

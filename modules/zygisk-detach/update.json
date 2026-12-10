@@ -6,8 +6,9 @@
       "versionCode": 35,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip",
       "changelog": "Release v1.24.0",
-      "timestamp": 1791504000,
-      "size": 371409
+      "timestamp": 1789936239,
+      "size": 371409,
+      "sha256": "sha256:109acaa58bd0eaf9582099a2c3399464580011da8f0b1caeaedb988f2c04235f"
     }
   ]
 }

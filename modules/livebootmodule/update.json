@@ -3,12 +3,13 @@
   "timestamp": 1788429420.0,
   "versions": [
     {
-      "timestamp": 1788429420.0,
+      "timestamp": 1788429420,
       "version": "v6.0.1",
       "versionCode": 60001,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip",
       "changelog": "",
-      "size": 2253060
+      "size": 2253060,
+      "sha256": "sha256:33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
     }
   ]
 }

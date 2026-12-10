@@ -8,7 +8,8 @@
       "versionCode": 200,
       "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v2.0/mmfu-v2.0.zip",
       "changelog": "",
-      "size": 751028
+      "size": 751028,
+      "sha256": "sha256:dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
     }
   ]
 }

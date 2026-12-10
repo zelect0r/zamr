@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796828420.5934558
+    "timestamp": 1796872804.497239
   },
   "modules": [
     {
@@ -62,13 +62,13 @@
       },
       "versions": [
         {
-          "timestamp": 1791504000,
+          "timestamp": 1787535828,
           "version": "v2.1.5",
           "versionCode": 215,
           "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip",
           "changelog": "",
           "size": 258303,
-          "sha256": "1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
+          "sha256": "sha256:1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
         },
         {
           "version": "v2.1.4",
@@ -76,8 +76,7 @@
           "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.4/bindhosts.zip",
           "changelog": "bindhosts v2.1.4",
           "timestamp": 1782357243,
-          "size": 169325,
-          "sha256": "0554a90b2bf4d485fcd2f070fcd131700dfc6fa7793eb2c9886536082a8726cc"
+          "size": 169325
         }
       ]
     },
@@ -113,13 +112,13 @@
       },
       "versions": [
         {
-          "timestamp": 1788783312.0,
+          "timestamp": 1788783312,
           "version": "1.1",
           "versionCode": 2,
           "zipUrl": "https://github.com/zelect0r/dt2w-fix/releases/download/v1.1/dt2w-fix-v1.1.zip",
           "changelog": "",
           "size": 889,
-          "sha256": "3b5cdb8f6d0948531a7d626531937da4f24d33c1c4eb9fcd63ce34200567c222"
+          "sha256": "sha256:3b5cdb8f6d0948531a7d626531937da4f24d33c1c4eb9fcd63ce34200567c222"
         }
       ]
     },
@@ -161,13 +160,13 @@
       },
       "versions": [
         {
-          "timestamp": 1795034400.0,
+          "timestamp": 1795034400,
           "version": "oss-177",
           "versionCode": 7304660,
           "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
           "changelog": "",
           "size": 2597526,
-          "sha256": "fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
+          "sha256": "sha256:fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
         }
       ]
     },
@@ -209,13 +208,13 @@
       },
       "versions": [
         {
-          "timestamp": 1794656373.0,
+          "timestamp": 1794656373,
           "version": "6.2.6",
           "versionCode": 602006999,
           "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
           "changelog": "",
           "size": 5453903,
-          "sha256": "c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172"
+          "sha256": "sha256:c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172"
         }
       ]
     },
@@ -253,13 +252,13 @@
       },
       "versions": [
         {
-          "timestamp": 1782413177.0,
+          "timestamp": 1782413177,
           "version": "v26.4",
           "versionCode": 26400,
           "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
           "changelog": "",
           "size": 34470804,
-          "sha256": "6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
+          "sha256": "sha256:6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
         },
         {
           "version": "26.4",
@@ -267,8 +266,7 @@
           "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
           "changelog": "Release v26.4",
           "timestamp": 1786750000,
-          "size": 34470804,
-          "sha256": "6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
+          "size": 34470804
         }
       ]
     },
@@ -309,13 +307,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796180881.0,
+          "timestamp": 1796180881,
           "version": "v2.8",
           "versionCode": 133120,
           "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
           "changelog": "",
           "size": 3873857,
-          "sha256": "2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
+          "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
         }
       ]
     },
@@ -403,13 +401,13 @@
       },
       "versions": [
         {
-          "timestamp": 1786750000,
+          "timestamp": 1786215827,
           "version": "2.4",
           "versionCode": 289,
           "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip",
           "changelog": "",
           "size": 2401208,
-          "sha256": "93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1"
+          "sha256": "sha256:93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1"
         }
       ]
     },
@@ -453,13 +451,13 @@
       },
       "versions": [
         {
-          "timestamp": 1792073506.0,
+          "timestamp": 1792073506,
           "version": "v4.9-inject-s",
           "versionCode": 490,
           "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip",
           "changelog": "",
           "size": 692511,
-          "sha256": "bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697"
+          "sha256": "sha256:bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697"
         }
       ]
     },
@@ -500,13 +498,13 @@
       },
       "versions": [
         {
-          "timestamp": 1793671301.0,
+          "timestamp": 1793671301,
           "version": "v19",
           "versionCode": 190000,
           "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip",
           "changelog": "",
           "size": 341951,
-          "sha256": "83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
+          "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
         }
       ]
     },
@@ -548,13 +546,13 @@
       },
       "versions": [
         {
-          "timestamp": 1778454538.0,
+          "timestamp": 1778454538,
           "version": "v1.0.0 (515-333d423-release)",
           "versionCode": 515,
           "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
           "changelog": "",
           "size": 506334,
-          "sha256": "7904649b8dcaf2b060c3432df4fee302aeb1258da199d2b425335e82d49510e6"
+          "sha256": "sha256:7904649b8dcaf2b060c3432df4fee302aeb1258da199d2b425335e82d49510e6"
         },
         {
           "version": "1.0.0",
@@ -562,8 +560,7 @@
           "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
           "changelog": "Release v1.0.0",
           "timestamp": 1786750000,
-          "size": 506334,
-          "sha256": "7904649b8dcaf2b060c3432df4fee302aeb1258da199d2b425335e82d49510e6"
+          "size": 506334
         }
       ]
     },
@@ -668,13 +665,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796072452.0,
+          "timestamp": 1796072452,
           "version": "v4.0 (77-83f75fc-release)",
           "versionCode": 77,
           "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
           "changelog": "",
           "size": 18262223,
-          "sha256": "797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
+          "sha256": "sha256:797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
         }
       ]
     },
@@ -719,9 +716,9 @@
           "versionCode": 307,
           "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-307/TEESimulator-RS-v6.0.1-307-Release.zip",
           "changelog": "Release v6.0.1",
-          "timestamp": 1786750000,
+          "timestamp": 1783791368,
           "size": 2664772,
-          "sha256": "ea4cfad7312834b4843e1fe2d7107e4d587e8c988eca558e0656985043928051"
+          "sha256": "sha256:ea4cfad7312834b4843e1fe2d7107e4d587e8c988eca558e0656985043928051"
         }
       ]
     },
@@ -768,13 +765,13 @@
       },
       "versions": [
         {
-          "timestamp": 1777653186.0,
+          "timestamp": 1777653186,
           "version": "v5.53.1",
           "versionCode": 50058,
           "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip",
           "changelog": "",
           "size": 11346217,
-          "sha256": "f2a4c511cf210a96adadea313f983c06a9f8c3762bf6365eda1aa69bf1a67fef"
+          "sha256": "sha256:f2a4c511cf210a96adadea313f983c06a9f8c3762bf6365eda1aa69bf1a67fef"
         },
         {
           "version": "v5.53.1",
@@ -782,8 +779,7 @@
           "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1-debug.zip",
           "changelog": "Release v5.0-beta.4",
           "timestamp": 1786750000,
-          "size": 103059350,
-          "sha256": "4a46a6cd769f973d8b7d5c03485253249ce175cc6118a9f7a497369007e99bb2"
+          "size": 103059350
         }
       ]
     },
@@ -832,9 +828,9 @@
           "versionCode": 729,
           "zipUrl": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/download/v5.0-beta.4/TrickyAddonModule-v5.0-beta.4.zip",
           "changelog": "Release v5.0-beta.4",
-          "timestamp": 1786750000,
+          "timestamp": 1784778764,
           "size": 567058,
-          "sha256": "5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
+          "sha256": "sha256:5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
         }
       ]
     },
@@ -879,13 +875,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796073316.0,
+          "timestamp": 1796073316,
           "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
           "versionCode": 3120,
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
           "changelog": "",
           "size": 7534147,
-          "sha256": "9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
+          "sha256": "sha256:9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
         }
       ]
     },
@@ -976,8 +972,7 @@
           "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.4/Zygisk-Assistant-v2.1.4-1013f8a-release.zip",
           "changelog": "Release v2.1.4",
           "timestamp": 1786750000,
-          "size": 392961,
-          "sha256": "9eca30a269dc676a66f67a9339185dee55cccd47dc1fc8eeea5416124626d67a"
+          "size": 392961
         }
       ]
     },
@@ -1021,9 +1016,9 @@
           "versionCode": 35,
           "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip",
           "changelog": "Release v1.24.0",
-          "timestamp": 1791504000,
+          "timestamp": 1789936239,
           "size": 371409,
-          "sha256": "109acaa58bd0eaf9582099a2c3399464580011da8f0b1caeaedb988f2c04235f"
+          "sha256": "sha256:109acaa58bd0eaf9582099a2c3399464580011da8f0b1caeaedb988f2c04235f"
         }
       ]
     },
@@ -1067,13 +1062,13 @@
       },
       "versions": [
         {
-          "timestamp": 1794069352.0,
+          "timestamp": 1794069352,
           "version": "1.5.3 (880-22a1bf5-release)",
           "versionCode": 880,
           "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
           "changelog": "",
           "size": 6638473,
-          "sha256": "186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
+          "sha256": "sha256:186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
         }
       ]
     },
@@ -1121,7 +1116,7 @@
           "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip",
           "changelog": "",
           "size": 396647,
-          "sha256": "84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
+          "sha256": "sha256:84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
         }
       ]
     },
@@ -1161,13 +1156,13 @@
       },
       "versions": [
         {
-          "timestamp": 1788429420.0,
+          "timestamp": 1788429420,
           "version": "v6.0.1",
           "versionCode": 60001,
           "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip",
           "changelog": "",
           "size": 2253060,
-          "sha256": "33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
+          "sha256": "sha256:33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
         }
       ]
     },
@@ -1223,7 +1218,7 @@
           "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v52/v52-Integrity-Box-06-12-2026.zip",
           "changelog": "",
           "size": 4414302,
-          "sha256": "203d401120a7c6cbd1d0c8440b32c914e0c2c2fa5034d5fad32ff750077c8c60"
+          "sha256": "sha256:203d401120a7c6cbd1d0c8440b32c914e0c2c2fa5034d5fad32ff750077c8c60"
         }
       ]
     },
@@ -1267,13 +1262,13 @@
       },
       "versions": [
         {
-          "timestamp": 1794236496.0,
+          "timestamp": 1794236496,
           "version": "v4",
           "versionCode": 4000,
           "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v4/v4-MeowZygisk-09-11-2026.zip",
           "changelog": "",
           "size": 693340,
-          "sha256": "291456e4566b2ef85606a27318f2c2d3c82d7c6f9828e486d02badf7382b58b2"
+          "sha256": "sha256:291456e4566b2ef85606a27318f2c2d3c82d7c6f9828e486d02badf7382b58b2"
         }
       ]
     },
@@ -1320,7 +1315,7 @@
           "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.1.0/Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip",
           "changelog": "",
           "size": 1289252,
-          "sha256": "f1df8a04d2d020b9c4dda304d22c69ac62be8bdd6187a7bf0a3b94ec2152c9c3"
+          "sha256": "sha256:f1df8a04d2d020b9c4dda304d22c69ac62be8bdd6187a7bf0a3b94ec2152c9c3"
         }
       ]
     },
@@ -1367,7 +1362,7 @@
           "zipUrl": "https://github.com/rexackermann/magisk-cpu-disable-screenoff/releases/download/v3.7/CPU-Screen-Off-v3.7-flashable.zip",
           "changelog": "",
           "size": 30183,
-          "sha256": "a258f5a2046ef3ac62635def3da1f29229634ee2cca38c2112fe68bed8b6305e"
+          "sha256": "sha256:a258f5a2046ef3ac62635def3da1f29229634ee2cca38c2112fe68bed8b6305e"
         }
       ],
       "note": {
@@ -1421,7 +1416,7 @@
           "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
           "changelog": "",
           "size": 47642,
-          "sha256": "0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
+          "sha256": "sha256:0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
         }
       ],
       "note": {
@@ -1463,7 +1458,7 @@
           "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.7/TermuxSu-v2.7.zip",
           "changelog": "",
           "size": 25865,
-          "sha256": "ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
+          "sha256": "sha256:ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
         }
       ],
       "note": {
@@ -1517,7 +1512,7 @@
           "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v4.0/imgdrive-v4.0.zip",
           "changelog": "",
           "size": 180676,
-          "sha256": "7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
+          "sha256": "sha256:7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
         }
       ],
       "note": {
@@ -1571,7 +1566,7 @@
           "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip",
           "changelog": "",
           "size": 2840600,
-          "sha256": "2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9"
+          "sha256": "sha256:2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9"
         }
       ]
     },
@@ -1613,13 +1608,13 @@
       },
       "versions": [
         {
-          "timestamp": 1795339529.0,
+          "timestamp": 1795339529,
           "version": "1.3.0-7742865",
           "versionCode": 182,
           "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip",
           "changelog": "",
           "size": 4511524,
-          "sha256": "8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8"
+          "sha256": "sha256:8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8"
         }
       ]
     },
@@ -1678,8 +1673,7 @@
           "versionCode": 1061,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1.zip",
           "changelog": "",
-          "size": 5312661,
-          "sha256": "560b69fb5b30999004f2a02bb2ffbe73567e61656bfb6ecf629c7a9803218636"
+          "size": 5312661
         },
         {
           "timestamp": 1794258855,
@@ -1687,8 +1681,7 @@
           "versionCode": 106,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6/AlwaysStrong-v1.0.6.zip",
           "changelog": "",
-          "size": 5307072,
-          "sha256": "25003f8237ac1ba616e695426685818dbe23c37e1dd4ec35be6c0823d644e341"
+          "size": 5307072
         },
         {
           "timestamp": 1792108800,
@@ -1696,8 +1689,7 @@
           "versionCode": 105,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.5-r2/AlwaysStrong-v1.0.5.zip",
           "changelog": "",
-          "size": 5289881,
-          "sha256": "ef2a3987b08287da362207e81662ed6e1cf9281a80f113b39375c1083004de4e"
+          "size": 5289881
         },
         {
           "timestamp": 1788652800,
@@ -1705,8 +1697,7 @@
           "versionCode": 104,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.4/AlwaysStrong-v1.0.4.zip",
           "changelog": "",
-          "size": 4803922,
-          "sha256": "219054af101ca2475d830ab7afd9aa17f621bc858e224a3cb45811e0a60ee383"
+          "size": 4803922
         },
         {
           "timestamp": 1786752000,
@@ -1714,8 +1705,7 @@
           "versionCode": 103,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.3/AlwaysStrong-v1.0.3.zip",
           "changelog": "",
-          "size": 4808985,
-          "sha256": "6322a1782943134d5e87a7cbba1773a869c3ab62e5263cae7d2d10f754be67c4"
+          "size": 4808985
         }
       ]
     },
@@ -1947,13 +1937,13 @@
       },
       "versions": [
         {
-          "timestamp": 1794382981,
+          "timestamp": 1794382985,
           "version": "v2.0",
           "versionCode": 2000,
           "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v2.0/StevenBlock.zip",
           "changelog": "",
           "size": 459862,
-          "sha256": "322fff0cc708cb331a5f918a27e8b2674d8337c2e6d1516c8c92be2405e890f7"
+          "sha256": "sha256:322fff0cc708cb331a5f918a27e8b2674d8337c2e6d1516c8c92be2405e890f7"
         },
         {
           "timestamp": 1793180380,
@@ -1961,8 +1951,7 @@
           "versionCode": 1000,
           "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v1.0/StevenBlock.zip",
           "changelog": "",
-          "size": 416985,
-          "sha256": "21bf13cdfd66d7e8a411b3e4fa5a77d3534b59e3d739d98a06bb61d7b85df30a"
+          "size": 416985
         }
       ]
     },
@@ -2019,7 +2008,7 @@
           "zipUrl": "https://github.com/RipperHybrid/AshLooper/releases/download/v10.1/AshReXcue_Bootloop_Protector_10.1_201.zip",
           "changelog": "",
           "size": 1272374,
-          "sha256": "77ff77d1760fbe095e5c8204021037b829ed19feff438d2449c8401dadacaa06"
+          "sha256": "sha256:77ff77d1760fbe095e5c8204021037b829ed19feff438d2449c8401dadacaa06"
         }
       ]
     },
@@ -2068,7 +2057,7 @@
           "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.7/OPCamera-v1.1.7-8T-9R.zip",
           "changelog": "",
           "size": 348115113,
-          "sha256": "edf8f24f6cdf204fbc4cc66ec66d82107f17a3f4aaa6d6b4af084ad1668022ac"
+          "sha256": "sha256:edf8f24f6cdf204fbc4cc66ec66d82107f17a3f4aaa6d6b4af084ad1668022ac"
         }
       ]
     },
@@ -2113,7 +2102,7 @@
           "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.0/ospl-fix-v2.0.zip",
           "changelog": "",
           "size": 28176,
-          "sha256": "5c19de46a30c623f2ffb3ca0bdfd83ac2e9d2868ac0648afffe621ae23b8c15f"
+          "sha256": "sha256:5c19de46a30c623f2ffb3ca0bdfd83ac2e9d2868ac0648afffe621ae23b8c15f"
         }
       ]
     },
@@ -2159,7 +2148,7 @@
           "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v2.0/mmfu-v2.0.zip",
           "changelog": "",
           "size": 751028,
-          "sha256": "dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
+          "sha256": "sha256:dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
         }
       ]
     },
@@ -2209,7 +2198,7 @@
           "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.7.1/rdes-v2.7.1.zip",
           "changelog": "",
           "size": 2036988,
-          "sha256": "109b81248d704381bf8df3326b4a863afa0861df2ad7c38071df51ff52fbd395"
+          "sha256": "sha256:109b81248d704381bf8df3326b4a863afa0861df2ad7c38071df51ff52fbd395"
         }
       ]
     },
@@ -2259,7 +2248,7 @@
           "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
           "changelog": "",
           "size": 2035835,
-          "sha256": "4272e1cba81b6445f90803368695c908e8d925f3c11ed18d3cc10e23e45473ee"
+          "sha256": "sha256:4272e1cba81b6445f90803368695c908e8d925f3c11ed18d3cc10e23e45473ee"
         }
       ]
     }

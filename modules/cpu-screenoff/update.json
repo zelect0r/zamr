@@ -8,7 +8,8 @@
       "versionCode": 37,
       "zipUrl": "https://github.com/rexackermann/magisk-cpu-disable-screenoff/releases/download/v3.7/CPU-Screen-Off-v3.7-flashable.zip",
       "changelog": "",
-      "size": 30183
+      "size": 30183,
+      "sha256": "sha256:a258f5a2046ef3ac62635def3da1f29229634ee2cca38c2112fe68bed8b6305e"
     }
   ]
 }

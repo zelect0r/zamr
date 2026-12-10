@@ -3,12 +3,13 @@
   "timestamp": 1796073316.0,
   "versions": [
     {
-      "timestamp": 1796073316.0,
+      "timestamp": 1796073316,
       "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
       "versionCode": 3120,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
       "changelog": "",
-      "size": 7534147
+      "size": 7534147,
+      "sha256": "sha256:9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
     }
   ]
 }

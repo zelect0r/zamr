@@ -6,8 +6,9 @@
       "versionCode": 307,
       "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-307/TEESimulator-RS-v6.0.1-307-Release.zip",
       "changelog": "Release v6.0.1",
-      "timestamp": 1786750000,
-      "size": 2664772
+      "timestamp": 1783791368,
+      "size": 2664772,
+      "sha256": "sha256:ea4cfad7312834b4843e1fe2d7107e4d587e8c988eca558e0656985043928051"
     }
   ]
 }

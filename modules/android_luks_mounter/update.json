@@ -8,7 +8,8 @@
       "versionCode": 1589,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
       "changelog": "",
-      "size": 47642
+      "size": 47642,
+      "sha256": "sha256:0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
     }
   ]
 }

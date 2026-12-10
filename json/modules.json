@@ -120,7 +120,9 @@
           "size": 889,
           "sha256": "sha256:3b5cdb8f6d0948531a7d626531937da4f24d33c1c4eb9fcd63ce34200567c222"
         }
-      ]
+      ],
+      "support": "https://github.com/zelect0r/dt2w-fix/issues",
+      "readme": "https://raw.githubusercontent.com/zelect0r/dt2w-fix/main/README.md"
     },
     {
       "id": "hma_oss_zygisk",
@@ -168,7 +170,9 @@
           "size": 2597526,
           "sha256": "sha256:fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
         }
-      ]
+      ],
+      "support": "https://github.com/frknkrc44/HMA-OSS/issues",
+      "readme": "https://raw.githubusercontent.com/frknkrc44/HMA-OSS/main/README.md"
     },
     {
       "id": "hybrid_mount",
@@ -216,7 +220,9 @@
           "size": 5453903,
           "sha256": "sha256:c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172"
         }
-      ]
+      ],
+      "support": "https://github.com/Hybrid-Mount/meta-hybrid_mount/issues",
+      "readme": "https://raw.githubusercontent.com/Hybrid-Mount/meta-hybrid_mount/main/README.md"
     },
     {
       "id": "ios-emoji",
@@ -268,7 +274,9 @@
           "timestamp": 1786750000,
           "size": 34470804
         }
-      ]
+      ],
+      "support": "https://github.com/Keinta15/Magisk-iOS-Emoji/issues",
+      "readme": "https://raw.githubusercontent.com/Keinta15/Magisk-iOS-Emoji/main/README.md"
     },
     {
       "id": "msd",
@@ -315,7 +323,9 @@
           "size": 3873857,
           "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
         }
-      ]
+      ],
+      "support": "https://github.com/chenxiaolong/MSD/issues",
+      "readme": "https://raw.githubusercontent.com/chenxiaolong/MSD/main/README.md"
     },
     {
       "id": "music-morphe",
@@ -361,7 +371,9 @@
           "size": 73119670,
           "sha256": "c49e2b7ef9a292a23cede855f561d72105388d4780e9d65b4c95c46e97a51190"
         }
-      ]
+      ],
+      "support": "https://github.com/j-hc/revanced-magisk-module/issues",
+      "readme": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/main/README.md"
     },
     {
       "id": "neozygisk",
@@ -409,7 +421,9 @@
           "size": 2401208,
           "sha256": "sha256:93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1"
         }
-      ]
+      ],
+      "support": "https://github.com/JingMatrix/NeoZygisk/issues",
+      "readme": "https://raw.githubusercontent.com/JingMatrix/NeoZygisk/main/README.md"
     },
     {
       "id": "playintegrityfix",
@@ -459,7 +473,9 @@
           "size": 692511,
           "sha256": "sha256:bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697"
         }
-      ]
+      ],
+      "support": "https://github.com/KOWX712/PlayIntegrityFix/issues",
+      "readme": "https://raw.githubusercontent.com/KOWX712/PlayIntegrityFix/main/README.md"
     },
     {
       "id": "playintegrityfork",
@@ -506,7 +522,9 @@
           "size": 341951,
           "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
         }
-      ]
+      ],
+      "support": "https://github.com/osm0sis/PlayIntegrityFork/issues",
+      "readme": "https://raw.githubusercontent.com/osm0sis/PlayIntegrityFork/main/README.md"
     },
     {
       "id": "rezygisk",
@@ -562,7 +580,9 @@
           "timestamp": 1786750000,
           "size": 506334
         }
-      ]
+      ],
+      "support": "https://github.com/PerformanC/ReZygisk/issues",
+      "readme": "https://raw.githubusercontent.com/PerformanC/ReZygisk/main/README.md"
     },
     {
       "id": "susfs4ksu",
@@ -626,7 +646,9 @@
           "size": 911798,
           "sha256": "abcd6bf456ea8189298d9e496faa440201d90e4f0bd93b83c0527589001c9376"
         }
-      ]
+      ],
+      "support": "https://github.com/sidex15/susfs4ksu-module/issues",
+      "readme": "https://raw.githubusercontent.com/sidex15/susfs4ksu-module/main/README.md"
     },
     {
       "id": "teesimulator",
@@ -673,7 +695,9 @@
           "size": 18262223,
           "sha256": "sha256:797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
         }
-      ]
+      ],
+      "support": "https://github.com/JingMatrix/TEESimulator/issues",
+      "readme": "https://raw.githubusercontent.com/JingMatrix/TEESimulator/main/README.md"
     },
     {
       "id": "teesimulator-rs",
@@ -720,7 +744,9 @@
           "size": 2664772,
           "sha256": "sha256:ea4cfad7312834b4843e1fe2d7107e4d587e8c988eca558e0656985043928051"
         }
-      ]
+      ],
+      "support": "https://github.com/Enginex0/TEESimulator-RS/issues",
+      "readme": "https://raw.githubusercontent.com/Enginex0/TEESimulator-RS/main/README.md"
     },
     {
       "id": "tricky-addon-enhanced",
@@ -883,7 +909,9 @@
           "size": 7534147,
           "sha256": "sha256:9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
         }
-      ]
+      ],
+      "support": "https://github.com/JingMatrix/Vector/issues",
+      "readme": "https://raw.githubusercontent.com/JingMatrix/Vector/main/README.md"
     },
     {
       "id": "youtube-morphe",
@@ -929,7 +957,9 @@
           "size": 245248944,
           "sha256": "8e2c4f3ca09ceffc561ff397edd5975613294947e770f06aeac3b84e1d0ec9ca"
         }
-      ]
+      ],
+      "support": "https://github.com/j-hc/revanced-magisk-module/issues",
+      "readme": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/main/README.md"
     },
     {
       "id": "zygisk-assistant",
@@ -974,7 +1004,9 @@
           "timestamp": 1786750000,
           "size": 392961
         }
-      ]
+      ],
+      "support": "https://github.com/snake-4/Zygisk-Assistant/issues",
+      "readme": "https://raw.githubusercontent.com/snake-4/Zygisk-Assistant/main/README.md"
     },
     {
       "id": "zygisk-detach",
@@ -1020,7 +1052,9 @@
           "size": 371409,
           "sha256": "sha256:109acaa58bd0eaf9582099a2c3399464580011da8f0b1caeaedb988f2c04235f"
         }
-      ]
+      ],
+      "support": "https://github.com/j-hc/zygisk-detach/issues",
+      "readme": "https://raw.githubusercontent.com/j-hc/zygisk-detach/main/README.md"
     },
     {
       "id": "zygisk-next",
@@ -1070,7 +1104,9 @@
           "size": 6638473,
           "sha256": "sha256:186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
         }
-      ]
+      ],
+      "support": "https://github.com/LSPosed/ZygiskNext/issues",
+      "readme": "https://raw.githubusercontent.com/LSPosed/ZygiskNext/main/README.md"
     },
     {
       "id": "frosty",
@@ -1118,7 +1154,8 @@
           "size": 396647,
           "sha256": "sha256:84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
         }
-      ]
+      ],
+      "support": "https://github.com/Drsexo/Frosty/issues"
     },
     {
       "id": "livebootmodule",
@@ -1164,7 +1201,8 @@
           "size": 2253060,
           "sha256": "sha256:33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
         }
-      ]
+      ],
+      "support": "https://github.com/symbuzzer/livebootmodule/issues"
     },
     {
       "id": "integrity-box",
@@ -1220,7 +1258,8 @@
           "size": 4414302,
           "sha256": "sha256:203d401120a7c6cbd1d0c8440b32c914e0c2c2fa5034d5fad32ff750077c8c60"
         }
-      ]
+      ],
+      "readme": "https://raw.githubusercontent.com/MeowDump/Integrity-Box/main/README.md"
     },
     {
       "id": "meowzygisk",
@@ -1270,7 +1309,9 @@
           "size": 693340,
           "sha256": "sha256:291456e4566b2ef85606a27318f2c2d3c82d7c6f9828e486d02badf7382b58b2"
         }
-      ]
+      ],
+      "support": "https://github.com/MeowDump/MeowZygisk/issues",
+      "readme": "https://raw.githubusercontent.com/MeowDump/MeowZygisk/main/README.md"
     },
     {
       "id": "tricky_store",
@@ -1317,7 +1358,9 @@
           "size": 1289252,
           "sha256": "sha256:f1df8a04d2d020b9c4dda304d22c69ac62be8bdd6187a7bf0a3b94ec2152c9c3"
         }
-      ]
+      ],
+      "support": "https://github.com/beakthoven/TrickyStoreOSS/issues",
+      "readme": "https://raw.githubusercontent.com/beakthoven/TrickyStoreOSS/main/README.md"
     },
     {
       "id": "cpu-screenoff",
@@ -1369,7 +1412,8 @@
         "color": "yellow",
         "title": "Not tested",
         "message": "This module has not yet been tested by the repository maintainer. Use it at your own risk. For issues, please contact the module maintainer Rex Ackermann (@rexackermann)."
-      }
+      },
+      "support": "https://github.com/rexackermann/magisk-cpu-disable-screenoff/issues"
     },
     {
       "id": "android_luks_mounter",
@@ -1423,7 +1467,8 @@
         "color": "yellow",
         "title": "Not tested",
         "message": "This module has not yet been tested by the repository maintainer. Use it at your own risk. For issues, please contact the module maintainer Rex Ackermann (@rexackermann)."
-      }
+      },
+      "support": "https://github.com/rexackermann/android-luks-mounter/issues"
     },
     {
       "id": "termuxsu",
@@ -1465,7 +1510,8 @@
         "color": "yellow",
         "title": "Not tested",
         "message": "This module has not yet been tested by the repository maintainer. Use it at your own risk. For issues, please contact the module maintainer mariayuno (@mariayuno)."
-      }
+      },
+      "support": "https://github.com/mariayuno/TermuxSu-Magisk/issues"
     },
     {
       "id": "imgdrive",
@@ -1519,7 +1565,8 @@
         "color": "yellow",
         "title": "Not tested",
         "message": "This module has not yet been tested by the repository maintainer. Use it at your own risk. For issues, please contact the module maintainer Rex Ackermann (@rexackermann)."
-      }
+      },
+      "support": "https://github.com/rexackermann/imgdrive/issues"
     },
     {
       "id": "tricky-store",
@@ -2059,7 +2106,8 @@
           "size": 348115113,
           "sha256": "sha256:edf8f24f6cdf204fbc4cc66ec66d82107f17a3f4aaa6d6b4af084ad1668022ac"
         }
-      ]
+      ],
+      "readme": "https://raw.githubusercontent.com/juliazero/OPCamera-source/main/README.md"
     },
     {
       "id": "ospl-fix",
@@ -2104,7 +2152,9 @@
           "size": 28176,
           "sha256": "sha256:5c19de46a30c623f2ffb3ca0bdfd83ac2e9d2868ac0648afffe621ae23b8c15f"
         }
-      ]
+      ],
+      "support": "https://github.com/zelect0r/ospl-fix/issues",
+      "readme": "https://raw.githubusercontent.com/zelect0r/ospl-fix/main/README.md"
     },
     {
       "id": "mmfu",
@@ -2150,7 +2200,9 @@
           "size": 751028,
           "sha256": "sha256:dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
         }
-      ]
+      ],
+      "support": "https://github.com/zelect0r/mmfu/issues",
+      "readme": "https://raw.githubusercontent.com/zelect0r/mmfu/main/README.md"
     },
     {
       "id": "rdes",
@@ -2250,7 +2302,9 @@
           "size": 2035835,
           "sha256": "sha256:4272e1cba81b6445f90803368695c908e8d925f3c11ed18d3cc10e23e45473ee"
         }
-      ]
+      ],
+      "support": "https://github.com/HSSkyBoy/NyaZygisk/issues",
+      "readme": "https://raw.githubusercontent.com/HSSkyBoy/NyaZygisk/main/README.md"
     }
   ]
 }

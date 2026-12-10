@@ -1,8 +1,6 @@
 # zelect0r's Android Modules Repository
 ![](./assets/banner.webp)
 
-A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
-
 ## ZAMR App (Android)
 
 **ZAMR · Module Manager** is the companion Android app for this repository.
@@ -25,6 +23,8 @@ Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
 The module index used by the app is **signed** (`json/modules.sig`); the app rejects tampered or unsigned index data.
 
 📲 **Download:** [ZAMR · Module Manager on GitHub Releases](https://github.com/zelect0r/zamr-app/releases/latest) · [Screenshots](https://github.com/zelect0r/zamr-app/tree/main/screenshots)
+
+A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
 ## Add to MMRL
 

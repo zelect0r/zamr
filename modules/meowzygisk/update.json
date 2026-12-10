@@ -3,13 +3,13 @@
   "timestamp": 1794236496.0,
   "versions": [
     {
-      "timestamp": 1794236496,
+      "timestamp": 1796885007,
       "version": "v4",
       "versionCode": 4000,
-      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v4/v4-MeowZygisk-09-11-2026.zip",
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
       "changelog": "",
-      "size": 693340,
-      "sha256": "sha256:291456e4566b2ef85606a27318f2c2d3c82d7c6f9828e486d02badf7382b58b2"
+      "size": 702664,
+      "sha256": "sha256:03f7c26d4f0faf1278eded6e16eb3b049f6f510fca5b3c5a2d5d696ea0f0b176"
     }
   ]
 }

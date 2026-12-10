@@ -24,6 +24,20 @@ The module index used by the app is **signed** (`json/modules.sig`); the app rej
 
 📲 **Download:** [ZAMR · Module Manager on GitHub Releases](https://github.com/zelect0r/zamr-app/releases/latest) · [Screenshots](https://github.com/zelect0r/zamr-app/tree/main/screenshots)
 
+**Screenshots:**
+
+| Repo tab | Installed tab | Updates tab |
+| --- | --- | --- |
+| ![Repo tab](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/01-repo-tab.png) | ![Installed tab](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/02-installed-tab.png) | ![Updates tab](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/03-updates-tab.png) |
+
+| Settings | Logs | Settings updater |
+| --- | --- | --- |
+| ![Settings](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/04-settings-tab.png) | ![Logs](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/05-logs.png) | ![Settings updater](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/06-settings-updater.png) |
+
+| Module detail | Repo filter | Download progress |
+| --- | --- | --- |
+| ![Module detail](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/07-module-detail.png) | ![Repo filter](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/08-repo-filter.png) | ![Download progress](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/09-repo-download-progress.png) |
+
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
 ## Add to MMRL

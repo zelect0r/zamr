@@ -4,7 +4,7 @@
 ## ZAMR App (Android)
 
 **ZAMR · Module Manager** is the companion Android app for this repository.
-Manage every module directly from your phone — no PC required.
+Manage every module directly from your phone - no PC required.
 
 Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
 

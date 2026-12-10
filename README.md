@@ -16,7 +16,7 @@ Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
 - Multi-select batch operations: install/update, enable/disable, uninstall
 - Open module **WebUIs** in-app (KernelSU/APatch-style `ksu` bridge) and run module actions
 - Back up module data as `tar.gz`, export the installed list as JSON, view Magisk/KernelSU/APatch and module logs
-- **Safe mode** with bootloop protection — if the device fails to boot 3 times, all modules are re-enabled automatically
+- **Safe mode** with bootloop protection - if the device fails to boot 3 times, all modules are re-enabled automatically
 - In-app updater: checks GitHub releases automatically (every 6 h) and on demand, shows the changelog, downloads and installs updates
 - Offline cache, Material You colors, AMOLED/dark/light themes
 

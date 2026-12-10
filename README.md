@@ -3,6 +3,15 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
+## ZAMR App (Android)
+
+Manage this repository's modules directly from your phone: install, uninstall,
+enable/disable, open module WebUIs, run module actions, detect updates and
+install them, or flash any module ZIP file. Works with Magisk, KernelSU and
+APatch.
+
+📲 **Download:** [ZAMR · Modul-Manager on GitHub Releases](https://github.com/zelect0r/zamr-app/releases/latest)
+
 ## Add to MMRL
 
 > **MMRL:** Please use [MMRL v34016](https://github.com/MMRLApp/MMRL/releases/tag/v34016). Other MMRL versions are currently broken.

@@ -172,7 +172,7 @@
         }
       ],
       "support": "https://github.com/frknkrc44/HMA-OSS/issues",
-      "readme": "https://raw.githubusercontent.com/frknkrc44/HMA-OSS/main/README.md"
+      "readme": "https://raw.githubusercontent.com/frknkrc44/HMA-OSS/master/README.md"
     },
     {
       "id": "hybrid_mount",
@@ -325,7 +325,7 @@
         }
       ],
       "support": "https://github.com/chenxiaolong/MSD/issues",
-      "readme": "https://raw.githubusercontent.com/chenxiaolong/MSD/main/README.md"
+      "readme": "https://raw.githubusercontent.com/chenxiaolong/MSD/master/README.md"
     },
     {
       "id": "music-morphe",
@@ -423,7 +423,7 @@
         }
       ],
       "support": "https://github.com/JingMatrix/NeoZygisk/issues",
-      "readme": "https://raw.githubusercontent.com/JingMatrix/NeoZygisk/main/README.md"
+      "readme": "https://raw.githubusercontent.com/JingMatrix/NeoZygisk/master/README.md"
     },
     {
       "id": "playintegrityfix",
@@ -911,7 +911,7 @@
         }
       ],
       "support": "https://github.com/JingMatrix/Vector/issues",
-      "readme": "https://raw.githubusercontent.com/JingMatrix/Vector/main/README.md"
+      "readme": "https://raw.githubusercontent.com/JingMatrix/Vector/master/README.md"
     },
     {
       "id": "youtube-morphe",
@@ -1054,7 +1054,7 @@
         }
       ],
       "support": "https://github.com/j-hc/zygisk-detach/issues",
-      "readme": "https://raw.githubusercontent.com/j-hc/zygisk-detach/main/README.md"
+      "readme": "https://raw.githubusercontent.com/j-hc/zygisk-detach/master/README.md"
     },
     {
       "id": "zygisk-next",

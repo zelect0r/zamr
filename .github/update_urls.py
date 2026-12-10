@@ -404,6 +404,7 @@ def fetch_latest_release(
     return {
         "zipUrl": asset["browser_download_url"],
         "size": asset.get("size", 0),
+        "sha256": asset.get("digest") or "",
         "tag": release_data.get("tag_name") or "",
         "published_at": release_data.get("published_at") or "",
     }
@@ -637,10 +638,16 @@ def main():
                         f"of {asset_name}"
                     )
 
-            if entry.get("zipUrl") != url or entry.get("size") != size:
+            if (
+                entry.get("zipUrl") != url
+                or entry.get("size") != size
+                or (release.get("sha256") and entry.get("sha256") != release["sha256"])
+            ):
                 local_changed = True
                 entry["zipUrl"] = url
                 entry["size"] = size
+                if release.get("sha256"):
+                    entry["sha256"] = release["sha256"]
                 # If the newest tracked entry was stale (e.g. a previous sync
                 # step failed before rewriting it), refresh the timestamp of the
                 # release we are now pointing at. Module version strings come

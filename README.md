@@ -5,12 +5,26 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 
 ## ZAMR App (Android)
 
-Manage this repository's modules directly from your phone: install, uninstall,
-enable/disable, open module WebUIs, run module actions, detect updates and
-install them, or flash any module ZIP file. Works with Magisk, KernelSU and
-APatch.
+**ZAMR · Module Manager** is the companion Android app for this repository.
+Manage every module directly from your phone — no PC required.
 
-📲 **Download:** [ZAMR · Modul-Manager on GitHub Releases](https://github.com/zelect0r/zamr-app/releases/latest)
+Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
+
+**Highlights:**
+
+- Browse and search the repo with category filters and sorting (installed first, name, recent, size)
+- Install, update, re-install or uninstall modules with per-module download progress and a compatibility check (API level, ABI, conflicts) before flashing
+- Every module download is verified against its published SHA-256 hash; the app also verifies its own app updates (release digest + signing certificate)
+- Multi-select batch operations: install/update, enable/disable, uninstall
+- Open module **WebUIs** in-app (KernelSU/APatch-style `ksu` bridge) and run module actions
+- Back up module data as `tar.gz`, export the installed list as JSON, view Magisk/KernelSU/APatch and module logs
+- **Safe mode** with bootloop protection — if the device fails to boot 3 times, all modules are re-enabled automatically
+- In-app updater: checks GitHub releases automatically (every 6 h) and on demand, shows the changelog, downloads and installs updates
+- Offline cache, Material You colors, AMOLED/dark/light themes
+
+The module index used by the app is **signed** (`json/modules.sig`); the app rejects tampered or unsigned index data.
+
+📲 **Download:** [ZAMR · Module Manager on GitHub Releases](https://github.com/zelect0r/zamr-app/releases/latest) · [Screenshots](https://github.com/zelect0r/zamr-app/tree/main/screenshots)
 
 ## Add to MMRL
 

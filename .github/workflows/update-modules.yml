@@ -137,6 +137,22 @@ jobs:
           done <<< "$entries"
           exit "$failed"
 
+      - name: Sign module index
+        # Signs json/modules.json with the feed private key so the ZAMR app
+        # can verify the index before trusting it. The signature is committed
+        # next to the index (json/modules.sig, base64 of the raw signature).
+        env:
+          FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
+          FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
+          FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
+        run: |
+          printf '%s' "$FEED_KEYSTORE_B64" | base64 -d > /tmp/feed.jks
+          openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
+            -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
+          openssl dgst -sha256 -sign /tmp/feed-key.pem -out /tmp/modules.sig json/modules.json
+          base64 -w0 /tmp/modules.sig > json/modules.sig
+          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/modules.sig
+
       - name: Commit updated modules
         run: |
           if git diff --quiet; then
@@ -144,6 +160,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add json/modules.json modules .github/update_urls.py
+          git add json/modules.json json/modules.sig modules .github/update_urls.py
           git commit -m "Update module releases"
           git push

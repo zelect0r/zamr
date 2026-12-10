@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796885273.9661036
+    "timestamp": 1796943392.6253934
   },
   "modules": [
     {
@@ -1939,8 +1939,8 @@
     {
       "id": "stevenblock",
       "name": "StevenBlock",
-      "version": "v2.0",
-      "versionCode": 2000,
+      "version": "v3.0",
+      "versionCode": 3000,
       "author": "mikropsoft",
       "description": "Systemless ad blocker with 7 curated lists, add-ons, live apply, WebUI, health check and automatic rollback",
       "added": 1795067069,
@@ -1961,7 +1961,7 @@
         "https://raw.githubusercontent.com/mikropsoft/StevenBlock/refs/heads/main/assets/cover.png"
       ],
       "support": "https://github.com/mikropsoft/StevenBlock/issues",
-      "size": 459862,
+      "size": 472664,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -1984,21 +1984,13 @@
       },
       "versions": [
         {
-          "timestamp": 1794382985,
-          "version": "v2.0",
-          "versionCode": 2000,
-          "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v2.0/StevenBlock.zip",
+          "timestamp": 1796924776,
+          "version": "v3.0",
+          "versionCode": 3000,
+          "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v3.0/StevenBlock.zip",
           "changelog": "",
-          "size": 459862,
-          "sha256": "sha256:322fff0cc708cb331a5f918a27e8b2674d8337c2e6d1516c8c92be2405e890f7"
-        },
-        {
-          "timestamp": 1793180380,
-          "version": "v1.0",
-          "versionCode": 1000,
-          "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v1.0/StevenBlock.zip",
-          "changelog": "",
-          "size": 416985
+          "size": 472664,
+          "sha256": "sha256:a1227f73780652306dc3adb08569344be6a82b59ffb3c43456ed90812bd074a5"
         }
       ]
     },

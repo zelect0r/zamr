@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796717136.7055337
+    "timestamp": 1796828420.5934558
   },
   "modules": [
     {
@@ -1080,8 +1080,8 @@
     {
       "id": "frosty",
       "name": "Frosty - Battery Saver",
-      "version": "4.6",
-      "versionCode": 46,
+      "version": "4.7",
+      "versionCode": 47,
       "author": "DrSexo",
       "description": "Maximum battery saving and GMS optimization. Freeze GMS services, enable doze, nuke logs, apply kernel tweaks. Use WebUI button to edit settings.",
       "added": 1788211041,
@@ -1095,7 +1095,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/Drsexo/Frosty/main/README.md",
       "screenshots": [],
-      "size": 861599,
+      "size": 396647,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1115,13 +1115,13 @@
       },
       "versions": [
         {
-          "timestamp": 1794353017.0,
-          "version": "4.6",
-          "versionCode": 46,
-          "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.6/Frosty-4.6.zip",
+          "timestamp": 1796811863,
+          "version": "4.7",
+          "versionCode": 47,
+          "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip",
           "changelog": "",
-          "size": 861599,
-          "sha256": "80822487e025950ed68cdb6c6a988bc54e3afca191a8de284b1db812f6aa119e"
+          "size": 396647,
+          "sha256": "84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
         }
       ]
     },
@@ -2166,8 +2166,8 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v2.6.0",
-      "versionCode": 260,
+      "version": "v2.7.1",
+      "versionCode": 271,
       "author": "zelect0r",
       "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
       "added": 1795962775,
@@ -2185,7 +2185,7 @@
       "verified": true,
       "readme": "https://raw.githubusercontent.com/zelect0r/rdes/main/README.md",
       "support": "https://github.com/zelect0r/rdes/issues",
-      "size": 2012985,
+      "size": 2036988,
       "permissions": [
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI"
@@ -2203,13 +2203,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796660530,
-          "version": "v2.6.0",
-          "versionCode": 260,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.6/rdes-v2.6.zip",
+          "timestamp": 1796719824,
+          "version": "v2.7.1",
+          "versionCode": 271,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.7.1/rdes-v2.7.1.zip",
           "changelog": "",
-          "size": 2012985,
-          "sha256": "85b6b39fff9062dcbc47c671936f3b871c3c1662a4ce62dac22f9dce7929cdcb"
+          "size": 2036988,
+          "sha256": "109b81248d704381bf8df3326b4a863afa0861df2ad7c38071df51ff52fbd395"
         }
       ]
     },

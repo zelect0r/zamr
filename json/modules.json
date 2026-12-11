@@ -20,7 +20,7 @@
       "description": "Systemless hosts for APatch, KernelSU and Magisk",
       "added": 1782357243,
       "maxApi": 36,
-      "category": "Utility",
+      "category": "Adblocking and Hosts Files",
       "categories": [
         "Adblocking and Hosts Files",
         "APatch",
@@ -185,7 +185,7 @@
       "added": 1782579917,
       "metamodule": "1",
       "maxApi": 36,
-      "category": "KernelSU",
+      "category": "Utility",
       "categories": [
         "KernelSU",
         "Utility"
@@ -1022,7 +1022,8 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Zygisk"
       ],
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "GPL-3.0",
@@ -1948,7 +1949,7 @@
       "description": "Systemless ad blocker with 7 curated lists, add-ons, live apply, WebUI, health check and automatic rollback",
       "added": 1795067069,
       "maxApi": 36,
-      "category": "Utility",
+      "category": "Adblocking and Hosts Files",
       "categories": [
         "Adblocking and Hosts Files",
         "APatch",

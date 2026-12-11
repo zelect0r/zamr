@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1796943392.6253934
+    "timestamp": 1797000948.8940742
   },
   "modules": [
     {
@@ -128,8 +128,8 @@
     {
       "id": "hma_oss_zygisk",
       "name": "HMA-OSS Zygisk",
-      "version": "oss-177",
-      "versionCode": 7304660,
+      "version": "oss-179",
+      "versionCode": 7304662,
       "author": "frknkrc44",
       "description": "A Zygisk backend for HMA-OSS",
       "added": 1786275967,
@@ -142,7 +142,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 2597526,
+      "size": 2631968,
       "permissions": [
         "magisk.permission.ZYGISK",
         "magisk.permission.ACTION",
@@ -163,13 +163,13 @@
       },
       "versions": [
         {
-          "timestamp": 1795034400,
-          "version": "oss-177",
-          "versionCode": 7304660,
-          "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
+          "timestamp": 1796991550,
+          "version": "oss-179",
+          "versionCode": 7304662,
+          "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip",
           "changelog": "",
-          "size": 2597526,
-          "sha256": "sha256:fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
+          "size": 2631968,
+          "sha256": "sha256:c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
         }
       ],
       "support": "https://github.com/frknkrc44/HMA-OSS/issues",

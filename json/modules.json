@@ -25,7 +25,8 @@
         "Adblocking and Hosts Files",
         "APatch",
         "KernelSU",
-        "Magisk"
+        "Magisk",
+        "Utility"
       ],
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
@@ -759,7 +760,8 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "WebUI"
+        "WebUI",
+        "Integrity"
       ],
       "homepage": "https://github.com/Enginex0/tricky-addon-enhanced",
       "license": "GPL-3.0",
@@ -820,7 +822,8 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "WebUI"
+        "WebUI",
+        "Integrity"
       ],
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
@@ -1951,7 +1954,8 @@
         "APatch",
         "KernelSU",
         "Magisk",
-        "WebUI"
+        "WebUI",
+        "Utility"
       ],
       "homepage": "https://github.com/mikropsoft/StevenBlock",
       "license": "GPL-2.0",

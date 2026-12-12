@@ -22,7 +22,7 @@ Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
 
 The module index used by the app is **signed** (`json/modules.sig`); the app rejects tampered or unsigned index data.
 
-📲 **Download:** [ZAMR · Module Manager on GitHub Releases](https://github.com/zelect0r/zamr-app/releases/latest) · [Screenshots](https://github.com/zelect0r/zamr-app/tree/main/screenshots)
+📲 **Download:** [zamrm - zelect0r's Android Modules Repository Manager](https://github.com/zelect0r/zamr-app/releases/latest) · [Screenshots](https://github.com/zelect0r/zamr-app/tree/main/screenshots)
 
 **Screenshots:**
 

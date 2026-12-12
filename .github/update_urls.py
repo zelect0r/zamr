@@ -694,6 +694,24 @@ def main():
             mod["size"] = entry.get("size", mod.get("size"))
             print(f"[{module_id}] modules.json -> {url}")
 
+    # Backfill missing readme/support links from GitHub homepages so new modules
+    # always get the detail-page links without manual editing.
+    if index is not None:
+        for mod in index.get("modules") or []:
+            homepage = mod.get("homepage") or ""
+            if not homepage.startswith("https://github.com/"):
+                continue
+            owner_repo = homepage[len("https://github.com/"):].strip("/")
+            if "/" not in owner_repo:
+                continue
+            owner, repo = owner_repo.split("/", 1)
+            if not mod.get("readme"):
+                mod["readme"] = f"https://raw.githubusercontent.com/{owner}/{repo}/main/README.md"
+                changed = True
+            if not mod.get("support"):
+                mod["support"] = f"{homepage.rstrip('/')}/issues"
+                changed = True
+
     if index is not None:
         if changed:
             index["metadata"] = {"version": 1, "timestamp": time.time()}

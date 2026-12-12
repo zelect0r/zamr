@@ -1,7 +1,7 @@
 # zamr - zelect0r's Android Modules Repository
 ![](https://raw.githubusercontent.com/zelect0r/zamr-app/main/assets/zelect0r-banner.png)
 
-## ZAMR App (Android)
+## zamrm - zelect0r's Android Modules Repository Manager
 
 **ZAMR · Module Manager** is the companion Android app for this repository.
 Manage every module directly from your phone - no PC required.

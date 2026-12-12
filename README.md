@@ -26,6 +26,10 @@ The module index used by the app is **signed** (`json/modules.sig`); the app rej
 
 **Screenshots:**
 
+| Home |
+| --- |
+| ![Home](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/00-home_tab_zamrm.png) |
+
 | First start | Root method | Appearance |
 | --- | --- | --- |
 | ![First start](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/01-first_start.png) | ![Root method](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/02-root_method.png) | ![Appearance](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/03-appearance.png) |

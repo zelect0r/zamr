@@ -1,0 +1,23 @@
+{
+  "id": "specter",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/dpejoh/specter.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/dpejoh/specter",
+  "source": "https://github.com/dpejoh/specter",
+  "maxApi": 36,
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "WebUI"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1797059016,
+  "last_update": 1794298614.0,
+  "versions": 1
+}

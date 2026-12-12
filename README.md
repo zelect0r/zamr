@@ -73,22 +73,22 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Apps | YouTube Morphe, Music Morphe |
 | Battery | Frosty, CPU Screen Off |
 | Customization | iOS Emoji, LiveBoot, OPCamera |
-| Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS |
+| Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, Specter, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS |
 | KernelSU | SUSFS for KernelSU, Hybrid Mount |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch, NyaZygisk |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch, NyaZygisk, Specter |
 
 ## Included modules
 
-The MMRL index currently publishes 42 modules:
+The MMRL index currently publishes 43 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), and [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
 - [Mount Mask For Userspace](https://github.com/zelect0r/mmfu)
-- [Play Integrity Fix](https://github.com/KOWX712/PlayIntegrityFix) and [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork)
+- [Play Integrity Fix](https://github.com/KOWX712/PlayIntegrityFix), [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork), and [Specter](https://github.com/dpejoh/specter)
 - [AlwaysStrong Fork](https://gitlab.com/Evokerr/AlwaysStrong), [AlwaysStrong Inject](https://gitlab.com/Evokerr/AlwaysStrong), and [AlwaysStrong Lite](https://gitlab.com/Evokerr/AlwaysStrong)
 - [Integrity Box](https://github.com/MeowDump/Integrity-Box)
 - [Oh My Keymint](https://github.com/qwq233/OhMyKeymint)

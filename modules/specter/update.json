@@ -1,0 +1,15 @@
+{
+  "id": "specter",
+  "timestamp": 1794298614.0,
+  "versions": [
+    {
+      "timestamp": 1794298614,
+      "version": "2.0.0",
+      "versionCode": 20021,
+      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip",
+      "changelog": "",
+      "size": 600058,
+      "sha256": "sha256:e59dc02b2637c35458aa3c9b07cb5717916f153bf39f7b7c6374f3e9341fcd02"
+    }
+  ]
+}

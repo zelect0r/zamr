@@ -1,4 +1,4 @@
-# zelect0r's Android Modules Repository
+# zamr - zelect0r's Android Modules Repository
 ![](https://raw.githubusercontent.com/zelect0r/zamr-app/main/assets/zelect0r-banner.png)
 
 ## ZAMR App (Android)

@@ -1,0 +1,15 @@
+{
+  "id": "hypercool",
+  "timestamp": 1796945306,
+  "versions": [
+    {
+      "timestamp": 1796945306,
+      "version": "v2.6.0",
+      "versionCode": 260,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
+      "changelog": "",
+      "size": 919483,
+      "sha256": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709"
+    }
+  ]
+}

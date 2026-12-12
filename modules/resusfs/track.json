@@ -1,0 +1,24 @@
+{
+  "id": "resusfs",
+  "update_to": "https://github.com/ahmed-alnassif/ReSuSFS.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/ahmed-alnassif/ReSuSFS",
+  "source": "https://github.com/ahmed-alnassif/ReSuSFS",
+  "license": "GPL-3.0",
+  "category": "KernelSU",
+  "categories": [
+    "KernelSU",
+    "WebUI"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

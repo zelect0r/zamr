@@ -1,0 +1,15 @@
+{
+  "id": "shellscaled",
+  "timestamp": 1796653474,
+  "versions": [
+    {
+      "timestamp": 1796653474,
+      "version": "1.106.4",
+      "versionCode": 110600400,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.4-r0/Shellscaled-1.106.4-r0-arm64.zip",
+      "changelog": "",
+      "size": 13610975,
+      "sha256": "sha256:a772c513ea9cd72237ae4fcabf7e78d25cfcbd0b370586b47d147d07f185ed78"
+    }
+  ]
+}

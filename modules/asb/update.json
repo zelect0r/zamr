@@ -1,0 +1,15 @@
+{
+  "id": "asb",
+  "timestamp": 1794143879,
+  "versions": [
+    {
+      "timestamp": 1794143879,
+      "version": "V65",
+      "versionCode": 650,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/65/ASB-V65.zip",
+      "changelog": "",
+      "size": 3678999,
+      "sha256": "sha256:549df001088a380f437b57b8f870a966fc64368dad20d882957f965efe324538"
+    }
+  ]
+}

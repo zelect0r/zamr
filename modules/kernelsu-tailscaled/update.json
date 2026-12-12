@@ -1,0 +1,15 @@
+{
+  "id": "kernelsu-tailscaled",
+  "timestamp": 1793155975,
+  "versions": [
+    {
+      "timestamp": 1793155975,
+      "version": "2.0.6-beta.1",
+      "versionCode": 20000018,
+      "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6-beta.1/KernelSU-Tailscaled-v2.0.6-beta.1.zip",
+      "changelog": "",
+      "size": 37362402,
+      "sha256": "sha256:86c10064810a2fe68ef47a3300259dcad339f18563c3a9d151760a18d0cd2c49"
+    }
+  ]
+}

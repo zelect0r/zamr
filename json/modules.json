@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797059078.6334226
+    "timestamp": 1797104144.6982343
   },
   "modules": [
     {
@@ -2355,6 +2355,855 @@
       ],
       "support": "https://github.com/dpejoh/specter/issues",
       "readme": "https://raw.githubusercontent.com/dpejoh/specter/main/README.md"
+    },
+    {
+      "id": "asb",
+      "name": "-𝗔𝗦𝗕 🛸",
+      "version": "V65",
+      "versionCode": 650,
+      "author": "𝗗𝗶𝗺𝗮_𝗞𝗿𝘆𝗹𝗼𝘃 🌙",
+      "description": "All-in-one system tweaker for OnePlus: CPU governor, thermal & battery management, Wi-Fi/DSP/display optimizations, with a 13-language WebUI",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/krilikd-factory/AutoSystemBoost",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 3678999,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.RESETPROP",
+        "magisk.permission.ZYGISK",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI",
+        "mmrl.permission.WEBUI_CONFIG"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "resetprop": true,
+        "zygisk": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/krilikd-factory/AutoSystemBoost",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/asb/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1794143879,
+          "version": "V65",
+          "versionCode": 650,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/65/ASB-V65.zip",
+          "changelog": "",
+          "size": 3678999,
+          "sha256": "sha256:549df001088a380f437b57b8f870a966fc64368dad20d882957f965efe324538"
+        }
+      ],
+      "support": "https://github.com/krilikd-factory/AutoSystemBoost/issues",
+      "readme": "https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/README.md"
+    },
+    {
+      "id": "auriya",
+      "name": "Auriya",
+      "version": "2.3.0 (1108-cfbbf67-release)",
+      "versionCode": 1108,
+      "author": "Pavelc4",
+      "description": "Rust/Kotlin performance module for rooted devices: per-game profiles for target FPS and refresh rate, automated Do Not Disturb, telemetry, CLI and manager app",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility"
+      ],
+      "homepage": "https://github.com/pavelc4/auriya",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 4673703,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.SEPOLICY",
+        "magisk.permission.ACTION",
+        "mmrl.permission.APKS"
+      ],
+      "features": {
+        "service": true,
+        "sepolicy": true,
+        "action": true,
+        "apks": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/pavelc4/auriya",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/auriya/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796924806,
+          "version": "2.3.0 (1108-cfbbf67-release)",
+          "versionCode": 1108,
+          "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.3.0/auriya-2.3.0-1108-cfbbf67-release.zip",
+          "changelog": "",
+          "size": 4673703,
+          "sha256": "sha256:b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9"
+        }
+      ],
+      "support": "https://github.com/pavelc4/auriya/issues",
+      "readme": "https://raw.githubusercontent.com/pavelc4/auriya/main/README.md"
+    },
+    {
+      "id": "adblocker",
+      "name": "ADBlocker",
+      "version": "v0.1.19",
+      "versionCode": 20,
+      "author": "Mercury Li",
+      "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Privacy",
+      "categories": [
+        "Privacy",
+        "Adblocking and Hosts Files",
+        "Utility"
+      ],
+      "homepage": "https://github.com/lihenggui/ADBlocker",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 23356722,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION",
+        "mmrl.permission.DEXS"
+      ],
+      "features": {
+        "service": true,
+        "action": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/lihenggui/ADBlocker",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/adblocker/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796702286,
+          "version": "v0.1.19",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip",
+          "changelog": "",
+          "size": 23356722,
+          "sha256": "sha256:3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44"
+        }
+      ],
+      "support": "https://github.com/lihenggui/ADBlocker/issues",
+      "readme": "https://raw.githubusercontent.com/lihenggui/ADBlocker/main/README.md"
+    },
+    {
+      "id": "big_brother",
+      "name": "Big Brother",
+      "version": "v0.6.2",
+      "versionCode": 16,
+      "author": "Mercury Li",
+      "description": "Records app access to private data and shows you what apps look at behind your back",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Privacy",
+      "categories": [
+        "Privacy",
+        "Utility"
+      ],
+      "homepage": "https://github.com/lihenggui/bigbrother",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 10071271,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION",
+        "mmrl.permission.APKS",
+        "mmrl.permission.DEXS"
+      ],
+      "features": {
+        "service": true,
+        "action": true,
+        "apks": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/lihenggui/bigbrother",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796948063,
+          "version": "v0.6.2",
+          "versionCode": 16,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip",
+          "changelog": "",
+          "size": 10071271,
+          "sha256": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0"
+        }
+      ],
+      "support": "https://github.com/lihenggui/bigbrother/issues",
+      "readme": "https://raw.githubusercontent.com/lihenggui/bigbrother/main/README.md"
+    },
+    {
+      "id": "hypercool",
+      "name": "HyperCool - Heat & Battery Fix",
+      "version": "v2.6.0",
+      "versionCode": 260,
+      "author": "Yudharn",
+      "description": "Heat and battery fix: keeps the device cool and improves battery life, with an interactive WebUI",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Battery",
+      "categories": [
+        "Battery",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/yudharn/HyperCool",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 919483,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/yudharn/HyperCool",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/hypercool/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796945306,
+          "version": "v2.6.0",
+          "versionCode": 260,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
+          "changelog": "",
+          "size": 919483,
+          "sha256": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709"
+        }
+      ],
+      "support": "https://github.com/yudharn/HyperCool/issues",
+      "readme": "https://raw.githubusercontent.com/yudharn/HyperCool/master/README.md"
+    },
+    {
+      "id": "lkm4ctr",
+      "name": "lkm4ctr Kernel Module",
+      "version": "4.0.5",
+      "versionCode": 40005,
+      "author": "cyanmint",
+      "description": "Kernel module that runs Docker on arm64 GKI KMIs via KernelSU",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "KernelSU",
+      "categories": [
+        "KernelSU"
+      ],
+      "homepage": "https://github.com/cyanmint/lkm4ctr",
+      "license": "UNKNOWN",
+      "verified": true,
+      "size": 27300879,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/cyanmint/lkm4ctr",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/lkm4ctr/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1792255814,
+          "version": "4.0.5",
+          "versionCode": 40005,
+          "zipUrl": "https://github.com/cyanmint/lkm4ctr/releases/download/4.0.5/lkm4ctr-kernelsu-module.zip",
+          "changelog": "",
+          "size": 27300879,
+          "sha256": "sha256:7922a8a36522549f338c9c5dbfa5d2c063311e61cf55e6db4177a6e7e421f58e"
+        }
+      ],
+      "support": "https://github.com/cyanmint/lkm4ctr/issues",
+      "readme": "https://raw.githubusercontent.com/cyanmint/lkm4ctr/lkm4ctr/README.md"
+    },
+    {
+      "id": "resusfs",
+      "name": "ReSuSFS",
+      "version": "v26.10.23",
+      "versionCode": 22,
+      "author": "ahmed-alnassif",
+      "description": "SuSFS for KernelSU (built-in & LKM) with strong hiding by default and WebUI",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "KernelSU",
+      "categories": [
+        "KernelSU",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/ahmed-alnassif/ReSuSFS",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 267182,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.SEPOLICY",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI",
+        "mmrl.permission.WEBUI_CONFIG",
+        "kernelsu.permission.BOOT_COMPLETED"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "sepolicy": true,
+        "action": true,
+        "webroot": true,
+        "boot_completed": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/ahmed-alnassif/ReSuSFS",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/resusfs/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1792751149,
+          "version": "v26.10.23",
+          "versionCode": 22,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.23/ReSuSFS.zip",
+          "changelog": "",
+          "size": 267182,
+          "sha256": "sha256:e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
+        }
+      ],
+      "support": "https://github.com/ahmed-alnassif/ReSuSFS/issues",
+      "readme": "https://raw.githubusercontent.com/ahmed-alnassif/ReSuSFS/dev/README.md"
+    },
+    {
+      "id": "rkp-mfr-auto",
+      "name": "RKP Manufacturer Auto-Match",
+      "version": "v0.4.6-canary-6532815",
+      "versionCode": 1799951510,
+      "author": "Najip",
+      "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Integrity",
+      "categories": [
+        "Integrity"
+      ],
+      "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 152913,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.ZYGISK",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "zygisk": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/Najip/RKP-Mfr-Auto-Match",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/rkp-mfr-auto/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1797090648,
+          "version": "v0.4.6-canary-6532815",
+          "versionCode": 1799951510,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6-canary-6532815-b173/rkp-mfr-auto-canary-v0.4.6-6532815.zip",
+          "changelog": "",
+          "size": 152913,
+          "sha256": "sha256:7c51f064fed471b8d90f54e9a4be71ce40dbe18f7e4ffa401e7f185527daa477"
+        }
+      ],
+      "support": "https://github.com/Najip/RKP-Mfr-Auto-Match/issues",
+      "readme": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/README.md"
+    },
+    {
+      "id": "shellscaled",
+      "name": "Shellscaled",
+      "version": "1.106.4",
+      "versionCode": 110600400,
+      "author": "KyuubiRan",
+      "description": "Tailscale for Android running as a Magisk/KernelSU daemon for root users",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility"
+      ],
+      "homepage": "https://github.com/KyuubiRan/Shellscaled",
+      "license": "UNKNOWN",
+      "verified": true,
+      "size": 13610975,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/KyuubiRan/Shellscaled",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/shellscaled/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796653474,
+          "version": "1.106.4",
+          "versionCode": 110600400,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.4-r0/Shellscaled-1.106.4-r0-arm64.zip",
+          "changelog": "",
+          "size": 13610975,
+          "sha256": "sha256:a772c513ea9cd72237ae4fcabf7e78d25cfcbd0b370586b47d147d07f185ed78"
+        }
+      ],
+      "support": "https://github.com/KyuubiRan/Shellscaled/issues",
+      "readme": "https://raw.githubusercontent.com/KyuubiRan/Shellscaled/main/README.md"
+    },
+    {
+      "id": "kernelsu-tailscaled",
+      "name": "KernelSU-Tailscaled",
+      "version": "2.0.6-beta.1",
+      "versionCode": 20000018,
+      "author": "WayneShao",
+      "description": "Tailscale with KernelSU integration and WebUI control",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/WayneShao/KernelSU-Tailscaled",
+      "license": "UNKNOWN",
+      "verified": true,
+      "size": 37362402,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/WayneShao/KernelSU-Tailscaled",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/kernelsu-tailscaled/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1793155975,
+          "version": "2.0.6-beta.1",
+          "versionCode": 20000018,
+          "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6-beta.1/KernelSU-Tailscaled-v2.0.6-beta.1.zip",
+          "changelog": "",
+          "size": 37362402,
+          "sha256": "sha256:86c10064810a2fe68ef47a3300259dcad339f18563c3a9d151760a18d0cd2c49"
+        }
+      ],
+      "support": "https://github.com/WayneShao/KernelSU-Tailscaled/issues",
+      "readme": "https://raw.githubusercontent.com/WayneShao/KernelSU-Tailscaled/main/README.md"
+    },
+    {
+      "id": "smart-bypass-charging",
+      "name": "Smart Bypass Charging",
+      "version": "v1.1.2",
+      "versionCode": 112,
+      "author": "mhmithu",
+      "description": "Smart charging with bypass option, controlled via a Material 3 WebUI",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Battery",
+      "categories": [
+        "Battery",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/mhmithu/Smart-Bypass-Charging",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 11109,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/mhmithu/Smart-Bypass-Charging",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/smart-bypass-charging/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1795266822,
+          "version": "v1.1.2",
+          "versionCode": 112,
+          "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip",
+          "changelog": "",
+          "size": 11109,
+          "sha256": "sha256:5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524"
+        }
+      ],
+      "support": "https://github.com/mhmithu/Smart-Bypass-Charging/issues",
+      "readme": "https://raw.githubusercontent.com/mhmithu/Smart-Bypass-Charging/main/README.md"
+    },
+    {
+      "id": "ssmcp-magisk",
+      "name": "SSMCP",
+      "version": "v0.24.1",
+      "versionCode": 2401,
+      "author": "LIghtJUNction",
+      "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility"
+      ],
+      "homepage": "https://github.com/LIghtJUNction/ssmcp",
+      "license": "MIT",
+      "verified": true,
+      "size": 2587453,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION"
+      ],
+      "features": {
+        "service": true,
+        "action": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/LIghtJUNction/ssmcp",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1797072297,
+          "version": "v0.24.1",
+          "versionCode": 2401,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 2587453,
+          "sha256": "sha256:2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129"
+        }
+      ],
+      "support": "https://github.com/LIghtJUNction/ssmcp/issues",
+      "readme": "https://raw.githubusercontent.com/LIghtJUNction/ssmcp/main/README.md"
+    },
+    {
+      "id": "sidewire",
+      "name": "SideWire",
+      "version": "1.2.1",
+      "versionCode": 38,
+      "author": "SideWire contributors",
+      "description": "Native Android Bridge (ADB alternative) for KernelSU: manage your device over a network protocol",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility"
+      ],
+      "homepage": "https://github.com/mzggr0914/sidewire",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 1212709,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.SEPOLICY",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "service": true,
+        "sepolicy": true,
+        "action": true,
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/mzggr0914/sidewire",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/sidewire/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796113850,
+          "version": "1.2.1",
+          "versionCode": 38,
+          "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip",
+          "changelog": "",
+          "size": 1212709,
+          "sha256": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f"
+        }
+      ],
+      "support": "https://github.com/mzggr0914/sidewire/issues",
+      "readme": "https://raw.githubusercontent.com/mzggr0914/sidewire/master/README.md"
+    },
+    {
+      "id": "tailscale-bindhosts",
+      "name": "tailscale-bindhosts",
+      "version": "v1.0.0",
+      "versionCode": 1,
+      "author": "PEMessage",
+      "description": "Provides MagicDNS hosts entries via bindhosts",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Utility",
+      "categories": [
+        "Utility"
+      ],
+      "homepage": "https://github.com/PEMessage/tailscale-bindhosts",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 32979,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION"
+      ],
+      "features": {
+        "service": true,
+        "action": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/PEMessage/tailscale-bindhosts",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/tailscale-bindhosts/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1793870109,
+          "version": "v1.0.0",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/PEMessage/tailscale-bindhosts/releases/download/v1.0.0/tailscale-bindhosts-1-v1.0.0.zip",
+          "changelog": "",
+          "size": 32979,
+          "sha256": "sha256:447c69fbe91574486209570cb78ec79b51a0e34a723004bb6186ad7280d7601a"
+        }
+      ],
+      "support": "https://github.com/PEMessage/tailscale-bindhosts/issues",
+      "readme": "https://raw.githubusercontent.com/PEMessage/tailscale-bindhosts/main/README.md"
+    },
+    {
+      "id": "yukizygisk",
+      "name": "YukiZygisk",
+      "version": "v0.6.0-10215",
+      "versionCode": 10215,
+      "author": "Rouyashiki Developers",
+      "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk"
+      ],
+      "homepage": "https://github.com/Rouyashiki/YukiZygisk",
+      "license": "Apache-2.0",
+      "verified": true,
+      "size": 4287063,
+      "permissions": [
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI",
+        "mmrl.permission.WEBUI_CONFIG",
+        "kernelsu.permission.BOOT_COMPLETED"
+      ],
+      "features": {
+        "post_fs_data": true,
+        "action": true,
+        "webroot": true,
+        "boot_completed": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/Rouyashiki/YukiZygisk",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/yukizygisk/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1797018706,
+          "version": "v0.6.0-10215",
+          "versionCode": 10215,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
+          "changelog": "",
+          "size": 4287063,
+          "sha256": "sha256:ff22b6a2da4c803ee5e4f7ae1de41f41ff2808bda822f813010a987a91d71429"
+        }
+      ],
+      "support": "https://github.com/Rouyashiki/YukiZygisk/issues",
+      "readme": "https://raw.githubusercontent.com/Rouyashiki/YukiZygisk/main/README.md"
+    },
+    {
+      "id": "fusehide",
+      "name": "Zygisk - FuseHide",
+      "version": "1.241 (241-8e6f1a1-release)",
+      "versionCode": 241,
+      "author": "XiaoTong",
+      "description": "Hides /sdcard paths per-UID in MediaProvider's FUSE filesystem",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk"
+      ],
+      "homepage": "https://github.com/XiaoTong6666/FuseHide",
+      "license": "Apache-2.0",
+      "verified": true,
+      "size": 7481882,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.SEPOLICY",
+        "magisk.permission.ACTION",
+        "mmrl.permission.DEXS"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true,
+        "sepolicy": true,
+        "action": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/XiaoTong6666/FuseHide",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/fusehide/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1796998643,
+          "version": "1.241 (241-8e6f1a1-release)",
+          "versionCode": 241,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
+          "changelog": "",
+          "size": 7481882,
+          "sha256": "sha256:6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93"
+        }
+      ],
+      "support": "https://github.com/XiaoTong6666/FuseHide/issues",
+      "readme": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/main/README.md"
+    },
+    {
+      "id": "sui",
+      "name": "Zygisk - Sui",
+      "version": "v13.5.4.3 (603-49a1fe5-release)",
+      "versionCode": 603,
+      "author": "Sui Contributors",
+      "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
+      "added": 1797103924,
+      "maxApi": 36,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk"
+      ],
+      "homepage": "https://github.com/XiaoTong6666/Sui",
+      "license": "GPL-3.0",
+      "verified": true,
+      "size": 1608237,
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.SEPOLICY",
+        "magisk.permission.ACTION",
+        "mmrl.permission.APKS",
+        "mmrl.permission.DEXS"
+      ],
+      "features": {
+        "service": true,
+        "sepolicy": true,
+        "action": true,
+        "apks": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797103924,
+        "source": "https://github.com/XiaoTong6666/Sui",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/sui/track.json"
+      },
+      "versions": [
+        {
+          "timestamp": 1797094190,
+          "version": "v13.5.4.3 (603-49a1fe5-release)",
+          "versionCode": 603,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_603-49a1fe5-release.zip",
+          "changelog": "",
+          "size": 1608237,
+          "sha256": "sha256:4949f02898fa806df2b8c051367e4b86e2f2e6eeb259853a3aee4f5e42218d59"
+        }
+      ],
+      "support": "https://github.com/XiaoTong6666/Sui/issues",
+      "readme": "https://raw.githubusercontent.com/XiaoTong6666/Sui/main/README.md"
     }
   ]
 }

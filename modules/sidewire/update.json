@@ -1,0 +1,15 @@
+{
+  "id": "sidewire",
+  "timestamp": 1796113850,
+  "versions": [
+    {
+      "timestamp": 1796113850,
+      "version": "1.2.1",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip",
+      "changelog": "",
+      "size": 1212709,
+      "sha256": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f"
+    }
+  ]
+}

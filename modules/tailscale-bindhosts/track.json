@@ -1,0 +1,23 @@
+{
+  "id": "tailscale-bindhosts",
+  "update_to": "https://github.com/PEMessage/tailscale-bindhosts.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/PEMessage/tailscale-bindhosts",
+  "source": "https://github.com/PEMessage/tailscale-bindhosts",
+  "license": "GPL-3.0",
+  "category": "Utility",
+  "categories": [
+    "Utility"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

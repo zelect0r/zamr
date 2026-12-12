@@ -1,0 +1,23 @@
+{
+  "id": "auriya",
+  "update_to": "https://github.com/pavelc4/auriya.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/pavelc4/auriya",
+  "source": "https://github.com/pavelc4/auriya",
+  "license": "GPL-3.0",
+  "category": "Utility",
+  "categories": [
+    "Utility"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

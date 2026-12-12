@@ -1,0 +1,23 @@
+{
+  "id": "rkp-mfr-auto",
+  "update_to": "https://github.com/Najip/RKP-Mfr-Auto-Match.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
+  "source": "https://github.com/Najip/RKP-Mfr-Auto-Match",
+  "license": "GPL-3.0",
+  "category": "Integrity",
+  "categories": [
+    "Integrity"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "yukizygisk",
+  "timestamp": 1797018706,
+  "versions": [
+    {
+      "timestamp": 1797018706,
+      "version": "v0.6.0-10215",
+      "versionCode": 10215,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4287063,
+      "sha256": "sha256:ff22b6a2da4c803ee5e4f7ae1de41f41ff2808bda822f813010a987a91d71429"
+    }
+  ]
+}

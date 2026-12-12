@@ -1,0 +1,23 @@
+{
+  "id": "yukizygisk",
+  "update_to": "https://github.com/Rouyashiki/YukiZygisk.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/Rouyashiki/YukiZygisk",
+  "source": "https://github.com/Rouyashiki/YukiZygisk",
+  "license": "Apache-2.0",
+  "category": "Zygisk",
+  "categories": [
+    "Zygisk"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

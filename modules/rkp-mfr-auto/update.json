@@ -1,0 +1,15 @@
+{
+  "id": "rkp-mfr-auto",
+  "timestamp": 1797090648,
+  "versions": [
+    {
+      "timestamp": 1797090648,
+      "version": "v0.4.6-canary-6532815",
+      "versionCode": 1799951510,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6-canary-6532815-b173/rkp-mfr-auto-canary-v0.4.6-6532815.zip",
+      "changelog": "",
+      "size": 152913,
+      "sha256": "sha256:7c51f064fed471b8d90f54e9a4be71ce40dbe18f7e4ffa401e7f185527daa477"
+    }
+  ]
+}

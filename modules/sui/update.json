@@ -1,0 +1,15 @@
+{
+  "id": "sui",
+  "timestamp": 1797094190,
+  "versions": [
+    {
+      "timestamp": 1797094190,
+      "version": "v13.5.4.3 (603-49a1fe5-release)",
+      "versionCode": 603,
+      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_603-49a1fe5-release.zip",
+      "changelog": "",
+      "size": 1608237,
+      "sha256": "sha256:4949f02898fa806df2b8c051367e4b86e2f2e6eeb259853a3aee4f5e42218d59"
+    }
+  ]
+}

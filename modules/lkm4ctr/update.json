@@ -1,0 +1,15 @@
+{
+  "id": "lkm4ctr",
+  "timestamp": 1792255814,
+  "versions": [
+    {
+      "timestamp": 1792255814,
+      "version": "4.0.5",
+      "versionCode": 40005,
+      "zipUrl": "https://github.com/cyanmint/lkm4ctr/releases/download/4.0.5/lkm4ctr-kernelsu-module.zip",
+      "changelog": "",
+      "size": 27300879,
+      "sha256": "sha256:7922a8a36522549f338c9c5dbfa5d2c063311e61cf55e6db4177a6e7e421f58e"
+    }
+  ]
+}

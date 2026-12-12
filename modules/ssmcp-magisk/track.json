@@ -1,0 +1,23 @@
+{
+  "id": "ssmcp-magisk",
+  "update_to": "https://github.com/LIghtJUNction/ssmcp.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/LIghtJUNction/ssmcp",
+  "source": "https://github.com/LIghtJUNction/ssmcp",
+  "license": "MIT",
+  "category": "Utility",
+  "categories": [
+    "Utility"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

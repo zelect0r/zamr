@@ -1,0 +1,23 @@
+{
+  "id": "sidewire",
+  "update_to": "https://github.com/mzggr0914/sidewire.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/mzggr0914/sidewire",
+  "source": "https://github.com/mzggr0914/sidewire",
+  "license": "GPL-3.0",
+  "category": "Utility",
+  "categories": [
+    "Utility"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

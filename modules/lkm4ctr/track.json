@@ -1,0 +1,23 @@
+{
+  "id": "lkm4ctr",
+  "update_to": "https://github.com/cyanmint/lkm4ctr.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/cyanmint/lkm4ctr",
+  "source": "https://github.com/cyanmint/lkm4ctr",
+  "license": "UNKNOWN",
+  "category": "KernelSU",
+  "categories": [
+    "KernelSU"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

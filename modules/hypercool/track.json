@@ -1,0 +1,24 @@
+{
+  "id": "hypercool",
+  "update_to": "https://github.com/yudharn/HyperCool.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/yudharn/HyperCool",
+  "source": "https://github.com/yudharn/HyperCool",
+  "license": "GPL-3.0",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "WebUI"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

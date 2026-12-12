@@ -1,0 +1,15 @@
+{
+  "id": "resusfs",
+  "timestamp": 1792751149,
+  "versions": [
+    {
+      "timestamp": 1792751149,
+      "version": "v26.10.23",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.23/ReSuSFS.zip",
+      "changelog": "",
+      "size": 267182,
+      "sha256": "sha256:e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
+    }
+  ]
+}

@@ -87,22 +87,24 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Category | Modules |
 | --- | --- |
 | Apps | YouTube Morphe, Music Morphe |
-| Battery | Frosty, CPU Screen Off |
+| Battery | Frosty, CPU Screen Off, HyperCool, Smart Bypass Charging |
 | Customization | iOS Emoji, LiveBoot, OPCamera |
-| Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, Specter, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS |
-| KernelSU | SUSFS for KernelSU, Hybrid Mount |
+| Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, Specter, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS, RKP Manufacturer Auto-Match |
+| KernelSU | SUSFS for KernelSU, Hybrid Mount, lkm4ctr, ReSuSFS |
+| Privacy | ADBlocker, Big Brother |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
-| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive |
+| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts |
 | Xposed | Vector |
-| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch, NyaZygisk, Specter |
+| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace, YukiZygisk, FuseHide, Sui |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging |
 
 ## Included modules
 
-The MMRL index currently publishes 43 modules:
+The MMRL index currently publishes 60 modules:
 
-- [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), and [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk)
+- [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk), [FuseHide](https://github.com/XiaoTong6666/FuseHide), and [Sui](https://github.com/XiaoTong6666/Sui)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
+- [ADBlocker](https://github.com/lihenggui/ADBlocker) and [Big Brother](https://github.com/lihenggui/bigbrother)
 - [Mount Mask For Userspace](https://github.com/zelect0r/mmfu)
 - [Play Integrity Fix](https://github.com/KOWX712/PlayIntegrityFix), [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork), and [Specter](https://github.com/dpejoh/specter)
 - [AlwaysStrong Fork](https://gitlab.com/Evokerr/AlwaysStrong), [AlwaysStrong Inject](https://gitlab.com/Evokerr/AlwaysStrong), and [AlwaysStrong Lite](https://gitlab.com/Evokerr/AlwaysStrong)
@@ -111,7 +113,8 @@ The MMRL index currently publishes 43 modules:
 - [TEESimulator](https://github.com/JingMatrix/TEESimulator) and [TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS)
 - [Tricky Addon Enhanced](https://github.com/Enginex0/tricky-addon-enhanced) and [Tricky Addon Target List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
 - [Tricky Store](https://github.com/5ec1cff/TrickyStore) and [Tricky Store OSS](https://github.com/beakthoven/TrickyStoreOSS)
-- [SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module)
+- [RKP Manufacturer Auto-Match](https://github.com/Najip/RKP-Mfr-Auto-Match)
+- [SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module), [lkm4ctr](https://github.com/cyanmint/lkm4ctr), and [ReSuSFS](https://github.com/ahmed-alnassif/ReSuSFS)
 - [Vector](https://github.com/JingMatrix/Vector)
 - [iOS Emoji](https://github.com/Keinta15/Magisk-iOS-Emoji)
 - [LiveBoot](https://github.com/symbuzzer/livebootmodule)
@@ -127,10 +130,11 @@ The MMRL index currently publishes 43 modules:
 - [Root Disable Enable Switch](https://github.com/zelect0r/rdes)
 - [MSD](https://github.com/chenxiaolong/MSD)
 - [Frosty](https://github.com/Drsexo/Frosty)
-- [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff)
+- [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff), [HyperCool](https://github.com/yudharn/HyperCool), and [Smart Bypass Charging](https://github.com/mhmithu/Smart-Bypass-Charging)
 - [Android LUKS Mounter](https://github.com/rexackermann/android-luks-mounter)
 - [TermuxSu](https://github.com/mariayuno/TermuxSu-Magisk)
 - [imgdrive](https://github.com/rexackermann/imgdrive)
+- [AutoSystemBoost](https://github.com/krilikd-factory/AutoSystemBoost), [Auriya](https://github.com/pavelc4/auriya), [Shellscaled](https://github.com/KyuubiRan/Shellscaled), [KernelSU-Tailscaled](https://github.com/WayneShao/KernelSU-Tailscaled), [SSMCP](https://github.com/LIghtJUNction/ssmcp), [SideWire](https://github.com/mzggr0914/sidewire), and [Tailscale Bindhosts](https://github.com/PEMessage/tailscale-bindhosts)
 
 The complete index is available at [`json/modules.json`](json/modules.json).
 

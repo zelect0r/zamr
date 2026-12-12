@@ -1,0 +1,15 @@
+{
+  "id": "smart-bypass-charging",
+  "timestamp": 1795266822,
+  "versions": [
+    {
+      "timestamp": 1795266822,
+      "version": "v1.1.2",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip",
+      "changelog": "",
+      "size": 11109,
+      "sha256": "sha256:5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524"
+    }
+  ]
+}

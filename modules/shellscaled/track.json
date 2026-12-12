@@ -1,0 +1,23 @@
+{
+  "id": "shellscaled",
+  "update_to": "https://github.com/KyuubiRan/Shellscaled.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/KyuubiRan/Shellscaled",
+  "source": "https://github.com/KyuubiRan/Shellscaled",
+  "license": "UNKNOWN",
+  "category": "Utility",
+  "categories": [
+    "Utility"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

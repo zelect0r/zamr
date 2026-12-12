@@ -1,0 +1,25 @@
+{
+  "id": "adblocker",
+  "update_to": "https://github.com/lihenggui/ADBlocker.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/lihenggui/ADBlocker",
+  "source": "https://github.com/lihenggui/ADBlocker",
+  "license": "GPL-3.0",
+  "category": "Privacy",
+  "categories": [
+    "Privacy",
+    "Adblocking and Hosts Files",
+    "Utility"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

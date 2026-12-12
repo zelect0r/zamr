@@ -1,0 +1,24 @@
+{
+  "id": "kernelsu-tailscaled",
+  "update_to": "https://github.com/WayneShao/KernelSU-Tailscaled.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/WayneShao/KernelSU-Tailscaled",
+  "source": "https://github.com/WayneShao/KernelSU-Tailscaled",
+  "license": "UNKNOWN",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "WebUI"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

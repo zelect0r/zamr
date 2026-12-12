@@ -1,0 +1,24 @@
+{
+  "id": "smart-bypass-charging",
+  "update_to": "https://github.com/mhmithu/Smart-Bypass-Charging.git",
+  "enable": true,
+  "verified": true,
+  "added": 1797103924,
+  "homepage": "https://github.com/mhmithu/Smart-Bypass-Charging",
+  "source": "https://github.com/mhmithu/Smart-Bypass-Charging",
+  "license": "GPL-3.0",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "WebUI"
+  ],
+  "maxApi": 36,
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
+}

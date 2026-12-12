@@ -1,0 +1,15 @@
+{
+  "id": "adblocker",
+  "timestamp": 1796702286,
+  "versions": [
+    {
+      "timestamp": 1796702286,
+      "version": "v0.1.19",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip",
+      "changelog": "",
+      "size": 23356722,
+      "sha256": "sha256:3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44"
+    }
+  ]
+}

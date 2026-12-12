@@ -1,0 +1,15 @@
+{
+  "id": "auriya",
+  "timestamp": 1796924806,
+  "versions": [
+    {
+      "timestamp": 1796924806,
+      "version": "2.3.0 (1108-cfbbf67-release)",
+      "versionCode": 1108,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.3.0/auriya-2.3.0-1108-cfbbf67-release.zip",
+      "changelog": "",
+      "size": 4673703,
+      "sha256": "sha256:b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9"
+    }
+  ]
+}

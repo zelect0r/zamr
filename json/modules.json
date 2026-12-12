@@ -1,10 +1,10 @@
 {
   "name": "zelect0rs Android Modules Repository",
-  "website": "https://github.com/zelect0r/zamrm",
+  "website": "https://github.com/zelect0r/zamr",
   "support": null,
   "donate": "https://ko-fi.com/zelect0r",
   "submission": null,
-  "cover": "https://zelect0r.github.io/zamrm/assets/cover.webp?v=4",
+  "cover": "https://zelect0r.github.io/zamr/assets/cover.webp?v=4",
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
@@ -59,7 +59,7 @@
         "added": 1782357243,
         "source": "https://github.com/bindhosts/bindhosts",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/bindhosts/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/bindhosts/track.json"
       },
       "versions": [
         {
@@ -109,7 +109,7 @@
         "added": 1782357243,
         "source": "https://github.com/zelect0r/dt2w-fix",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/dt2w-fix/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/dt2w-fix/track.json"
       },
       "versions": [
         {
@@ -159,7 +159,7 @@
         "added": 1786275967,
         "source": "https://github.com/frknkrc44/HMA-OSS",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/hma_oss_zygisk/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/hma_oss_zygisk/track.json"
       },
       "versions": [
         {
@@ -209,7 +209,7 @@
         "added": 1782579917,
         "source": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/hybrid_mount/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/hybrid_mount/track.json"
       },
       "versions": [
         {
@@ -255,7 +255,7 @@
         "added": 1786750000,
         "source": "https://github.com/Keinta15/Magisk-iOS-Emoji",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/ios-emoji/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ios-emoji/track.json"
       },
       "versions": [
         {
@@ -312,7 +312,7 @@
         "added": 1785000000,
         "source": "https://github.com/chenxiaolong/MSD",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/msd/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/msd/track.json"
       },
       "versions": [
         {
@@ -360,7 +360,7 @@
         "added": 1786750000,
         "source": "https://github.com/j-hc/revanced-magisk-module",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/music-morphe/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/music-morphe/track.json"
       },
       "versions": [
         {
@@ -410,7 +410,7 @@
         "added": 1786750000,
         "source": "https://github.com/JingMatrix/NeoZygisk",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/neozygisk/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/neozygisk/track.json"
       },
       "versions": [
         {
@@ -462,7 +462,7 @@
         "added": 1786750000,
         "source": "https://github.com/KOWX712/PlayIntegrityFix",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/playintegrityfix/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/playintegrityfix/track.json"
       },
       "versions": [
         {
@@ -511,7 +511,7 @@
         "added": 1786750000,
         "source": "https://github.com/osm0sis/PlayIntegrityFork",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/playintegrityfork/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/playintegrityfork/track.json"
       },
       "versions": [
         {
@@ -561,7 +561,7 @@
         "added": 1786750000,
         "source": "https://github.com/PerformanC/ReZygisk",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/rezygisk/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/rezygisk/track.json"
       },
       "versions": [
         {
@@ -626,7 +626,7 @@
         "added": 1786750000,
         "source": "https://github.com/sidex15/susfs4ksu-module",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/susfs4ksu/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/susfs4ksu/track.json"
       },
       "versions": [
         {
@@ -684,7 +684,7 @@
         "added": 1786750000,
         "source": "https://github.com/JingMatrix/TEESimulator",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/teesimulator/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/teesimulator/track.json"
       },
       "versions": [
         {
@@ -733,7 +733,7 @@
         "added": 1786750000,
         "source": "https://github.com/Enginex0/TEESimulator-RS",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/teesimulator-rs/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/teesimulator-rs/track.json"
       },
       "versions": [
         {
@@ -789,7 +789,7 @@
         "added": 1786750000,
         "source": "https://github.com/Enginex0/tricky-addon-enhanced",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/tricky-addon-enhanced/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/tricky-addon-enhanced/track.json"
       },
       "versions": [
         {
@@ -849,7 +849,7 @@
         "added": 1786750000,
         "source": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/tricky-addon-target-list/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/tricky-addon-target-list/track.json"
       },
       "versions": [
         {
@@ -900,7 +900,7 @@
         "added": 1786750000,
         "source": "https://github.com/JingMatrix/Vector",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/vector/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/vector/track.json"
       },
       "versions": [
         {
@@ -948,7 +948,7 @@
         "added": 1786750000,
         "source": "https://github.com/j-hc/revanced-magisk-module",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/youtube-morphe/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/youtube-morphe/track.json"
       },
       "versions": [
         {
@@ -996,7 +996,7 @@
         "added": 1786750000,
         "source": "https://github.com/snake-4/Zygisk-Assistant",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/zygisk-assistant/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/zygisk-assistant/track.json"
       },
       "versions": [
         {
@@ -1044,7 +1044,7 @@
         "added": 1786750000,
         "source": "https://github.com/j-hc/zygisk-detach",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/zygisk-detach/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/zygisk-detach/track.json"
       },
       "versions": [
         {
@@ -1096,7 +1096,7 @@
         "added": 1786750000,
         "source": "https://github.com/LSPosed/ZygiskNext",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/zygisk-next/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/zygisk-next/track.json"
       },
       "versions": [
         {
@@ -1146,7 +1146,7 @@
         "added": 1788211041,
         "source": "https://github.com/Drsexo/Frosty",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/frosty/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/frosty/track.json"
       },
       "versions": [
         {
@@ -1193,7 +1193,7 @@
         "added": 1788300697,
         "source": "https://github.com/symbuzzer/livebootmodule",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/livebootmodule/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/livebootmodule/track.json"
       },
       "versions": [
         {
@@ -1250,7 +1250,7 @@
         "added": 1792260970,
         "source": "https://github.com/MeowDump/Integrity-Box",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/integrity-box/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/integrity-box/track.json"
       },
       "versions": [
         {
@@ -1301,7 +1301,7 @@
         "added": 1792260970,
         "source": "https://github.com/MeowDump/MeowZygisk",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/meowzygisk/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/meowzygisk/track.json"
       },
       "versions": [
         {
@@ -1350,7 +1350,7 @@
         "added": 1792260970,
         "source": "https://github.com/beakthoven/TrickyStoreOSS",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/tricky_store/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/tricky_store/track.json"
       },
       "versions": [
         {
@@ -1399,7 +1399,7 @@
         "added": 1794104428,
         "source": "https://github.com/rexackermann/magisk-cpu-disable-screenoff",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/cpu-screenoff/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/cpu-screenoff/track.json"
       },
       "versions": [
         {
@@ -1454,7 +1454,7 @@
         "added": 1794104428,
         "source": "https://github.com/rexackermann/android-luks-mounter",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/android_luks_mounter/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/android_luks_mounter/track.json"
       },
       "versions": [
         {
@@ -1497,7 +1497,7 @@
         "added": 1794104428,
         "source": "https://github.com/mariayuno/TermuxSu-Magisk",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/termuxsu/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/termuxsu/track.json"
       },
       "versions": [
         {
@@ -1552,7 +1552,7 @@
         "added": 1794104428,
         "source": "https://github.com/rexackermann/imgdrive",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/imgdrive/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/imgdrive/track.json"
       },
       "versions": [
         {
@@ -1607,7 +1607,7 @@
         "added": 1794144503,
         "source": "https://github.com/5ec1cff/TrickyStore",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/tricky-store/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/tricky-store/track.json"
       },
       "versions": [
         {
@@ -1655,7 +1655,7 @@
         "added": 1794144662,
         "source": "https://github.com/qwq233/OhMyKeymint",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/oh_my_keymint/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/oh_my_keymint/track.json"
       },
       "versions": [
         {
@@ -1715,7 +1715,7 @@
         "added": 1790014583,
         "source": "https://gitlab.com/Evokerr/AlwaysStrong",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/alwaysstrong/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/alwaysstrong/track.json"
       },
       "versions": [
         {
@@ -1806,7 +1806,7 @@
         "added": 1794228531,
         "source": "https://gitlab.com/Evokerr/AlwaysStrong",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/alwaysstrong-inject/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/alwaysstrong-inject/track.json"
       },
       "versions": [
         {
@@ -1899,7 +1899,7 @@
         "added": 1794228531,
         "source": "https://gitlab.com/Evokerr/AlwaysStrong",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/alwaysstrong-nopif/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/alwaysstrong-nopif/track.json"
       },
       "versions": [
         {
@@ -1985,7 +1985,7 @@
         "added": 1795067069,
         "source": "https://github.com/mikropsoft/StevenBlock",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/stevenblock/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/stevenblock/track.json"
       },
       "versions": [
         {
@@ -2042,7 +2042,7 @@
         "added": 1795075987,
         "source": "https://github.com/RipperHybrid/AshLooper",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/ashlooper/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ashlooper/track.json"
       },
       "versions": [
         {
@@ -2091,7 +2091,7 @@
         "added": 1795862447,
         "source": "https://github.com/juliazero/OPCamera-source",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/opcamera_8t_9r/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/opcamera_8t_9r/track.json"
       },
       "versions": [
         {
@@ -2137,7 +2137,7 @@
         "added": 1795867679,
         "source": "https://github.com/zelect0r/ospl-fix",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/ospl-fix/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ospl-fix/track.json"
       },
       "versions": [
         {
@@ -2185,7 +2185,7 @@
         "added": 1795951674,
         "source": "https://github.com/zelect0r/mmfu",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/mmfu/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/mmfu/track.json"
       },
       "versions": [
         {
@@ -2237,7 +2237,7 @@
         "added": 1795962775,
         "source": "https://github.com/zelect0r/rdes",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/rdes/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/rdes/track.json"
       },
       "versions": [
         {
@@ -2287,7 +2287,7 @@
         "added": 1796717065,
         "source": "https://github.com/HSSkyBoy/NyaZygisk",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/nyazygoisk/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/nyazygoisk/track.json"
       },
       "versions": [
         {
@@ -2340,7 +2340,7 @@
         "added": 1797059016,
         "source": "https://github.com/dpejoh/specter",
         "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamrm/modules/specter/track.json"
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/specter/track.json"
       },
       "versions": [
         {

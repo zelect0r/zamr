@@ -3,7 +3,7 @@
 
 ## zamrm - zelect0r's Android Modules Repository Manager
 
-**ZAMR · Module Manager** is the companion Android app for this repository.
+**zamrm - zelect0r's Android Modules Repository Manager** is the companion Android app for this repository.
 Manage every module directly from your phone - no PC required.
 
 Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
@@ -144,11 +144,11 @@ If a module in this repository has been archived, paused, moved to a new upstrea
 
 ## Support
 
-If you find ZAMR useful and would like to support its development and maintenance, you can support me on Ko-fi.
+If you find zamrm useful and would like to support its development and maintenance, you can support me on Ko-fi.
 
 [☕️ Support zelect0r/zamr on Ko-fi](https://ko-fi.com/zelect0r)
 
-Your support helps me continue developing and maintaining ZAMR. Thank you! ❤️
+Your support helps me continue developing and maintaining zamrm. Thank you! ❤️
 
 ## Requirements
 

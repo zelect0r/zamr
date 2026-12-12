@@ -73,7 +73,7 @@ Or manually:
 In MMRL, open **Repositories → Add** and enter this base URL:
 
 ```text
-https://zelect0r.github.io/zamr/
+https://zelect0r.github.io/zamrm/
 ```
 
 Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index from the base URL automatically.
@@ -140,7 +140,7 @@ OPCamera is tracked from [juliazero/OPCamera-8t-9r](https://github.com/juliazero
 
 ## Outdated or removed modules
 
-If a module in this repository has been archived, paused, moved to a new upstream, deleted, or is no longer maintained, please report it via [GitHub Issues](https://github.com/zelect0r/zamr/issues) so the index can be updated or the module removed. Pull requests that update the affected `modules/<id>/track.json` are welcome too.
+If a module in this repository has been archived, paused, moved to a new upstream, deleted, or is no longer maintained, please report it via [GitHub Issues](https://github.com/zelect0r/zamrm/issues) so the index can be updated or the module removed. Pull requests that update the affected `modules/<id>/track.json` are welcome too.
 
 ## Support
 
@@ -166,6 +166,6 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 
 ## Links
 
-- [MMRL repository](https://zelect0r.github.io/zamr/)
+- [MMRL repository](https://zelect0r.github.io/zamrm/)
 - [Module index](json/modules.json)
-- [GitHub Issues](https://github.com/zelect0r/zamr/issues)
+- [GitHub Issues](https://github.com/zelect0r/zamrm/issues)

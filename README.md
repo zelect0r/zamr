@@ -1,5 +1,5 @@
 # zamr - zelect0r's Android Modules Repository
-![](https://raw.githubusercontent.com/zelect0r/zamr-app/main/assets/zelect0r-banner.png)
+![](https://raw.githubusercontent.com/zelect0r/zamrm/main/assets/zelect0r-banner.png)
 
 ## zamrm - zelect0r's Android Modules Repository Manager
 
@@ -22,41 +22,41 @@ Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
 
 The module index used by the app is **signed** (`json/modules.sig`); the app rejects tampered or unsigned index data.
 
-📲 **Download:** [zamrm - zelect0r's Android Modules Repository Manager](https://github.com/zelect0r/zamr-app/releases/latest) · [Screenshots](https://github.com/zelect0r/zamr-app/tree/main/screenshots)
+📲 **Download:** [zamrm - zelect0r's Android Modules Repository Manager](https://github.com/zelect0r/zamrm/releases/latest) · [Screenshots](https://github.com/zelect0r/zamrm/tree/main/screenshots)
 
 **Screenshots:**
 
 | First start | Root method | Appearance |
 | --- | --- | --- |
-| ![First start](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/01-first_start.png) | ![Root method](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/02-root_method.png) | ![Appearance](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/03-appearance.png) |
+| ![First start](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/01-first_start.png) | ![Root method](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/02-root_method.png) | ![Appearance](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/03-appearance.png) |
 
 | Settings: colors | Settings: language & safe mode | Settings: backup & root |
 | --- | --- | --- |
-| ![Colors](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/04-settings_colors.png) | ![Language & safe mode](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/05-settings_language-safe_mode.png) | ![Backup & root](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/06-settings_backup_root.png) |
+| ![Colors](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/04-settings_colors.png) | ![Language & safe mode](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/05-settings_language-safe_mode.png) | ![Backup & root](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/06-settings_backup_root.png) |
 
 | Settings: app updates | Settings: update interval | Settings: about |
 | --- | --- | --- |
-| ![App updates](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/07-settings_app_updater.png) | ![Update interval](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/08-settings_updater_interval.png) | ![About](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/09-settings_about.png) |
+| ![App updates](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/07-settings_app_updater.png) | ![Update interval](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/08-settings_updater_interval.png) | ![About](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/09-settings_about.png) |
 
 | Updates | Installed modules | Detail: installed module |
 | --- | --- | --- |
-| ![Updates](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/10-updates.png) | ![Installed modules](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/11-installes_modules.png) | ![Detail installed](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/12-detail_card_installed_module.png) |
+| ![Updates](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/10-updates.png) | ![Installed modules](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/11-installes_modules.png) | ![Detail installed](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/12-detail_card_installed_module.png) |
 
 | Detail: links & readme | WebUI | Disable module |
 | --- | --- | --- |
-| ![Links & readme](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/13-detail_card_links-readme.png) | ![WebUI](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/14-webui.png) | ![Disable](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/15-disable_module.png) |
+| ![Links & readme](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/13-detail_card_links-readme.png) | ![WebUI](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/14-webui.png) | ![Disable](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/15-disable_module.png) |
 
 | Multi-uninstall | Installed: third-party | Repo |
 | --- | --- | --- |
-| ![Multi-uninstall](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/16-multi_uninstall.png) | ![Third-party](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/17-installed_third_party.png) | ![Repo](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/18-repo.png) |
+| ![Multi-uninstall](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/16-multi_uninstall.png) | ![Third-party](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/17-installed_third_party.png) | ![Repo](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/18-repo.png) |
 
 | Repo: not installed | Repo multi-select | Install third-party |
 | --- | --- | --- |
-| ![Not installed](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/19-repo_non_installed.png) | ![Multi install](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/20-repo_multi_install.png) | ![Install third-party](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/21-install_third_party.png) |
+| ![Not installed](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/19-repo_non_installed.png) | ![Multi install](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/20-repo_multi_install.png) | ![Install third-party](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/21-install_third_party.png) |
 
 | Repo filter | Widgets |
 | --- | --- |
-| ![Filter](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/22-repo_filter.png) | ![Widgets](https://raw.githubusercontent.com/zelect0r/zamr-app/main/screenshots/23-widgets-standard_and_accent_color.png) |
+| ![Filter](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/22-repo_filter.png) | ![Widgets](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/23-widgets-standard_and_accent_color.png) |
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 

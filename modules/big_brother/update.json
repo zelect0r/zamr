@@ -1,15 +1,15 @@
 {
   "id": "big_brother",
-  "timestamp": 1796948063,
+  "timestamp": 1797108446.0,
   "versions": [
     {
-      "timestamp": 1796948063,
-      "version": "v0.6.2",
-      "versionCode": 16,
-      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip",
+      "timestamp": 1797108446,
+      "version": "v0.6.3",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip",
       "changelog": "",
-      "size": 10071271,
-      "sha256": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0"
+      "size": 10250861,
+      "sha256": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f"
     }
   ]
 }

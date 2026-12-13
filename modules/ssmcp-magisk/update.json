@@ -3,13 +3,13 @@
   "timestamp": 1797072297,
   "versions": [
     {
-      "timestamp": 1797072297,
+      "timestamp": 1797198468,
       "version": "v0.24.1",
       "versionCode": 2401,
-      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64.zip",
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.0/ssmcp-magisk-arm64-with-app.zip",
       "changelog": "",
-      "size": 2587453,
-      "sha256": "sha256:2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129"
+      "size": 12024539,
+      "sha256": "sha256:30b386164fb4ec90742ab0c0184ee286f79743824a907640962698b7a397dab0"
     }
   ]
 }

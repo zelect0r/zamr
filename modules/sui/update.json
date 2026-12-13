@@ -1,15 +1,15 @@
 {
   "id": "sui",
-  "timestamp": 1797094190,
+  "timestamp": 1770354192.0,
   "versions": [
     {
-      "timestamp": 1797094190,
-      "version": "v13.5.4.3 (603-49a1fe5-release)",
-      "versionCode": 603,
-      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_603-49a1fe5-release.zip",
+      "timestamp": 1770354192,
+      "version": "v13.5.4.3 (606-d6fb8b5-release)",
+      "versionCode": 606,
+      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_606-d6fb8b5-release.zip",
       "changelog": "",
-      "size": 1608237,
-      "sha256": "sha256:4949f02898fa806df2b8c051367e4b86e2f2e6eeb259853a3aee4f5e42218d59"
+      "size": 1607468,
+      "sha256": "sha256:536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e"
     }
   ]
 }

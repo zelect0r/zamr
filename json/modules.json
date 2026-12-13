@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797104144.6982343
+    "timestamp": 1797200337.9411366
   },
   "modules": [
     {
@@ -2465,8 +2465,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.19",
-      "versionCode": 20,
+      "version": "v0.1.20",
+      "versionCode": 21,
       "author": "Mercury Li",
       "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS",
       "added": 1797103924,
@@ -2480,7 +2480,7 @@
       "homepage": "https://github.com/lihenggui/ADBlocker",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 23356722,
+      "size": 23869630,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -2499,13 +2499,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796702286,
-          "version": "v0.1.19",
-          "versionCode": 20,
-          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip",
+          "timestamp": 1797109574,
+          "version": "v0.1.20",
+          "versionCode": 21,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.20/adblocker-v0.1.20.apk.zip",
           "changelog": "",
-          "size": 23356722,
-          "sha256": "sha256:3f00fb7de54664ed1aea2846e8cb7562aea0cd27e082913e65ab8447ee383e44"
+          "size": 23869630,
+          "sha256": "sha256:969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f"
         }
       ],
       "support": "https://github.com/lihenggui/ADBlocker/issues",
@@ -2514,8 +2514,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.6.2",
-      "versionCode": 16,
+      "version": "v0.6.3",
+      "versionCode": 17,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -2528,7 +2528,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 10071271,
+      "size": 10250861,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -2549,13 +2549,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796948063,
-          "version": "v0.6.2",
-          "versionCode": 16,
-          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip",
+          "timestamp": 1797108446,
+          "version": "v0.6.3",
+          "versionCode": 17,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip",
           "changelog": "",
-          "size": 10071271,
-          "sha256": "sha256:7399e2cdc7692e088d0de9e3c55d223ae38775207bffac1be958bca2b76b72c0"
+          "size": 10250861,
+          "sha256": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f"
         }
       ],
       "support": "https://github.com/lihenggui/bigbrother/issues",
@@ -2719,8 +2719,8 @@
     {
       "id": "rkp-mfr-auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.4.6-canary-6532815",
-      "versionCode": 1799951510,
+      "version": "v0.4.6",
+      "versionCode": 1799952749,
       "author": "Najip",
       "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
       "added": 1797103924,
@@ -2732,7 +2732,7 @@
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 152913,
+      "size": 153338,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2754,13 +2754,13 @@
       },
       "versions": [
         {
-          "timestamp": 1797090648,
-          "version": "v0.4.6-canary-6532815",
-          "versionCode": 1799951510,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6-canary-6532815-b173/rkp-mfr-auto-canary-v0.4.6-6532815.zip",
+          "timestamp": 1797164944,
+          "version": "v0.4.6",
+          "versionCode": 1799952749,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6/rkp-mfr-auto-v0.4.6.zip",
           "changelog": "",
-          "size": 152913,
-          "sha256": "sha256:7c51f064fed471b8d90f54e9a4be71ce40dbe18f7e4ffa401e7f185527daa477"
+          "size": 153338,
+          "sha256": "sha256:a6a89092b9091ebce02675d190e6f3dcdb2409a0b300e9f5869e7d8a0461cb35"
         }
       ],
       "support": "https://github.com/Najip/RKP-Mfr-Auto-Match/issues",
@@ -2926,7 +2926,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 2587453,
+      "size": 12024539,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -2944,13 +2944,13 @@
       },
       "versions": [
         {
-          "timestamp": 1797072297,
+          "timestamp": 1797198468,
           "version": "v0.24.1",
           "versionCode": 2401,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64.zip",
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.0/ssmcp-magisk-arm64-with-app.zip",
           "changelog": "",
-          "size": 2587453,
-          "sha256": "sha256:2bf641ab08dcdbc31eb55d95fa856ee344394066c2d3d153dd619bf6c3152129"
+          "size": 12024539,
+          "sha256": "sha256:30b386164fb4ec90742ab0c0184ee286f79743824a907640962698b7a397dab0"
         }
       ],
       "support": "https://github.com/LIghtJUNction/ssmcp/issues",
@@ -3106,8 +3106,8 @@
     {
       "id": "fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.241 (241-8e6f1a1-release)",
-      "versionCode": 241,
+      "version": "1.242 (242-16365fb-release)",
+      "versionCode": 242,
       "author": "XiaoTong",
       "description": "Hides /sdcard paths per-UID in MediaProvider's FUSE filesystem",
       "added": 1797103924,
@@ -3119,7 +3119,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 7481882,
+      "size": 7498266,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -3142,13 +3142,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796998643,
-          "version": "1.241 (241-8e6f1a1-release)",
-          "versionCode": 241,
-          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
+          "timestamp": 1797157038,
+          "version": "1.242 (242-16365fb-release)",
+          "versionCode": 242,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v242/FuseHide-1.242_242-16365fb-release.zip",
           "changelog": "",
-          "size": 7481882,
-          "sha256": "sha256:6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93"
+          "size": 7498266,
+          "sha256": "sha256:b5e79383e439523c28daad3463fa5987f0687845d83ee3d611486500ba4baf9f"
         }
       ],
       "support": "https://github.com/XiaoTong6666/FuseHide/issues",
@@ -3157,8 +3157,8 @@
     {
       "id": "sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (603-49a1fe5-release)",
-      "versionCode": 603,
+      "version": "v13.5.4.3 (606-d6fb8b5-release)",
+      "versionCode": 606,
       "author": "Sui Contributors",
       "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
       "added": 1797103924,
@@ -3170,7 +3170,7 @@
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1608237,
+      "size": 1607468,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -3193,13 +3193,13 @@
       },
       "versions": [
         {
-          "timestamp": 1797094190,
-          "version": "v13.5.4.3 (603-49a1fe5-release)",
-          "versionCode": 603,
-          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_603-49a1fe5-release.zip",
+          "timestamp": 1770354192,
+          "version": "v13.5.4.3 (606-d6fb8b5-release)",
+          "versionCode": 606,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_606-d6fb8b5-release.zip",
           "changelog": "",
-          "size": 1608237,
-          "sha256": "sha256:4949f02898fa806df2b8c051367e4b86e2f2e6eeb259853a3aee4f5e42218d59"
+          "size": 1607468,
+          "sha256": "sha256:536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e"
         }
       ],
       "support": "https://github.com/XiaoTong6666/Sui/issues",

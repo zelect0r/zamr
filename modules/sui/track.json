@@ -1,17 +1,16 @@
 {
   "id": "sui",
-  "update_to": "https://github.com/XiaoTong6666/Sui.git",
   "enable": true,
   "verified": true,
-  "added": 1797103924,
+  "update_to": "https://github.com/XiaoTong6666/Sui.git",
+  "license": "GPL-3.0",
   "homepage": "https://github.com/XiaoTong6666/Sui",
   "source": "https://github.com/XiaoTong6666/Sui",
-  "license": "GPL-3.0",
+  "maxApi": 36,
   "category": "Zygisk",
   "categories": [
     "Zygisk"
   ],
-  "maxApi": 36,
   "arch": [
     "arm64-v8a"
   ],
@@ -19,5 +18,8 @@
     "github": {
       "source": "releases"
     }
-  }
+  },
+  "added": 1797103924,
+  "last_update": 1770354192.0,
+  "versions": 1
 }

@@ -1,15 +1,15 @@
 {
   "id": "fusehide",
-  "timestamp": 1796998643,
+  "timestamp": 1797157038.0,
   "versions": [
     {
-      "timestamp": 1796998643,
-      "version": "1.241 (241-8e6f1a1-release)",
-      "versionCode": 241,
-      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
+      "timestamp": 1797157038,
+      "version": "1.242 (242-16365fb-release)",
+      "versionCode": 242,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v242/FuseHide-1.242_242-16365fb-release.zip",
       "changelog": "",
-      "size": 7481882,
-      "sha256": "sha256:6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93"
+      "size": 7498266,
+      "sha256": "sha256:b5e79383e439523c28daad3463fa5987f0687845d83ee3d611486500ba4baf9f"
     }
   ]
 }

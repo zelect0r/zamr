@@ -176,6 +176,19 @@ def module_keywords(module_id: str):
     return [k.lower() for k in candidates if k]
 
 
+def module_tokens(module_id: str):
+    """Significant words of a module id, split on separators.
+
+    Used as a fallback when no id-derived keyword appears as a contiguous
+    substring of an asset name, e.g. `opcamera_8t_9r` vs the asset
+    `OPCamera-v1.1.10-8T-9R.zip` where the version sits between the brand and
+    the device tokens. Returns all words of length >= 2; the caller requires
+    every token to appear as its own word in the asset name.
+    """
+    parts = re.split(r"[^a-z0-9]+", module_id.lower())
+    return [p for p in parts if len(p) >= 2]
+
+
 def pick_asset(
     module_id: str,
     assets,
@@ -235,6 +248,22 @@ def pick_asset(
         scored.append((score, asset.get("updated_at", ""), asset))
 
     scored.sort(key=lambda t: (t[0], t[1]), reverse=True)
+    if scored[0][0] <= 0 and not require_module_match:
+        # Substring matching failed: upstream may name assets with the version
+        # between the brand and device tokens (e.g. OPCamera-v1.1.10-8T-9R.zip
+        # for `opcamera_8t_9r`). Fall back to requiring every significant token
+        # of the module id to appear as its own word in the asset name. Multi-app
+        # upstreams stay strict: they must never pick a sibling artifact.
+        tokens = module_tokens(module_id)
+        if tokens:
+            for asset in zips:
+                name = asset["name"].lower()
+                if all(
+                    re.search(r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])", name)
+                    for t in tokens
+                ):
+                    scored.append((50, asset.get("updated_at", ""), asset))
+            scored.sort(key=lambda t: (t[0], t[1]), reverse=True)
     if scored[0][0] <= 0:
         # No evidence this asset belongs to the module: never pick a sibling
         # app's artifact from a shared upstream release.

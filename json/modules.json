@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797200337.9411366
+    "timestamp": 1797201005.2961602
   },
   "modules": [
     {
@@ -1815,8 +1815,7 @@
           "versionCode": 1061,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-inject.zip",
           "changelog": "",
-          "size": 5094039,
-          "sha256": "6ec79a881bc5e9ec1f89fe03cad9fe6c958e09f967fd8a800ef6575384fc8837"
+          "size": 5094039
         },
         {
           "timestamp": 1794258855,
@@ -1824,8 +1823,7 @@
           "versionCode": 106,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6/AlwaysStrong-v1.0.6-inject.zip",
           "changelog": "",
-          "size": 5088450,
-          "sha256": "ef3e9914bdcf70e6a5d217e712ea94aae12adebe87ff659ebcf8726de0314722"
+          "size": 5088450
         },
         {
           "timestamp": 1792108800,
@@ -1833,8 +1831,7 @@
           "versionCode": 105,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.5-r2/AlwaysStrong-v1.0.5-inject.zip",
           "changelog": "",
-          "size": 5071434,
-          "sha256": "8109e476af9ee7a3ce838ac0db41142d28f2dd8a294dc890c2ac3d9b57615828"
+          "size": 5071434
         },
         {
           "timestamp": 1788652800,
@@ -1842,8 +1839,7 @@
           "versionCode": 104,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.4/AlwaysStrong-v1.0.4-inject.zip",
           "changelog": "",
-          "size": 4669526,
-          "sha256": "834de90f17c38ecc33aa22be970e9ec8ec929ada930749cad9f0ba7512761079"
+          "size": 4669526
         },
         {
           "timestamp": 1786752000,
@@ -1851,8 +1847,7 @@
           "versionCode": 103,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.3/AlwaysStrong-v1.0.3-inject.zip",
           "changelog": "",
-          "size": 4620141,
-          "sha256": "58a295a2f16797d6c1b009d64a41de772cf452a19dc5d6612f25698770aac591"
+          "size": 4620141
         }
       ]
     },
@@ -1908,8 +1903,7 @@
           "versionCode": 1061,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-nopif.zip",
           "changelog": "",
-          "size": 4993985,
-          "sha256": "f216d8511c99f3e066675c7dd72b34c60c9ad20d3e647b06f2bcfa96351b19ba"
+          "size": 4993985
         },
         {
           "timestamp": 1794258855,
@@ -1917,8 +1911,7 @@
           "versionCode": 106,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6/AlwaysStrong-v1.0.6-nopif.zip",
           "changelog": "",
-          "size": 4988396,
-          "sha256": "bd017cde48fe394c093d28a5d31ea05fb10fff4c27238c48404da6aad2999d2b"
+          "size": 4988396
         },
         {
           "timestamp": 1792108800,
@@ -1926,8 +1919,7 @@
           "versionCode": 105,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.5-r2/AlwaysStrong-v1.0.5-nopif.zip",
           "changelog": "",
-          "size": 4972085,
-          "sha256": "a827f1edec08c7e91cbb51d229e1753b0254b3b262350ebd6b015c78fd2a4e9c"
+          "size": 4972085
         },
         {
           "timestamp": 1788652800,
@@ -1935,8 +1927,7 @@
           "versionCode": 104,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.4/AlwaysStrong-v1.0.4-nopif.zip",
           "changelog": "",
-          "size": 4590097,
-          "sha256": "8987a6858e682f96a7e2d3bc6089c5ba3488b6a79fb88c830eb516350315675d"
+          "size": 4590097
         }
       ]
     },
@@ -2059,8 +2050,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "1.1.7",
-      "versionCode": 124,
+      "version": "1.1.10",
+      "versionCode": 127,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -2076,7 +2067,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 348115113,
+      "size": 348114360,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2095,13 +2086,13 @@
       },
       "versions": [
         {
-          "timestamp": 1796547906,
-          "version": "1.1.7",
-          "versionCode": 124,
-          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.7/OPCamera-v1.1.7-8T-9R.zip",
+          "timestamp": 1797200133,
+          "version": "1.1.10",
+          "versionCode": 127,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.10/OPCamera-v1.1.10-8T-9R.zip",
           "changelog": "",
-          "size": 348115113,
-          "sha256": "sha256:edf8f24f6cdf204fbc4cc66ec66d82107f17a3f4aaa6d6b4af084ad1668022ac"
+          "size": 348114360,
+          "sha256": "sha256:a8462c21dbba0d46a5a25ddb99b9f4cccd194c6082d4c0bfe2fbe20477a2ddc2"
         }
       ],
       "readme": "https://raw.githubusercontent.com/juliazero/OPCamera-source/main/README.md"

@@ -1,7 +1,16 @@
 {
   "id": "android_luks_mounter",
-  "timestamp": 1796641924.0,
+  "timestamp": 1797267738.0,
   "versions": [
+    {
+      "timestamp": 1797267738,
+      "version": "v1.5.90",
+      "versionCode": 1590,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.90/android-luks-mounter-v1.5.90.zip",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 1eeecf62e49718f46a3d3c2b2e8faaffd4310dac73c28c28ba096c7ee781220e  android-luks-mounter-v1.5.90.zip\n",
+      "size": 47641,
+      "prerelease": false
+    },
     {
       "timestamp": 1796641924,
       "version": "v1.5.89",
@@ -9,8 +18,7 @@
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
       "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4  android-luks-mounter-v1.5.89.zip\n",
       "size": 47642,
-      "prerelease": false,
-      "sha256": "sha256:0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
+      "prerelease": false
     },
     {
       "timestamp": 1796037505,
@@ -364,6 +372,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.5.89",
-  "versionCode": 1589
+  "version": "v1.5.90",
+  "versionCode": 1590
 }

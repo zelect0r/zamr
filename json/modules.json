@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797262529.9690843
+    "timestamp": 1797269759.5199955
   },
   "modules": [
     {
@@ -1668,8 +1668,8 @@
     {
       "id": "music-morphe",
       "name": "Music Morphe",
-      "version": "v9.35.54 (patches 2.5.0.mpp)",
-      "versionCode": 20221133,
+      "version": "v9.35.54 (patches 2.6.0.mpp)",
+      "versionCode": 20221137,
       "author": "j-hc",
       "description": "Music Morphe module",
       "added": 1786750000,
@@ -1681,7 +1681,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 73119670,
+      "size": 73714927,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -1701,8 +1701,17 @@
       },
       "versions": [
         {
+          "timestamp": 1797264786,
+          "version": "v9.35.54 (patches 2.6.0.mpp)",
+          "versionCode": 20221137,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221137/music-morphe-module-v9.35.54-arm64-v8a.zip",
+          "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.50.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.2.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.2)\n\nPatches: MorpheApp/morphe-patches/patches-2.6.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp    ",
+          "size": 73714927,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796400489,
-          "version": "v9.35.54 (patches 2.5.0.mpp)",
+          "version": "20221133",
           "versionCode": 20221133,
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/music-morphe-module-v9.35.54-arm64-v8a.zip",
           "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.5.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp  \nPatches: crimera/piko/patches-3.12.0-dev.7.mpp    ",
@@ -3440,8 +3449,8 @@
     {
       "id": "youtube-morphe",
       "name": "YouTube Morphe",
-      "version": "v21.35.448 (patches 2.5.0.mpp)",
-      "versionCode": 20221133,
+      "version": "v21.35.448 (patches 2.6.0.mpp)",
+      "versionCode": 20221137,
       "author": "j-hc",
       "description": "YouTube Morphe module",
       "added": 1786750000,
@@ -3453,7 +3462,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 245248944,
+      "size": 245813577,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -3473,8 +3482,17 @@
       },
       "versions": [
         {
+          "timestamp": 1797264786,
+          "version": "v21.35.448 (patches 2.6.0.mpp)",
+          "versionCode": 20221137,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221137/youtube-morphe-module-v21.35.448-all.zip",
+          "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.50.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.2.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.2)\n\nPatches: MorpheApp/morphe-patches/patches-2.6.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp    ",
+          "size": 245813577,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796400489,
-          "version": "v21.35.448 (patches 2.5.0.mpp)",
+          "version": "20221133",
           "versionCode": 20221133,
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/youtube-morphe-module-v21.35.448-all.zip",
           "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.5.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp  \nPatches: crimera/piko/patches-3.12.0-dev.7.mpp    ",
@@ -5145,8 +5163,8 @@
     {
       "id": "android_luks_mounter",
       "name": "Android LUKS Mounter",
-      "version": "v1.5.89",
-      "versionCode": 1589,
+      "version": "v1.5.90",
+      "versionCode": 1590,
       "author": "Rex Ackermann",
       "description": "Professional storage management for LUKS and plain drives on Android. Supports auto-mounting, Termux integration, and more.",
       "added": 1794104428,
@@ -5159,7 +5177,7 @@
       "license": "MIT",
       "verified": false,
       "readme": "https://raw.githubusercontent.com/rexackermann/android-luks-mounter/main/README.md",
-      "size": 47642,
+      "size": 47641,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -5181,14 +5199,22 @@
       },
       "versions": [
         {
+          "timestamp": 1797267738,
+          "version": "v1.5.90",
+          "versionCode": 1590,
+          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.90/android-luks-mounter-v1.5.90.zip",
+          "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 1eeecf62e49718f46a3d3c2b2e8faaffd4310dac73c28c28ba096c7ee781220e  android-luks-mounter-v1.5.90.zip\n",
+          "size": 47641,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796641924,
           "version": "v1.5.89",
           "versionCode": 1589,
           "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
           "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4  android-luks-mounter-v1.5.89.zip\n",
           "size": 47642,
-          "prerelease": false,
-          "sha256": "sha256:0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
+          "prerelease": false
         },
         {
           "timestamp": 1796037505,

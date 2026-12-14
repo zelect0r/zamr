@@ -1,10 +1,19 @@
 {
   "id": "youtube-morphe",
-  "timestamp": 1796400489.0,
+  "timestamp": 1797264786.0,
   "versions": [
     {
+      "timestamp": 1797264786,
+      "version": "v21.35.448 (patches 2.6.0.mpp)",
+      "versionCode": 20221137,
+      "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221137/youtube-morphe-module-v21.35.448-all.zip",
+      "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.50.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.2.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.2)\n\nPatches: MorpheApp/morphe-patches/patches-2.6.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp    ",
+      "size": 245813577,
+      "prerelease": false
+    },
+    {
       "timestamp": 1796400489,
-      "version": "v21.35.448 (patches 2.5.0.mpp)",
+      "version": "20221133",
       "versionCode": 20221133,
       "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/youtube-morphe-module-v21.35.448-all.zip",
       "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.5.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp  \nPatches: crimera/piko/patches-3.12.0-dev.7.mpp    ",
@@ -165,6 +174,6 @@
       "prerelease": false
     }
   ],
-  "version": "v21.35.448 (patches 2.5.0.mpp)",
-  "versionCode": 20221133
+  "version": "v21.35.448 (patches 2.6.0.mpp)",
+  "versionCode": 20221137
 }

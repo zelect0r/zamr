@@ -1,67 +1,4 @@
 # zamr - zelect0r's Android Modules Repository
-![](https://raw.githubusercontent.com/zelect0r/zamrm/main/assets/zelect0r-banner.png)
-
-## zamrm - zelect0r's Android Modules Repository Manager
-
-**zamrm - zelect0r's Android Modules Repository Manager** is the companion Android app for this repository.
-Manage every module directly from your phone - no PC required.
-
-Works with **Magisk**, **KernelSU** and **APatch** (Android 8+).
-
-**Highlights:**
-
-- Browse and search the repo with category filters and sorting (installed first, name, recent, size)
-- Install, update, re-install or uninstall modules with per-module download progress and a compatibility check (API level, ABI, conflicts) before flashing
-- Every module download is verified against its published SHA-256 hash; the app also verifies its own app updates (release digest + signing certificate)
-- Multi-select batch operations: install/update, enable/disable, uninstall
-- Open module **WebUIs** in-app (KernelSU/APatch-style `ksu` bridge) and run module actions
-- Back up module data as `tar.gz`, export the installed list as JSON, view Magisk/KernelSU/APatch and module logs
-- **Safe mode** with bootloop protection - if the device fails to boot 3 times, all modules are re-enabled automatically
-- In-app updater: checks GitHub releases automatically (every 6 h) and on demand, shows the changelog, downloads and installs updates
-- Offline cache, Material You colors, AMOLED/dark/light themes
-
-The module index used by the app is **signed** (`json/modules.sig`); the app rejects tampered or unsigned index data.
-
-📲 **Download:** [zamrm - zelect0r's Android Modules Repository Manager](https://github.com/zelect0r/zamrm/releases/latest) · [Screenshots](https://github.com/zelect0r/zamrm/tree/main/screenshots)
-
-**Screenshots:**
-
-| Home |
-| --- |
-| ![Home](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/00-home_tab_zamrm.png) |
-
-| First start | Root method | Appearance |
-| --- | --- | --- |
-| ![First start](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/01-first_start.png) | ![Root method](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/02-root_method.png) | ![Appearance](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/03-appearance.png) |
-
-| Settings: colors | Settings: language & safe mode | Settings: backup & root |
-| --- | --- | --- |
-| ![Colors](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/04-settings_colors.png) | ![Language & safe mode](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/05-settings_language-safe_mode.png) | ![Backup & root](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/06-settings_backup_root.png) |
-
-| Settings: app updates | Settings: update interval | Settings: about |
-| --- | --- | --- |
-| ![App updates](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/07-settings_app_updater.png) | ![Update interval](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/08-settings_updater_interval.png) | ![About](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/09-settings_about.png) |
-
-| Updates | Installed modules | Detail: installed module |
-| --- | --- | --- |
-| ![Updates](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/10-updates.png) | ![Installed modules](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/11-installes_modules.png) | ![Detail installed](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/12-detail_card_installed_module.png) |
-
-| Detail: links & readme | WebUI | Disable module |
-| --- | --- | --- |
-| ![Links & readme](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/13-detail_card_links-readme.png) | ![WebUI](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/14-webui.png) | ![Disable](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/15-disable_module.png) |
-
-| Multi-uninstall | Installed: third-party | Repo |
-| --- | --- | --- |
-| ![Multi-uninstall](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/16-multi_uninstall.png) | ![Third-party](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/17-installed_third_party.png) | ![Repo](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/18-repo.png) |
-
-| Repo: not installed | Repo multi-select | Install third-party |
-| --- | --- | --- |
-| ![Not installed](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/19-repo_non_installed.png) | ![Multi install](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/20-repo_multi_install.png) | ![Install third-party](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/21-install_third_party.png) |
-
-| Repo filter | Widgets |
-| --- | --- |
-| ![Filter](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/22-repo_filter.png) | ![Widgets](https://raw.githubusercontent.com/zelect0r/zamrm/main/screenshots/23-widgets-standard_and_accent_color.png) |
-
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
 ## Add to MMRL
@@ -100,7 +37,7 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 ## Included modules
 
-The MMRL index currently publishes 60 modules:
+The MMRL index currently publishes 61 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk), [FuseHide](https://github.com/XiaoTong6666/FuseHide), and [Sui](https://github.com/XiaoTong6666/Sui)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -152,11 +89,11 @@ If a module in this repository has been archived, paused, moved to a new upstrea
 
 ## Support
 
-If you find zamrm useful and would like to support its development and maintenance, you can support me on Ko-fi.
+If you find this repository useful and would like to support its development and maintenance, you can support me on Ko-fi.
 
 [☕️ Support zelect0r/zamr on Ko-fi](https://ko-fi.com/zelect0r)
 
-Your support helps me continue developing and maintaining zamrm. Thank you! ❤️
+Your support helps me continue developing and maintaining zamr. Thank you! ❤️
 
 ## Requirements
 

@@ -3,7 +3,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 
 ## Add to MMRL
 
-> **MMRL:** Please use [MMRL v34016](https://github.com/MMRLApp/MMRL/releases/tag/v34016). Other MMRL versions are currently broken.
+> **MMRL:** Please use [MMRL](https://github.com/MMRLApp/MMRL) to manage your module with this repository.
 
 The repository selection feature has finally been added to MMRL.
 Open MMRL, tap "repos", tap "Explore more repos",

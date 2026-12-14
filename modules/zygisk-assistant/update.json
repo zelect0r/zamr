@@ -6,7 +6,7 @@
       "version": "v2.1.4",
       "versionCode": 1013,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.4/Zygisk-Assistant-v2.1.4-1013f8a-release.zip",
-      "changelog": "",
+      "changelog": "Fixed a problem causing Zygisk Assistant to be detectable.\r\nUpdated prop scripts.\r\nCompiled with a newer compiler.",
       "size": 392961,
       "prerelease": false
     },
@@ -15,7 +15,7 @@
       "version": "v2.1.3",
       "versionCode": 213,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.3/Zygisk-Assistant-v2.1.3-7b35d36-release.zip",
-      "changelog": "",
+      "changelog": "Restored Shamiko v1.1.1 compatibility.\r\nFixed bootloop on some Xiaomi devices.\r\nRemoved unnecessary mount ID regeneration.",
       "size": 396665,
       "prerelease": false
     },
@@ -24,7 +24,7 @@
       "version": "v2.1.2",
       "versionCode": 212,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.2/Zygisk-Assistant-v2.1.2-8878c9f-release.zip",
-      "changelog": "",
+      "changelog": "Added scripts to reset sensitive props, thanks to @osm0sis!",
       "size": 396400,
       "prerelease": false
     },
@@ -33,7 +33,7 @@
       "version": "v2.1.1",
       "versionCode": 211,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.1/Zygisk-Assistant-v2.1.1-8c1d7f5-release.zip",
-      "changelog": "",
+      "changelog": "> [!NOTE]  \r\n> This release should solve LSPosed mount detection for uninjected apps.\r\n\r\nAdded prop hiding! 🎉\r\nAdded FD reopener, might solve some issues.\r\nChanged mount detection logic to include bind mounts on KSU.",
       "size": 392539,
       "prerelease": false
     },
@@ -42,7 +42,7 @@
       "version": "v2.1.0",
       "versionCode": 210,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.0/Zygisk-Assistant-v2.1.0-72f96df-release.zip",
-      "changelog": "",
+      "changelog": "Added Zygisk hide for Magisk 27.0.\r\nFixed bind mount hiding. ReVanced is fully hidden now.\r\nAll Systemless Hosts modules are hidden now.\r\nFixed compatibility issues with other modules. (Possibly PIF too?)",
       "size": 359603,
       "prerelease": false
     },
@@ -51,7 +51,7 @@
       "version": "v2.0.4",
       "versionCode": 204,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.0.4/Zygisk-Assistant-v2.0.4-7ec3214-release.zip",
-      "changelog": "",
+      "changelog": "Fixed a problem related to mount namespaces that was causing other apps to malfunction.",
       "size": 290943,
       "prerelease": false
     },
@@ -60,7 +60,7 @@
       "version": "v2.0.3",
       "versionCode": 203,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.0.3/Zygisk-Assistant-v2.0.3-fe05fbd-release.zip",
-      "changelog": "",
+      "changelog": "Bind mounts are also hidden now so you can use a lot more modules without triggering root detection.",
       "size": 281380,
       "prerelease": false
     },
@@ -69,11 +69,11 @@
       "version": "v2.0.2",
       "versionCode": 202,
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.0.2/Zygisk-Assistant-v2.0.2-aa9a8a0-release.zip",
-      "changelog": "",
+      "changelog": "Hotfix for a problem preventing installation on Magisk",
       "size": 259863,
       "prerelease": false
     }
   ],
   "version": "v2.1.4",
-  "versionCode": 214
+  "versionCode": 1013
 }

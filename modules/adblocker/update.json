@@ -7,7 +7,7 @@
       "version": "v0.1.20",
       "versionCode": 21,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.20/adblocker-v0.1.20.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Copy the current Activity screenshots to the store listings by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/139\n* Update serde past its yanked release by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/141\n* Add a workflow that regenerates the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/140\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/142\n* Keep a test's fork from reordering other tests' close events by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/143\n* Preserve VPN forwarding decisions under load and reduce TCP scans by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/145\n* Keep active rules in sync with list changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/144\n* Bound encrypted DNS failover and reuse verified connections per route by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/146\n* Load larger filter subscriptions and confirm each active copy by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/147\n* Separate recorded filtering decisions from current rule tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/148\n* Build and test scoped rules from recorded requests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/149\n* Allow temporary filtering exceptions for the recorded app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/150\n* Show how each app’s traffic was filtered over seven days by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/151\n* Filter app-directed DNS in the VPN and show lookup results in Activity by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/152\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/153\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.19...v0.1.20",
       "size": 23869630,
       "prerelease": false,
       "sha256": "sha256:969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f"
@@ -17,7 +17,7 @@
       "version": "v0.1.19",
       "versionCode": 119,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Surface outdated root module status in Settings and detach service.sh by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/124\n* Add responsive home screen widget by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/125\n* Update dependencies and serde_json for two advisories by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/138\n* Keep only README Chinese screenshot tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/123\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.18...v0.1.19",
       "size": 23356722,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v0.1.18",
       "versionCode": 118,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.18/adblocker-v0.1.18.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Move DNS, stealth, and userscript settings into dedicated sub-screens by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/121\n* Add User apps scope, smooth scope switching, and CI screenshot workflow by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/122\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.17...v0.1.18",
       "size": 22276521,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v0.1.17",
       "versionCode": 117,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.17/adblocker-v0.1.17.apk.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.16...v0.1.17",
       "size": 22147957,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v0.1.16",
       "versionCode": 116,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.16/adblocker-v0.1.16.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Run initial filter list downloads in the background without blocking onboarding by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/112\n* Bump rust-toolchain from 1.100.0 to 1.100.1 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/113\n* Bump EmbarkStudios/cargo-deny-action from 2.1.3 to 2.1.4 in the actions group across 1 directory by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/116\n* Bump hyper from 1.12.0 to 1.13.0 in /fuzz by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/114\n* Bump hyper from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/117\n* Bump anyhow from 1.0.104 to 1.0.105 by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/118\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.15...v0.1.16",
       "size": 22144409,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v0.1.15",
       "versionCode": 115,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.15/adblocker-v0.1.15.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Show accurate loading and update status for DNS, privacy and proxy settings by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/111\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.14...v0.1.15",
       "size": 22094145,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v0.1.14",
       "versionCode": 114,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.14/adblocker-v0.1.14.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Show the VPN start step when All apps is chosen in setup by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/93\n* Update VPN upstream DNS servers without rebuilding the tunnel by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/96\n* Fall back per app when a VPN app rejects the user certificate by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/94\n* Pass server-first non-web TCP connections through without waiting by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/95\n* Exclude link-local, multicast and broadcast routes from the VPN by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/97\n* Extract VPN trust and connection peek helpers and share engine paths by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/98\n* Decompress gzip, deflate and brotli responses for filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/100\n* Add per-app HTTPS and cosmetic overrides and user HTTPS exclusions by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/101\n* Add local configuration backup export and atomic restore by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/102\n* Add activity ring buffer, local filter list import and rule authoring tools by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/103\n* Add encrypted upstream DNS, CNAME uncloaking and block response modes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/104\n* Add opt-in Stealth tracking protection and local userscripts by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/105\n* Add VPN-mode outbound proxy chaining over SOCKS5 and HTTP CONNECT by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/106\n* Reorganize documentation for current architecture and capabilities by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/107\n* Tighten documentation prose and clarify Root vs. VPN choice by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/108\n* Update Public Suffix List to psl 2.1.267 by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/109\n* Isolate decoder permit test from global semaphore contention by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/110\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.13...v0.1.14",
       "size": 22092069,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v0.1.13",
       "versionCode": 113,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.13/adblocker-v0.1.13.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Prepare the app for more languages by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/72\n* Add Traditional Chinese by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/73\n* Take plural categories from Android lint's data by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/74\n* Add ten languages by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/75\n* Say what leaves the device and which permission is needed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/76\n* Add a Simplified Chinese README by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/77\n* Describe the app in the store in every shipped language by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/78\n* Compile each rule once when several lists carry it by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/79\n* Move the host pattern helpers out of the rule module by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/80\n* Release the list texts before compiling the request matcher by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/81\n* Move the request row out of the activity screen by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/83\n* Move tag closing out of the HTML filter by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/84\n* Move store cleanup out of the trust module by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/85\n* Move routing and chain helpers out of the rules module by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/86\n* Allow a blocked host from the request sheet by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/82\n* Keep an IPv6 exception from opening every host to an app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/87\n* Keep a bounded app exception from opening every host by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/88\n* Offer to allow a blocked IPv6 address by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/89\n* Remove my rule from the request sheet, with undo by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/90\n* Reorganize and polish the English and Chinese READMEs by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/91\n* Update Fastlane store descriptions and screenshots by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/92\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.12...v0.1.13",
       "size": 20462033,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v0.1.12",
       "versionCode": 112,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.12/adblocker-v0.1.12.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Fix core security, soundness, and reliability defects by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/63\n* Reduce core filtering and VPN socket overhead by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/64\n* Expand parser fuzz coverage by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/65\n* Fix Android runtime, VPN lifecycle, and pin hook defects by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/66\n* Optimize Android UI, APK size, and returning-user startup by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/67\n* Add issue templates, pull request template, and code of conduct by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/68\n* Bump androidGradlePlugin from 9.5.2 to 9.5.3 in /android by @dependabot[bot] in https://github.com/lihenggui/ADBlocker/pull/70\n* Add a script that updates the public suffix list by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/71\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.11...v0.1.12",
       "size": 19840049,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v0.1.11",
       "versionCode": 111,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.11/adblocker-v0.1.11.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Add fuzz targets for the parsers of responses and lists by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/56\n* Wait for a rule to be in use before the device checks rely on it by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/58\n* Match rules against the host a request names, however it spells it by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/57\n* Take $xmlprune out by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/59\n* Follow the files a list includes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/60\n* Turn regional lists on by the device's region as well as its language by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/61\n* Add anti-AD to the lists that are on for Chinese devices by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/62\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.10...v0.1.11",
       "size": 20227682,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v0.1.10",
       "versionCode": 110,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.10/adblocker-v0.1.10.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Apply $app rules that name apps by a prefix or an expression by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/30\n* Judge a request again when its response says what it is by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/31\n* Read every rule in one place by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/32\n* Apply AdGuard's scriptlet and style rules and take its Android lists by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/33\n* Say that settings were not transferred only when some were by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/34\n* Keep a moved list's copy until its replacement is downloaded by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/35\n* Hide page elements unless the user turns it off by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/36\n* Keep the signature of emitAbort as declared by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/38\n* Run the JavaScript rules of trusted lists and of the user by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/37\n* Cut out of pages the elements that HTML filtering rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/39\n* Answer a request with the resource its $redirect rule names by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/40\n* Apply rules with $denyallow by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/41\n* Refuse and pass connections by the address that $network rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/42\n* Remove the headers that $removeheader rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/43\n* Remove from playlists the segments that $hls rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/44\n* Honour the conditions in lists and take uBlock Origin's builds by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/45\n* Change a request's URL as $urltransform rules say by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/46\n* Add the policies that $csp rules name to pages by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/47\n* Send a request without the parameters $removeparam rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/48\n* Suppress and shorten the cookies that $cookie rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/49\n* Remove from XML responses what $xmlprune rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/50\n* Say why a rule is not applied by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/51\n* Test the parsers with generated input and pin what the matcher does by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/52\n* Fix the defects found by review by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/53\n* Give each kind of rule one way through the reader by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/54\n* Answer common setup questions in the FAQ by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/55\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.9...v0.1.10",
       "size": 20359641,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v0.1.9",
       "versionCode": 19,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.9/adblocker-v0.1.9.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Refuse a blocked host before its requests unless an exception is for it by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/27\n* Change the responses that $replace rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/28\n* Remove from JSON responses what $jsonprune rules name by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/29\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.8...v0.1.9",
       "size": 18435641,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v0.1.8",
       "versionCode": 18,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.8/adblocker-v0.1.8.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Set up root mode from the app with root alone by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/23\n* Judge requests without a page as AdGuard does, and fix setup without root by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/26\n* Package native libraries only for the ABIs the engine is built for by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/25\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.7...v0.1.8",
       "size": 17844121,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v0.1.7",
       "versionCode": 17,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.7/adblocker-v0.1.7.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Give R8 a fixed thread pool by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/22\n* Leave the rules for apps out for a shared UID by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/24\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.6...v0.1.7",
       "size": 17821886,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v0.1.5",
       "versionCode": 15,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.5/adblocker-v0.1.5.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Name source paths in native code from fixed roots by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/19\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.4...v0.1.5",
       "size": 17732918,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v0.1.4",
       "versionCode": 14,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.4/adblocker-v0.1.4.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Build releases with one Rust release and one NDK by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/16\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.3...v0.1.4",
       "size": 17733942,
       "prerelease": false
     },
@@ -152,7 +152,7 @@
       "version": "v0.1.3",
       "versionCode": 13,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.3/adblocker-v0.1.3.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Publish the package under an APK's name as well by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/12\n* Say which of the release's two packages KernelSU Modules takes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/13\n* Compress the native libraries in the APK by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/14\n* Read the public suffix list as data by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/15\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.2...v0.1.3",
       "size": 17736150,
       "prerelease": false
     },
@@ -161,7 +161,7 @@
       "version": "v0.1.2",
       "versionCode": 12,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.2/adblocker-v0.1.2.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Prepare the app for F-Droid by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/10\n* Leave the contributors' notes out of the module by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/11\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.1...v0.1.2",
       "size": 29343888,
       "prerelease": false
     },
@@ -170,7 +170,7 @@
       "version": "v0.1.1",
       "versionCode": 11,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.1/adblocker-v0.1.1.apk.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Keep the user's certificate store readable by every app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/8\n* Release 0.1.1 by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/9\n\n## New Contributors\n* @lihenggui made their first contribution in https://github.com/lihenggui/ADBlocker/pull/8\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.0...v0.1.1",
       "size": 29357475,
       "prerelease": false
     },
@@ -179,11 +179,11 @@
       "version": "v0.1.0",
       "versionCode": 10,
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.0/adblocker-v0.1.0.apk.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/lihenggui/ADBlocker/commits/v0.1.0",
       "size": 29355911,
       "prerelease": false
     }
   ],
   "version": "v0.1.20",
-  "versionCode": 120
+  "versionCode": 21
 }

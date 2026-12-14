@@ -7,7 +7,7 @@
       "version": "v3.1.0",
       "versionCode": 310,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.1.0/Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip",
-      "changelog": "",
+      "changelog": "## Commits\n\n- app: Bump to v3.1.0 (41383f5)\n- logging: Skip logging if logd is unavailable (2696256)\n- module: Point updateJson at main branch (aee57b1)\n- workflows: Fix changelog publish for releases (a8c6963)\n- build(deps): bump agp from 9.3.1 to 9.3.2 (#79) (40e2a00)\n- build(deps): bump gradle-wrapper from 9.7.0 to 9.7.1 (#80) (a8cd945)\n- KeyBoxUtils: Handle ECDSA algorithm alternate name from parseKeyPair (#81) (9096730)\n- app: Reformat kotlin files (f76aac0)\n- interceptors: Pad forged keygen replies to real keygen latency (6361112)\n- interceptors: Forward grant and updateSubcomponent flows for real keys to the real keystore (3f4faae)\n- module: Simplify conflicting module removal and version display (#77) (2445fa7)\n- module: Remove conflicting TEEsim module during install (#76) (bc77356)\n- interceptors: Forward non-attestation keys to real keystore in GENERATE mode (#71) (05cc7a3)\n- androidUtils: resolve attestation versions from active KeyMint backend (#69) (82d51b6)\n- interceptors: Drop dead Parcel from keystore interceptors (430de8c)\n- build(deps): bump gradle-wrapper from 9.6.1 to 9.7.0 (#72) (ce97463)\n- build(deps): bump gradle/actions from 6.2.0 to 6.3.0 (#70) (a28cb31)\n\n## Closed issues\n\n- #78 Failure to generate full EC chain (RSA fine)\n- #75 New issue TEE in latest Duck Detector\n- #74 New issue TEE in latest Duck Detector\n\n## Opened issues\n\n- #73 tee伪造问题\n\n**Full Changelog**: https://github.com/beakthoven/TrickyStoreOSS/compare/v3.0.0...v3.1.0\n",
       "size": 1289252,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v3.0.0",
       "versionCode": 300,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.0.0/Tricky-Store-OSS-v3.0.0-155-f57cf4f-Release.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* Correct package source paths for keystore2 API stub by @TheFreeman193 in https://github.com/beakthoven/TrickyStoreOSS/pull/16\n* build(deps): bump org.jetbrains.kotlin.android from 2.2.0 to 2.2.10 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/18\n* Add more root detection and security analysis app package names to target.txt by @MeowDump in https://github.com/beakthoven/TrickyStoreOSS/pull/21\n* Honour StrongBox security level when requested in generate mode by @TheFreeman193 in https://github.com/beakthoven/TrickyStoreOSS/pull/20\n* build(deps): bump agp from 8.12.0 to 8.12.1 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/23\n* Fix failed to get packages by @rhunk in https://github.com/beakthoven/TrickyStoreOSS/pull/27\n* build(deps): bump agp from 8.12.1 to 8.12.2 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/28\n* Use linkToDeath for PackageManager resilience by @JingMatrix in https://github.com/beakthoven/TrickyStoreOSS/pull/29\n* java: Wait for PackageManager service to clear keystore by @frknkrc44 in https://github.com/beakthoven/TrickyStoreOSS/pull/30\n* build(deps): bump agp from 8.12.2 to 8.13.0 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/32\n* build(deps): bump org.bouncycastle:bcpkix-jdk18on from 1.84 to 1.85 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/63\n* build(deps): bump agp from 9.2.1 to 9.3.1 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/59\n* build(deps): bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/66\n* build(deps): bump gradle/actions from 4 to 6.2.0 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/65\n* build(deps): bump actions/setup-java from 4 to 5 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/64\n* build(deps): bump actions/upload-artifact from 4 to 7 by @dependabot[bot] in https://github.com/beakthoven/TrickyStoreOSS/pull/67\n* Tidy target.txt with modern organized list by @osm0sis in https://github.com/beakthoven/TrickyStoreOSS/pull/68\n\n## New Contributors\n* @TheFreeman193 made their first contribution in https://github.com/beakthoven/TrickyStoreOSS/pull/16\n* @MeowDump made their first contribution in https://github.com/beakthoven/TrickyStoreOSS/pull/21\n* @rhunk made their first contribution in https://github.com/beakthoven/TrickyStoreOSS/pull/27\n* @JingMatrix made their first contribution in https://github.com/beakthoven/TrickyStoreOSS/pull/29\n* @frknkrc44 made their first contribution in https://github.com/beakthoven/TrickyStoreOSS/pull/30\n\n**Full Changelog**: https://github.com/beakthoven/TrickyStoreOSS/compare/v2.1.0...v3.0.0",
       "size": 1286285,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v2.1.0",
       "versionCode": 210,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v2.1.0/Tricky-Store-OSS-v2.1.0-41-b8b03e4-Release.zip",
-      "changelog": "",
+      "changelog": "# Changes:\r\n\r\n- Fixed play integrity in certificate generation mode #11 \r\n- Modified xml parser to handle unclean and messy keybox.xml #12 \r\n- Fixed support for Android 10 and 11 #13 \r\n\r\n**Full Changelog**: https://github.com/beakthoven/TrickyStoreOSS/compare/v2.0.0...v2.1.0\r\n\r\n> [!IMPORTANT]\r\n> DO NOT REPORT ANY ISSUE TO THE ORIGINAL TRICKY STORE CHANNEL/GROUP ",
       "size": 1208592,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v2.0.0",
       "versionCode": 200,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v2.0.0/Tricky-Store-OSS-v2.0.0-33-b160dac-Release.zip",
-      "changelog": "",
+      "changelog": "# Changes:\r\n\r\n- Rewritten and relicensed codebase under gplv3\r\n- Introduced auto mode selection based on TEE status\r\n- Fixed attest key support in leaf hack mode\r\n- Bumped gradle to 9.0.0\r\n- Bumped AGP to 8.12.0\r\n- Update target.txt with other common checkers (#9 , @osm0sis)\r\n- Sync service.sh with official and tidy (#8 , @osm0sis)\r\n- Switched to JingMatrix's LSPlt fork\r\n- Updated cpp standard to c++23\r\n- Fixed security patch spoofing for leaf hack mode\r\n- Added Android 10 support for fetching os version\r\n\r\n> [!IMPORTANT]\r\n> DO NOT REPORT ANY ISSUE TO THE ORIGINAL TRICKY STORE CHANNEL/GROUP \r\n",
       "size": 1204839,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v1.0.0",
       "versionCode": 100,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v1.0.0/Tricky-Store-OSS-v1.0.0-107-2446437-release.zip",
-      "changelog": "",
+      "changelog": "# Changes:\r\n\r\n- Initial Release\r\n\r\n> [!IMPORTANT]\r\n> DO NOT REPORT ANY ISSUE TO THE ORIGINAL TRICKY STORE CHANNEL/GROUP ",
       "size": 1101506,
       "prerelease": false
     }

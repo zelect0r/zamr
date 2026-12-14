@@ -7,7 +7,7 @@
       "version": "v2.0",
       "versionCode": 200,
       "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.0/ospl-fix-v2.0.zip",
-      "changelog": "",
+      "changelog": "## v2.0: WebUI overhaul - themes and 23 languages\n\n- Added a complete Material 3 theme system to the WebUI: **Dark** (default), **Light** and **AMOLED** modes plus 16 accent colors (blue, green, red, purple, orange, cyan, pink, yellow, teal, indigo, slate, lime, brown, magenta, mint, crimson). Colors tint buttons, menus, highlights and scrollbars; the mode and accent choices are remembered.\n- Extended the WebUI language list to 23 languages (added Korean, Turkish, Swedish, Norwegian and Ukrainian). Every label, message and verdict is translated, including the new theme and accent menus.\n\n### Install\n\nDownload `ospl-fix-v2.0.zip` and install it with your root module manager (Magisk / KernelSU / APatch).\n",
       "size": 28176,
       "prerelease": false,
       "sha256": "sha256:5c19de46a30c623f2ffb3ca0bdfd83ac2e9d2868ac0648afffe621ae23b8c15f"
@@ -17,7 +17,7 @@
       "version": "v1.2",
       "versionCode": 12,
       "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.2/ospl-fix-v1.2.zip",
-      "changelog": "",
+      "changelog": "## What is new\n\n- WebUI is now available in **18 languages**: English, German, French, Spanish, Russian, Polish, Chinese, Danish, Finnish, Greek, Italian, Japanese, Dutch, Czech, Hindi, Arabic, Brazilian Portuguese and Indonesian.\n- Arabic switches the whole WebUI to a right-to-left layout.\n- Language handling uses the shared `webroot/i18n.js` helper; each module keeps its own dictionary.\n- The translation CI check now enforces all 18 languages and fails if any dictionary is missing keys.\n\nNo change to the SPL fix itself. The WebUI can be updated by flashing the new ZIP over the old module.\n\n## Support\n\nIf you find ospl-fix useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/ospl-fix on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining ospl-fix. Thank you! ❤️\n",
       "size": 18896,
       "prerelease": false
     },
@@ -26,11 +26,11 @@
       "version": "v1.0",
       "versionCode": 10,
       "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.0/ospl-fix-v1.0.zip",
-      "changelog": "",
+      "changelog": "Initial release. Restores the real system SPL at boot so the built-in OTA updater no longer rejects updates as a downgrade. Includes a checker WebUI.\n\n## Support\n\nIf you find OSPL Fix useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/ospl-fix on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining OSPL Fix. Thank you! ❤️\n",
       "size": 7792,
       "prerelease": false
     }
   ],
   "version": "v2.0",
-  "versionCode": 20
+  "versionCode": 200
 }

@@ -7,7 +7,7 @@
       "version": "v2.4",
       "versionCode": 289,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip",
-      "changelog": "",
+      "changelog": "## 🚀 v2.4 - Android 17 & Device Compatibility 🚀\n\nThis release adds Android 17 support and resolves injection failures across a range of device, kernel, and emulator configurations.\n\n### 📱 Android 17\n*   **Zygote Signatures**: Added the reworked app-specialize signatures for Android 17 (`useFifoUi`, and `cgroupUid` on QPR2) and GrapheneOS 17 (relocated `extraLongArgs`); outdated signatures previously left app processes uninjected. Unresolved signatures are now logged rather than skipped silently.\n*   **ProtectedData Symbols**: Added a fallback for the `ProtectedData` (de-)constructor symbols absent on the Android 17 preview.\n\n### 🖥 Device & Kernel Compatibility\n*   **ARMv9 BTI**: Cleared the stale `PSTATE.BTYPE` before remote calls, fixing a SIGILL on `dlopen` via ptrace on BTI-enabled hardware such as the Pixel 10 Pro XL.\n*   **Nested Zygote Startup**: Added hierarchical tracing through stub processes for `init → stub_zygote → zygote` boot chains, such as some VR headsets.\n*   **Emulators**: Updated the SELinux policy to permit reading the mount namespace, fixing root-process namespace updates under AVD (qemu) emulators.\n*   **Stack Guard Pages**: Skipped non-readable guard pages when scanning the main stack, fixing a SIGSEGV during system server fork on kernels that report the guard page inside the stack region.\n\n### 🔒 Root & Mounting\n*   **KernelSU Unmount**: Disabled KernelSU's in-kernel `kernel_umount`; NeoZygisk now performs module unmounting itself.\n*   **Isolated Processes**: Skipped module loading and process-flag retrieval for isolated processes when the daemon is unreachable.\n",
       "size": 2401208,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v2.3",
       "versionCode": 23,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.3/NeoZygisk-v2.3-275-release.zip",
-      "changelog": "",
+      "changelog": "## 🚀 v2.3 - Robustness & Improved Root Support 🚀\r\n\r\nThis release focuses on improving stability for older architectures, ensuring compatibility with the latest KernelSU interfaces.\r\n\r\n### 🛠 KernelSU & Root Integration\r\n*   **KernelSU Supercall Support**: Implemented the new `ioctl`-based supercall interface for KernelSU (v20000+). This replaces the deprecated `prctl` method, ensuring compatibility with the latest KernelSU versions.\r\n*   **Relaxed Version Checks**: Version limits for KernelSU have been relaxed to support community variants, with warnings now issued in logs instead of strict enforcement.\r\n\r\n### 📱 Android 12 & 32-bit Compatibility\r\n*   **Direct FD Passing**: Migrated mount namespace transfers to use Unix domain sockets (`SCM_RIGHTS`). This resolves \"Permission denied\" errors (Errno 13) encountered on certain Android 12 (arm32) devices when accessing namespace paths via `/proc`.\r\n*   **Ptrace Fallback Mechanism**: Introduced a fallback to `PTRACE_ATTACH` for kernels where `PTRACE_SEIZE` fails with an I/O error. This includes robust signal handling to ignore spurious \"noise\" signals during the injection process.\r\n*   **Legacy Register Support**: Added support for `PTRACE_GETREGS` and `PTRACE_SETREGS` for 32-bit ARM devices that do not support modern regset interfaces.\r\n*   **Path Correction**: Fixed the executable path for the 32-bit Zygote to correctly point to `/system/bin/app_process32`.\r\n\r\n### 🐛 Bug Fixes & Internal Improvements\r\n*   **Socket Communication Fix**: Resolved a critical buffer overwrite bug in `recv_fds` where control message validation was failing due to dummy data corruption.\r\n*   **Improved Fossil Detection**: Enhanced the detection of suspicious \"zygote fossils\" by monitoring loop device mounts, improving the stealth and cleanliness of the environment.\r\n*   **FD Sealing**: The daemon now gracefully ignores errors when adding seals to module file descriptors, improving compatibility with older or custom kernels that lack full sealing support.\r\n*   **Protocol Synchronization**: Added status byte checks to the communication protocol to prevent stream desynchronization during namespace transfers.\r\n",
       "size": 3208704,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v2.2",
       "versionCode": 22,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.2/NeoZygisk-v2.2-266-release.zip",
-      "changelog": "",
+      "changelog": "## 🚀 v2.2 - Bug Fixes and Enhanced Compatibility 🚀\r\n\r\nThis release squashes several bugs introduced in the v2.0 refactoring and streamlines performance.\r\n\r\n### 🐛 Bug Fixes\r\n\r\n*   **LSPosed Compatibility**: The `Zygisk` daemon now correctly cleans up all traces of LSPosed mounts. This regression was addressed in the hot-fix release v2.1.\r\n*   **Corrected Mount Logic**: Overhauled the logic for determining an application's mount namespace. This fixes a critical bug where system apps installed as modules (e.g., Basic Call Recorder) would fail to launch.\r\n\r\n### 💥 Breaking Change\r\n\r\n*   **Dropping 32-bit Support on 64-bit Devices** 🚮: To simplify the code and improve stability, NeoZygisk will no longer inject into 32-bit-only applications running on 64-bit devices. This change helps resolve compatibility issues on Android 10 and reflects the rarity of modern 32-bit-only apps.",
       "size": 3285848,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v2.1",
       "versionCode": 21,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.1/NeoZygisk-v2.1-262-release.zip",
-      "changelog": "",
+      "changelog": "This is a hot-fix release version to address an unnoticed regression introduced in the refactoring of NeoZygisk v2.0.\r\n\r\nThe changelog of this release is exactly the same as NeoZygisk v2.0, for which we skip repeating.",
       "size": 3294829,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v2.0",
       "versionCode": 20,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.0/NeoZygisk-v2.0-260-release.zip",
-      "changelog": "",
+      "changelog": "## 🚀 **v2.0 - Advanced Stealth & Clarity** 🚀\r\n\r\nThis is a complete rewrite, focused on elegant evasion techniques and a more maintainable, clear architecture!\r\n\r\n#### 🥷 **Advanced Evasion Techniques**\r\n\r\n*   🛡️ **`atexit` Detection Neutralized**: Actively resets the global `atexit` handler array, erasing all module fingerprints.\r\n*   🧹 **Zygote Stack Cleaning**: Wipes root mount fossils from the Zygote stack to restore a pristine, non-root state.\r\n*   👻 **Direct Unmounting**: Aggressively unmounts traces from within Zygote before applications can inspect them.\r\n*   🧼 **Efficient Linker Cleaning**: Elegantly removes all library traces from memory using the `soinfo_unload` function.\r\n*   🧠 **Smarter Namespace Logic**: Refines mount logic to hide traces without creating new, detectable side-effects.\r\n\r\n---\r\n\r\n💡 **For Module Developers:**\r\n\r\nYou no longer need to handle `atexit` evasion. NeoZygisk now completely neutralizes this detection vector for all loaded modules automatically! ✨\r\n\r\n#### 🔧 **Core Overhaul & Clarity**\r\n\r\n*   🏗️ **Total Rewrite**: Re-engineered the `Zygisk` daemon and `ptrace` monitor for maximum stability and clarity.\r\n*   ✨ **Modernized Internals**: Updated all core utilities for better performance, readability, and documentation.\r\n",
       "size": 3289230,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v1.2",
       "versionCode": 12,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v1.2/NeoZygisk-v1.2-242-release.zip",
-      "changelog": "",
+      "changelog": "### 🐛 Bug Fixes & Improvements 🛠️\r\n\r\nThis is a hotfix release to address a critical bug introduced by a pre-release version of NDK (r29).\r\nThis bug caused the `munmap` call in `libzygisk.so` to fail, leaving behind clear traces of NeoZygisk's injection.\r\n\r\nIn addition to squashing that pesky bug, we've packed in a few other enhancements:\r\n\r\n*   **🚀 Added support for KernelSU Next!** You can now use NeoZygisk with `com.rifsxd.ksunext`.\r\n*   **🛡️ Patched detection points in LSPlt.** We've addressed some recently discovered detection methods.\r\n*   **🔧 Fixed a kernel exploit.** A detection point related to a `ptrace_message` bug in Linux kernels prior to v6.1 has been resolved.\r\n*   **💥 Corrected a Zygote crash.** We've fixed an issue where module overlays could cause Zygote to crash.\r\n",
       "size": 2345364,
       "prerelease": false
     },
@@ -61,11 +61,11 @@
       "version": "v1.1",
       "versionCode": 11,
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v1.1/NeoZygisk-v1.1-release.zip",
-      "changelog": "",
+      "changelog": "Hello, everyone, this is the first stable version of NeoZygisk 😉 !\r\n\r\nA few months of usage on my Android 16 device demonstrates that, NeoZygisk works stably and functions exactly as claimed in the project README.\r\n\r\nMoreover, support for `GrapheneOS` is added.\r\n\r\n",
       "size": 2063251,
       "prerelease": false
     }
   ],
   "version": "v2.4",
-  "versionCode": 24
+  "versionCode": 289
 }

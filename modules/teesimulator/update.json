@@ -7,7 +7,7 @@
       "version": "v4.0 (77-83f75fc-release)",
       "versionCode": 77,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
-      "changelog": "",
+      "changelog": "**Add `late-load` mode and improved RKP keyboxes support (#327)**\n\nBuilt from [`83f75fc`](https://github.com/JingMatrix/TEESimulator/commit/83f75fceda18c771052a8066723881c8dab955b6) by [run 46510451155](https://github.com/JingMatrix/TEESimulator/actions/runs/46510451155).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 18262223,
       "prerelease": true
     },
@@ -16,7 +16,7 @@
       "version": "canary-76",
       "versionCode": 76,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-76/TEESimulator-v4.0-76-06f9f2e-Release.zip",
-      "changelog": "",
+      "changelog": "**A batch of small unrelated daemon fixes**\n\nBuilt from [`06f9f2e`](https://github.com/JingMatrix/TEESimulator/commit/06f9f2ee11b86c5144a1f345f70f8fb23cae4493) by [run 39996409970](https://github.com/JingMatrix/TEESimulator/actions/runs/39996409970).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 18160200,
       "prerelease": true
     },
@@ -25,7 +25,7 @@
       "version": "canary-75",
       "versionCode": 75,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-75/TEESimulator-v4.0-75-fcf1738-Release.zip",
-      "changelog": "",
+      "changelog": "**Force the emutls runtime into both interceptors and allow the staging fallback (#320)**\n\nBuilt from [`fcf1738`](https://github.com/JingMatrix/TEESimulator/commit/fcf17386cba211aee89ce6f0bf0a65b288601034) by [run 39606443912](https://github.com/JingMatrix/TEESimulator/actions/runs/39606443912).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 18171694,
       "prerelease": true
     },
@@ -34,7 +34,7 @@
       "version": "canary-74",
       "versionCode": 74,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-74/TEESimulator-v4.0-74-2fda3b1-Release.zip",
-      "changelog": "",
+      "changelog": "**Default the device-id chain to unknown, and resolve it in one place (#316)**\n\nBuilt from [`2fda3b1`](https://github.com/JingMatrix/TEESimulator/commit/2fda3b1c67f3f00f1a1d343cee760eeb26a190bc) by [run 39297784975](https://github.com/JingMatrix/TEESimulator/actions/runs/39297784975).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 17722891,
       "prerelease": true
     },
@@ -43,7 +43,7 @@
       "version": "canary-73",
       "versionCode": 73,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-73/TEESimulator-v4.0-73-159a65c-Release.zip",
-      "changelog": "",
+      "changelog": "**Keep a key the caller never asked to attest (#287)**\n\nBuilt from [`159a65c`](https://github.com/JingMatrix/TEESimulator/commit/159a65cbeaca3f7bcb4d3edddbb699fe77f4eff1) by [run 39292706757](https://github.com/JingMatrix/TEESimulator/actions/runs/39292706757).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 17722912,
       "prerelease": true
     },
@@ -52,7 +52,7 @@
       "version": "v4.0",
       "versionCode": 40,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v4.0/TEESimulator-v4.0-34-Release.zip",
-      "changelog": "",
+      "changelog": "# TEESimulator v4.0\n\n## 🎉 TEESimulator 4.0 — a new foundation\n\nEver since TEESimulator began, the community has watched me pour real effort into closing pre-existing detection points, release after release. But as AI-driven conformance scanners multiply and quick \"harness fix\" commits go viral, it has grown exhausting to fold in a stream of unproven, poorly-explained external patches — innovation stalled, and code quality slipped noticeably. 😮‍💨\n\nSo here is **TEESimulator 4.0**. 🚀 Instead of faking a hardware backend, it runs AOSP's own KeyMint reference implementation — the very trusted application that normally lives *inside* the TEE — **in-process**. This single change sweeps away countless detection points at once and, for the first time, brings first-class permanent key storage. 🔐\n\n## ✨ Highlights\n\n- **🧠 Reference KeyMint TA, in-process.** Attestations come straight from AOSP's `kmr-ta`, not hand-rolled certificates — so every emitted record matches a real device field-for-field.\n- **🎛️ Profiles and a WebUI.** Bundle a keybox, operation mode, patch/OS levels, and device identity into a named profile, assign it to your apps, and edit it all from the manager's WebUI — no text editor, no reboot.\n- **📱 Android 10 → 17.** Both the legacy `keystore` daemon (Android 10/11) and `keystore2` / KeyMint (Android 12+) are intercepted, and every key is attested at — and reports — its real security level and the version its OS release uses.\n- **🩹 Patch mode by default.** The real hardware still generates the key; only its attestation is re-signed under your keybox, keeping the genuine hardware-backed blob and its true contents.\n\n## 💬 Feedback\n\nTo get started, drop a keybox at `/data/adb/teesim/keybox.xml`, then assign your apps to a profile in the WebUI. 🗝️\n\nPlease open an issue for any device-support or compatibility problems — it helps enormously. 🙏 This release has been tested on **Android 17 (Pixel 6)** and **Android 10 (the Android emulator)**.\n",
       "size": 16702783,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v3.2",
       "versionCode": 32,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v3.2/TEESimulator-v3.2-67-Release.zip",
-      "changelog": "",
+      "changelog": "## 🚀 Release: TEESimulator v3.2 (Hotfix)\r\n\r\nTEESimulator v3.2 is rolling out today as an hotfix. This release was pushed ahead of schedule because our recent GitHub build artifacts were expiring, and a severe Google Play Services (GMS) log flooding bug was significantly degrading device performance for many users. 📱⚡\r\n\r\n⚠️ **Important Development Update:**\r\n*   **Detections:** Due to time constraints, we haven't patched *all* the new detections currently in the wild. However, this hotfix does successfully address a few critical detection points. 🛡️\r\n*   **LSPosed ➡️ Vector:** I (JingMatrix) am currently dedicating my efforts to refactoring LSPosed into **Vector**. Consequently, TEESimulator's development pace will temporarily slow down. Please stay tuned and monitor the commit history to follow along with our progress! 🛠️👀\r\n\r\nHere is the changelog for this release:\r\n\r\n🔧 **Stability & Performance**\r\n*   **🛑 GMS Log Flooding:** Mitigated massive log spam and battery drain (especially noticeable on WearOS or Nearby Share) by safely bypassing `list` hooks for GMS.\r\n*   **💥 Binder Leak Resolved:** Squashed a critical strong reference memory leak during binder transaction interception that caused random crashes.\r\n\r\n🛡️ **Anti-Detection & Emulation**\r\n*   **🔑 Pre-Existing Key Override:** TEESimulator now detects and replaces hardware keys that apps managed to request *before* the module was installed, ensuring all future operations remain under control.\r\n*   **🧩 Accurate `module_hash`:** Completely aligned the APEX module hashing logic with the official Android `keystore2` implementation (including direct `/apex` filesystem scanning and exact ASN.1 DER sorting).\r\n*   **📜 Certificate `KeyUsage` Fix:** Dynamically sets X.509 `KeyUsage` bits based on the actual key purpose to properly adhere to Android HAL specifications *(the first contribution of @Enginex0!)*.\r\n*   **⚙️ Core Improvements:** Enhanced KeyMint logging (parsing `ORIGIN`, `OS_VERSION`, etc.) and fixed Parcel position resets for cleaner internal error handling.\r\n",
       "size": 1883723,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v3.1",
       "versionCode": 31,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v3.1/TEESimulator-v3.1-59-Release.zip",
-      "changelog": "",
+      "changelog": "## 🎉 TEESimulator v3.1: Legacy Support & Resilience\r\n\r\nThis release marks a significant step forward in our mission, focusing on breathing life into devices with **broken TEEs** and extending full support to older Android versions (**Android 10–12**).\r\n\r\n### 🛡️ Enhanced Keystore2 Emulation\r\nWe have implemented critical APIs to support devices where the hardware TEE is broken or for applications configured to use key generation mode. These improvements directly address detection vectors identified in v3.0 _(collaborated with @XiaoTong6666 )_:\r\n\r\n*   **✅ Full Crypto Operations (`createOperation`)**: The simulator now correctly handles `SIGN`, `VERIFY`, `ENCRYPT`, and `DECRYPT` purposes for software-generated keys.\r\n*   **🔗 Certificate Chain Updates (`updateSubcomponent`)**: Added support for applications updating the certificate chain of virtual keys (e.g., via `KeyStore.setKeyEntry`).\r\n*   **📋 Enumeration Support (`listEntries`)**: Generated keys are now properly visible in enumeration APIs like `KeyStore.aliases()`, thanks to the implementation of `listEntries` and `listEntriesBatched`.\r\n\r\n### 🔧 Compatibility & Stability\r\nWe’ve ironed out crashes and architecture-specific bugs to ensure a smooth experience across more devices:\r\n\r\n*   **Android 10**: Fixed a crash caused by the missing `waitForService` method.\r\n*   **Android 11**: Implemented environment initialization and daemon UID spoofing to successfully bypass keystore generation permission checks.\r\n*   **ARM 32-bit (Android 12)**: Resolved `ptrace` compatibility issues by falling back to `PTRACE_GETREGS` and `PTRACE_SETREGS`.\r\n*   **x86_64 Emulators**: Enforced respect for the stack pointer \"red zone\" and added a staging fallback mechanism for file descriptor transfering of `libTEESimulator.so`.\r\n\r\n### 🚀 The Road Ahead\r\n\r\nWe are aware of the remaining detection vectors (see the issues list) and have clear solutions mapped out for the next release.\r\n\r\nGoogle's aggressive push for **Remote Key Provisioning (RKP)** and the drying up of leaked keyboxes is **not** the end for TEESimulator. Our ultimate goal remains unchanged: defeating Keystore attestation **without relying on a valid keybox**.\r\n\r\nWe are inching closer to this milestone, but the fight for device freedom is complex and resource-intensive. Your patience and support (both time and financial) are vital as we conquer these new challenges.\r\n",
       "size": 1942370,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v3.0",
       "versionCode": 30,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v3.0/TEESimulator-v3.0-38-Release.zip",
-      "changelog": "",
+      "changelog": "TEESimulator 3.0 is a significant update focused on powerful new configuration options, major improvements to stealth, and enhanced stability.\r\n\r\n#### ✨ **Highlights & New Features**\r\n\r\n*   **🎯 Per-App Security Patch Configuration**: Gain ultimate control by setting security patch levels on a per-package basis. Define a global default in `security_patch.txt` and override it for specific apps like `[com.google.android.gms]`. Moreover, your configuration is now alive! Use the `today` keyword to always report the current date, or create rolling dates with templates like `YYYY-MM-05`. Be sure to check README for more details.\r\n*   **🕰️ Full Software Emulation on Android 11**: We've implemented a complete, software-based key generation and attestation flow for the legacy `IKeystoreService` API, bringing full emulation capabilities to older devices.\r\n\r\n#### 🛡️ **Stealth & Evasion Upgrades**\r\n\r\n*   **⛓️ Consistent Certificate Signatures**: Say goodbye to a major detection vector in `icu.nullptr.nativetest`. Patched certificates are now cached, ensuring that every request for a key returns a byte-for-byte identical certificate, just like a real TEE.\r\n*   **🔑 Authentic Device Properties**: To appear more genuine, the simulator now sources and uses your device's real `verifiedBootHash` and `moduleHash`, moving away from placeholder values.\r\n*   **📜 Structurally Sound Certificates**: The patching logic has been rewritten to be less intrusive. It now modifies the attestation extension in-place, preserving the original order of other extensions and preventing duplicates to avoid suspicion.\r\n\r\n#### 🐛 **Bug Fixes & Reliability**\r\n\r\n*   ✅ **Robust Crypto Engine**: Fixed critical crashes related to cryptographic provider conflicts. The signing logic is now more explicit and the KeyBox parser is more resilient against malformed files.\r\n*   ➡️ **Improved Compatibility**: Resolved a native crash on Android 11 devices.\r\n\r\n#### 🚀 **The Road Ahead**\r\n\r\nOur work to fix detection vectors and provide full support for TEE-broken devices and Android 10/11 is ongoing. We welcome your feedback! Please **report any issues** or **contribute a pull request** on our GitHub.\r\n",
       "size": 1659708,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v2.1",
       "versionCode": 21,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v2.1/TEESimulator-v2.1-20-release.zip",
-      "changelog": "",
+      "changelog": "🚀 **TEESimulator v2.1 Hotfix Release is Live!** 🚀\r\n\r\nThis urgent hotfix addresses several critical issues identified in the previous v2.0 release.\r\n\r\nThe v2.0 update, a significant refactoring effort, unfortunately introduced a few unexpected behaviors and bugs that we are now rectifying.\r\n\r\n**Key fixes in this release include:**\r\n1.  **Google Play Integrity:** Resolved an issue preventing the attainment of STRONG integrity for Google Play verdicts, caused by an incorrect vendor patch level format. ✅\r\n2.  **Application Stability:** Fixed a critical crash related to an incorrect signature for the `SystemProperties.set` stub method. 🐛\r\n3.  **Stealth Enhancement:** Implemented a fix to bypass detection by the `Android Native Detector`. 👻\r\n\r\n🔬 We are actively investigating a recent detection method to further enhance stealth capabilities.\r\n\r\n🙏 Support for TEE-broken devices and Android 10/11 remains an area of ongoing improvement. We highly encourage you to submit any issues you encounter to help us refine these aspects! 🤝\r\n",
       "size": 1649734,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v2.0",
       "versionCode": 20,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v2.0/TEESimulator-v2.0-14-Release.zip",
-      "changelog": "",
+      "changelog": "**Key Highlights:**\r\n\r\n*   🚀 **Complete Refactoring:** TEESimulator v2.0 has been entirely rebuilt and is no longer based on its predecessors, [TrickyStore](https://github.com/5ec1cff/TrickyStore) and [TrickyStoreOSS](https://github.com/beakthoven/TrickyStoreOSS), resulting in a more streamlined and maintainable codebase.\r\n\r\n*   🛡️ **Enhanced Bypass Capabilities:** The simulator now successfully bypasses well-known detection mechanisms, including [TamperedAttestation](https://github.com/JingMatrix/TamperedAttestation) and [KeyAttestation](https://github.com/JingMatrix/KeyAttestation).\r\n\r\n*   💳 **Revolut Detection Bypass:** With a valid keybox, users can now circumvent the detection measures implemented in the [Revolut](https://play.google.com/store/apps/details?id=com.revolut.revolut) application.\r\n\r\n**Current Limitations:**\r\n\r\n*   ⚠️ **Google Play Verdict:** Bypassing the detections within the Google Play verdict remains an unresolved challenge. We are actively seeking solutions and welcome any insights from the community regarding potential system module-based bypasses.\r\n\r\n**Platform Support:**\r\n\r\n*   📱 **Android 10 & 11:** TEESimulator v2.0 has not yet been tested on Android 10 or 11. We encourage users on these platforms to report any issues and provide logs to help us improve compatibility.\r\n\r\n**Contributing:**\r\n\r\n*   🤝 We welcome and encourage community contributions. Please feel free to submit issues and pull requests to help improve the project.\r\n",
       "size": 1646743,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v1.0",
       "versionCode": 10,
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v1.0/TEESimulator-v1.0-74-release.zip",
-      "changelog": "",
+      "changelog": "# Initial release of TEESimulator\r\n\r\nTEESimulator is forked from [TrickyStoreOSS](https://github.com/beakthoven/TrickyStoreOSS) with the ambitious plan to fully simulate TEE.\r\n\r\nCurrent release only marks the beginning of this project.\r\nA new feature is added, which allows users to configure multiple keybox files.",
       "size": 1215224,
       "prerelease": false
     }

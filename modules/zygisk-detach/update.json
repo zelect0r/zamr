@@ -6,7 +6,7 @@
       "version": "v1.24.0",
       "versionCode": 35,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n* Fix MTE process-name overread during specialization by @henriqueimoveis in https://github.com/j-hc/zygisk-detach/pull/113\r\n\r\n## New Contributors\r\n* @henriqueimoveis made their first contribution in https://github.com/j-hc/zygisk-detach/pull/113\r\n\r\n**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.23.2...v1.24.0",
       "size": 371409,
       "prerelease": false
     },
@@ -15,7 +15,7 @@
       "version": "v1.23.2",
       "versionCode": 1232,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.23.2/zygisk-detach-v1.23.2.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.23.1...v1.23.2",
       "size": 370351,
       "prerelease": false
     },
@@ -24,7 +24,7 @@
       "version": "v1.23.1",
       "versionCode": 1231,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.23.1/zygisk-detach-v1.23.1.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.23.0...v1.23.1",
       "size": 370346,
       "prerelease": false
     },
@@ -33,7 +33,7 @@
       "version": "v1.23.0",
       "versionCode": 1230,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.23.0/zygisk-detach-v1.23.0.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.22.0...v1.23.0",
       "size": 370326,
       "prerelease": false
     },
@@ -42,7 +42,7 @@
       "version": "v1.22.0",
       "versionCode": 1220,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.22.0/zygisk-detach-v1.22.0.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.21.0...v1.22.0",
       "size": 369895,
       "prerelease": false
     },
@@ -51,7 +51,7 @@
       "version": "v1.21.0",
       "versionCode": 1210,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.21.0/zygisk-detach-v1.21.0.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.20.2...v1.21.0",
       "size": 367327,
       "prerelease": false
     },
@@ -60,7 +60,7 @@
       "version": "v1.20.1",
       "versionCode": 1201,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.20.1/zygisk-detach-v1.20.1.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.20.0...v1.20.1",
       "size": 178007,
       "prerelease": false
     },
@@ -69,11 +69,11 @@
       "version": "v1.20.0",
       "versionCode": 1200,
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.20.0/zygisk-detach-v1.20.0.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.19.3...v1.20.0",
       "size": 176813,
       "prerelease": false
     }
   ],
   "version": "v1.24.0",
-  "versionCode": 1240
+  "versionCode": 35
 }

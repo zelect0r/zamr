@@ -7,7 +7,7 @@
       "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
       "versionCode": 3120,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
-      "changelog": "",
+      "changelog": "**Update dependencies and rebase LSPlant (#1111)**\n\nBuilt from [`7afa2b83`](https://github.com/JingMatrix/Vector/commit/7afa2b83a37c53403fb06b95045e5875344dd52c) by [run 46513092358](https://github.com/JingMatrix/Vector/actions/runs/46513092358).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3120-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3120-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 7534147,
       "prerelease": true
     },
@@ -16,7 +16,7 @@
       "version": "canary-3119",
       "versionCode": 3119,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Release.zip",
-      "changelog": "",
+      "changelog": "**Build the Store's catalogue from two hosts, in manager-ui (#1022)**\n\nBuilt from [`6f6b976e`](https://github.com/JingMatrix/Vector/commit/6f6b976e3315c158d501f743c3c609e80cae7ec8) by [run 43700186579](https://github.com/JingMatrix/Vector/actions/runs/43700186579).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3119-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3119-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 7458120,
       "prerelease": true
     },
@@ -25,7 +25,7 @@
       "version": "canary-3118",
       "versionCode": 3118,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3118/Vector-v2.2-3118-Release.zip",
-      "changelog": "",
+      "changelog": "**Ask the window which button was pressed, not Compose (#1060)**\n\nBuilt from [`91e77e43`](https://github.com/JingMatrix/Vector/commit/91e77e439619bdee53c106ba9c82b9e08051c3e9) by [run 42283922367](https://github.com/JingMatrix/Vector/actions/runs/42283922367).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3118-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3118-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 7452170,
       "prerelease": true
     },
@@ -34,7 +34,7 @@
       "version": "canary-3117",
       "versionCode": 3117,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3117/Vector-v2.2-3117-Release.zip",
-      "changelog": "",
+      "changelog": "**Make the manager work again with work profiles and second users (#964)**\n\nBuilt from [`093ea599`](https://github.com/JingMatrix/Vector/commit/093ea599bfa2b50c156da0af53e2e53576e88434) by [run 42104329921](https://github.com/JingMatrix/Vector/actions/runs/42104329921).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3117-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3117-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 7478142,
       "prerelease": true
     },
@@ -43,7 +43,7 @@
       "version": "canary-3116",
       "versionCode": 3116,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3116/Vector-v2.2-3116-Release.zip",
-      "changelog": "",
+      "changelog": "**Keep the daemon's lock where R8 cannot reach it (#1049)**\n\nBuilt from [`56904811`](https://github.com/JingMatrix/Vector/commit/569048119f0c1071b3d5069b645cfd4526b7ee8e) by [run 41132233351](https://github.com/JingMatrix/Vector/actions/runs/41132233351).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3116-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3116-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 7459864,
       "prerelease": true
     },
@@ -52,7 +52,7 @@
       "version": "v2.2",
       "versionCode": 22,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
-      "changelog": "",
+      "changelog": "# 🎉 Vector 2.2 🎉\n\nVector 2.2 is a hotfix for 2.1, and it brings libxposed API 102 — where a module can be swapped out without taking the process down with it.\n\n> [!IMPORTANT]\n> If you installed the manager as a separate app, uninstall it before updating: a 2.1 manager cannot talk to a 2.2 daemon. A parasitic manager needs nothing.\n\n### 🩹 What 2.1 got wrong\n*   🪝 **No hooks in release builds.** Modules loaded, and then nothing happened. R8 had merged `XResources` into a shared class that `XposedHelpers.findClass` touches on its way in, and `XResources` cannot resolve until the device has generated its super class. One failure is permanent, so every `findClass` in `system_server` failed for the rest of the boot.\n*   🔗 **Canaries installed the wrong build.** Press install on a canary, get the newest release. The page is rebuilt around the builds themselves: each row a head commit, with its author, its pull request, and the issues closed since the build you are running.\n\n### 🔁 libxposed API 102\nHot reload — a module's code replaced inside a process that is already running it. No more killing every process you are injected into to try a change, and no more reboot when the module hooks the system, taking with it the state you were trying to reproduce. Updates can reach processes still running the old code, if the module agrees to it. Around that: an entry class can step out of lifecycle callbacks while its siblings carry on, hookers swap atomically, and a module targeting 102 leaves the legacy API alone.\n\n### 👥 One module, one configuration\nA module is one package and one binary for the whole device, so its configuration belongs to the package; only its presence varies per user. Nothing enforced that, and a module installed in one user could run inside another user's applications. It now runs only in the users that installed it — `system_server` excepted, since it belongs to none of them.\n\n### 🧹 Everything else\nThe IPC interfaces moved into Vector's own namespace, and the refactor shook out a run of unrelated bugs: JNI exceptions left pending across the native boundary, one of which left a process without Xposed while the log announced success; \"Install as an app\" going green for a copy that was a different build; an unbounded wait on a binder thread; a health flag latched before the work it reports. And the monochrome icon now carries the statue's own line work, so the themed launcher icon finally says what it is.\n\n---\n\n*The two fixes at the top exist because you reported them. Thank you — please keep telling us what breaks.*",
       "size": 9316843,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v2.1",
       "versionCode": 21,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.1/Vector-v2.1-3073-Release.zip",
-      "changelog": "",
+      "changelog": "# 🎉 Vector 2.1 🎉\n\nVector 2.1 is the first release built on **libxposed API 101**, the newly published standard, and it ships with a manager rebuilt from scratch and support for the latest Android platforms.\n\nWhere 2.0 was the definitive close of the API 100 era, 2.1 opens the next one: the framework, the daemon, and the manager have all moved to API 101.\n\n### 🧩 libxposed API 101\nWith API 101 now published, the ecosystem's new standard brings significant breaking changes. Vector 2.1 migrates the entire framework onto it, adapting to the changed package-query and reflection contracts so modules written against the current API behave as their authors intend.\n\n### 🎨 A New Manager, Rebuilt in Compose\nThe manager has been rewritten from the ground up in Jetpack Compose, and its design is community-centred: an interface built to take the everyday experience to the next level, shaped by my own aesthetic taste and open to yours.\n\nOur mascot is *[The Winged Victory of Samothrace](https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace)* — because Vector and Victory are never far apart. We warmly welcome feedback on the new design so we can keep refining this front end together.\n\n### 📱 Expanded Platform Support\n*   🤖 **Android 17:** Full support for the latest Android release, extending Vector's range to Android 8.1 through 17.\n*   🛡️ **GrapheneOS:** The parasitic manager now loads correctly under GrapheneOS's hardened dynamic-code-loading restrictions.\n*   💾 **16 KB Page Sizes:** Native support for devices that ship with 16 KB memory pages.\n\n---\n\n*A personal note: I, JingMatrix, have founded my own consultancy, **[Matrix Transformation](https://www.linkedin.com/in/jingmatrix/)**, and now work as a full-time entrepreneur. Nurturing this community is one of the company's most important goals — it is how I realize my own long-held pursuit of serving you — and so all of my open-source projects, Vector included, are funded by the company. Thank you for being part of this journey.*",
       "size": 9260925,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v2.0",
       "versionCode": 20,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.0/Vector-v2.0-3021-Release.zip",
-      "changelog": "",
+      "changelog": "# 🎉 Vector 2.0 🎉\r\n\r\nWelcome to Vector 2.0! As part of our ongoing transition, the project has officially been renamed from `LSPosed` to `Vector`. While our major internal refactoring is still underway, we are releasing 2.0 now to provide a stable, feature-complete environment for those relying on legacy libxposed APIs.\r\n\r\n### 📚 libxposed API 100 & 101\r\nWith the recent publication of libxposed API 101, the ecosystem is moving toward a new standard with significant breaking changes. Because API 100 was never officially published, **Vector 2.0 serves as the definitive implementation of the API 100 era**, built from the exact commit prior to the API 101 jump.\r\n\r\n### 🏗️ Architecture & API Updates\r\n*   **Vector & Zygisk Overhaul:** Officially renamed and modularized the project, featuring a completely rewritten, modern Zygisk architecture.\r\n*   **API 100 Finalization:** Completed all remaining libxposed API 100 features, including comprehensive support for static initializers, constructor hooking, and centralized logging.\r\n\r\n\r\n### ⚙️ Core Engine & System Enhancements\r\n*   🔓 **Bypassed Bionic `LD_PRELOAD` Restrictions:** Resolved fatal namespace errors on Android 10 by loading the `dex2oat` hook library via a `memfd_create` tmpfs-backed file descriptor, bypassing the linker's namespace checks.\r\n*   🛡️ **Reflection Parity Overhaul:** Completely rebuilt the `invokeSpecialMethod` backend to improve performance, enhance robustness, and mirror standard Java reflection behavior.\r\n*   ⏱️ **Late Injection Standalone Launch:** Added native support for manual late injection (triggered by NeoZygisk), without relying on Magisk's early-init phase—highly useful for AOSP debug builds.\r\n",
       "size": 8434264,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v1.11.0",
       "versionCode": 1110,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.11.0/LSPosed-v1.11.0-7209-zygisk-release.zip",
-      "changelog": "",
+      "changelog": "# LSPosed v1.11.0 🎐\r\n\r\nThis release brings major improvements for **Android 16 Beta** readiness, resolves specific quirks on Android 10 and OnePlus devices, and significantly reinforces overall system stability.\r\n\r\n### 📱 Compatibility & Core\r\n*   **Android 16 Beta Support:** Fixed compatibility issues with Android 16 QPR Beta 3 (specifically `UserManager` changes) and recent ART updates affecting the `dex2oat` wrapper.\r\n*   **Android 10 Fixes:** Resolved `dex2oat` crashes caused by 32-bit/64-bit architecture mismatches.\r\n*   **OnePlus Compatibility:** Restored `Application#attach` hooking capabilities, overcoming aggressive method inlining found in recent OOS updates.\r\n*   **Dex2Oat Overhaul:** Refactored the wrapper to utilize the APEX linker directly, eliminating missing symbol errors and boosting reliability.\r\n\r\n### 🛠️ Stability & Fixes\r\n*   **Database Integrity:** Resolved critical crashes and potential corruption during database initialization and migration.\r\n*   **Frida Compatibility:** Fixed `SIGSEGV` crashes when running alongside Frida by making memory mapping parsing more robust.\r\n*   **SELinux:** Corrected file contexts for the modern Xposed API 100 (`openRemoteFile`) and ensured they persist across reboots.\r\n*   **Injection Reliability:** Implemented retry logic for System Server injection to minimize start-up failures.\r\n\r\n### ⚡ Internal Changes\r\n*   **Kotlin Refactor:** The `DexParser` has been rewritten in Kotlin for improved performance and maintainability.\r\n*   **WebUI Removal:** Removed the WebUI integration as it is no longer required.\r\n\r\n---\r\n\r\n## 🔮 Development Plan\r\n\r\nThe current LSPosed fork is undergoing a complete refactor into a new project: **Vector**. \r\n\r\nWe are in the process of rewriting the Java layer into Kotlin and adding extensive documentation for the native layer. \r\n\r\nThe name **Vector** was chosen to manifest its close mathematical relationship with **Matrix**, while symbolizing the framework's role as a precise injection vector for modules.\r\n",
       "size": 6785684,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v1.10.2",
       "versionCode": 1102,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.2/LSPosed-v1.10.2-7182-zygisk-release.zip",
-      "changelog": "",
+      "changelog": "🎉 To celebrate the release of Android 16, we are excited to announce a new stable version of LSPosed!\r\n\r\nTo better understand LSPosed, we recommend reading our [troubleshooting guide](https://github.com/JingMatrix/LSPosed/issues/123).\r\n\r\n### ✨ What's New\r\n*   Fully support Android 16.\r\n*   Hide traces introduced by the `dex2oat` hook.\r\n*   The LSPosed manager can now be opened via the Action button.\r\n*   New options have been added to the `Select` menu for scopes.\r\n*   Allow users to toggle off detectable logging of LSPosed.\r\n\r\n### 🐛 Bug Fixes\r\n*   The `LSPlt` hook has been abandoned for efficiency considerations.\r\n*   Resolved an issue where modules targeting `systemui` (e.g., `ClassicPowerMenu`) were not working.\r\n*   Removed Telemetry monitoring.\r\n\r\n### 🔄 Other Changes\r\n*   The dependency on `topjohnwu/libcxx` has been removed in favor of the official C++ implementation. This will result in a larger release archive for LSPosed.\r\n\r\n### 🚀 High-Priority Plans\r\n*   Creating comprehensive development documentation for LSPosed.\r\n*   Resolving open issues with assignees.\r\n\r\n**Full Changelog**: [v1.10.1...v1.10.2](https://github.com/JingMatrix/LSPosed/compare/v1.10.1...v1.10.2)\r\n\r\n<details>\r\n<summary>❤️ A personal note</summary>\r\n\r\nFor the past few months, I have been focused on finishing my PhD thesis manuscript, which has limited my active development on LSPosed. I sincerely appreciate the community's passion and support during this time. It has been a pleasure to witness our community grow and thrive around this open-source fork. I am deeply indebted to your trust and respect, which has indeed helped me navigate the unavoidable challenges and depressions faced by a PhD candidate.\r\n\r\nMaintaining this project is a joyful responsibility. However, life is a grand museum of passions, and I am constantly called by my devotion to research and teaching at the university. For users eagerly awaiting new features, I want to reassure you that the LSPosed codebase is quite stable and sufficient for its functionality. Moreover, I sincerely encourage developers to join the project. For all users, please consider participating in the [GitHub Discussions](https://github.com/JingMatrix/LSPosed/discussions) to share your experiences and various tips. Nothing is more valuable to an open-source project than an active community.\r\n\r\n</details>\r\n",
       "size": 6507377,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v1.10.1",
       "versionCode": 1101,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.1/LSPosed-v1.10.1-7115-zygisk-release.zip",
-      "changelog": "",
+      "changelog": "🎉 Android 15 is out now 🎉, let's release a new version 😉!\r\n\r\n### New features\r\n1. Fully support Android 15\r\n2. Use `LSPlt` to hook (stripped) `libart`\r\n3. New option to disable log watchdog\r\n4. Open LSPosed manager through WebUI (KernelSU and APatch)\r\n\r\n### Bugs fixed\r\n1. Parasitic manager not available in certains devices\r\n2. `dex2oat` command fails\r\n3. `CorePatch` and `HideMockLocation` not working in certains devices\r\n4. LSPosed daemon started in post-fs-data mode triggers Play Integrity detection\r\n5. LSPosed manager UI breaks when users click on items before the list of modules is fully loaded\r\n6. Crowdin translation project outdated\r\n\r\n### Breaking changes\r\n1. Use Zygisk API v4\r\n2. Remove Riru module support\r\n\r\n**Full Changelog**: [v1.10.0...v1.10.1](https://github.com/JingMatrix/LSPosed/compare/v1.10.0...v1.10.1)",
       "size": 2608607,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v1.10.0",
       "versionCode": 1100,
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.0/LSPosed-v1.10.0-7068-zygisk-release.zip",
-      "changelog": "",
+      "changelog": "Support Android 15 Beta 4 !\r\n\r\nSpecial thanks to the [mywalkb/LSPosed_mod](https://github.com/mywalkb/LSPosed_mod) project for parsing stripped `libart.so` of Android 15.\r\n\r\n**Full Changelog**: [v1.9.2...v1.10.0](https://github.com/JingMatrix/LSPosed/compare/v1.9.2...v1.10.0)",
       "size": 2550309,
       "prerelease": false
     }

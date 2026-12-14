@@ -7,7 +7,7 @@
       "version": "v4.9-inject-s",
       "versionCode": 490,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Fix spoofProps, enable by default.\r\n- Fix WebUI toggle prompt.",
       "size": 692511,
       "prerelease": false,
       "sha256": "sha256:bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697"
@@ -17,7 +17,7 @@
       "version": "v4.8-inject-s",
       "versionCode": 48,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.8-inject-s/PlayIntegrityFix_v4.8-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Fix WebUI failed to save config.\r\n- Fix auto security patch trigger.\r\n- Drop dobby hook.\r\n- Add x86_64 support.\r\n- Fix some other known issues.",
       "size": 691564,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v4.7-inject-s",
       "versionCode": 47,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.7-inject-s/PlayIntegrityFix_v4.7-1-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Fix resetprop command for KernelSU.\r\n- Rework WebUI, use cdn approach to fetch GitHub resource to avoid `429 too many request`.\r\n\r\n### Revision 1\r\n\r\n- Minor bug fix",
       "size": 660329,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v4.6-inject-s",
       "versionCode": 46,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.6-inject-s/PlayIntegrityFix_v4.6-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Android 17 support.\r\n- Improve method to find Zygisk provider module.\r\n- WebUI new language: Polish (@marcinmajsc, #12)\r\n",
       "size": 596228,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v4.5-inject-s",
       "versionCode": 45,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.5-inject-s/PlayIntegrityFix_v4.5-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Inline inject logic and stream payload over companion to avoid detection.\r\n- Support resetprop compact.\r\n- WebUI new language: Traditional Chinese (@mattchengg, #3), Turkish (@DogancanYr, #4), Indonesian (@yourbestregard, #5), Arabic (@ZG089, #6).\r\n- Minor overall optimization.",
       "size": 592915,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v4.4-inject-s",
       "versionCode": 44,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.4-inject-s/PlayIntegrityFix_v4.4-inject-s.zip",
-      "changelog": "",
+      "changelog": "- New WebUI interface, built-in help menu, rewrite with [Material Web Component](https://material-web.dev).\r\n- New Fetch pif.prop via GitHub feature, exclusive for WebUI, not relying on curl/wget but using fetch api from browser.\r\n- WebUI localization support, view [GUIDE.md](https://github.com/KOWX712/PlayIntegrityFix/blob/inject_s/webui/public/locales/GUIDE.md).\r\n- Proper fix for zygisk cxa_atexit detection via [GitHub@5ec1cff/local_cxa_atexit_finalize_impl](https://github.com/5ec1cff/local_cxa_atexit_finalize_impl).",
       "size": 598301,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v4.3-inject-s",
       "versionCode": 43,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.3-inject-s/PlayIntegrityFix_v4.3-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Drop preview option\r\n- Hide debug option in WebUI\r\n- New script only mode, zygisk is still loaded but no injection to GMS/Play Store, no need reboot to take effect.\r\n- New spoofVendingBuild option, enable to spoof fingerprint field to Play Store.\r\n- WebUI: view option - view current pif.prop\r\n- WebUI: select device option - choose model that will be fetched\r\n- WebUI: update color scheme, improved UI",
       "size": 513982,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v19.2",
       "versionCode": 192,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v19.2/PlayIntegrityFix_v19.2.zip",
-      "changelog": "",
+      "changelog": "## General update from main branch\r\n\r\n- Update fingerprint.\r\n- Android 16 support.\r\n- WebUI improvement.\r\n- ReZygisk new modId support.\r\n\r\n> [!NOTE]\r\n> This version is different with inject version, no spoofVendingSdk and no manual configuration.",
       "size": 537923,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v4.2-inject-s",
       "versionCode": 42,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.2-inject-s/PlayIntegrityFix_v4.2-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Fixed crash.",
       "size": 510952,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v4.1-inject-s",
       "versionCode": 41,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.1-inject-s/PlayIntegrityFix_v4.1-inject-s.zip",
-      "changelog": "",
+      "changelog": "- Update fingerprint.\r\n- Migrate from json to prop (pif.json -> pif.prop) for more optimized binary size.\r\n- Added spoofBuild option.\r\n- Auto reset pif.prop when the format is incorrect.\r\n- Improved WebUI, fixed false error log.\r\n- Added back module update.\r\n\r\n### Additional notes\r\n\r\n- pixel_beta fingerprint can no longer get device verdict even on legacy check, so enabling *spoofVendingSdk* won't help you to get device verdict. You can disable *spoofBuild* to stop spoofing as pixel beta to droidguard, but some device might require *spoofBuild* to use GPay/GWallet even with device/strong verdict.\r\n- Currently enabling *spoofProvider* can help you to get strong verdict in A13+ check with revoked keybox, but it will break google wallet. This exploit might be fixed in future.",
       "size": 510760,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v3.3-inject-vending",
       "versionCode": 33,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3.3-inject-vending/PlayIntegrityFix_v3.3-inject-vending.zip",
-      "changelog": "",
+      "changelog": "## Diff with previous version\r\n- OTA update support for fp fetching script, now it can be updated without reboot, module's update will be less needed. (Thanks to @backslashxx)\r\n- Magisk action redirect WebUI support, removed action button in KernelSU and APatch.\r\n- Improved WebUI , better WebUI X support.\r\n\r\n> [!WARNING]\r\n> What is vending and manual? Read [previous release note](https://github.com/KOWX712/PlayIntegrityFix/releases/tag/v3-inject-release) if you haven't done it before.\r\n> When sharing this module to others, kindly use this release link instead of the zip file to avoid unnecessary issues.",
       "size": 550180,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v3.2-inject-release",
       "versionCode": 32,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3.2-inject-release/PlayIntegrityFix_v3.2-inject-vending.zip",
-      "changelog": "",
+      "changelog": "## Diff with previous version\r\n- update fingerprint.\r\n- fix action failed to fetch `pif.json`.\r\n\r\n> [!WARNING]\r\n> Read [previous release note](https://github.com/KOWX712/PlayIntegrityFix/releases/tag/v3-inject-release) if you haven't done it before.",
       "size": 141135,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v3.1-inject-release",
       "versionCode": 31,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3.1-inject-release/PlayIntegrityFix_v3.1-inject-vending.zip",
-      "changelog": "",
+      "changelog": "## Diff with previous version\r\n- update fingerprint.\r\n- add new ReZygisk directory on installation zygisk check.\r\n\r\n> [!WARNING]\r\n> Read [previous release note](https://github.com/KOWX712/PlayIntegrityFix/releases/tag/v3-inject-release) if you haven't done it before.",
       "size": 140912,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v3-inject-release",
       "versionCode": 3,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3-inject-release/PlayIntegrityFix_v3-inject-vending.zip",
-      "changelog": "",
+      "changelog": "## Diff with official inject v3\r\n\r\n### v3-inject-vending\r\n- based on official inject v3, no auto update\r\n- added spoofVendingSdk\r\n- added monet theme support in WebUI X\r\n\r\n### v3-inject-manual\r\n- based on `v3-inject-vending`\r\n- removed auto config (tricky store and rom signature check)\r\n- added manual conifg\r\n\r\n---\r\n\r\n## Known Issues\r\n\r\n### Devices will experience degraded functionality in Play Store when spoofVendingSdk is enabled:\r\n\r\n- Back gesture/nav button from within the Play Store exits directly to homescreen for all\r\n- Blank account sign-in status and broken app updates for ROMs A14+\r\n- Incorrect app variants may be served for all\r\n- Full Play Store crashes for some setups\r\n",
       "size": 140328,
       "prerelease": false
     }

@@ -7,7 +7,7 @@
       "version": "v19",
       "versionCode": 190000,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip",
-      "changelog": "",
+      "changelog": "- Improve autopif4 to fallback to a random device when no matching Pixel Canary build is found\r\n- Add optional skipping of device matching from Action button if skipmatchdevice file exists\r\n- Fix autopif4 Platform Beta check and erroneously commented security_patch on TEESimulator v4.x/Oh My Keymint\r\n- Update autopif4 and migrate for new enforced prop check on all and RKP keybox requirement for some Pixel Canary prints\r\n\r\nNote: Due to a currently unknown further check added by Google some devices can only pass when using bluejay, felix or tangorpro Pixel Canary fingerprints (plus Pixel 11 Series fingerprints if using an RKP keybox).\r\n",
       "size": 341951,
       "prerelease": false,
       "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
@@ -17,7 +17,7 @@
       "version": "v18",
       "versionCode": 18,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v18/PlayIntegrityFork-v18.zip",
-      "changelog": "",
+      "changelog": "- Support even further upstream prop area compacting implementation\r\n- Fix autopif4 to check latest Pixel Beta device list including Platform Betas again\r\n- Fix autopif4 to timeout downloads in case of hung connections\r\n- Update Action for ReSukiSU support and root shell edge cases\r\n- Improve autopif4 to extend TEESimulator v3.x advanced security_patch.txt setup support to Tricky Store OSS v3.x\r\n- Improve autopif4 to warn that TEESimulator v4.x and Oh My Keymint need manual configuration updates\r\n- Fix <A13 PI, Wallet and RCS failures from new GMS detection of Dobby by switching spoofProps libc hooking method to latest ShadowHook (thanks @pershoot)\r\n\r\nNote: Unfortunately the switch back to ShadowHook drops x86 and x86_64 support.",
       "size": 227895,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v17",
       "versionCode": 17,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v17/PlayIntegrityFork-v17.zip",
-      "changelog": "",
+      "changelog": "- Support compacting prop area on root solutions that include it for better modification hiding\r\n- Improve autopif4 to check both Pixel Beta OTA and Factory Image device lists and use the longer\r\n- Fix Build field spoofing on Android 17 (thanks @pershoot)\r\n",
       "size": 285020,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v16",
       "versionCode": 16,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v16/PlayIntegrityFork-v16.zip",
-      "changelog": "",
+      "changelog": "- Add opt-out props/detection for latest PixelPropsUtils version\r\n- Correct autopif2 version to autopif3 for Pixel Beta zip metadata method\r\n- Improve autopif3 with preliminary TEESimulator security_patch.txt format support\r\n- Add support for Magisk's file/directory whiteout implementation\r\n- Update to autopif4 to generate prints using monthly Pixel Canary build info (thanks @hsmith151411 and @TheFreeman193)\r\n",
       "size": 283340,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v15",
       "versionCode": 15,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v15/PlayIntegrityFork-v15.zip",
-      "changelog": "",
+      "changelog": "- Improve autopif2 to support latest Pixel Beta page changes (removes -p and --preview) and allow forcing manual top level version depth (use -t or --top)\r\n- Fix various PIF module detections (thanks @simonpunk)\r\n- Add experimental spoofVendingFinger feature (thanks @gavdoc38)\r\n- Fix print migration check on clean installs\r\n- Improve Dobby detection fix (thanks @5ec1cff)\r\n- Update Action and autopif2 to only force Strong setup when no config file exists (or using -s or --strong)\r\n- Update autopif2 to always create/update Tricky Store security_patch.txt\r\n- Add prop config format support and make it default\r\n- Improve Action button behavior for WKSU (Wild Kernels KSU Manager fork)\r\n- Rename example.app_replace.list to app_replace_list.txt to be more intuitive\r\n- Add optional skipping persist prop changes to avoid meme detections if skippersistprop file exists\r\n- Fix autopif2 potential Pixel device false positive matches\r\n- Improve autopif2 to prefer using curl if present (thanks @AbdennasserBentaleb)",
       "size": 276953,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v14",
       "versionCode": 14,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v14/PlayIntegrityFork-v14.zip",
-      "changelog": "",
+      "changelog": "- Add cleaning any modified custom ROM persist props on uninstall\r\n- Add opt-out props and detection for more PIHooks variants\r\n- Fix spoofSignature crashes when built with Android Gradle Plugin 8.9.0+\r\n- Add experimental spoofVendingSdk to Advanced Settings\r\n- Update Action and installation migrate to show Advanced Settings by default\r\n- Improve Action and autopif2 (use -m or --match) to match the device fingerprint on a Pixel device\r\n- Improve ROM injector overlay APK package name parsing for more overlay xml disabling support (e.g. PixelOS 15)\r\n- Add Tricky Store security_patch.txt Simple date format support\r\n- Update Action to output configured for <A13 PI Strong since Pixel Betas can no longer pass <A13 PI Device",
       "size": 258159,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v13",
       "versionCode": 13,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v13/PlayIntegrityFork-v13.zip",
-      "changelog": "",
+      "changelog": "- Improve Action button behavior for upstream KernelSU, APatch, KernelSU-Next and MMRL\r\n- Improve autopif2 to ignore Platform Preview builds (use -p or --preview to force)\r\n- Remove unnecessary adb props spoof\r\n- Add all known opt-out props for PixelPropsUtils and PropImitationHooks variants/hybrids\r\n- Add new verified boot error props deletion\r\n- Add experimental spoofVendingSdk feature (thanks @TheFreeman193)\r\n- Update killgms to killpi by adding com.android.vending killing (thanks @TheFreeman193)\r\n- Improve autopif2 to populate/update Tricky Store's optional security_patch.txt to match all= or system= value (OS Patch Level) to the Beta fingerprint\r\n- Improve ROM injector overlay APK package name parsing for more overlay xml disabling support (e.g. YAAP)\r\n- Improve autopif2 to support wget2 for use on arm devices since arm busybox can't handle sizes >2gb\r\n- Improve Action button to use Platform Preview builds",
       "size": 268323,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v12",
       "versionCode": 12,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v12/PlayIntegrityFork-v12.zip",
-      "changelog": "",
+      "changelog": "- Add support to autopif2 for generating random prints from Pixel Beta point releases (e.g. Beta 1.1, etc.)\r\n- Improve autopif2 by catching more unsupported/broken environments\r\n- Improve migrate parsing lines with special characters in trailing comments\r\n- Update default/example app replace list for helluvaOS (thanks @Rev4N1)\r\n- Fix retaining disabled non-system ROM apps on KernelSU/APatch (thanks @Rev4N1)\r\n- Add autopif2 --strong argument for initial setup with Tricky Store\r\n- Add optional skipping resetprop --delete to avoid app detections if skipdelprop file exists\r\n",
       "size": 265326,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v11",
       "versionCode": 11,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v11/PlayIntegrityFork-v11.zip",
-      "changelog": "",
+      "changelog": "- Improve autopif script busybox finding/testing, change default api_level to 32, pass --advanced argument\r\n- Improve migrate and autopif scripts to better retain known special configurations for use with Tricky Store\r\n- Fix Magisk version check for resetprop_hexpatch fallback\r\n- Add Action button support to run autopif script in root managers with that feature\r\n- Fix autopif and killgms scripts fallback whoami root check logic for Termux, KernelSU and APatch\r\n- Improve PixelPropsUtils workaround for more setups (thanks @bphd)\r\n- Replace autopif script with autopif2 script to allow generating a random device print from the latest Pixel Beta",
       "size": 265123,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v10",
       "versionCode": 10,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v10/PlayIntegrityFork-v10.zip",
-      "changelog": "",
+      "changelog": "- Work around Shamiko v1.1 bug causing DenyList app hangs (thanks @aviraxp)\r\n- Keep killgms script in Scripts-only mode for testing use\r\n- Add new missing global props and fix all *.build.tags and *.build.type props\r\n- Use newer resetprop if possible, falling back to custom function\r\n- Add ROM signature spoofing to Advanced Settings, off by default (thanks @4h9fbZ)\r\n- Add granular spoofing Advanced Settings for use with Tricky Store\r\n- Improve migrate and autopif scripts to retain Advanced Settings values\r\n- Improve autopif script to catch Magisk Canary busybox/wget regressions\r\n- Fix bootloop on some Xiaomi devices\r\n- Add workaround for PixelPropsUtils framework spoof conflict where supported",
       "size": 264065,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v9",
       "versionCode": 9,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v9/PlayIntegrityFork-v9.zip",
-      "changelog": "",
+      "changelog": "- Improve migrate script handling of some formatting edge cases\r\n- Add migrate script manual option to override all values using the fingerprint values\r\n- Add an opt-in Scripts-only mode for Android <10 ROMs\r\n- Add autopif script to allow extracting the latest Xiaomi.eu custom.pif.json values\r\n- Add killgms script to allow manual DroidGuard process killing\r\n",
       "size": 253155,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v8",
       "versionCode": 8,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v8/PlayIntegrityFork-v8.zip",
-      "changelog": "",
+      "changelog": "- Rename VERBOSE_LOGS to verboseLogs to better differentiate an Advanced Settings entry from a Build Fields entry (uppercase with _) or a System Properties entry (lowercase with _ and . and/or *)\r\n- Improve replace list to also allow file paths replacing/hiding systemlessly\r\n- Improve migration script and add optional Advanced Settings verboseLogs entry to output\r\n- Improve replace list to automatically comment out any overlay APK config.xml entries systemlessly\r\n- Update default/example app replace list for more ROM spoof injection methods\r\n- Fix retaining disabled ROM apps through module updates in some scenarios\r\n",
       "size": 243704,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v7",
       "versionCode": 7,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v7/PlayIntegrityFork-v7.zip",
-      "changelog": "",
+      "changelog": "- Fix non-/system ROM spoof injection app replacement\r\n- Add missing XiaomiEUInject-Stub to the default/example replace list\r\n- Improve code, scripts and logging\r\n- Fix ROM spoof injection app replacement when using KernelSU and APatch\r\n- Spoof init.svc.adbd to DroidGuard by default to further hide USB Debugging\r\n- Improve hiding from detection by user apps (thanks @aviraxp)",
       "size": 243966,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v6",
       "versionCode": 6,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v6/PlayIntegrityFork-v6.zip",
-      "changelog": "",
+      "changelog": "- Improve migration script to be more portable, e.g. for desktop use\r\n- Add custom function to hack global props without increasing the change counter\r\n- Add missing Xiaomi, Realme and SELinux global props\r\n- Add customizable example.app_replace.list file to replace conflicting custom ROM apps\r\n- Improve VERBOSE_LOGS to be any json entry, and dump full Build fields at 100 (thanks @TheFreeman193)\r\n- Change DroidGuard prop spoof hooking method to Dobby for now",
       "size": 242794,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v5",
       "versionCode": 5,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v5/PlayIntegrityFork-v5.zip",
-      "changelog": "",
+      "changelog": "- Allow spoofing literally any system property, supporting * lead wildcard to match multiple (thanks arda99/@lucidusdev/@lexr1)\r\n- Remove all backwards compat cruft and deprecated entries\r\n- Add log levels with VERBOSE_LOGS last json entry of 0, 1, 2, 3 or 100\r\n- Spoof sys.usb.state to DroidGuard by default to hide USB Debugging\r\n- Update example json for properties\r\n- Add migration script to automatically upgrade old custom.pif.json during install/update (may also be run manually)",
       "size": 143292,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v4",
       "versionCode": 4,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v4/PlayIntegrityFork-v4.zip",
-      "changelog": "",
+      "changelog": "- Very verbose logging (for now)\r\n- Allow spoofing literally any field from android.os.Build or android.os.Build.VERSION\r\n- Add BUILD_ID and VNDK_VERSION support to keep cross-fork API compatibility\r\n- Add exceptions for FIRST_API_VERSION (actually DEVICE_INITIAL_SDK_INT) and BUILD_ID (actually ID) for backwards API compatibility\r\n- Add empty example.pif.json with reference link\r\n- Fix GMS crashes if a null/bad value was read from json\r\n",
       "size": 137629,
       "prerelease": false
     },
@@ -152,11 +152,11 @@
       "version": "v3",
       "versionCode": 3,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v3/PlayIntegrityFork-v3.zip",
-      "changelog": "",
+      "changelog": "- Combine system.prop (runs at post-fs-data) entries into service.sh so that they're only set if needed\r\n- Clean up GMS data pif.prop/pif.json files left over from previous releases to ensure they don't trigger detection\r\n- Use custom.pif.json for custom spoofing if it exists, self-contained in the module directory, and restore it after module updates\r\n- Move props that need to be changed earlier into post-fs-data.sh\r\n- Warn of possible conflict if MagiskHidePropsConfig (MHPC) is installed\r\n- Continue to use ShadowHook for DroidGuard prop spoof hooking for now\r\n",
       "size": 135586,
       "prerelease": false
     }
   ],
   "version": "v19",
-  "versionCode": 19
+  "versionCode": 190000
 }

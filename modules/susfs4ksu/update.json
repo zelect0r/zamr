@@ -7,7 +7,7 @@
       "version": "v1.5.2+_R28",
       "versionCode": 15228,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### Notes\r\nSorry for the very late update. This update focuses on WebUI configuration import/export, boot-stage script performance and correctness fixes, and better handling of newer susfs (v2.0.0+/v2.1.0+) kernel implementations.\r\n\r\nFor more frequent updates, use the CI version [here](https://nightly.link/sidex15/susfs4ksu-module/workflows/build/v1.5.2%2B?preview)\r\n\r\n### WebUI\r\n* Implement SUSFS import config feature\r\n    * Include/exclude \"Auto add and umount for zygote system process\" flag files in export/import depending on the detected susfs version (not applicable on susfs v2.0.0+)\r\n    * Use `LegitSusfsConfig` to check the validity of the susfs config file.\r\n    * Exported config files are compatible to import from v1.5.2 and above\r\n* Hide 'try umount for zygote system process' toggle on susfs v2.1.0+ with susfs `try_umount`\r\n* Disable `avc_log_spoofing` toggle when greyed out\r\n* Add date to exported susfs logs gzip filename, export to `/sdcard/Download`, and fix export error by only reading the first pid of zygote64\r\n* Refactor `index.js` into feature-based modules\r\n* Localization\r\n    * New Crowdin translations by GitHub Action\r\n\r\n### Scripts\r\n* boot-completed: reduce boot-stage overhead and fix correctness issues\r\n    * Reuse the cached `$susfs_features` variable instead of respawning the susfs binary in post-fs-data.sh and service.sh (4 fewer binary calls per boot)\r\n    * Capture `dmesg` once per stage instead of invoking it twice for log append and timestamp extraction\r\n    * Skip `stat()` calls in the open_redirect loop for lines already skipped by `execute_on`\r\n    * Replace `cat | grep` patterns with direct `grep` on `/proc/1/mountinfo`\r\n    * Collapse the five duplicated hide_cusrom `find` blocks into a single case-driven block\r\n    * Replace the per-entry 14-pipeline JSON sus_kstat parser with a single awk pass per object\r\n    * Bound the previously unbounded `/sdcard/Android/data` wait to 60s to prevent boot-completed hanging indefinitely\r\n    * Fix a typo (`sus_su_acitve` -> `sus_su_active`) and remove a duplicate echo that caused key duplication in config.sh\r\n* boot-completed: catch sus_mount mountid tagged within 2 billion for newer susfs implementations\r\n* boot-completed: do not enable ksud umount feature if auto try umount (userspace) is enabled\r\n* service: only use sus_kstat spoofing when it's on susfs v2.0.0+\r\n* customize: add `SUSFS_DECIMAL_MAIN` for checking sus_su install\r\n* Fix GKI bootconfig spoof formatting to match the `key = \"value\"` bootconfig syntax instead of the compact cmdline format @okhsunrog\r\n\r\n### [Universal SUSFS Binary](https://github.com/sidex15/susfs4ksu-binaries/tree/universal-binary)\r\n* refactor: split monolithic main.c into modules built via Makefile\r\n* implement have_susfs_feature function for checking features in dispatch and help menu\r\n* Replace nested-if version parser with a data-driven lookup table.\r\n* limit support for umount_for_zygote_iso_service to v1.5.9-v2.0.0\r\n* reduce requirement for try_umount_for_zygote_iso_service down to susfs v1.5.9\r\n* skip v2.0.0 sus_path layout check if it's on susfs v2.1.0+\r\n* implement add_sus_memfd exclusive feature, port from v1.3.8 susfs (experimental)\r\n    * This is only for custom kernels with modified susfs patches, such as [this one](https://github.com/sidex15/android_kernel_lge_sm8150/commit/bc23096b9df4d76c43bfea9e217978ecc93b94d4)\r\n\r\n### Dev Note\r\nSorry for the very late update. I'm currently under thesis this year. Apologies for the very slow update 😔. I hope you understand 😊",
       "size": 911798,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v1.5.2+_R27",
       "versionCode": 15227,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R27/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### Notes\r\nThis is a small but major update, especially with the introduction of unified/universal susfs binary and custom sus_kstat\r\n\r\n### [Universal SUSFS Binary](https://github.com/sidex15/susfs4ksu-binaries/tree/universal-binary)\r\n* Implement universal binary for ksu_susfs\r\n  * This will support v1.5.x, v2.x.x, and beyond, even on future susfs versions\r\n  * The universal binary is using prctl (v1.5.x) and sys_reboot (v2.0.0+) depending on the susfs version implemented in the kernel.\r\n  * Cleaner help menu and add additional info in the help menu\r\n  * Add `--help` argument for more help on the specific info.\r\n  * CMD arguments on the help menu are showing the available CMDs for specific susfs kernel version\r\n  * Automatically adds `using_old_sus_path_layout` file tag at the `/data/adb/ksu/susfs4ksu` when it's using old sus_path (early v2.0.0) and new sus_path (post v2.0.0+)\r\n* [More technical changes here](https://github.com/sidex15/susfs4ksu-binaries/commits/universal-binary/)\r\n\r\n### WebUI\r\n* Implement custom SUS_KSTAT entry section.\r\n    * You can now add or edit sus_kstat entries\r\n* Consolidate custom susfs feature text area into one section.\r\n* Fix toggles in custom rom settings\r\n* Enhance setupBooleanToggle to support custom on/off states\r\n* Add 'Use sus path loop' option and enhance toggle functionality for Vold App Data\r\n* Localization\r\n    * New Crowdin translations by GitHub Action\r\n    * update languages xml\r\n\r\n### Scripts\r\n* scripts/binary: implement susfs universal binary\r\n* scripts: service/boot-completed: add 4th parameter (uid_scheme) in the custom open redirect for susfs v2.1.0+\r\n    * Sample parameter for custom open redirect for susfs v2.1.0+\r\n        * `<original_path> <redirected_path> <0 or 1 (execute boot stages)> <0-4 (uid_scheme)>`\r\n* scripts: boot-completed: add option to use add_sus_path_loop instead of add_sus_path for vold app data emulation\r\n* scripts: post-fs-data: delete `using_old_sus_path_layout` first for rechecking old and new sus_path layout\r\n* scripts: action/customize: set maximum timeout check for cloud binary to 5 seconds\r\n* scripts: service/boot-completed: refactor kstat code on open redirect code block\r\n* scripts: action: show latest susfs binary message when there's a new update\r\n* scripts: service/boot-completed: remove clone permissions on custom open_redirect\r\n* scripts: service: don't use susfs_clone_perm on susfs v2.1.0+\r\n* scripts: boot-completed: execute sus_path related code at nearly end of the script",
       "size": 903621,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v1.5.2+_R26",
       "versionCode": 15226,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R26/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### Notes\r\nThe development for this module will be expected to be slower than usual as I'm working on my Master's thesis in my post-graduate studies... But if issues persists I will take issues and fix them as soon as possible, just submit an issue request... PRs are welcome though! 😊\r\nFor now, use [CI Version of the module for more continuous updates (experimental, so issues are expected)](https://nightly.link/sidex15/susfs4ksu-module/workflows/build/v1.5.2%2B?preview)\r\n\r\n### WebUI\r\n* Add skip legit mounts toggle for auto try umount (userspace)\r\n* Implement Set Stock Kernel Build Date button for Spoof Kernel Uname Section\r\n* Refactor JS codebase\r\n* Fix custom settings toggles and remove redundant scripts in vite config\r\n* Fix keyboard issue on custom open redirect\r\n* Localization\r\n    * New Crowdin translations by GitHub Action\r\n    * update languages xml\r\n\r\n### Scripts\r\n* scripts: boot-completed: add skip_legit_mounts option to skip legit mounts from auto try_umount list\r\n    * You could add more legit mounts to exclude on `/data/adb/susfs4ksu/legit_mounts.txt`\r\n* scripts: customize: add user option to reset or keep susfs4ksu settings\r\n* scripts: boot-completed: Refactor custom sus_path and sus_path_loop functions\r\n* scripts: config: set hide_sus_mnts_for_all_or_non_su_procs=1 by default\r\n* scripts: boot-completed: improve susfs version sed matching\r\n* scripts: config: Disable all settings by default\r\n* Revert \"scripts: service: use susfs open redirect for hide_vendor_sepolicy hide_compat_matrix and fake_service_list for susfs v2.0.0+\"\r\n* scripts: service: Uncomment kstat commands in service.sh\r\n* scripts: service: log bind mounts on hide vendor sepolicy and hide compat matrix\r\n* scripts: customize: add legit_mounts.txt to the persistent dir folder\r\n* scripts/workflow: customize: exclude README.md and LICENSE in the CI module content\r\n\r\n### Misc\r\n* Add susfs4ksu shortcut icon",
       "size": 1035452,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v1.5.2+_R25",
       "versionCode": 15225,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R25/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* add custom open redirect section\r\n* hide auto-hide features if it is not supported, disabled, or deprecated in the susfs kernel\r\n* enable custom try_umount section for KernelSU V2.0+\r\n* Remove spoof service list toggle\r\n* rename hide_sus_mnts_for_all_procs to hide_sus_mnts_for_all_or_non_su_procs\r\n* add turn off after boot completed option for hide sus mounts for all/non-su processes\r\n* fix susfs kernel features translation\r\n* Localization:\r\n    * [Implement Crowdin Localization support](https://crowdin.com/project/susfs4ksu-module)\r\n    * fallback to english for some labels that are not translated yet\r\n    * fill out missing label on some languages for crowdin compliance\r\n\r\n### Scripts\r\n* scripts: implement custom susfs open redirect feature\r\n* scripts: service/boot-completed: clone permissions on every check on custom open redirect\r\n* scripts: service/boot-completed.sh: spoof ino and dev stat on custom open redirect\r\n* scripts: service: deprecate fake service list feature\r\n* scripts: boot-completed: temporarily disable hide sus mounts for all processes in auto try umount (userspace)\r\n* scripts: customize/boot-completed: remove imposter checks\r\n* scripts: customize: remove architecture check\r\n* scripts boot-completed/post-fs-data: add support for ksud umount in hide dex2oat mounts\r\n* scripts: post-mount/boot-completed: improve while loop and string conditions for custom susfs features \r\n* scripts: boot-completed: rework custom sus_path and sus_path_loop\r\n* scripts: post-fs-data/boot-completed: rework hide sus mounts for all processes to comply with latest susfs commit\r\n* scripts post-fs-data/boot-completed: rework and rename \"hide_sus_mnts_for_all_procs\" to \"hide_sus_mnts_for_all_or_non_su_procs\"\r\n* scripts: boot-completed: count sus_mounts generated in /proc/1/mountinfo for sus_mount stats\r\n* scripts: boot-completed.sh: Turn off hide_sus_mnts_for_all_procs after boot completed if configured as hide_sus_mnts_for_all_or_non_su_procs = 2\r\n* scripts: boot-completed: rename 'susfs4ksu/post-fs-data' to 'susfs4ksu/boot-completed'\r\n* scripts: boot-completed: refactor sus_path code block\r\n* scripts: boot-completed: remove run on background on sus_path code block\r\n\r\n### [Binaries](https://github.com/sidex15/susfs4ksu-binaries)\r\n* cloud-binaries: return error if there's an invalid argument\r\n* local-inaries: return error if there's an invalid argument\r\n\r\n### Hotfix\r\n* fix keyboard issue on custom open redirect",
       "size": 983240,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v1.5.2+_R24",
       "versionCode": 15224,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R24/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "## Happy new year everyone! 🎉🎆 First Revision of 2026!\r\n### WebUI\r\n* add support for susfs v2.0.0+\r\n* implement userspace auto try_umount feature (v1.5.5+)\r\n    * This is a userspace approach to the auto_try_umount instead of the kernel-level auto try_umount\r\n    * for susfs v2.0.0+ it uses ksud kernel umount feature if susfs try_umount is deprecated\r\n* set values to false when the feature toggle is greyed out (susfs feature not supported)\r\n* use new versioning system\r\n* hide custom sus path if feature not in kernel\r\n* hide custom sus_mount and custom try_umount under certain conditions\r\n* add KSU module list in send logs\r\n* deprecate susfsd\r\n* remove susfsd when checking the kernel variant\r\n* fix sus_su on boot toggle\r\n* Localization:\r\n    * Update Various translations (@mehu3dhokia, @DogancanYr, @Neebe3289)\r\n\r\n### Scripts\r\n* scripts: boot-completed: implement userspace auto try_umount feature\r\n* scripts: boot-completed: use ksud kernel umount on custom try_umount if susfs try_umount is disabled/deprecated (KernelSU v2.0+)\r\n* scripts: boot-completed: execute ksud umount enable first before executing ksud kernel umount\r\n* scripts: boot-completed: improve if statement on auto_try_umount (userspace) feature\r\n* scripts: boot-completed/sepolicy: Add ksud kernel unmount for revanced mounts\r\n* scripts: boot-completed: count 'try_umount (KSUD)' logs to susfs_stats.txt\r\n* scripts: boot-completed: move enable ksud umount feature to the bottom before susfs logging\r\n* scripts: boot-completed: Fallback to older susfs mount IDs if no mounts found within 500k range\r\n* scripts: boot-completed: update grep pattern to match mount IDs starting with 1, 3, or 5 (100000-199999, 300000-399999, 500000-599999)\r\n* scripts: boot-completed: Automatically disable and skip userspace auto try umount if susfs_no_auto_add_try_umount_for_bind_mount file does not exist for susfs v1.5.5-v1.5.12\r\n* scripts: boot-completed: fix logical error on hide sus mounts for all processes\r\n* scripts: service: always disable and never check  sus_su when the susfs version is v2.0.0+\r\n* scripts: remove old kernel_ver variable\r\n* scripts: boot-completed: Update version check to include v2.x.x on set_sdcard_root_path and set_android_data_root_path\r\n* scripts: rework versioning system\r\n* scripts: deprecate susfsd\r\n* scripts: customize: don't install sus_su and susfsd if the susfs version is on v2.0.0+\r\n* scripts: Hide \"lineage\" from /vendor/etc/selinux/vendor_file_contexts (#193) (@gavdoc38)\r\n* scripts: post-fs-data: use ksu_susfs show enabled_features to check if susfs is supported\r\n* scripts: customize/binaries: appropriately check susfs implementation by checking KernelSU version\r\n\r\n### [Binaries](https://github.com/sidex15/susfs4ksu-binaries)\r\n* local-binaries: add susfs v2.0.0 local binary\r\n* cloud-binaries: add support for v2.0.0+\r\n* cloud-binaries: add new branch for new versioning system\r\n\r\n### Notes\r\n* Sorry for the very late update :( I was very busy for my Master studies and testing susfs v2.0.0 on non-gki\r\n* I just wanna thank to all [susfs4ksu module CI](https://github.com/sidex15/susfs4ksu-module/actions) testers there for testing the new features and bug hunting my module 🫡\r\n\r\n### Hotfix (01/08/2026)\r\n* WebUI: hide auto-hide features if they are not supported, disabled, or deprecated in the susfs kernel\r\n* boot-completed: temporarily disable hide sus mounts for all processes in auto try umount (userspace)\r\n* scripts boot-completed/post-fs-data: add support for ksud umount in hide dex2oat mounts",
       "size": 1187502,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v1.5.2+_R23",
       "versionCode": 15223,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R23/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Add Danger Zone section\r\n    * Send Logs\r\n    * Export Config\r\n    * Reset all settings\r\n* Implement Send Logs to SUSFS Developers\r\n    * /sdcard/susfs_logs.tar.gz contains the following:\r\n        1. All of the SUSFS stats and boot/dmesg logs (until boot-completed)\r\n        2. Latest Dmesg Log of SUSFS\r\n        3. Mountinfo and Maps of Zygote64\r\n        4. Mountinfo of PID 1\r\n        5. Dmesg Log of KSU\r\n* Implement Export Config (saved at /sdcard/susfs_settings.tar.gz)\r\n* Implement Reset all settings\r\n* Implement Custom SUS_MAP section\r\n* Redesign Stats Display\r\n* Add 'Edit With' button to use external text editor app on custom sus_path sus_path_loop sus_map sus_mount and try_umount section\r\n* Various responsive design fixes\r\n    * Improved layout for smaller and bigger screens\r\n    * Custom sus_path, sus_path loop, sus_map, sus_mount, and try_umount text box fields are slightly bigger\r\n* Add deprecated label for SUSFS Features that has been deprecated on newer versions\r\n* Fix susfs_version_decimal function\r\n* Localization:\r\n    * Update Various translations (@mehu3dhokia, @luigimak, @Neebe3289)\r\n\r\n### Scripts\r\n* scripts: Implement Custom SUS_MAP for late v1.5.12+\r\n* scripts: add susfs_reset.sh\r\n\r\n### [Binaries](https://github.com/sidex15/susfs4ksu-binaries)\r\n* cloud-binaries: add v1.5.11 and v1.5.12 binaries to cloud\r\n\r\n### Note\r\nUse a rooted code editor of your choice if you use open with button because non-root apps don't have access",
       "size": 1156068,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v1.5.2+_R22",
       "versionCode": 15222,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R22/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### These are minor changes to fix binary update to v1.5.10\r\n### WebUI\r\n* WebUI: use run function to convert susfs version to a decimal version\r\n### Scripts\r\n* scripts/service: deprecate some futile props\r\n### [Binaries](https://github.com/sidex15/susfs4ksu-binaries)\r\n* binaries: update local binaries to v1.5.9\r\n* cloud-binaries: add v1.5.10 binaries to cloud (uses v1.5.9 binaries as the latest KSU Upstream is reverted)",
       "size": 1161002,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v1.5.2+_R21",
       "versionCode": 15221,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R21/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Introduce custom sus_path_loop section for latest v1.5.9+\r\n* Add checkbox for uname version and build date in the Spoof Uname section\r\n* Use hide_sus_mnts_for_all_procs config instead of creating /data/adb/susfs_umount_for_zygote_iso_service\r\n* Implement AVC Log Spoofing toggle for v1.5.9+\r\n* Add Emulate Vold App Data Emulation Toggle v1.5.8+\r\n* Add capability to disable webui binary update if disable_webui_bin_update=1\r\n* Fix toast messages in custom settings   \r\n* Localization:\r\n  * Fix Various translations (@mehu3dhokia, @Alohaa666, @ziomek3120)\r\n### Scripts\r\n* scripts: boot-completed: introduce custom sus_path_loop configuration for latest v1.5.9+\r\n* scripts: customize: add sus_path_loop.txt\r\n* scripts: config: add disable_webui_bin_update config\r\n* scripts: boot-completed/config: implement vold app data emulation\r\n* scripts: post-fs-data/config: implement AVC log spoofing feature\r\n* scripts: post-fs-data/config: implement umount for zygote isolated service config\r\n* scripts: customize/boot-completed: improve search for the SuSpicious module\r\n* scripts: boot-completed: tighten search for LH_SUS_MOUNT and LH_TRY_UMOUNT_PATH string\r\n* scripts: add 'susfs:' search string in susfs logs\r\n* scripts: boot-completed: use susfsd for checking susfs version\r\n* scripts: boot-completed: wait for /sdcard/Android/data (@backslashxx)\r\n* scripts: boot-completed: wait for decrypt before sus_path (@backslashxx)\r\n* scripts: post-fs-data: follow the rules of GitHub Community guidelines.\r\n### Misc\r\n* selinux: allow netd rule for bindhosts susfs open redirect mode\r\n* sepolicy: allow zygote apk_data_file dir\r\n* sepolicy: add rule for sus_path_loop\r\n* config: update sus_path.txt\r\n\r\n## Note: If you have a problem with YouTube/YouTube Music Revanced not working after updating this module, you should disable the umount toggle in the YouTube app, or see issue #160 ",
       "size": 1358238,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v1.5.2+_R20",
       "versionCode": 15220,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R20/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Implement SUSFS Userspace Binaries Update Dialog\r\n* Add Hide sus_mounts for all processes toggle for v1.5.7+\r\n* Add Try umount for zygote isolation service toggle (V1.5.8+)\r\n* Use susfsd features if ksu_susfs show enabled_features throws an error \r\n* Show spoofed kernel uname label and values in spoof kernel uname\r\n* Fix auto overlayfs kstat status\r\n* Add SUS Kstat support status\r\n* Use @KOWX712 exec function for WebUI\r\n* Fix Russian credits\r\n* Localization:\r\n  * Fix Various translations (@mehu3dhokia, @mattchengg)\r\n### Scripts\r\n* scripts: Implement SUSFS Binary Update Script for WebUI\r\n* scripts: improve SUSFS logging and stats Instead of using sleep function\r\n* scripts: boot-completed: set first the sdcard and android data root path first for sus_path (v1.5.8)\r\n* scripts: add susfs binary check script for WebUI\r\n* scripts: customize/action: change test download binary command\r\n* scripts: post-fs-data: use susfsd to check if susfs is supported\r\n* scripts: service: comment out add_sus_kstat and update_sus_kstat in hide vendor, compat matrix, and spoof service.\r\n* scripts: action: use download function instead of curl for checking susfs hashes\r\n* scripts: boot-completed: refactor custom sus_path handling\r\n* scripts: customize: skip verifiedboothash creation if vbmeta-fixer or tricky addon is installed\r\n* scripts: service: fix sus system_ext sepolicy (Thanks @devnoname120)\r\n* scripts: config/boot-completed: implement hide sus mounts for all processes for susfs v1.5.7+\r\n* scripts: boot-completed: always count sus_path on boot-scripts execution instead of finding in dmesg.\r\n### Misc\r\n* Add SUSFS banner",
       "size": 1354763,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v1.5.2+_R19",
       "versionCode": 15219,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R19/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Introducing SuSFS Kernel Status\r\n  * This will provide insights of what are the SUSFS Features are enabled to your kernel (Requires susfs v1.5.3 kernel and higher)\r\n* Introducing Custom ROM path hide levels slider\r\n  * Provides 5 levels of custom rom path levels with description\r\n* Add Help Button in the Custom Settings\r\n* Localization:\r\n  * Add German Language (@Vndkbopp77)\r\n  * Add Polish Language (@ziomek3120)\r\n  * Add Italian Language (@luigimak)\r\n  * Add Japanese Language (@turbo-boo)\r\n  * Add Traditional Chinese Language (@mattchengg)\r\n  * Other Localization fixes\r\n* Separate Custom ROM settings to a new section\r\n* Rename Force Hide LSPosed Mounts to Force Hide Dex2oat Mounts\r\n### Scripts\r\n* scripts: boot-completed: implement custom rom path hide levels\r\n  * Level 1: Exclude .apk, .jar, .odex, .vdex, .so, .rc, and /vendor/bin/hw/ files\r\n  * Level 2: Exclude .apk, .jar, .odex, .vdex, .so, and /vendor/bin/hw/ files\r\n  * Level 3: Exclude .apk, .jar, .odex, .vdex, and /vendor/bin/hw/ files\r\n  * Level 4: Exclude .apk, .jar, and /vendor/bin/hw/ files\r\n  * Level 5: Hide all custom rom paths (Most Aggressive. Risky and it could cause issues)\r\n* scripts: customize: fix susfsd installation\r\n* scripts: post-mount/boot-completed: Move custom sus_path execution to boot-completed.sh\r\n* scripts: boot-completed: check if those props exists in /proc/cmdline else use /proc/bootconfig in spoof cmdline/bootconfig\r\n* scripts: boot-completed: add notice to the user if there's a module tampering susfs settings without consent\r\n* scripts: service: Hide cloudphone detection (Thanks @ReeViiS69)\r\n* scripts: service: Hide adb prop by removing sys.usb.adb.disabled\r\n* scripts: service: comment out HMA-Related Props\r\n  * You could enable it by removing the comments in `/data/adb/modules/susfs4ksu`\r\n\r\n### EDIT: Reupload for hotfix",
       "size": 1276688,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v1.5.2+_R18",
       "versionCode": 15218,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R18/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Localization:\r\n  * Add Arabic Language (Thanks @ZG089)\r\n  * Add Persian Language (Thanks @AlirezaParsi)\r\n  * Add Vietnamese Language (Thanks @Wuang26)\r\n  * Add Russian Language (Thanks @Alohaa666)\r\n  * Various fixes on Chinese language (Thank @YangQi0408 and @mehu3dhokia)\r\n* Add a Dialog when SUSFS is not installed in the kernel\r\n* Reduce Font Size\r\n* Various UI Adjustments\r\n* Rephrase susfs stats toast message\r\n* Disable back handling for MMRL/WebUI-X\r\n* fix blue character and add default yellow character\r\n### Scripts\r\n* scripts: action: implement susfs4ksu userspace tool update script\r\n  * Action button to update susfs4ksu userspace binaries, so no need to reinstall the module when updating your kernel to the newest SUSFS version.\r\n* scripts: customize: add susfsd from KernelSU-Next\r\n* scripts: move mount folder to either /mnt or /mnt/vendor\r\n* scripts: service/utils: remove check_vbmeta_prop function and add missing prop condition to check_reset_prop\r\n* scripts: service/utils: Add ro.boot props if missing using check_missing_match_prop\r\n* scripts: service: convert verifiedboothash value from uppercase to lowercase\r\n* scripts: service/utils: prevent overwriting some ro.boot.vbmeta props using check_missing_prop\r\n* scripts: service/customize: implement persistence on ro.boot.vbmeta.size (Thanks @TeenyAntX)\r\n* scripts: config: make custom settings all disabled by default (Thanks @TeenyAntX)\r\n* scripts: uninstall: add /data/adb/ksu/susfs4ksu\r\n* scripts: service: reset vold app data isolation prop (Thanks @rifsxd)\r\n* scripts: customize: chmod 644 to other scripts",
       "size": 1294363,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v1.5.2+_R17",
       "versionCode": 15217,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R17/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Add Localization\r\n  * Currently supported languages:\r\n    * English\r\n    * 中文 (Thanks @ITxiao6666)\r\n    * Indonesia (Thanks @imnathanzero)\r\n    * Português (Thanks @pedroborraz)\r\n    * Türkçe (Thanks @MematiBas42)\r\n    * Español (Thanks UserDeleted74 from telegram)\r\n    * Français (Thanks UserDeleted74 from telegram)\r\n  * If you want to contribute to a translation, follow the [Localization Guide](https://github.com/sidex15/susfs4ksu-module?tab=readme-ov-file#localization) and make a pull request.\r\n* Change Main Menu and Custom settings fonts to AmaticSC\r\n* Some UI Adjustments\r\n* Disable all settings under Hide custom ROM paths when disabled\r\n* Declutter Code\r\n### Scripts\r\n* scripts/service/utils: add more vbmeta props\r\n* scripts/service: remove generating susfslogs.txt on the module folder\r\n* scripts: simplify and debloat codes on sus_su on boot.\r\n* scripts/service: correct undefined $i variable in log output statements (Thanks @chisewaguri)\r\n* scripts: move mounting directory to $MODDIR\r\n\r\n## PS: Sorry for the Month Late Update. I'm busy on Computer Vision projects in my Master's Degree 🎓",
       "size": 1168730,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "v1.5.2+_R16",
       "versionCode": 15216,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R16/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Add spoof kernel build for spoof Kernel Uname\r\n* Deprecate SUS_SU error message\r\n* Add Spoof Service List in Custom settings\r\n* objectify sus_su variables in sus_su_toggle\r\n* Refactor and fix sus_su toggle functions\r\n* Do not show sus_su is not available message when the kernel is NON-GKI\r\n### Scripts\r\n* scripts: add kernel build for spoof kernel uname on boot and add spoof variables in config.sh\r\n* scripts/post-fs-data: no need for sus_mount when try_umount Thanks (@backslashxx)\r\n* scripts/boot-completed: no need to delete webroot Thanks (@backslashxx)\r\n* scripts/boot-completed: fix dynamic version to support for ci builds\r\n* scripts/service: fix race conditions on sus_su\r\n* scripts/service: Revert \"feat(service.sh): Add final susfs activity check for sus_su=-1\"\r\n* scripts/customize: harden remote binary dl logic Thanks (@backslashxx)\r\n* scripts/customize: add generic download function and use it Thanks (@backslashxx)",
       "size": 1005831,
       "prerelease": false
     },
@@ -124,7 +124,7 @@
       "version": "v1.5.2+_R15",
       "versionCode": 15215,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R15/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n* Check if it's NON-GKI then it will show that SUS_SU is not supported \r\non NON-GKI kernels\r\n* Convert susfs version into a decimal number for checking susfs features\r\n### Scripts\r\n* module: scripts/customize: use internet connection to install/update susfs binaries\r\n  * If there's no internet connection or the binary of that version is not available yet it installs the latest local binaries in the module\r\n  * The source of the susfs binaries is in this repo [susfs4ksu binaries](https://github.com/sidex15/susfs4ksu-binaries)\r\n* scripts/service: check if sus_su is supported when config.sh says it doesn't (thanks! @ChiseWaguri)\r\n* scripts/service: Rename inconsistent variable sus_active to sus_su_active (thanks! @ChiseWaguri)\r\n* scripts/service: Add final susfs activity check for sus_su=-1 (thanks! @cvnertnc)\r\n* scripts/customize: make unzip quiet ssshhhh",
       "size": 1018081,
       "prerelease": false
     },
@@ -133,7 +133,7 @@
       "version": "v1.5.2-v1.5.4-R14",
       "versionCode": 15215414,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.4-R14/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### This revision is for GKI/SUS_SU Enabled SUSFS Users that mistakenly showed `SUSFS Is not available in your kernel` in WebUI<br>For GKI/SUS_SU Enabled Users please change to `sus_su=2` in /data/adb/susfs4ksu/config.sh then reboot to see if it persists\r\n### If you want to get newer updates or nightly updates, check the actions tab of [susfs4ksu module Here](https://github.com/sidex15/susfs4ksu-module/actions)\r\n\r\n### WebUI\r\n* fix susfs logs location and remove susfs_stats is zero condition\r\n### Scripts\r\n* scripts/service: Rework sus_su checks\r\n  * For SUSFS v1.5.3+ it will use the `show enabled_features` feature to check if sus_su is supported or not\r\n  * For SUSFS v1.5.2 will use the traditional check if sus_su throws an error or not\r\n  * Add Check if sus_su is in mode 0\r\n* scripts/boot-completed: use susfs version to check different set cmdline command\r\n",
       "size": 1273740,
       "prerelease": false
     },
@@ -142,7 +142,7 @@
       "version": "v1.5.2-v1.5.4-R13",
       "versionCode": 15215413,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.4-R13/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "## SUSFS Module for v1.4.2 is officially End of Life :( <br> Because newer hiding implementations require newer SUSFS patches.\r\n\r\n### WebUI\r\n* Implement Auto Hide Settings For SUSFS v1.5.4\r\n  * Auto Hide Default Mounts\r\n  * Auto Hide Bind Mounts\r\n  * Auto Try Umount Bind Mounts\r\n  * Try Umount For Zygote System Process\r\n* move tmpfolder location to /data/adb/ksu/susfs4ksu\r\n* Change 'not supported' to 'not available' in sus_su support to ease up confusion\r\n### Scripts\r\n* Add fake_service_list for custom rom hiding (thanks @backslashxx)\r\n  * Set fake_service_list=1 in config.sh\r\n  * Not available in WebUI Custom settings yet as it's untested\r\n* module: add SUSFS v1.5.4 userspace binaries\r\n* module: make dynamic install more friendly for continuous integration\r\n* cmdline hw device name spoof (Proof of Concept) (Thanks @0x11DFE)\r\n* scripts/service: fake encryption status (Thanks @backslashxx)\r\n* Script/boot-completed: replace hard coded path to mntfolder\r\n* Script/boot-completed: add cmdline compatibility for newer susfs binaries\r\n* scripts: add mntfolder for functions/features that's using mount and sus_mount\r\n* move tmpfolder to /data/adb/susfs4ksu \r\n* txtfiles: remove redundant /debug_ramdisk (Thanks @backslashxx)\r\n* txtfiles: remove /data/adb/modules on try_umount list (Thanks @backslashxx)\r\n* module: drop META-INF (Thanks @backslashxx)\r\n* scripts/customize: susfs is ksu only (Thanks @backslashxx)\r\n* scripts: remove bashism (Thanks @backslashxx)\r\n* scripts/service: prevent grep to wc -l piping (Thanks @backslashxx)\r\n* module: drop 32-bit arm support (Thanks @backslashxx)",
       "size": 1260474,
       "prerelease": false
     },
@@ -151,7 +151,7 @@
       "version": "v1.5.2-v1.5.3-R12",
       "versionCode": 15215312,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.3-R12/ksu_module_susfs_1.5.2%2B.zip",
-      "changelog": "",
+      "changelog": "### For existing module users, highly recommend deleting `/data/adb/susfs4ksu/config.sh` first before updating to prevent unwanted issues (You only do this once, you don't need to do it again in future versions)\r\n### WebUI\r\n* Introduce spoof kernel version uname on boot\r\n  * also has an option \"Execute on post-fs-data\" for better hiding (Dangerous if misused)\r\n* v1.5.2+: Deprecate SUS_SU 1 only use sus_su 2\r\n* v1.5.2+: Change SUS_SU Toggles the same as v1.4.2\r\n* Remove `su -c` in all of run and exec functions to fix some devices that kernel panics when opening the WebUI\r\n* Use `/data/adb/ksu/bin/ksu_susfs` for features that use ksu_susfs commands\r\n* Auto detects SUS_SU support from sus_su, and sus_su_active values\r\n* Replace error symbol with warning symbol if sus_fs is not installed in your kernel (to avoid confusion)\r\n* v1.5.2+: Warning will show if SUS_SU 1 is forcefully enabled.\r\n* Minor loading improvements\r\n\r\n### Scripts\r\n* Fix try_umount param (thanks @etnperlong)\r\n* Implement susfs_log, sus_su, and sus_su_active, and spoof_uname functions and configs\r\n* Move temp stats and logs to /data/adb/susfs4ksu also fix some module detection\r\n* Add kernelversion.txt for kernel uname spoofing on boot\r\n* Add ability to override for susfs activation (thanks @backslashxx)\r\n  * `touch /data/adb/susfs4ksu/susfs_force_override`\r\n* Add new configs if the config doesn't exist on `/data/adb/susfs4ksu/config.sh`\r\n* Other misc fixes (thanks @backslashxx)\r\n\r\n### SUSFS Version specific\r\n* v1.5.2+: Implement Dynamic install for v1.5.2+\r\n  * Currently v1.5.2-v1.5.3\r\n* v1.5.2+: Use Dynamic version in module version\r\n\r\n### I would like to thank all the Internal testers who tested my internal test module to make this possible! especially Wild Kernel TG group channel 🤗 ",
       "size": 1519553,
       "prerelease": false
     },
@@ -160,7 +160,7 @@
       "version": "v1.5.2-R11",
       "versionCode": 15211,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R11/ksu_module_susfs_1.5.2.zip",
-      "changelog": "",
+      "changelog": "### WebUI\r\n  * Implement Try Umount Section in custom settings page\r\n  * Implement additional custom rom settings\r\n    * Hide vendor sepolicy (disabled by default)\r\n    * Hide Compat Matrix (disabled by default)\r\n  * Significant code refactor on the stats menu to reduce lag when lauching.\r\n  * Significant code refactor custom toggles of custom settings menu to reduce lag when going to custom settings.\r\n  * Very minor UI adjustments.\r\n  * UI adjust for MMRL\r\n### Scripts\r\n* Implement Compat Matrix hide for the latest native detector (6.5.7) (Thanks @AzyrRuthless)\r\n* Add hide_vendor_sepolicy, hide_compat_matrix, and try_umount configurations\r\n* Count the number of sus_path sus_mount and try_umount for WebUI stats on dmesg instead of logs\r\n* Remove the webroot folder if SUSFS is not supported in the kernel\r\n### SUSFS Version specific\r\n* v1.5.2: update susfs userspace tool\r\n* v1.5.2: HOTFIX: fix su inaccessible or not found when using mode 1 (Thanks @etnperlong)",
       "size": 978221,
       "prerelease": false
     },
@@ -169,7 +169,7 @@
       "version": "v1.5.2-R10",
       "versionCode": 15210,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R10/ksu_module_susfs_1.4.2.zip",
-      "changelog": "",
+      "changelog": "* v1.5.2/v1.4.2: change again the module status check from `'susfs_init'` to `'susfs:'`\r\n* v1.5.2: Fix sus_su installation\r\n* v1.4.2: Change update zip download location to ksu_module_susfs_1.4.2.zip",
       "size": 878077,
       "prerelease": false
     },
@@ -178,7 +178,7 @@
       "version": "v1.5.2-R9",
       "versionCode": 1529,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R9/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* **WebUI: Introduce Custom Settings page**\r\n  This includes:\r\n  * Hide custom ROM paths\r\n  * Hide Gapps\r\n  * Hide Revanced (Youtube/Youtube Music)\r\n  * Spoof CMDLINE (v1.5.2 only)\r\n  * Hide KSU Loops\r\n  * Force Hide LSPosed Mounts (or Hide LSPosed Mounts in v1.4.2)\r\n  * Custom SUS Paths\r\n  * Custom SUS Mounts\r\n* WebUI: Add @backslashxx @rifsxd to credits page\r\n* WebUI: White Mode\r\n* Scripts: Complete rework to provide more customizability of sus_path and sus_mounts to WebUI (Big thanks to @backslashxx)\r\n  * The settings are in /data/adb/susfs4ksu\r\n* Scripts: Improve logging for WebUI stats\r\n  * If the stats don't show in WebUI it could be your logd are disabled or there is a low log buffer size in the kernel\r\n  * If the WebUI Stats finds no susfs paths and mounts inside the main susfs.log, it will fall off to susfs1.log which logs for susfs paths/mounts executed from the boot scripts.\r\n* v1.5.2: Implement dynamic install of ksu_susfs bins for gki and non-gki\r\n* v1.5.2: Introduce Spoof CMDLINE (experimental)\r\n* v1.5.2: Use auto susfs hide by default by removing susfs mounts in the script and sus_path.txt\r\n* Hide custom rom, gapps, cmdline, and force LSPosed are off by default (v1.4.2 hide LSPosed is on)",
       "size": 890023,
       "prerelease": false
     },
@@ -187,7 +187,7 @@
       "version": "v1.5.2-R8",
       "versionCode": 1528,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R8/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Introducing SUSFS WebUI 1.5.2\r\n\t* SUS_PATH, SUS_MOUNT, and TRY_UMOUNT Stats\r\n\t* SUSFS Logs toggle\r\n\t* SUS SU modes (0,1,2)\r\n\t* SUS SU modes on boot (1,2)\r\n\t* Spoof Kernel Version\r\n* Introducing SUSFS WebUI 1.4.2\r\n  * SUS_PATH, SUS_MOUNT, and TRY_UMOUNT Stats\r\n  * SUSFS Logs toggle\r\n  * SUS SU toggle\r\n  * SUS SU on boot toggle\r\n  * Spoof Kernel Version\r\n* Move addon.d and install-recovery.sh sus_path to post-fs-data.sh\r\n* Remove comment on susfs enable log and make susfslogs.txt\r\n* Change to 'susfs:' string on susfs detection",
       "size": 885082,
       "prerelease": false
     },
@@ -196,7 +196,7 @@
       "version": "v1.4.2-R7",
       "versionCode": 1427,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R7/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Hide lineage vendor sepolicy traces (thanks @backslashxx)\r\n* Hide Custom ROM-related paths\r\n* Hide Gapps related paths\r\n* Move addon.d and install-recovery.sh sus_path to boot-completed.sh\r\n* Reduce false positives on module status description (scans \"susfs:\" string in the dmesg)\r\n \r\nNote: If you updated R7 a couple of hours ago and it detects a wrong status, try downloading it here again first and installing it.",
       "size": 649659,
       "prerelease": false
     },
@@ -205,7 +205,7 @@
       "version": "v1.4.2-R6",
       "versionCode": 1426,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R6/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Move hide sus loopdev paths to service.sh",
       "size": 649316,
       "prerelease": false
     },
@@ -214,7 +214,7 @@
       "version": "v1.4.2-R5",
       "versionCode": 1425,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R5/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Hide sus loopdev paths to fix Holmes 1.5.x futile hide (thanks simon punk and @backslashxx)\r\n* Hide system_ext (thanks @rifsxd)\r\n* Add status description if susfs is implemented in the kernel\r\n* sus_su will not mount/installed if sus_su is not supported/turned in in the kernel",
       "size": 649299,
       "prerelease": false
     },
@@ -223,7 +223,7 @@
       "version": "v1.4.2-R4",
       "versionCode": 1424,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R4/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Revert props command from susfs_hexpatch_props to resetprop",
       "size": 638212,
       "prerelease": false
     },
@@ -232,7 +232,7 @@
       "version": "v1.4.2-R3",
       "versionCode": 1423,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R3/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Add related props from Shamiko using susfs_hexpatch_props\r\n* Add VerifiedBootHash directory for devices with missing `ro.boot.vbmeta.digest` value\r\n\t* Located at `/data/adb/VerifiedBootHash/VerifiedBootHash.txt`\r\n* Enable SUS_SU for SUS_SU enabled kernel (uses kprobe hook)\r\n\t* for kernel that manually implemented the KSU instead of kprobes, if you have abnormal environment detected try comment the `enable_sus_su` in `service.sh`\r\n* Move /system/etc mount to post-mount script\r\n\t* This will only work if the module executed before the SUSFS module\r\n\t* For systemless hosts module you need to use [sidex15's fork](https://github.com/sidex15/systemless-hosts-KernelSU-module)",
       "size": 638095,
       "prerelease": false
     },
@@ -241,7 +241,7 @@
       "version": "v1.4.2-R2",
       "versionCode": 1422,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R2/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Hide /vendor\r\n* Add a script that checks if YouTube Revanced is mounted 15 times\r\n\t* This will ensure YouTube Revanced is hidden after the boot is completed.\r\n\t* Thanks \"silvzr\" from telegram for this workaround.",
       "size": 636949,
       "prerelease": false
     },
@@ -250,7 +250,7 @@
       "version": "v1.4.2-R1",
       "versionCode": 1421,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R1/ksu_module_susfs.zip",
-      "changelog": "",
+      "changelog": "* Hide Custom Rom-specific files\r\n* Remove unnecessary hosts sus-fs commands to fix Adaway/Adblock",
       "size": 636700,
       "prerelease": false
     },

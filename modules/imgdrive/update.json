@@ -7,7 +7,7 @@
       "version": "v4.0",
       "versionCode": 31,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v4.0/imgdrive-v4.0.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Add inotify block-device watcher for SD card (64ba6e7)\n\n## Checksums\n\n```\nSHA256  7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d  imgdrive-v4.0.zip\n```\n\nEnjoy !!!\n",
       "size": 180676,
       "prerelease": false,
       "sha256": "sha256:7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
@@ -17,7 +17,7 @@
       "version": "v3.9",
       "versionCode": 39,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.9/imgdrive-v3.9.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- feat: inotify block watcher for SD card remount (PHASE 4) (d3faff9)\n\n## Checksums\n\n```\nSHA256  5dc513fe0ee03470114705d81c8db0e5e7c7ca8f93d4e28517c1f5e46e479171  imgdrive-v3.9.zip\n```\n\nEnjoy !!!\n",
       "size": 180648,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v3.8",
       "versionCode": 38,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.8/imgdrive-v3.8.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: simplify service.sh — block until CE+FUSE ready, then poll 30min for all deps (390f467)\n\n## Checksums\n\n```\nSHA256  8fe6dbe2441ecf93724f54459a890f5140e0001996fa6da791b07d554047d44f  imgdrive-v3.8.zip\n```\n\nEnjoy !!!\n",
       "size": 179974,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v3.7",
       "versionCode": 37,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.7/imgdrive-v3.7.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Update KernelSU reference to SuKisu in workflow (83ffba0)\n\n## Checksums\n\n```\nSHA256  525b4ff76c9ab31da0c45e3b45903108729169ac053d4b134f50b67c64fd3f91  imgdrive-v3.7.zip\n```\n\nEnjoy !!!\n",
       "size": 181312,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v3.6",
       "versionCode": 36,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.6/imgdrive-v3.6.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: use mkdir probe for /sdcard write-ready check (7411fe5)\n\n## Checksums\n\n```\nSHA256  6bc180ef48c4843e70cd19cbb4914ce0679b3bca74b88bf4e365cbb249842899  imgdrive-v3.6.zip\n```\n\nEnjoy !!!\n",
       "size": 181272,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v3.5",
       "versionCode": 35,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.5/imgdrive-v3.5.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n## Checksums\n\n```\nSHA256  0c24b3be6183780603596885fcb2561bf15c2d232b08da7a46feecaa808e49f4  imgdrive-v3.5.zip\n```\n\nEnjoy !!!\n",
       "size": 181096,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v3.4",
       "versionCode": 34,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.4/imgdrive-v3.4.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: abort setup if image exists, fix log wiped on fast poll (12d994a)\n\n## Checksums\n\n```\nSHA256  2976e3aabccf20cf31b83109db22daef14e576fc821a571770dae8d16a2f27bf  imgdrive-v3.4.zip\n```\n\nEnjoy !!!\n",
       "size": 180332,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v3.3",
       "versionCode": 33,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.3/imgdrive-v3.3.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: configurable inner filesystem (INNER_FS/MKFS_BIN), fix termux mkfs path, improve WebUI size picker (0039e1c)\n\n## Checksums\n\n```\nSHA256  cc295a8f66cd7c4e95abb2b20d29f035eda9b8bc51d9e50bfb79f8d2dd85110c  imgdrive-v3.3.zip\n```\n\nEnjoy !!!\n",
       "size": 180164,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v3.2",
       "versionCode": 32,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.2/imgdrive-v3.2.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- refactor+perf: delegate setupStorage to CLI, periodic deep refresh (1f550c3)\n\n## Checksums\n\n```\nSHA256  3d199bf1d8b520b4ee5409d6c7dc20385bdbb99bd9bf65ff617db5fe1bed30fe  imgdrive-v3.2.zip\n```\n\nEnjoy !!!\n",
       "size": 179443,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v3.1",
       "versionCode": 31,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.1/imgdrive-v3.1.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- perf+safety: fast polling, op locks, no-overwrite config, setup lock (f59c276)\n\n## Checksums\n\n```\nSHA256  d4e9b06c734dd50f4dc64f2e3f07a5e0cb94f355023a39630abad16c17fa5813  imgdrive-v3.1.zip\n```\n\nEnjoy !!!\n",
       "size": 179984,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v3.0",
       "versionCode": 30,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.0/imgdrive-v3.0.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Refactor imgdrive-status script for clarity (4606166)\n\n## Checksums\n\n```\nSHA256  5bb28a719ba5fcb2d02c2e0d058f0a2bead729a2214a696f97c2b88fe5e86b2e  imgdrive-v3.0.zip\n```\n\nEnjoy !!!\n",
       "size": 178848,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v2.9",
       "versionCode": 29,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.9/imgdrive-v2.9.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Update main.yml (ba87cd7)\n\n## Checksums\n\n```\nSHA256  e49bed5bc98fae04104ad9bfcc138f55155db24c6ed14ff9324efae7d2cec9f2  imgdrive-v2.9.zip\n```\n\nEnjoy !!!\n",
       "size": 178803,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v2.8",
       "versionCode": 28,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.8/imgdrive-v2.8.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Add Installation section to README (5b23695)\n\n## Checksums\n\n```\nSHA256  e4db4258de80239e2131509adf0a261d51253d6cd706de890706256f8eca11be  imgdrive-v2.8.zip\n```\n\nEnjoy !!!\n",
       "size": 178794,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v2.7",
       "versionCode": 27,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.7/imgdrive-v2.7.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Update README with installation instructions for v2.6 (003f146)\n- Update version badge in README.md (1341953)\n- Update version badge in README.md to v2.6 (aceb195)\n- Change badge style from for-the-badge to flat-square (f4a0adc)\n- Change version badge style to flat-square (aefdc74)\n- Change version badge style in README (c90c5d6)\n- Enhance README generation and validation in workflow (a5a7a52)\n\n## Checksums\n\n```\nSHA256  d1cdf3660b95c11fbebcf4fbff53d0b013b843fe3e4fb82cc039732302c84904  imgdrive-v2.7.zip\n```\n\nEnjoy !!!\n",
       "size": 178918,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v2.6",
       "versionCode": 26,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.6/imgdrive-v2.6.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Update README with installation and configuration info (90e8928)\n- Fix README markers and update version checks (150e176)\n- Enhance version bumping and README generation (67715cc)\n\n## Checksums\n\n```\nSHA256  4c9a14c457f4da3b5b6b7e8b0f5b5e769171c4b964422ea6020c4bee83674f25  imgdrive-v2.6.zip\n```\n\nEnjoy !!!\n",
       "size": 178511,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v2.5",
       "versionCode": 25,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.5/imgdrive-v2.5.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: remove duplicate closing brace in _log_tail() (b21eb8f)\n\n## Checksums\n```\nSHA256  9b065d62adf1845fae4dcc68768a2728bfa3fb10bfdfc0829e7456be6c26c872  imgdrive-v2.5.zip\n```\n\nEnjoy !!!\n",
       "size": 178420,
       "prerelease": false
     },
@@ -152,7 +152,7 @@
       "version": "v2.4",
       "versionCode": 24,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.4/imgdrive-v2.4.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: versioned one-liner URLs, auto-updated by release workflow (89999dd)\n- docs: add one-liner install commands with auto-update markers (e9c6d2f)\n\n## Checksums\n```\nSHA256  bb6c3f62ccca44937e2907a59295df860d0142ce34bbd3b7a79504e2815f1b63  imgdrive-v2.4.zip\n```\n\nEnjoy !!!\n",
       "size": 178426,
       "prerelease": false
     },
@@ -161,7 +161,7 @@
       "version": "v2.3",
       "versionCode": 23,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.3/imgdrive-v2.3.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: JSON log escaping, no-placeholder defaults, CLI for keys/setup/drives (c6ef348)\n\n## Checksums\n```\nSHA256  403b83014837901b88e7fa4c3675e93e6c6f9caa3a06a71626520699aee756d7  imgdrive-v2.3.zip\n```\n\nEnjoy !!!\n",
       "size": 178204,
       "prerelease": false
     },
@@ -170,7 +170,7 @@
       "version": "v2.2",
       "versionCode": 22,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.2/imgdrive-v2.2.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Create main.yml (0079d31)\n- chore: exclude workflows (no workflow scope) (05a95a5)\n- fix+debug: /sdcard write probe, verbose stage logging (95c63c0)\n\n## Checksums\n```\nSHA256  9f5b2bd585d5ec079e92292d22c08ab3610a3643df34332fa097781fbcf84c5d  imgdrive-v2.2.zip\n```\n\nEnjoy !!!\n",
       "size": 176400,
       "prerelease": false
     },
@@ -179,7 +179,7 @@
       "version": "v2.1",
       "versionCode": 21,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.1/imgdrive-v2.1.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Add GitHub Actions workflow for automated releases (36a71e9)\n- fix: /sbin/sh shebang breaks on KSU; mountpoint -q fails on symlinked /sdcard (22ef32f)\n- chore: exclude workflow files (no workflow scope on token) (cf8de08)\n- feat: multi-drive support, key management WebUI, -c flag for ctl/status (4035b34)\n\n## Checksums\n```\nSHA256  207634cdf6392ca1e43f3569f05d416e6f0fd49cdfb5285366911aa753d7105e  imgdrive-v2.1.zip\n```\n\nEnjoy !!!\n",
       "size": 175658,
       "prerelease": false
     },
@@ -188,7 +188,7 @@
       "version": "v2.0",
       "versionCode": 20,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.0/imgdrive-v2.0.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Refactor GitHub Actions workflow for release process (0d573ff)\n- Simplify version bumping in GitHub Actions workflow (2fdb4f2)\n\n## Checksums\n```\nSHA256  80cf5693a9fa0b6bc7dde3407518248d5ca1cccf272a983586684cbba7f6f81e  imgdrive-v2.0.zip\n```\n\nEnjoy !!!\n",
       "size": 172216,
       "prerelease": false
     },
@@ -197,7 +197,7 @@
       "version": "v1.10",
       "versionCode": 110,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.10/imgdrive-v1.10.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Fix CE decryption loop: reset counter and handle both \"1\" and \"true\" values (6543736)\n\n## Checksums\n```\nSHA256  126128129051c99fe23831faea51def8745fe67bbc6e496e880a231c7a2e1d4a  imgdrive-v1.10.zip\n```\nEnjoy !!!\n",
       "size": 171823,
       "prerelease": false
     },
@@ -206,7 +206,7 @@
       "version": "v1.9",
       "versionCode": 19,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.9/imgdrive-v1.9.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Rearrange increment of 'i' in decryption loop (d4903c3)\n\n## Checksums\n```\nSHA256  ece12a8d561cd152c059dc5c24e0be26e7d2e1341d4eaeecf14ef70ac9a57341  imgdrive-v1.9.zip\n```\nEnjoy !!!\n",
       "size": 171836,
       "prerelease": false
     },
@@ -215,7 +215,7 @@
       "version": "v1.8",
       "versionCode": 18,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.8/imgdrive-v1.8.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Add GitHub Actions workflow for automated releases (1f3df33)\n- feat(webui): add Write Default Config button and Setup Storage wizard (501aaa2)\n- chore: exclude workflows from PR branch (no workflow scope) (02d3db8)\n- fix: gate all boot activity on CE storage decryption, fix installer and config defaults (ba79b88)\n\n## Checksums\n```\nSHA256  19685bb27388f4ea8a8cb29010e423fee034559d1f0d3f66200cb74254c0ff23  imgdrive-v1.8.zip\n```\nEnjoy !!!\n",
       "size": 171844,
       "prerelease": false
     },
@@ -224,7 +224,7 @@
       "version": "v1.7",
       "versionCode": 17,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.7/imgdrive-v1.7.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Update release workflow to generate update.json (b14c0b7)\n\n## Checksums\n```\nSHA256  31f03b9f496fae188cfb62ff290fdd96c51e69bf17eb860605168f557c001c9f  imgdrive-v1.7.zip\n```\nEnjoy !!!\n",
       "size": 169707,
       "prerelease": false
     },
@@ -233,7 +233,7 @@
       "version": "v1.6",
       "versionCode": 16,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.6/imgdrive-v1.6.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: handle ksu.exec() returning a plain string (af6ec2e)\n\n## Checksums\n```\nSHA256  3f564992272dd4cd3f2a59f25e5d3905c7fa43aa9b8bfa74143c841b5ad0f54c  imgdrive-v1.6.zip\n```\nEnjoy !!!\n",
       "size": 169707,
       "prerelease": false
     },
@@ -242,7 +242,7 @@
       "version": "v1.5",
       "versionCode": 15,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.5/imgdrive-v1.5.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- feat: add Magisk/KSU/APatch update mechanism (51d9f69)\n\n## Checksums\n```\nSHA256  a7769b8a8cffcf9e1cd0b44ca7e77efab9d101a2c6bcec3734d2146f1d859a02  imgdrive-v1.5.zip\n```\nEnjoy !!!\n",
       "size": 169611,
       "prerelease": false
     },
@@ -251,7 +251,7 @@
       "version": "v1.4",
       "versionCode": 14,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.4/imgdrive-v1.4.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: status always shows in web UI; fix f2fs mount detection (ddefa6c)\n- fix: persistent config repopulation in service.sh and imgdrive-ctl (f98244c)\n- fix: wait for /sdcard mountpoint before writing default config (b9914e9)\n- fix: install common/ binaries to /data/adb/imgdrive/bin in customize.sh (1b5376d)\n\n## Checksums\n```\nSHA256  50fe979b1077d9a100f3db4697e34cbb4588d95e53a605e01720af60bfe61bab  imgdrive-v1.4.zip\n```\nEnjoy !!!\n",
       "size": 168895,
       "prerelease": false
     },
@@ -260,7 +260,7 @@
       "version": "v1.3",
       "versionCode": 13,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.3/imgdrive-v1.3.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Update release workflow to include all paths (6089c14)\n- ci: trigger initial release (09e8e7e)\n- Refactor release workflow for versioning and metadata (ee40f27)\n- Initial release v1.1 (d37f976)\n\n## Checksums\n```\nSHA256  1b087b5bcfafe62d9868847f9a303a0cfaa00576a6ba4815e1b65a3ad601f0a2  imgdrive-v1.3.zip\n```\nEnjoy !!!\n",
       "size": 168301,
       "prerelease": false
     }

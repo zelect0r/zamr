@@ -7,7 +7,7 @@
       "version": "v26.10.23",
       "versionCode": 22,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.23/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v26.10.23 Changelog\r\n\r\n> [!Note]\r\n> This release is the same as previous release (v26.10.21) but released to list the module in KernelSU modules repo\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to 26.10.23 (@ahmed-alnassif)\r\n\r\n## Previous release\r\n\r\n### 🌐 WebUI\r\n\r\n- **fix:** fix the editor throwing an error when it closes (@ahmed-alnassif)\r\n\r\n### 🧩 Module\r\n\r\n- **refactor:** skip config prompts on fresh installs with no configs (@ahmed-alnassif)\r\n- **fix:** default CONFIGURE to true so ReSuSFS dir isn't left empty (@ahmed-alnassif)\r\n\r\n### ✨ Features\r\n\r\n- update the module icon (@ahmed-alnassif)\r\n\r\n### 📚 Documentation\r\n\r\n- update README for LKM support, scheduling and UserHub (@ahmed-alnassif)\r\n- update ReSuSFS description (@ahmed-alnassif)\r\n\r\n### ⚙️ CI/CD\r\n\r\n- use -9 max compression for smaller release zip to speed up user downloads (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v26.10.21 (@ahmed-alnassif)\r\n\r\n### 🤖 Automated\r\n\r\n- webui(deps): Bump marked in /webui in the webui-deps group (#26)\r\n- ",
       "size": 267182,
       "prerelease": false,
       "sha256": "sha256:e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
@@ -17,7 +17,7 @@
       "version": "v26.10.21",
       "versionCode": 261021,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.21/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v26.10.21 Changelog\n\n### 🌐 WebUI\n\n- **fix:** fix the editor throwing an error when it closes (@ahmed-alnassif)\n\n### 🧩 Module\n\n- **refactor:** skip config prompts on fresh installs with no configs (@ahmed-alnassif)\n- **fix:** default CONFIGURE to true so ReSuSFS dir isn't left empty (@ahmed-alnassif)\n\n### ✨ Features\n\n- update the module icon (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- update README for LKM support, scheduling and UserHub (@ahmed-alnassif)\n- update ReSuSFS description (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- use -9 max compression for smaller release zip to speed up user downloads (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v26.10.21 (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui(deps): Bump marked in /webui in the webui-deps group (#26)\n",
       "size": 267179,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v26.10.16",
       "versionCode": 261016,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.16/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v26.10.16 Changelog\n\n### 🧩 Module\n\n- **feat:** prompt before updating configs (@ahmed-alnassif)\n- **fix:** remove hidden_api_policy to avoid enabling hidden API access, note: update your configuration in this update (close: #25) (@ahmed-alnassif)\n- **feat:** full SuSFS LKM support with auto-download and load on boot (@ahmed-alnassif)\n- **fix:** make download_file resilient to slow and unstable networks (@ahmed-alnassif)\n- **fix:** verify LKM load via loader exit code instead of lsmod (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v26.10.16 (@ahmed-alnassif)\n",
       "size": 296802,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v26.10.13",
       "versionCode": 261013,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.13/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v26.10.13 Changelog\n\n### 🌐 WebUI\n\n- **fix:** route all editor close paths through one dirty-check, fixes back gesture skipping the unsaved-changes prompt and the title staying stuck after closing (fix: #23) (@ahmed-alnassif)\n- **l10n:** update translations (#21) (@weblate)\n- **fix:** stop the unsaved changes prompt from showing twice (@ahmed-alnassif)\n- **fix:** keep the unsaved changes prompt from exiting the module on back (@ahmed-alnassif)\n\n### ✨ Features\n\n- add an icon for KernelSU modules (@ahmed-alnassif)\n\n### 🔧 Fixes\n\n- add icon metadata to module.yaml (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- update banner image (@ahmed-alnassif)\n- add a new logo (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v26.10.13 (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui(deps): Bump the webui-deps group in /webui with 7 updates (#24)\n",
       "size": 295626,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v26.10.11",
       "versionCode": 261011,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.11/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v26.10.11 Changelog\n\n### ✨ Features\n\n- add module.yaml to add ReSuSFS to KernelSU manger (@ahmed-alnassif)\n\n### 🔧 Fixes\n\n- back button now works correctly for menus and dialogs (@ahmed-alnassif)\n- one asset per release (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- migrate ReSukiSU to BakaSU (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v26.10.11 (@ahmed-alnassif)\n",
       "size": 275665,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v2.3.0-f55930f",
       "versionCode": 23055930,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f55930f/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-f55930f Changelog\r\n\r\n> [!Important]\r\n> Hot fix for updating issue in some managers because hot install isn't supported in ReSuSFS and require full reboot to work.\r\n\r\n### 🧩 Module\r\n\r\n- **fix:** remove hot install since ReSuSFS requires a full reboot after installing or updating (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-f55930f (@ahmed-alnassif)\r\n\r\n## Previous Version Changelog\r\n\r\n### 🌐 WebUI\r\n\r\n- **feat:** add clear button to log viewers (@ahmed-alnassif)\r\n- **feat:** add color highlighting to log viewers (@ahmed-alnassif)\r\n- **feat:** add color highlighting to terminal output by [symbol] tags (@ahmed-alnassif)\r\n- **feat:** color a script's own output lines inside the cron log viewer, not just the start/end lines (@ahmed-alnassif)\r\n- add Arabic translation setting and correct ar-SA (@ahmed-alnassif)\r\n- migrate from crowdin to weblate (@ahmed-alnassif)\r\n- **fix:** show a script's full output in its cron log, not just the start/end lines (@ahmed-alnassif)\r\n\r\n### 🧩 Module\r\n\r\n- **fix:** use status symbol instead success for script exit (@ahmed-alnassif)\r\n\r\n### 📚 Documentation\r\n\r\n- migrate from crowdin to weblate (@ahmed-alnassif)\r\n\r\n### ⚙️ CI/CD\r\n\r\n- migrate from crowdin to weblate (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-1e6fb20 (@ahmed-alnassif)\r\n\r\n### 🤖 Automated\r\n\r\n- webui(deps): Bump the webui-deps group in /webui with 3 updates (#22)\r\n",
       "size": 275752,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v2.3.0-1e6fb20",
       "versionCode": 2301620,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-1e6fb20/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-1e6fb20 Changelog\n\n### 🌐 WebUI\n\n- **feat:** add clear button to log viewers (@ahmed-alnassif)\n- **feat:** add color highlighting to log viewers (@ahmed-alnassif)\n- **feat:** add color highlighting to terminal output by [symbol] tags (@ahmed-alnassif)\n- **feat:** color a script's own output lines inside the cron log viewer, not just the start/end lines (@ahmed-alnassif)\n- add Arabic translation setting and correct ar-SA (@ahmed-alnassif)\n- migrate from crowdin to weblate (@ahmed-alnassif)\n- **fix:** show a script's full output in its cron log, not just the start/end lines (@ahmed-alnassif)\n\n### 🧩 Module\n\n- **fix:** use status symbol instead success for script exit (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- migrate from crowdin to weblate (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- migrate from crowdin to weblate (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-1e6fb20 (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui(deps): Bump the webui-deps group in /webui with 3 updates (#22)\n",
       "size": 276071,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v2.3.0-99af3c2",
       "versionCode": 2309932,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-99af3c2/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-99af3c2 Changelog\n\n### 🌐 WebUI\n\n- **fix:** move @lezer/common override to pnpm-workspace.yaml, fixes syntax highlighting broken by a duplicate package version (@ahmed-alnassif)\n- update package.json metadata (version, author, license) (@ahmed-alnassif)\n- **fix:** make @lezer/common fix self-updating instead of a hardcoded version (@ahmed-alnassif)\n- **feat:** show each script's last cron run time and result in UserHub (@ahmed-alnassif)\n- **feat:** add button to view a script's own cron run history (@ahmed-alnassif)\n- **feat:** add schedule logs fab button (@ahmed-alnassif)\n- **fix:** make the rest of the terminal usable after making it visible (@ahmed-alnassif)\n- **fix:** don't show schedule log fab in SuSFS tab (@ahmed-alnassif)\n\n### 🧩 Module\n\n- **feat:** log start/end time and exit code for every cron-run script (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-99af3c2 (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui(deps): Bump the webui-deps group in /webui with 6 updates (#19)\n",
       "size": 276039,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v2.3.0-eb224b2",
       "versionCode": 2302242,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-eb224b2/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-eb224b2 Changelog\n\n### 🌐 WebUI\n\n- add translation link instead of documentation (closes #8) (@ahmed-alnassif)\n- **feat:** make back button/gesture close dialogs, the editor, and terminals instead of exiting the app immediately (closes #18) (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- **fix:** don't upload local translations (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-eb224b2 (@ahmed-alnassif)\n",
       "size": 274762,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v2.3.0-edb5e2f",
       "versionCode": 23052,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-edb5e2f/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-edb5e2f Changelog\n\n### 🧩 Module\n\n- ask for configs backup only when they exist (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-edb5e2f (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui: new Crowdin translations by GitHub Action (#15)\n- webui(deps): Bump the webui-deps group in /webui with 4 updates (#16)\n- webui(deps): Bump the webui-deps group in /webui with 4 updates (#17)\n",
       "size": 274637,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v2.3.0-d348051",
       "versionCode": 230348051,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-d348051/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-d348051 Changelog\n\n### 🌐 WebUI\n\n- **refactor:** add UserHub next to home tab (@ahmed-alnassif)\n- **style:** change UserHub icon (@ahmed-alnassif)\n- **feat:** add available languages to selector (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- add GKID as the recommended kernel for full SuSFS support (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- fix Crowdin XML config to skip name attributes (@ahmed-alnassif)\n- improve Crowdin workflow with official action pattern and proper branch handling (@ahmed-alnassif)\n- use the correct secret variable for crowdin (@ahmed-alnassif)\n- fix syntax error (@ahmed-alnassif)\n- **crowdin:** don't start the workflow in every doc push (@ahmed-alnassif)\n- **crowdin:** upload local translations (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-d348051 (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui/locales: sync translation from Crowdin (#11)\n- New Crowdin translations by GitHub Action (#12)\n- webui: new Crowdin translations by GitHub Action (#14)\n",
       "size": 273293,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v2.3.0-47be13c",
       "versionCode": 2304713,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-47be13c/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-47be13c Changelog\n\n### 🌐 WebUI\n\n- **fix:** don't let other elements cover the editor (@ahmed-alnassif)\n- **fix:** fix About version lookup and link handlers (@ahmed-alnassif)\n- **refactor:** donations card in more tab (@ahmed-alnassif)\n- **perf:** stop rebuilding every visible UserHub row on each search keystroke/tag click, reuse built elements via a persistent map, tighten IntersectionObserver margin (@ahmed-alnassif)\n- **fix:** make UserHub load faster and feel smoother (@ahmed-alnassif)\n- **fix:** stop scripts from losing their tags and the list shaking while scrolling (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- add Crowdin badge (@ahmed-alnassif)\n- add KernelSU Next warning to README (@ahmed-alnassif)\n- fix formatting (@ahmed-alnassif)\n- add KernelSU Next warning to changelog (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- move crowdin sync to dev, publish locales-dist branch (@ahmed-alnassif)\n- simplify crowdin workflow to single branch (@ahmed-alnassif)\n- drop locales.zip artifact (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-47be13c (@ahmed-alnassif)\n\n### 📦 Other\n\n- drop: remove KernelSU Next support (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui/locales: sync translation from Crowdin (#5)\n- webui/locales: sync translation from Crowdin (#6)\n",
       "size": 235818,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v2.3.0-bc8e52b",
       "versionCode": 230852,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-bc8e52b/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "> [!Important]\r\n> **KernelSU Next is not recommended.**\r\n>\r\n> KernelSU Next is currently **unmaintained** and has been observed engaging in anti-competitive behavior, including blacklisting the official ReSuSFS module without technical justification. This is not a security decision, it is a control decision.\r\n>\r\n> Using an unmaintained kernel root solution can lead to:\r\n>\r\n> - **Instability** and unexpected crashes.\r\n> - **Bootloops** that can leave your device unusable.\r\n> - **Security vulnerabilities** that will never be patched.\r\n> - **Broken module compatibility** as the ecosystem moves forward.\r\n>\r\n> To protect your device and ensure you receive official support:\r\n>\r\n> - Use **KernelSU**: The upstream, official root solution.\r\n> - Use **ReSukiSU**: A trusted, community-respected fork.\r\n>\r\n> ReSuSFS is the only official SuSFS module for KernelSU. It is fully supported on KernelSU and ReSukiSU only.\r\n>\r\n> Do not use KernelSU Next. Choose stability. Choose freedom. Choose official support.\r\n\r\n---\r\n\r\n## ReSuSFS v2.3.0-bc8e52b Changelog\r\n\r\n### 🌐 WebUI\r\n\r\n- **fix:** replace hardcoded donation address with a link to the GitHub support page, remove now-unused clipboard-copy logic (@ahmed-alnassif)\r\n\r\n### ✨ Features\r\n\r\n- add custom sponsorship URL to FUNDING.yml (@ahmed-alnassif)\r\n\r\n### 📚 Documentation\r\n\r\n- I think it's working fine with/without SuSFS (@ahmed-alnassif)\r\n- add ReSuSFS banner (@ahmed-alnassif)\r\n- update donation info (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-bc8e52b (@ahmed-alnassif)\r\n\r\n### 🤖 Automated\r\n\r\n- webui(deps): Bump @codemirror/view in /webui in the webui-deps group (#4)\r\n- ci(deps): Bump crowdin/github-action from 2 to 3 (#3)\r\n",
       "size": 219852,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v2.3.0-f851a6e",
       "versionCode": 2308516,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f851a6e/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-f851a6e Changelog\n\n### 🌐 WebUI\n\n- **fix:** export full config directory without filtering (@ahmed-alnassif)\n- **feat:** add user-friendly cron schedule field to UserHub script rows (@ahmed-alnassif)\n\n### 🧩 Module\n\n- **feat:** add sync_cron_scripts() via busybox crond, synced on boot-completed (@ahmed-alnassif)\n- **fix:** prevent duplicate crond processes in sync_cron_scriptsci(fix): improve disk cleanup and swap to prevent build kill (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- add Dependabot (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-f851a6e (@ahmed-alnassif)\n\n### 🤖 Automated\n\n- webui(deps): Bump the webui-deps group in /webui with 6 updates (#2)\n",
       "size": 220060,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v2.3.0-4d61c95",
       "versionCode": 23046195,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-4d61c95/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-4d61c95 Changelog\n\n### 🌐 WebUI\n\n- **feat:** add script tags, filter bar, and inline editor (@ahmed-alnassif)\n\n### 🧩 Module\n\n- **feat:** improve config persistence handling (@ahmed-alnassif)\n- **feat:** update scripts configuration handling (@ahmed-alnassif)\n- **feat:** add ksu-settings script to bootcompleted (@ahmed-alnassif)\n\n### ✨ Features\n\n- add backup confirmation prompt before config handling (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-4d61c95 (@ahmed-alnassif)\n",
       "size": 218568,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v2.3.0-5ec5ad8",
       "versionCode": 230558,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-5ec5ad8/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-5ec5ad8 Changelog\n\n### 🌐 WebUI\n\n- fix UserHub tab loading/refreshing lag (@ahmed-alnassif)\n- **fix:** write backup tar log to Download dir and ensure it exists before export (@ahmed-alnassif)\n- **fix:** escape shell vars in backup script and move tar log to ReSuSFS dir (@ahmed-alnassif)\n- **perf:** only refresh UserHub's script list when scripts actually change, not on every tab switch (@ahmed-alnassif)\n- **feat:** add sort options to UserHub (name A-Z/Z-A, enabled first, recently/oldest modified) via header button (@ahmed-alnassif)\n- **feat:** add search button to UserHub (@ahmed-alnassif)\n- **feat:** add Telegram support group link to More, and a shared-configs hint to Home's backup card (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- highlight strong hiding by default in readme (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-5ec5ad8 (@ahmed-alnassif)\n",
       "size": 217660,
       "prerelease": false
     },
@@ -152,7 +152,7 @@
       "version": "v2.3.0-5556867",
       "versionCode": 2305556867,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-5556867/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-5556867 Changelog\r\n\r\n> [!Important]\r\n> **Hot fix** for the previous version issues\r\n>\r\n> **Breaking changes**\r\n>\r\n> Please backup your settings first, and while flashing input reset.\r\n\r\n### 🧩 Module\r\n\r\n- **fix:** correct ksud command in uname spoofing script (@ahmed-alnassif)\r\n- **fix:** set ksu features correctly (@ahmed-alnassif)\r\n- **fix:** use full KMI tag and correct hash length in uname spoofing (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-5556867 (@ahmed-alnassif)\r\n",
       "size": 215838,
       "prerelease": false
     },
@@ -161,7 +161,7 @@
       "version": "v2.3.0-145b96d",
       "versionCode": 23014596,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-145b96d/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-145b96d Changelog\r\n\r\n> [!Important]\r\n> **Breaking changes**\r\n>\r\n> Please backup your settings first, and while flashing input reset.\r\n\r\n### 🌐 WebUI\r\n\r\n- regenerate pnpm-lock.yaml after adding syntax highlighting dependencies (@ahmed-alnassif)\r\n- **feat:** add shell syntax highlighting to the code editor via CodeMirror language support (@ahmed-alnassif)\r\n\r\n### 🧩 Module\r\n\r\n- **fix:** correct kstat backend to support static and dynamic spoofing (@ahmed-alnassif)\r\n- **fix:** simplify uname apply to replace values while preserving user comments (@ahmed-alnassif)\r\n- **feat:** add spoofing and hiding scripts for cmdline, uname, paths, maps, mounts, props, settings, and kstat (@ahmed-alnassif)\r\n\r\n### 📚 Documentation\r\n\r\n- add built-in scripts documentation and update features, userhub, backup, and description sections (@ahmed-alnassif)\r\n\r\n### ⚙️ CI/CD\r\n\r\n- add build category (@ahmed-alnassif)\r\n\r\n### 🏗️ Build\r\n\r\n- add lockfile auto-regeneration fallback to local-build.sh when frozen install fails (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-145b96d (@ahmed-alnassif)\r\n",
       "size": 215875,
       "prerelease": true
     },
@@ -170,7 +170,7 @@
       "version": "v2.3.0-9244d05",
       "versionCode": 230924405,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-9244d05/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-9244d05 Changelog\n\n### 🧩 Module\n\n- **fix:** don't disable the module in every reboot (@ahmed-alnassif)\n- **fix:** prevent setScriptStage from adding entries when disabling (@ahmed-alnassif)\n- update module.prop description (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- fix changelog (@ahmed-alnassif)\n- my plan (@ahmed-alnassif)\n- fix formatting (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- **fix:** prepend changelog entries instead of appending (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-9244d05 (@ahmed-alnassif)\n",
       "size": 202418,
       "prerelease": false
     },
@@ -179,7 +179,7 @@
       "version": "v2.3.0-4171ba3",
       "versionCode": 23041713,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-4171ba3/ReSuSFS.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-4171ba3 Changelog\n\n### 🌐 WebUI\n\n- add backup/restore in the home page at bottom (@ahmed-alnassif)\n- **userhub:** add script metadata display, disable support with ! prefix, and automatic header migration (@ahmed-alnassif)\n- **fix:** stop UserHub stage toggle from misfiring on programmatic .selected assignment (@ahmed-alnassif)\n- **fix:** hide reboot button while a terminal or editor is open, only show it on normal page views (@ahmed-alnassif)\n- **feat:** add reboot FAB next to close-terminal, shown once a running action/script finishes (@ahmed-alnassif)\n- **fix:** hide reboot-terminal-btn when the terminal is closed, not just when a new run starts (@ahmed-alnassif)\n- **fix:** make reboot terminal button clickable by fixing pointer-events and z-index stacking (@ahmed-alnassif)\n\n### 🧩 Module\n\n- **refactor:** use one directory for configs files (@ahmed-alnassif)\n- **feat:** enhance config handling to support folders and any file types (@ahmed-alnassif)\n- **fix:** exit when SuSFS download failed (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- add my official telegram group (@ahmed-alnassif)\n- update CLI output (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- **fix:** update module issue in the manager (@ahmed-alnassif)\n- **feat:** add Telegram upload with commit and CI links (@ahmed-alnassif)\n- **fix:** Telegram upload configuration (@ahmed-alnassif)\n- **fix:** Telegram MarkdownV2 escaping (@ahmed-alnassif)\n- **fix:** escape repository name for Telegram MarkdownV2 (@ahmed-alnassif)\n- **fix:** escape CI number in Telegram MarkdownV2 (@ahmed-alnassif)\n- add clickable repo link to Telegram caption (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-4171ba3 (@ahmed-alnassif)\n",
       "size": 202414,
       "prerelease": false
     },
@@ -188,7 +188,7 @@
       "version": "v2.3.0-f454264",
       "versionCode": 230454264,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f454264/ReSuSFS_v2.3.0-f454264-6dc0868.zip",
-      "changelog": "",
+      "changelog": "## ReSuSFS v2.3.0-f454264 Changelog\n\n### 🌐 WebUI\n\n- add UserHub tab for creating, editing, running, and deleting user shell scripts (@ahmed-alnassif)\n- add reboot button with confirmation dialog to header (@ahmed-alnassif)\n- switch backup/restore from JSON to busybox tar archives (@ahmed-alnassif)\n- add enabled scripts count to home summary, tapping it jumps to UserHub (@ahmed-alnassif)\n\n### 🧩 Module\n\n- fix exit with 1 if the download failed (@ahmed-alnassif)\n- fix: prompt once for differing configs, auto-copy missing files (@ahmed-alnassif)\n- add ReSuSFS.sh/post-fs-data.sh/boot-completed.sh support for running UserHub scripts at post-fs-data and boot-completed stages (@ahmed-alnassif)\n\n### 📚 Documentation\n\n- correct uname file format (@ahmed-alnassif)\n- update README intro to cover UserHub, backup/restore, and reboot button (@ahmed-alnassif)\n\n### ⚙️ CI/CD\n\n- add detailed changelog using python (@ahmed-alnassif)\n- add automated CHANGELOG.md update on release (@ahmed-alnassif)\n- fetch full git history in release workflow to fix broken version-change detection (@ahmed-alnassif)\n- **release:** fix PREVIOUS_VERSION being written to GITHUB_ENV before it was assigned (@ahmed-alnassif)\n\n### 🧹 Chores\n\n- bump version to v2.3.0-f454264 (@ahmed-alnassif)\n",
       "size": 200510,
       "prerelease": false
     },

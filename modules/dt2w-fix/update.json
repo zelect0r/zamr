@@ -7,7 +7,7 @@
       "version": "v1.1",
       "versionCode": 2,
       "zipUrl": "https://github.com/zelect0r/dt2w-fix/releases/download/v1.1/dt2w-fix-v1.1.zip",
-      "changelog": "",
+      "changelog": "Fix DT2W on SELinux enforcing (crDroid)\n\nAdd sepolicy.rule to allow shell/magisk access to the touchpanel\nvendor_proc_display interface, and make service.sh wait for\nsys.boot_completed before enabling DT2W. Bump to v1.1.\n\n## Support\n\nIf you find DT2W Fix useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/dt2w-fix on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining DT2W Fix. Thank you! ❤️\n",
       "size": 889,
       "prerelease": false
     },
@@ -16,11 +16,11 @@
       "version": "v1.0",
       "versionCode": 10,
       "zipUrl": "https://github.com/zelect0r/dt2w-fix/releases/download/v1.0/dt2w-fix-v1.0.zip",
-      "changelog": "",
+      "changelog": "Initial release of DT2W Fix for OnePlus 8T.\n\nThis module restores Double Tap to Wake by enabling the touchpanel DT2W proc interface during boot.\n\n## Support\n\nIf you find DT2W Fix useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/dt2w-fix on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining DT2W Fix. Thank you! ❤️\n",
       "size": 606,
       "prerelease": false
     }
   ],
   "version": "v1.1",
-  "versionCode": 11
+  "versionCode": 2
 }

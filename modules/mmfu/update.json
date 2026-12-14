@@ -7,7 +7,7 @@
       "version": "v2.0",
       "versionCode": 200,
       "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v2.0/mmfu-v2.0.zip",
-      "changelog": "",
+      "changelog": "## What is new\n\n- **Rebuilt binaries** from the current sources (NDK r27c, API 34).\n- **Fixed the config path** to `/data/adb/modules/mmfu/config` — WebUI edits now actually take effect.\n- **Fixed** `hide_module_mounts=0` not disabling the forced denylist unmount.\n- **Fixed** the companion acknowledgement timeout mismatch, SIGPIPE handling and fork error handling.\n- **Material Design WebUI** (rdes style): dark/light/AMOLED themes, 16 accent colors, 23 languages. The language switch now also refreshes theme/accent labels and placeholders.\n- **webui.sh** now tolerates comments, blank lines and CRLF, and cleans up its temporary file.\n- **README**: new Scope / Limitations documentation and changelog.\n\nNo config format changes. Flashing over v1.3 keeps your existing config (customize.sh preserves it).\n\n## Support\n\nIf you find mmfu useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining mmfu. Thank you! ❤️",
       "size": 751028,
       "prerelease": false,
       "sha256": "sha256:dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
@@ -17,7 +17,7 @@
       "version": "v1.3",
       "versionCode": 13,
       "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.3/mmfu-v1.3.zip",
-      "changelog": "",
+      "changelog": "## What is new\n\n- WebUI language handling keeps using the shared `webroot/i18n.js` helper, now with **18 languages**: English, German, French, Spanish, Russian, Polish, Chinese, Danish, Finnish, Greek, Italian, Japanese, Dutch, Czech, Hindi, Arabic, Brazilian Portuguese and Indonesian.\n- Arabic switches the whole WebUI to a right-to-left layout.\n- The translation CI check now enforces all 18 languages and fails if any dictionary is missing keys.\n\nNo config format or module behavior changes. The WebUI can be updated by flashing the new ZIP over the old module.\n\n## Support\n\nIf you find mmfu useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining mmfu. Thank you! ❤️\n",
       "size": 738363,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v1.2",
       "versionCode": 12,
       "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.2/mmfu-v1.2.zip",
-      "changelog": "",
+      "changelog": "## What is new\n\n- WebUI language handling now uses the shared `webroot/i18n.js` helper, also used by rdes and ospl-fix. Each module keeps its own dictionary, so translation keys cannot collide.\n- Added a translation CI check that fails when one of the 14 languages is missing keys.\n\nNo config format or module behavior changes. The WebUI can be updated by flashing the new ZIP over the old module.\n\n## Support\n\nIf you find mmfu useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining mmfu. Thank you! ❤️\n",
       "size": 736314,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v1.1",
       "versionCode": 11,
       "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.1/mmfu-v1.1.zip",
-      "changelog": "",
+      "changelog": "## What is new\n\n- WebUI language button at the top right with 14 languages: English, German, French, Spanish, Russian, Polish, Chinese, Danish, Finnish, Greek, Italian, Japanese, Dutch and Czech.\n- Defaults to the system/WebView language. Manual choices are remembered; **Auto (system)** restores automatic detection.\n- Labels, status messages, validation errors and the reset confirmation are translated.\n- Added MMRL and KernelSU WebUI bridges to the supported list.\n\nNo config format or module behavior changes. The WebUI can be updated by flashing the new ZIP over the old module.\n\n## Support\n\nIf you find mmfu useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining mmfu. Thank you! ❤️",
       "size": 735521,
       "prerelease": false
     },
@@ -44,11 +44,11 @@
       "version": "v1.0",
       "versionCode": 10,
       "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.0/mmfu-v1.0.zip",
-      "changelog": "",
+      "changelog": "**Mount Mask For Userspace v1.0 (100) by zelect0r**\n\nNo-hook Zygisk module. Default `all=1`: module-owned mounts (RVHC/Morphe, camera overlays, `/data/adb/...`, Magisk/APatch/KSU/LSPosed/Riru) are removed from the **private mount namespace** of every app except `skip_packages`. Live config + WebUI; changes apply without a rebuild or reboot and cover new apps and other profiles.\n\n- Requires ZygiskNext (APatch / Magisk / KernelSU variant). Tested on APatch + ZygiskNext 1.5.3 / OnePlus KB2003 / Android 17.\n- Root managers, YouTube/Music (Morphe), SystemUI, launchers and common camera packages are skipped by default.\n- Does not touch global/shared namespaces, Play Integrity, SELinux, TEE or properties.\n- Logcat tag stays `MountUnveil` (verified v1.8 binary).\n\nInstall with APatch: `/data/adb/apd module install mmfu-v1.0.zip`, then reboot.\n\n## Support\n\nIf you find Mount Mask For Userspace (mmfu) useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining Mount Mask For Userspace (mmfu). Thank you! ❤️\n",
       "size": 727763,
       "prerelease": false
     }
   ],
   "version": "v2.0",
-  "versionCode": 20
+  "versionCode": 200
 }

@@ -7,7 +7,7 @@
       "version": "v1.2.1",
       "versionCode": 38,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip",
-      "changelog": "",
+      "changelog": "## What's new\r\n\r\n- Install or update SideWire without rebooting on KernelSU builds with Hot install support. The WebUI is available immediately. An update restarts an already running daemon, and installations honor the Autostart setting.\n- Start Android shell PTY sessions in `/data/local/tmp` for the shell identity and `/` for root.\r\n\r\nThis release uses wire protocol `1.4`.\r\n\r\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.2.0...v1.2.1)\r\n",
       "size": 1212709,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v1.2.0",
       "versionCode": 120,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip",
-      "changelog": "",
+      "changelog": "## Upgrading from v1.1.0\n\nThe `clipboard push` and `clipboard pull` commands have been removed. Use `sidewire clipboard set \"text\"` to write Android clipboard text and `sidewire clipboard get` to read it on stdout. Scripts that previously synchronized the PC clipboard need to read or write the PC clipboard themselves.\n\n## What's new\n\n- Windows Terminal shows ordinary shell input and Enter immediately. Tab completion uses the device, and interactive programs and password prompts keep using the Android PTY.\n- Korean text, emoji and multiline pastes are preserved. A session-scoped CPU wake lock and short activity frames keep active wireless shells responsive.\n- File pulls handle short reads correctly. The WebUI responds more quickly when restarting the daemon, and pairing PIN generation stops if the random source fails.\n\nUpdate both the KernelSU module and desktop CLI, then restart the PC server. In the default outbound setup, keep `sidewire server` running in one terminal and run `sidewire shell` in another. On updated peers, `sidewire doctor` reports protocol `1.4` and the `interactive-shell` capability.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.1.0...v1.2.0)",
       "size": 1212305,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v1.1.0",
       "versionCode": 110,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.1.0/SideWire-KernelSU-v1.1.0-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.8...v1.1.0",
       "size": 1178399,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v1.0.8",
       "versionCode": 108,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.8/SideWire-KernelSU-v1.0.8-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.7...v1.0.8",
       "size": 1217661,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v1.0.7",
       "versionCode": 107,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.7/SideWire-KernelSU-v1.0.7-arm64.zip",
-      "changelog": "",
+      "changelog": "Allow installation of test-only APKs with `sidewire install -t <APK>` or `--allow-test`.\n\n- Add the option to `install --help`.\n- Show a retry hint when Android rejects a test-only APK without `-t`.\n- Preserve the existing reinstall behavior and temporary APK cleanup.\n\nValidated on SM-A3460 running Android 16 with TelephonyPocObserver.apk. All 48 workspace tests, clippy, and formatting checks pass locally.\n\nUpdate the host CLI to use this option. No Android module update is required for this feature.\n\n**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.6...v1.0.7",
       "size": 1244756,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v1.0.6",
       "versionCode": 106,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.6/SideWire-KernelSU-v1.0.6-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.5...v1.0.6",
       "size": 1244900,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v1.0.5",
       "versionCode": 105,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.5/SideWire-KernelSU-v1.0.5-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.4...v1.0.5",
       "size": 1244915,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v1.0.4",
       "versionCode": 104,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.4/SideWire-KernelSU-v1.0.4-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.3...v1.0.4",
       "size": 1244845,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v1.0.3",
       "versionCode": 103,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.3/SideWire-KernelSU-v1.0.3-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.2...v1.0.3",
       "size": 1244849,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v1.0.2",
       "versionCode": 102,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.2/SideWire-KernelSU-v1.0.2-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/sidewire/compare/v1.0.1...v1.0.2",
       "size": 1244853,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v1.0.1",
       "versionCode": 101,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.1/SideWire-KernelSU-v1.0.1-arm64.zip",
-      "changelog": "",
+      "changelog": "<!-- eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9wcyI6eyJpZCI6InNpZGV3aXJlIiwibmFtZSI6IlNpZGVXaXJlIiwidmVyc2lvbiI6IjEuMC4xIiwidmVyc2lvbkNvZGUiOiIyOSIsImF1dGhvciI6IlNpZGVXaXJlIGNvbnRyaWJ1dG9ycyIsImRlc2NyaXB0aW9uIjoiU2VjdXJlIG5hdGl2ZSBBbmRyb2lkIGJyaWRnZSB3aXRoIFBUWSwgY2xpcGJvYXJkLCBmaWxlIHRyYW5zZmVyLCBtdWx0aS1kZXZpY2UgY29udHJvbCwgYXBwIHRvb2xzLCBhbmQgVENQIGZvcndhcmRpbmcuIn0sImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL0tlcm5lbFNVLU1vZHVsZXMtUmVwby9zaWRld2lyZS9yZWxlYXNlcy9kb3dubG9hZC92MS4wLjEvU2lkZVdpcmUtS2VybmVsU1UtdjEuMC4xLWFybTY0LnppcCIsInRhZ05hbWUiOiJ2MS4wLjEiLCJpYXQiOjE3ODkzMDI4OTF9.NF9dufF8PdOFZvvHWDzRmdCb95IyXdmXkzDn1wcKXrA -->\n**Full Changelog**: https://github.com/KernelSU-Modules-Repo/sidewire/compare/v1.0.0...v1.0.1",
       "size": 1241177,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v1.0.0",
       "versionCode": 100,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.0/SideWire-KernelSU-v1.0.0-arm64.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\n* chore(release): prepare v1.0.0 by @mzggr0914 in https://github.com/mzggr0914/SideWire-KernelSU/pull/1\n\n## New Contributors\n* @mzggr0914 made their first contribution in https://github.com/mzggr0914/SideWire-KernelSU/pull/1\n\n**Full Changelog**: https://github.com/mzggr0914/SideWire-KernelSU/compare/v0.9.9...v1.0.0",
       "size": 1241063,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "v0.9.9",
       "versionCode": 99,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v0.9.9/SideWire-KernelSU-v0.9.9-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/SideWire-KernelSU/compare/v0.9.8...v0.9.9",
       "size": 1195903,
       "prerelease": true
     },
@@ -124,7 +124,7 @@
       "version": "v0.9.8",
       "versionCode": 98,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v0.9.8/SideWire-KernelSU-v0.9.8-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/SideWire-KernelSU/compare/v0.9.7...v0.9.8",
       "size": 1195391,
       "prerelease": true
     },
@@ -133,11 +133,11 @@
       "version": "v0.9.7",
       "versionCode": 97,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v0.9.7/SideWire-KernelSU-v0.9.7-arm64.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/mzggr0914/SideWire-KernelSU/commits/v0.9.7",
       "size": 1188029,
       "prerelease": true
     }
   ],
   "version": "v1.2.1",
-  "versionCode": 121
+  "versionCode": 38
 }

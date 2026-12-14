@@ -7,7 +7,7 @@
       "version": "v6.0.1",
       "versionCode": 60001,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 2253060,
       "prerelease": false,
       "sha256": "sha256:33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
@@ -17,7 +17,7 @@
       "version": "v6.0.0",
       "versionCode": 600,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.0/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 2251965,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v5.0.0",
       "versionCode": 500,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v5.0.0/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 497217,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v4.0.0",
       "versionCode": 400,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v4.0.0/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 501367,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v3.0.3",
       "versionCode": 303,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.3/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 511964,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v3.0.2",
       "versionCode": 302,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.2/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 506527,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v3.0.1",
       "versionCode": 301,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.1/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 506504,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v3.0.0",
       "versionCode": 300,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.0/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 505541,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v2.0.4",
       "versionCode": 204,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.4/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 501282,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v2.0.3",
       "versionCode": 203,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.3/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 500249,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v2.0.2",
       "versionCode": 202,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.2/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 500199,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v2.0.1",
       "versionCode": 201,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.1/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 500150,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v2.0.0",
       "versionCode": 200,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.0/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 499610,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v1.1.2",
       "versionCode": 112,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v1.1.2/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 192897,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v1.1.1",
       "versionCode": 111,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v1.1.1/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 192816,
       "prerelease": false
     },
@@ -143,11 +143,11 @@
       "version": "v1.1.0",
       "versionCode": 110,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v1.1.0/livebootmodule.zip",
-      "changelog": "",
+      "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
       "size": 192766,
       "prerelease": false
     }
   ],
   "version": "v6.0.1",
-  "versionCode": 601
+  "versionCode": 60001
 }

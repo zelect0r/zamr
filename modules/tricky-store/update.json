@@ -7,7 +7,7 @@
       "version": "1.4.1",
       "versionCode": 141,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip",
-      "changelog": "",
+      "changelog": "- 修复一些问题\r\n\r\n---\r\n\r\n- Fix some issues\r\n\r\n---\r\n\r\nSHA256: 2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9",
       "size": 2840600,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "1.4.0",
       "versionCode": 140,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.0/Tricky-Store-v1.4.0-235-e15da3d-release.zip",
-      "changelog": "",
+      "changelog": "- 支持持久化存储已生成的密钥\r\n- 支持自动解析 AVB key（联发科设备疑似使用了自定义算法，暂不支持）\r\n- 支持自定义认证密钥的解析和导入\r\n- 支持拦截并模拟更多 keystore 操作\r\n- 修复一些证书链生成问题\r\n\r\n**新功能用法请参照安装包中的 README.MD 和 SECURITY.MD。**\r\n\r\n---\r\n\r\n- Support persistent storage of generated keys\r\n- Support automatic parsing of AVB keys (MediaTek devices seem to use a custom algorithm, currently not supported)\r\n- Support parsing and importing of custom attestation keys\r\n- Support intercepting and simulating more keystore operations\r\n- Fix some certificate chain generation issues\r\n\r\n**For usage of the new features, please refer to README.MD and SECURITY.MD in installation package.**\r\n\r\nThanks @Cyberenchanter for most new featrures and fixes.",
       "size": 2720036,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "1.3.0",
       "versionCode": 130,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.3.0/Tricky-Store-v1.3.0-180-8acfa57-release.zip",
-      "changelog": "",
+      "changelog": "- 支持 KeyMint 4.0 新增的 moduleHash 字段\r\n- 支持 Android 16\r\n- 修复偶发注入失败的问题\r\n- 将 Play 商店加入默认作用列表\r\n- 修复大量证书链生成问题\r\n\r\n---\r\n\r\n- Support for the new moduleHash field introduced in KeyMint 4.0\r\n- Compatibility with Android 16\r\n- Fixed occasional injection failures \r\n- Added Play Store to the default scope list\r\n- Resolved numerous certificate chain generation issues\r\n",
       "size": 2694118,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "1.2.1",
       "versionCode": 121,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.1/Tricky-Store-v1.2.1-158-51390a7-release.zip",
-      "changelog": "",
+      "changelog": "支持自定义安全补丁级别（请参见 [README.md](https://github.com/5ec1cff/TrickyStore/blob/1.2.1/README.zh-CN.md#%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AE%89%E5%85%A8%E8%A1%A5%E4%B8%81%E7%BA%A7%E5%88%AB121)）\r\n\r\n---\r\n\r\nSupport customizing security patch level (please refer to [README.md](https://github.com/5ec1cff/TrickyStore/blob/1.2.1/README.md#customize-security-patch-level-121))\r\n\r\n---\r\n\r\nSHA256: 7a70d8922d0a092d308e494a1e434480cc5988b25ae39a68435d98ca19b20357",
       "size": 2350601,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "1.2.0",
       "versionCode": 120,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0/Tricky-Store-v1.2.0-155-331f6fe-release.zip",
-      "changelog": "",
+      "changelog": "修复注入失败的问题\r\n修复安装失败的问题\r\n修复 cert hack 下报错的问题\r\n\r\n修改叶证书模式同时会修改安全等级与信任根为非软件\r\n修复缺失的 osVersion 字段\r\n\r\n初步支持 Android 10-11 （感谢 @N-X-T ）\r\n自动模式会检测是否支持硬件加密\r\n修复模块损坏问题\r\n修复证书签名算法选择的问题\r\n\r\n---\r\n\r\nFixed the injection failure issue\r\nFixed the installation failure issue\r\nFixed the error issue under cert hack\r\n\r\nLeaf hack mode will also change the security level and root of trust to non-software based\r\nFix missing osVersion field\r\n\r\nAdd initial support for Android 10-11 (Thanks @N-X-T )\r\nAuto mode will detect if hardware encryption is supported\r\nFix issue that module may be corrupted\r\nFix issue with certificate signature algorithm selection\r\n",
       "size": 2277483,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "1.2.0-RC2",
       "versionCode": 1202,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC2/Tricky-Store-v1.2.0-RC2-149-323b944-release.zip",
-      "changelog": "",
+      "changelog": "修改叶证书模式同时会修改安全等级与信任根为非软件\r\n修复缺失的 osVersion 字段\r\n\r\n该版本为测试版，可能不稳定\r\n\r\n---\r\n\r\nLeaf hack mode will also change the security level and root of trust to non-software based\r\nFix missing osVersion field\r\n\r\nThis is a beta version and may be unstable.",
       "size": 2174188,
       "prerelease": true
     },
@@ -61,7 +61,7 @@
       "version": "1.2.0-RC1",
       "versionCode": 1201,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC1/Tricky-Store-v1.2.0-RC1-145-8518d4b-release.zip",
-      "changelog": "",
+      "changelog": "初步支持 Android 10-11 （感谢 @N-X-T ）\r\n自动模式会检测是否支持硬件加密\r\n修复模块损坏问题\r\n修复证书签名算法选择的问题\r\n\r\n该版本为测试版，可能不稳定\r\n\r\n---\r\n\r\nAdd initial support for Android 10-11 (Thanks @N-X-T )\r\nAuto mode will detect if hardware encryption is supported\r\nFix issue that module may be corrupted\r\nFix issue with certificate signature algorithm selection\r\n\r\nThis is a beta version and may be unstable.\r\n",
       "size": 2167336,
       "prerelease": true
     },
@@ -70,7 +70,7 @@
       "version": "1.1.3",
       "versionCode": 113,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.3/Tricky-Store-v1.1.3-128-820c2b2-release.zip",
-      "changelog": "",
+      "changelog": "修复若干 bug\r\n\r\n---\r\n\r\nFix some bugs",
       "size": 2164906,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "1.1.2",
       "versionCode": 112,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.2/Tricky-Store-v1.1.2-123-94176b9-release.zip",
-      "changelog": "",
+      "changelog": "增加 arm 支持\r\n再次修复 magisk 上更新可能导致自动禁用的问题\r\n\r\n---\r\n\r\nAdd arm support\r\nFix automatic disabling after upgrade on magisk again\r\n",
       "size": 4507154,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "1.1.1",
       "versionCode": 111,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.1/Tricky-Store-v1.1.1-118-7c164d3-release.zip",
-      "changelog": "",
+      "changelog": "修复自动模式与生成模式下的多个 bug\r\n支持在 root 管理器内更新\r\n\r\n注：Magisk 用户从 1.1.0 版本升级时可能出现模块被自动禁用的现象。此为旧版问题，重新启用并重启即可。\r\n\r\n---\r\n\r\nFix some bugs in auto and generated modes.\r\nSupport update in root manager.\r\n\r\nNote: Magisk users may experience the module being automatically disabled when upgrading from version 1.1.0. This is an issue in old version, simply re-enable the module and reboot.",
       "size": 3381216,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "1.1.0",
       "versionCode": 110,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.0/Tricky-Store-v1.1.0-108-9bf78c0-release.zip",
-      "changelog": "",
+      "changelog": "支持自动选择工作模式，无需手动添加感叹号（详见安装包内 README.md）\r\n支持模拟更多密钥操作，可通过一些特殊验证（如小布建议，请手动添加包名com.coloros.sceneservice）\r\n支持 app attest key\r\n移除 prop 修改(spoof_build_vars)功能\r\n大量代码重构，提升安全性和稳定性\r\n\r\nSupports automatic mode selection, no need for manualy adding ! (See README.md in the zip)\r\nSupports emulating more key operations, passes some special attestations.\r\nSupports app attest key.\r\nRemoves prop modification (spoof_build_vars) feature.\r\nMassive code refactoring to enhance security and stability.",
       "size": 3633938,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "1.0.3",
       "versionCode": 103,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.0.3/Tricky-Store-v1.0.3-72-6f82e40-release.zip",
-      "changelog": "",
+      "changelog": "优化 spoof build vars，新的配置格式请参阅 README (@yujincheng08 @osm0sis )\r\n自带 AOSP 软 keybox 并默认启用 spoof build vars\r\n支持在生成密钥对模式下启用设备属性认证\r\n生成密钥支持 Strongbox\r\n\r\nRefine spoof build vars, please refer to README for new config format\r\nShip with AOSP software keybox and enable spoof build vars by default\r\nSupport device properties attestation for generating keypair\r\nSupport strongbox keypair generation",
       "size": 1048982,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "1.0.2",
       "versionCode": 102,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.0.2/Tricky-Store-v1.0.2-57-62ae132-release.zip",
-      "changelog": "",
+      "changelog": "切换到新的 hook 方案，解决个别系统无法使用的问题\r\n支持自定义 props (build vars) ，用法见 [README](https://github.com/5ec1cff/TrickyStore/blob/master/README.md) （感谢 @pomelohan ）\r\n\r\nSwitch to the new hook solution to solve the problem that some systems cannot use it. \r\nSupport custom props (build vars), see [README](https://github.com/5ec1cff/TrickyStore/blob/master/README.md) for usage (thanks to @pomelohan )",
       "size": 1010018,
       "prerelease": false
     },
@@ -124,7 +124,7 @@
       "version": "1.0",
       "versionCode": 10,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.0/Tricky-Store-v1-26-7e7be3f-release.zip",
-      "changelog": "",
+      "changelog": "The first release",
       "size": 997979,
       "prerelease": false
     }

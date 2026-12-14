@@ -7,7 +7,7 @@
       "version": "v1.1.10",
       "versionCode": 127,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.10/OPCamera-v1.1.10-8T-9R.zip",
-      "changelog": "",
+      "changelog": "## Changelog\r\n\r\n- Remove redundant APS/SPHAL-specific boot audits while retaining install-time staging, SELinux labeling, bundled payload integrity and general runtime checks.\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
       "size": 348114360,
       "prerelease": true
     },
@@ -16,7 +16,7 @@
       "version": "v1.1.9",
       "versionCode": 119,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.9/OPCamera-v1.1.9-8T-9R.zip",
-      "changelog": "",
+      "changelog": "## Changelog\r\n\r\n- Fix ROM compatibility by using dependencies from the installed ROM instead of fixed ROM-specific checksums. Retain bundled payload integrity and mount checks.\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
       "size": 348115095,
       "prerelease": true
     },
@@ -25,7 +25,7 @@
       "version": "v1.1.8",
       "versionCode": 118,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.8/OPCamera-v1.1.8-8T-9R.zip",
-      "changelog": "",
+      "changelog": "## Changelog\r\n\r\n- Simplify the installer header and mounting requirement message. Add clear installation instructions and a link below the release changelog.\r\n\r\n- Stage every declared SPHAL dependency, including both ROM postprocessing HIDL libraries, with verified bytes and labels before mounting. Replace late bind repair with a read-only mount audit, preserve ODM labels in Magisk, and report three-state boot readiness using live Binder/HIDL service checks and process mount views, without opening the camera.\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
       "size": 348116616,
       "prerelease": true
     },
@@ -34,7 +34,7 @@
       "version": "v1.1.7",
       "versionCode": 117,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.7/OPCamera-v1.1.7-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Add window-local outdoor preview brightness using the ambient light sensor in automatic brightness mode. Restore the system preference when the camera loses focus; respect power saving, thermal status and existing window overrides.\n\n- Check WRITE_SETTINGS access before optional OEM auto-brightness and HDR brightness writes. Keep the actual write result; avoid permission exceptions without granting new privileges.\n\n- Leave global foreground and background CPU-set management to Android instead of the legacy CHI camera CPU-set writer. Preserve the existing semaphore and lock protocol; no SELinux or cpuset permission changes.",
       "size": 348115113,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v1.1.6",
       "versionCode": 116,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.6/OPCamera-v1.1.6-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Validate lens-distortion modes against Camera2 characteristics. Restore FAST ultra-wide preview correction on the supported OnePlus logical camera using the existing CHI crop adapter, retain native APS correction for stills, and handle the legacy HAL missing request-key declaration.\n\n- Prefer OxygenOS Gallery when available; fall back to the system gallery review action and then the standard viewer. Preserve secure camera handling.\n\n- Avoid dumping the legacy camera HAL during boot: a closed dumpsys pipe can terminate the provider with SIGPIPE. Check Binder registration instead; the app validates the complete camera list.\n\n- Keep the camera activity open while the provider finishes enumeration and retry the camera-list check instead of closing after the startup timeout.\n- Show a delayed initialization message after 1.5 seconds while the camera list is pending. After 30 seconds, display a failure message and an offline QR code and clickable link to GitHub Issues.\n- Display a failure message rather than immediately closing the activity after a camera device error.",
       "size": 348112983,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v1.1.5",
       "versionCode": 115,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.5/OPCamera-v1.1.5-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Validate bundled native replacement files rather than requiring exact hashes of the ROM files they replace. Keep checks for dependencies supplied by the ROM and verify effective mounts after boot.\r\n- Retry camera enumeration on the camera-device dispatcher when the provider is not ready after boot. Wait for a stable camera ID list, avoid caching an empty list, and cancel pending retries when the camera manager is released.",
       "size": 348110303,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v1.1.4",
       "versionCode": 114,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.4/OPCamera-v1.1.4-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Detect ROM-bundled camera, camera service and picture-processing APKs by package name and mask their original directories systemlessly. Preserve replacement masks on module updates.",
       "size": 348110308,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v1.1.3",
       "versionCode": 113,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.3/OPCamera-v1.1.3-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Restore the native settings tile in the expanded capture modes panel and shorten Polish PRO controls and dial labels to Auto.\r\n- Explicitly install the settings navigation icon and match its color to the title in light and dark themes.\r\n- Add reusable local build profiles, configurable signing aliases and early stock-cache verification.",
       "size": 348107907,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v1.1.2",
       "versionCode": 112,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.2/OPCamera-v1.1.2-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Build the app-local camera metadata library from pinned Android 17 AOSP sources using NDK r29 for both the camera and picture-processing APKs. Keep all other bundled native libraries.\r\n- Read actual skin temperature from the OEM thermal helper when available, otherwise discover the skin-therm or skin-therm-usr thermal zone by name, retaining existing thermal thresholds and SELinux permissions.\r\n\r\n- Submit the optional OEM battery/skin temperature request only when advertised by the active camera. Read battery temperature through Android battery broadcasts, check flash sensor availability, and retain thermal flags when the OEM skin-temperature helper reports an unavailable reading.\r\n\r\n- Check whether the OEM gallery provider exists before accessing its private media flags, retaining the original MediaStore fallback. Cache missing Qualcomm BoostFramework support and correct the reflective performance-lock release argument count.\r\n\r\n- Center settings toolbar navigation and align title glyphs optically with the back arrow.\r\n- Request 192 kb/s stereo AAC at 48 kHz. Stage verified ROM-derived kona and vendor AAC encoder caps without bundling or changing unrelated media profiles; check effective overlays at boot. Unknown profiles remain unchanged.",
       "size": 348107924,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v1.1.1",
       "versionCode": 111,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.1/OPCamera-v1.1.1-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Reuse 29 unchanged camera libraries and tuning files verified against LineageOS, crDroid and the DerpFest donor. Validate original ROM hashes independently of existing module overlays and recheck effective files after reboot. Preserve required SELinux contexts and native compatibility patches.\r\n\r\n- Restore the legacy camera project ID file from the device's actual bootloader project ID when available; verify its effective mount and apply scoped SELinux labeling for DarkSight/HDR project detection.\r\n- Increase standard ZIP Deflate compression to level 9.\r\n\r\n- Complete the missing OEM APS payload from the pinned OxygenOS OTA and retain camera-specific compatibility patches. Preserve the ROM postprocessing HIDL boundary and shared system/GPU/DSP runtimes. Match four existing SDSPRPC symbol-version compatibility edits; check all staged files and effective mounts.\r\n\r\n- Prefer the explicit KernelSU installer marker when compatibility flags overlap. Warn about differing auxiliary ROM libraries instead of rejecting them; retain strict staged payload and critical HAL checks.\r\n\r\n- Avoid false installation failures on KernelSU and APatch by replacing the fixed metamodule path check with a requirement reminder. Effective mounts are still verified after reboot.",
       "size": 348084473,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v1.1.0",
       "versionCode": 110,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.0/OPCamera-v1.1.0-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Restore OEM camera identity in session and capture metadata for all eight camera devices. This restores the original HDR preview frame handling and native filter processing.\r\n- Remove redundant software preview filter, selfie mirror, night, portrait and white balance workarounds; retain lens distortion correction, UI improvements and core Android compatibility patches.\r\n- Known limitation: fast filter scrolling can show older frames briefly due to camera pipeline latency. No experimental debounce, LUT diagnostics or queue changes are included.",
       "size": 318813221,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v1.0.6",
       "versionCode": 106,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.6/OPCamera-v1.0.6-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Fixed live filter previews in Super Macro mode using the software renderer.\r\n- Keep the gallery processing indicator visible during 48 MP captures.",
       "size": 318813018,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "v1.0.5",
       "versionCode": 105,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.5/OPCamera-v1.0.5-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Unified photo and video thumbnail processing: display the progress ring\r\n  while saving, then animate the final thumbnail without an intermediate preview.\r\n- Hide the gallery immediately when recording starts; show progress only\r\n  when the video is being finalized.\r\n- Enable lens distortion correction by default without overriding saved preferences.\r\n- Restore ten missing APS libraries from official OxygenOS, including SuperNight.\r\n- Require declared APS/SPHAL libraries during installation and boot checks.",
       "size": 318812997,
       "prerelease": false
     },
@@ -124,7 +124,7 @@
       "version": "v1.0.4",
       "versionCode": 104,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.4/OPCamera-v1.0.4-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Fixed a crash after taking a photo with Magisk when module SELinux rules\r\n  were not loaded because preinit storage was unavailable.\r\n- Added an animated processing ring around the gallery thumbnail until the\r\n  final photo is ready.\r\n- Restored the missing low-light HDR library from official OxygenOS.\r\n- Tested photo capture and hardware JPEG encoding after reboot on the 8T\r\n  with Magisk 31.1 and SELinux Enforcing.",
       "size": 212811729,
       "prerelease": false
     },
@@ -133,11 +133,11 @@
       "version": "v1.0.3",
       "versionCode": 103,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.3/OPCamera-v1.0.3-8T-9R.zip",
-      "changelog": "",
+      "changelog": "- Added update checks in APatch, Magisk and KernelSU.\n- The module ID is now `opcamera_8t_9r`. If you're switching from the old ID,\n  install the ZIP once and reboot. The installer disables the old module.",
       "size": 207793420,
       "prerelease": false
     }
   ],
   "version": "v1.1.10",
-  "versionCode": 1110
+  "versionCode": 127
 }

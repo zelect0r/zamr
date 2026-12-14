@@ -6,7 +6,7 @@
       "version": "v2.1.5",
       "versionCode": 215,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.5\n- webui: use codemirror editor\n- scripts: support KSU late load\n- scripts/post-fs-data: add nomount metamodule support",
       "size": 258303,
       "prerelease": false,
       "sha256": "sha256:1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
@@ -16,7 +16,7 @@
       "version": "v2.1.4",
       "versionCode": 214,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.4/bindhosts.zip",
-      "changelog": "bindhosts v2.1.4",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.4\n- scripts/service: fix module.prop edit\n- scripts/bindhosts: handle bad curl env\n- webui: multiple host render on show (#206)\n- scripts/bindhosts: drop curl -Z usage\n- webui/locales: updates",
       "size": 169325,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v2.1.3",
       "versionCode": 213,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.3/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.3\n- scripts/post-fs-data: update ksu_susfs_open_redirect routine\n- webui: add scroll into view on input focus\n- scripts/service: rework module.prop description update\n- scripts: actually use boot-completed.sh",
       "size": 169336,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v2.1.2",
       "versionCode": 212,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.2/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.2\n- webui/locales: new translations\n- webui: other small fixes\n- scripts: hot install support\n- webui: new list active styling, clean up close button\n- webui/hosts: add rename dialog\n- webui/hosts: support disable source\n- webui: migrate to material web component\n- webui: add formatting support to translation strings\n- webui: refactor routing, file selector",
       "size": 165726,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v2.1.1",
       "versionCode": 211,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.1/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.1\n- scripts/post-fs-data: reorder rules for ksun ksuv3 migration\n- scripts/bindhosts: ignore comments inline after entry\n- scripts/post-fs-data: move metamodule-capable APatch to mode 2\n- webui/home: setup link only when file not found\n- scripts/service: pre-calc module.prop values\n- webui/locales: updates",
       "size": 166066,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v2.1.0",
       "versionCode": 210,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.0/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.0\n- module: remove skip_mount content\n- webui/js: Use WebUI X API for Intent (#158)\n- scripts/bindhosts: force kill old bindhosts instance\n- webui: append mode options dynamically\n- Documentation: update ZygiskNext information",
       "size": 131723,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v2.0.9",
       "versionCode": 209,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.9/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.0.9\n- webui/js: fix mirror link not loading\n- scripts/bindhosts: update translation bundle when installing canary\n- webui: rework prompt message\n- webui/js: use crowdin branch for documentation\n- webui/js: fix multiple event listener\n- scripts: add mode 10 to support for KernelSU v2.1.2+",
       "size": 131486,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v2.0.8",
       "versionCode": 208,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.8/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.0.8\n- scripts/post-fs-data: add ZN 1.3.0 mode 2 support\n- webui: various changes for rtl languages\n- webui: add kernelsu-alt to dependency\n- scripts/post-fs-data: add NeoZygisk into denylist_handlers\n- scripts/post-fs-data: add mode 10001\n- webui: fix abnormal color and content height\n- webui: fix restore json config",
       "size": 128063,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v2.0.7",
       "versionCode": 207,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.7/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\r\nSystemless hosts for APatch, KernelSU and Magisk.\r\n\r\n---\r\n\r\n# Changelog:\r\n### 2.0.7\r\n- webui: adapted WebUI-X back gesture interceptor\r\n- webui: fix favicon not loading in WebUI-X\r\n- webui: add support for right-to-left language\r\n- webui: new color scheme, refactored ui\r\n- webui: new button to update to latest canary version in 'more' page\r\n- webui: better custom background support. custom.css will not be updated if you're upgrading from an older version, please extract from zip and replace manually if needed. [detail](https://github.com/bindhosts/bindhosts/blob/master/Documentation/customize.md)\r\n- scripts: custom.txt now support 'disable|' prefix to disable specific host. This feature is also available in webui.\r\n- translation: use Crowdin for translation service. [detail](https://github.com/bindhosts/bindhosts/blob/master/Documentation/localize.md)\r\n- translation: new language: French, Portuguese (Brazilian). [contributor](https://github.com/bindhosts/bindhosts/blob/master/module/webroot/locales/CONTRIBUTOR.md)",
       "size": 126593,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v2.0.6",
       "versionCode": 206,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.6/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.0.6\n- webui/js: remove unnecessary line when no custom hosts\n- webui/css: update WebUI-X css import address\n- webui/locales: add Polish translation\n- webui: drop homescreen shortcut button\n- scripts/post-fs-data: various mode probing hardening",
       "size": 117756,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v2.0.5",
       "versionCode": 205,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.5/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.0.5\n- action: remove MMRL from action redirect WebUI\n- webui: fix some false error log\n- scripts: probe ReZygisk for mode 2\n- scripts: properly detect susfs enabled_features",
       "size": 116707,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v2.0.4",
       "versionCode": 204,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.4/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 2.0.4\n- scripts: pull shamiko out of mode 2",
       "size": 116655,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "v2.0.3",
       "versionCode": 203,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.3/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 2.0.3\n- webui: ksu.spawn on update\n- webui: ksu.spawn on tcpdump\n- webui: WebUI X support and fixes\n- webui/locales: JP and CN\n- scripts: --install-canary\n- scripts: whitelist wildcarding support",
       "size": 116668,
       "prerelease": false
     },
@@ -124,7 +124,7 @@
       "version": "v2.0.2",
       "versionCode": 202,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.2/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 2.0.2\n- webui: Add support to create home screen shortcut in WebUI X\n- webui: optimize animation\n- webui: fix input box text not centered issue, better input box experience\n- webui: drop support to old version of MMRL\n- webui: add favicon to hosts link\n- scripts: Fix webui crash when using AdAway\n- webui: add Swedish translation (#103, @Sopor)",
       "size": 101192,
       "prerelease": false
     },
@@ -133,7 +133,7 @@
       "version": "v2.0.1",
       "versionCode": 201,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.1/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\r\nSystemless hosts for APatch, KernelSU and Magisk\r\n\r\n---\r\n\r\n# Changelog\r\n### 2.0.1\r\n- webui: MMRL: monet color scheme support, fixed hosts query issue, better overall UI.\r\n- webui: add mirror link to built-in docs.\r\n- webui: refine tablet UI.\r\n- webui: add bindhosts config export/restore feature.\r\n- webui: add custom.css and custom background support for webui customization, refer to [customization guide](https://github.com/bindhosts/bindhosts/blob/master/Documentation/customize.md).\r\n- webui: add force update hosts button.\r\n- webui: more minor improvement.\r\n- scripts: MKSU: notmpfs also implies nomount.\r\n- documentation: Add Italian Translation (#96, @luigimak)\r\n- webui: Update Greek Translation (#97, @VisionR1)\r\n- documentation: update Turkish documentation (#100, @berkmirsatk)\r\n- documentation: Update Rem01Gaming sources link (#101, @Rem01Gaming)\r\n\r\n### 2.0.0\r\n- webui: improve ui\r\n- webui: add hosts query feature\r\n- webui: add custom hosts import and edit feature\r\n- webui: add language memory\r\n- webui: add more integrated documentation\r\n- webui: Easter egg for April Fools' Day\r\n- scripts: Easter egg for April Fools' Day\r\n- scripts: optimize remote whitelist routine\r\n- documentation: Improve Turkish Translation (#91)\r\n",
       "size": 88217,
       "prerelease": false
     },
@@ -142,7 +142,7 @@
       "version": "v2.0.0",
       "versionCode": 200,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v2.0.0/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\r\nSystemless hosts for APatch, KernelSU and Magisk\r\n\r\n---\r\n\r\n# Changelog\r\n### 2.0.0\r\n- webui: improve ui\r\n- webui: add hosts query feature\r\n- webui: add custom hosts import and edit feature\r\n- webui: add language memory\r\n- webui: add more integrated documentation\r\n- webui: Easter egg for April Fools' Day\r\n- scripts: Easter egg for April Fools' Day\r\n- scripts: optimize remote whitelist routine\r\n- documentation: Improve Turkish Translation (#91, @mikropsoft)\r\n\r\n### 1.9.9\r\n- webui: add whitelist sources\r\n- scripts: add support for remote whitelist source\r\n- scripts: download: test for curl parallel\r\n- scripts: simplify rwdir lookup\r\n\r\n",
       "size": 77407,
       "prerelease": false
     },
@@ -151,7 +151,7 @@
       "version": "v1.9.9",
       "versionCode": 199,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.9/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.9\n- webui: add whitelist sources\n- scripts: add support for remote whitelist source\n- scripts: download: test for curl parallel\n- scripts: simplify rwdir lookup\n\n### 1.9.8\n- webui: optimize\n- webui/css: better input box styling\n- webui/js: su -> sh\n- scripts/bindhosts: use persistent dir for cron logs\n\n",
       "size": 53454,
       "prerelease": false
     },
@@ -160,7 +160,7 @@
       "version": "v1.9.8",
       "versionCode": 198,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.8/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.8\n- webui: optimize\n- webui/css: better input box styling\n- webui/js: su -> sh\n- scripts/bindhosts: use persistent dir for cron logs\n\n### 1.9.7\n- scripts: add /dev as tmpfs dir\n\n",
       "size": 52466,
       "prerelease": false
     },
@@ -169,7 +169,7 @@
       "version": "v1.9.7",
       "versionCode": 197,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.7/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.7\n- scripts: add /dev as tmpfs dir\n\n### 1.9.6\n- webui: permission request on MMRL\n- webui/locales: Turkish translation\n- webui/locales: Arabic translation\n- webui/locales: Italian translation\n\n\n\n",
       "size": 51599,
       "prerelease": false
     },
@@ -178,7 +178,7 @@
       "version": "v1.9.6",
       "versionCode": 196,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.6/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.6\n- webui: permission request on MMRL\n- webui/locales: Turkish translation\n- webui/locales: Arabic translation\n- webui/locales: Italian translation\n\n### 1.9.5\n- scripts: implement mode 9 - ksu_susfs_bind_kstat\n- webui/html: add mode 9 as an option\n\n\n\n",
       "size": 51570,
       "prerelease": false
     },
@@ -187,7 +187,7 @@
       "version": "v1.9.5",
       "versionCode": 195,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.5/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.5\n- scripts: implement mode 9 - ksu_susfs_bind_kstat\n- webui/html: add mode 9 as an option\n\n### 1.9.4\n- scripts/service: kstat spoofing on mode 1\n- scripts/bindhosts: prevent hosts file deadlock\n- scripts/bindhosts: opt prompt\n\n\n",
       "size": 47629,
       "prerelease": false
     },
@@ -196,7 +196,7 @@
       "version": "v1.9.4",
       "versionCode": 194,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.4/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.4\n- scripts/service: kstat spoofing on mode 1\n- scripts/bindhosts: prevent hosts file deadlock\n- scripts/bindhosts: opt prompt\n\n### 1.9.3\n- scripts: drop susfs_clone_perm\n- scripts/bindhosts: implement query\n- scripts/bindhosts: adblock: insert newline after every download\n\n\n",
       "size": 47588,
       "prerelease": false
     },
@@ -205,7 +205,7 @@
       "version": "v1.9.3",
       "versionCode": 193,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.3/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.3\n- scripts: drop susfs_clone_perm\n- scripts/bindhosts: implement query\n- scripts/bindhosts: adblock: insert newline after every download\n\n### 1.9.2\n- webui: optimize ui\n- scripts: proper hosts module disabler function\n- scripts/bindhosts: adblock: filter out \"!\"\n- scripts/bindhosts: revert parallel downloads due to race condition\n\n\n\n",
       "size": 47487,
       "prerelease": false
     },
@@ -214,7 +214,7 @@
       "version": "v1.9.2",
       "versionCode": 192,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.2/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.2\n- webui: optimize ui\n- scripts: proper hosts module disabler function\n- scripts/bindhosts: adblock: filter out \"!\"\n- scripts/bindhosts: revert parallel downloads due to race condition\n\n### 1.9.1\n- scripts/bindhosts: quick reset/restore\n- webui/html: optimize input experience\n- webui/locales: greek translation\n\n\n",
       "size": 47527,
       "prerelease": false
     },
@@ -223,7 +223,7 @@
       "version": "v1.9.1",
       "versionCode": 191,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.1/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.1\n- scripts/bindhosts: quick reset/restore\n- webui/html: optimize input experience\n- webui/locales: greek translation\n\n### 1.9.0\n- webui: MMRL no-js-api warning\n- webui: multi language documentation\n\n\n",
       "size": 47433,
       "prerelease": false
     },
@@ -232,7 +232,7 @@
       "version": "v1.9.0",
       "versionCode": 190,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.9.0/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.9.0\n- webui: MMRL no-js-api warning\n- webui: multi language documentation\n\n### 1.8.9\n- webui/locales: spanish translation\n- scripts/bindhosts: concurrent source downloads\n- scripts/service: mode 1 fixups\n\n\n",
       "size": 45684,
       "prerelease": false
     },
@@ -241,7 +241,7 @@
       "version": "v1.8.9",
       "versionCode": 189,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.9/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.9\n- webui/locales: spanish translation\n- scripts/bindhosts: concurrent source downloads\n- scripts/service: mode 1 fixups\n\n### 1.8.8\n- webui: QS-tile app install \n- scripts/customize: QS-tile app install\n- webui/locales: russian + ukranian\n- scripts/post-fs-data: AP-litemode/MKSU-nomount support\n\n",
       "size": 45344,
       "prerelease": false
     },
@@ -250,7 +250,7 @@
       "version": "v1.8.8",
       "versionCode": 188,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.8/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.8\n- webui: QS-tile app install \n- scripts/customize: QS-tile app install\n- webui/locales: russian + ukranian\n- scripts/post-fs-data: AP-litemode/MKSU-nomount support\n\n### 1.8.7\n- webui/locales: Czech language\n- webui/css: language menu auto sizing\n- webui/css: fix word overflow in control panel\n- webui/js: initialize dev option\n- webui/locales: Add Indonesian translation\n- webui/locales: update chinese translation\n\n\n",
       "size": 44085,
       "prerelease": false
     },
@@ -259,7 +259,7 @@
       "version": "v1.8.7",
       "versionCode": 187,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.7/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.7\n- webui/locales: Czech language\n- webui/css: language menu auto sizing\n- webui/css: fix word overflow in control panel\n- webui/js: initialize dev option\n- webui/locales: Add Indonesian translation\n- webui/locales: update chinese translation\n\n### 1.8.6\n- scripts: restore mode 1 on legacy susfs\n- webui: integrated documentation\n- scripts: mode 6 support for KSU_NEXT\n- webui: add german translation\n\n",
       "size": 38154,
       "prerelease": false
     },
@@ -268,7 +268,7 @@
       "version": "v1.8.6",
       "versionCode": 186,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.6/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.6\n- scripts: restore mode 1 on legacy susfs\n- webui: integrated documentation\n- scripts: mode 6 support for KSU_NEXT\n- webui: add german translation\n\n### 1.8.5\n- webui: add chinese translation\n- webui: introduce multi-language support\n- webui: various ui tweaks\n\n",
       "size": 36003,
       "prerelease": false
     },
@@ -277,7 +277,7 @@
       "version": "v1.8.5",
       "versionCode": 185,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.5/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.5\n- webui: add chinese translation\n- webui: introduce multi-language support\n- webui: various ui tweaks\n\n### 1.8.4\n- scripts: sync to recent susfs policies\n- webui/css: center toggle vertically\n\n",
       "size": 31756,
       "prerelease": false
     },
@@ -286,7 +286,7 @@
       "version": "v1.8.4",
       "versionCode": 184,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.4/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.4\n- scripts: sync to recent susfs policies\n- webui/css: center toggle vertically\n\n### 1.8.3\n- scripts/bindhosts: custom-cron input validation\n- scripts/action: fixups for recent mmrl\n- scripts: lots of small optimizations\n\n",
       "size": 24785,
       "prerelease": false
     },
@@ -295,7 +295,7 @@
       "version": "v1.8.3",
       "versionCode": 183,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.3/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.3\n- scripts/bindhosts: custom-cron input validation\n- scripts/action: fixups for recent mmrl\n- scripts: lots of small optimizations\n\n### 1.8.2\n- scripts/bindhosts: partial custom-cron validation\n- scripts/bindhosts: simple tcpdump wrapper\n- webui: minor ui adjust\n- scripts/bindhosts: bindhosts --action\n\n",
       "size": 24717,
       "prerelease": false
     },
@@ -304,7 +304,7 @@
       "version": "v1.8.2",
       "versionCode": 182,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.2/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.2\n- scripts/bindhosts: partial custom-cron validation\n- scripts/bindhosts: simple tcpdump wrapper\n- webui: minor ui adjust\n- scripts/bindhosts: bindhosts --action\n\n### 1.8.1\n- webui: add cron toggle\n- module: add bindhosts onto $PATH (Magisk)\n- scripts/bindhosts: proper cron support\n\n",
       "size": 22922,
       "prerelease": false
     },
@@ -313,7 +313,7 @@
       "version": "v1.8.1",
       "versionCode": 181,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.1/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.1\n- webui: add cron toggle\n- module: add bindhosts onto $PATH (Magisk)\n- scripts/bindhosts: proper cron support\n\n### 1.8.0\n- scripts/bindhosts: add bindhosts onto $PATH (APatch / KernelSU)\n- scripts/action: add exec time stat\n- scripts/bindhosts: backend optimizations, lots of it\n- webui: change toggle position\n- webui: fix element overflow\n\n",
       "size": 22697,
       "prerelease": false
     },
@@ -322,7 +322,7 @@
       "version": "v1.8.0",
       "versionCode": 180,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.8.0/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.8.0\n- scripts/bindhosts: add bindhosts onto $PATH (APatch / KernelSU)\n- scripts/action: add exec time stat\n- scripts/bindhosts: backend optimizations, lots of it\n- webui: change toggle position\n- webui: fix element overflow\n\n### 1.7.9\n- module: action webui redirect\n- module: emoji updates\n- scripts/action: wrapperrize\n- scripts: toybox/busybox-related fixes\n\n",
       "size": 21682,
       "prerelease": false
     },
@@ -331,7 +331,7 @@
       "version": "v1.7.9",
       "versionCode": 179,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.9/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.9\n- module: action webui redirect\n- module: emoji updates\n- scripts/action: wrapperrize\n- scripts: toybox/busybox-related fixes\n\n### 1.7.8\n- webui: add update toggle enable/disable\n- scripts/post-fs-data: update apatch mode2 condition\n- scripts/action: crc32 instead of md5sum\n- scripts/action: single-instance lock\n- scripts/service: restore mode1 kstat spoof\n- webui/js: optimized grepping\n- webui: enhance UI on MMRL\n\n\n",
       "size": 21318,
       "prerelease": false
     },
@@ -340,7 +340,7 @@
       "version": "v1.7.8",
       "versionCode": 178,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.8/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.8\n- webui: add update toggle enable/disable\n- scripts/post-fs-data: update apatch mode2 condition\n- scripts/action: crc32 instead of md5sum\n- scripts/action: single-instance lock\n- scripts/service: restore mode1 kstat spoof\n- webui/js: optimized grepping\n- webui: enhance UI on MMRL\n\n### 1.7.7\n- webui: MMRL support\n- webui: enhance developer option behavior\n- scripts/action: optimize hosts accounting\n- webui: optimize prompt timing\n- webui: prevent doubled up entries\n- webui: fix tablet view\n\n",
       "size": 19889,
       "prerelease": false
     },
@@ -349,7 +349,7 @@
       "version": "v1.7.7",
       "versionCode": 177,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.7/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.7\n- webui: MMRL support\n- webui: enhance developer option behavior\n- scripts/action: optimize hosts accounting\n- webui: optimize prompt timing\n- webui: prevent doubled up entries\n- webui: fix tablet view\n\n### 1.7.6\n- Emergency bugfix\n- scripts/action: fixup empty whitelist bug\n\n",
       "size": 18292,
       "prerelease": false
     },
@@ -358,7 +358,7 @@
       "version": "v1.7.6",
       "versionCode": 176,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.6/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.6\n- Emergency bugfix\n- scripts/action: fixup empty whitelist bug\n\n### 1.7.5\n- module: mode1 optimizations\n- module: introduce mode 7 and 8\n- webui: expose mode 7 and 8\n- module: mode2 fixups\n\n",
       "size": 17610,
       "prerelease": false
     },
@@ -367,7 +367,7 @@
       "version": "v1.7.5",
       "versionCode": 175,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.5/bindhosts.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.5\n- module: mode1 optimizations\n- module: introduce mode 7 and 8\n- webui: expose mode 7 and 8\n- module: mode2 fixups\n\n### 1.7.4\n- Emergency release for APatch bind_mount_enable\n- scripts/action: add enable_cron functionality\n\n",
       "size": 17603,
       "prerelease": false
     },
@@ -376,7 +376,7 @@
       "version": "v1.7.3",
       "versionCode": 173,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.3/bindhosts_173.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.3\n- module: fixup module.prop\n- module: optional cronjobs\n- webui: pressing reboot lets you reboot\n- scripts/service: simplify description updates\n- scripts/post-fs-data: re-enable mode2 conditionally\n- scripts/service: fixup status printout condition\n\n### 1.7.2\n- scripts/action: add dos2unix on parsing routine\n- webui: display current mode\n- webui: material floating button\n\n",
       "size": 17866,
       "prerelease": false
     },
@@ -385,7 +385,7 @@
       "version": "v1.7.2",
       "versionCode": 172,
       "zipUrl": "https://github.com/bindhosts/bindhosts/releases/download/v1.7.2/bindhosts_172.zip",
-      "changelog": "",
+      "changelog": "## bindhosts\nSystemless hosts for Apatch, KernelSU and Magisk\n\n---\n\n# Changelog\n### 1.7.2\n- scripts/action: add dos2unix on parsing routine\n- webui: display current mode\n- webui: material floating button\n\n### 1.7.1\n- developer mode implementation\n- mode override on webui  \n- mode5 fixup\n\n",
       "size": 16912,
       "prerelease": false
     },

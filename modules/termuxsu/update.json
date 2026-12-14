@@ -7,7 +7,7 @@
       "version": "v2.7",
       "versionCode": 18,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.7/TermuxSu-v2.7.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: export TXSU_MODE; fix ns hardcoded fallback; fix child error msg; README: add missing env vars (abf41b6)\n\n## Checksums\n\n```\nSHA256  ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2  TermuxSu-v2.7.zip\n```\n",
       "size": 25865,
       "prerelease": false,
       "sha256": "sha256:ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
@@ -17,7 +17,7 @@
       "version": "v2.6",
       "versionCode": 26,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.6/TermuxSu-v2.6.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: copy ns+child from /system/bin to ~/.txsu at runtime; fix child MODE; full technical README (bc81d92)\n- chore: fix customize.sh (ns+child perms), README (CI markers + arch summary), check.sh (new arch), module.prop description (8d7bde5)\n- feat: donorless architecture rebuild (ns+child helpers, real SELinux context, mount namespace) (0823567)\n\n## Checksums\n\n```\nSHA256  7771d48030fbac3c77d120633b1c2e31238b69b6da5ae7dc93d76320f5a838df  TermuxSu-v2.6.zip\n```\n",
       "size": 25765,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v2.5",
       "versionCode": 25,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.5/TermuxSu-v2.5.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- chore: fix customize.sh (ns+child perms), README (CI markers + arch summary), check.sh (new arch), module.prop description (8d7bde5)\n- feat: donorless architecture rebuild (ns+child helpers, real SELinux context, mount namespace) (0823567)\n\n## Checksums\n\n```\nSHA256  0e6db22b63359fb82890cc5d87b836f4734330ae6586c4bc6b3285cb475e2bbd  TermuxSu-v2.5.zip\n```\n",
       "size": 22662,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v2.4",
       "versionCode": 24,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.4/TermuxSu-v2.4.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- chore: trigger release for fish -l fix (47a41ee)\n\n## Checksums\n\n```\nSHA256  67e98f4f75c8798095003fda306207c7f00f3b90425ab11312a184fa6b4cd4e3  TermuxSu-v2.4.zip\n```\n",
       "size": 33044,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v2.3",
       "versionCode": 23,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.3/TermuxSu-v2.3.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: drop -l for fish shell to fix nvim terminal probing; keep -l -i for bash/zsh (9165f94)\n- docs: move requirements before Try It Now; drop Android version mention (9a2d166)\n- docs: simplify requirements to bare minimum (clang explicit, bootstrap implicit) (0a8163e)\n\n## Checksums\n\n```\nSHA256  4db98f5810d32429087ac7b56fe4bed36fe6561936396069a3f57c8cb537c961  TermuxSu-v2.3.zip\n```\n",
       "size": 32973,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v2.2",
       "versionCode": 22,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.2/TermuxSu-v2.2.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: fix README/check.sh gaps (SGID soft, TXSU_CMD env, MCS, cd failure, stale tokens) (9f65376)\n- docs: full README rewrite to match new preload-based SELinux fix (9b30ff0)\n\n## Checksums\n\n```\nSHA256  42c6d33791a0b02b7ec5cb15a52504c2e7cd136abe9f0c3976ef774a0c87eba7  TermuxSu-v2.2.zip\n```\n",
       "size": 32735,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v2.1",
       "versionCode": 21,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.1/TermuxSu-v2.1.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: clang missing and bad chown both hard-die; remove unsafe fallback (65da5a7)\n\n## Checksums\n\n```\nSHA256  592a58e4979ff8d9e35ef4fd8656730ec961f6b71e5868393807d4da5682a0a6  TermuxSu-v2.1.zip\n```\n",
       "size": 33422,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v2.0",
       "versionCode": 20,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0/TermuxSu-v2.0.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- feat: LD_PRELOAD fscreate bridge for correct SELinux MCS on file creation; add ZDOTDIR; clang missing -> warn not die (35c9af5)\n\n## Checksums\n\n```\nSHA256  7e5684e9eade3ab5f947cc1be712dadff883f4b9af5460537aa62b7551cfc1d9  TermuxSu-v2.0.zip\n```\n",
       "size": 31958,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v1.9",
       "versionCode": 19,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.9/TermuxSu-v1.9.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- chore: add check.sh consistency checker (51 checks, progress bar) (0c5342b)\n- docs: document fscreate SELinux fix (vars table, walkthrough, security notes) (eb5aa82)\n\n## Checksums\n\n```\nSHA256  f9448618aebf443fdfadd7ef11ada3b3ac4037c32dfa06c16212acc9d131c99c  TermuxSu-v1.9.zip\n```\n",
       "size": 28562,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v1.8",
       "versionCode": 18,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.8/TermuxSu-v1.8.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: set fscreate before exec so all file creates get correct SELinux app_data_file context (f27b2d8)\n\n## Checksums\n\n```\nSHA256  9082305723f6c4082d4d5b5b26e661084ac8829d84c7674f2c98d68f6556cb73  TermuxSu-v1.8.zip\n```\n",
       "size": 25770,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v1.7",
       "versionCode": 17,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.7/TermuxSu-v1.7.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: wrap chsh to restore SELinux MCS context on ~/.termux/shell (89dad06)\n- docs: fix unsourced/stale claims (termux-exec, Play Store, networking, storage, LANG, GID rationale) (39f7b7b)\n\n## Checksums\n\n```\nSHA256  0b3efaa5c7178d1d0402a484632e0b4e986497c38a909428f0af7fc80398d084  TermuxSu-v1.7.zip\n```\n",
       "size": 25879,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v1.6",
       "versionCode": 16,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.6/TermuxSu-v1.6.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: align README with script (soft SGID, -c mode, PATH, env claims); fix LANG default expansion (6227c11)\n\n## Checksums\n\n```\nSHA256  47ab364a1ed6e7d03cacdbaaea1ca0efb9c9cc26a380645e56730e2e95244753  TermuxSu-v1.6.zip\n```\n",
       "size": 24239,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v1.5",
       "versionCode": 15,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.5/TermuxSu-v1.5.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- feat: -c passthrough, soft SGID, TERMUX__UID fix, SUPP_GROUPS cleanup (c342cec)\n\n## Checksums\n\n```\nSHA256  5a545dfbe8a7077f2793d40ac4579e1289168fba0ba5576a5316bc88b33d7d3c  TermuxSu-v1.5.zip\n```\n",
       "size": 23613,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v1.4",
       "versionCode": 14,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.4/TermuxSu-v1.4.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: remove tsu alias (conflicts with tsu tool) (35f8f4e)\n- docs: restore static badges outside VERSION_BADGE block, add aliases table (4dd9f23)\n\n## Checksums\n\n```\nSHA256  9a03d91a3f8a14b58b7006a5afdc217170c6e9f79283e8d1cc6aeae3087d7e4a  TermuxSu-v1.4.zip\n```\n",
       "size": 21559,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v1.3",
       "versionCode": 13,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.3/TermuxSu-v1.3.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- chore: trigger release (19cc4f1)\n- fix: awk must print VERSION_BADGE_END marker, not consume it (5db2f21)\n- fix: restore VERSION_BADGE_END marker (8e82f46)\n- fix: set txsu executable (644->755), add aliases termsu termux txsh tsu trmx via customize.sh (ee9392d)\n- chore: trigger release build (bd41b4d)\n- docs: bump README to v1.3, add VERSION_BADGE_END marker (8f1fa4f)\n- fix: add missing update-binary (Magisk module_installer.sh) required for valid flashable zip (a1c1a38)\n\n## Checksums\n\n```\nSHA256  a178f61b5779346c7f5faa7eb7d7c1d4bfaa48902f77ff59c1ac38e26d3e46e2  TermuxSu-v1.3.zip\n```\n",
       "size": 22703,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v1.2",
       "versionCode": 12,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v1.2/TermuxSu-v1.2.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: module id -> TermuxSu to match repo name, fix artifact naming, fix root context wording (0d0dcd8)\n- fix: remove misleading app names from root context description (ac834ba)\n- fix: remove SSH references, declarative subtitle, correct sudo/tsu claim, ANDROID_ASSETS note, LD_LIBRARY_PATH wording (af97ce5)\n- fix: clean header — remove ASCII art, remove SSH, proper HTML, fix subtitle (fe6eed8)\n- fix: replace broken SVG title with ASCII+h1, fix badges, add author (eba3362)\n\n## Checksums\n\n```\nSHA256  d980ce2d008d44abb1cf57d2b0d69c957a4600a6179ddd6158e722545c1b952b  TermuxSu-v1.2.zip\n```\n",
       "size": 14144,
       "prerelease": false
     },
@@ -152,7 +152,7 @@
       "version": "v2.0.5",
       "versionCode": 205,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.5/TermuxSu-Magisk-v2.0.5.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: strip comments from sepolicy.rule, use ksud sepolicy apply syntax (f450dd5)\n\n## Checksums\n\n```\nSHA256  b2dbd50d26a31ecaa5f41f53c031b61e3a962ab0aa5657f91e0d266736ef5150  TermuxSu-Magisk-v2.0.5.zip\n```\n\n---\n\nFlash via Magisk Manager, MMRL, KSU WebUI, or APatch.\n\nOne-liner install (root shell):\n```sh\ncurl -Lo /tmp/txsu.zip https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.5/TermuxSu-Magisk-v2.0.5.zip\n# Magisk\nmagisk --install-module /tmp/txsu.zip\n# KernelSU / ResuKiSU\n/data/adb/ksud module install /tmp/txsu.zip\n# APatch\n/data/adb/apd module install /tmp/txsu.zip\n```\n",
       "size": 11911,
       "prerelease": false
     },
@@ -161,7 +161,7 @@
       "version": "v2.0.4",
       "versionCode": 204,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.4/TermuxSu-Magisk-v2.0.4.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: add missing setcurrent permission + collapse rules with {} syntax (a8658cd)\n\n## Checksums\n\n```\nSHA256  5adf638fc9311e8d0a06b9773635d8bbbf063a97608afe54438e44f1946aaa61  TermuxSu-Magisk-v2.0.4.zip\n```\n\n---\n\nFlash via Magisk Manager, MMRL, KSU WebUI, or APatch.\n\nOne-liner install (root shell):\n```sh\ncurl -Lo /tmp/txsu.zip https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.4/TermuxSu-Magisk-v2.0.4.zip\n# Magisk\nmagisk --install-module /tmp/txsu.zip\n# KernelSU / ResuKiSU\n/data/adb/ksud module install /tmp/txsu.zip\n# APatch\n/data/adb/apd module install /tmp/txsu.zip\n```\n",
       "size": 12192,
       "prerelease": false
     },
@@ -170,7 +170,7 @@
       "version": "v2.0.3",
       "versionCode": 203,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.3/TermuxSu-Magisk-v2.0.3.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: add SELinux policy section with security note (8cbdacb)\n\n## Checksums\n\n```\nSHA256  4e3788250d7f24f9af7540805ba28a210f3fbbadc28c1001ed61a4f0c22a34e2  TermuxSu-Magisk-v2.0.3.zip\n```\n\n---\n\nFlash via Magisk Manager, MMRL, KSU WebUI, or APatch.\n\nOne-liner install (root shell):\n```sh\ncurl -Lo /tmp/txsu.zip https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.3/TermuxSu-Magisk-v2.0.3.zip\n# Magisk\nmagisk --install-module /tmp/txsu.zip\n# KernelSU / ResuKiSU\n/data/adb/ksud module install /tmp/txsu.zip\n# APatch\n/data/adb/apd module install /tmp/txsu.zip\n```\n",
       "size": 12058,
       "prerelease": false
     },
@@ -179,7 +179,7 @@
       "version": "v2.0.2",
       "versionCode": 202,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.2/TermuxSu-Magisk-v2.0.2.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- feat: add sepolicy.rule for runcon transition (all root managers + all SDK variants) (d031dc1)\n\n## Checksums\n\n```\nSHA256  123d99de188da578c8380e073c05f20ace533b776c2b7216d50a66f5adc6be8a  TermuxSu-Magisk-v2.0.2.zip\n```\n\n---\n\nFlash via Magisk Manager, MMRL, KSU WebUI, or APatch.\n\nOne-liner install (root shell):\n```sh\ncurl -Lo /tmp/txsu.zip https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.2/TermuxSu-Magisk-v2.0.2.zip\n# Magisk\nmagisk --install-module /tmp/txsu.zip\n# KernelSU / ResuKiSU\n/data/adb/ksud module install /tmp/txsu.zip\n# APatch\n/data/adb/apd module install /tmp/txsu.zip\n```\n",
       "size": 11346,
       "prerelease": false
     },
@@ -188,7 +188,7 @@
       "version": "v2.0.1",
       "versionCode": 201,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.1/TermuxSu-Magisk-v2.0.1.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: runcon probe-before-exec fallback + typo guard for utrusted_app (d5b8b99)\n\n## Checksums\n\n```\nSHA256  146839844edd32dd0fa1f4a28bf244648bbf2542d812d55cfb66126200efd333  TermuxSu-Magisk-v2.0.1.zip\n```\n\n---\n\nFlash via Magisk Manager, MMRL, KSU WebUI, or APatch.\n\nOne-liner install (root shell):\n```sh\ncurl -Lo /tmp/txsu.zip https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.1/TermuxSu-Magisk-v2.0.1.zip\n# Magisk\nmagisk --install-module /tmp/txsu.zip\n# KernelSU / ResuKiSU\n/data/adb/ksud module install /tmp/txsu.zip\n# APatch\n/data/adb/apd module install /tmp/txsu.zip\n```\n",
       "size": 10950,
       "prerelease": false
     },
@@ -197,7 +197,7 @@
       "version": "v2.0.0",
       "versionCode": 200,
       "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.0/TermuxSu-Magisk-v2.0.0.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: support vMAJOR.MINOR.PATCH, smart bump via [major]/[minor] commit flags (e18bf91)\n- fix: align update.json version to v1.0.0 (6c5c2b8)\n- fix: align version to vMAJOR.MINOR.PATCH format (ccf43c2)\n- ci: add autobuild release workflow for TermuxSu-Magisk (850a28a)\n- remove test file (49c98c1)\n- test .github dir (c178562)\n- docs: initial changelog (fe303ff)\n- chore: add update.json for module manager OTA (c77a21b)\n- docs: add CI marker sections for auto-updating badges and install banner (3b4fe5b)\n- txsu: cache layer — instant load from /data/adb/txsu/cache, redetect on stale/version change/UID change/--refresh, fallback to su - (0b96b0f)\n- txsu: fully device-agnostic — live proc env, dynamic SELinux, DNS from getprop, no hardcoded values (0ee3e56)\n- README: full docs — how it works, compatibility, install (956ea7a)\n- update-binary: improved installer UI (998092c)\n- service.sh: cleaner with log tag (01dfa0e)\n- txsu: full rewrite with real probe data — LD_PRELOAD, UID via ls, DNS guard, arg forwarding (734366a)\n- add README (195fdb3)\n- add .gitignore (b156cd0)\n- add service.sh (c7708d7)\n- add system/bin/txsu (1a03982)\n- add META-INF/com/google/android/updater-script (cd5be52)\n- add META-INF/com/google/android/update-binary (98e72cc)\n- add module.prop (b1686c9)\n- Initial commit (a7cc81a)\n\n## Checksums\n\n```\nSHA256  ecfd5c83a437b49bcd148fbe9a82a3b5e434b20c826f434b498e27d15f7afc0a  TermuxSu-Magisk-v2.0.0.zip\n```\n\n---\n\nFlash via Magisk Manager, MMRL, KSU WebUI, or APatch.\n\nOne-liner install (root shell):\n```sh\ncurl -Lo /tmp/txsu.zip https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.0/TermuxSu-Magisk-v2.0.0.zip\n# Magisk\nmagisk --install-module /tmp/txsu.zip\n# KernelSU / ResuKiSU\n/data/adb/ksud module install /tmp/txsu.zip\n# APatch\n/data/adb/apd module install /tmp/txsu.zip\n```\n",
       "size": 10672,
       "prerelease": false
     }

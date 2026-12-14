@@ -7,7 +7,7 @@
       "version": "v1.5.89",
       "versionCode": 1589,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4  android-luks-mounter-v1.5.89.zip\n",
       "size": 47642,
       "prerelease": false,
       "sha256": "sha256:0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
@@ -17,7 +17,7 @@
       "version": "v1.5.88",
       "versionCode": 1588,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.88/android-luks-mounter-v1.5.88.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 1dfbe5534f98b8e5ac8ca65dba8f38a3223a2a586a6c4744a4c38f0702f331b4  android-luks-mounter-v1.5.88.zip\n",
       "size": 47642,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "v1.5.87",
       "versionCode": 1587,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.87/android-luks-mounter-v1.5.87.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 301649acb30d75f916c33952482721f56c48f740e4f768a6e2812136a45a3f20  android-luks-mounter-v1.5.87.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v1.5.86",
       "versionCode": 1586,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.86/android-luks-mounter-v1.5.86.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 7a80c04916306413a97d793baccf0edcc6be766e21692ed5c5c8aee115270f38  android-luks-mounter-v1.5.86.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "v1.5.85",
       "versionCode": 1585,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.85/android-luks-mounter-v1.5.85.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 41d8a2c7a786e60ff27e333af5c8e67c21bdec791654033d9632755321024a6a  android-luks-mounter-v1.5.85.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v1.5.84",
       "versionCode": 1584,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.84/android-luks-mounter-v1.5.84.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 7901f4748c71715c924755fc4bfbcc8b209363d3cf131f04a5847ea73b8ed818  android-luks-mounter-v1.5.84.zip\n",
       "size": 47643,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v1.5.83",
       "versionCode": 1583,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.83/android-luks-mounter-v1.5.83.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 83046302a615d37b3bb2865129d7624aacd5f2bad4375216a8f16f24a1c0b3d1  android-luks-mounter-v1.5.83.zip\n",
       "size": 47642,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v1.5.82",
       "versionCode": 1582,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.82/android-luks-mounter-v1.5.82.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 74ec9562678f71b4f260ff12c66874494de3d5d1a9558c889d2d3491f7eb1fdc  android-luks-mounter-v1.5.82.zip\n",
       "size": 47642,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v1.5.81",
       "versionCode": 1581,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.81/android-luks-mounter-v1.5.81.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 782851a2e26e11b62f5439d930cb6d32bfb13ffad67b182b6c6df341673fdbb3  android-luks-mounter-v1.5.81.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v1.5.80",
       "versionCode": 1580,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.80/android-luks-mounter-v1.5.80.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 0bb3ce4aa37a07b821758b65cddcc807a5c1dbf17a0ed996554e4b4a4d0993ff  android-luks-mounter-v1.5.80.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v1.5.79",
       "versionCode": 1579,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.79/android-luks-mounter-v1.5.79.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: ffb4744d11db57bf20ff85ea53f716d7e99812a5cc36986408e229e4f3a183c8  android-luks-mounter-v1.5.79.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v1.5.78",
       "versionCode": 1578,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.78/android-luks-mounter-v1.5.78.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(unlock): --key-file flag, persistent auto-enroll, WebUI passphrase support (06bab14)\n\n---\nSHA256 checksum is listed below.\nSHA256: e4c6cae344ba8d8a481f6077bf14605c024613cedd8d1f025e41d24d30c943a5  android-luks-mounter-v1.5.78.zip\n",
       "size": 47641,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v1.5.77",
       "versionCode": 1577,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.77/android-luks-mounter-v1.5.77.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: reflect actual changes from PRs #21-23 (1d0c590)\n\n---\nSHA256 checksum is listed below.\nSHA256: 7d55858b0821001f543baf0cf40e6b27d0a21fa575336e680e674d23c60d8f88  android-luks-mounter-v1.5.77.zip\n",
       "size": 46794,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v1.5.76",
       "versionCode": 1576,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.76/android-luks-mounter-v1.5.76.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Clean up README formatting and remove comments (4b43113)\n\n---\nSHA256 checksum is listed below.\nSHA256: 550e76e461539518948922efa127c41aa3e8aee90fcb1382c9f1023574c585ed  android-luks-mounter-v1.5.76.zip\n",
       "size": 46279,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v1.5.75",
       "versionCode": 1575,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.75/android-luks-mounter-v1.5.75.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: mark limitation #10 resolved, update contributor credit (d0846cb)\n\n---\nSHA256 checksum is listed below.\nSHA256: fad20d480d3c7fe127cd5970a99fd7ea00bedfa9f37c862fe5a8325a83e83da5  android-luks-mounter-v1.5.75.zip\n",
       "size": 46434,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v1.5.74",
       "versionCode": 1574,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.74/android-luks-mounter-v1.5.74.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(safety): guard rm calls, fix show_status bindfs detection, wait for health PID (b888263)\n\n---\nSHA256 checksum is listed below.\nSHA256: af853688dc3d60520b1cb540fa0a4eb3106fa268c2845695ad3cb7dca56e464c  android-luks-mounter-v1.5.74.zip\n",
       "size": 46469,
       "prerelease": false
     },
@@ -152,7 +152,7 @@
       "version": "v1.5.73",
       "versionCode": 1573,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.73/android-luks-mounter-v1.5.73.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(webui/security): use base64+tempfile for passphrase and config writes (c2d99cf)\n\n---\nSHA256 checksum is listed below.\nSHA256: b508c7ecc33fe29b1b5c1553aebab7593528384d9c3febc00ebe8fc66995254e  android-luks-mounter-v1.5.73.zip\n",
       "size": 46332,
       "prerelease": false
     },
@@ -161,7 +161,7 @@
       "version": "v1.5.72",
       "versionCode": 1572,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.72/android-luks-mounter-v1.5.72.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(logic): duplicate dev_name, state leaks, variable collisions, subshell scope, version (17a4a62)\n\n---\nSHA256 checksum is listed below.\nSHA256: 0bd80ee3972aa75db46cf887704698cc954fc41efca1ec7378cc8d7ff430f3c7  android-luks-mounter-v1.5.72.zip\n",
       "size": 46119,
       "prerelease": false
     },
@@ -170,7 +170,7 @@
       "version": "v1.5.71",
       "versionCode": 1571,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.71/android-luks-mounter-v1.5.71.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(shell): move helper functions before first use; replace all bashisms (63c6a04)\n\n---\nSHA256 checksum is listed below.\nSHA256: f4dd5c786191496a9d88511cf68321c11afff41e5cc49e08d558fabd429a3a9d  android-luks-mounter-v1.5.71.zip\n",
       "size": 45848,
       "prerelease": false
     },
@@ -179,7 +179,7 @@
       "version": "v1.5.69",
       "versionCode": 1569,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.69/android-luks-mounter-v1.5.69.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(webui): capture key name before closing modal to prevent null deletion toast (8b04c88)\n\n---\nSHA256 checksum is listed below.\nSHA256: 63996a9f3c7ba1524ca5ace1ef45764168d0d0f8ed31542b18387812a0f72e02  android-luks-mounter-v1.5.69.zip\n",
       "size": 46010,
       "prerelease": false
     },
@@ -188,7 +188,7 @@
       "version": "v1.5.67",
       "versionCode": 1567,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.67/android-luks-mounter-v1.5.67.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Change summary text in GitHub Actions workflow (9c9a5bf)\n\n---\nSHA256 checksum is listed below.\nSHA256: bd8705ee143aca15bc7572c27f7060d4b448d41ab2453f6363fedd1b2d23daf8  android-luks-mounter-v1.5.67.zip\n",
       "size": 46004,
       "prerelease": false
     },
@@ -197,7 +197,7 @@
       "version": "v1.5.66",
       "versionCode": 1566,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.66/android-luks-mounter-v1.5.66.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Change summary title in workflow file (9614788)\n\n---\nSHA256 checksum is listed below.\nSHA256: b7e2678268341b79ca229b52828b59cfe9ee038b0714759963e4bd9021799d7b  android-luks-mounter-v1.5.66.zip\n",
       "size": 46008,
       "prerelease": false
     },
@@ -206,7 +206,7 @@
       "version": "v1.5.65",
       "versionCode": 1565,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.65/android-luks-mounter-v1.5.65.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Refactor GitHub Actions workflow for clarity and updates (110a135)\n\n---\nSHA256 checksum is listed below.\nSHA256: 7d2369dfdc4e5f60125d595b0e393be473156c81bd5338c665e1cfad87c3d95c  android-luks-mounter-v1.5.65.zip\n",
       "size": 46004,
       "prerelease": false
     },
@@ -215,7 +215,7 @@
       "version": "v1.5.64",
       "versionCode": 1564,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.64/android-luks-mounter-v1.5.64.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Revise README content and formatting (e71c2db)\n\n---\nSHA256 checksum is listed below.\nSHA256: 01145efe34f06b9d38674f557a066605d580c41f502d8c3c49fd45fd814f691a  android-luks-mounter-v1.5.64.zip\n",
       "size": 45954,
       "prerelease": false
     },
@@ -224,7 +224,7 @@
       "version": "v1.5.63",
       "versionCode": 1563,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.63/android-luks-mounter-v1.5.63.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- docs: restore README install markers and documentation (e9ef072)\n\n---\nSHA256 checksum is listed below.\nSHA256: 4f7de0579900bfd16cadd2ffe96fe83d03e2394c861f43f3e40435ab2598617f  android-luks-mounter-v1.5.63.zip\n",
       "size": 35645,
       "prerelease": false
     },
@@ -233,7 +233,7 @@
       "version": "v1.5.62",
       "versionCode": 1562,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.62/android-luks-mounter-v1.5.62.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix(webui): load version dynamically from module.prop (54295c6)\n- fix(build): output stable android-luks-mounter.zip alongside versioned zip (3d2ba77)\n- feat(webui): double-word confirmation for key deletion (78267f2)\n\n---\nSHA256 checksum is listed below.\nSHA256: 8e35daf48341ed4c4d251ea9252e3b2bfa2485863ea1b8c7990cd092530cb242  android-luks-mounter-v1.5.62.zip\n",
       "size": 37172,
       "prerelease": false
     },
@@ -242,7 +242,7 @@
       "version": "v1.5.59",
       "versionCode": 1559,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.59/android-luks-mounter-v1.5.59.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- Revise README for clarity and additional details (37c3a54)\n\n---\nSHA256 checksum is listed below.\nSHA256: 7c50d0181294312042676c4c3ee03e936ecabce4802e3dace178ce841ba99030  android-luks-mounter-v1.5.59.zip\n",
       "size": 41855,
       "prerelease": false
     },
@@ -251,7 +251,7 @@
       "version": "v1.5.58",
       "versionCode": 1558,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.58/android-luks-mounter-v1.5.58.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- revert: drop bootstrap/offline ZIP — Termux required again (8a5318c)\n- fix: fetch termux-root for cryptsetup/bindfs/ntfs-3g + clean README install block (27fa6f0)\n- fix: offline bootstrap path in customize.sh + fatal CI fetch failures (6d737b2)\n\n---\nSHA256 checksum is listed below.\nSHA256: 0618c531a342ba0eafcaa686966b051148a53501cae85891da5b407e6c4256a4  android-luks-mounter-v1.5.58.zip\n",
       "size": 33233,
       "prerelease": false
     },
@@ -260,7 +260,7 @@
       "version": "v1.5.56",
       "versionCode": 1556,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.56/android-luks-mounter-v1.5.56-offline.zip",
-      "changelog": "",
+      "changelog": "## What's changed\n\n- fix: sanitize epoch colons in deb filenames, restore arm+offline+termux-exec in bootstrap (17b4230)\n- chore: overhaul CI (transitive deps, changelog, SHA256, README banner) + clean README (c9deb8b)\n- feat: weekly CI rebuild, online+offline ZIP for both arches (8a0278c)\n- feat: self-contained bootstrap — download deps from Termux repo at flash time, Termux optional on arm64 (1d799e5)\n\n---\nSHA256 checksums are listed below.\nSHA256 (online):  a011a8a626a631a15d3e1954085cd2e9d1739f3f40ae1da397bb12515b8556d1  android-luks-mounter-v1.5.56.zip\nSHA256 (offline): ffb1b04337a935e139d983f0389d55624140786513d77b7a77f1b009830e4776  android-luks-mounter-v1.5.56-offline.zip\n",
       "size": 1280502,
       "prerelease": false
     },
@@ -269,7 +269,7 @@
       "version": "v1.5.53",
       "versionCode": 1553,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.53/android-luks-mounter-v1.5.53.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.53\n\nAuto-built from commit 6c96ef190af6274e0123e4a7031fee65288a4dbc by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.53.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 32656,
       "prerelease": false
     },
@@ -278,7 +278,7 @@
       "version": "v1.5.46",
       "versionCode": 1546,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.46/android-luks-mounter-v1.5.46.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.46\n\nAuto-built from commit 64078f6701b2899fb91c617997fbf4bdd7f77241 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.46.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 32710,
       "prerelease": false
     },
@@ -287,7 +287,7 @@
       "version": "v1.5.45",
       "versionCode": 1545,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.45/android-luks-mounter-v1.5.45.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.45\n\nAuto-built from commit 5467d01d41f0d4685dc4ffee607ce5efbfc59f76 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.45.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 32129,
       "prerelease": false
     },
@@ -296,7 +296,7 @@
       "version": "v1.5.44",
       "versionCode": 1544,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.44/android-luks-mounter-v1.5.44.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.44\n\nAuto-built from commit f2a74e309978159459bb261456a006cc668c7785 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.44.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 32250,
       "prerelease": false
     },
@@ -305,7 +305,7 @@
       "version": "v1.5.43",
       "versionCode": 1543,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.43/android-luks-mounter-v1.5.43.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.43\n\nAuto-built from commit 7e161ba78e199c64a4bfff5ba98f5dcdf5738d88 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.43.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 31989,
       "prerelease": false
     },
@@ -314,7 +314,7 @@
       "version": "v1.5.42",
       "versionCode": 1542,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.42/android-luks-mounter-v1.5.42.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.42\n\nAuto-built from commit dbeaa7546d177660ae55728320f25a9c957dbe1b by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.42.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 31614,
       "prerelease": false
     },
@@ -323,7 +323,7 @@
       "version": "v1.5.41",
       "versionCode": 1541,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.41/android-luks-mounter-v1.5.41.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.41\n\nAuto-built from commit a3c7c92a9936e434df2d87b3fa24995c86b34f4a by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.41.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 31436,
       "prerelease": false
     },
@@ -332,7 +332,7 @@
       "version": "v1.5.40",
       "versionCode": 1540,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.40/android-luks-mounter-v1.5.40.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.40\n\nAuto-built from commit aa586c8cab4aa93e97b3987403956e095b35dd53 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.40.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 31061,
       "prerelease": false
     },
@@ -341,7 +341,7 @@
       "version": "v1.5.39",
       "versionCode": 1539,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.39/android-luks-mounter-v1.5.39.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.39\n\nAuto-built from commit b2eaac373860b9db9c34103faf1c8806a7ad1450 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.39.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 31061,
       "prerelease": false
     },
@@ -350,7 +350,7 @@
       "version": "v1.5.38",
       "versionCode": 1538,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.38/android-luks-mounter-v1.5.38.zip",
-      "changelog": "",
+      "changelog": "## Android LUKS Mounter v1.5.38\n\nAuto-built from commit cf10724c0733b74f603204ac7722a83e5ad242c4 by @rexackermann\n\n### Install\nFlash `android-luks-mounter-v1.5.38.zip` in KernelSU, APatch, or Magisk then reboot.\n\n### Includes\n- `mounter` binary\n- KernelSU/APatch WebUI\n- Auto-mount boot service\n",
       "size": 31061,
       "prerelease": false
     },
@@ -359,7 +359,7 @@
       "version": "v1.5.37-GOLD",
       "versionCode": 1537,
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.37-GOLD/android-luks-mounter-v1.5.37-GOLD.zip",
-      "changelog": "",
+      "changelog": "fixed some stuff related to read only",
       "size": 21829,
       "prerelease": false
     }

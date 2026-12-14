@@ -7,7 +7,7 @@
       "version": "v1.106.4-r0",
       "versionCode": 110640,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.4-r0/Shellscaled-1.106.4-r0-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.106.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.4-r14](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.4-r14)\n",
       "size": 13610975,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v1.104.7-r1",
       "versionCode": 110471,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.7-r1/Shellscaled-1.104.7-r1-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.7-r13](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.7-r13)\n",
       "size": 13457252,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v1.104.7-r0",
       "versionCode": 110470,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.7-r0/Shellscaled-1.104.7-r0-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.7-r13](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.7-r13)\n",
       "size": 13457214,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v1.104.6-r1",
       "versionCode": 110461,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.6-r1/Shellscaled-1.104.6-r1-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.6 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.6-r12](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.6-r12)\n",
       "size": 13456166,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v1.104.6-r0",
       "versionCode": 110460,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.6-r0/Shellscaled-1.104.6-r0-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.6 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.6-dev.11](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.6-dev.11)\n",
       "size": 13456164,
       "prerelease": true
     },
@@ -52,7 +52,7 @@
       "version": "v1.104.5-r2",
       "versionCode": 110452,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r2/Shellscaled-1.104.5-r2-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.5 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.5-r10](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.5-r10)\n",
       "size": 13452089,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v1.104.5-r1",
       "versionCode": 110451,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r1/Shellscaled-1.104.5-r1-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.5 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.5-dev.9](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.5-dev.9)\n",
       "size": 13452077,
       "prerelease": true
     },
@@ -70,7 +70,7 @@
       "version": "v1.104.5-r0",
       "versionCode": 110450,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r0/Shellscaled-1.104.5-r0-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.5 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.5-dev.9](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.5-dev.9)\n",
       "size": 13452081,
       "prerelease": true
     },
@@ -79,7 +79,7 @@
       "version": "v1.104.4-r14",
       "versionCode": 1104414,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r14/Shellscaled-1.104.4-r14-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r8](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r8)\n",
       "size": 13454027,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v1.104.4-r13",
       "versionCode": 1104413,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.7](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.7)\n",
       "size": 13454017,
       "prerelease": true
     },
@@ -97,7 +97,7 @@
       "version": "v1.104.4-r12",
       "versionCode": 1104412,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r12/Shellscaled-1.104.4-r12-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.7](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.7)\n",
       "size": 13453130,
       "prerelease": true
     },
@@ -106,7 +106,7 @@
       "version": "v1.104.4-r11",
       "versionCode": 1104411,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r11/Shellscaled-1.104.4-r11-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.7](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.7)\n",
       "size": 13346226,
       "prerelease": true
     },
@@ -115,7 +115,7 @@
       "version": "v1.104.4-r10",
       "versionCode": 1104410,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r10/Shellscaled-1.104.4-r10-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.6](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.6)\n",
       "size": 13345852,
       "prerelease": true
     },
@@ -124,7 +124,7 @@
       "version": "v1.104.4-r9",
       "versionCode": 110449,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r9/Shellscaled-1.104.4-r9-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.6](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.6)\n",
       "size": 13345850,
       "prerelease": true
     },
@@ -133,7 +133,7 @@
       "version": "v1.104.4-r8",
       "versionCode": 110448,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r8/Shellscaled-1.104.4-r8-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.6](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.6)\n",
       "size": 13328076,
       "prerelease": true
     },
@@ -142,7 +142,7 @@
       "version": "v1.104.4-r7",
       "versionCode": 110447,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r7/Shellscaled-1.104.4-r7-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r5](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r5)\n",
       "size": 13325310,
       "prerelease": true
     },
@@ -151,7 +151,7 @@
       "version": "v1.104.4-r6",
       "versionCode": 110446,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r6/Shellscaled-1.104.4-r6-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r5](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r5)\n",
       "size": 13324331,
       "prerelease": true
     },
@@ -160,7 +160,7 @@
       "version": "v1.104.4-r5",
       "versionCode": 110445,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r5/Shellscaled-1.104.4-r5-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r5](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r5)\n",
       "size": 13319193,
       "prerelease": true
     },
@@ -169,7 +169,7 @@
       "version": "v1.104.4-r4",
       "versionCode": 110444,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r4/Shellscaled-1.104.4-r4-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r5](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r5)\n",
       "size": 13319119,
       "prerelease": true
     },
@@ -178,7 +178,7 @@
       "version": "v1.104.4-r3",
       "versionCode": 110443,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r3/Shellscaled-1.104.4-r3-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r5](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r5)\n",
       "size": 13319039,
       "prerelease": false
     },
@@ -187,7 +187,7 @@
       "version": "v1.104.4-r2",
       "versionCode": 110442,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r2/Shellscaled-1.104.4-r2-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-r5](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-r5)\n",
       "size": 13319014,
       "prerelease": false
     },
@@ -196,7 +196,7 @@
       "version": "v1.104.4-r1",
       "versionCode": 110441,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r1/Shellscaled-1.104.4-r1-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.4 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.4-dev.4](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.4-dev.4)\n",
       "size": 13319019,
       "prerelease": true
     },
@@ -205,7 +205,7 @@
       "version": "v1.104.2-r12",
       "versionCode": 1104212,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r12/Shellscaled-1.104.2-r12-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.2 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.2-r3](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.2-r3)\n",
       "size": 13309364,
       "prerelease": false
     },
@@ -214,7 +214,7 @@
       "version": "v1.104.2-r11",
       "versionCode": 1104211,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r11/Shellscaled-1.104.2-r11-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.2 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.2-r3](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.2-r3)\n",
       "size": 13309360,
       "prerelease": true
     },
@@ -223,7 +223,7 @@
       "version": "v1.104.2-r10",
       "versionCode": 1104210,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r10/Shellscaled-1.104.2-r10-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.2 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.2-r3](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.2-r3)\n",
       "size": 13309361,
       "prerelease": false
     },
@@ -232,7 +232,7 @@
       "version": "v1.104.2-r9",
       "versionCode": 110429,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r9/Shellscaled-1.104.2-r9-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.2 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.2-dev.2](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.2-dev.2)\n",
       "size": 13309370,
       "prerelease": true
     },
@@ -241,7 +241,7 @@
       "version": "v1.104.2-r8",
       "versionCode": 110428,
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r8/Shellscaled-1.104.2-r8-arm64.zip",
-      "changelog": "",
+      "changelog": "Tailscale 1.104.2 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.104.2-dev.1](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.104.2-dev.1)\n",
       "size": 13305787,
       "prerelease": true
     }

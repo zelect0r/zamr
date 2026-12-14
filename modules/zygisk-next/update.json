@@ -7,7 +7,7 @@
       "version": "v1.5.3",
       "versionCode": 153,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-      "changelog": "",
+      "changelog": "---\r\n\r\n- 适配 Android 17 QPR3\r\n- 修复一些死锁问题\r\n- 修复 16KB 页面兼容问题\r\n- 修复其他问题\r\n\r\n---\r\n\r\n- Added support for Android 17 QPR3\r\n- Fixed some deadlock issues\r\n- Fixed compatibility with 16 KB page sizes\r\n- Fixed some other issues\r\n\r\n---\r\n\r\nSHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
       "size": 6638473,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v1.5.2",
       "versionCode": 152,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.2/Zygisk-Next-1.5.2-864-a4a72ce-release.zip",
-      "changelog": "",
+      "changelog": "- 修复某些系统上导致应用崩溃的问题\r\n\r\n---\r\n\r\n- Fixed an issue that caused the app to crash on certain systems.\r\n\r\n---\r\n\r\nSHA256: ce50b13fecb9e4456db69ef17b715f7cfbc094004dd9f30f7d6348dfab619a96",
       "size": 6714344,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v1.5.1",
       "versionCode": 151,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.1/Zygisk-Next-1.5.1-862-56ae062-release.zip",
-      "changelog": "",
+      "changelog": "- 支持 riscv64 架构\r\n- 增加 zygote-blacklist ，允许停止注入某些 zygote （通过 WebUI 开关或 `znctl zygote-blacklist` 命令设置）\r\n- 修复 Android 17 QPR2 支持\r\n- 适配开启 CONFIG_PROC_MEM_FORCE_PTRACE 的内核\r\n- 修复一些其他问题\r\n\r\n---\r\n\r\n- Added support for the riscv64 architecture\r\n- Added a zygote blacklist to allow disabling injection into specific zygotes (configurable via the WebUI toggle or the `znctl zygote-blacklist` command)\r\n- Fixed support for Android 17 QPR2\r\n- Added compatibility for kernels with `CONFIG_PROC_MEM_FORCE_PTRACE` enabled\r\n- Fixed various other issues\r\n\r\n---\r\n\r\nSHA256: 17c506ffea119f03e5e9d9c70acd400efdd804f35d8968d0d56a5d66fea9f3ab",
       "size": 6682412,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v1.5.0",
       "versionCode": 150,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.0/Zygisk-Next-1.5.0-843-5217106-release.zip",
-      "changelog": "",
+      "changelog": "2026.08.26\r\n\r\n---\r\n\r\n- 适配 Android 17 QPR2 Beta 3\r\n- 新增 [HyperOS Runtime 支持](https://github.com/LSPosed/ZygiskNext/blob/main/docs/hyos_runtime.md)\r\n- 修复部分情况下 Zygisk 功能意外失效的问题\r\n- 修复 32 位 ARM 设备上的潜在异常\r\n- 调整 WebView 子进程 umount 方式，交由 Root 方案统一管理\r\n\r\n---\r\n\r\n- Supports Android 17 QPR2 Beta 3\r\n- Adds [HyperOS Runtime support](https://github.com/LSPosed/ZygiskNext/blob/main/docs/hyos_runtime.md)\r\n- Fixed an issue where Zygisk functionality would unexpectedly fail in some cases\r\n- Fixed potential anomalies on 32-bit ARM devices\r\n- Adjusted the WebView child process umount mechanism, now managed by Root solution.\r\n\r\n---\r\n\r\nSHA256: 474d58abc208c0779e7f8f1d8449db755a874d475c13b9cf8decf74bc171933b",
       "size": 7529581,
       "prerelease": false
     }

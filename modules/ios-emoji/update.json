@@ -7,7 +7,7 @@
       "version": "v26.4",
       "versionCode": 26400,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n* Update emoji font to iOS 26.4 with ([Unicode 17.0](https://emojipedia.org/unicode-17.0)) support by @newhertz in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/143  Thanks to [mistu01/MEEMEmoji](https://github.com/mistu01/MEEMEmoji) for the source.\r\n\r\n## New Contributors\r\n* @newhertz made their first contribution in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/143\r\n\r\n**Full Changelog**: https://github.com/Keinta15/Magisk-iOS-Emoji/compare/v18.4.1...v26.4",
       "size": 34470804,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v18.4.1",
       "versionCode": 1841,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4.1/Magisk_iOS_Emoji_18.4.1.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n* fix(service): resolve emoji font issues for Messenger by @archieamas11 in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/134\r\n- Fixed Messenger occasionally reverting to default emojis\r\n- Fixed a bug in service.sh that failed to properly disable the GMS font provider for all Google apps, preventing some apps from using the iOS emoji font\r\n- Better detection for Android 13+ storage isolation\r\n\r\n## New Contributors\r\n* @archieamas11 made their first contribution in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/134\r\n\r\n**Full Changelog**: https://github.com/Keinta15/Magisk-iOS-Emoji/compare/v18.4...v18.4.1",
       "size": 42416591,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v18.4",
       "versionCode": 184,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4/Magisk_iOS_Emoji_18.4.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n* feat: update to iOS 18.4 (Unicode 16.0) by @reddxae in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/89\r\n* Added action.sh for user convenience in https://github.com/Keinta15/Magisk-iOS-Emoji/commit/227e90b98e2c7fd8127eeca3e491ba7728acf0d9\r\n* Updated log function to display messages properly when running the action in https://github.com/Keinta15/Magisk-iOS-Emoji/commit/8408f953d91bb6233f838eea10bfe06d881b6b0b\r\n\r\n## New Contributors\r\n* @reddxae made their first (\"official\") contribution in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/89\r\n\r\n**Full Changelog**: https://github.com/Keinta15/Magisk-iOS-Emoji/compare/v17.4.7...v18.4",
       "size": 42415955,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v17.4.8-Test",
       "versionCode": 1748,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.8-Test/Magisk_iOS_Emoji_17.4.8-Test.zip",
-      "changelog": "",
+      "changelog": "- Added action.sh for user convenience\r\n- Updated log function to display messages properly when running the action ",
       "size": 46427128,
       "prerelease": true
     },
@@ -43,7 +43,7 @@
       "version": "v17.4.7",
       "versionCode": 1747,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.7/Magisk_iOS_Emoji_17.4.7.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n- **Facebook Lite/Messenger Lite Support**  \r\n  Added emoji replacement compatibility for:\r\n  - Facebook Lite (`com.facebook.lite`)\r\n  - Messenger Lite (`com.facebook.mlite`)\r\n- **`display_name()` function**\r\n  Added function to display app names instead of package name `com.facebook.katana`\r\n\r\n- **Case-Insensitive Font Detection**  \r\n  Modified `replace_emoji_fonts()` in `service.sh` to use:  \r\n  `find -iname \"*emoji*.ttf\"` instead of case-sensitive matching\r\n- **Cache Clearing Lag**  \r\n  Rewrote `clear_cache()` to eliminate delays caused by recursive `find` in `/data`  \r\n  *New implementation uses direct path targeting for faster cleanup*\r\n\r\n**Full Changelog**: https://github.com/Keinta15/Magisk-iOS-Emoji/compare/v17.4.6...v17.4.7",
       "size": 46426652,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v17.4.7-pre",
       "versionCode": 1747,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.7-pre/Magisk_iOS_Emoji_17.4.7-patch1.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n- **Facebook Lite/Messenger Lite Support**  \r\n  Added emoji replacement compatibility for:\r\n  - Facebook Lite (`com.facebook.lite`)\r\n  - Messenger Lite (`com.facebook.mlite`)\r\n- **Case-Insensitive Font Detection**  \r\n  Modified `replace_emoji_fonts()` in `service.sh` to use:  \r\n  `find -iname \"*emoji*.ttf\"` instead of case-sensitive matching\r\n- **Cache Clearing Lag**  \r\n  Rewrote `clear_cache()` to eliminate delays caused by recursive `find` in `/data`  \r\n  *New implementation uses direct path targeting for faster cleanup*",
       "size": 46426652,
       "prerelease": true
     },
@@ -61,7 +61,7 @@
       "version": "v17.4.6",
       "versionCode": 1746,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.6/Magisk_iOS_Emoji_17.4.6.zip",
-      "changelog": "",
+      "changelog": "## What's Changed\r\n* Updated `META-INF` (see [3e9dd3b](https://github.com/Keinta15/Magisk-iOS-Emoji/commit/3e9dd3ba0d13f43f70bf299d4c727ffe3152c6b6)).  \r\n* Restructured `customize.sh` code (see [16ef755](https://github.com/Keinta15/Magisk-iOS-Emoji/commit/16ef7553211f7de5e5f1791f6609c92de4c6c7de)), making it easier to update.  \r\n* Added `service.sh` (see [e7ae407](https://github.com/Keinta15/Magisk-iOS-Emoji/commit/e7ae4077bf17e2b9e2c28b6aac75db1f7be11003)), eliminating the need for troubleshooting steps. Instead, simply restart your device.  \r\n\r\n**Full Changelog**: https://github.com/Keinta15/Magisk-iOS-Emoji/compare/v17.4.1...v17.4.6",
       "size": 46426295,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v17.4.1",
       "versionCode": 1741,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.1/Magisk_iOS_Emoji_17.4.1.zip",
-      "changelog": "",
+      "changelog": "- Added Magisk 27005+ Support (on [b8339eb](https://github.com/Keinta15/Magisk-iOS-Emoji/commit/b8339eb2a38d0876d2c8d640329e517816ced6ce) thanks to [E85Addict](https://github.com/E85Addict))\r\n- Added OverlayFS Support (on [b9e6e0f](https://github.com/Keinta15/Magisk-iOS-Emoji/commit/b9e6e0f374759c70dccd78c8791e4bb9d37b75a9) thanks to [bugreportion](https://github.com/bugreportion))\r\n- Moved away from install.sh as recommended on [Magisk Docs](https://github.com/topjohnwu/Magisk/blob/master/docs/guides.md) and moved to customize.sh (added on [bc52d16](https://github.com/Keinta15/Magisk-iOS-Emoji/commit/bc52d16186e6d53398f7b7c552c4251fd5e15a4b))",
       "size": 46425288,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v17.4",
       "versionCode": 174,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4/Magisk_iOS_Emoji_17.4.zip",
-      "changelog": "",
+      "changelog": "- Added 17.4 Emojis\r\n- Added process to clear Gboard Cache\r\n",
       "size": 46425119,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v16.4",
       "versionCode": 164,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v16.4/Magisk_iOS_Emoji_16.4.zip",
-      "changelog": "",
+      "changelog": "- Added 16.4 Emojis\r\n- Fixed Typo",
       "size": 29086659,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v15.4.6",
       "versionCode": 1546,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v15.4.6/Magisk_iOS_Emoji_15.4.6.zip",
-      "changelog": "",
+      "changelog": "- Added Android 12 Support\r\n- Fixed typo on extraction\r\n- Added Potential Android 13 Support (need testing)",
       "size": 26650188,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v15.4.5",
       "versionCode": 1545,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v15.4.5/Magisk_iOS_Emoji_15.4.5.zip",
-      "changelog": "",
+      "changelog": "- Removed method to replace Google Keyboard emoji as it was conflicting with other apps settings.",
       "size": 26649964,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "v15.4.4",
       "versionCode": 1544,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v15.4.4/Magisk_iOS_Emoji_15.4.4.zip",
-      "changelog": "",
+      "changelog": "- Forgot to add the xml file to the module\r\n- Fixed typo",
       "size": 26674208,
       "prerelease": true
     },
@@ -124,7 +124,7 @@
       "version": "v15.4.3",
       "versionCode": 1543,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v15.4.3/Magisk_iOS_Emoji_15.4.3.zip",
-      "changelog": "",
+      "changelog": "- Merged the normal module and the Samsung module into one\r\n- Fixed a directory path that was wrong on the install file\r\n- Added compatibility for other devices like LG and HTC",
       "size": 26650096,
       "prerelease": true
     },
@@ -133,7 +133,7 @@
       "version": "v15.4.2",
       "versionCode": 1542,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v15.4.2/Magisk_iOS_Emoji_15.4.2_Samsung.zip",
-      "changelog": "",
+      "changelog": "- Added method to potentially replace Google Keyboard Emojis\r\n- Testing updater.json directly from the Magisk Manager",
       "size": 53319857,
       "prerelease": true
     },
@@ -142,7 +142,7 @@
       "version": "v15.4.1",
       "versionCode": 1541,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v15.4.1/Magisk_iOS_Emoji_15.4.1_Samsung.zip",
-      "changelog": "",
+      "changelog": "- Added updater json for the ability to update directly from the Magisk Manager\r\n- Cleaned code a bit",
       "size": 53296005,
       "prerelease": true
     },
@@ -151,7 +151,7 @@
       "version": "15.4",
       "versionCode": 154,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/15.4/Magisk_iOS_Emoji_15.4_Samsung.zip",
-      "changelog": "",
+      "changelog": "- Added 15.4 Emojis",
       "size": 53297448,
       "prerelease": false
     },
@@ -160,7 +160,7 @@
       "version": "14.6",
       "versionCode": 146,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/14.6/Magisk_iOS_Emoji_14.6_Samsung.zip",
-      "changelog": "",
+      "changelog": "\r\n- Added 14.6 Emojis\r\n- Added method to replace Facebook and Facebook Messenger App's Emojis",
       "size": 51786719,
       "prerelease": false
     },
@@ -169,7 +169,7 @@
       "version": "v14.2",
       "versionCode": 142,
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v14.2/Magisk_iOS_Emoji_14.2.zip",
-      "changelog": "",
+      "changelog": "- Added 14.2 Emojis\r\n- Fixed a naming error on Samsung Devices",
       "size": 22675666,
       "prerelease": false
     }

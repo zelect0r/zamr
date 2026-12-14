@@ -7,7 +7,7 @@
       "version": "oss-179",
       "versionCode": 7304662,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip",
-      "changelog": "",
+      "changelog": "Prepare the new version (#197) with New Crowdin updates (#193)\n\nWe did so many things in this release, but here is a summary of them, and some behavior changes.\n\nBehavior changes:\n\n- Hiding apps from the Play Store now requires you to use the \"X additional apps invisible\" section to match the presets' behavior. A toggle may be added to ignore the risky apps protection in next releases.\n- This version will not cover the ADB detection through Broadcast events anymore, because it was futile. You should disable USB debugging while not using it, for your safety.\n\nHighlights:\n\n- Rewrite ContentProviderHook to fix all known detections\n- Fix race conditions for Android 12 or below\n- Fix crashes in some Android 12 ROMs\n- Refactor logging options (moved into a separate menu)\n- Fix some permissions related detections (it was a bug caused by Google, this addition patches an Android bug)\n- Add new hooks to cover more areas for potential package detections (more hooks may be added later)\n- Fix vold app data isolation issues for initial sdk < 29 devices (by @Zaptyp)\n- Add another search path for getArchivedPackage (by @ad4mts)\n- Update all dependencies\n- Other fixes, improvements and (maybe) new bugs\n\n---------\n\nCo-authored-by: Patryk <43276401+Zaptyp@users.noreply.github.com>\nCo-authored-by: Ayham <joe0hauk@gmail.com>",
       "size": 2631968,
       "prerelease": false,
       "sha256": "sha256:c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
@@ -17,7 +17,7 @@
       "version": "oss-177",
       "versionCode": 177,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
-      "changelog": "",
+      "changelog": "Publish oss-177 release (#183) with Crowdin updates (#188)\n\nChangelog:\n\n- Fix Android 17 QPR3 Beta 4 support\n- Check and fix issues in whole project\n- Add extra settings per-app (you don't need to create settings templates for any app-specific settings anymore, such as android_id)\n- Apply reworks on in-app icons\n- Improve logging performance a bit\n- Cleanup whole project for unused resources\n- Other fixes, improvements and new bugs (?)\n\n---------\n\nCo-Authored-By: ymuuuu <168992349+ymuuuu@users.noreply.github.com>\nCo-authored-by: 由风 <youfeng11@outlook.com>\nCo-authored-by: Dev4Mod <wellingtonmods@gmail.com>",
       "size": 2597526,
       "prerelease": false
     },
@@ -26,7 +26,7 @@
       "version": "oss-175",
       "versionCode": 175,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-175/HMA-OSS-ZYGISK-oss-175-release.zip",
-      "changelog": "",
+      "changelog": "Prepare for new version (#164) with New Crowdin updates (#160)\n\nWe've implemented so many things in this release, but here are some highlights:\n\n- Add support for Android 17 QPR3 Beta 1 and later (not guaranteed for Beta 4 and above; we can't predict the future)\n- Make system apps visible in the target app list when enabled\n- Remove the WebView protection\n- Try to fix app-list-hiding detection in a better way (it may still be detected on some OEM ROMs because of aggressive inlining)\n- Add hooks for usage stats-based detections\n- Switch to AGP 9.x\n- Refactor the about screen a bit\n- Add new apps to the presets\n- Add support for the external managers (it listens for changes in config.json)\n- Remove some unnecessary hooks\n- Refactor the hooking API a bit\n\nAlso thanks for translators, they did an amazing job to fix existing translations in this release.\n\n---------\n\nCo-authored-by: baaad <verybaaad@outlook.com>\nCo-authored-by: qosq <80569545+qosq@users.noreply.github.com>\nCo-authored-by: MONA <121730102+MeowDump@users.noreply.github.com>\nCo-authored-by: IslamIssa1997 <IslamIssa1997@users.noreply.github.com>\nCo-authored-by: lunar <80996357+mzggr0914@users.noreply.github.com>",
       "size": 2582384,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "oss-174",
       "versionCode": 174,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-174/HMA-OSS-ZYGISK-oss-174-release.zip",
-      "changelog": "",
+      "changelog": "New Crowdin updates (#160)",
       "size": 2741955,
       "prerelease": false
     },
@@ -44,7 +44,7 @@
       "version": "oss-173",
       "versionCode": 173,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-173/HMA-OSS-ZYGISK-oss-173-release.zip",
-      "changelog": "",
+      "changelog": "Merge the new version\n\nWe changed so many things in this release, but here is a summary:\n\n- Try to patch all known ContentProvider and Broadcast based detections\n- Add 16K page size support\n- Implement another Zygisk framework check, I hope this one will be better than the older one\n- Add new shiny icons, thanks to OukaroMF\n- Add support for Android 17 QPR2\n- Fix light/dark theme bugs\n\naaaand of course other fixes, improvements and new bugs!\n\n---------\n\nCo-authored-by: baaad <verybaaad@outlook.com>\nCo-authored-by: HelloWorld <184126501+helloworld2540@users.noreply.github.com>\nCo-authored-by: OukaroMF <107784230+OukaroMF@users.noreply.github.com>\nCo-authored-by: fawyrad <74280293+fawyrad@users.noreply.github.com>\nCo-authored-by: H3XÐΛΞMѲИ <42803553+H3XDaemon@users.noreply.github.com>",
       "size": 2743824,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "oss-168",
       "versionCode": 168,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-168/HMA-OSS-ZYGISK-oss-168-release.zip",
-      "changelog": "",
+      "changelog": "New Crowdin updates (#125) with Prepare the new Zygisk version (#128)\n\nWe fixed a few possible detection points and (I hope) improved whole code quality.\n\nYou can read https://github.com/frknkrc44/HMA-OSS/pull/128 for more details.\n\nCo-authored-by: Nờ Lê Lộc <141159425+nleloc@users.noreply.github.com>\nCo-authored-by: Sherry <77902908+yiteei@users.noreply.github.com>\nand others; who contributed as developer, tester, translator or user.",
       "size": 2584181,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "oss-166",
       "versionCode": 166,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-166/HMA-OSS-ZYGISK-oss-166-release.zip",
-      "changelog": "",
+      "changelog": "New Crowdin updates (#117) with new Zygisk version (#119)\n\nTry to add \"Fix the issue\" button for HMA/HMAL\nAdd \"reset config\" option\nAdd \"ignore for presets\" option (the listed apps will be ignored from the presets)\nFix Android 12 startActivity detection\nFix Termux crash for F-Droid version\nFix JsonConfig cast check crash\nFix getFileName(...) crash\nFix dark theme selector\nReorganize the settings screen\nAdd sub-menu indicators\nAdd preset cache (again)\nOptimize logging\nImport translations\nOther fixes and improvements",
       "size": 2588471,
       "prerelease": false
     },
@@ -71,11 +71,11 @@
       "version": "oss-164",
       "versionCode": 164,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-164/HMA-OSS-ZYGISK-oss-164-release.zip",
-      "changelog": "",
+      "changelog": "New Crowdin updates (#97) with Replace the LSPosed backend (#84)",
       "size": 2573721,
       "prerelease": false
     }
   ],
   "version": "oss-179",
-  "versionCode": 179
+  "versionCode": 7304662
 }

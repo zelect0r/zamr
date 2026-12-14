@@ -7,7 +7,7 @@
       "version": "1.242 (242-16365fb-release)",
       "versionCode": 242,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v242/FuseHide-1.242_242-16365fb-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.242\n\n- **Version:** `1.242`\n- **VersionCode:** `242`\n- **Commit:** [`16365fb`](https://github.com/XiaoTong6666/FuseHide/commit/16365fbf2322950b7e5f60abb3eb05933a3aeae2)\n- **Build time:** `4m 02s`\n\n## Assets\n\n- `FuseHide_v242.apk`\n- `FuseHide_Debug_v242.apk`\n- `FuseHide-1.242_242-16365fb-release.zip`\n\n## SHA256\n\n- Release: `b5e79383e439523c28daad3463fa5987f0687845d83ee3d611486500ba4baf9f`\n- Debug: `41e320fbe3c42638a3321b838d99cd8b0c90aca6728f43b0df40de921d3b59ec`\n- Zygisk release: `b5e79383e439523c28daad3463fa5987f0687845d83ee3d611486500ba4baf9f`\n\n## Message\n\n```text\nfeat(ui): restart MediaProvider from FuseHide, Meow\n\n把模块管理器 action 改成直接拉起 FuseHide，把原先依赖 root shell 的 MediaProvider 重启入口迁到主页顶栏，让 miuix 和 m3e 共用同一套操作入口喵（轻轻收好旧脚本）\n\n通过签名权限保护的动态 receiver 将重启请求交给已注入的 MediaProvider，并由 libfusehide.so 结束当前进程；使用一次性 PendingIntent 回执、旧 PID 记录和状态探测确认新进程真正恢复，避免固定延时造成竞态喵（认真盯住新的 PID）\n\n收紧注入进程的 receiver 注册语义，区分导出入口与 framework 保护广播，并为旧 Android 保留兼容路径而不把自定义 receiver 静默暴露出去，同时补齐重启入口的本地化文案喵（把权限边界理顺）\n\n```\n",
       "size": 7498266,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v241",
       "versionCode": 241,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.241\n\n- **Version:** `1.241`\n- **VersionCode:** `241`\n- **Commit:** [`8e6f1a1`](https://github.com/XiaoTong6666/FuseHide/commit/8e6f1a1a7022e7fcb5c64033ae05266c9a577b49)\n- **Build time:** `5m 32s`\n\n## Assets\n\n- `FuseHide_v241.apk`\n- `FuseHide_Debug_v241.apk`\n- `FuseHide-1.241_241-8e6f1a1-release.zip`\n\n## SHA256\n\n- Release: `6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93`\n- Debug: `b344829bafe9a3c07aa96c8b000ec9d0ceadbeb64e449c5e875759d3fbba388b`\n- Zygisk release: `6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93`\n\n## Message\n\n```text\nfix(fuse): diagnose slow readdir and stale snapshots, Meow\n\n```\n",
       "size": 7481882,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v240",
       "versionCode": 240,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v240/FuseHide-1.240_240-d642e7b-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.240\n\n- **Version:** `1.240`\n- **VersionCode:** `240`\n- **Commit:** [`d642e7b`](https://github.com/XiaoTong6666/FuseHide/commit/d642e7beb8d249b2025bd58aff7ad568dd338417)\n- **Build time:** `5m 07s`\n\n## Assets\n\n- `FuseHide_v240.apk`\n- `FuseHide_Debug_v240.apk`\n- `FuseHide-1.240_240-d642e7b-release.zip`\n\n## SHA256\n\n- Release: `0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c`\n- Debug: `b3575cc53106c87ba8ce1289d3acfd6a888cb6becd4c2c9761761a1348f257d5`\n- Zygisk release: `0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c`\n\n## Message\n\n```text\nfix(reply): avoid request access after terminal replies, Meow\n\n```\n",
       "size": 7432730,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v239",
       "versionCode": 239,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v239/FuseHide-1.239_239-89c1e48-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.239\n\n- **Version:** `1.239`\n- **VersionCode:** `239`\n- **Commit:** [`89c1e48`](https://github.com/XiaoTong6666/FuseHide/commit/89c1e486b4443282f5c2e6233a92f441fb536202)\n- **Build time:** `5m 16s`\n\n## Assets\n\n- `FuseHide_v239.apk`\n- `FuseHide_Debug_v239.apk`\n- `FuseHide-1.239_239-89c1e48-release.zip`\n\n## SHA256\n\n- Release: `c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4`\n- Debug: `9e7845a6f950b29cdcf10dfec0057739de6cb6d9b6b34744d2fbd051aace34fe`\n- Zygisk release: `c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4`\n\n## Message\n\n```text\nRevert \"fix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\"\n\nThis reverts commit 349f5c65eef80f455de5a01913b6fd0c913d7ce7.\n\n```\n",
       "size": 7432730,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v238",
       "versionCode": 238,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v238/FuseHide-1.238_238-349f5c6-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.238\n\n- **Version:** `1.238`\n- **VersionCode:** `238`\n- **Commit:** [`349f5c6`](https://github.com/XiaoTong6666/FuseHide/commit/349f5c65eef80f455de5a01913b6fd0c913d7ce7)\n- **Build time:** `5m 04s`\n\n## Assets\n\n- `FuseHide_v238.apk`\n- `FuseHide_Debug_v238.apk`\n- `FuseHide-1.238_238-349f5c6-release.zip`\n\n## SHA256\n\n- Release: `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n- Debug: `0a4dcbbf56a23c2354f3062b59c033cc4b338e32cac601b4e9c5acff96c4505a`\n- Zygisk release: `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n\n## Message\n\n```text\nfix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\n\n```\n",
       "size": 7432730,
       "prerelease": false
     },
@@ -52,7 +52,7 @@
       "version": "v237",
       "versionCode": 237,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v237/FuseHide-1.237_237-98610d4-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.237\n\n- **Version:** `1.237`\n- **VersionCode:** `237`\n- **Commit:** [`98610d4`](https://github.com/XiaoTong6666/FuseHide/commit/98610d4e0ec6737693ee8eb4051e07ecd48dffa6)\n- **Build time:** `6m 47s`\n\n## Assets\n\n- `FuseHide_v237.apk`\n- `FuseHide_Debug_v237.apk`\n- `FuseHide-1.237_237-98610d4-release.zip`\n\n## SHA256\n\n- Release: `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n- Debug: `13ae96a7729b44ad579e9853a06370c335da9a0cad31af4dda746efc2c88fa68`\n- Zygisk release: `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n\n## Message\n\n```text\nfix(zygisk): restrict static archive symbol exports, Meow\n\n```\n",
       "size": 7432730,
       "prerelease": false
     },
@@ -61,7 +61,7 @@
       "version": "v236",
       "versionCode": 236,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v236/FuseHide-1.236_236-cfdb52a-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.236\n\n- **Version:** `1.236`\n- **VersionCode:** `236`\n- **Commit:** [`cfdb52a`](https://github.com/XiaoTong6666/FuseHide/commit/cfdb52a9ddffc4b5120aa364ede3fba793f2a001)\n- **Build time:** `4m 22s`\n\n## Assets\n\n- `FuseHide_v236.apk`\n- `FuseHide_Debug_v236.apk`\n- `FuseHide-1.236_236-cfdb52a-release.zip`\n\n## SHA256\n\n- Release: `7b4c59c0982d9fdcd99b1027b4be10b63a0dac16540fdb665f1397cfec128e58`\n- Debug: `44d510eaaca0a206117b578d6ad907addf002d00a8f8ad1f400bb9fcaa031841`\n- Zygisk release: `7b4c59c0982d9fdcd99b1027b4be10b63a0dac16540fdb665f1397cfec128e58`\n\n## Message\n\n```text\nfix(zygisk): disable C++ exceptions in Dobby, Meow\n\n```\n",
       "size": 7948826,
       "prerelease": false
     },
@@ -70,7 +70,7 @@
       "version": "v235",
       "versionCode": 235,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v235/FuseHide-1.235_235-ebdaeb1-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.235\n\n- **Version:** `1.235`\n- **VersionCode:** `235`\n- **Commit:** [`ebdaeb1`](https://github.com/XiaoTong6666/FuseHide/commit/ebdaeb1f28edc9633f751a168c5c29272f815533)\n- **Build time:** `6m 46s`\n\n## Assets\n\n- `FuseHide_v235.apk`\n- `FuseHide_Debug_v235.apk`\n- `FuseHide-1.235_235-ebdaeb1-release.zip`\n\n## SHA256\n\n- Release: `57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b`\n- Debug: `2b90cb8657b3635704fda7edcd55e93ce32e7b6eb86b474a613a671729832979`\n- Zygisk release: `57438518c52aad3be3d3ef972aed02b232fb6a4888207d3a28a3dd545ca0093b`\n\n## Message\n\n```text\nfix(zygisk): work around broken ELF TLS loaders, Meow #136\n\n某些半吊子的 Zygisk 自定义 linker 连 ARM64 TLSDESC 的基本调用约定都不遵守，寄存器乱改，模块还在运行就敢把它依赖的 TLS resolver 和运行时一并销毁。自己连 ELF TLS 都没实现明白，却要让正常使用 thread_local 的模块替这种烂摊子买单。\n\n被迫对 Zygisk 模块及其静态链接的 Dobby 启用 emulated TLS，并在链接后强制检查 PT_TLS 和相关重定位，给这些残缺的 ELF 加载器擦屁股。由 Bionic 正常加载的 libfusehide.so 保留原生 ELF TLS，没必要为了这种错误实现糟蹋正常路径。\n\n```\n",
       "size": 7969306,
       "prerelease": false
     },
@@ -79,7 +79,7 @@
       "version": "v234",
       "versionCode": 234,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v234/FuseHide-1.234_234-c215bff-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.234\n\n- **Version:** `1.234`\n- **VersionCode:** `234`\n- **Commit:** [`c215bff`](https://github.com/XiaoTong6666/FuseHide/commit/c215bff74678d2ddf3161eef9c617de7e81ca8d8)\n- **Build time:** `4m 20s`\n\n## Assets\n\n- `FuseHide_v234.apk`\n- `FuseHide_Debug_v234.apk`\n- `FuseHide-1.234_234-c215bff-release.zip`\n\n## SHA256\n\n- Release: `643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c`\n- Debug: `69bd0f86d976b32b305627230249f703f4f9d3b75e8c67c193f8f0778735ef66`\n- Zygisk release: `643cd21ae470a4ca4216df302534415e995adabe23ee1cc3440786b414bcb77c`\n\n## Message\n\n```text\nrefactor(logging): unify Java and native logcat output, Meow\n\n```\n",
       "size": 7969306,
       "prerelease": false
     },
@@ -88,7 +88,7 @@
       "version": "v233",
       "versionCode": 233,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v233/FuseHide-1.233_233-5338294-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.233\n\n- **Version:** `1.233`\n- **VersionCode:** `233`\n- **Commit:** [`5338294`](https://github.com/XiaoTong6666/FuseHide/commit/5338294a8ca5a7a2e9ba9ba3ed09eff87224bf94)\n- **Build time:** `5m 06s`\n\n## Assets\n\n- `FuseHide_v233.apk`\n- `FuseHide_Debug_v233.apk`\n- `FuseHide-1.233_233-5338294-release.zip`\n\n## SHA256\n\n- Release: `8bdeb140dd11fc1844a7e4288ba7c1bd5ee5656ff4d1d434f1cd5a251b3baebf`\n- Debug: `78bc2c32c9b91c83a4b784e6844e7716714437ae67f0b5e23991c26a43105fd1`\n- Zygisk release: `8bdeb140dd11fc1844a7e4288ba7c1bd5ee5656ff4d1d434f1cd5a251b3baebf`\n\n## Message\n\n```text\nfix(zygisk): restore disable marker when Xposed scope is active, Meow\n\n```\n",
       "size": 7969306,
       "prerelease": false
     },
@@ -97,7 +97,7 @@
       "version": "v232",
       "versionCode": 232,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v232/FuseHide-1.232_232-b7a83e6-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.232\n\n- **Version:** `1.232`\n- **VersionCode:** `232`\n- **Commit:** [`b7a83e6`](https://github.com/XiaoTong6666/FuseHide/commit/b7a83e6f291d12aae6ac42f5d30da017894bbfcf)\n- **Build time:** `5m 08s`\n\n## Assets\n\n- `FuseHide_v232.apk`\n- `FuseHide_Debug_v232.apk`\n- `FuseHide-1.232_232-b7a83e6-release.zip`\n\n## SHA256\n\n- Release: `59647408e59fa96c01239a4762453f6ab98a44fc1bc5ec21038e2b69723e3b95`\n- Debug: `599e4820d2c3be859cde0c520274f4fe69a21f0f1f8b2bf48aa6b319a21e2378`\n- Zygisk release: `59647408e59fa96c01239a4762453f6ab98a44fc1bc5ec21038e2b69723e3b95`\n\n## Message\n\n```text\nfix(config): keep snapshots consistent and retry persistence, Meow\n\n从同一份 Native 配置读取完整快照，避免多个 JNI getter 跨代际组合数据。在配置 worker 中有限重试快照持久化，不重复发布 Native 配置；被覆盖的 pending 请求返回 superseded。\n\n```\n",
       "size": 7969306,
       "prerelease": false
     },
@@ -106,7 +106,7 @@
       "version": "v230",
       "versionCode": 230,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v230/FuseHide-1.230_230-135947e-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.230\n\n- **Version:** `1.230`\n- **VersionCode:** `230`\n- **Commit:** [`135947e`](https://github.com/XiaoTong6666/FuseHide/commit/135947ef0e07ebdcd3472c57086c47a9da592246)\n- **Build time:** `6m 31s`\n\n## Assets\n\n- `FuseHide_v230.apk`\n- `FuseHide_Debug_v230.apk`\n- `FuseHide-1.230_230-135947e-release.zip`\n\n## SHA256\n\n- Release: `7fe2b58240b05412251ad6433336f8ba58c47045feda8c47b43a7ce326a740a2`\n- Debug: `9526bb4e15a9fb023f7f11fb1c754e4afd2cfe6411304438e279054b35225f28`\n- Zygisk release: `7fe2b58240b05412251ad6433336f8ba58c47045feda8c47b43a7ce326a740a2`\n\n## Message\n\n```text\nfix(zygisk): avoid NativeLoader lock reentry during initialization, Meow\n\n在预加载阶段初始化 JavaVM，保留同步 Native Hook 安装，将 JNI 注册和 Java Runtime 启动移至独立线程，避免加载回调重入 NativeLoader 的命名空间锁。\n\n区分 Native 回调完成与 Java 初始化状态，仅在 Application 尚未就绪时重试。\n\n```\n",
       "size": 7969306,
       "prerelease": false
     },
@@ -115,7 +115,7 @@
       "version": "v229",
       "versionCode": 229,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v229/FuseHide-1.229_229-4a30f13-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.229\n\n- **Version:** `1.229`\n- **VersionCode:** `229`\n- **Commit:** [`4a30f13`](https://github.com/XiaoTong6666/FuseHide/commit/4a30f13238e1fc7bc08502992af58c3c73bbcef5)\n- **Build time:** `3m 55s`\n\n## Assets\n\n- `FuseHide_v229.apk`\n- `FuseHide_Debug_v229.apk`\n- `FuseHide-1.229_229-4a30f13-release.zip`\n\n## SHA256\n\n- Release: `0cc0330cc486040f2c755c9ee883a831d22d8b3530ba4bbfa0a9a526db181556`\n- Debug: `bfa68257b97ad26a903c2dd6fa33f706ac854a9054c1a7823519dbd94ae86b48`\n- Zygisk release: `0cc0330cc486040f2c755c9ee883a831d22d8b3530ba4bbfa0a9a526db181556`\n\n## Message\n\n```text\nfix(i18n): complete diagnostics and runtime status translations, Meow\n\n```\n",
       "size": 7969306,
       "prerelease": false
     },
@@ -124,7 +124,7 @@
       "version": "v227",
       "versionCode": 227,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v227/FuseHide-1.227_227-c2067e2-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.227\n\n- **Version:** `1.227`\n- **VersionCode:** `227`\n- **Commit:** [`c2067e2`](https://github.com/XiaoTong6666/FuseHide/commit/c2067e21256c0e8290f988c5b3b3c17abf1ff9fe)\n- **Build time:** `6m 23s`\n\n## Assets\n\n- `FuseHide_v227.apk`\n- `FuseHide_Debug_v227.apk`\n- `FuseHide-1.227_227-c2067e2-release.zip`\n\n## SHA256\n\n- Release: `a8fa760302cf2af4ef01328d303cacdf20db35e65f9e7c844c2385e6d7f54f4f`\n- Debug: `469bb37011d02b7e82bf6208c3e22df3904e7802331eace312c34fbb9b53420a`\n- Zygisk release: `a8fa760302cf2af4ef01328d303cacdf20db35e65f9e7c844c2385e6d7f54f4f`\n\n## Message\n\n```text\nfeat(zygisk): validate x64 backups and prioritize loader callbacks, Meow\n\n更新 Dobby 子模块，启用 x64 严格 Backup 验证及独立的指令同步能力。区分同步加载和 observer 来源，在已拦截的目标库加载期间推迟轮询初始化。\n\n加载事件不作为独占执行凭证，保留 x64 REQUIRE_CONCURRENT_SAFE 检查。\n\n```\n",
       "size": 7961114,
       "prerelease": false
     },
@@ -133,7 +133,7 @@
       "version": "v226",
       "versionCode": 226,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v226/FuseHide-1.226_226-751bdeb-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.226\n\n- **Version:** `1.226`\n- **VersionCode:** `226`\n- **Commit:** [`751bdeb`](https://github.com/XiaoTong6666/FuseHide/commit/751bdeb042dff45f71029c6e6a6a27b8d88020be)\n- **Build time:** `4m 44s`\n\n## Assets\n\n- `FuseHide_v226.apk`\n- `FuseHide_Debug_v226.apk`\n- `FuseHide-1.226_226-751bdeb-release.zip`\n\n## SHA256\n\n- Release: `49e6ae735f0b18c07e101aead9a580bc655dbf8bd0bd62433d7ba102ee758971`\n- Debug: `d974b3d30ebc12eafc7672d9f37b1f837a4ae9d8168d4615122405644706bf4c`\n- Zygisk release: `49e6ae735f0b18c07e101aead9a580bc655dbf8bd0bd62433d7ba102ee758971`\n\n## Message\n\n```text\nrefactor(runtime): unify native lifecycle and capability verification, Meow\n\n提取 NativeRuntime，统一 v2/v3 宿主绑定、回调 admission/drain 和能力状态，保留 Native API ABI 及严格 backup 发布协议。\n\n抽取共享 LibraryMonitor，统一目标库识别与 phdr observer 所有权，保留 LSPosed 与 Zygisk 各自的事件来源及 bootstrap。\n\n将注入响应、Hook 安装流程、Session 覆盖、配置发布与缓存失效验证分别报告，避免仅凭初始化或广播成功宣称隐藏已生效。\n\n```\n",
       "size": 7957018,
       "prerelease": false
     },
@@ -142,7 +142,7 @@
       "version": "v225",
       "versionCode": 225,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v225/FuseHide-1.225_225-d458642-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.225\n\n- **Version:** `1.225`\n- **VersionCode:** `225`\n- **Commit:** [`d458642`](https://github.com/XiaoTong6666/FuseHide/commit/d458642ea7c7ca7088e14397dc086856471e109b)\n- **Build time:** `5m 12s`\n\n## Assets\n\n- `FuseHide_v225.apk`\n- `FuseHide_Debug_v225.apk`\n- `FuseHide-1.225_225-d458642-release.zip`\n\n## SHA256\n\n- Release: `6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f`\n- Debug: `d57e4d2a15ee2e973047a70c2ede21859ff9a86c7ac042589554be03a369eee2`\n- Zygisk release: `6a63e7c0a4d8f48285d3f60e73efe8e66e97af3a50bdee35083ea63fcb42f71f`\n\n## Message\n\n```text\nrefactor(runtime): serialize config reloads and guard initialization, Meow\n\n统一 Java Runtime 的启动与广播注册生命周期，限制重复初始化，跟踪注册所有权并在失败时回滚。\n\n通过单工作线程和请求代际串行处理配置更新，合并等待中的请求，拒绝过期回调，保留配置快照、解锁重试及实际生效确认语义。\n\n补充 Application 获取兜底与广播请求清理，保持 JNI ABI 和 Native FUSE 策略不变。\n\n```\n",
       "size": 7952922,
       "prerelease": false
     },
@@ -151,7 +151,7 @@
       "version": "v224",
       "versionCode": 224,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v224/FuseHide-1.224_224-f5141f6-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.224\n\n- **Version:** `1.224`\n- **VersionCode:** `224`\n- **Commit:** [`f5141f6`](https://github.com/XiaoTong6666/FuseHide/commit/f5141f66c302fd098394a43456d7e40e0d5736a4)\n- **Build time:** `5m 44s`\n\n## Assets\n\n- `FuseHide_v224.apk`\n- `FuseHide_Debug_v224.apk`\n- `FuseHide-1.224_224-f5141f6-release.zip`\n\n## SHA256\n\n- Release: `81fdb077964277e5717e47bea89b65ad10a46badbbcd9d05c76bbd9c0451933c`\n- Debug: `a3be9d284243dd9ef26e9e75f990e59ee215d121c60e8d0c0cd94a56fc6a3270`\n- Zygisk release: `81fdb077964277e5717e47bea89b65ad10a46badbbcd9d05c76bbd9c0451933c`\n\n## Message\n\n```text\nrefactor(runtime): share injected Java runtime, Meow\n\n抽取 MediaProviderRuntime 和 ConfigReloadHelper，统一 LSPosed 与 Zygisk 的广播、配置加载和重试逻辑，保留宿主入口及 JNI ABI。\n\n```\n",
       "size": 7952922,
       "prerelease": false
     },
@@ -160,7 +160,7 @@
       "version": "v222",
       "versionCode": 222,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v222/FuseHide-1.222_222-53997de-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.222\n\n- **Version:** `1.222`\n- **VersionCode:** `222`\n- **Commit:** [`53997de`](https://github.com/XiaoTong6666/FuseHide/commit/53997dede89a372cd3a7ba2769fadf44f3b92543)\n- **Build time:** `6m 09s`\n\n## Assets\n\n- `FuseHide_v222.apk`\n- `FuseHide_Debug_v222.apk`\n- `FuseHide-1.222_222-53997de-release.zip`\n\n## SHA256\n\n- Release: `0047c4f27d721c477324635362a5ffdbdbd78b539627c05d7ea531304bec2769`\n- Debug: `2f13dcdf8c1febc31d6e7ca905a7662d9d332d16902dcc59e612cefd9b965a75`\n- Zygisk release: `0047c4f27d721c477324635362a5ffdbdbd78b539627c05d7ea531304bec2769`\n\n## Message\n\n```text\nrefactor(icon): refine circular geometry and symmetric eye, Meow\n\n```\n",
       "size": 7952922,
       "prerelease": false
     },
@@ -169,7 +169,7 @@
       "version": "v221",
       "versionCode": 221,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v221/FuseHide-1.221_221-caffd6f-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.221\n\n- **Version:** `1.221`\n- **VersionCode:** `221`\n- **Commit:** [`caffd6f`](https://github.com/XiaoTong6666/FuseHide/commit/caffd6fe4f4e82be2f322929fa6f7da274164e90)\n- **Build time:** `6m 09s`\n\n## Assets\n\n- `FuseHide_v221.apk`\n- `FuseHide_Debug_v221.apk`\n- `FuseHide-1.221_221-caffd6f-release.zip`\n\n## SHA256\n\n- Release: `4bd187db213e059cc068a5aaa49ac8482bf29c4df4e43a64645188776af7cc88`\n- Debug: `7258bb358453d372654befb86ac800c92c445fd4bb87a958216b7377f8bc106d`\n- Zygisk release: `4bd187db213e059cc068a5aaa49ac8482bf29c4df4e43a64645188776af7cc88`\n\n## Message\n\n```text\nfix(icon): preserve adaptive splash icon masking, Meow\n\n让启动画面直接使用现有的 AdaptiveIconDrawable，自适应系统的圆形与圆角方形遮罩，避免把完整方形矢量图当作启动图标而造成边缘裁切喵\n\n将启动图标的额外背景设为透明，避免系统背景层覆盖自适应图标自身的圆角，同时保持日间与夜间主题行为一致，不影响桌面图标和原有矢量资源（轻轻收好爪子）喵\n\n```\n",
       "size": 7948826,
       "prerelease": false
     },
@@ -178,7 +178,7 @@
       "version": "v220",
       "versionCode": 220,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v220/FuseHide-1.220_220-0976471-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.220\n\n- **Version:** `1.220`\n- **VersionCode:** `220`\n- **Commit:** [`0976471`](https://github.com/XiaoTong6666/FuseHide/commit/0976471d2975d8a7a2d9b12e97c214e7d17dd7e0)\n- **Build time:** `4m 57s`\n\n## Assets\n\n- `FuseHide_v220.apk`\n- `FuseHide_Debug_v220.apk`\n- `FuseHide-1.220_220-0976471-release.zip`\n\n## SHA256\n\n- Release: `e5bbf0385fb6dee69e7ffc50e1a00dfdd637ac44d21a5311ca935da982e69983`\n- Debug: `42401e4d98026ea9ec79655b7a0de22b7d72c2aea67aa913cbf00b1ecc5318bd`\n- Zygisk release: `e5bbf0385fb6dee69e7ffc50e1a00dfdd637ac44d21a5311ca935da982e69983`\n\n## Message\n\n```text\nfeat(settings): add launcher icon visibility toggle, Meow\n\n为桌面入口新增独立的 LauncherAlias，并让 MainActivity 保持可用，通过 PackageManager 切换组件启用状态，实现无需重启或重新安装的图标显示控制喵\n\n在设置页增加隐藏桌面图标开关，直接根据实际组件状态更新界面，并补充中英文提示与 Compose 状态回调，默认保持桌面图标可见喵\n\n保留 Xposed 模块设置、Android 应用信息及应用偏好设置入口，避免隐藏启动器图标后无法进入应用，同时提示部分新版 Android 启动器仍可能展示系统生成的应用信息入口（轻轻整理好设置页面）喵\n\n```\n",
       "size": 7952978,
       "prerelease": false
     },
@@ -187,7 +187,7 @@
       "version": "v219",
       "versionCode": 219,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v219/FuseHide-1.219_219-518b820-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.219\n\n- **Version:** `1.219`\n- **VersionCode:** `219`\n- **Commit:** [`518b820`](https://github.com/XiaoTong6666/FuseHide/commit/518b820457366774bb828d4872d95711502d0139)\n- **Build time:** `5m 52s`\n\n## Assets\n\n- `FuseHide_v219.apk`\n- `FuseHide_Debug_v219.apk`\n- `FuseHide-1.219_219-518b820-release.zip`\n\n## SHA256\n\n- Release: `d6166f1dee733213199b067d37079fb80f8c985e688ed660e3c7c84355d5d7d6`\n- Debug: `b551aaa40a2a48684579cf674cbeee0908f683088a48bd5ebdec099b869aaee7`\n- Zygisk release: `d6166f1dee733213199b067d37079fb80f8c985e688ed660e3c7c84355d5d7d6`\n\n## Message\n\n```text\nfeat(settings): support runtime release diagnostics and refine UI labels, Meow\n\n调整“当前 UI 风格”信息行的主副标题层级，让标题以主要文字样式显示，MIUIX 和 Material 作为次要信息显示喵\n\n新增独立持久化的详细调试日志开关，通过受信任的配置 Provider、定向广播及 JNI 将状态同步到 MediaProvider，开启或关闭日志时不改变隐藏规则及其缓存状态喵\n\n将 Native FUSE 诊断从编译期常量调整为运行时原子开关，使 Release 默认关闭详细日志、启用时仍可记录 lookup、readdir、inode 及错误路径信息，同时在关闭时跳过日志参数求值和详细日志采样（认真检查每一处热路径）喵\n\n补全 Xposed 与 Zygisk 两种注入后端的 Native 方法注册，使用签名权限限制日志刷新广播，并将系统解锁事件作为非导出接收器处理，确保跨进程状态同步可靠喵\n\n在日志输出前后保存和恢复 errno，避免诊断代码影响 libc 与 FUSE 包装器的错误语义，并保留已有的必要错误和警告日志（轻轻收好爪子）喵\n\n```\n",
       "size": 7952978,
       "prerelease": false
     },
@@ -196,7 +196,7 @@
       "version": "v218",
       "versionCode": 218,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v218/FuseHide-1.218_218-11d7059-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.218\n\n- **Version:** `1.218`\n- **VersionCode:** `218`\n- **Commit:** [`11d7059`](https://github.com/XiaoTong6666/FuseHide/commit/11d70590bbd05914f7b62b3fa991c1a3bba8c16a)\n- **Build time:** `4m 07s`\n\n## Assets\n\n- `FuseHide_v218.apk`\n- `FuseHide_Debug_v218.apk`\n- `FuseHide-1.218_218-11d7059-release.zip`\n\n## SHA256\n\n- Release: `9a1e6697346c32cb2f495d216f16b6fafee7ce046d4ca80bac169fce94e01cf1`\n- Debug: `cab6d3f4240664156c43eb25536da9a793a0b55814ac9bd2e4c78aa3e2d4e535`\n- Zygisk release: `9a1e6697346c32cb2f495d216f16b6fafee7ce046d4ca80bac169fce94e01cf1`\n\n## Message\n\n```text\nfix(icon): restore refined logo and update themed icon, Meow\n\n```\n",
       "size": 7801426,
       "prerelease": false
     },
@@ -205,7 +205,7 @@
       "version": "v217",
       "versionCode": 217,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v217/FuseHide-1.217_217-31d6fa2-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.217\n\n- **Version:** `1.217`\n- **VersionCode:** `217`\n- **Commit:** [`31d6fa2`](https://github.com/XiaoTong6666/FuseHide/commit/31d6fa289c44002d30db5b60432e683abff949a1)\n- **Build time:** `5m 51s`\n\n## Assets\n\n- `FuseHide_v217.apk`\n- `FuseHide_Debug_v217.apk`\n- `FuseHide-1.217_217-31d6fa2-release.zip`\n\n## SHA256\n\n- Release: `c9cdec6a261382f041ed3099c0ca42d821f87e35575cacd65cfb8b40719cad42`\n- Debug: `8664c9c68f919605ced8dd32b877b4c367c17be84425e0d57733de3a70a5f439`\n- Zygisk release: `c9cdec6a261382f041ed3099c0ca42d821f87e35575cacd65cfb8b40719cad42`\n\n## Message\n\n```text\nfix(icon): balance adaptive launcher glyph alignment, Meow\n\n```\n",
       "size": 7801426,
       "prerelease": false
     },
@@ -214,7 +214,7 @@
       "version": "v216",
       "versionCode": 216,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v216/FuseHide-1.216_216-1840166-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.216\n\n- **Version:** `1.216`\n- **VersionCode:** `216`\n- **Commit:** [`1840166`](https://github.com/XiaoTong6666/FuseHide/commit/1840166e2d5c6d73d5d4e842e1c72a70bf1876b6)\n- **Build time:** `4m 21s`\n\n## Assets\n\n- `FuseHide_v216.apk`\n- `FuseHide_Debug_v216.apk`\n- `FuseHide-1.216_216-1840166-release.zip`\n\n## SHA256\n\n- Release: `03f8afe88f088b3a3fd9aa0e3eacc133602bdfbb991f87e5529d33a888c275ed`\n- Debug: `d89a687d8cea68ca5b3ce07f6199d888b2ffc7e9e80ca9b71b25b7e9a032cb33`\n- Zygisk release: `03f8afe88f088b3a3fd9aa0e3eacc133602bdfbb991f87e5529d33a888c275ed`\n\n## Message\n\n```text\nfix(icon): refine launcher assets and support themed icons, Meow\n\n```\n",
       "size": 7801314,
       "prerelease": false
     },
@@ -223,7 +223,7 @@
       "version": "v215",
       "versionCode": 215,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v215/FuseHide-1.215_215-d21bd79-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.215\n\n- **Version:** `1.215`\n- **VersionCode:** `215`\n- **Commit:** [`d21bd79`](https://github.com/XiaoTong6666/FuseHide/commit/d21bd7936a78ae3b588350809c84b3d493df020e)\n- **Build time:** `4m 30s`\n\n## Assets\n\n- `FuseHide_v215.apk`\n- `FuseHide_Debug_v215.apk`\n- `FuseHide-1.215_215-d21bd79-release.zip`\n\n## SHA256\n\n- Release: `8079479b3989b7a81562c2338691e2cfb19e6ff753b0e30f123e2c344766b417`\n- Debug: `6c83fae79ac246315db1ded244ca538ea30dc0c7694203a30e071d225d5b58cd`\n- Zygisk release: `8079479b3989b7a81562c2338691e2cfb19e6ff753b0e30f123e2c344766b417`\n\n## Message\n\n```text\nchore(native): keep readdir diagnostics in debug logs, Meow\n\n```\n",
       "size": 7759570,
       "prerelease": false
     },
@@ -232,7 +232,7 @@
       "version": "v214",
       "versionCode": 214,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v214/FuseHide-1.214_214-15b30cf-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.214\n\n- **Version:** `1.214`\n- **VersionCode:** `214`\n- **Commit:** [`15b30cf`](https://github.com/XiaoTong6666/FuseHide/commit/15b30cf78c3f831d5d64eca7edd9acef7aadea3e)\n- **Build time:** `6m 08s`\n\n## Assets\n\n- `FuseHide_v214.apk`\n- `FuseHide_Debug_v214.apk`\n- `FuseHide-1.214_214-15b30cf-release.zip`\n\n## SHA256\n\n- Release: `6a781d59125b629f61b2c381d4bbd0f85a2bd39bb1cda31d35448c7539ec6f5e`\n- Debug: `f9983b8e3909cdcc9c2d62cb850a93d6a4e659d18d0a91bbda2686ce58d774e1`\n- Zygisk release: `6a781d59125b629f61b2c381d4bbd0f85a2bd39bb1cda31d35448c7539ec6f5e`\n\n## Message\n\n```text\nfix(config): retry sync after unlock when snapshot is stale, Meow\n\n```\n",
       "size": 7759570,
       "prerelease": false
     },
@@ -241,7 +241,7 @@
       "version": "v213",
       "versionCode": 213,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v213/FuseHide-1.213_213-8be0b7e-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.213\n\n- **Version:** `1.213`\n- **VersionCode:** `213`\n- **Commit:** [`8be0b7e`](https://github.com/XiaoTong6666/FuseHide/commit/8be0b7e492bb5d2c67f536bd23207f9f6c06a205)\n- **Build time:** `4m 16s`\n\n## Assets\n\n- `FuseHide_v213.apk`\n- `FuseHide_Debug_v213.apk`\n- `FuseHide-1.213_213-8be0b7e-release.zip`\n\n## SHA256\n\n- Release: `a3be11367aff320bdfa4372bfd1a11d4077a164e4f4f254285c833e55775fb05`\n- Debug: `16ab0f9a8810872bf2ce57b6ea013b640f57e779d5ac0c8947dd644564177e61`\n- Zygisk release: `a3be11367aff320bdfa4372bfd1a11d4077a164e4f4f254285c833e55775fb05`\n\n## Message\n\n```text\nfix(installer): extract Zygisk library via shared helper, Meow\n\n```\n",
       "size": 7759570,
       "prerelease": false
     },
@@ -250,7 +250,7 @@
       "version": "v212",
       "versionCode": 212,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v212/FuseHide-1.212_212-c3020ab-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.212\n\n- **Version:** `1.212`\n- **VersionCode:** `212`\n- **Commit:** [`c3020ab`](https://github.com/XiaoTong6666/FuseHide/commit/c3020ab9a2a1cd9c1b3101ef9d3483dc1595f288)\n- **Build time:** `4m 50s`\n\n## Assets\n\n- `FuseHide_v212.apk`\n- `FuseHide_Debug_v212.apk`\n- `FuseHide-1.212_212-c3020ab-release.zip`\n\n## SHA256\n\n- Release: `32ed87ee3ffac4b824a3d3fdbc6b29b1a48e0bfc4a0c56dca72c60da69c8cee5`\n- Debug: `4639639f626f077f2d30fbec41c2e939d423ec55180c45a61d30acc4e65f6238`\n- Zygisk release: `32ed87ee3ffac4b824a3d3fdbc6b29b1a48e0bfc4a0c56dca72c60da69c8cee5`\n\n## Message\n\n```text\nrefactor(native): modularize FUSE wrappers and root snapshots, Meow\n\n```\n",
       "size": 7759570,
       "prerelease": false
     },
@@ -259,7 +259,7 @@
       "version": "v208",
       "versionCode": 208,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v208/FuseHide-1.208_208-0379a9c-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.208\n\n- **Version:** `1.208`\n- **VersionCode:** `208`\n- **Commit:** [`0379a9c`](https://github.com/XiaoTong6666/FuseHide/commit/0379a9c09fce633c7c57e641613fe92beb6ec906)\n- **Build time:** `6m 59s`\n\n## Assets\n\n- `FuseHide_v208.apk`\n- `FuseHide_Debug_v208.apk`\n- `FuseHide-1.208_208-0379a9c-release.zip`\n\n## SHA256\n\n- Release: `bf2ea09bc703c485891135228c156654b05071acc782cd5bf291d8cb74cc86aa`\n- Debug: `6863895e97edaf6005b67d7712980990c4178122984437b74915c3b536a70ade`\n- Zygisk release: `bf2ea09bc703c485891135228c156654b05071acc782cd5bf291d8cb74cc86aa`\n\n## Message\n\n```text\nfix(native): stabilize FUSE inode lifecycle and rename tracking, Meow\n\nMediaProvider 的 FUSE inode 实际使用 node* 指针作为身份，节点销毁后地址复用可能让新目录继承旧路径和隐藏标记喵\n为 pf_forget、pf_forget_multi 与 NodeTracker::NodeDeleted 接入精确符号 Hook，把真正的跟踪状态回收放在节点销毁时，避免部分 forget 提前清掉仍存活的 inode 喵（认真守着节点的生命周期）\n\n让可信的 lstat、readdir 和成功 lookup 及时纠正 inode 路径，并在返回 ENOENT 前重新验证历史隐藏标记，避免可见目录误继承旧的隐藏状态喵（伸爪把过期记录拨开）\n\n普通 rename 成功后先迁移存活 inode 的路径与隐藏状态，再向内核发送成功回复，同时清理被覆盖的目标记录喵\n将 UID 规则解析移到 Session 锁外，重新加锁后检查规则快照与路径版本，无法确认身份时保守清理，不擅自迁移旧标记喵（竖起耳朵盯紧并发变化）\n\n为路径子树和近期父目录建立有序索引，只遍历实际受影响的 inode 与 UID，并统一节点退休时的清理逻辑，减少全表扫描和重复处理喵（满意地晃晃尾巴）\n\n```\n",
       "size": 7759570,
       "prerelease": false
     },
@@ -268,7 +268,7 @@
       "version": "v206",
       "versionCode": 206,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v206/FuseHide-1.206_206-b7e36d0-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.206\n\n- **Version:** `1.206`\n- **VersionCode:** `206`\n- **Commit:** [`b7e36d0`](https://github.com/XiaoTong6666/FuseHide/commit/b7e36d04fbf46c388f0c9ce28111e203bcfc6c3f)\n- **Build time:** `6m 47s`\n\n## Assets\n\n- `FuseHide_v206.apk`\n- `FuseHide_Debug_v206.apk`\n- `FuseHide-1.206_206-b7e36d0-release.zip`\n\n## SHA256\n\n- Release: `d3df8f51aff7a55a6d9065c3c0582c0db2e6b272b587e1f61c2a7f2f158d8a4a`\n- Debug: `2e6968b92c5d19c5090f409869028f2e57cbaed0024a8977d701e777a6e2b1d9`\n- Zygisk release: `d3df8f51aff7a55a6d9065c3c0582c0db2e6b272b587e1f61c2a7f2f158d8a4a`\n\n## Message\n\n```text\nbuild(deps): bump androidx.compose.material3:material3 (#123)\n\nBumps androidx.compose.material3:material3 from 1.5.0-beta02 to 1.5.0-rc01.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.compose.material3:material3\n  dependency-version: 1.5.0-rc01\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7677650,
       "prerelease": false
     },
@@ -277,7 +277,7 @@
       "version": "v205",
       "versionCode": 205,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v205/FuseHide-1.205_205-54d38de-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.205\n\n- **Version:** `1.205`\n- **VersionCode:** `205`\n- **Commit:** [`54d38de`](https://github.com/XiaoTong6666/FuseHide/commit/54d38de40573794bcb8b2503aa11883847d2ae58)\n- **Build time:** `6m 32s`\n\n## Assets\n\n- `FuseHide_v205.apk`\n- `FuseHide_Debug_v205.apk`\n- `FuseHide-1.205_205-54d38de-release.zip`\n\n## SHA256\n\n- Release: `01bac69d6730001ab1f4b0f572449c1155b0ca9f5c28d623796d98837fa2edd5`\n- Debug: `8691f393e95aea7feb9fac7733f9cc45f837fb57855213c40ac733fc3e6de4df`\n- Zygisk release: `01bac69d6730001ab1f4b0f572449c1155b0ca9f5c28d623796d98837fa2edd5`\n\n## Message\n\n```text\nbuild(deps): bump androidx.test.uiautomator:uiautomator (#124)\n\nBumps androidx.test.uiautomator:uiautomator from 2.4.0 to 2.4.1.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.test.uiautomator:uiautomator\n  dependency-version: 2.4.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7677650,
       "prerelease": false
     },
@@ -286,7 +286,7 @@
       "version": "v204",
       "versionCode": 204,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v204/FuseHide-1.204_204-d739791-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.204\n\n- **Version:** `1.204`\n- **VersionCode:** `204`\n- **Commit:** [`d739791`](https://github.com/XiaoTong6666/FuseHide/commit/d739791e92d24a783ad52e70d85043d689d72cd7)\n- **Build time:** `8m 36s`\n\n## Assets\n\n- `FuseHide_v204.apk`\n- `FuseHide_Debug_v204.apk`\n- `FuseHide-1.204_204-d739791-release.zip`\n\n## SHA256\n\n- Release: `0ebda4e0b1ca4561772fba7f013da2328575f52255e5a8bddceded2e7735cf48`\n- Debug: `45e19268f436babb234854c6e81231f94e84d45e3651ce0c7956ae31e85a0bd2`\n- Zygisk release: `0ebda4e0b1ca4561772fba7f013da2328575f52255e5a8bddceded2e7735cf48`\n\n## Message\n\n```text\nbuild(deps): bump agp from 9.5.0 to 9.5.1 (#120)\n\nBumps `agp` from 9.5.0 to 9.5.1.\n\nUpdates `com.android.application` from 9.5.0 to 9.5.1\n\nUpdates `com.android.library` from 9.5.0 to 9.5.1\n\n---\nupdated-dependencies:\n- dependency-name: com.android.application\n  dependency-version: 9.5.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n- dependency-name: com.android.library\n  dependency-version: 9.5.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7677650,
       "prerelease": false
     },
@@ -295,7 +295,7 @@
       "version": "v202",
       "versionCode": 202,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v202/FuseHide-1.202_202-34ca0ce-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.202\n\n- **Version:** `1.202`\n- **VersionCode:** `202`\n- **Commit:** [`34ca0ce`](https://github.com/XiaoTong6666/FuseHide/commit/34ca0ceca07651e16ca1a72cd07aff3eb5f6b6b0)\n- **Build time:** `7m 00s`\n\n## Assets\n\n- `FuseHide_v202.apk`\n- `FuseHide_Debug_v202.apk`\n- `FuseHide-1.202_202-34ca0ce-release.zip`\n\n## SHA256\n\n- Release: `cc007cc09db8d3b1b89bd63d1cc380533740c2c0d3b2a9a8b852c139eb380a27`\n- Debug: `a6f9812798d3b7dec2e42fb54ddb03ec28fd776a6cc9f48dd1278fda431e938b`\n- Zygisk release: `cc007cc09db8d3b1b89bd63d1cc380533740c2c0d3b2a9a8b852c139eb380a27`\n\n## Message\n\n```text\nchore(native): add debug diagnostics for FUSE hide mismatches\n\n记录隐藏子树 inode 标记与基于父 inode 的隐藏判定来源喵\n捕获 FUSE ENOENT 与 lower-fs stat/lstat 原始错误并保留 errno 喵\n限制常规日志采样，持续报告策略与 inode 跟踪矛盾喵\n\n```\n",
       "size": 7677650,
       "prerelease": false
     },
@@ -304,7 +304,7 @@
       "version": "v201",
       "versionCode": 201,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v201/FuseHide-1.201_201-33b2011-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.201\n\n- **Version:** `1.201`\n- **VersionCode:** `201`\n- **Commit:** [`33b2011`](https://github.com/XiaoTong6666/FuseHide/commit/33b20118ed334fde8c27fceb3981c374b2a749c0)\n- **Build time:** `5m 41s`\n\n## Assets\n\n- `FuseHide_v201.apk`\n- `FuseHide_Debug_v201.apk`\n- `FuseHide-1.201_201-33b2011-release.zip`\n\n## SHA256\n\n- Release: `649b974edab2a0123ad636f51c5eb382b315f08c03d15fe59e6bc5b6d9be4a9d`\n- Debug: `2b1ab7fb754ba4a374a25b685bb049619a946d7f3bd0d5e041c3d30fbfa2f703`\n- Zygisk release: `649b974edab2a0123ad636f51c5eb382b315f08c03d15fe59e6bc5b6d9be4a9d`\n\n## Message\n\n```text\nbuild(deps): bump org.commonmark:commonmark from 0.31.0 to 0.32.0 (#117)\n\nBumps [org.commonmark:commonmark](https://github.com/commonmark/commonmark-java) from 0.31.0 to 0.32.0.\n- [Release notes](https://github.com/commonmark/commonmark-java/releases)\n- [Changelog](https://github.com/commonmark/commonmark-java/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/commonmark/commonmark-java/compare/commonmark-parent-0.31.0...commonmark-parent-0.32.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.commonmark:commonmark\n  dependency-version: 0.32.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n\n```\n",
       "size": 7677650,
       "prerelease": false
     },
@@ -313,7 +313,7 @@
       "version": "v199",
       "versionCode": 199,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v199/FuseHide-1.199_199-a6e1d36-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.199\n\n- **Version:** `1.199`\n- **VersionCode:** `199`\n- **Commit:** [`a6e1d36`](https://github.com/XiaoTong6666/FuseHide/commit/a6e1d36f2392a70d416d2aafd46c79a7f656cbe7)\n- **Build time:** `5m 10s`\n\n## Assets\n\n- `FuseHide_v199.apk`\n- `FuseHide_Debug_v199.apk`\n- `FuseHide-1.199_199-a6e1d36-release.zip`\n\n## SHA256\n\n- Release: `9f139a59771580ff63455a1bc027a382b7a2ce121217b2387c1ef497c6359ce2`\n- Debug: `2d637c532dc67144d593e2ef21c8de598ab09600a9a5cfaeb3362fac4d013f64`\n- Zygisk release: `9f139a59771580ff63455a1bc027a382b7a2ce121217b2387c1ef497c6359ce2`\n\n## Message\n\n```text\nfix(native): enable PAC-aware MediaProvider hooks with exact symbols Meow\n\n在 Zygisk Native Hook adapter 中使用 PAC-SP 处理路径，保留并发安全和备份验证要求，让 Android 17 MediaProvider 的 PACIASP 入口能够进入内联 Hook 流程喵（认真盯着跳板代码）\n\n复用现有 ELF 精确符号解析结果识别字符串参数入口，避免历史 profile 的 RVA 不匹配时连带跳过相关 Hook 喵\n根据目录辅助函数的精确符号和已识别的容器 ABI 选择 DirectoryEntries Hook，同时保留历史 RVA fallback，不引入新的设备白名单或硬编码偏移喵（满意地晃晃尾巴）\n\n同步更新 Dobby 子模块指针，接入新增的 PAC 感知 Hook 实现喵（把代码仔细收好）\n\n```\n",
       "size": 7657170,
       "prerelease": false
     },
@@ -322,7 +322,7 @@
       "version": "v198",
       "versionCode": 198,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v198/FuseHide-1.198_198-a8005e2-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.198\n\n- **Version:** `1.198`\n- **VersionCode:** `198`\n- **Commit:** [`a8005e2`](https://github.com/XiaoTong6666/FuseHide/commit/a8005e2e1157b2f40ed79d7761b6faa26f0e8a02)\n- **Build time:** `6m 05s`\n\n## Assets\n\n- `FuseHide_v198.apk`\n- `FuseHide_Debug_v198.apk`\n- `FuseHide-1.198_198-a8005e2-release.zip`\n\n## SHA256\n\n- Release: `5a61207469b0de6f568325ab88cdce16c2fa72e7dd71ee2c67dc6355fb31dc4d`\n- Debug: `bd10471c4236306b6f017185f1c706a8c001fc3549d30a0c4d01cd23bdb4c753`\n- Zygisk release: `5a61207469b0de6f568325ab88cdce16c2fa72e7dd71ee2c67dc6355fb31dc4d`\n\n## Message\n\n```text\nfix(native): resolve __ndk1 ShouldNotCache by exact symbol Meow\n\n```\n",
       "size": 7657170,
       "prerelease": false
     },
@@ -331,7 +331,7 @@
       "version": "v197",
       "versionCode": 197,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v197/FuseHide-1.197_197-c59a62b-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.197\n\n- **Version:** `1.197`\n- **VersionCode:** `197`\n- **Commit:** [`c59a62b`](https://github.com/XiaoTong6666/FuseHide/commit/c59a62b5d8884908aadefee0b82491d0197504b2)\n- **Build time:** `5m 53s`\n\n## Assets\n\n- `FuseHide_v197.apk`\n- `FuseHide_Debug_v197.apk`\n- `FuseHide-1.197_197-c59a62b-release.zip`\n\n## SHA256\n\n- Release: `a32ffd5ed32a3bc05c129642ee4074d714480931f44516e81be3aabec09b4b6e`\n- Debug: `875e21a6cc787201b5a0b1e2f2516a2131fbd2f78de40858b72306d9b20bf4e9`\n- Zygisk release: `a32ffd5ed32a3bc05c129642ee4074d714480931f44516e81be3aabec09b4b6e`\n\n## Message\n\n```text\nfix(native): 补充基于小米17(pudding) hyperos4 4.0.4.0正式版的 MediaProvider 布局适配 (#116)\n\n* fix(native): 先检测目录项 ABI 再缓存挂点计划\n\n* fix(native): 补齐 pudding MediaProvider 原生布局适配\n\n* fix(native): 补齐 pudding 的两个精确符号签名\n```\n",
       "size": 7657170,
       "prerelease": false
     },
@@ -340,7 +340,7 @@
       "version": "v196",
       "versionCode": 196,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v196/FuseHide-1.196_196-43ec341-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.196\n\n- **Version:** `1.196`\n- **VersionCode:** `196`\n- **Commit:** [`43ec341`](https://github.com/XiaoTong6666/FuseHide/commit/43ec341bf883766e74c20009b5ec83fe085bc435)\n- **Build time:** `8m 10s`\n\n## Assets\n\n- `FuseHide_v196.apk`\n- `FuseHide_Debug_v196.apk`\n- `FuseHide-1.196_196-43ec341-release.zip`\n\n## SHA256\n\n- Release: `4b27541d2185230fbd35489fba58e0732a9a80a64bd9dba0615b342954bec8d6`\n- Debug: `5a0ee4cfb38b262b11af84a4067e37f9a254b71dcf804dc7812c7595214b9544`\n- Zygisk release: `4b27541d2185230fbd35489fba58e0732a9a80a64bd9dba0615b342954bec8d6`\n\n## Message\n\n```text\nbuild(deps): bump org.commonmark:commonmark from 0.30.1 to 0.31.0 (#113)\n\nBumps [org.commonmark:commonmark](https://github.com/commonmark/commonmark-java) from 0.30.1 to 0.31.0.\n- [Release notes](https://github.com/commonmark/commonmark-java/releases)\n- [Changelog](https://github.com/commonmark/commonmark-java/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/commonmark/commonmark-java/compare/commonmark-parent-0.30.1...commonmark-parent-0.31.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.commonmark:commonmark\n  dependency-version: 0.31.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n\n```\n",
       "size": 7657170,
       "prerelease": false
     },
@@ -349,7 +349,7 @@
       "version": "v193",
       "versionCode": 193,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v193/FuseHide-1.193_193-9e0aee5-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.193\n\n- **Version:** `1.193`\n- **VersionCode:** `193`\n- **Commit:** [`9e0aee5`](https://github.com/XiaoTong6666/FuseHide/commit/9e0aee581ab8466e010e3df686777007c675723a)\n- **Build time:** `8m 17s`\n\n## Assets\n\n- `FuseHide_v193.apk`\n- `FuseHide_Debug_v193.apk`\n- `FuseHide-1.193_193-9e0aee5-release.zip`\n\n## SHA256\n\n- Release: `4828ab402cbc0fc47045bc587fd7ab2ae6f1527cbee1eac4b67ad89a00380091`\n- Debug: `59a7a0343cfe91cd51b0e8269fd7fe04a290f5be39be898be9f7536ad62e5097`\n- Zygisk release: `4828ab402cbc0fc47045bc587fd7ab2ae6f1527cbee1eac4b67ad89a00380091`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.8.1 to 9.8.2 (#112)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.8.1 to 9.8.2.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.8.1...v9.8.2)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.8.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7690069,
       "prerelease": false
     },
@@ -358,7 +358,7 @@
       "version": "v191",
       "versionCode": 191,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v191/FuseHide-1.191_191-a1d3c7a-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.191\n\n- **Version:** `1.191`\n- **VersionCode:** `191`\n- **Commit:** [`a1d3c7a`](https://github.com/XiaoTong6666/FuseHide/commit/a1d3c7a7cd3afaf6f499d7d15756b93b3acbb877)\n- **Build time:** `7m 24s`\n\n## Assets\n\n- `FuseHide_v191.apk`\n- `FuseHide_Debug_v191.apk`\n- `FuseHide-1.191_191-a1d3c7a-release.zip`\n\n## SHA256\n\n- Release: `fe7851878c3d98524dbab9453db2a53d65f15c88f9ca572de0030f9d7af662b4`\n- Debug: `0e0f4dab71cf8ef27c12c366a51f7e484fde8a69dfde40a92b065a3d0daed9d1`\n- Zygisk release: `fe7851878c3d98524dbab9453db2a53d65f15c88f9ca572de0030f9d7af662b4`\n\n## Message\n\n```text\nfix(fusehide): Harden FUSE invalidation and hot reload, Meow\n\n之前有些目录明明该隐藏，却会因为别的 UID 先访问过，就从 FUSE 缓存里漏出来喵（伸爪按住乱跑的 dentry）。这次把 lookup 和 READDIRPLUS 的缓存一起管好，不让不同 UID 再串缓存喵。\n\n顺手理了理 Session 生命周期和失效队列，让通知跟着正确的 Session 代次走喵。热更新碰到 root_ino=0 时，会先查看 AOSP 和设备实际 libfuse_jni 的节点树喵（认真翻翻节点树）。只有确认这个 Session 没创建对应子节点、也没有缓存要清，才跳过没必要的根目录通知喵；有东西要清的还是照常处理喵。\n\n另外补好了 KernelSU 热安装、模块操作和配置重载的细节喵。根 inode 和回调入口的诊断日志继续留着，但只在全局 Debug 开关打开时才打印，Release 就安静一点喵（把日志本收好）。测试源码也从 app/src/main 移走，不放进正式项目喵。\n\n```\n",
       "size": 7690069,
       "prerelease": false
     },
@@ -367,7 +367,7 @@
       "version": "v190",
       "versionCode": 190,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v190/FuseHide-1.190_190-2ea586d-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.190\n\n- **Version:** `1.190`\n- **VersionCode:** `190`\n- **Commit:** [`2ea586d`](https://github.com/XiaoTong6666/FuseHide/commit/2ea586d2e9169b7261e910f05d6fe591efb645cf)\n- **Build time:** `5m 26s`\n\n## Assets\n\n- `FuseHide_v190.apk`\n- `FuseHide_Debug_v190.apk`\n- `FuseHide-1.190_190-2ea586d-release.zip`\n\n## SHA256\n\n- Release: `f995e2f1418314812552b0eeaf418997619c620938303ac01f0fe799c03bf3c3`\n- Debug: `00c106f5e0fe189d3f452fa3e4f422f9f8507faf9ba705b8f8f8fca1bdc0319c`\n- Zygisk release: `f995e2f1418314812552b0eeaf418997619c620938303ac01f0fe799c03bf3c3`\n\n## Message\n\n```text\nfix(native): Bound FUSE invalidations and drain session teardown Meow\n\n这次把 FuseHide 的 FUSE 缓存失效调度收紧了喵。原来根目录 entry、指定 entry 和 inode 失效会按请求创建 detached 线程，大量目录项同时被过滤时容易堆积线程；线程还会持有原始 fuse_session 指针，MediaProvider 销毁 session 后存在继续访问旧指针的风险喵（尾巴警觉地竖了起来）\n\nNative 这边改为进程内共享的单 worker 和有界任务队列，保留原来的 entry 25 ms、根目录 entry 和 inode 50 ms 延迟，并对排队中的同类目标去重。队列最多容纳 4096 个任务，超出时限制警告日志频率并拒绝继续入队，避免高负载下无上限地消耗线程与内存喵（一个一个来，不许偷偷分身）\n\n生命周期方面新增 fuse_session_destroy 的 ELF 导入槽 Hook，兼容文件映射与 APK 内嵌 ELF 的安装路径。销毁前先阻止新任务、清空待执行队列，再等待正在执行的通知退出；新 session 被识别时更新代际并清理旧的跟踪状态。未能安装销毁 Hook 时不安排异步通知，避免继续使用无法保证生命周期的 session 指针喵（认真守住销毁顺序）\n\n```\n",
       "size": 7550691,
       "prerelease": false
     },
@@ -376,7 +376,7 @@
       "version": "v189",
       "versionCode": 189,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v189/FuseHide-1.189_189-fac2421-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.189\n\n- **Version:** `1.189`\n- **VersionCode:** `189`\n- **Commit:** [`fac2421`](https://github.com/XiaoTong6666/FuseHide/commit/fac2421a4bc2e7b16b33b1f3c11dada9604ed36b)\n- **Build time:** `8m 37s`\n\n## Assets\n\n- `FuseHide_v189.apk`\n- `FuseHide_Debug_v189.apk`\n- `FuseHide-1.189_189-fac2421-release.zip`\n\n## SHA256\n\n- Release: `3137bd085537866a279a406665d121978e45192807f304e7d0352d60210cedb6`\n- Debug: `77d25b301d7cec472ab9bf5d2328baeb15df98c9d613e3eab7cca94799e24e65`\n- Zygisk release: `3137bd085537866a279a406665d121978e45192807f304e7d0352d60210cedb6`\n\n## Message\n\n```text\nfix(ui): Resolve scaffold padding lint and missing translations Meow\n\n```\n",
       "size": 7534307,
       "prerelease": false
     },
@@ -385,7 +385,7 @@
       "version": "v188",
       "versionCode": 188,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v188/FuseHide-1.188_188-9d0104f-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.188\n\n- **Version:** `1.188`\n- **VersionCode:** `188`\n- **Commit:** [`9d0104f`](https://github.com/XiaoTong6666/FuseHide/commit/9d0104f9a3fcda47f8b4c68741be8f1903278a61)\n- **Build time:** `8m 10s`\n\n## Assets\n\n- `FuseHide_v188.apk`\n- `FuseHide_Debug_v188.apk`\n- `FuseHide-1.188_188-9d0104f-release.zip`\n\n## SHA256\n\n- Release: `57890587318bf08d0bff43a6932704b5d34af7fbaf559f21506f514525dd9fea`\n- Debug: `ce1fbec2cba1df43e69b1fb9c6964b690b21a9f5826b8004cd475a94b336776e`\n- Zygisk release: `57890587318bf08d0bff43a6932704b5d34af7fbaf559f21506f514525dd9fea`\n\n## Message\n\n```text\nbuild(deps): bump org.commonmark:commonmark from 0.30.0 to 0.30.1 (#108)\n\nBumps [org.commonmark:commonmark](https://github.com/commonmark/commonmark-java) from 0.30.0 to 0.30.1.\n- [Release notes](https://github.com/commonmark/commonmark-java/releases)\n- [Changelog](https://github.com/commonmark/commonmark-java/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/commonmark/commonmark-java/compare/commonmark-parent-0.30.0...commonmark-parent-0.30.1)\n\n---\nupdated-dependencies:\n- dependency-name: org.commonmark:commonmark\n  dependency-version: 0.30.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -394,7 +394,7 @@
       "version": "v187",
       "versionCode": 187,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v187/FuseHide-1.187_187-18e93ff-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.187\n\n- **Version:** `1.187`\n- **VersionCode:** `187`\n- **Commit:** [`18e93ff`](https://github.com/XiaoTong6666/FuseHide/commit/18e93ff7f74a54fc65d598e4f729b4fab3f90953)\n- **Build time:** `5m 43s`\n\n## Assets\n\n- `FuseHide_v187.apk`\n- `FuseHide_Debug_v187.apk`\n- `FuseHide-1.187_187-18e93ff-release.zip`\n\n## SHA256\n\n- Release: `e3a91e4d2d65238f468c035c78cd57deaa5bb4544e12b4f3e1c8cde98f347e91`\n- Debug: `857a5abdf341f31e861e5b3ef7e850d25e9a27edb5ef90a3645c8bc6530cd254`\n- Zygisk release: `e3a91e4d2d65238f468c035c78cd57deaa5bb4544e12b4f3e1c8cde98f347e91`\n\n## Message\n\n```text\nbuild(deps): bump com.diffplug.spotless from 8.10.3 to 8.10.4 (#109)\n\nBumps [com.diffplug.spotless](https://github.com/diffplug/spotless) from 8.10.3 to 8.10.4.\n- [Release notes](https://github.com/diffplug/spotless/releases)\n- [Changelog](https://github.com/diffplug/spotless/blob/main/CHANGES.md)\n- [Commits](https://github.com/diffplug/spotless/compare/gradle/8.10.3...gradle/8.10.4)\n\n---\nupdated-dependencies:\n- dependency-name: com.diffplug.spotless\n  dependency-version: 8.10.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -403,7 +403,7 @@
       "version": "v186",
       "versionCode": 186,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v186/FuseHide-1.186_186-83c4ac3-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.186\n\n- **Version:** `1.186`\n- **VersionCode:** `186`\n- **Commit:** [`83c4ac3`](https://github.com/XiaoTong6666/FuseHide/commit/83c4ac3a38cbd74ea969578760f3da8cf6df0f4e)\n- **Build time:** `5m 29s`\n\n## Assets\n\n- `FuseHide_v186.apk`\n- `FuseHide_Debug_v186.apk`\n- `FuseHide-1.186_186-83c4ac3-release.zip`\n\n## SHA256\n\n- Release: `53789f596bf81ee65c9e56886f4151d3f41c52deddf1760298951770efb6501e`\n- Debug: `08b6a736bc30b9abe373238cd023d509ba40adbcde166078d5f5679204aa2385`\n- Zygisk release: `53789f596bf81ee65c9e56886f4151d3f41c52deddf1760298951770efb6501e`\n\n## Message\n\n```text\nci: Add Zygisk releases Meow\n\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -412,7 +412,7 @@
       "version": "v185",
       "versionCode": 185,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v185/FuseHide-1.185_185-a7e81d7-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.185\n\n- **Version:** `1.185`\n- **VersionCode:** `185`\n- **Commit:** [`a7e81d7`](https://github.com/XiaoTong6666/FuseHide/commit/a7e81d7a7da420ce477eeb31ba30c446fc5b8c3c)\n- **Build time:** `9m 01s`\n\n## Assets\n\n- `FuseHide_v185.apk`\n- `FuseHide_Debug_v185.apk`\n- `FuseHide-1.185_185-a7e81d7-release.zip`\n\n## SHA256\n\n- Release: `8a89a6c105cde0ef8189251859442af6a5d7d49f82082fa405533d4359ae3792`\n- Debug: `7679d4e23670e72eb1500f014ec628245083d7baf8f047b14b6e94a4f42c0453`\n- Zygisk release: `8a89a6c105cde0ef8189251859442af6a5d7d49f82082fa405533d4359ae3792`\n\n## Message\n\n```text\nbuild(deps): sync Gradle dependencies and uihelper\n\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -421,7 +421,7 @@
       "version": "v184",
       "versionCode": 184,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v184/FuseHide-1.184_184-7f96a4b-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.184\n\n- **Version:** `1.184`\n- **VersionCode:** `184`\n- **Commit:** [`7f96a4b`](https://github.com/XiaoTong6666/FuseHide/commit/7f96a4bdbc1ca876c43f071aa14cadd41e1e1383)\n- **Build time:** `6m 25s`\n\n## Assets\n\n- `FuseHide_v184.apk`\n- `FuseHide_Debug_v184.apk`\n- `FuseHide-1.184_184-7f96a4b-release.zip`\n\n## SHA256\n\n- Release: `4c970661cde96f73ce812a61e9336ab5d075d7d0b68602b948262c1fbaa81d26`\n- Debug: `c9b282b5797f0b24fe65810c3cb05d92184799467e7c58f7caaafe9a31c7f046`\n- Zygisk release: `4c970661cde96f73ce812a61e9336ab5d075d7d0b68602b948262c1fbaa81d26`\n\n## Message\n\n```text\nbuild(deps): bump uihelper and Dobby submodules\n\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -430,7 +430,7 @@
       "version": "v183",
       "versionCode": 183,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v183/FuseHide-1.183_183-34aeb4d-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.183\n\n- **Version:** `1.183`\n- **VersionCode:** `183`\n- **Commit:** [`34aeb4d`](https://github.com/XiaoTong6666/FuseHide/commit/34aeb4dfb67fe96abf0556273432a90842946908)\n- **Build time:** `5m 52s`\n\n## Assets\n\n- `FuseHide_v183.apk`\n- `FuseHide_Debug_v183.apk`\n- `FuseHide-1.183_183-34aeb4d-release.zip`\n\n## SHA256\n\n- Release: `f17528b93f3a6b23863ab26d15a39ec57f079cc9e1c853cbe8885e07c61ddfef`\n- Debug: `454dc188f97afda01d36d138c93f23deb73efec411e75c7e0468e56d6837d462`\n- Zygisk release: `f17528b93f3a6b23863ab26d15a39ec57f079cc9e1c853cbe8885e07c61ddfef`\n\n## Message\n\n```text\nperf(native): smooth path cache hot paths\n\n将 HiddenPathClassification cache 的 4096 项满表 clear 改为复用 unordered_map node 的单项增量替换，避免 target app 大量 unique path 扫描时集中释放并重建整张缓存。\n\n为 tracked inode path cache 增加同锁保护的 path->inode 反向索引与 string_view 透明查找，将 LookupTrackedInodeForPath 从 O(N) 扫描降为平均 O(1)，并在 inode 路径更新与 session clear 时保持双向索引一致。\n\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -439,7 +439,7 @@
       "version": "v182",
       "versionCode": 182,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v182/FuseHide-1.182_182-c407f1c-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.182\n\n- **Version:** `1.182`\n- **VersionCode:** `182`\n- **Commit:** [`c407f1c`](https://github.com/XiaoTong6666/FuseHide/commit/c407f1cbc11c3399eec8e0faae40bcfa299717e0)\n- **Build time:** `5m 19s`\n\n## Assets\n\n- `FuseHide_v182.apk`\n- `FuseHide_Debug_v182.apk`\n- `FuseHide-1.182_182-c407f1c-release.zip`\n\n## SHA256\n\n- Release: `b0dde73676d74a41c56ddc41d96822e080c8f778d987c3929a797dde4838010d`\n- Debug: `7fb01e28dbb831c39d7acbf4c00dbcdc9c800ba25e4c9dc662ad1fda2c302602`\n- Zygisk release: `b0dde73676d74a41c56ddc41d96822e080c8f778d987c3929a797dde4838010d`\n\n## Message\n\n```text\nfix(native): model dynamic directory entry ABI\n\n将 MediaProvider GetDirectoryEntries 与 addDirectoryEntriesFromLowerFs 的 original slot 改为动态 ABI 地址存储，仅在运行时 ABI 判定完成后恢复为 shared_ptr 或 value-vector 的准确函数类型。\n\n保留现有 DirectoryEntries ABI 探测、strict hook publication 与 acquire/release 时序，移除 Clang 21 下不兼容函数指针之间的 reinterpret_cast，同时不扩大其他 HookOriginal 的类型擦除范围。\n\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -448,7 +448,7 @@
       "version": "v181",
       "versionCode": 181,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v181/FuseHide-1.181_181-6136230-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.181\n\n- **Version:** `1.181`\n- **VersionCode:** `181`\n- **Commit:** [`6136230`](https://github.com/XiaoTong6666/FuseHide/commit/6136230bd17948e0f161dd39f67534214e76f52c)\n- **Build time:** `4m 27s`\n\n## Assets\n\n- `FuseHide_v181.apk`\n- `FuseHide_Debug_v181.apk`\n- `FuseHide-1.181_181-6136230-release.zip`\n\n## SHA256\n\n- Release: `b01f7db49977d5dd455e0445eb86a5c65a94863a3d84a7312d64b5eee497324c`\n- Debug: `639a039d5211caf8bc6378665eab131d31c6a2eba1e3d3fca56c05605d7b8751`\n- Zygisk release: `b01f7db49977d5dd455e0445eb86a5c65a94863a3d84a7312d64b5eee497324c`\n\n## Message\n\n```text\nfix(native): harden loader hook validation and fallback\n\n将 MediaProvider linker monitor 从私有 do_dlopen inline hook 改为 dl_iterate_phdr observer 优先，并仅在 ARM64 上尝试 strict public android_dlopen_ext/dlopen Hook；不满足 pristine、backup 或 landing-pad 安全条件时保持 observer-only。\n\n接入 Dobby strict ELF validation，保留 BTI landing pad、拒绝不安全 PAuth/control-flow 路径，并在 generic Native API 中继续允许 anonymous/JIT target，仅强制 backup validation 与 landing-pad 保护。\n\n补齐 public loader Hook 的 Prepare/Commit/Recover 状态管理、x86_64 无可信 quiescence 时的 fail-closed 行为，以及 linker/native callback/ownership 回归测试和架构文档；同步 Dobby 子模块到 strict hook safety 提交。\n\n```\n",
       "size": 7530211,
       "prerelease": false
     },
@@ -457,7 +457,7 @@
       "version": "v180",
       "versionCode": 180,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v180/FuseHide-1.180_180-399adb5-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.180\n\n- **Version:** `1.180`\n- **VersionCode:** `180`\n- **Commit:** [`399adb5`](https://github.com/XiaoTong6666/FuseHide/commit/399adb5295f4a61f84eb86554c1b70b818a3e9fd)\n- **Build time:** `5m 29s`\n\n## Assets\n\n- `FuseHide_v180.apk`\n- `FuseHide_Debug_v180.apk`\n- `FuseHide-1.180_180-399adb5-release.zip`\n\n## SHA256\n\n- Release: `d5f5e9700eb9bc712a0f8cabbe8cb9babe002f74e7c093525114a28c83b8124f`\n- Debug: `3b9cd25f74667f8d8c62de2874af2fcead7007a6a1357089b58993a43e71ef85`\n- Zygisk release: `d5f5e9700eb9bc712a0f8cabbe8cb9babe002f74e7c093525114a28c83b8124f`\n\n## Message\n\n```text\nperf(native): reduce FUSE request bookkeeping overhead\n\n继续优化 MediaProvider FUSE 高频请求路径，降低隐藏策略判断之外的固定开销。\n\n为 UID hide rule 增加 generation-aware TLS cache 和 borrowed rule fast path，减少同一线程高频请求中的 mutex、unordered_map 查找与 shared_ptr 引用计数；配置或 package generation 变化时自动失效，并处理配置更新与规则解析并发时的 generation retry。\n\n优化 ShouldNotCache 路径，先使用 any-package candidate prefilter 筛掉明显无关路径，仅对可能参与隐藏策略的路径执行完整 subtree 判断，同时保持全局 shared dentry cache 语义不变。\n\n将 ScopedPathPolicyContext、lookup name 和 NeedsSanitization 等同步热路径改为 string_view，减少正常路径上的 owned string 构造与复制；无 hide rule 的 UID 在完成必要的 kernel casefold compatibility 后直接调用原 MediaProvider helper，不再进入 HidePolicy bookkeeping。\n\n将 readdir request context 改为 TLS-first：普通 non-target UID 不再访问全局 pending context map/mutex，target UID 仍保留全局 fallback 以兼容潜在跨线程路径，并支持嵌套 request 的 context 恢复。\n\n为 FUSE session tracking 增加嵌套 scope 和 same-session fast path，避免同一请求调用链反复进入 session mutex。\n\n```\n",
       "size": 7595747,
       "prerelease": false
     },
@@ -466,7 +466,7 @@
       "version": "v179",
       "versionCode": 179,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v179/FuseHide-1.179_179-1954997-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.179\n\n- **Version:** `1.179`\n- **VersionCode:** `179`\n- **Commit:** [`1954997`](https://github.com/XiaoTong6666/FuseHide/commit/1954997d774ee7a42117df16044a30bf0fe14b74)\n- **Build time:** `4m 47s`\n\n## Assets\n\n- `FuseHide_v179.apk`\n- `FuseHide_Debug_v179.apk`\n- `FuseHide-1.179_179-1954997-release.zip`\n\n## SHA256\n\n- Release: `a7da53f700350ce2390b806b19963ce1a3239c0b1e42c256f5ec3254bfdb5d01`\n- Debug: `47005c53affe553858262637e35562298899dfe0974e56819f3b37b7d7eb239c`\n- Zygisk release: `a7da53f700350ce2390b806b19963ce1a3239c0b1e42c256f5ec3254bfdb5d01`\n\n## Message\n\n```text\nfix(ui): restore MIUIX hide status colors\n\n```\n",
       "size": 7562979,
       "prerelease": false
     },
@@ -475,7 +475,7 @@
       "version": "v178",
       "versionCode": 178,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v178/FuseHide-1.178_178-8313aa6-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.178\n\n- **Version:** `1.178`\n- **VersionCode:** `178`\n- **Commit:** [`8313aa6`](https://github.com/XiaoTong6666/FuseHide/commit/8313aa6d387131ef6253ead6584806e495a3bf06)\n- **Build time:** `5m 10s`\n\n## Assets\n\n- `FuseHide_v178.apk`\n- `FuseHide_Debug_v178.apk`\n- `FuseHide-1.178_178-8313aa6-release.zip`\n\n## SHA256\n\n- Release: `edcea2769b2802e24b88e19b71e0d9241358205a8b585e1932409108d652aadf`\n- Debug: `a44bb5b1f9f12a644ada47841d5eee7426d5a84c3b6085b582e92a80a5af6557`\n- Zygisk release: `edcea2769b2802e24b88e19b71e0d9241358205a8b585e1932409108d652aadf`\n\n## Message\n\n```text\nperf(native): reduce MediaProvider FUSE overhead\n\n优化 MediaProvider/FUSE 热路径中的主要性能瓶颈。\n\n移除 FuseHide 对 ICU Default_Ignorable_Code_Point 查询的依赖，改用与 Android kernel casefold 对齐的 Unicode 12.1 静态范围表，并为 ASCII compare、NeedsSanitization 和 RewriteString 增加快速路径，减少普通路径上的 Unicode 处理开销。\n\n优化 relative path canonicalization，减少重复 Normalize/Canonicalize 和逐字符 std::string::push_back；同时让无 hide rule 的 UID 在进入 pathname classification cache 前直接返回，避免非目标应用产生无意义的分配、hash 和缓存污染。\n\n收缩 inode->path tracking 范围，仅保留与隐藏策略相关的路径，并移除 16384 项缓存满时的 O(N) pseudo-LRU eviction，避免全盘扫描时反复遍历整个 inode cache。\n\n保留 native hook 诊断开关，但默认恢复正常 hook 安装，避免诊断状态影响实际隐藏逻辑。\n\n```\n",
       "size": 7562979,
       "prerelease": false
     },
@@ -484,7 +484,7 @@
       "version": "v177",
       "versionCode": 177,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v177/FuseHide-1.177_177-fa4ac56-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.177\n\n- **Version:** `1.177`\n- **VersionCode:** `177`\n- **Commit:** [`fa4ac56`](https://github.com/XiaoTong6666/FuseHide/commit/fa4ac568a0048c519a1dd299efa3b010a6f32c41)\n- **Build time:** `5m 58s`\n\n## Assets\n\n- `FuseHide_v177.apk`\n- `FuseHide_Debug_v177.apk`\n- `FuseHide-1.177_177-fa4ac56-release.zip`\n\n## SHA256\n\n- Release: `e06d06f748bd59b9536080521d615193ea54a4c650bc32a318e56ee97b4c0a94`\n- Debug: `ba30c2bbfd678307f306490f45ad2efeca99a78f276f695b45dc574256391ebf`\n- Zygisk release: `e06d06f748bd59b9536080521d615193ea54a4c650bc32a318e56ee97b4c0a94`\n\n## Message\n\n```text\nfeat(native): harden hook ownership and callback lifetime\n\n将 Zygisk linker 与 Native Hook 接入 Dobby Prepare/Commit/Recover 事务，并为受控模块加入 strict v3 backup publication。\n补齐 retained ticket、重复宿主绑定、callback admission/drain、NODELETE 驻留和安装重入边界，x86_64 无可信 quiescence 时保持 fail-closed。\n增加 linker rollback、native ownership、callback lifetime、MediaProvider 与 UID isolation 验收脚本，并同步 Dobby/uihelper 子模块及调试导航适配。\n\n```\n",
       "size": 7595747,
       "prerelease": false
     },
@@ -493,7 +493,7 @@
       "version": "v176",
       "versionCode": 176,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v176/FuseHide-1.176_176-e80b8ec-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.176\n\n- **Version:** `1.176`\n- **VersionCode:** `176`\n- **Commit:** [`e80b8ec`](https://github.com/XiaoTong6666/FuseHide/commit/e80b8ec3929e56d7ccc3f3081dbe941ae9ea1595)\n- **Build time:** `8m 47s`\n\n## Assets\n\n- `FuseHide_v176.apk`\n- `FuseHide_Debug_v176.apk`\n- `FuseHide-1.176_176-e80b8ec-release.zip`\n\n## SHA256\n\n- Release: `b0b80b28214dc25fb42feec732d05ff109c6be0fd0a71a08af4fde6e03d5cb16`\n- Debug: `cd3a479c96c5eeed1f8c7e18cae703e8aa0fff04e0e6b0370feb1571c44151bd`\n- Zygisk release: `b0b80b28214dc25fb42feec732d05ff109c6be0fd0a71a08af4fde6e03d5cb16`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.7.1 to 9.8.0 (#98)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.7.1 to 9.8.0.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.7.1...v9.8.0)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 7292643,
       "prerelease": false
     },
@@ -502,7 +502,7 @@
       "version": "v172",
       "versionCode": 172,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v172/FuseHide-1.172_172-314bbd5-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.172\n\n- **Version:** `1.172`\n- **VersionCode:** `172`\n- **Commit:** [`314bbd5`](https://github.com/XiaoTong6666/FuseHide/commit/314bbd5d1dd95f7b320b4eaa8cba1d591d576748)\n- **Build time:** `6m 26s`\n\n## Assets\n\n- `FuseHide_v172.apk`\n- `FuseHide_Debug_v172.apk`\n- `FuseHide-1.172_172-314bbd5-release.zip`\n\n## SHA256\n\n- Release: `cc682e9eb3f838e991ccd66cc3bba5f7b40aa45f2858fbc406aeacc1c163809e`\n- Debug: `178fc8d290a00612a9b208d8d753d469edec4d22ad06fd898c1c886f6352dd8c`\n- Zygisk release: `cc682e9eb3f838e991ccd66cc3bba5f7b40aa45f2858fbc406aeacc1c163809e`\n\n## Message\n\n```text\nchore(ui): sync uihelper formatting and dependencies\n\n更新 uihelper 子模块，补充 miuix-icons version catalog 别名\n\n```\n",
       "size": 7292643,
       "prerelease": false
     },
@@ -511,7 +511,7 @@
       "version": "v171",
       "versionCode": 171,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v171/FuseHide-1.171_171-58e383f-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.171\n\n- **Version:** `1.171`\n- **VersionCode:** `171`\n- **Commit:** [`58e383f`](https://github.com/XiaoTong6666/FuseHide/commit/58e383f4ad30e26aa851414b1f86c9e7c09d9477)\n- **Build time:** `4m 22s`\n\n## Assets\n\n- `FuseHide_v171.apk`\n- `FuseHide_Debug_v171.apk`\n- `FuseHide-1.171_171-58e383f-release.zip`\n\n## SHA256\n\n- Release: `4d6859271ce452187eafa42adb699d1a4ea1d7b44f6effa2084ed52c7e964996`\n- Debug: `cbef32a0adeed2c44f694004c5d1f74e56e4bb33bfc0458a9b360e041f9eeecf`\n- Zygisk release: `4d6859271ce452187eafa42adb699d1a4ea1d7b44f6effa2084ed52c7e964996`\n\n## Message\n\n```text\nchore(deps): update submodules and adapt Dobby API\n\n更新 Dobby 与 uihelper 子模块。\n\n适配 Dobby 函数指针参数与原函数回填，保持 NativeApiEntries ABI 不变。\n\n改用静态 dobby CMake 目标，确保 Zygisk 内嵌链接。\n\n```\n",
       "size": 7276259,
       "prerelease": false
     },
@@ -520,7 +520,7 @@
       "version": "v170",
       "versionCode": 170,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v170/FuseHide-1.170_170-c981383-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.170\n\n- **Version:** `1.170`\n- **VersionCode:** `170`\n- **Commit:** [`c981383`](https://github.com/XiaoTong6666/FuseHide/commit/c981383f0bbbd0bdc66091543e4ee8343fd424a5)\n- **Build time:** `4m 01s`\n\n## Assets\n\n- `FuseHide_v170.apk`\n- `FuseHide_Debug_v170.apk`\n- `FuseHide-1.170_170-c981383-release.zip`\n\n## SHA256\n\n- Release: `c50c9eae0653d1aeca88ab6c9e35c3840263472ce6274d80ba90a0fab8860033`\n- Debug: `9c3a8f335423a9ba8e0d0cc956b35207970e9d51dcba25cdcdbdfb65abc134db`\n- Zygisk release: `c50c9eae0653d1aeca88ab6c9e35c3840263472ce6274d80ba90a0fab8860033`\n\n## Message\n\n```text\nfeat(ui): redesign home status and runtime overview\n\n重构首页状态展示，统一工作中、检查中和异常状态，并显示实际使用的 Xposed 或 Zygisk 注入后端。\n\n重新整理 MediaProvider 与配置同步信息，固定运行时信息布局，避免检查过程中行数和高度跳动。\n\n修正已应用配置的同步判定，引入查询中、未获取、需要审核和已同步状态，并为后端配置查询补充超时处理。\n\n新增已应用配置详情页，可从首页配置同步项直接查看 MediaProvider 返回的格式化后端配置。\n\n完善设备与系统信息展示，输出市场名称、型号、设备代号、Android 版本和 API 等首页信息。\n\n按现有 MIUIX 信息结构重做 Material 3 首页，并参考 KernelSU 使用分段列表与状态卡组织运行时和设备信息。\n\n更新 uihelper 依赖指针，接入新的首页组件、稳定检查态布局及独立顶部栏标题支持。\n\n```\n",
       "size": 7268067,
       "prerelease": false
     },
@@ -529,7 +529,7 @@
       "version": "v169",
       "versionCode": 169,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v169/FuseHide-1.169_169-cbbc736-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.169\n\n- **Version:** `1.169`\n- **VersionCode:** `169`\n- **Commit:** [`cbbc736`](https://github.com/XiaoTong6666/FuseHide/commit/cbbc736eb6e3cbd686586bd77c89cba22df85b68)\n- **Build time:** `5m 04s`\n\n## Assets\n\n- `FuseHide_v169.apk`\n- `FuseHide_Debug_v169.apk`\n- `FuseHide-1.169_169-cbbc736-release.zip`\n\n## SHA256\n\n- Release: `3953438579e75e129f76af1317db65a43a99a5036c4b4bb8f5086dfb5a1dc4a0`\n- Debug: `3e06d61df158e9c80179db06fb687964b71d913de595fd3c183426c28296d417`\n- Zygisk release: `3953438579e75e129f76af1317db65a43a99a5036c4b4bb8f5086dfb5a1dc4a0`\n\n## Message\n\n```text\nfeat(ui): refine navigation and app list experience\n\n本次提交围绕主界面与配置页重新整理 UI 架构，接入更新后的 uihelper，自适应处理手机与宽屏导航，并统一 MIUIX / Material 页面容器、系统栏、顶栏与底栏行为。同步迁移导航实现与主题配置，完善悬浮底栏、模糊效果、页面回弹及二级页面转场，减少不必要的延迟渲染与交互割裂。\n\n配置页重点优化应用列表体验，整理列表分组、搜索状态与详情页结构，补充应用图标缓存与预热，降低首次滚动时的冷加载感；同时修正收起顶栏状态下搜索取消动画的锚点、配置页顶部栏 blur 采样链，以及 MIUIX 列表的 overscroll / nested scroll 顺序。\n\n设置页同步精简 MIUIX 相关选项文案与图标，统一图标颜色和视觉层级；并补充 MainActivity 状态管理、窗口主题、baseline profile 与依赖配置等配套调整。\n\n```\n",
       "size": 7243491,
       "prerelease": false
     },
@@ -538,7 +538,7 @@
       "version": "v168",
       "versionCode": 168,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v168/FuseHide-1.168_168-e587970-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.168\n\n- **Version:** `1.168`\n- **VersionCode:** `168`\n- **Commit:** [`e587970`](https://github.com/XiaoTong6666/FuseHide/commit/e5879706b1e53b702fd11363818c43f47cb45669)\n- **Build time:** `5m 15s`\n\n## Assets\n\n- `FuseHide_v168.apk`\n- `FuseHide_Debug_v168.apk`\n- `FuseHide-1.168_168-e587970-release.zip`\n\n## SHA256\n\n- Release: `b667ddf67dcf41c5710223d7973da10b3f3a8667c276e4b82024330379a3849d`\n- Debug: `699ba8f0adf94de14ebf5ccc61b04af15474e4481b8d500296f1b5878d70b2f4`\n- Zygisk release: `b667ddf67dcf41c5710223d7973da10b3f3a8667c276e4b82024330379a3849d`\n\n## Message\n\n```text\nbuild(deps): bump agp from 9.4.0 to 9.4.1\n\nBumps `agp` from 9.4.0 to 9.4.1.\n\nUpdates `com.android.application` from 9.4.0 to 9.4.1\n\nUpdates `com.android.library` from 9.4.0 to 9.4.1\n\n---\nupdated-dependencies:\n- dependency-name: com.android.application\n  dependency-version: 9.4.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n- dependency-name: com.android.library\n  dependency-version: 9.4.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n```\n",
       "size": 6977522,
       "prerelease": false
     },
@@ -547,7 +547,7 @@
       "version": "v167",
       "versionCode": 167,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v167/FuseHide-1.167_167-6f4d1ee-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.167\n\n- **Version:** `1.167`\n- **VersionCode:** `167`\n- **Commit:** [`6f4d1ee`](https://github.com/XiaoTong6666/FuseHide/commit/6f4d1eeb51b90acea8ce3d3979fcc5b583bdf445)\n- **Build time:** `7m 25s`\n\n## Assets\n\n- `FuseHide_v167.apk`\n- `FuseHide_Debug_v167.apk`\n- `FuseHide-1.167_167-6f4d1ee-release.zip`\n\n## SHA256\n\n- Release: `b6f5af5a1a378745e7fdb12aa92888167d61c00f18b93301b508a89fdd2e2e96`\n- Debug: `d51b8636014af9d6f798b127b6242b9da1ec3682f3d0ba7803983b22121bb401`\n- Zygisk release: `b6f5af5a1a378745e7fdb12aa92888167d61c00f18b93301b508a89fdd2e2e96`\n\n## Message\n\n```text\ndocs(readme): add bilingual project documentation\n\n重写项目 README，以英文作为主文档，并新增完整中文版本。\n\n结合当前源码补充 LSPosed/libxposed 与独立 Zygisk 双注入后端、MediaProvider FUSE 多层路径过滤、按 UID/包名合并隐藏规则、运行时配置同步、缓存失效以及 native ABI 兼容策略。\n\n同时更新当前默认隐藏配置、安装方式、构建环境、Gradle 部署任务和排错说明，并加入中英文 README 互相切换入口。\n\n```\n",
       "size": 6977522,
       "prerelease": false
     },
@@ -556,7 +556,7 @@
       "version": "v166",
       "versionCode": 166,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v166/FuseHide-1.166_166-68a84ef-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.166\n\n- **Version:** `1.166`\n- **VersionCode:** `166`\n- **Commit:** [`68a84ef`](https://github.com/XiaoTong6666/FuseHide/commit/68a84ef38ad764fed10cbc7363b5382ab3896e40)\n- **Build time:** `7m 40s`\n\n## Assets\n\n- `FuseHide_v166.apk`\n- `FuseHide_Debug_v166.apk`\n- `FuseHide-1.166_166-68a84ef-release.zip`\n\n## SHA256\n\n- Release: `95885d3b987eaa1d61912ef3e0a4997df96853be172a99f4d546a327a1dd5297`\n- Debug: `9b2cda30acfbdb86c0fb3e26e259dc4a27cacb1f1dd694acfcef7383238acd23`\n- Zygisk release: `95885d3b987eaa1d61912ef3e0a4997df96853be172a99f4d546a327a1dd5297`\n\n## Message\n\n```text\nbuild(deps): bump androidx.navigation:navigation-compose (#72)\n\nBumps androidx.navigation:navigation-compose from 2.10.0 to 2.10.1.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.navigation:navigation-compose\n  dependency-version: 2.10.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
       "size": 6977522,
       "prerelease": false
     },
@@ -565,7 +565,7 @@
       "version": "v161",
       "versionCode": 161,
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v161/FuseHide-1.161_161-77385ea-release.zip",
-      "changelog": "",
+      "changelog": "# FuseHide 1.161\n\n- **Version:** `1.161`\n- **VersionCode:** `161`\n- **Commit:** [`77385ea`](https://github.com/XiaoTong6666/FuseHide/commit/77385ea961f796397b5611fb6749a03442b809b9)\n- **Build time:** `5m 53s`\n\n## Assets\n\n- `FuseHide_v161.apk`\n- `FuseHide_Debug_v161.apk`\n- `FuseHide-1.161_161-77385ea-release.zip`\n\n## SHA256\n\n- Release: `a24c7c0f47f1db9b2332b3673a7c292a9dadc6c062ba858a0347a207e65ca7bd`\n- Debug: `65f552be481b3855d601862db8b81208c749d18d683c6fcedd6e5ef840ca562f`\n- Zygisk release: `a24c7c0f47f1db9b2332b3673a7c292a9dadc6c062ba858a0347a207e65ca7bd`\n\n## Message\n\n```text\nci: publish Zygisk update metadata\n\n```\n",
       "size": 6944754,
       "prerelease": false
     }

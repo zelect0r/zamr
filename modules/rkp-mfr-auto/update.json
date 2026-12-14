@@ -7,7 +7,7 @@
       "version": "v0.4.6",
       "versionCode": 1799952749,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6/rkp-mfr-auto-v0.4.6.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`81f8cc7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/81f8cc7d7dd6f27d5ee6c895a9f1c58aa9e38cc4) Swap the Diagnostics and Settings tabs\n- [`5a60abb`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5a60abbaa9f458a81eb31daa001c812aebf17a06) Advertise capability level for the OMK WebUI addon\n- [`294b246`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/294b246055259c9ac57a86cf39a990df7424b00a) Recapture the real maker at boot, overwrite stale\n- [`6532815`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/653281507841cd8431d7f569fc8ed7b9afa3c53f) Keep the saved real maker across a hot keybox switch\n- [`7ee3e63`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7ee3e632827bbb1a4c5112f7cdcdc325829f4c08) Offer a matching keybox when the keybox does not fit\n- [`62a1269`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/62a12695de41089222808f772ff3650b40eaa312) Refresh README look and screenshots\n- [`52b9324`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/52b9324de2e9bdebe08aaf1be3741831c11f02ba) Avoid the reboot button on hot updates\n- [`b441b06`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b441b0642e37075066fbf246d8dea1f07911c1a3) Show module icon in the manager\n- [`d194715`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/d19471513cd2b755c3b61d967633dc6c9b0d2201) Add an app icon\n- [`ada30c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ada30c0621c23d35387ebc97ad37f09075f8bc17) Pin hardcoded detectors to the top of the Apps list\n- [`42cf156`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/42cf15683ba64f23195b74f972ebf77fa34ce6f9) Add protected system apps and lock detector toggles (#26)\n- [`e783135`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e7831355116b0216dc88e57605baca755a6c8c77) Lock detector toggles and warn before app-list changes\n- [`29681f5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/29681f59115281b08e3cdd9ca517394eefebfe07) Keep attestation verifiers on the real manufacturer\n- [`4dd8b70`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4dd8b70f2521898594951083fcf8124c6fda0347) Hardcode only Duck Detector; comment out the rest\n- [`d995d37`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/d995d37874999b43abf06bff04c9e98721ccb613) Add an app-recovery section to the troubleshooting guide\n- [`0edd386`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0edd386f9afe8d67f3f0f423fadd8a07b9ee2b19) Add a marker file to force per-app mode on any phone\n- [`c8ab5bc`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c8ab5bc292ddb22af66a4b5c5be591234f62f97b) Keep manufacturer stock on Samsung too (camera fix, #21)\n- [`9db9024`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/9db90244282d481687627088a61b678619a77eb3) Reconnect the OMK WebUI addon as the recommended pair\n- [`6a5a2fc`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/6a5a2fc8dd09a2e3e9a16c552aa337d667599923) fix: remove /dev and /data/local/tmp artifacts, skip no-op detector JNI, harden scripts\n- [`29ccbb8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/29ccbb8087e6c627409836edf8f58517e2b66ba9) fix: match *_zygote processes, guard WebUI crash, detect BakaSU & ignore omk_control\n\n...and 11 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.5...v0.4.6)\n",
       "size": 153338,
       "prerelease": false,
       "sha256": "sha256:a6a89092b9091ebce02675d190e6f3dcdb2409a0b300e9f5869e7d8a0461cb35"
@@ -17,7 +17,7 @@
       "version": "v0.4.6-canary-81f8cc7-b176",
       "versionCode": 468187176,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6-canary-81f8cc7-b176/rkp-mfr-auto-canary-v0.4.6-81f8cc7.zip",
-      "changelog": "",
+      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.6-canary-81f8cc7\nversionCode: 1799951897\ncommit: 81f8cc7d7dd6f27d5ee6c895a9f1c58aa9e38cc4\n",
       "size": 153348,
       "prerelease": true
     },
@@ -26,7 +26,7 @@
       "version": "v0.4.5",
       "versionCode": 45,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5/rkp-mfr-auto-v0.4.5.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`5375218`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5375218aa0a2b5c0386085fb8cf5a74db0baaa9e) Use only the system toast when the manager has one\n- [`0f1f0e5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0f1f0e54917a7205b42bf0bdabd8e7c1e6f7c025) Performance work (2)\n- [`764be48`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/764be48561ed5dde53c3e2c556345a79b55abc9d) Performance work\n- [`ac473fa`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ac473fa679c0558a8aa394f7d9694ceafb227993) CI: version follows the latest release\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.4...v0.4.5\n",
       "size": 96827,
       "prerelease": false
     },
@@ -35,7 +35,7 @@
       "version": "v0.4.5-pre.1",
       "versionCode": 451,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5-pre.1/rkp-mfr-auto-v0.4.5-pre.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`5375218`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5375218aa0a2b5c0386085fb8cf5a74db0baaa9e) Use only the system toast when the manager has one\n- [`0f1f0e5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0f1f0e54917a7205b42bf0bdabd8e7c1e6f7c025) Performance work (2)\n- [`764be48`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/764be48561ed5dde53c3e2c556345a79b55abc9d) Performance work\n- [`ac473fa`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ac473fa679c0558a8aa394f7d9694ceafb227993) CI: version follows the latest release\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.4...v0.4.5-pre.1\n",
       "size": 96831,
       "prerelease": true
     },
@@ -44,7 +44,7 @@
       "version": "v0.4.4",
       "versionCode": 44,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`5e47935`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5e47935aaa10fce40117e9f9e93a82dd7f73669e) Check StrongBox keybox, CRLF config, detector guard\n- [`09ad09d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/09ad09d31fc91ea2a4fc7e1f73da9f2f0e539962) Keep Play Integrity on the keybox manufacturer\n- [`c9bcc8b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c9bcc8b44df6fe1a125ccf91a84870ff205e6adf) CI: unique canary release tag per build\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.3...v0.4.4\n",
       "size": 95892,
       "prerelease": false
     },
@@ -53,7 +53,7 @@
       "version": "v0.4.4-pre.1",
       "versionCode": 441,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4-pre.1/rkp-mfr-auto-v0.4.4-pre.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- No new code changes.\n",
       "size": 95895,
       "prerelease": true
     },
@@ -62,7 +62,7 @@
       "version": "v0.4.3-rc1",
       "versionCode": 431,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3-rc1/rkp-mfr-auto-v0.4.3-rc1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`0e386c6`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0e386c6d28b38322aa58ba51b67c5a0b2e33a958) fix(omk): check StrongBox keybox, CRLF config, and whitelist detector guard\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.2-canary-a90d4a4...v0.4.3-rc1\n",
       "size": 95865,
       "prerelease": true
     },
@@ -71,7 +71,7 @@
       "version": "v0.4.3",
       "versionCode": 43,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`bd08fa7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bd08fa7f6610bd4e4dc88f574dddfd27e1ac567d) Apps: move \"Add an app that isn't installed yet\" below the app list\n- [`c1c4cd7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1c4cd7176c2af321b264258f84ecaf4ba6d1d47) Apps: Blacklist is the default list mode, whitelist users switched over once\n- [`95e5f3c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/95e5f3ce177e02a0e9f5259c8cd1afea9d17cd94) Apps tab: give the app list its own fixed-height scroll box\n- [`bff7ba4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bff7ba40f4d34b76dd35b37cb448a7cb06fe966a) Root managers always keep the real manufacturer\n- [`a7321e2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/a7321e2981edfc013891eb4f8a283320f4222a9d) Show OMK WebUI addon as Connected when installed\n- [`c5c3fdd`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c5c3fdd15baef16c3a670a588775dfcd4df3116d) Add opt-in update check and update prompts on Home\n- [`127668e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/127668e8a3785aa176c4d74c023336309b1c5ad9) Live output: wrap whole words, not mid-word\n- [`8d0ffac`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8d0ffac95eacd18e5e60b5d0554864a462d64137) Live output: keep following until the user scrolls\n- [`dbf6bd1`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dbf6bd109aa134d064874c90803fe5997732daa9) Downloader: retry once when the name lookup fails\n- [`4e0d70e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4e0d70eb48f3f1c7328ac1bbc30132be004b9567) Apps tab: the Pixel Camera the module detected stays out of the list (also from the not-installed entries and the add field)\n- [`20994c2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/20994c2ffc14e971d3818fa7fec4dc31671e08c1) Remove the Action button health check; the WebUI stays (a hot install also removes the old action.sh)\n- [`7686177`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/76861775082ecac504f69c079955038c4d2f563e) Home: Detector pills no longer stretch (class clash with the app list's name column), detected apps get icons, Recommended status sits under its text\n- [`c053de0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c053de0dd577e45ee6597eb31f7e4c1adabe0d2c) Backups of the app list, list mode and settings (before each change, Back up now, Restore that can be undone, newest 20 kept); updater starts with an empty output\n- [`e2dd7fe`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e2dd7fefbcf9f3af5f5af44053b4f8b5b9f94b92) Apps tab: app names and icons, apps you turned on stay listed when uninstalled, add apps not installed yet; Action button health check; update note on the module card; shell tests in CI\n- [`ba1165a`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ba1165a60646067a9affc8c7154328a1c70a44ba) Error codes with help links: tap an error (or Help in the banner and update window) to open its section in docs/troubleshooting.md, or Android's RKP docs for RKP keybox notes; Troubleshooting in Settings > Links; docs-only changes no longer start a build\n- [`4ecd472`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4ecd472ac2313f454d39cbd002da0b85ad550b26) Updater: gliding GPU-drawn bar and continuous countdown, smooth-scrolling output, 3 tries on connection trouble then a 30 s Try again, lighter on modest phones\n- [`11a232b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/11a232bcb2d8b26d7fcc5eebc73b761cf6de1adf) Updater: progress and live output in a window on top while updating; the page stays visible behind it, faded and locked\n- [`19c3477`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/19c3477548365ec19638073772617b3e95bbaf92) Updater: smooth progress bar with percentage, live output, SHA-256 check against GitHub, reboot prompt when the Zygisk code changed, Report bug after repeated non-connection failures\n- [`1b665a6`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b665a683282caffc10867d786aef9af528cc8e9) Brighter outline on buttons and dropdowns in the dark and AMOLED themes\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.2-hotfix.2...v0.4.3\n",
       "size": 95789,
       "prerelease": true
     },
@@ -80,7 +80,7 @@
       "version": "v0.4.2-hotfix.2",
       "versionCode": 422,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix.2/rkp-mfr-auto-v0.4.2-hotfix.2.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`c7efea3`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c7efea390646ea21bb7e6b496648fb0857f07419) Hot install also copies bin/dl.jar into the live module (it was left out, so downloads fell back to curl/wget)\n- [`b686fc4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b686fc4ecd2b7b9b5de13f883d9b25a41249768c) Fix the Home status banner going back to \"Checking keybox...\": re-applying translations no longer overwrites text the page filled in\n- [`0e99051`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0e99051b10862636bfcd5239958b3acdffdfc9b5) Log tools for developers only: everyone gets Capture Snapshot and Report Issue (pre-filled GitHub issue); viewer, copy, export and save need the hidden option, which no longer turns on with the debug log\n- [`5b9b0d1`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5b9b0d1750e2f8a95a362b463bc1a22e0406a17b) Hidden developer option like bindhosts (tap the status banner 5 times): Save log to Download, greyed out until the debug log is on, no reboot needed\n- [`65d672e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/65d672edafe15461ed0930618a88ba16dc984279) Own tiny HTTPS downloader (bin/dl.jar, run with app_process, uses Android's HTTPS stack); failed downloads say why\n- [`8533910`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/85339109da5b2094e647e085f5cb804470a6f6ef) Downloads work without curl: fall back to the root manager's busybox wget; updater waits for the installer's cleanup before the manager is closed\n- [`f08448d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f08448dcfad78f2610ccbb53bbfab09910ef0a91) Updater closes the manager after a hot update (countdown, cancel)\n- [`094f55c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/094f55c032a5db7f07cc61e0a52207bb95ca7b1a) Canary: one release per build tagged vX.Y.Z-canary-<commit>, older ones deleted (works with immutable releases)\n- [`650c1e2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/650c1e243e6d95d80a5b5604ea5b5df7be53a019) Canary publish: keep going when the canary tag is protected, still recreate the release\n- [`2d4bfb0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2d4bfb07d833726d0ce8f894dba12d15ccd81134) WebUI updater reports how the install ended: hot (reload, reopen the manager if needed) or reboot needed\n- [`aa92215`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/aa92215d06b4c6a8d75b860a237bed7a39b1beae) Updater with Release / Pre-release / Canary channels (WebUI Settings > Updates), rolling canary release from CI\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1...v0.4.2-hotfix.2\n",
       "size": 71875,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v0.4.2-hotfix",
       "versionCode": 42,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix/rkp-mfr-auto-v0.4.2-hotfix.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`b686fc4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b686fc4ecd2b7b9b5de13f883d9b25a41249768c) Fix the Home status banner going back to \"Checking keybox...\": re-applying translations no longer overwrites text the page filled in\n- [`0e99051`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0e99051b10862636bfcd5239958b3acdffdfc9b5) Log tools for developers only: everyone gets Capture Snapshot and Report Issue (pre-filled GitHub issue); viewer, copy, export and save need the hidden option, which no longer turns on with the debug log\n- [`5b9b0d1`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5b9b0d1750e2f8a95a362b463bc1a22e0406a17b) Hidden developer option like bindhosts (tap the status banner 5 times): Save log to Download, greyed out until the debug log is on, no reboot needed\n- [`65d672e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/65d672edafe15461ed0930618a88ba16dc984279) Own tiny HTTPS downloader (bin/dl.jar, run with app_process, uses Android's HTTPS stack); failed downloads say why\n- [`8533910`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/85339109da5b2094e647e085f5cb804470a6f6ef) Downloads work without curl: fall back to the root manager's busybox wget; updater waits for the installer's cleanup before the manager is closed\n- [`f08448d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f08448dcfad78f2610ccbb53bbfab09910ef0a91) Updater closes the manager after a hot update (countdown, cancel)\n- [`094f55c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/094f55c032a5db7f07cc61e0a52207bb95ca7b1a) Canary: one release per build tagged vX.Y.Z-canary-<commit>, older ones deleted (works with immutable releases)\n- [`650c1e2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/650c1e243e6d95d80a5b5604ea5b5df7be53a019) Canary publish: keep going when the canary tag is protected, still recreate the release\n- [`2d4bfb0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2d4bfb07d833726d0ce8f894dba12d15ccd81134) WebUI updater reports how the install ended: hot (reload, reopen the manager if needed) or reboot needed\n- [`aa92215`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/aa92215d06b4c6a8d75b860a237bed7a39b1beae) Updater with Release / Pre-release / Canary channels (WebUI Settings > Updates), rolling canary release from CI\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1...v0.4.2-hotfix\n",
       "size": 71768,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v0.4.1",
       "versionCode": 41,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1/rkp-mfr-auto-v0.4.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`7ee0236`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7ee023628465f7f1ec6e616addd25bd615a485db) Recommended pair: the Install button downloads the latest release and installs it (no browser)\n- [`98d80ab`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/98d80ab141ecb79b79ecaaf2c61f830abc053050) Split the README into short pages under docs (en + zh-CN); roadmap: done first, then easiest first\n- [`40d7b8e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/40d7b8e4952f06fb677d97eed3c2c380f71bbc4f) README: drop the early credit paragraph, credit stays in the Credits section\n- [`013e082`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/013e08207ad4f896ebfb24eb563055c8c6972c64) Apps: whitelist / blacklist mode toggle (default whitelist); Pixel Camera, detector apps and Google core packages hardcoded in blacklist mode\n- [`f0c2b0e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f0c2b0ed1536f9c38ed63d7e28ec71bce135343c) Issue template: tested engines, ask for reports of engines that do not work\n- [`951f6ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/951f6ffabb0f15106676d056731aedd4bf5936d3) WebUI: remove Save to Download; docs: tested with OMK, the 6666 fork and TEESimulator, may support other engines, please report engines that do not work\n- [`5f2add8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5f2add8cc4c507f2c7f973f2bd57fc1187072473) Docs: tested with Oh My Keymint and TEESimulator\n- [`f27a63f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f27a63f3cf567a5a41a0da423c6ce4413d1e485a) WebUI: red StrongBox notice (Home, dismissable with an 'I understand' tick; Settings, always)\n- [`e3a183c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e3a183c438f11dfe217975713f457b324f964415) Installer: informational note about the optional Oh My Keymint and OhMyKeymint-webui-addon pair; README says installing both is optional but recommended\n- [`96c9578`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/96c9578cf6a39dd86092fd8dc7ec284114fb51c3) README: prefer qwq233's Oh My Keymint, keep forks supported\n- [`b276ab9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b276ab94a37e1197b14d415b52757ae4403ba663) Add recommended-module card and README section for OhMyKeymint-webui-addon\n- [`e14fc17`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e14fc176036c2f82ad2ed06ac94883bd805ec60e) feat(webui): add read-only props health check on Home tab\n- [`43a494e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/43a494e82613d397f834c6bcf6b36af2c17ae07d) small fixes on top of omk attestation align\n- [`3c2ec73`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3c2ec7320e19765e64adb603668f997b2cf76d1f) docs: clarify OMK attestation-ID exception\n- [`4e5cc98`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4e5cc98c9e938713ca3859a7ec7d218ef249f55c) Restore detector effectiveness while keeping OMK attestation aligned\n- [`7bee3a2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7bee3a2866a7836787909a4944da12989f614663) Align Oh My Keymint attestation IDs with config.toml\n- [`707d777`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/707d7771799800656bd74cab4a1e04a0c5ce6416) fix upstream owners for omk and teesimulator-rs labels\n- [`550c9bd`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/550c9bdeaeca9f8a35bbbc8dc86d0a1aa44a444e) Set ZN pre-filled issue report button from README ZN as completed\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0...v0.4.1\n",
       "size": 58824,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v0.4.1-pre.3",
       "versionCode": 413,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.3/rkp-mfr-auto-v0.4.1-pre.3.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`7ee0236`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7ee023628465f7f1ec6e616addd25bd615a485db) Recommended pair: the Install button downloads the latest release and installs it (no browser)\n- [`98d80ab`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/98d80ab141ecb79b79ecaaf2c61f830abc053050) Split the README into short pages under docs (en + zh-CN); roadmap: done first, then easiest first\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1-pre.2...v0.4.1-pre.3\n",
       "size": 58828,
       "prerelease": true
     },
@@ -116,7 +116,7 @@
       "version": "v0.4.1-pre.2",
       "versionCode": 412,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.2/rkp-mfr-auto-v0.4.1-pre.2.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`40d7b8e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/40d7b8e4952f06fb677d97eed3c2c380f71bbc4f) README: drop the early credit paragraph, credit stays in the Credits section\n- [`013e082`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/013e08207ad4f896ebfb24eb563055c8c6972c64) Apps: whitelist / blacklist mode toggle (default whitelist); Pixel Camera, detector apps and Google core packages hardcoded in blacklist mode\n- [`f0c2b0e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f0c2b0ed1536f9c38ed63d7e28ec71bce135343c) Issue template: tested engines, ask for reports of engines that do not work\n- [`951f6ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/951f6ffabb0f15106676d056731aedd4bf5936d3) WebUI: remove Save to Download; docs: tested with OMK, the 6666 fork and TEESimulator, may support other engines, please report engines that do not work\n- [`5f2add8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5f2add8cc4c507f2c7f973f2bd57fc1187072473) Docs: tested with Oh My Keymint and TEESimulator\n- [`f27a63f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f27a63f3cf567a5a41a0da423c6ce4413d1e485a) WebUI: red StrongBox notice (Home, dismissable with an 'I understand' tick; Settings, always)\n- [`e3a183c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e3a183c438f11dfe217975713f457b324f964415) Installer: informational note about the optional Oh My Keymint and OhMyKeymint-webui-addon pair; README says installing both is optional but recommended\n- [`96c9578`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/96c9578cf6a39dd86092fd8dc7ec284114fb51c3) README: prefer qwq233's Oh My Keymint, keep forks supported\n- [`b276ab9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b276ab94a37e1197b14d415b52757ae4403ba663) Add recommended-module card and README section for OhMyKeymint-webui-addon\n- [`e14fc17`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e14fc176036c2f82ad2ed06ac94883bd805ec60e) feat(webui): add read-only props health check on Home tab\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.1-pre.1...v0.4.1-pre.2\n",
       "size": 57757,
       "prerelease": true
     },
@@ -125,7 +125,7 @@
       "version": "v0.4.1-pre.1",
       "versionCode": 411,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.1/rkp-mfr-auto-v0.4.1-pre.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`43a494e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/43a494e82613d397f834c6bcf6b36af2c17ae07d) small fixes on top of omk attestation align\n- [`3c2ec73`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3c2ec7320e19765e64adb603668f997b2cf76d1f) docs: clarify OMK attestation-ID exception\n- [`4e5cc98`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4e5cc98c9e938713ca3859a7ec7d218ef249f55c) Restore detector effectiveness while keeping OMK attestation aligned\n- [`7bee3a2`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/7bee3a2866a7836787909a4944da12989f614663) Align Oh My Keymint attestation IDs with config.toml\n- [`707d777`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/707d7771799800656bd74cab4a1e04a0c5ce6416) fix upstream owners for omk and teesimulator-rs labels\n- [`550c9bd`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/550c9bdeaeca9f8a35bbbc8dc86d0a1aa44a444e) Set ZN pre-filled issue report button from README ZN as completed\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0...v0.4.1-pre.1\n",
       "size": 52110,
       "prerelease": true
     },
@@ -134,7 +134,7 @@
       "version": "v0.4.0",
       "versionCode": 40,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`8ecca1e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8ecca1e7a0f6c3183b5edf3b3cd7b443e453984f) Report issue button checked as completed\n- [`cd82487`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/cd82487f617ea24a873962e2b8d014e41f2a79fa) show real TEE module name and maintainer for variant builds\n- [`852ad8c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/852ad8cb9ff9770e91445b4f59bb2fc0962b9787) make app list scrollable inside fixed layout and add compact sort controls\n- [`912b405`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/912b405de67f30a92166093fb71f523388dad4bb) clean up hot-apply install message and clear Pixel Camera cache only when detected\n- [`dcdc3a9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dcdc3a9e1dfae30731a8ebf849c554a5b30bb167) add force stop and cache clear button for whitelist changes and random non-RKP standby messages\n- [`54c59a7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/54c59a78ebf1ece900704762a507214e9fd80e6d) push runs as canary CI only, improve install messages and module card status emojis\n- [`bbec765`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bbec76598e65e7ef04a86d21493e8fd9b5d0c0a4) add latest-ci and selected-ci options to promote workflow\n- [`b8fb4ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b8fb4ff5cce9f0752099996bcbcb50f8ebd0e9de) require debug log for report issue, smart debug reboot prompt, canary CI naming and promoter workflow\n- [`0efab49`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0efab49ab10d31af612b03523a53abddaccddac7) add pre-filled report issue button and update bug report template\n- [`ca20d92`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ca20d92ab0e344949028c4c5f0e68898e83e7fd3) upload module files directly as versioned CI artifact zip\n- [`3544a95`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3544a9524d285ffcd71dbbc84e7fbaaadf5ee167) detect built-in FolkZygisk, NyaZygisk and YukiZygisk backends\n- [`90dbd8f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/90dbd8fae9e09efa595a873fd62f0a37790f1862) read zygisk module name from module.prop so forks like BreZygisk show right\n- [`2897a56`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2897a569152d4fb322a9df68f19c5ef81686fd53) Fix false-positive keystore module detection\n- [`47307e9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/47307e9d5472bb1619d024684d4a3e5d5aed72d4) Add multi-keystore support, Chinese WebUI, and reliability fixes\n- [`b389e5c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b389e5cba9b5bcdacfb1e820c6e462ab2093ac0d) add read-only conflict check for other modules touching manufacturer props\n- [`c1e0934`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1e0934cc5ee04a26a2fc38bf2a61421c57483cb) skip hot-install when a zygisk setting gets reset, so the module card asks for reboot\n- [`80a2bf7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/80a2bf7d826f9c44cdc9432130bdab3bdc274af8) ask for reboot when an old prop toggle gets reset on update\n- [`ade4547`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ade4547bdcd98a47c618d54c2323c035df988b60) reset old prop toggles at install, add uninstall cleanup\n- [`e10fe9d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e10fe9debc48b24787c762d9fbf3aa24ec41f9a7) hide prop toggles from webui and force them off\n- [`1b509c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b509c017d1970e55f1afb3f6621edf9936b7a79) pixel rom check: match more pixel based roms by their props\n\n...and 3 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.1...v0.4.0)\n",
       "size": 49853,
       "prerelease": false
     },
@@ -143,7 +143,7 @@
       "version": "v0.4.0-pre.8",
       "versionCode": 408,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.8/rkp-mfr-auto-v0.4.0-pre.8.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`cd82487`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/cd82487f617ea24a873962e2b8d014e41f2a79fa) show real TEE module name and maintainer for variant builds\n- [`852ad8c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/852ad8cb9ff9770e91445b4f59bb2fc0962b9787) make app list scrollable inside fixed layout and add compact sort controls\n- [`912b405`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/912b405de67f30a92166093fb71f523388dad4bb) clean up hot-apply install message and clear Pixel Camera cache only when detected\n- [`dcdc3a9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/dcdc3a9e1dfae30731a8ebf849c554a5b30bb167) add force stop and cache clear button for whitelist changes and random non-RKP standby messages\n- [`54c59a7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/54c59a78ebf1ece900704762a507214e9fd80e6d) push runs as canary CI only, improve install messages and module card status emojis\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.7...v0.4.0-pre.8\n",
       "size": 49857,
       "prerelease": true
     },
@@ -152,7 +152,7 @@
       "version": "v0.4.0-pre.7",
       "versionCode": 407,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.7/rkp-mfr-auto-v0.4.0-pre.7.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`bbec765`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bbec76598e65e7ef04a86d21493e8fd9b5d0c0a4) add latest-ci and selected-ci options to promote workflow\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.6...v0.4.0-pre.7\n",
       "size": 46312,
       "prerelease": true
     },
@@ -161,7 +161,7 @@
       "version": "v0.4.0-pre.6",
       "versionCode": 406,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.6/rkp-mfr-auto-v0.4.0-pre.6.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`b8fb4ff`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b8fb4ff5cce9f0752099996bcbcb50f8ebd0e9de) require debug log for report issue, smart debug reboot prompt, canary CI naming and promoter workflow\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.5...v0.4.0-pre.6\n",
       "size": 46313,
       "prerelease": true
     },
@@ -170,7 +170,7 @@
       "version": "v0.4.0-pre.5",
       "versionCode": 405,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.5/rkp-mfr-auto-v0.4.0-pre.5.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`0efab49`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0efab49ab10d31af612b03523a53abddaccddac7) add pre-filled report issue button and update bug report template\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.4...v0.4.0-pre.5\n",
       "size": 45905,
       "prerelease": true
     },
@@ -179,7 +179,7 @@
       "version": "v0.4.0-pre.4",
       "versionCode": 404,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.4/rkp-mfr-auto-v0.4.0-pre.4.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`ca20d92`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ca20d92ab0e344949028c4c5f0e68898e83e7fd3) upload module files directly as versioned CI artifact zip\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.3...v0.4.0-pre.4\n",
       "size": 44151,
       "prerelease": true
     },
@@ -188,7 +188,7 @@
       "version": "v0.4.0-pre.3",
       "versionCode": 403,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.3/rkp-mfr-auto-v0.4.0-pre.3.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`3544a95`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/3544a9524d285ffcd71dbbc84e7fbaaadf5ee167) detect built-in FolkZygisk, NyaZygisk and YukiZygisk backends\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.2...v0.4.0-pre.3\n",
       "size": 44150,
       "prerelease": true
     },
@@ -197,7 +197,7 @@
       "version": "v0.4.0-pre.2",
       "versionCode": 402,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.2/rkp-mfr-auto-v0.4.0-pre.2.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`90dbd8f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/90dbd8fae9e09efa595a873fd62f0a37790f1862) read zygisk module name from module.prop so forks like BreZygisk show right\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.0-pre.1...v0.4.0-pre.2\n",
       "size": 43732,
       "prerelease": true
     },
@@ -206,7 +206,7 @@
       "version": "v0.4.0-pre.1",
       "versionCode": 401,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.1/rkp-mfr-auto-v0.4.0-pre.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`2897a56`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2897a569152d4fb322a9df68f19c5ef81686fd53) Fix false-positive keystore module detection\n- [`47307e9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/47307e9d5472bb1619d024684d4a3e5d5aed72d4) Add multi-keystore support, Chinese WebUI, and reliability fixes\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.9...v0.4.0-pre.1\n",
       "size": 43688,
       "prerelease": true
     },
@@ -215,7 +215,7 @@
       "version": "v0.3.2-pre.9",
       "versionCode": 329,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.9/rkp-mfr-auto-v0.3.2-pre.9.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`b389e5c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b389e5cba9b5bcdacfb1e820c6e462ab2093ac0d) add read-only conflict check for other modules touching manufacturer props\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.8...v0.3.2-pre.9\n",
       "size": 34789,
       "prerelease": true
     },
@@ -224,7 +224,7 @@
       "version": "v0.3.2-pre.8",
       "versionCode": 328,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.8/rkp-mfr-auto-v0.3.2-pre.8.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`c1e0934`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/c1e0934cc5ee04a26a2fc38bf2a61421c57483cb) skip hot-install when a zygisk setting gets reset, so the module card asks for reboot\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.7...v0.3.2-pre.8\n",
       "size": 33659,
       "prerelease": true
     },
@@ -233,7 +233,7 @@
       "version": "v0.3.2-pre.7",
       "versionCode": 327,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.7/rkp-mfr-auto-v0.3.2-pre.7.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`80a2bf7`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/80a2bf7d826f9c44cdc9432130bdab3bdc274af8) ask for reboot when an old prop toggle gets reset on update\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.6...v0.3.2-pre.7\n",
       "size": 33603,
       "prerelease": true
     },
@@ -242,7 +242,7 @@
       "version": "v0.3.2-pre.6",
       "versionCode": 326,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.6/rkp-mfr-auto-v0.3.2-pre.6.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`ade4547`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/ade4547bdcd98a47c618d54c2323c035df988b60) reset old prop toggles at install, add uninstall cleanup\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.5...v0.3.2-pre.6\n",
       "size": 33437,
       "prerelease": true
     },
@@ -251,7 +251,7 @@
       "version": "v0.3.2-pre.5",
       "versionCode": 325,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.5/rkp-mfr-auto-v0.3.2-pre.5.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`e10fe9d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e10fe9debc48b24787c762d9fbf3aa24ec41f9a7) hide prop toggles from webui and force them off\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.4...v0.3.2-pre.5\n",
       "size": 32780,
       "prerelease": true
     },
@@ -260,7 +260,7 @@
       "version": "v0.3.2-pre.4",
       "versionCode": 324,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.4/rkp-mfr-auto-v0.3.2-pre.4.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`1b509c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/1b509c017d1970e55f1afb3f6621edf9936b7a79) pixel rom check: match more pixel based roms by their props\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.3...v0.3.2-pre.4\n",
       "size": 32560,
       "prerelease": true
     },
@@ -269,7 +269,7 @@
       "version": "v0.3.2-pre.3",
       "versionCode": 323,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.3/rkp-mfr-auto-v0.3.2-pre.3.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`eccbb8a`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/eccbb8a8cd04c748b016b87465872f18874310b6) pixel rom check: also catch pixelos and roms with pixel camera preinstalled\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.2...v0.3.2-pre.3\n",
       "size": 32361,
       "prerelease": true
     },
@@ -278,7 +278,7 @@
       "version": "v0.3.2-pre.2",
       "versionCode": 322,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.2/rkp-mfr-auto-v0.3.2-pre.2.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`10b7448`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/10b7448d0991891a16cff8cf4edef35878856025) pixel camera only: detect real pixel or pixel based rom, drop oem/gcam fixed list from whitelist\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.2-pre.1...v0.3.2-pre.2\n",
       "size": 32235,
       "prerelease": true
     },
@@ -287,7 +287,7 @@
       "version": "v0.3.2-pre.1",
       "versionCode": 321,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.1/rkp-mfr-auto-v0.3.2-pre.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`f9c2242`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f9c22421322fe7a0a9faaa49885c49c78e2d6c6a) add roadmap section and docs/roadmap.md\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.1...v0.3.2-pre.1\n",
       "size": 33061,
       "prerelease": true
     },
@@ -296,7 +296,7 @@
       "version": "v0.3.1",
       "versionCode": 31,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1/rkp-mfr-auto-v0.3.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`527dfd8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/527dfd81eacd901589bfd5cd95c38bccc61a9eee) add GPL-3.0 license and module.yaml for KernelSU modules repo\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0...v0.3.1\n",
       "size": 33057,
       "prerelease": false
     },
@@ -305,7 +305,7 @@
       "version": "v0.3.1-pre.1",
       "versionCode": 311,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1-pre.1/rkp-mfr-auto-v0.3.1-pre.1.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`527dfd8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/527dfd81eacd901589bfd5cd95c38bccc61a9eee) add GPL-3.0 license and module.yaml for KernelSU modules repo\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0...v0.3.1-pre.1\n",
       "size": 33061,
       "prerelease": true
     },
@@ -314,7 +314,7 @@
       "version": "v0.3.0",
       "versionCode": 30,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0/rkp-mfr-auto-v0.3.0.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`76c9d43`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/76c9d43ef0cc47be985565f48364f4cdf64805e2) auto-generate commit-linked changelog for pre-releases and full releases\n- [`6bbeea0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/6bbeea0fed6717c241ecc629fd1745c1a8d9a744) remove mobikwik mentions from readme and webui\n- [`4aed68d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/4aed68d6489067acd5499cb27338367f9e6799aa) add issue templates\n- [`658d94d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/658d94d55a2b4f016a47b74fa97c90936a61cacb) credit dlagia and archive his original fix-rkp.sh\n- [`068a487`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/068a487eed4266023571d20a9395eebdfd354e35) update readme for stealth whitelist, stock global mode, gcam auto-detect, and debug logs\n- [`d13686c`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/d13686c012a92d8396bf936c124fbcc5ccdcd4aa) stealth dlclose for user-whitelisted apps and stock global manufacturer option\n- [`f16d6ac`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f16d6ac655ebdde2eedffc38c93aaccecb5160a5) detect unknown or future zygisk providers generically by binaries and daemon\n- [`344224d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/344224d5f7dd377f549585dc8fd594770021cbc7) hot-install webui and scripts without pending update lock when zygisk libs are unchanged\n- [`695086f`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/695086f1d9c8eddaac12c621aad0c7836ba81beb) style log and github buttons to follow webui themes\n- [`fcf96de`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/fcf96de3b9edbe54cce92a02655d06d8476ff0f2) add export log to Download folder button\n- [`2fd70bc`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2fd70bc93755a21b2b5966e21b9671a375e0e751) auto-detect pixel camera and gcam mods by activity and native libs\n- [`23dddc0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/23dddc0ef18160c3c6b0b8c1c44074c191d63dc2) add debug logging toggle, diagnostic snapshot, and github link buttons\n- [`e0498fd`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/e0498fd74a166de91d6a230acac6497b5dcad13c) fix zygisk backend detection, empty whitelist, and restore native rkp prop with inverse zygisk restore\n- [`5d953cc`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5d953cca1a1b2dc3dd64d7d1869c6573f54c8388) always dlclose zygisk library to avoid maps detection\n- [`fcf83c3`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/fcf83c35dc58ad6653d704a3663c88bcc0ef3521) update repo urls for RKP-Mfr-Auto-Match and add editable installed-apps whitelist tab\n- [`d7a68a9`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/d7a68a9bfd4b7caf589305ef94215ee5e07ff547) require zygisk, show backend indicator in module.prop, add waiting for reboot banner\n- [`8bb1d60`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/8bb1d606e325bf41e44fad6016fdcf3173f92c2b) add -fno-threadsafe-statics for APP_STL=none\n- [`67ee236`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/67ee23658263ee5148f0c279a437390640deff90) include sys/types.h before zygisk.hpp\n- [`2d95673`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2d9567362e125f1fbf95acbdcdd38aea07195e53) add zygisk per-app mode with camera exclusions and webui mode switcher\n- [`0235e5b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0235e5b5cbded44a364e6f9cef364fa6ff61bc94) match auto pre-release versioning to vX.Y.Z-pre.N\n\n...and 7 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/commits/v0.3.0)\n",
       "size": 33057,
       "prerelease": false
     },
@@ -323,7 +323,7 @@
       "version": "v0.3.0-pre.18",
       "versionCode": 3018,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.18/rkp-mfr-auto-v0.3.0-pre.18.zip",
-      "changelog": "",
+      "changelog": "### Changes\n\n- [`76c9d43`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/76c9d43ef0cc47be985565f48364f4cdf64805e2) auto-generate commit-linked changelog for pre-releases and full releases\n- [`6bbeea0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/6bbeea0fed6717c241ecc629fd1745c1a8d9a744) remove mobikwik mentions from readme and webui\n\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.17...v0.3.0-pre.18\n",
       "size": 33063,
       "prerelease": true
     },
@@ -332,7 +332,7 @@
       "version": "v0.3.0-pre.17",
       "versionCode": 3017,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.17/rkp-mfr-auto-v0.3.0-pre.17.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.16...v0.3.0-pre.17",
       "size": 33072,
       "prerelease": true
     },
@@ -341,7 +341,7 @@
       "version": "v0.3.0-pre.16",
       "versionCode": 3016,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.16/rkp-mfr-auto-v0.3.0-pre.16.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.15...v0.3.0-pre.16",
       "size": 33072,
       "prerelease": true
     },
@@ -350,7 +350,7 @@
       "version": "v0.3.0-pre.15",
       "versionCode": 3015,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.15/rkp-mfr-auto-v0.3.0-pre.15.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.14...v0.3.0-pre.15",
       "size": 33072,
       "prerelease": true
     },
@@ -359,7 +359,7 @@
       "version": "v0.3.0-pre.14",
       "versionCode": 3014,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.14/rkp-mfr-auto-v0.3.0-pre.14.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.13...v0.3.0-pre.14",
       "size": 33071,
       "prerelease": true
     },
@@ -368,7 +368,7 @@
       "version": "v0.3.0-pre.13",
       "versionCode": 3013,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.13/rkp-mfr-auto-v0.3.0-pre.13.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.12...v0.3.0-pre.13",
       "size": 32027,
       "prerelease": true
     },
@@ -377,7 +377,7 @@
       "version": "v0.3.0-pre.12",
       "versionCode": 3012,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.12/rkp-mfr-auto-v0.3.0-pre.12.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.11...v0.3.0-pre.12",
       "size": 31820,
       "prerelease": true
     },
@@ -386,7 +386,7 @@
       "version": "v0.3.0-pre.11",
       "versionCode": 3011,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.11/rkp-mfr-auto-v0.3.0-pre.11.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.10...v0.3.0-pre.11",
       "size": 30868,
       "prerelease": true
     },
@@ -395,7 +395,7 @@
       "version": "v0.3.0-pre.10",
       "versionCode": 3010,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.10/rkp-mfr-auto-v0.3.0-pre.10.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.9...v0.3.0-pre.10",
       "size": 30819,
       "prerelease": true
     },
@@ -404,7 +404,7 @@
       "version": "v0.3.0-pre.9",
       "versionCode": 309,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.9/rkp-mfr-auto-v0.3.0-pre.9.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.8...v0.3.0-pre.9",
       "size": 30099,
       "prerelease": true
     },
@@ -413,7 +413,7 @@
       "version": "v0.3.0-pre.8",
       "versionCode": 308,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.8/rkp-mfr-auto-v0.3.0-pre.8.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.7...v0.3.0-pre.8",
       "size": 28582,
       "prerelease": true
     },
@@ -422,7 +422,7 @@
       "version": "v0.3.0-pre.7",
       "versionCode": 307,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.7/rkp-mfr-auto-v0.3.0-pre.7.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.5...v0.3.0-pre.7",
       "size": 25970,
       "prerelease": true
     },
@@ -431,7 +431,7 @@
       "version": "v0.3.0-pre.5",
       "versionCode": 305,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.5/rkp-mfr-auto-v0.3.0-pre.5.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.3.0-pre.4...v0.3.0-pre.5",
       "size": 25525,
       "prerelease": true
     },
@@ -440,7 +440,7 @@
       "version": "v0.3.0-pre.4",
       "versionCode": 304,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.4/rkp-mfr-auto-v0.3.0-pre.4.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/v0.3.0-pre.3...v0.3.0-pre.4",
       "size": 23711,
       "prerelease": true
     },
@@ -449,7 +449,7 @@
       "version": "v0.3.0-pre.3",
       "versionCode": 303,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.3/rkp-mfr-auto-v0.3.0-pre.3.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/v0.3.0-pre.2...v0.3.0-pre.3",
       "size": 23326,
       "prerelease": true
     },
@@ -458,7 +458,7 @@
       "version": "v0.3.0-pre.2",
       "versionCode": 302,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.2/rkp-mfr-auto-v0.3.0-pre.2.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/pre-2-93527ad...v0.3.0-pre.2",
       "size": 12741,
       "prerelease": true
     },
@@ -467,7 +467,7 @@
       "version": "pre-3-93527ad",
       "versionCode": 393527,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-3-93527ad/rkp-mfr-auto-pre-3-93527ad.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/pre-1-2eb9feb...pre-3-93527ad",
       "size": 12741,
       "prerelease": true
     },
@@ -476,7 +476,7 @@
       "version": "pre-2-93527ad",
       "versionCode": 293527,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-2-93527ad/rkp-mfr-auto-pre-2-93527ad.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/pre-1-2eb9feb...pre-2-93527ad",
       "size": 12741,
       "prerelease": true
     },
@@ -485,7 +485,7 @@
       "version": "pre-1-2eb9feb",
       "versionCode": 129,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-1-2eb9feb/rkp-mfr-auto-pre-1-2eb9feb.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/v0.3.0-pre.1...pre-1-2eb9feb",
       "size": 12471,
       "prerelease": true
     },
@@ -494,7 +494,7 @@
       "version": "v0.3.0-pre.1",
       "versionCode": 301,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.1/rkp-mfr-auto-v0.3.0-pre.1.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/v0.2.0-pre.2...v0.3.0-pre.1",
       "size": 12408,
       "prerelease": true
     },
@@ -503,7 +503,7 @@
       "version": "v0.2.0-pre.2",
       "versionCode": 202,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.2.0-pre.2/rkp-mfr-auto-v0.2.0-pre.2.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/v0.2.0-pre.1...v0.2.0-pre.2",
       "size": 10669,
       "prerelease": true
     },
@@ -512,7 +512,7 @@
       "version": "v0.2.0-pre.1",
       "versionCode": 201,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.2.0-pre.1/rkp-mfr-auto-v0.2.0-pre.1.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/compare/v0.1.0-pre.1...v0.2.0-pre.1",
       "size": 10650,
       "prerelease": true
     },
@@ -521,7 +521,7 @@
       "version": "v0.1.0-pre.1",
       "versionCode": 101,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.1.0-pre.1/rkp-mfr-auto-v0.1.0-pre.1.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/Najip/rkp-mfr-auto/commits/v0.1.0-pre.1",
       "size": 4021,
       "prerelease": true
     }

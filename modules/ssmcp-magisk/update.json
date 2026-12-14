@@ -7,7 +7,7 @@
       "version": "v0.27.2",
       "versionCode": 272,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/ssmcp-magisk-arm64-with-app.zip",
-      "changelog": "",
+      "changelog": "# SSMCP 0.27.2\n\n## 中文\n\nAndroid 模块现在为每条 sudo 命令分配独立的临时目录。请在提权后的命令中使用 `$TMPDIR`。命令结束后目录自动清理。服务意外中断时，下一次 sudo 会回收已失去锁的临时目录。\n\n跨服务重启的手动更新可以使用 [单个更新目录](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.2/packaging/magisk/README.md#maintenance-files)。确认新版本正常运行或回滚成功后，再释放目录。未完成的更新会保留恢复文件，并阻止重复创建。安装程序不会扫描删除 `/data/adb` 下来源不明的旧备份。\n\nWindows 安装器会在下次成功安装时，重试清理此前被占用且内容未变的已替换程序。未标记的备份和失败回滚文件会保留。\n\nAndroid 管理应用仍为 0.2.9。刷入新模块并重启后，新的临时目录规则生效。\n\n## English\n\nAndroid sudo requests now get separate temporary directories. Use `$TMPDIR` inside the privileged command. SSMCP removes the directory on exit and reclaims abandoned directories on the next sudo request.\n\n[Manual updates](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.2/packaging/magisk/README.md#maintenance-files) that span a publisher restart have one staging slot. Release it after checking the new installation or completing recovery. Unfinished updates keep their rollback files. Older unrecognized backups are left alone.\n\nThe Windows installer retries cleanup of retired, unchanged binaries after a successful installation. Unmarked backups and failed rollback files are preserved.\n\nThe Android manager remains at 0.2.9. Install the updated module and reboot to activate the changes.\n\n[Checksums](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/SHA256SUMS) · [Build manifest](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/RELEASE-MANIFEST.json)\n",
       "size": 12028641,
       "prerelease": false
     },
@@ -16,7 +16,7 @@
       "version": "v0.27.0",
       "versionCode": 270,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.0/ssmcp-magisk-arm64-with-app.zip",
-      "changelog": "",
+      "changelog": "# SSMCP 0.27.0\n\n## 中文\n\n同一账号下的 Agent 现在可以在同一台中继上互相发现、分工和回报进度。收件方下次调用 SSMCP 的 `shell` 或 `receive_file` 时，工具结果会附上新消息。无需轮询，也不会唤醒空闲的 Agent。\n\n在中继的根目录会话中，每次调用运行一条命令。先让负责构建的 Agent 设置昵称，再让另一个 Agent 从列表里复制它的完整地址，替换示例中的地址。\n\n```text\nagent name {\"name\":\"builder\"}\nagent list\nagent send {\"to\":\"ag-0123456789abcdef0123456789abcdef\",\"text\":\"测试已通过，可以开始构建。\"}\n```\n\n- 用 `agent whoami` 查看自己的地址，用 `agent inbox` 主动收信。原有的 `inbox` 仍用于协作邀请和权限申请。\n- 共享同一对话的多个 Agent 或无状态客户端，需每次调用都传入各自独立、固定的私有 `agent_id`。对外只提供 `ag-` 地址。\n- 每封信最多 4096 个 UTF-8 字节，每个地址最多暂存 64 封，每次按发送顺序返回最多 8 封。地址闲置一小时后过期。原生中继重启会清空内存中的地址和消息。重要交接请让对方回信确认。\n\n本次更新包含原生中继、客户端和 ARM64 模块。Android 管理应用沿用 0.2.9。收件箱功能需要升级中继。\n\n## English\n\nAgents on the same account and relay can discover each other and send progress updates. The next SSMCP `shell` or `receive_file` result carries pending messages. Delivery requires a tool call and does not wake an idle agent.\n\nUse `agent whoami` for your public address, `agent name {\"name\":\"builder\"}` to set a display name and `agent list` to find a peer. Run `agent send` with the peer's full address and a message as shown above. Run each command separately at the relay root. Use `agent inbox` for an explicit read. The existing `inbox` command still handles collaboration requests.\n\n- Stateless clients and agents sharing a conversation should pass a different private, stable `agent_id` per agent on every call. Share only the public address.\n- Each address holds up to 64 messages of 4096 UTF-8 bytes each. A tool result carries up to eight messages in order. Addresses expire after one idle hour. Restarting the native relay clears its in-memory mailboxes. Ask for a reply to confirm important handoffs.\n\nUpgrade the relay to enable mail. The native client and ARM64 module ship at 0.27.0. The companion Android manager remains at 0.2.9.\n\n[Protocol and examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.27.0/SKILLS.md#coordinate-agents) · [Checksums](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.0/SHA256SUMS) · [Build manifest](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.0/RELEASE-MANIFEST.json)\n",
       "size": 12024539,
       "prerelease": false
     },
@@ -25,7 +25,7 @@
       "version": "v0.26.0",
       "versionCode": 260,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.26.0/ssmcp-magisk-arm64-with-app.zip",
-      "changelog": "",
+      "changelog": "# SSMCP 0.26.0\n\n## 中文\n\n**升级前请确认谁可以执行 Shell。** 模块的 `/bash` 和原有的 `/bin/sh` 入口现在以 UID 9999 启动 Bash。默认 `auth = \"none\"` 允许任何能执行 Shell 的用户通过 `sudo` 免验证运行任意 root 命令。依赖直接 root 身份的脚本需要相应调整。\n\n- 在 Magisk 或 KernelSU 的「操作 → Bash 与 sudo」里编辑 `/data/adb/ssmcp/shell.toml`。可选强生物识别、锁屏凭据、两者任选或禁用 sudo。免验证例外按程序绝对路径和全部参数匹配，`deny` 禁用所有例外。\n- 交互验证需要 Android 11 及以上，以及使用 Root 模式的 [SSMCP Android 0.2.9](https://github.com/LIghtJUNction/ssmcp/releases/tag/android-v0.2.9)。在悬浮卡片里核对命令，再交给系统验证。缺少兼容应用时，需验证的请求会被拒绝，可点「安装或检查应用」补装。\n- 用 `jq` 处理 JSON，用 `rg` 搜索代码。模块还提供 85 个 BusyBox 工具。个人脚本放在 `~/.local/bin`，该目录位于默认 PATH 末尾。自定义配置会保留。刷入后重启手机，运行 `ssmcp-doctor --json` 检查环境。\n\n**ARM64 下载** · [仅模块，Android 8+](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.26.0/ssmcp-magisk-arm64.zip) · [模块和管理应用，Android 9+](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.26.0/ssmcp-magisk-arm64-with-app.zip)。两种安装包各有更新通道，选一个即可。\n\n## English\n\n**Review who can execute shell commands before upgrading.** Both `/bash` and the existing `/bin/sh` mount now launch Bash as UID 9999. With the default `auth = \"none\"`, anyone who can execute shell commands can use `sudo` to run arbitrary commands as root without confirmation. Update scripts that depend on starting as root.\n\n- Open **Action → Bash & sudo** in Magisk or KernelSU to edit `/data/adb/ssmcp/shell.toml`. Require a strong biometric, the screen lock or either method. Passwordless exceptions match an absolute executable path and every argument. Set `deny` to disable sudo, including all exceptions.\n- Interactive approvals require Android 11 or later and the manager in Root mode. Review the command on a floating card before system authentication. A missing compatible app blocks requests that need approval. Choose **Install or check app** to install it.\n- Use `jq` for JSON, `rg` for search and 85 BusyBox applets for everyday tasks. The default PATH ends in `~/.local/bin`. Existing custom policies are preserved. Reboot after flashing and run `ssmcp-doctor --json` to check the environment.\n\nChoose one ARM64 ZIP. The core supports Android 8 and later. The companion ZIP includes Android manager 0.2.9 and requires Android 9 or later. Each ZIP has its own update feed.\n\n[Module setup](https://github.com/LIghtJUNction/ssmcp/blob/v0.26.0/packaging/magisk/README.md) · [Checksums](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.26.0/SHA256SUMS) · [Build manifest](https://github.com/LIghtJUNction/ssmcp/releases/download/v0.26.0/RELEASE-MANIFEST.json)\n",
       "size": 12022735,
       "prerelease": false
     },
@@ -34,7 +34,7 @@
       "version": "v0.25.1",
       "versionCode": 251,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.25.1/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP 0.25.1\n\n## English\n\n- Compatible native relays and publishers prefer authenticated LAN delivery between two devices on the same private IPv4 subnet. If the direct leg fails, the relay continues from the destination's confirmed offset. Check `transport` and `lan_bytes` in the finished receipt.\n- A temporary outage before a device receives a preparation request can pause a copy without losing its job ID. An authorization denial or an ambiguous result after dispatch does not silently create another device ticket.\n- Native file replacements retain file metadata. Native process output reports truncation while keeping the exit status.\n- The setup guides distinguish publisher configuration, receiver configuration, virtual mount paths, and Android's ordinary and root modes. Refer to the Android download row for the independently published manager version.\n\nSee [file transfers](https://github.com/LIghtJUNction/ssmcp/blob/v0.25.1/docs/file-transfer.md), [configuration paths](https://github.com/LIghtJUNction/ssmcp/blob/v0.25.1/docs/configuration.d.md#paths-and-loading-order) and [platform verification](https://github.com/LIghtJUNction/ssmcp/blob/v0.25.1/docs/platforms.md).\n\n## 简体中文\n\n- 兼容的原生中继与发布端会优先在同一私有 IPv4 子网内尝试经过认证的直传。直传失败时，从目标已确认的偏移量走中继继续传。完成后查看回执的 `transport` 与 `lan_bytes`。\n- 设备收到准备请求之前的暂时故障可以暂停任务并保留原 ID。明确拒绝授权，或下发后回执不明确，都不会悄悄创建新的设备传输票据。\n- 原生小文件替换保留原文件元数据；原生进程输出截断时会显式标记，并保留退出状态。\n- 入门指南区分发布端配置、接收端配置、虚拟挂载路径和 Android 两种运行模式。Android 管理应用独立发版，下载请以 README 的版本为准。\n",
       "size": 2741365,
       "prerelease": false
     },
@@ -43,7 +43,7 @@
       "version": "v0.24.1",
       "versionCode": 2401,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64-with-app.zip",
-      "changelog": "",
+      "changelog": "## SSMCP 0.24.1\n\n- 隧道复用 WebSocket 读取缓冲区，减少传输时的内存分配。\n- Magisk 面板按需读取日志，页面进入后台时暂停轮询，空闲时保留当前视图。\n- Android 管理器 0.2.5 每页显示 24 项，目录、资源和工具均可翻页，工具超过 150 项后仍能查看。安装结果跟随界面语言。\n- 文件系统子命令可直接查看帮助。安装脚本遇到缺失的参数值时会标明对应选项。\n\n## Changes\n\n- Reuse the read buffer for raw and literal WebSocket frames.\n- Load Magisk logs on demand, pause polling in the background and skip unchanged menu updates.\n- Browse Android directories, resources and tools in pages of 24, including tools beyond the previous 150-item limit. Manager 0.2.5 displays installation results in the current language.\n- Show filesystem help before setup and report missing installer option values without consuming the next flag.\n",
       "size": 2745644,
       "prerelease": false,
       "sha256": "sha256:30b386164fb4ec90742ab0c0184ee286f79743824a907640962698b7a397dab0"
@@ -53,7 +53,7 @@
       "version": "v0.24.0",
       "versionCode": 240,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.24.0 — authenticated relay selection\n\n## What changes\n\n- New local CLI: `ssmcp route SOURCE DEST` reports eligible receiver choices, and `ssmcp transfer SOURCE DEST` starts a file copy on the selected receiver. Both source and destination must be visible on that receiver.\n- The chooser prefers an *already configured and trusted* native LAN receiver (`.local` with an actual private/local remote address and private LAN credential) when `[routing].prefer_lan` is enabled. Otherwise it chooses by measured authenticated request latency, breaking ties deterministically.\n- Unavailable, unauthorized and incompatible receivers cannot be selected. The receiving MCP principal must have a **separate consumer grant**; a publisher's credential cannot issue file operations.\n- `ssmcp route login TARGET` supports a dedicated MCP consumer authorization, with `--browser` and `--device-code` options.\n- Existing transfers retain SHA-256 verification, staging, atomic publication, explicit overwrite protection, and recovery behavior. After uncertain submission the CLI will not replay a transfer on another server.\n- Up to 12 candidates can be configured in `[background].targets`. Optional `[routing]` configuration supports `.d` fragments and detects duplicate or unknown keys. `ssmcp --check-config` validates the setting.\n- Updated reference documentation, CLI help, offline tests and platform packaging defaults.\n\n## Practical limits\n\nThe feature uses **local receiver preference**, not a direct publisher-to-publisher P2P data socket or NAT traversal. Both devices still send their file bytes through the chosen receiver. It does not modify an existing root MCP tool connection or grant new permissions. Separate OAuth MCP authorization or an explicitly provisioned LAN account is required before the new CLI can operate.\n\n## Validation\n\nThe isolated three-receiver TLS test completes real file copies with identical SHA-256, exercises a two-receiver LAN preference and failover, verifies a public fallback after LAN receiver failures, and confirms publisher-only authorization cannot be used as an MCP consumer credential. It also checks an absent device fails without writing any file. The test is **not** a real-world LAN or P2P bandwidth benchmark.\n\nSee [routing guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.24.0/docs/routing.md) and [file transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.24.0/docs/file-transfer.md).\n",
       "size": 2584105,
       "prerelease": false
     },
@@ -62,7 +62,7 @@
       "version": "v0.23.1",
       "versionCode": 231,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.23.1/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.23.1\n\n## 设备互传\n\n- 两端和中继均升级后，源设备边读边算 SHA-256，目标设备校验成功后才发布文件。旧设备自动沿用原流程。\n- 传输段随速度在 1–32 MiB 间调整。遇到暂时断线，已开始投递的任务会按目标端确认的位置自动续传，最多重试六次。\n- 新协议下，持续传输的设备互传任务最长可运行六小时。端点连续 15 分钟没有数据进展时凭证失效。公开链接和 `receive_file` 仍为 15 分钟。重启进程或授权过期后需新建任务。\n- `transfer status ID` 分别显示两段隧道的压缩前字节数、实际载荷、压缩块数和重试进度。计费规则不变。\n- Android 管理器和附带管理器的 Magisk 包同步至 0.2.4。\n\n## 传输配置\n\n设备端在 `config.d/30-transfer.toml` 设置压缩和单遍校验。原生中继在自己的 TOML 中设置自动续传、自适应分段、起始大小和单遍校验。默认自动启用。可用 `--check-config` 先检查配置。请先升级程序，再添加配置，重启对应服务后生效。\n\n## Device transfers\n\nUpgraded peers compute SHA-256 in one pass and publish only after verification. Interrupted deliveries retry up to six times from confirmed offsets. Segments adapt between 1 and 32 MiB. Per-leg WebSocket payload counters include HTTP headers and retries, excluding WebSocket framing and TLS.\n\nStreaming copies run for up to six hours with a 15-minute publisher inactivity timeout. Existing authorization limits still apply. Older publishers, public URLs and `receive_file` keep their 15-minute lifetimes. Restarted processes require a fresh job.\n\nPublisher and relay settings are now explicit. Both binaries accept `-F FILE --check-config`. Upgrade before adding the new settings and restart the service after validation.\n\n[Transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.23.1/docs/file-transfer.md)\n",
       "size": 2533736,
       "prerelease": false
     },
@@ -71,7 +71,7 @@
       "version": "v0.22.0",
       "versionCode": 220,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.22.0/ssmcp-magisk-arm64-with-app.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.22.0\n\n## 文件传输自动压缩\n\n升级中继和设备端后，上传、下载、设备互传和 `receive_file` 的设备传输段会自动协商 LZ4。小于 1 KiB 的块直接发送。试压缩至少节省 5% 时才发送压缩块。遇到视频和压缩包等难以继续压缩的内容，发送端会减少尝试次数。旧版端点继续使用原协议。\n\n命令和配置保持不变。续传偏移、进度、计量和 SHA-256 仍按原始文件计算。Android 发布端在成功保存支持的媒体文件后会请求系统刷新媒体库。本版还修复了账户根目录下 `receive_file` 的发现和调用。\n\n## Automatic transfer compression\n\nUpdated native relays and publishers negotiate LZ4 on file channels. Blocks smaller than 1 KiB stay literal. Larger blocks use compression when it saves at least 5%, with less frequent sampling for low-yield data. Existing clients keep working without configuration changes. HTTP ranges, resume offsets, progress, metering and SHA-256 refer to the original bytes.\n\nAndroid publishers request a media scan after a supported media file is committed. The account root again advertises and dispatches `receive_file`.\n\n[Transfer guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.22.0/docs/file-transfer.md)\n",
       "size": 2680528,
       "prerelease": false
     },
@@ -80,7 +80,7 @@
       "version": "v0.21.1",
       "versionCode": 211,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.21.1/ssmcp-magisk-arm64-with-app.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.21.1\n\nAndroid 0.2.1 的 MCP 终端现在可以直接从 ssmcpd 获取精简文本。输入 `ls` 时每行显示一个名称，目录以 `/` 结尾。用 `stat 路径` 查看权限和大小。命令成功时省去退出码，出错时保留错误输出和非零退出码。文件内容与程序输出中的 JSON 保持原样。\n\n文件浏览、管道和旧客户端继续使用结构化结果。中继在完成权限检查、路径处理和虚拟目录合并后再生成终端文本。按量中继根据发给客户端的响应计量。\n\n本版还包含自 v0.21.0 以来的 MCP 协议协商更新与资源共享改动。Android 用户可选择普通模块、附带管理应用的模块，或单独安装 [管理应用 0.2.1](https://github.com/LIghtJUNction/ssmcp/releases/download/android-v0.2.1/ssmcp-android.apk)。\n\n## Compact terminal output\n\nInteractive clients can request plain lines by setting `\"ssmcp.dev/terminal\": \"text\"` in `params._meta` on a `shell` tool call. Listings show one name per line. The relay keeps the original file contents and process streams, including JSON printed by programs. Calls without this preference retain their structured results.\n",
       "size": 2651501,
       "prerelease": false
     },
@@ -89,7 +89,7 @@
       "version": "v0.21.0",
       "versionCode": 210,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.21.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.21.0\n\n## 账号中继上的协作\n\n- 登录后运行 `ls /_users/@demo` 查看练习文件。申请读取 `hello.txt` 或运行内置的 `bin/echo`，经本人确认后生效。测试用户没有登录凭据。练习权限最长 30 分钟，Meter 重启时清空。\n- 用 `request` 申请指定资源，也可以交给所有者选择。用 `invite` 邀请对方访问自己的资源。测试用户只对已确认的路径做检查，默认检查文件信息。可在授权页随时撤销，后续访问会重新检查权限。\n- 用 `ls /_teams` 查看已加入的团队。读者可以浏览和读取，写入者可以建目录、写文件、向 `chat.log` 追加消息。团队目录禁止执行程序。\n- 可创建可撤销的公开只读链接，或通过 `/_shared` 访问受信中继授予指定账号的只读资源。可按服务器、用户和设备查看各自的 `AGENTS.md`。\n\n这些账号功能需要同时更新 ssmcpd 和配套的 Meter。已有设备无需向测试用户开放权限。\n\n## Collaboration on account relays\n\n- Run `ls /_users/@demo` after sign-in. Approve a practice request to read `hello.txt` or run the built-in echo. The two demo identities have no login credentials. Practice grants expire within 30 minutes and clear on Meter restart.\n- Request a path or let the owner select resources. Invite a peer to use your resources and revoke access at any time. A demo invite checks only the approved path and defaults to metadata.\n- Browse team folders under `/_teams`. Writers can create folders, write files and append messages to `chat.log`. Team files cannot be executed.\n- Share a revocable read-only link or mount an identity-bound share from a trusted relay under `/_shared`. Read server, account and device instructions in their respective `AGENTS.md` files.\n\nUpgrade both ssmcpd and Meter for account features. No existing device grant is needed to browse the demo.\n\n[权限与示例 · Access and examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.21.0/docs/access.md)\n",
       "size": 2458744,
       "prerelease": false
     },
@@ -98,7 +98,7 @@
       "version": "v0.20.2",
       "versionCode": 202,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.20.2/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.20.2\n\n## 多中继与设备登录\n\n- Magisk 启动服务后，各中继独立检查身份和授权。首个中继离线、等待指纹确认或等待登录时，已授权的其他中继可以继续发布。\n- 菜单按中继显示在线状态、设备短码、有效期和登录按钮。可以复制、换码或单独重试，切回菜单即可查看进度。短码留在当前菜单会话中。\n- 终端和桌面事件带上中继地址。接收端提供匹配短码的同站链接时，打开链接即可核对设备。旧接收端仍可手动输入。\n- 已有配置、登录记录及服务器信任保留。每个新中继都需要单独确认身份和授权。修改后台目标后请重启服务。中继故障时从另一个已连接的入口继续操作，进行中的命令不会自动重放。\n- 挂载的 shell 支持管道和条件执行。使用前请确认各中继的挂载范围。\n\n## Multiple relays and device sign-in\n\nMagisk starts the publisher independently of each relay's login. A slow or unavailable relay no longer holds up other connections in the Action menu. Each relay has its own status, verification link, copyable short code, expiry and retry action. The CLI and desktop events identify the relay and prefer a validated prefilled link.\n\nExisting settings, trust records and logins are preserved. Authorize each new relay separately and restart the service after changing background targets. Switch to another connected entry point if a relay fails. In-flight commands are never replayed automatically. The mounted shell also supports pipelines and conditional execution.\n\n[Device login](https://github.com/LIghtJUNction/ssmcp/blob/v0.20.2/docs/device-login.md) · [Magisk](https://github.com/LIghtJUNction/ssmcp/blob/v0.20.2/packaging/magisk/README.md)\n",
       "size": 2433789,
       "prerelease": false
     },
@@ -107,7 +107,7 @@
       "version": "v0.20.1",
       "versionCode": 201,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.20.1/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.20.1\n\n## English\n\nThis release adds Network Fabric and the unified filesystem interface. It also ships the atomic login, logout and configuration commands introduced after v0.19.0.\n\n### Release correction\n\nThe v0.20.0 candidate was not published: native macOS tests found that search-only directories incorrectly required read permission. This version uses Darwin search descriptors for traversal and separately opens readable handles for listing. The permission regression also covers directly mounted directories and files inside search-only parents. The original candidate tag remains unchanged.\n\nLinux checks access through `faccessat2` on the selected file descriptor, accounting for POSIX ACLs and the publisher's effective capabilities. Android uses its supported `faccessat` interface through the current thread's descriptor path, after confirming equivalent credentials and capabilities; it never probes the syscall blocked by Android app filters. This corrects shared-storage access without changing exported mode limits. Linux requires kernel 5.8 or newer; macOS search descriptors require macOS 12 or newer.\n\n### Network Fabric\n\nThe existing authenticated MCP shell can discover and use explicitly authorized device exits with `net list`, `info`, `dns`, `test`, `open`, `run`, `fetch`, `status`, `close` and `revoke`. TCP streams travel through the existing HTTPS/WSS receiver and publisher channels. SOCKS5 CONNECT is an authenticated, temporary adapter bound to source-device loopback.\n\nSharing is disabled by default. A publisher must explicitly mount `/network`, authorize source devices, destinations and ports, and enable exit sharing. Requests are bounded by leases, idle timeouts, traffic quotas and connection limits. OAuth, workload grants and resource permissions remain part of every authorization decision. DNS resolves at the exit; validated addresses are pinned for connection, with private and metadata destinations restricted.\n\nTCP forwarding preserves half-close and backpressure. The source, relay and exit report separate application-payload counters, including when one device supplies both ends. Explicit revoke closes active streams and adapters; publisher disconnects invalidate leases. Interrupted TCP connections and child commands are never automatically replayed.\n\n`net fetch` performs verified HTTP/HTTPS GET requests at the exit and can publish large downloads atomically into an authorized mounted file. Existing device-to-device `transfer` moves only the required result. Redirects require a separately authorized fetch. `net run` configures only its child process: curl and HTTPS Git are supported, while another program requires explicit `proxy_aware` acknowledgement. This is a proxy-aware execution interface, not operating-system network isolation for arbitrary programs, hooks or helpers.\n\nNo public proxy port, global proxy setting, traffic obfuscation or new third-party dependency is introduced. UDP, P2P, shared caching, delta transfer and automatic exit selection remain unavailable extension capabilities.\n\nExamples in the root MCP shell:\n\n```text\nnet list\nnet info --via arch-dmit\nnet test --host light --via arch-dmit --target example.com:443\nnet run {\"host\":\"light\",\"via\":\"arch-dmit\",\"cwd\":\"/absolute/project\",\"command\":[\"git\",\"pull\"],\"ttl\":300}\nnet fetch {\"via\":\"arch-dmit\",\"url\":\"https://example.com/archive.tar.gz\",\"output\":\"/transfers/archive.tar.gz\"}\nnet status ID\nnet close ID\n```\n\nSee [Network Fabric](network-fabric.md) and the disabled-by-default [configuration example](../examples/network.toml) for authorization, quotas, counter definitions and operating limits.\n\n### Files, directories and execution\n\nThe resource tree exposes files and directories with Unix-style permission bits. Execute a file using `exec PATH JSON`; inspect it with `stat` or `read`; enumerate directories with `ls`. Skills are ordinary directories containing `SKILL.md`. MCP provider transports remain internal source details.\n\nThe same operation layer serves the online shell, local shell and Linux FUSE mounts. Native file execution is available on Linux and Android; the remote CLI and FUSE currently require Linux. See the [filesystem guide](filesystem.md) for local versus remote execution and token requirements. File execution checks `x`; writes check `w`; directory traversal checks `x`. The access service distinguishes legacy directory-search grants from new executable-file permissions so an upgrade cannot silently grant command execution.\n\n### Upgrade requirements\n\n**v0.20 is a breaking filesystem/configuration release.** Network capability discovery is optional on the existing tunnel, but the separate filesystem revision replaces legacy mount forms and catalog version 1. Update the receiver, its access service and publishers as a coordinated rollout.\n\n- Mounts use native paths or `{ source = \"...\", mode = \"0755\" }`; removed legacy resource categories are not runtime aliases.\n- Mixed filesystem protocol versions are not supported for this rollout. Stage the new configuration and update receivers and publishers together; discovery alone does not demonstrate that file operations are usable.\n- The Android installer converts supported legacy configuration in the main file and its fragments, preserving credentials and custom settings. Ambiguous read-only directory policies require explicit permission migration.\n- Existing OAuth state is retained. Do not widen permissions or enable network sharing as an implicit part of an upgrade.\n\n### Atomic account and configuration commands\n\n`ssmcp login USER@SERVER` saves authorization and exits; ordinary `ssmcp USER@SERVER` still publishes after authorization. `ssmcp auth list --json` enumerates local saved identities and logout history. `ssmcp logout` clears local credentials; new publishers observe that change and close the affected authorization generation.\n\nConfiguration commands provide explicit get/add/set/remove, validation, discovery and candidate generation. Scanning does not execute discovered tools or change configuration. See [CLI management](cli-management.md).\n\n### Build and verification records\n\nThe release manifest identifies the immutable source commit, Rust toolchain, six native builds, Android packager/NDK and asset hashes. Published installers are checked against the exact version before promotion to `latest`. Local validation covers real TLS streams, file operations, revocation, quotas, process cleanup and reconnect behavior using isolated receivers and publishers. Live deployment verification is recorded separately.\n\n## 简体中文\n\n本版新增 Network Fabric，并统一文件、目录与执行接口，同时包含 v0.19.0 之后的原子化登录、退出登录和配置管理命令。\n\n### 发布修正\n\nv0.20.0 候选版本未发布：macOS 原生测试发现，仅有搜索权限的目录被错误要求具备读取权限。本版以 Darwin 搜索句柄处理路径遍历，列目录时单独打开可读句柄，并补充直接挂载目录及搜索目录内文件的回归覆盖。原候选标签保持不变。\n\nLinux 和 Android 改为通过固定文件描述符向内核查询实际访问权限，计入 POSIX ACL 和能力，修正 Android 共享存储被错误显示为 `0000` 的问题。Android 先核实身份与能力一致，再使用系统支持的权限接口，避免触发应用环境对新系统调用的拦截。导出 mode 的限制继续生效。Linux 要求 5.8 或更新内核，macOS 目录搜索要求 macOS 12 或更新版本。\n\n### 网络资源\n\nAI 可直接通过已有 MCP shell 调用 `net list/info/dns/test/open/run/fetch/status/close/revoke`，按明确授权选择出口设备。原生 TCP 使用已有 HTTPS/WSS 隧道；SOCKS5 CONNECT 只在需要时创建带临时密码的本地回环适配器。\n\n共享默认关闭。出口策略限定设备、目标地址、端口、期限、流量和并发数，并与 OAuth、WAG、资源权限共同生效。DNS 在出口解析，连接只使用已验证地址，默认限制内网、链路本地地址和云元数据访问。连接支持半关闭、背压、分别统计入口/中继/出口流量；同一节点承担入口和出口时也分别统计。\n\n撤销授权会关闭连接与适配器。断线后需要新租约，不自动重放 TCP 数据或命令。日志记录操作与连接元数据，不记录通信正文或临时代理密码。网络请求不会因出口失败而切换到源设备自身网络。\n\n`net fetch` 在出口完成 HTTP/HTTPS GET 下载，支持流式写入授权的原生文件，再通过已有 `transfer` 直接传到目标设备。`net run` 仅设置子进程代理，支持 curl 和 HTTPS Git；其他程序需要明确声明能正确使用代理。它不为任意程序、Git hook 或辅助进程提供操作系统级网络隔离。\n\n未新增公网代理端口、全局代理配置、协议伪装或第三方依赖。UDP、P2P、共享缓存、增量传输和自动出口调度仅保留能力扩展位置。\n\n### 文件系统与升级\n\n资源统一为文件和目录，使用 `r/w/x` 权限。使用 `exec PATH JSON` 执行文件，使用 `stat/read` 检查文件，使用 `ls` 列目录；Skill 是包含 `SKILL.md` 的普通目录。本地 shell、在线 shell 与 Linux FUSE 使用相同操作语义。\n\n**v0.20 的文件系统与配置格式存在破坏性变更，需要服务端、权限服务和客户端配套升级。** 本次部署不支持混用新旧文件系统协议，应先校验新版配置，再配套更新各端；能发现设备不代表该设备的文件操作已可用。\n\n挂载改为原生路径或 `{ source = \"...\", mode = \"0755\" }`。Android 安装器迁移支持的旧配置及 `.d` 片段，保留认证和自定义设置；有歧义的只读目录权限需要明确迁移。升级不会隐式启用网络出口，也不会把旧的目录搜索权限扩大成执行权限。\n\n登录、退出登录、历史枚举、配置检查和扫描均有独立命令。详见[文件系统使用说明](filesystem.zh-CN.md)、[CLI 管理](cli-management.zh-CN.md)、[本地与远端挂载](mcpfs.zh-CN.md)及[网络说明](network-fabric.zh-CN.md)。发行清单记录准确源码、构建平台和 SHA-256；版本提升为 latest 前会核验指定版本的安装器。\n",
       "size": 2406603,
       "prerelease": false
     },
@@ -116,7 +116,7 @@
       "version": "v0.19.0",
       "versionCode": 190,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.19.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.19.0\n\n## 设备码登录\n\n新设备可以显示短码，在已登录的手机或电脑上确认后完成授权，无需本机浏览器回调。普通连接在服务端支持时优先使用设备码，也可显式运行：\n\n```sh\nssmcp --device-code your-name@mcp.example.com\n```\n\n`--browser` 选择原有本机浏览器授权。已有凭据继续复用和续期，后台模式不发起交互登录。Android Action 菜单使用同一设备流程。\n\n设备码有效期为 10 分钟，支持拒绝、取消和一次性兑换。客户端遵守轮询间隔与退避要求，秘密设备码不输出到终端。此功能需要同时更新 Meter；独立站和托管账号入口分别复用各自的登录会话。\n\n[设备码登录说明](device-login.md)\n",
       "size": 2131418,
       "prerelease": false
     },
@@ -125,7 +125,7 @@
       "version": "v0.18.4",
       "versionCode": 184,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.4/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.18.4\n\n## 文件引用兼容性\n\n旧版按字符白名单校验平台文件标识符，可能在下载前拒绝已经展开的文件引用。本版将 `file_id` 视为不透明来源元数据，限制长度为 4096 字节，不再要求特定字符格式。常规文件 ID 在传输回执中保持可读；其他值以 SHA-256 指纹记录，避免回显本地路径、控制字符或签名 URL。\n\n该标识符不参与授权、源地址选择或目标路径解析。未展开的文件参数仍会被拒绝。HTTPS、证书验证、SSRF 防护、挂载权限、覆盖规则、8 GiB 上限和文件完整性校验保持不变。\n\n新增对非标准标识符、元数据脱敏和超长输入的回归用例，以及通过真实 MCP 和发布端接收带非标准标识符文件的集成用例。实际平台文件引用的兼容性以部署后的端到端验收为准。\n\n[文件传输说明](file-transfer.md#receive-a-chatgpt-file)\n",
       "size": 2113529,
       "prerelease": false
     },
@@ -134,7 +134,7 @@
       "version": "v0.18.3",
       "versionCode": 183,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.3/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.18.3\n\n## ChatGPT 文件接收说明与错误恢复\n\n`receive_file` 的工具描述明确区分客户端输入和服务器参数：客户端要求本地路径时，传入现有文件的绝对路径；客户端提供文件选择器或引用输入时，选择对应文件。ChatGPT 随后通过 `openai/fileParams` 提供包含 `download_url` 和 `file_id` 的文件对象。\n\n服务器收到未展开的文件 ID、本地路径或缺少必要字段的对象时，会指出文件输入尚未由客户端展开，并提示正确调用方式。非法文件标识符也提供重新选择文件的步骤。错误消息不回显输入内容或签名下载地址。\n\n自带操作指南和[文件传输文档](file-transfer.md#receive-a-chatgpt-file)同步说明两层参数，避免把模型侧的文件 ID 填入要求本地路径的字段。现有 HTTPS、证书、地址、挂载权限、文件大小和 SHA-256 校验继续生效。\n\n## 兼容与验证\n\n接收端保留原有结构化文件协议；发布端无需新增权限或修改配置。增加未展开输入、必要字段类型及错误内容脱敏回归，覆盖真实 MCP 调用拒绝后不创建传输任务的行为。\n\n真实 ChatGPT 文件输入已通过当前 0.18.2 接收端送达 Android 手机：343,412 字节，原图 SHA-256 与手机文件一致。该结果验证正确客户端输入的传输路径；本版修正调用说明与错误恢复，不将此前的调用失败描述为已确认的传输协议故障。\n",
       "size": 2113491,
       "prerelease": true
     },
@@ -143,7 +143,7 @@
       "version": "v0.18.2",
       "versionCode": 182,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.18.2/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.18.2\n\n## 按模块拆分配置\n\n本版支持与主配置相邻的 `.d` 目录：`config.toml` 对应 `config.d/`，`-F work.toml` 对应 `work.d/`。主文件先加载，再按文件名读取目录内非隐藏的普通 `*.toml` 文件。子目录、符号链接和其他后缀不参与加载；将片段改名为 `.toml.disabled` 即可停用。\n\n模块通过现有 `resources`、`mounts` 和 `imports` 声明接入。所有相对路径仍以主配置所在目录为基准。重复显式配置报出冲突文件；同一 host 的不同字段可以分散在不同片段，单个命名 resource 保持完整定义，imports 按顺序追加。\n\n普通发布端和 Magisk 发布端会检测片段的增删改名与内容变化，每 500 ms 采样一次，连续两次一致后更新挂载。无效配置保留最后有效挂载；连接参数和设备名变更需要重启。系统级 systemd 服务使用私有运行时快照，重启时读取最新配置。\n\n[目录规则、冲突处理和示例](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/configuration.d.md)\n\n## 配置检查与 Magisk 同步\n\n跨平台命令 `ssmcp -F FILE --check-config` 校验配置结构并列出来源文件，检查过程不执行资源，也不发起登录。主配置编辑器按组合结果校验，保存时保留片段文件。\n\nMagisk 模块在 `/data/adb/ssmcp/config.d/` 创建权限为 `0700` 的目录，升级保留现有片段。Action 菜单识别片段内的连接与设备名称；服务器身份确认绑定当时的主文件和片段快照，配置变化后需重新确认当前身份。\n\n## 设备间文件传输\n\n本版沿用 v0.16.0 提供的设备间复制：在根 MCP shell 中调用 `transfer 源路径 目标路径`。数据由源设备经接收端流式转发到目标设备，文件内容无需进入模型沙箱或 MCP JSON。\n\n用 `transfer status ID` 查询进度，状态为 `complete` 时目标已完成长度、SHA-256 校验和发布。暂停任务可在原传输状态有效时通过 `transfer resume ID` 继续；服务重启后重新创建任务。默认不覆盖已有文件。\n\n[设备互传、恢复条件和权限](https://github.com/LIghtJUNction/ssmcp/blob/v0.18.2/docs/file-transfer.md#copy-between-connected-devices)\n\n## 验证记录\n\n正式构建、发布和六台设备安装结果见[发布验证记录](https://github.com/LIghtJUNction/ssmcp/blob/64bba43b4a32e84a76300ece79ca7d39a9059277/docs/validation-0.18.2.md)。本说明描述功能和使用规则。\n\n## 发布记录\n\n冻结源码为 6493b0ef2af1a074a5883ac71b2fdfffd7b81c46。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48296325416)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n\n六台在线设备及两个独立接收端均已升级到 0.18.2，Magisk 模块版本为 v0.18.2 / 1802，AUR 两个包为 0.18.2-1。真实设备互传的结果、一次手机源文件准备失败与原文件重试成功的记录，均见上述验证报告。\n",
       "size": 2113313,
       "prerelease": false
     },
@@ -152,7 +152,7 @@
       "version": "v0.17.0",
       "versionCode": 170,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.17.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.17.0\n\n## 通过 MCP 接收 ChatGPT 文件\n\n本版新增独立的 `receive_file` 工具。ChatGPT 把已上传、已选择或工具返回的文件引用交给 SSMCP，接收端从临时 HTTPS 地址下载，再通过设备现有连接投递到明确授权的原生挂载目录。模型沙箱无需访问 SSMCP 上传接口，手机与电脑也无需开放入站端口。\n\n文件内容留在数据通道中，MCP 仅传递文件引用、目标路径、任务编号、进度与回执。下载与投递在后台进行，沿用 `transfer status/list/resume/cancel` 管理任务。\n\n## 文件完整性与授权\n\n接收端先检查目标权限、路径、只读状态和覆盖规则，再下载文件；投递时重新检查。文件流写入私有临时存储，计算字节数与 SHA-256，再交给现有上传接口校验与原子发布。默认不覆盖已有文件。\n\n调用方可以给出预期大小与摘要。没有预期摘要时，回执只表明已计算摘要并验证投递过程，不声称已与原始来源独立比对。任务仍绑定创建它的账号和确切访问凭证，不能凭任务编号绕过 WAG、目录权限或口令锁。\n\n来源必须是 HTTPS 443 地址。实现拒绝私网与保留地址、URL 用户信息、片段与重定向，检查解析结果并固定实际连接地址，验证 TLS 证书。签名 URL 与调用者凭据不会进入普通进度回执，也不会转发为来源站点的鉴权信息。\n\n## 使用与兼容\n\n`receive_file` 需要本版接收端和目标发布端。旧的 HTTPS 上传下载与设备间复制接口保持兼容。新工具使用 OpenAI 官方 `openai/fileParams` 元数据，通用 MCP files 扩展仍处草案阶段，当前版本保持原有能力声明。\n\n只有平台可提供的实际文件引用可以传入；本地路径或文件 ID 还需要平台解析成临时下载地址。临时地址过期后需要新引用。更新服务端与客户端后，连接平台若缓存旧工具目录，仍须刷新工具发现。服务器测试通过与 ChatGPT 实际注入文件参数分别验收。\n\n[使用方法、状态与恢复条件](https://github.com/LIghtJUNction/ssmcp/blob/742bd574e823cc1d6f63357dabd9b656d8c66ee9/docs/file-transfer.md#receive-a-chatgpt-file) · [OpenAI 文件参数规范](https://developers.openai.com/plugins/reference#file-apis)\n\n## 验证范围\n\nRust 测试覆盖输入结构与网络边界；`tests/receive-file.py` 使用真实隔离接收器、发布端及固定提交的公开 HTTPS 文件，检查工具元数据、落盘摘要、中文路径、默认不覆盖、摘要/大小不符、只读与路径保护和任务身份隔离。原有 URL 与设备复制测试作为回归门槛。\n\n正式构建、安装、两站部署及在线客户端升级的实际结果，以对应发布清单和验证记录为准。\n\n## 发布记录\n\n冻结源码为 742bd574e823cc1d6f63357dabd9b656d8c66ee9。六个原生平台均已完成[构建与原生测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/48201304295)，Android 模块使用同一源码。18 份制品的大小、SHA-256 与构建身份记录在 RELEASE-MANIFEST.json。\n\nLinux 构建包含真实隔离接收器和发布端之间的公网 HTTPS 文件接收、原有上传下载及设备间复制回归。更新过程中保留现有配置、凭据与权限；服务重启会重建连接，进行中的内存任务须重新创建。\n\n## 安装与在线验收结果\n\n六个平台的[公开安装器验证](https://github.com/LIghtJUNction/ssmcp/actions/runs/48203146865)全部通过。两个独立接收端、六个在线发布客户端、Android 模块及 Omarchy 插件均已升级；运行中二进制的版本和 SHA-256 与正式制品一致。AUR 的 ssmcp 与 ssmcp-bin 均已公开更新为 0.17.0-1。\n\n在线测试通过两个接收端到 Linux 目录、Standalone 到 Android 下载目录的三条文件接收路径，均检查实际落盘字节与摘要并清理测试文件。ChatGPT 新增文件参数工具需要刷新连接器工具目录后在新会话启用，本次会话的自动文件引用注入尚待该步骤验收。\n\n[完整验证记录](https://github.com/LIghtJUNction/ssmcp/blob/77a034766e5bc95dcd2851fa98d037fba5ef1bac/docs/validation-0.17.0.md)\n",
       "size": 2085723,
       "prerelease": false
     },
@@ -161,7 +161,7 @@
       "version": "v0.16.0",
       "versionCode": 160,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.16.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.16.0\n\n## 在设备之间复制文件\n\n本版新增根 MCP shell 的 `transfer` 命令。文件已经位于连接的电脑、手机或服务器上时，接收端可以把源设备的下载流转入目标设备的上传流。MCP 只传递任务编号、进度和结果；文件数据通过已有发布连接传输。\n\n```text\ntransfer /_hosts/light/transfers/video.mp4 /_hosts/phk110/transfers/video.mp4\ntransfer /_hosts/phk110/transfers/recording.mp4 /_hosts/light/transfers/recording.mp4\ntransfer status ID\ntransfer list\ntransfer resume ID\ntransfer cancel ID\n```\n\n包含空格的路径与覆盖选项使用 JSON：\n\n```text\ntransfer {\"source\":\"/_hosts/light/transfers/演示 视频.mp4\",\"destination\":\"/_hosts/phk110/transfers/演示 视频.mp4\",\"overwrite\":false}\n```\n\n创建命令立即返回后台任务。初始响应丢失后，可以用 `list` 找回任务；网络请求中断后，`resume` 先读取目标端实际保存的偏移，再请求源文件的对应范围。调用方以 `status: \"complete\"` 判断成功。`offset` 是目标端确认的字节数；`transferred_bytes` 是流读取计数，恢复时可能包含重传字节。\n\n## 保留现有文件保护与授权\n\n目标文件在长度和 SHA-256 校验通过后原子发布。默认拒绝覆盖；显式覆盖也会检查目标是否被其他写入者改动。取消未完成任务会清理临时上传；如果目标已经完成发布，任务报告完成并保留文件。\n\n任务绑定账号和创建它的确切访问凭证。源读取、目标创建或写入、父目录权限、只读挂载、口令锁和 WAG 工作负载策略继续通过原传输接口检查。另一个工作负载或同账号的另一枚令牌不能查询、继续或取消该任务。\n\n## 升级与恢复边界\n\n设备间编排运行在 `ssmcpd` 接收端。支持原 `upload` / `download` 协议的 v0.14.1、v0.15.0 发布客户端可继续使用；现有 URL 上传下载接口保持兼容。文件必须位于明确配置的原生挂载，单文件上限仍为 8 GiB。\n\n任务保存在内存中，绝对有效期为 15 分钟。网关最多保留 1,024 条任务记录，每个账号最多 64 条；容量不足时可提前移除较早的终态记录。接收端重启会丢失任务，发布端重启会使相应传输票失效，需要创建新任务。网络请求中断后的恢复使用原任务与原凭证。\n\n## 验证\n\n`tests/device-transfer.py` 启动两个真实发布端与独立 TLS 接收端，覆盖 17 MiB 双向复制、空文件、中文路径、目标保护、任务隔离、响应丢失以及取消。64 MiB 故障场景在传输途中暂停源发布端，检查暂停状态和恢复后的完整内容。添加 `--meter` 可验证真实 Meter 的 WAG 路径授权、不同凭证隔离和父目录限制。\n\n原有 `tests/file-transfer.py` 同时覆盖 URL 上传下载、偏移恢复、校验失败、并发目标变更和访问权限回归。运行方式、状态字段和恢复条件见[文件传输指南](file-transfer.md)。正式制品与安装器验证结果以本版发布清单和验证记录为准。\n\n本地最终 Rust 验证为 130 项通过、0 项失败、1 项忽略，严格 Clippy 和二进制构建通过。分组命令、运行时序及验证边界见[设备传输验证记录](validation/device-transfer-2026-12-09.json)。本版同时包含句柄级 Windows 文件身份修复；Windows x64、ARM64 的实际运行结果以正式构建记录为准。\n",
       "size": 2083320,
       "prerelease": false
     },
@@ -170,7 +170,7 @@
       "version": "v0.14.1",
       "versionCode": 141,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.14.1/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.14.1\n\n## Native HTTPS file transfers\n\nThe root resource shell now accepts `upload` and `download` for an explicitly mounted native file on one of your devices. The MCP call returns a short-lived, single-file capability URL. File bytes then travel directly through the existing HTTPS publisher tunnel, without base64 data in tool arguments.\n\n- Uploads declare an exact byte count and SHA-256 digest. Files remain under a hidden temporary name until both checks pass.\n- `PUT` accepts `Upload-Offset` for continuing an interrupted upload; `HEAD` reports the current offset and completion state.\n- Downloads return their size and SHA-256 digest and support one HTTP byte range per request.\n- A transfer supports up to 8 GiB and expires after 15 minutes. Receiver or publisher restarts require a fresh transfer.\n- Creating a file is the default. Replacing an existing file requires `overwrite: true`; detected changes to that target reject the commit.\n- Each HTTP use rechecks the original authorization, resource permissions and locks. Transfer URLs do not expose the original MCP bearer.\n- Transfers are limited to the authenticated account's own device paths. Shared-user projections and arbitrary OS paths are rejected.\n- Existing small text and base64 file operations remain available.\n\nSee [file transfer usage](../file-transfer.md) for commands, resumable-upload examples, limits and cancellation behavior.\n\n## Packaging\n\nThis version includes the client, receiver, Android arm64 module and updated Omarchy version metadata. Update both the receiving `ssmcpd` and publishing `ssmcp` processes to enable direct file transfers.\n\n## Release validation\n\nThe v0.14.0 candidate was not published. This patch keeps the same transfer protocol and corrects the Windows cancellation-test fixture to observe the open file directly instead of cached directory metadata. Native release checks retain all assertions and expose their original panic output for diagnosis.\n\n## Verified build\n\nSource: `24b00d303dd84d0e8652163e8fcda67f5f716a66`. All six native targets passed the [official release build](https://github.com/LIghtJUNction/ssmcp/actions/runs/48134469765). The Android arm64 module uses the same frozen source. Local acceptance also passed 126 library tests and 16 native HTTPS/Meter transfer checks.\n",
       "size": 2080675,
       "prerelease": false
     },
@@ -179,7 +179,7 @@
       "version": "v0.13.4",
       "versionCode": 134,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.4/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.13.4\n\n本版为原生文件资源加入按字节分页读取和追加写入，适合两个会话各自保存读取进度、轮流向同一日志追加记录。实现沿用现有路径保护和资源权限，不需要为每次文件操作启动设备上的 shell 进程。\n\n## 只读取新增内容\n\n```text\nread {\"path\":\"/_hosts/DEVICE/files/conversation.txt\",\"offset\":0,\"limit\":65536}\n```\n\n指定 `offset` 或 `limit` 后，返回结果在 `text` 或 `base64` 之外包含 `offset`、`next_offset`、`size` 和 `eof`。每个读取方保存自己的 `next_offset`，下一次从该字节位置继续。单次上限为 256 KiB，完整文件可以更大；不指定这两个参数时，保留原有整文件读取行为和返回格式。\n\n文本分页不会把 UTF-8 字符截断成乱码。遇到页尾跨界字符时，本页停在前一个完整字符之后；页长不足以容纳下一个字符、起点落在字符中间或内容不是有效 UTF-8 时会报错。二进制内容可选择 `\"encoding\":\"base64\"`。字节偏移不能按汉字或字符数量计算。\n\n`eof` 只表示读到了本次调用开始时观察到的文件大小，之后仍可能追加内容。起点超过当前文件大小会报错。偏移不代表文件版本，轮换、替换或修改旧内容后，需要检查文件并重新确定起点。\n\n## 向已有文件追加记录\n\n```text\nappend {\"path\":\"/_hosts/DEVICE/files/conversation.txt\",\"text\":\"B: PHONE-1208-001 已收到。\\n\"}\n```\n\n`append` 使用操作系统的追加模式，将提供的字节写到已有普通文件末尾。每次可以提供 `text` 或 `base64` 中的一项，负载最多 256 KiB。它不自动创建文件，也不自动补换行。成功结果包含 `status: \"appended\"`、`bytes_written` 和写入后观察到的 `size`；其他写入方可能已继续追加，因此 `size` 不是本条记录专属的结束位置。\n\n该命令经过现有设备转发与用户资源权限检查，要求写权限；只读挂载、只读包装资源和内置指南仍拒绝写入。文件类型和路径边界检查继续生效，不通过符号链接绕开挂载限制。实现与测试见[原生文件操作](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.4/src/config/native.rs)及[回归用例](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.4/src/config/native/tests.rs)。\n\n追加不提供“恰好一次”投递。超时或部分失败时，文件中可能已经写入字节；建议为消息保留唯一标识，先检查日志再决定是否重试。它也不会阻止编辑器用旧的整文件缓冲区覆盖新内容。多人使用 MT 等编辑器时，应在保存前刷新，并协调整文件修改。\n\n## 手机入口与剪贴板指南\n\n[操作指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.4/SKILLS.md)补充了已连接 Android 手机的设备核对、截图或 UI dump、直接调用已发现的手机 shell，以及前台 Termux 剪贴板操作。指南要求按实际挂载和工具结构调用，并检查实际输入结果。此项更新是使用说明，没有新增手机录屏、编辑器同步或后台剪贴板服务。\n\n## 升级与验证范围\n\n使用跨设备文件资源时，相关发布端和接收端都需要支持新增命令。按平台下载本版安装包，并用发布页的 `SHA256SUMS` 校验。`RELEASE-MANIFEST.json` 记录冻结源码与各平台产物的来源。Android 模块版本为 `v0.13.4`，versionCode 为 **1304**。\n\n功能提交 [d6a01ae](https://github.com/LIghtJUNction/ssmcp/commit/d6a01ae14f88bb37328f4d27f8895c01105938c8)的 [Linux CI](https://github.com/LIghtJUNction/ssmcp/actions/runs/47892407173)已通过：常规 Rust 测试 **107 项通过、0 项失败、1 项忽略**，包含本版新增的 9 项原生文件回归；专用多目标 TLS 测试另行通过。新增用例覆盖大文件分页、UTF-8 边界、EOF 与截短、多个挂载同时追加、只读限制、路径及文件类型拒绝等情况。\n\n本版还为可移植协议和 HTTPS 转发夹具加入分页与追加断言。冻结标签的六平台构建会分别运行 Rust 测试和可移植协议检查，Linux 构建另运行 HTTPS 与后台多目标检查；其结果以对应的 [release 工作流](https://github.com/LIghtJUNction/ssmcp/actions/workflows/release.yml)及产物清单为准。需要 Meter 的用户资源访问端到端夹具已补充 append 的只读拒绝断言，本次 Linux CI 未运行该夹具；手机开机、息屏及切换网络的完整生命周期也不属于本次验证结果。\n",
       "size": 2024299,
       "prerelease": false
     },
@@ -188,7 +188,7 @@
       "version": "v0.13.3",
       "versionCode": 133,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.3/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.13.3\n\n本版汇总 v0.12.20 之后的资源访问、多站后台发布、Android 模块和 Omarchy 更新。v0.13.0、v0.13.1 保留为原有 Android 预览版本。\n\n## Windows 测试清理修正\n\nv0.13.2 在正式发布前因 Windows 测试清理失败而停止，原 tag 保留用于追溯。本版调整[只读目录测试](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/proxy/meta.rs)的清理顺序：先释放测试持有的目录句柄，再删除临时目录。测试继续执行原有读写断言，没有跳过用例或改变运行时的只读权限判定。\n\n## 用户资源与访问权限\n\n- 新增 `/_users` 用户资源入口，可通过明确的用户、设备和资源路径共享内容。\n- 支持 Linux 风格权限、指定用户共享和口令锁。公开连接名只影响名称可见性，资源访问仍单独检查权限。\n- 挂载可设置 `read_only`，只读上限同时约束子挂载；分享权限和口令解锁不会放宽这个限制。\n- 分享、修改权限和口令操作通过本站登录页面完成人工确认，口令不经过 agent 的工具参数。\n\n配置与使用方法见[资源访问指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/docs/access.md)。账号页面和人工确认需要配套部署的 Meter。\n\n## 多站后台发布与设备管理\n\n`background.targets` 支持由一个进程同时发布到多个接收端。每个目标独立维护授权、连接池、挂载重载和重试；某个站点离线或重启时，其余站点继续工作。原有单目标 `background.target` 配置继续可用。\n\nAndroid 模块按手机型号生成并保存默认设备名，保留自定义名称。Action 菜单提供配置、状态、服务器信任、启动和升级操作，并区分全部连接、部分连接和全部断开。\n\nOmarchy 编辑器更新后端路径选择、TOML 编辑与提示、全部目标展示，以及只读状态的查看和修改。系统级配置编辑继续通过 Polkit 授权。\n\n## 会话与连接修复\n\n会话名额用尽时，接收端回收该用户最久未使用的空闲会话，保护正在执行、排队及其他用户的会话。[会话名额回归](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/tunnel/server/access.rs)还覆盖已保存上下文及其账号、客户端绑定。\n\n修复复用 HTTP 通道空闲约 30 秒后被发布端关闭的问题。调整仅作用于内部已认证的发布端隧道，公网入口的超时设置保持不变。[连接回归](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/proxy.rs)使用同一个 HTTP 连接，实际等待 31 秒后再次请求。完全中断的操作不会自动重放。\n\n### 活跃命令保留原会话状态\n\n未接入 Meter 的接收端现在为自己处理的目录和跨设备命令续期。命令执行期间持续维护目录会话的活动时间；已绑定到发布端的根会话则通过原通道、原 MCP 会话，在限定时间内尝试标准 `ping`，保留原工作目录及 `enter` / `exit` 的返回状态。\n\n续期只覆盖正在执行的命令：完成时记录最后活动时间并停止，取消时也随之结束，不留下空闲会话的后台定时保活。错误账号或端点不能借此续期，也不会创建替代会话或重放真实工具操作。真正空闲的会话仍按原规则过期。\n\n[会话活动回归](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/tunnel/server/hosts/ttl_tests.rs)覆盖活动续期、账号和端点隔离、无响应发布端及空闲过期。[长操作回归](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/tunnel/server/hosts/ttl_tests/long.rs)分别将受控时钟推进 **390 秒**和 **3690 秒**，让尚未完成的工具调用跨过五分钟和一小时阈值。两项测试在旧实现上失败，修复后通过：命令完成后保留原工作目录和返回状态，工具只执行一次，后续真正空闲时仍会过期。这是模拟时间回归，不是持续一小时的实机运行记录。\n\n## 安装与升级\n\n原生平台包提供 `ssmcp` 发布端和 `ssmcpd` 接收端；Linux 包另附 systemd 与 Omarchy 文件。按操作系统及架构选择下载，使用本页 `SHA256SUMS` 校验；`RELEASE-MANIFEST.json` 记录源码与产物来源。\n\nAndroid 使用 `ssmcp-magisk-arm64.zip`，versionCode 为 **1303**。在模块管理器中覆盖安装并重启，再打开 Action 检查配置、信任和连接状态。普通升级保留配置、登录和已批准的服务器身份，无需重新初始化。\n\n账号、OAuth、网页文档和计费由独立项目 [Meter](https://github.com/LIghtJUNction/meter) 部署，SSMCP 平台包不包含 Meter 二进制。启用相关资源访问页面时，需要配套版本的接收端与 Meter；升级顺序见资源访问指南。\n\n## 验证范围\n\nLinux 主机上的格式检查与 Clippy 检查通过。常规 Rust 测试 **98 项通过、0 项失败**，包含本轮 10 项会话续期回归；另 1 项需要受控 TLS 对端的测试在常规批次中忽略，已由专用夹具在两个场景中分别运行通过。同一 HTTP 连接的 31 秒空闲回归使用真实等待，其余长会话阈值测试使用受控时钟。\n\n本版二进制的以下协议夹具均已在 Linux 主机通过：\n\n- [可移植协议](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/portable-smoke.py)：发布端、接收端和本地资源的端到端操作。\n- [服务器信任](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/server-trust.py)：批准服务器身份前不发送 HTTP 请求。\n- [LAN](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/lan-tunnel.py)：账号隔离、身份固定、挂载和即时撤销。\n- [HTTPS](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/https-tunnel.py)：发布、导入、流式响应、Meta、CLI 和技能挂载，以及接收端重启后的恢复与中断操作不重放。\n- [后台多目标](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/background-multi.py)：目标独立恢复、挂载重载及接收端重启；12 个顺序请求的发布端 TCP 连接计数保持 **3 → 3**。\n\nAndroid 的[单元与设备配置测试](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/client/android.rs)、[菜单与授权测试](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/src/client/android-menu-tests.rs)、[启动与升级夹具](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/magisk-startup.py)、[菜单恢复夹具](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/magisk-menu.js)和[受控 TLS 信任夹具](https://github.com/LIghtJUNction/ssmcp/blob/v0.13.3/tests/magisk-trust.py)已在 Linux 主机通过。\n\n六平台原生构建与固定版本安装器检查的流程、范围和运行记录见[平台验证记录](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/platforms.md)，请按源码提交与工作流链接核对具体运行。\n\n**root 手机上的安装、开机、息屏和网络切换生命周期尚未验证**；平台构建与主机测试不表示这些实机检查已经完成。\n\n## 本次发行记录\n\n冻结源码：[`9832392`](https://github.com/LIghtJUNction/ssmcp/commit/983239250ee89a878bb7764f8123df72f5041bd9)。\n\n[六平台原生构建与协议测试](https://github.com/LIghtJUNction/ssmcp/actions/runs/47875168709)已全部通过。完整资产的 SHA-256 与来源记录见本页 `SHA256SUMS` 和 `RELEASE-MANIFEST.json`。\n\n[六平台指定版本安装验收](https://github.com/LIghtJUNction/ssmcp/actions/runs/47878995731)已全部通过：各平台从本正式版下载、校验并安装客户端，实际运行结果均为 `ssmcp 0.13.3`。\n",
       "size": 2017335,
       "prerelease": false
     },
@@ -197,7 +197,7 @@
       "version": "v0.13.1",
       "versionCode": 131,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.1/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "本次提供 **ARM64 Android 模块预览包 v0.13.1 / 1301**。源码还包含接收端和 Omarchy 的配套修复。稳定版 `latest` 保持 **v0.12.20**。\n\n## 更新内容\n\n- **接收端会话回收**：用户达到 128 个会话名额时，回收该用户最久未使用的空闲会话；正在执行或排队的会话、其他用户的会话继续受到保护。保存的上下文和凭证绑定保持有效。\n- **空闲连接修复**：取消内部已认证发布端 HTTP 隧道的 30 秒请求头等待上限，使复用连接可以保持空闲并继续处理请求。公网入口的请求头、握手超时及并发限制保持原配置。\n- **Omarchy**：用户配置操作优先使用用户已安装的后端；系统配置仍通过受 Polkit 管理的系统程序执行。挂载树显示全部目标，正确选择首个目标，支持查看和编辑“只读”。\n- **Android**：保留单进程多目标、目标独立重试、按手机型号生成并持久化默认名称、自定义名称保留及状态、信任、启动和升级菜单。\n\n## 验证结果\n\n- GitHub Linux CI：88 项 Rust 测试通过，1 项需独立 TLS 环境的测试忽略；同一 HTTP 连接空闲 31 秒后再次请求成功。\n- 真实 TLS 多目标测试通过，包括另一目标暂时离线、独立重连、目标挂载重载。12 个连续请求的发布端 TCP 连接计数保持 3 → 3。\n- 隔离会话对照：旧版第 129 次新建会话返回 HTTP 503；新版连续 160 次全部成功，并验证上下文保存、用户隔离和客户端绑定。\n- Android 专项：18 项测试、启动脚本、菜单流程通过；上述 TLS 测试随后在受控环境单独运行并通过。\n- light 上的 Qt 解析检查、系统与用户后端配置读取和双目标单进程运行通过。\n\n**真实手机安装、息屏和网络切换验收仍待完成。** 本次为 Android 模块预览发行，没有替换稳定版下载入口。\n\n## 安装\n\n下载本页 `ssmcp-magisk-arm64.zip`，在模块管理器中选择“从本地安装”，按提示完成启用。配置 `background.targets` 后，通过模块菜单完成服务器信任和登录，并检查连接状态。\n\n## 构建信息\n\n- 架构：ARM64\n- versionCode：1301\n- 源码提交：`ff3d86e1da94babe4cf81943f27aa3787f60e29a`\n- ZIP SHA-256：`f047fb57df75af0e039c44f6dac97a76ca6b6bd6a9b73b33cdf6066201faaca3`\n- CI：[验证记录](https://github.com/LIghtJUNction/ssmcp/actions/runs/47842591194)\n",
       "size": 2017358,
       "prerelease": true
     },
@@ -206,7 +206,7 @@
       "version": "v0.13.0",
       "versionCode": 130,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "> **本预览版已由 [v0.13.1 Android 模块预览版](https://github.com/LIghtJUNction/ssmcp/releases/tag/v0.13.1) 取代。**\n>\n> v0.13.1 保留本版功能，并修复会话名额耗尽及通道空闲约 30 秒后断开的问题。请下载新版；真实手机安装验收仍待完成。稳定版 latest 保持 v0.12.20。\n\n本次预发布提供 **ARM64 Android 模块 ZIP**，版本为 **v0.13.0 / 1300**。稳定版 latest 保持 **v0.12.20**。\n\n## 更新内容\n\n- **多目标连接**：同一个 SSMCP 进程可连接多个服务端，各目标独立重试。\n- **手机名称**：默认名称根据设备型号生成并持久化，已设置的自定义名称会保留。\n- **连接复用**：配合同版本接收端，WSS 隧道内的 HTTP 请求复用可用连接；已关闭或中断的连接会被丢弃，POST 请求不会自动重放。\n- **模块菜单**：状态查看、服务器信任、启动与升级流程已通过测试。\n\n## 安装与配置\n\n1. 下载本页的 `ssmcp-magisk-arm64.zip`。\n2. 打开模块管理器，选择“从本地安装”，选中下载的 ZIP。\n3. 按管理器提示完成安装与启用。\n4. 在模块配置中设置 `background.targets`，按模块菜单提示完成服务器信任和登录，并查看运行状态。\n\ntargets 可配置多个服务端，由同一个进程分别维护连接。本预览版通过精确下载链接手动安装。\n\n## 验证情况\n\n多目标独立重试、设备名称持久化、自定义名称保留及模块菜单相关测试已通过。连接复用回归中，连续 12 个请求后的 TCP 建连计数保持为 3（3 → 3）。\n\n**真实手机安装验收尚未完成，本次作为 Android 预览版提供。**\n\n## 构建信息\n\n- 架构：ARM64\n- 模块版本：v0.13.0\n- versionCode：1300\n- 源码提交：`a839931906dc9e26ff53fbba2745b505537a1960`\n- ZIP SHA-256：`f07b02c34bd71f679ceb294728f9567d1e330a0b9653d4586145b9535aa40446`\n",
       "size": 2017203,
       "prerelease": true
     },
@@ -215,7 +215,7 @@
       "version": "v0.12.20",
       "versionCode": 1220,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "# SSMCP v0.12.20\n\n## Magisk connection recovery\n\nComplete HTTP requests now keep receiving their response after the caller closes its sending direction. This fixes a reproduced premature cancellation behind `connection closed before message completed`. Incomplete requests still fail, and a fully disconnected request is never replayed automatically.\n\nEstablished publishers retry lost connections with a bounded delay of 2, 4, 8, 16, and at most 30 seconds per idle channel. A receiver restart or temporary network loss no longer causes continuous two-second retry traffic. The module returns to Connected when a tunnel is available again.\n\n## Module controls and updates\n\n- The Action page recovers after temporary status-fetch failures and preserves unsaved configuration. Status requests time out after five seconds; retry intervals are capped at 15 seconds.\n- Check service status stays available during startup and recovery. Expired menu authorization gives a clear instruction to reopen Action.\n- Starting without a saved connection shows configuration guidance before launching the publisher.\n- Magisk and KernelSU can discover future versions through the new update feed. Install this release ZIP once to enable that feature.\n\nInstall `ssmcp-magisk-arm64.zip` over the existing module and reboot. Configuration, OAuth sign-in, and approved server identities are preserved. Reinitialize deliberately erases that state and is unnecessary for ordinary network recovery.\n\n## Validation\n\nLinux validation covers 34 passing Rust unit tests, the controlled Android TLS preflight, Magisk startup and upgrade preservation, JavaScript menu recovery, and the real HTTPS forwarding suite. The receiver-restart test keeps the original publisher alive, verifies that a fresh request succeeds after recovery, and checks that the interrupted request ran exactly once.\n\n## 中文\n\n修复请求发送结束后响应被提前截断的问题；断网后按 2、4、8、16、30 秒逐步重连。管理页短暂失联后自动恢复，保留未保存的配置，启动期间仍可查看状态。未配置连接时会直接提示先完成配置。\n\n覆盖安装本版 Magisk ZIP 并重启即可保留配置、登录和已批准的服务器身份。本版加入模块管理器更新入口，后续可在 Magisk 或 KernelSU 中检查更新。普通断网不需要重新初始化；已经中断的操作不会自动重放。\n",
       "size": 1971113,
       "prerelease": false
     },
@@ -224,7 +224,7 @@
       "version": "v0.12.19",
       "versionCode": 1219,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- 局域网可自建 SSMCP 中继，使用 `ssmcp username@hostname.local` 连接。管理员可以在接收端创建、列出和撤销本地账号，发布端使用本地令牌和受信任的证书，无需 OAuth。\n- 客户端会在发送凭据前验证 TLS 并确认服务端身份。Android Magisk 的操作菜单也支持确认服务端信任。\n- 可直接调用挂载的工具，无需维持 shell 会话。CLI 的配置输入和诊断输出遵循 Unix 流约定。\n\n[局域网部署指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.19/README.zh-CN.md#局域网部署)\n\n- Run a private LAN relay and connect with `ssmcp username@hostname.local`. Create, list, and revoke local accounts on the receiver. Publishers use local tokens and trusted certificates without OAuth.\n- Verify and approve TLS server identities before sending credentials, including from the Android Magisk Action menu.\n- Call mounted tools without keeping a shell session open. CLI configuration input and diagnostics follow Unix stream conventions.\n",
       "size": 1964614,
       "prerelease": false
     },
@@ -233,7 +233,7 @@
       "version": "v0.12.18",
       "versionCode": 1218,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- The Standalone root shell can discover connected devices with `ls /_hosts`, open their mounts, and resume tool calls across connector sessions.\n- Publishers can use a stable `publisher_name` to keep their device paths across restarts.\n- Free and paid accounts can publish multiple devices under a shared account traffic quota. The metered regression opens ten simultaneous devices on one free account and checks that excess traffic is denied.\n\n同一个 Standalone 连接现在可以发现并调用多台设备上的挂载。设备可配置固定发布名。免费账号与付费账号都支持多设备，流量按账号累计。\n",
       "size": 1933512,
       "prerelease": false
     },
@@ -242,7 +242,7 @@
       "version": "v0.12.17",
       "versionCode": 1217,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "## SSMCP 0.12.17\n\n- Reload publisher mounts automatically after saving `config.toml` in foreground, user-service, and Android deployments.\n- Keep the relay connection open and let in-flight requests finish. A rejected configuration keeps the previous mounts active. Existing Meta MCP and stdio clients may need to initialize again after a successful reload.\n- Restart to change the publisher destination, port, or CA, or to refresh systemd credentials for the system service.\n\nVerified TOML replacement and invalid-edit recovery end to end over HTTPS, including an SSE response that finished after its mount was removed. Includes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
       "size": 1920364,
       "prerelease": false
     },
@@ -251,7 +251,7 @@
       "version": "v0.12.16",
       "versionCode": 1216,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.16/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "## SSMCP 0.12.16\n\n- Keep each root MCP session on the publisher that initialized it. Wait for that publisher to reconnect before returning a connection error.\n- Use example receiver addresses throughout setup guides, including Android first-run configuration.\n- Verify the Android supervisor's current configuration and startup behavior.\n\nVerified OAuth, mount discovery, session resumption, and Bash execution through ChatGPT against the independently deployed SSMCP and LMM API endpoints.\n\nIncludes Linux, macOS, Windows, Arch Linux, and Android arm64 packages. Verify downloads with `SHA256SUMS`.\n",
       "size": 1910897,
       "prerelease": false
     },
@@ -260,7 +260,7 @@
       "version": "v0.12.15",
       "versionCode": 1215,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.15/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "SSMCP reports when the publisher host requires the handle from its account system. If you use LMM, connect with the handle shown in your LMM profile.\n\nThis release includes the Linux, macOS and Windows binaries, the Arch Linux package, and the arm64 Magisk module. Verify downloaded files with SHA256SUMS.\n",
       "size": 1911045,
       "prerelease": false
     },
@@ -269,7 +269,7 @@
       "version": "v0.12.14",
       "versionCode": 1214,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- Publishers keep authorization on the host they enter. A configured frontend can reuse an existing OpenID Connect account system.\n- Reports invalid or unregistered connection names before browser authorization.\n- Includes the Magisk / KernelSU arm64 module.\n\n- 发布授权保留在输入的主机上，可接入现有的账号系统。\n- 连接名无效或未登记时会给出提示。\n- 包含 Magisk / KernelSU arm64 模块。\n",
       "size": 1910435,
       "prerelease": false
     },
@@ -278,7 +278,7 @@
       "version": "v0.12.13",
       "versionCode": 1213,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "## Changes\n\n- Every account can publish multiple connections at the same time. Additional publishers receive separate paths under `/mcp/_hosts`.\n- Connection-name ownership, OAuth and Meter traffic quotas continue to apply.\n- Upgrade the receiving `ssmcpd` to enable concurrent publishing. The Android arm64 module is included as `ssmcp-magisk-arm64.zip`.\n\n## 中文\n\n- 所有账号均可同时发布多个连接。新增连接会自动分配 `/mcp/_hosts` 下的独立路径。\n- 连接名归属、OAuth 授权和 Meter 流量配额继续生效。\n- 更新接收端 `ssmcpd` 后即可并发发布。本次同时提供 Android arm64 的 Magisk / KernelSU 模块。\n",
       "size": 1905599,
       "prerelease": false
     },
@@ -287,7 +287,7 @@
       "version": "v0.12.12",
       "versionCode": 1212,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.12/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "## Changes\n\n- Run `ssmcp user@api.lmm.best` or connect directly to your SSMCP relay. First use opens browser authorization and continues publishing after you approve. Later connections reuse or refresh saved credentials.\n- Android arm64 now authorizes and starts from the same **Start service** action. Download `ssmcp-magisk-arm64.zip` for Magisk or KernelSU.\n- Background publishers reuse the authorization saved by the foreground connection.\n\n## 中文\n\n- 直接运行 `ssmcp 用户名@api.lmm.best`。首次连接时在浏览器授权，随后自动发布；之后复用或刷新凭据。\n- Android arm64 模块在「启动服务」时按需打开授权页。Magisk 或 KernelSU 使用 `ssmcp-magisk-arm64.zip`。\n",
       "size": 1905508,
       "prerelease": false
     },
@@ -296,7 +296,7 @@
       "version": "v0.12.11",
       "versionCode": 1211,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.11/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- Android Action now offers **Edit configuration**, **Save configuration**, and **Sign in with GitHub** in English and Simplified Chinese. Sign-in requires a saved connection target.\n- OAuth consent can register an available connection name to the signed-in account. This requires a receiver running the corresponding Meter update.\n- Additional publishers receive internal paths under `/mcp/_hosts` automatically. The `publisher` setting is no longer needed.\n- Includes the Android ARM64 module, desktop and server archives, and Arch packaging recipes.\n",
       "size": 1898763,
       "prerelease": false
     },
@@ -305,7 +305,7 @@
       "version": "v0.12.9",
       "versionCode": 129,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.9/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "The Android module's Action menu now supports English and Simplified Chinese. The browser menu follows its preferred language and has a language selector. The terminal menu, module status, and first-run guide follow Android's language. Set `SSMCP_LANG=en` or `SSMCP_LANG=zh-CN` when launching the terminal menu to choose a language.\n\nReinitialize is available in both languages. It asks for confirmation, stops the publisher, clears saved state, and restores the bundled templates and the setup guide in the device's language.\n",
       "size": 1861984,
       "prerelease": false
     },
@@ -314,7 +314,7 @@
       "version": "v0.12.8",
       "versionCode": 128,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.8/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "## Android module\n\n- Added **重新初始化** (Reinitialize) to the browser Action menu and the interactive terminal menu. The action asks for confirmation before changing the device state.\n- Reinitializing stops the publisher and clears saved configuration, OAuth sign-in, and logs under `/data/adb/ssmcp`. It restores `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module.\n- The service stays stopped after reset. Configure the connection and sign in again before starting it.\n",
       "size": 1851097,
       "prerelease": false
     },
@@ -323,7 +323,7 @@
       "version": "v0.12.7",
       "versionCode": 127,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.7/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- Meta shell `edit` now changes one exact text fragment using `old_text` and `new_text`. Missing and repeated matches leave the file unchanged. Use `write` to replace an entire file.\n- Publisher and MCP sign-in now use OAuth. Publishers sign in with `ssmcp login <user@host>`.\n- Administrators and accounts with paid transfer can connect multiple named publishers. Set `publisher` in the host profile and browse them under `/mcp/_hosts`. Duplicate names and ordinary-account connection limits have distinct errors.\n- The Android module refreshes stock configuration on upgrade, preserves custom mounts, and enables `/bin/!sh` in the stock config. Its action menu shows live status and recent rotating logs for startup, connection failures, retries, and shutdown.\n",
       "size": 1849390,
       "prerelease": false
     },
@@ -332,7 +332,7 @@
       "version": "v0.12.6",
       "versionCode": 126,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.6/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "## Native file and directory mounts\n\n- Publish a file with `\"/notes.txt\" = \"file:~/Documents/notes.txt\"` or a directory with `\"/project\" = \"dir:~/Documents/project\"`.\n- The Meta `shell` lists resource types, modification times, and permissions. Use `read`, `edit`, and `create` for UTF-8 or Base64 content. Native mounts can be configured read-only.\n- Meter can browse the mounted directory tree and preview text files after sign-in.\n\n## Linux and Omarchy\n\n- Arch packages include system and user systemd units, templates for connection aliases, and the Omarchy mount manager with live logs.\n- The configuration examples cover lazy harness imports, per-resource environment variables, CLI tools, skills, and native files.\n\n## Android\n\n- The arm64 Magisk module includes a service action menu, live connection status, and automatic log rotation. Fresh installs publish `/bin/!sh` by default.\n",
       "size": 1782721,
       "prerelease": false
     },
@@ -341,7 +341,7 @@
       "version": "v0.12.4",
       "versionCode": 124,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.4/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- Authorize the publisher with `ssmcp login <alias-or-user@host>`. Codex and other OAuth-capable MCP clients can sign in from the mount URL. Both flows require an updated Meter deployment.\n- Browse and invoke authorized mounts from the Meta MCP root at `/mcp`.\n- Mount local HTTP services such as SSHarness with `bearer_token_file` to read a private credential file.\n- Includes Linux, macOS and Windows binaries, Arch packages and recipes, and the arm64 Android module.\n\nThe desktop builds and source archive use commit `18c360673ac30c46f498a3e5b168bd0f341579b3`. The release tag adds the final Arch recipe checksums. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47209118884)\n",
       "size": 1660023,
       "prerelease": false
     },
@@ -350,7 +350,7 @@
       "version": "v0.12.3",
       "versionCode": 123,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.3/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "- Run the publisher under systemd in the user or system manager. Select the publish target with `[background].target` and use one publisher service per machine.\n- The Omarchy widget shows both service scopes and starts or stops either one. Its inline TOML editor completes fields, host names and local resource references, and follows the current theme.\n- The Arch source and binary packages include both publisher units, the receiver unit and the Omarchy widget.\n\nLinux, macOS and Windows binaries and the Cargo source archive come from commit `4a6cf6a8fb74a6f4aa9570d6c6abd450731f8685`. The release tag also includes the final Arch package checksums. The Android archive is carried forward from v0.12.1.\n\nThe local checks covered Rust tests and Clippy, HTTPS publication through each systemd scope, editor input inside the installed Omarchy widget and both x86-64 Arch package builds. The Linux release builds ran the HTTPS integration suite on x86-64 and arm64. Release asset hashes are in `SHA256SUMS`. [Release builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47195467862)\n",
       "size": 1378699,
       "prerelease": false
     },
@@ -359,7 +359,7 @@
       "version": "v0.12.1",
       "versionCode": 121,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.1/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "SSMCP publishes configured local MCP mounts directly to the selected receiving daemon over HTTPS. Run `ssmcp user@host` or use a configured alias. The receiver has a systemd unit and serves each account's own mounts under `/mcp`. GitHub OAuth can be configured for browser sign-in.\n\n## Downloads\n\n- Linux, macOS, and Windows archives for x86-64 and arm64 include `ssmcp` and `ssmcpd`. The standalone executables are for Linux x86-64.\n- The shell and PowerShell installers verify the archive against `SHA256SUMS` and install the client.\n- Arch packages and AUR recipes are included for `ssmcp` and `ssmcp-bin`.\n- The arm64 Magisk/KernelSU module reads the startup command and settings from `/data/adb/ssmcp`. Updates preserve those files.\n\nThe existing hosted account portal at `ssmcp.lmm.best` uses its compatible hosted client. [Setup guide](https://ssmcp.lmm.best/guide/en)\n\n## Build and verification\n\nThe six native builds use commit `d3a3bec32d28116e756f4a142968bb67ceecd769`. The tagged commit adds website and package metadata with the same executable sources and dependency lock. Linux passed HTTPS forwarding tests covering account isolation, stdio, imports, and OAuth routes. The Android module passed ZIP integrity and host-side startup tests. [Native builds](https://github.com/LIghtJUNction/ssmcp/actions/runs/47172807927)\n",
       "size": 1378699,
       "prerelease": false
     },
@@ -368,7 +368,7 @@
       "version": "v0.12.0",
       "versionCode": 120,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "Source commit `f52f6aec8bbe21c8ea32e15c96b7dac54e5acb6e`.\n\n## Binaries and Arch Linux\n\n- Linux x86-64 and arm64 archives contain both `ssmcp` and `ssmcpd`. The standalone executables in this release are Linux x86-64.\n- Install `ssmcp` from source or `ssmcp-bin` for official prebuilt binaries on the AUR. The AUR recipe bundle includes both `PKGBUILD` and `.SRCINFO` files.\n- The Linux x86-64 `ssmcpd` is 3.49 MiB, down from 4.56 MiB in v0.11.1.\n\n## KernelSU and Magisk\n\nKernelSU users can download the module from the official catalog. [KernelSU Modules](https://modules.kernelsu.org/en/modules/ssmcp/)\n\nInstall `ssmcp-magisk-arm64.zip` on an arm64 device running Android 8 or later. The module shows one text guide on first installation, then runs the configured command at boot. Edit `/data/adb/ssmcp/start.sh` and `/data/adb/ssmcp/config.toml` before rebooting. Updates preserve the configuration and `FIRST-RUN.txt`. [Magisk setup instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/packaging/magisk/README.md)\n\n## Upgrade\n\nStart the publishing daemon separately with `ssmcpd publish` before connecting with `ssmcp user@server`. The receiving daemon serves the homepage and account-scoped MCP mounts through one HTTPS listener. The default client port is 443. GitHub OAuth is optional. [Server configuration and migration examples](https://github.com/LIghtJUNction/ssmcp/blob/v0.12.0/README.md)\n\n## Verification\n\nThe Linux HTTPS end-to-end suite, arm64 Linux binary smoke checks, Magisk ZIP integrity and startup-script tests, and Arch package builds passed. Magisk verification covered packaging and host-side boot scripts.\n\n",
       "size": 1846330,
       "prerelease": false
     },
@@ -377,7 +377,7 @@
       "version": "v0.10.64",
       "versionCode": 1064,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.64 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
       "size": 10103002,
       "prerelease": false
     },
@@ -386,7 +386,7 @@
       "version": "v0.10.60",
       "versionCode": 1060,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.60 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n\n---\n\n# 首次连接与控制者授权\n\n首次连接中继时，浏览器会用中英文引导你核对设备验证码、确认账号属于你或你明确许可的朋友，并确认该账号能控制会话、运行命令和访问会话可读的文件。首次使用时，可填一个可用的中继用户名，再登录 GitHub 完成注册。\n\n在同一台设备上连接其他控制者，需要在本机显式批准。终端会给出包含实际账号的命令。也可从 `ssmcp controllers list` 核对待批准的账号，在本机运行 `ssmcp controllers approve user@server`，或运行 `ssmcp controllers revoke user@server` 撤销批准。请把 `user@server` 换成你核对过的中继账号。\n\nWeb 工作台和 Magisk 模块的首次连接也要求分别确认账号和控制权限。Magisk 页面明确提示远程会话可使用 Android root 权限。\n\n使用 `ssmcp user@server --control-only` 可以启动一个系统 Shell，直接看 Agent 执行的命令、输出和退出状态。加上 `--daemon --name control` 可在后台运行，并用 `ssmcp sessions logs control --pretty` 查看日志。\n",
       "size": 10099938,
       "prerelease": false
     },
@@ -395,7 +395,7 @@
       "version": "v0.10.54",
       "versionCode": 1054,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.54/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.54 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
       "size": 9336404,
       "prerelease": false
     },
@@ -404,7 +404,7 @@
       "version": "v0.10.48",
       "versionCode": 1048,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.48/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.48 --locked --bin ssmcp`.\r\n\r\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\r\n\r\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\r\n\r\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\r\n\r\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\r\n\r\n---\r\n\r\n# 手机控制与终端交互\r\n\r\n在 KernelSU 或 Magisk 的 SSMCP WebUI 中，轻点卡片可展开详情，单指上下滑动可滚动所在面板。要输入文字，点光标所在行或底部键盘按钮。窄屏保留了展开快捷键提示。\r\n\r\n终端保留 ANSI 调色板、RGB 真彩色、文字背景和常用样式，按实际列宽排列中文与组合字符。画面未变时复用上一帧，局部变更时只更新相关行。\r\n\r\n各标签按顺序发送输入。大段粘贴按 UTF-8 边界分块，上一块收到回执后再发送下一块。连接中断时，当前标签会分别保留回执未确认的内容与尚未发送的内容，可手动复制恢复。\r\n\r\n手机上运行 `zuse web` 后，从终端标签栏点「Zuse」即可打开本机工作台。手机浏览器通过 `/zuse` 内嵌工作台，KernelSU 管理器通过系统浏览器打开。工作台的本机地址为 `http://127.0.0.1:43497/`。\r\n\r\n在 Chromium 158 的模拟慢连接测试中，粘贴 1 MiB ASCII 并等待首笔回执期间，JavaScript 堆与后备存储合计从 21.46 MiB 降至 2.48 MiB。这个数字描述浏览器输入队列，占用会随设备、页面内容和连接状态而变化。\r\n\r\n当两个会话使用相同显示名时，收件人列表会同时显示各自的 ID 后缀、摘要和近期工具调用次数，方便在窄屏确认消息发往哪一个会话。\r\n\r\n使用账户中继时，请先确认服务端支持控制器准入握手。旧中继可在设备注册前关闭连接，客户端会等待后重试。更新共享中继前可保留原客户端在线，先用新版本做一次独立的真实账号连接检查。\r\n",
       "size": 9136285,
       "prerelease": false
     },
@@ -413,7 +413,7 @@
       "version": "v0.10.41",
       "versionCode": 1041,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.41/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.41 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
       "size": 9149310,
       "prerelease": false
     },
@@ -422,7 +422,7 @@
       "version": "kernelsu-v0.10.40",
       "versionCode": 1040,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/kernelsu-v0.10.40/ssmcp-magisk-arm64.zip",
-      "changelog": "",
+      "changelog": "适用于 Android 8 及以上版本的 arm64 设备。从模块管理器刷入 `ssmcp-magisk-arm64.zip`，按引导设置账号和中继，并在设备上确认 root 授权。完成配置后，设备会在每次开机后启动终端会话。\n\n日常使用时，从 KernelSU WebUI 打开终端。点屏幕输入，按 Tab 补全，用标签栏切换会话。在黑色终端区域双指捏合可调整字号，重新打开后会记住。模块的 Action 使用音量键查看状态或启动服务。\n\n已在 PHK110（Android 16，KernelSU 3.3.1）安装验证。此 Android 模块的版本为 v0.10.40，versionCode 为 1040。\n\nSHA-256 `ba852c558285e59f7f303dae4b7dd7d188c2c39ce835144639ae82fb94c62341`\n",
       "size": 9129808,
       "prerelease": false
     }

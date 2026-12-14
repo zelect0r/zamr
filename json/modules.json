@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797261678.8403788
+    "timestamp": 1797262529.9690843
   },
   "modules": [
     {
@@ -6896,7 +6896,7 @@
         {
           "timestamp": 1797200133,
           "version": "v1.1.10",
-          "versionCode": 127,
+          "versionCode": 1110,
           "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.10/OPCamera-v1.1.10-8T-9R.zip",
           "changelog": "## Changelog\r\n\r\n- Remove redundant APS/SPHAL-specific boot audits while retaining install-time staging, SELinux labeling, bundled payload integrity and general runtime checks.\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
           "size": 348114360,

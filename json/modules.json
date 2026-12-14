@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797230893.503281
+    "timestamp": 1797237344.7358274
   },
   "modules": [
     {
@@ -2661,6 +2661,114 @@
           "changelog": "",
           "size": 1519553,
           "prerelease": false
+        },
+        {
+          "timestamp": 1734082209,
+          "version": "v1.5.2-R11",
+          "versionCode": 15211,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R11/ksu_module_susfs_1.5.2.zip",
+          "changelog": "",
+          "size": 978221,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1733654825,
+          "version": "v1.5.2-R10",
+          "versionCode": 15210,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R10/ksu_module_susfs_1.4.2.zip",
+          "changelog": "",
+          "size": 878077,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1733382937,
+          "version": "v1.5.2-R9",
+          "versionCode": 1529,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R9/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 890023,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1733122015,
+          "version": "v1.5.2-R8",
+          "versionCode": 1528,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-R8/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 885082,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1732595927,
+          "version": "v1.4.2-R7",
+          "versionCode": 1427,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R7/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 649659,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1732190884,
+          "version": "v1.4.2-R6",
+          "versionCode": 1426,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R6/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 649316,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1732152579,
+          "version": "v1.4.2-R5",
+          "versionCode": 1425,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R5/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 649299,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1730204682,
+          "version": "v1.4.2-R4",
+          "versionCode": 1424,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R4/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 638212,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1730158050,
+          "version": "v1.4.2-R3",
+          "versionCode": 1423,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R3/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 638095,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1729486599,
+          "version": "v1.4.2-R2",
+          "versionCode": 1422,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R2/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 636949,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1729322340,
+          "version": "v1.4.2-R1",
+          "versionCode": 1421,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-R1/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 636700,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1729312025,
+          "version": "v1.4.2-SUSFS",
+          "versionCode": 142,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.4.2-SUSFS/ksu_module_susfs.zip",
+          "changelog": "",
+          "size": 635857,
+          "prerelease": false
         }
       ],
       "support": "https://github.com/sidex15/susfs4ksu-module/issues",
@@ -4266,8 +4374,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "v52",
-      "versionCode": 52000,
+      "version": "v53",
+      "versionCode": 53000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -4282,7 +4390,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 4414302,
+      "size": 4402574,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -4309,14 +4417,22 @@
       },
       "versions": [
         {
+          "timestamp": 1797235914,
+          "version": "v53",
+          "versionCode": 53000,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v53/v53-Integrity-Box-14-12-2026.zip",
+          "changelog": "",
+          "size": 4402574,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796551782,
           "version": "v52",
-          "versionCode": 52000,
+          "versionCode": 52,
           "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v52/v52-Integrity-Box-06-12-2026.zip",
           "changelog": "",
           "size": 4414302,
-          "prerelease": false,
-          "sha256": "sha256:203d401120a7c6cbd1d0c8440b32c914e0c2c2fa5034d5fad32ff750077c8c60"
+          "prerelease": false
         },
         {
           "timestamp": 1796402555,
@@ -10387,8 +10503,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.27.0",
-      "versionCode": 270,
+      "version": "v0.27.2",
+      "versionCode": 272,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10400,7 +10516,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 12024539,
+      "size": 12028641,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10417,6 +10533,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797232114,
+          "version": "v0.27.2",
+          "versionCode": 272,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/ssmcp-magisk-arm64-with-app.zip",
+          "changelog": "",
+          "size": 12028641,
+          "prerelease": false
+        },
         {
           "timestamp": 1797198468,
           "version": "v0.27.0",

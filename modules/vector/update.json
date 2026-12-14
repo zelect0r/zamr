@@ -9,7 +9,108 @@
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
       "changelog": "",
       "size": 7534147,
-      "sha256": "sha256:9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794735915,
+      "version": "canary-3119",
+      "versionCode": 3119,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Release.zip",
+      "changelog": "",
+      "size": 7458120,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793995419,
+      "version": "canary-3118",
+      "versionCode": 3118,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3118/Vector-v2.2-3118-Release.zip",
+      "changelog": "",
+      "size": 7452170,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793911199,
+      "version": "canary-3117",
+      "versionCode": 3117,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3117/Vector-v2.2-3117-Release.zip",
+      "changelog": "",
+      "size": 7478142,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793396867,
+      "version": "canary-3116",
+      "versionCode": 3116,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3116/Vector-v2.2-3116-Release.zip",
+      "changelog": "",
+      "size": 7459864,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1769900060,
+      "version": "v1.11.0",
+      "versionCode": 1110,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.11.0/LSPosed-v1.11.0-7209-zygisk-release.zip",
+      "changelog": "",
+      "size": 6785684,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752313435,
+      "version": "v1.10.2",
+      "versionCode": 1102,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.2/LSPosed-v1.10.2-7182-zygisk-release.zip",
+      "changelog": "",
+      "size": 6507377,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729070021,
+      "version": "v1.10.1",
+      "versionCode": 1101,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.1/LSPosed-v1.10.1-7115-zygisk-release.zip",
+      "changelog": "",
+      "size": 2608607,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721778354,
+      "version": "v1.10.0",
+      "versionCode": 1100,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.0/LSPosed-v1.10.0-7068-zygisk-release.zip",
+      "changelog": "",
+      "size": 2550309,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785836309,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
+      "changelog": "",
+      "size": 9316843,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785650520,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.1/Vector-v2.1-3073-Release.zip",
+      "changelog": "",
+      "size": 9260925,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774207728,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.0/Vector-v2.0-3021-Release.zip",
+      "changelog": "",
+      "size": 8434264,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
+  "versionCode": 3120
 }

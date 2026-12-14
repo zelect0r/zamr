@@ -5,11 +5,158 @@
     {
       "timestamp": 1793671301,
       "version": "v19",
-      "versionCode": 190000,
+      "versionCode": 19,
       "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip",
       "changelog": "",
       "size": 341951,
+      "prerelease": false,
       "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
+    },
+    {
+      "timestamp": 1788024836,
+      "version": "v18",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v18/PlayIntegrityFork-v18.zip",
+      "changelog": "",
+      "size": 227895,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781984220,
+      "version": "v17",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v17/PlayIntegrityFork-v17.zip",
+      "changelog": "",
+      "size": 285020,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767920657,
+      "version": "v16",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v16/PlayIntegrityFork-v16.zip",
+      "changelog": "",
+      "size": 283340,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763782554,
+      "version": "v15",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v15/PlayIntegrityFork-v15.zip",
+      "changelog": "",
+      "size": 276953,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753754987,
+      "version": "v14",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v14/PlayIntegrityFork-v14.zip",
+      "changelog": "",
+      "size": 258159,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747424341,
+      "version": "v13",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v13/PlayIntegrityFork-v13.zip",
+      "changelog": "",
+      "size": 268323,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1731903269,
+      "version": "v12",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v12/PlayIntegrityFork-v12.zip",
+      "changelog": "",
+      "size": 265326,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1728252524,
+      "version": "v11",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v11/PlayIntegrityFork-v11.zip",
+      "changelog": "",
+      "size": 265123,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1724073212,
+      "version": "v10",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v10/PlayIntegrityFork-v10.zip",
+      "changelog": "",
+      "size": 264065,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1718328340,
+      "version": "v9",
+      "versionCode": 9,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v9/PlayIntegrityFork-v9.zip",
+      "changelog": "",
+      "size": 253155,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710037509,
+      "version": "v8",
+      "versionCode": 8,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v8/PlayIntegrityFork-v8.zip",
+      "changelog": "",
+      "size": 243704,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1706120853,
+      "version": "v7",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v7/PlayIntegrityFork-v7.zip",
+      "changelog": "",
+      "size": 243966,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1705522737,
+      "version": "v6",
+      "versionCode": 6,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v6/PlayIntegrityFork-v6.zip",
+      "changelog": "",
+      "size": 242794,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703712639,
+      "version": "v5",
+      "versionCode": 5,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v5/PlayIntegrityFork-v5.zip",
+      "changelog": "",
+      "size": 143292,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702492726,
+      "version": "v4",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v4/PlayIntegrityFork-v4.zip",
+      "changelog": "",
+      "size": 137629,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701488434,
+      "version": "v3",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v3/PlayIntegrityFork-v3.zip",
+      "changelog": "",
+      "size": 135586,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v19",
+  "versionCode": 19
 }

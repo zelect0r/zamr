@@ -5,11 +5,77 @@
     {
       "timestamp": 1796991550,
       "version": "oss-179",
-      "versionCode": 7304662,
+      "versionCode": 179,
       "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip",
       "changelog": "",
       "size": 2631968,
+      "prerelease": false,
       "sha256": "sha256:c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
+    },
+    {
+      "timestamp": 1795034400,
+      "version": "oss-177",
+      "versionCode": 177,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
+      "changelog": "",
+      "size": 2597526,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793961447,
+      "version": "oss-175",
+      "versionCode": 175,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-175/HMA-OSS-ZYGISK-oss-175-release.zip",
+      "changelog": "",
+      "size": 2582384,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793960281,
+      "version": "oss-174",
+      "versionCode": 174,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-174/HMA-OSS-ZYGISK-oss-174-release.zip",
+      "changelog": "",
+      "size": 2741955,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790729004,
+      "version": "oss-173",
+      "versionCode": 173,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-173/HMA-OSS-ZYGISK-oss-173-release.zip",
+      "changelog": "",
+      "size": 2743824,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789329809,
+      "version": "oss-168",
+      "versionCode": 168,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-168/HMA-OSS-ZYGISK-oss-168-release.zip",
+      "changelog": "",
+      "size": 2584181,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786275967,
+      "version": "oss-166",
+      "versionCode": 166,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-166/HMA-OSS-ZYGISK-oss-166-release.zip",
+      "changelog": "",
+      "size": 2588471,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783671818,
+      "version": "oss-164",
+      "versionCode": 164,
+      "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-164/HMA-OSS-ZYGISK-oss-164-release.zip",
+      "changelog": "",
+      "size": 2573721,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "oss-179",
+  "versionCode": 179
 }

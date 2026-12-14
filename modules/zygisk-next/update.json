@@ -4,12 +4,41 @@
   "versions": [
     {
       "timestamp": 1794069352,
-      "version": "1.5.3 (880-22a1bf5-release)",
-      "versionCode": 880,
+      "version": "v1.5.3",
+      "versionCode": 153,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
       "changelog": "",
       "size": 6638473,
-      "sha256": "sha256:186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791901486,
+      "version": "v1.5.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.2/Zygisk-Next-1.5.2-864-a4a72ce-release.zip",
+      "changelog": "",
+      "size": 6714344,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791815695,
+      "version": "v1.5.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.1/Zygisk-Next-1.5.1-862-56ae062-release.zip",
+      "changelog": "",
+      "size": 6682412,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789877990,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.0/Zygisk-Next-1.5.0-843-5217106-release.zip",
+      "changelog": "",
+      "size": 7529581,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.5.3",
+  "versionCode": 153
 }

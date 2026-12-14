@@ -3,13 +3,43 @@
   "timestamp": 1795266822,
   "versions": [
     {
-      "timestamp": 1795266822,
+      "timestamp": 1795266813,
       "version": "v1.1.2",
       "versionCode": 112,
       "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip",
       "changelog": "",
       "size": 11109,
+      "prerelease": false,
       "sha256": "sha256:5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524"
+    },
+    {
+      "timestamp": 1795204750,
+      "version": "v1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.1/Smart-Bypass-Charging-v1.1.1.zip",
+      "changelog": "",
+      "size": 11579,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794922793,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.0/Smart-Bypass-Charging-v1.1.0.zip",
+      "changelog": "",
+      "size": 11368,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794003995,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.0.1/Smart-Bypass-Charging-v1.0.1.zip",
+      "changelog": "",
+      "size": 9546,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.1.2",
+  "versionCode": 112
 }

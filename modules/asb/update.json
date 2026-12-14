@@ -3,13 +3,654 @@
   "timestamp": 1794143879,
   "versions": [
     {
-      "timestamp": 1794143879,
-      "version": "V65",
-      "versionCode": 650,
+      "timestamp": 1773258939,
+      "version": "19.1",
+      "versionCode": 191,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/19.1/ASB-V19.1.zip",
+      "changelog": "",
+      "size": 800442,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772982816,
+      "version": "16.6",
+      "versionCode": 166,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16.6/ASB-V16.6.zip",
+      "changelog": "",
+      "size": 837171,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772928292,
+      "version": "16.5",
+      "versionCode": 165,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16.5/ASB-V16.5.zip",
+      "changelog": "",
+      "size": 839053,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772466012,
+      "version": "15.9",
+      "versionCode": 159,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.9/ASB-V15.9.zip",
+      "changelog": "",
+      "size": 419372,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772427654,
+      "version": "15.7",
+      "versionCode": 157,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.7/ASB-V15.7.zip",
+      "changelog": "",
+      "size": 415960,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772426510,
+      "version": "15.6",
+      "versionCode": 156,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.6/ASB-V15.6.zip",
+      "changelog": "",
+      "size": 415909,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772425531,
+      "version": "15.5",
+      "versionCode": 155,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.5/ASB-V15.5.zip",
+      "changelog": "",
+      "size": 415401,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772422075,
+      "version": "15.4",
+      "versionCode": 154,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.4/ASB-V15.4.zip",
+      "changelog": "",
+      "size": 415019,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772417989,
+      "version": "15.3",
+      "versionCode": 153,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.3/ASB-V15.3.zip",
+      "changelog": "",
+      "size": 419539,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772411437,
+      "version": "15.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.2/ASB-V15.2.zip",
+      "changelog": "",
+      "size": 413514,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772398369,
+      "version": "15.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.1/ASB-V15.1.zip",
+      "changelog": "",
+      "size": 418744,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772340866,
+      "version": "13.9",
+      "versionCode": 139,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.9/ASB-V13.9.zip",
+      "changelog": "",
+      "size": 419328,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772311968,
+      "version": "13.8",
+      "versionCode": 138,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.8/ASB-V13.8.zip",
+      "changelog": "",
+      "size": 784169,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772301020,
+      "version": "13.7",
+      "versionCode": 137,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.7/ASB-V13.7.zip",
+      "changelog": "",
+      "size": 784187,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772210153,
+      "version": "13.6",
+      "versionCode": 136,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.6/ASB-V13.6.zip",
+      "changelog": "",
+      "size": 784445,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772206042,
+      "version": "13.5",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.5/ASB-V13.5.zip",
+      "changelog": "",
+      "size": 784206,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772200672,
+      "version": "13.4",
+      "versionCode": 134,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.4/ASB-V13.4.zip",
+      "changelog": "",
+      "size": 784025,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772192552,
+      "version": "13.3",
+      "versionCode": 133,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.3/ASB-V13.3.zip",
+      "changelog": "",
+      "size": 798608,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772178377,
+      "version": "13.2",
+      "versionCode": 132,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.2/ASB-V13.2.zip",
+      "changelog": "",
+      "size": 792351,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794143789,
+      "version": "65",
+      "versionCode": 65,
       "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/65/ASB-V65.zip",
       "changelog": "",
       "size": 3678999,
-      "sha256": "sha256:549df001088a380f437b57b8f870a966fc64368dad20d882957f965efe324538"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789678747,
+      "version": "64",
+      "versionCode": 64,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/64/ASB-V64.zip",
+      "changelog": "",
+      "size": 1546169,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787256995,
+      "version": "63",
+      "versionCode": 63,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/63/ASB-V63.zip",
+      "changelog": "",
+      "size": 1193516,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785918935,
+      "version": "62",
+      "versionCode": 62,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/62/ASB-V62.zip",
+      "changelog": "",
+      "size": 986309,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785488582,
+      "version": "61",
+      "versionCode": 61,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/61/ASB-V61.zip",
+      "changelog": "",
+      "size": 880643,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784969185,
+      "version": "60",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/60/ASB-V60.zip",
+      "changelog": "",
+      "size": 497492,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783932686,
+      "version": "59",
+      "versionCode": 59,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/59/ASB-V59.zip",
+      "changelog": "",
+      "size": 251102,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783596160,
+      "version": "58",
+      "versionCode": 58,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/58/ASB-V58.zip",
+      "changelog": "",
+      "size": 249517,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783183791,
+      "version": "57",
+      "versionCode": 57,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/57/ASB-V57.zip",
+      "changelog": "",
+      "size": 259184,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783109220,
+      "version": "56",
+      "versionCode": 56,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/56/ASB-V56.zip",
+      "changelog": "",
+      "size": 369178,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782893566,
+      "version": "55",
+      "versionCode": 55,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/55/ASB-V55.zip",
+      "changelog": "",
+      "size": 368293,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782554526,
+      "version": "54",
+      "versionCode": 54,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/54/ASB-V54.zip",
+      "changelog": "",
+      "size": 1051406,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782330670,
+      "version": "53",
+      "versionCode": 53,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/53/ASB-V53.zip",
+      "changelog": "",
+      "size": 1054828,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782311536,
+      "version": "52",
+      "versionCode": 52,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/52/ASB-V52.zip",
+      "changelog": "",
+      "size": 1055172,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781534287,
+      "version": "51",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/51/ASB-V51.zip",
+      "changelog": "",
+      "size": 979219,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781335775,
+      "version": "50",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/50/ASB-V50.zip",
+      "changelog": "",
+      "size": 977527,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781099080,
+      "version": "49",
+      "versionCode": 49,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/49/ASB-V49.zip",
+      "changelog": "",
+      "size": 960385,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780651358,
+      "version": "48",
+      "versionCode": 48,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/48/ASB-V48.zip",
+      "changelog": "",
+      "size": 957961,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780427021,
+      "version": "47",
+      "versionCode": 47,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/47/ASB-V47.zip",
+      "changelog": "",
+      "size": 951789,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779899936,
+      "version": "46",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/46/ASB-V46.zip",
+      "changelog": "",
+      "size": 1005910,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779649409,
+      "version": "45",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/45/ASB-V45.zip",
+      "changelog": "",
+      "size": 1000139,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779569303,
+      "version": "44",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/44/ASB-V44.zip",
+      "changelog": "",
+      "size": 996975,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779300430,
+      "version": "43",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/43/ASB-V43.zip",
+      "changelog": "",
+      "size": 986360,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779015625,
+      "version": "42",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/42/ASB-V42.zip",
+      "changelog": "",
+      "size": 992430,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778778611,
+      "version": "41",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/41/ASB-V41.zip",
+      "changelog": "",
+      "size": 938859,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778611955,
+      "version": "40",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/40/ASB-V40.zip",
+      "changelog": "",
+      "size": 937548,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777931101,
+      "version": "39",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/39/ASB-V39.zip",
+      "changelog": "",
+      "size": 935234,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776690128,
+      "version": "38",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/38/ASB-V38.zip",
+      "changelog": "",
+      "size": 918024,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776285216,
+      "version": "37",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/37/ASB-V37.zip",
+      "changelog": "",
+      "size": 913229,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775852585,
+      "version": "36",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/36/ASB-V36.zip",
+      "changelog": "",
+      "size": 911135,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775738034,
+      "version": "35",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/35/ASB-V35.zip",
+      "changelog": "",
+      "size": 910081,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775595220,
+      "version": "34",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/34/ASB-V34.zip",
+      "changelog": "",
+      "size": 909589,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775350199,
+      "version": "33",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/33/ASB-V33.zip",
+      "changelog": "",
+      "size": 905504,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775161769,
+      "version": "32",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/32/ASB-V32.zip",
+      "changelog": "",
+      "size": 904841,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774878800,
+      "version": "31",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/31/ASB-V31.zip",
+      "changelog": "",
+      "size": 904673,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774558624,
+      "version": "30",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/30/ASB-V30.zip",
+      "changelog": "",
+      "size": 899814,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774367232,
+      "version": "29",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/29/ASB-V29.zip",
+      "changelog": "",
+      "size": 897436,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774268930,
+      "version": "28",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/28/ASB-V28.zip",
+      "changelog": "",
+      "size": 893253,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774100753,
+      "version": "27",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/27/ASB-V27.zip",
+      "changelog": "",
+      "size": 892238,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773790885,
+      "version": "26",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/26/ASB-V26.zip",
+      "changelog": "",
+      "size": 885656,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773678826,
+      "version": "25",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/25/ASB-V25.zip",
+      "changelog": "",
+      "size": 884780,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773546997,
+      "version": "24",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/24/ASB-V24.zip",
+      "changelog": "",
+      "size": 883617,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773541742,
+      "version": "23",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/23/ASB-V23.zip",
+      "changelog": "",
+      "size": 881829,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773459872,
+      "version": "22",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/22/ASB-V22.zip",
+      "changelog": "",
+      "size": 878834,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773355974,
+      "version": "21",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/21/ASB-V21.zip",
+      "changelog": "",
+      "size": 872622,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773282800,
+      "version": "20",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/20/ASB-V20.zip",
+      "changelog": "",
+      "size": 799484,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773200884,
+      "version": "19",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/19/ASB-V19.zip",
+      "changelog": "",
+      "size": 800264,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773106335,
+      "version": "18",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/18/ASB-V18.zip",
+      "changelog": "",
+      "size": 789575,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773014539,
+      "version": "17",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/17/ASB-V17.zip",
+      "changelog": "",
+      "size": 839157,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772502035,
+      "version": "16",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16/ASB-V16.zip",
+      "changelog": "",
+      "size": 380236,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772392084,
+      "version": "15",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15/ASB-V15.zip",
+      "changelog": "",
+      "size": 419148,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772388708,
+      "version": "14",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/14/ASB-V14.zip",
+      "changelog": "",
+      "size": 418777,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772150145,
+      "version": "ASB",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/ASB/ASB-V13.1.zip",
+      "changelog": "",
+      "size": 792624,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "19.1",
+  "versionCode": 191
 }

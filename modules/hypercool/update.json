@@ -9,7 +9,298 @@
       "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
       "changelog": "",
       "size": 919483,
+      "prerelease": false,
       "sha256": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709"
+    },
+    {
+      "timestamp": 1796878279,
+      "version": "v2.5.9",
+      "versionCode": 259,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.9/HyperCool_v2.5.9.zip",
+      "changelog": "",
+      "size": 904679,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796660662,
+      "version": "v2.5.8",
+      "versionCode": 258,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.8/HyperCool_v2.5.8.zip",
+      "changelog": "",
+      "size": 890559,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796462188,
+      "version": "v2.5.7",
+      "versionCode": 257,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.7/HyperCool_v2.5.7.zip",
+      "changelog": "",
+      "size": 873841,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796325460,
+      "version": "v2.5.6",
+      "versionCode": 256,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.6/HyperCool_v2.5.6.zip",
+      "changelog": "",
+      "size": 861001,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796217337,
+      "version": "v2.5.5",
+      "versionCode": 255,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.5/HyperCool_v2.5.5.zip",
+      "changelog": "",
+      "size": 843473,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796132262,
+      "version": "v2.5.4",
+      "versionCode": 254,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip",
+      "changelog": "",
+      "size": 791735,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796109871,
+      "version": "v2.5.3",
+      "versionCode": 253,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip",
+      "changelog": "",
+      "size": 789576,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796087692,
+      "version": "v2.5.2",
+      "versionCode": 252,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip",
+      "changelog": "",
+      "size": 449477,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796014709,
+      "version": "v2.5.0",
+      "versionCode": 250,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip",
+      "changelog": "",
+      "size": 444000,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795785153,
+      "version": "v2.4.2",
+      "versionCode": 242,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.4.2/HyperCool_v2.4.2.zip",
+      "changelog": "",
+      "size": 424059,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795750170,
+      "version": "v2.4.1",
+      "versionCode": 241,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.4.1/HyperCool_v2.4.1.zip",
+      "changelog": "",
+      "size": 423927,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795379110,
+      "version": "v2.4.0",
+      "versionCode": 240,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.4.0/HyperCool_v2.4.0.zip",
+      "changelog": "",
+      "size": 413096,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795268921,
+      "version": "v2.3.8",
+      "versionCode": 238,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.8/HyperCool_v2.3.8.zip",
+      "changelog": "",
+      "size": 390304,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795154422,
+      "version": "v2.3.7",
+      "versionCode": 237,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.7/HyperCool_v2.3.7.zip",
+      "changelog": "",
+      "size": 380354,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794926926,
+      "version": "v2.3.6",
+      "versionCode": 236,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.6/HyperCool_v2.3.6.zip",
+      "changelog": "",
+      "size": 361956,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794898766,
+      "version": "v2.3.5",
+      "versionCode": 235,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.5/HyperCool_v2.3.5.zip",
+      "changelog": "",
+      "size": 358890,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794883488,
+      "version": "v2.3.4",
+      "versionCode": 234,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.4/HyperCool_v2.3.4.zip",
+      "changelog": "",
+      "size": 352486,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794826863,
+      "version": "v2.3.3",
+      "versionCode": 233,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.3/HyperCool_v2.3.3.zip",
+      "changelog": "",
+      "size": 342105,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794746772,
+      "version": "v2.3.2",
+      "versionCode": 232,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.2/HyperCool_v2.3.2.zip",
+      "changelog": "",
+      "size": 334072,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794740166,
+      "version": "v2.3.1",
+      "versionCode": 231,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.1/HyperCool_v2.3.1.zip",
+      "changelog": "",
+      "size": 333819,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794736696,
+      "version": "v2.3.0",
+      "versionCode": 230,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.0/HyperCool_v2.3.0.zip",
+      "changelog": "",
+      "size": 333667,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794713278,
+      "version": "v2.2.6",
+      "versionCode": 226,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2.6/HyperCool_v2.2.6.zip",
+      "changelog": "",
+      "size": 328704,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794497430,
+      "version": "v2.2.5",
+      "versionCode": 225,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2.5/HyperCool_v2.2.5.zip",
+      "changelog": "",
+      "size": 328532,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794405495,
+      "version": "v2.2.4",
+      "versionCode": 224,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2.4/HyperCool_v2.2.4.zip",
+      "changelog": "",
+      "size": 327054,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794253512,
+      "version": "v2.2.3",
+      "versionCode": 223,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2.3/HyperCool_v2.2.3.zip",
+      "changelog": "",
+      "size": 319874,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794229558,
+      "version": "v2.2.2",
+      "versionCode": 222,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2.2/HyperCool_v2.2.2.zip",
+      "changelog": "",
+      "size": 319531,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794220299,
+      "version": "v2.2.1",
+      "versionCode": 221,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2.1/HyperCool_v2.2.1.zip",
+      "changelog": "",
+      "size": 318262,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794090057,
+      "version": "v2.1.1",
+      "versionCode": 211,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.1.1/HyperCool_v2.1.1.zip",
+      "changelog": "",
+      "size": 352896,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794015743,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.0.1/HyperCool_v2.0.1.zip",
+      "changelog": "",
+      "size": 343932,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794200776,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.2/HyperCool_v2.2.zip",
+      "changelog": "",
+      "size": 317095,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794088594,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.1/HyperCool_v2.1.zip",
+      "changelog": "",
+      "size": 352784,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793843598,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.0/HyperCool_v2.0.zip",
+      "changelog": "",
+      "size": 340556,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v2.6.0",
+  "versionCode": 260
 }

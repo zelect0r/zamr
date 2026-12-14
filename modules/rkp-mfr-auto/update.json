@@ -3,13 +3,529 @@
   "timestamp": 1797164944.0,
   "versions": [
     {
+      "timestamp": 1797113877,
+      "version": "v0.4.6-canary-81f8cc7-b176",
+      "versionCode": 468187176,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6-canary-81f8cc7-b176/rkp-mfr-auto-canary-v0.4.6-81f8cc7.zip",
+      "changelog": "",
+      "size": 153348,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795743840,
+      "version": "pre-3-93527ad",
+      "versionCode": 393527,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-3-93527ad/rkp-mfr-auto-pre-3-93527ad.zip",
+      "changelog": "",
+      "size": 12741,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795743728,
+      "version": "pre-2-93527ad",
+      "versionCode": 293527,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-2-93527ad/rkp-mfr-auto-pre-2-93527ad.zip",
+      "changelog": "",
+      "size": 12741,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795764482,
+      "version": "v0.3.0-pre.18",
+      "versionCode": 3018,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.18/rkp-mfr-auto-v0.3.0-pre.18.zip",
+      "changelog": "",
+      "size": 33063,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795764251,
+      "version": "v0.3.0-pre.17",
+      "versionCode": 3017,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.17/rkp-mfr-auto-v0.3.0-pre.17.zip",
+      "changelog": "",
+      "size": 33072,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795760487,
+      "version": "v0.3.0-pre.16",
+      "versionCode": 3016,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.16/rkp-mfr-auto-v0.3.0-pre.16.zip",
+      "changelog": "",
+      "size": 33072,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795760125,
+      "version": "v0.3.0-pre.15",
+      "versionCode": 3015,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.15/rkp-mfr-auto-v0.3.0-pre.15.zip",
+      "changelog": "",
+      "size": 33072,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795759766,
+      "version": "v0.3.0-pre.14",
+      "versionCode": 3014,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.14/rkp-mfr-auto-v0.3.0-pre.14.zip",
+      "changelog": "",
+      "size": 33071,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795759471,
+      "version": "v0.3.0-pre.13",
+      "versionCode": 3013,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.13/rkp-mfr-auto-v0.3.0-pre.13.zip",
+      "changelog": "",
+      "size": 32027,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795759102,
+      "version": "v0.3.0-pre.12",
+      "versionCode": 3012,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.12/rkp-mfr-auto-v0.3.0-pre.12.zip",
+      "changelog": "",
+      "size": 31820,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795758866,
+      "version": "v0.3.0-pre.11",
+      "versionCode": 3011,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.11/rkp-mfr-auto-v0.3.0-pre.11.zip",
+      "changelog": "",
+      "size": 30868,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795757953,
+      "version": "v0.3.0-pre.10",
+      "versionCode": 3010,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.10/rkp-mfr-auto-v0.3.0-pre.10.zip",
+      "changelog": "",
+      "size": 30819,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796463390,
+      "version": "v0.4.5-pre.1",
+      "versionCode": 451,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5-pre.1/rkp-mfr-auto-v0.4.5-pre.1.zip",
+      "changelog": "",
+      "size": 96831,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796361859,
+      "version": "v0.4.4-pre.1",
+      "versionCode": 441,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4-pre.1/rkp-mfr-auto-v0.4.4-pre.1.zip",
+      "changelog": "",
+      "size": 95895,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796306952,
+      "version": "v0.4.3-rc1",
+      "versionCode": 431,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3-rc1/rkp-mfr-auto-v0.4.3-rc1.zip",
+      "changelog": "",
+      "size": 95865,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796189649,
+      "version": "v0.4.2-hotfix.2",
+      "versionCode": 422,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix.2/rkp-mfr-auto-v0.4.2-hotfix.2.zip",
+      "changelog": "",
+      "size": 71875,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796178857,
+      "version": "v0.4.1-pre.3",
+      "versionCode": 413,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.3/rkp-mfr-auto-v0.4.1-pre.3.zip",
+      "changelog": "",
+      "size": 58828,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796178248,
+      "version": "v0.4.1-pre.2",
+      "versionCode": 412,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.2/rkp-mfr-auto-v0.4.1-pre.2.zip",
+      "changelog": "",
+      "size": 57757,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795899999,
+      "version": "v0.4.1-pre.1",
+      "versionCode": 411,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.1/rkp-mfr-auto-v0.4.1-pre.1.zip",
+      "changelog": "",
+      "size": 52110,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795825408,
+      "version": "v0.4.0-pre.8",
+      "versionCode": 408,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.8/rkp-mfr-auto-v0.4.0-pre.8.zip",
+      "changelog": "",
+      "size": 49857,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795823289,
+      "version": "v0.4.0-pre.7",
+      "versionCode": 407,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.7/rkp-mfr-auto-v0.4.0-pre.7.zip",
+      "changelog": "",
+      "size": 46312,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795823090,
+      "version": "v0.4.0-pre.6",
+      "versionCode": 406,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.6/rkp-mfr-auto-v0.4.0-pre.6.zip",
+      "changelog": "",
+      "size": 46313,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795822173,
+      "version": "v0.4.0-pre.5",
+      "versionCode": 405,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.5/rkp-mfr-auto-v0.4.0-pre.5.zip",
+      "changelog": "",
+      "size": 45905,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795820773,
+      "version": "v0.4.0-pre.4",
+      "versionCode": 404,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.4/rkp-mfr-auto-v0.4.0-pre.4.zip",
+      "changelog": "",
+      "size": 44151,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795820363,
+      "version": "v0.4.0-pre.3",
+      "versionCode": 403,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.3/rkp-mfr-auto-v0.4.0-pre.3.zip",
+      "changelog": "",
+      "size": 44150,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795819362,
+      "version": "v0.4.0-pre.2",
+      "versionCode": 402,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.2/rkp-mfr-auto-v0.4.0-pre.2.zip",
+      "changelog": "",
+      "size": 43732,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795819302,
+      "version": "v0.4.0-pre.1",
+      "versionCode": 401,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0-pre.1/rkp-mfr-auto-v0.4.0-pre.1.zip",
+      "changelog": "",
+      "size": 43688,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795803031,
+      "version": "v0.3.2-pre.9",
+      "versionCode": 329,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.9/rkp-mfr-auto-v0.3.2-pre.9.zip",
+      "changelog": "",
+      "size": 34789,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795802559,
+      "version": "v0.3.2-pre.8",
+      "versionCode": 328,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.8/rkp-mfr-auto-v0.3.2-pre.8.zip",
+      "changelog": "",
+      "size": 33659,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795802353,
+      "version": "v0.3.2-pre.7",
+      "versionCode": 327,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.7/rkp-mfr-auto-v0.3.2-pre.7.zip",
+      "changelog": "",
+      "size": 33603,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795802090,
+      "version": "v0.3.2-pre.6",
+      "versionCode": 326,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.6/rkp-mfr-auto-v0.3.2-pre.6.zip",
+      "changelog": "",
+      "size": 33437,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795801042,
+      "version": "v0.3.2-pre.5",
+      "versionCode": 325,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.5/rkp-mfr-auto-v0.3.2-pre.5.zip",
+      "changelog": "",
+      "size": 32780,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795798045,
+      "version": "v0.3.2-pre.4",
+      "versionCode": 324,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.4/rkp-mfr-auto-v0.3.2-pre.4.zip",
+      "changelog": "",
+      "size": 32560,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795797976,
+      "version": "v0.3.2-pre.3",
+      "versionCode": 323,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.3/rkp-mfr-auto-v0.3.2-pre.3.zip",
+      "changelog": "",
+      "size": 32361,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795797019,
+      "version": "v0.3.2-pre.2",
+      "versionCode": 322,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.2/rkp-mfr-auto-v0.3.2-pre.2.zip",
+      "changelog": "",
+      "size": 32235,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795782588,
+      "version": "v0.3.2-pre.1",
+      "versionCode": 321,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.2-pre.1/rkp-mfr-auto-v0.3.2-pre.1.zip",
+      "changelog": "",
+      "size": 33061,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795768081,
+      "version": "v0.3.1-pre.1",
+      "versionCode": 311,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1-pre.1/rkp-mfr-auto-v0.3.1-pre.1.zip",
+      "changelog": "",
+      "size": 33061,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795757477,
+      "version": "v0.3.0-pre.9",
+      "versionCode": 309,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.9/rkp-mfr-auto-v0.3.0-pre.9.zip",
+      "changelog": "",
+      "size": 30099,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795757296,
+      "version": "v0.3.0-pre.8",
+      "versionCode": 308,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.8/rkp-mfr-auto-v0.3.0-pre.8.zip",
+      "changelog": "",
+      "size": 28582,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795756440,
+      "version": "v0.3.0-pre.7",
+      "versionCode": 307,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.7/rkp-mfr-auto-v0.3.0-pre.7.zip",
+      "changelog": "",
+      "size": 25970,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795753890,
+      "version": "v0.3.0-pre.5",
+      "versionCode": 305,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.5/rkp-mfr-auto-v0.3.0-pre.5.zip",
+      "changelog": "",
+      "size": 25525,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795753518,
+      "version": "v0.3.0-pre.4",
+      "versionCode": 304,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.4/rkp-mfr-auto-v0.3.0-pre.4.zip",
+      "changelog": "",
+      "size": 23711,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795748819,
+      "version": "v0.3.0-pre.3",
+      "versionCode": 303,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.3/rkp-mfr-auto-v0.3.0-pre.3.zip",
+      "changelog": "",
+      "size": 23326,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795743955,
+      "version": "v0.3.0-pre.2",
+      "versionCode": 302,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.2/rkp-mfr-auto-v0.3.0-pre.2.zip",
+      "changelog": "",
+      "size": 12741,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795742593,
+      "version": "v0.3.0-pre.1",
+      "versionCode": 301,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.1/rkp-mfr-auto-v0.3.0-pre.1.zip",
+      "changelog": "",
+      "size": 12408,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795742302,
+      "version": "v0.2.0-pre.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.2.0-pre.2/rkp-mfr-auto-v0.2.0-pre.2.zip",
+      "changelog": "",
+      "size": 10669,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795741958,
+      "version": "v0.2.0-pre.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.2.0-pre.1/rkp-mfr-auto-v0.2.0-pre.1.zip",
+      "changelog": "",
+      "size": 10650,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795743040,
+      "version": "pre-1-2eb9feb",
+      "versionCode": 129,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-1-2eb9feb/rkp-mfr-auto-pre-1-2eb9feb.zip",
+      "changelog": "",
+      "size": 12471,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795741628,
+      "version": "v0.1.0-pre.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.1.0-pre.1/rkp-mfr-auto-v0.1.0-pre.1.zip",
+      "changelog": "",
+      "size": 4021,
+      "prerelease": true
+    },
+    {
       "timestamp": 1797164944,
       "version": "v0.4.6",
-      "versionCode": 1799952749,
+      "versionCode": 46,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6/rkp-mfr-auto-v0.4.6.zip",
       "changelog": "",
       "size": 153338,
+      "prerelease": false,
       "sha256": "sha256:a6a89092b9091ebce02675d190e6f3dcdb2409a0b300e9f5869e7d8a0461cb35"
+    },
+    {
+      "timestamp": 1796463739,
+      "version": "v0.4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5/rkp-mfr-auto-v0.4.5.zip",
+      "changelog": "",
+      "size": 96827,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796410911,
+      "version": "v0.4.4",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip",
+      "changelog": "",
+      "size": 95892,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796292071,
+      "version": "v0.4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip",
+      "changelog": "",
+      "size": 95789,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796187640,
+      "version": "v0.4.2-hotfix",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix/rkp-mfr-auto-v0.4.2-hotfix.zip",
+      "changelog": "",
+      "size": 71768,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796179365,
+      "version": "v0.4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1/rkp-mfr-auto-v0.4.1.zip",
+      "changelog": "",
+      "size": 58824,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795838017,
+      "version": "v0.4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip",
+      "changelog": "",
+      "size": 49853,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795768102,
+      "version": "v0.3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1/rkp-mfr-auto-v0.3.1.zip",
+      "changelog": "",
+      "size": 33057,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795764507,
+      "version": "v0.3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0/rkp-mfr-auto-v0.3.0.zip",
+      "changelog": "",
+      "size": 33057,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v0.4.6-canary-81f8cc7-b176",
+  "versionCode": 468187176
 }

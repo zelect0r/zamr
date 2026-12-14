@@ -9,7 +9,361 @@
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
       "changelog": "",
       "size": 47642,
+      "prerelease": false,
       "sha256": "sha256:0cf464ea61b30ad6b2db3649f47f455b0fd2c39c0d18c08dc8c4d80e9671e6e4"
+    },
+    {
+      "timestamp": 1796037505,
+      "version": "v1.5.88",
+      "versionCode": 1588,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.88/android-luks-mounter-v1.5.88.zip",
+      "changelog": "",
+      "size": 47642,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795429793,
+      "version": "v1.5.87",
+      "versionCode": 1587,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.87/android-luks-mounter-v1.5.87.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794820510,
+      "version": "v1.5.86",
+      "versionCode": 1586,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.86/android-luks-mounter-v1.5.86.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794216344,
+      "version": "v1.5.85",
+      "versionCode": 1585,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.85/android-luks-mounter-v1.5.85.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793610351,
+      "version": "v1.5.84",
+      "versionCode": 1584,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.84/android-luks-mounter-v1.5.84.zip",
+      "changelog": "",
+      "size": 47643,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793000127,
+      "version": "v1.5.83",
+      "versionCode": 1583,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.83/android-luks-mounter-v1.5.83.zip",
+      "changelog": "",
+      "size": 47642,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792395062,
+      "version": "v1.5.82",
+      "versionCode": 1582,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.82/android-luks-mounter-v1.5.82.zip",
+      "changelog": "",
+      "size": 47642,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791795147,
+      "version": "v1.5.81",
+      "versionCode": 1581,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.81/android-luks-mounter-v1.5.81.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791189681,
+      "version": "v1.5.80",
+      "versionCode": 1580,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.80/android-luks-mounter-v1.5.80.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790584045,
+      "version": "v1.5.79",
+      "versionCode": 1579,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.79/android-luks-mounter-v1.5.79.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790583230,
+      "version": "v1.5.78",
+      "versionCode": 1578,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.78/android-luks-mounter-v1.5.78.zip",
+      "changelog": "",
+      "size": 47641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790562090,
+      "version": "v1.5.77",
+      "versionCode": 1577,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.77/android-luks-mounter-v1.5.77.zip",
+      "changelog": "",
+      "size": 46794,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790561672,
+      "version": "v1.5.76",
+      "versionCode": 1576,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.76/android-luks-mounter-v1.5.76.zip",
+      "changelog": "",
+      "size": 46279,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790561441,
+      "version": "v1.5.75",
+      "versionCode": 1575,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.75/android-luks-mounter-v1.5.75.zip",
+      "changelog": "",
+      "size": 46434,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790561140,
+      "version": "v1.5.74",
+      "versionCode": 1574,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.74/android-luks-mounter-v1.5.74.zip",
+      "changelog": "",
+      "size": 46469,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790561115,
+      "version": "v1.5.73",
+      "versionCode": 1573,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.73/android-luks-mounter-v1.5.73.zip",
+      "changelog": "",
+      "size": 46332,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790561087,
+      "version": "v1.5.72",
+      "versionCode": 1572,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.72/android-luks-mounter-v1.5.72.zip",
+      "changelog": "",
+      "size": 46119,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790560143,
+      "version": "v1.5.71",
+      "versionCode": 1571,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.71/android-luks-mounter-v1.5.71.zip",
+      "changelog": "",
+      "size": 45848,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790559408,
+      "version": "v1.5.69",
+      "versionCode": 1569,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.69/android-luks-mounter-v1.5.69.zip",
+      "changelog": "",
+      "size": 46010,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790536425,
+      "version": "v1.5.67",
+      "versionCode": 1567,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.67/android-luks-mounter-v1.5.67.zip",
+      "changelog": "",
+      "size": 46004,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790536351,
+      "version": "v1.5.66",
+      "versionCode": 1566,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.66/android-luks-mounter-v1.5.66.zip",
+      "changelog": "",
+      "size": 46008,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790536148,
+      "version": "v1.5.65",
+      "versionCode": 1565,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.65/android-luks-mounter-v1.5.65.zip",
+      "changelog": "",
+      "size": 46004,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790536078,
+      "version": "v1.5.64",
+      "versionCode": 1564,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.64/android-luks-mounter-v1.5.64.zip",
+      "changelog": "",
+      "size": 45954,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790535339,
+      "version": "v1.5.63",
+      "versionCode": 1563,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.63/android-luks-mounter-v1.5.63.zip",
+      "changelog": "",
+      "size": 35645,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790534708,
+      "version": "v1.5.62",
+      "versionCode": 1562,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.62/android-luks-mounter-v1.5.62.zip",
+      "changelog": "",
+      "size": 37172,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790534495,
+      "version": "v1.5.59",
+      "versionCode": 1559,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.59/android-luks-mounter-v1.5.59.zip",
+      "changelog": "",
+      "size": 41855,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790530748,
+      "version": "v1.5.58",
+      "versionCode": 1558,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.58/android-luks-mounter-v1.5.58.zip",
+      "changelog": "",
+      "size": 33233,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790502966,
+      "version": "v1.5.56",
+      "versionCode": 1556,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.56/android-luks-mounter-v1.5.56-offline.zip",
+      "changelog": "",
+      "size": 1280502,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790447176,
+      "version": "v1.5.53",
+      "versionCode": 1553,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.53/android-luks-mounter-v1.5.53.zip",
+      "changelog": "",
+      "size": 32656,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790414728,
+      "version": "v1.5.46",
+      "versionCode": 1546,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.46/android-luks-mounter-v1.5.46.zip",
+      "changelog": "",
+      "size": 32710,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790414248,
+      "version": "v1.5.45",
+      "versionCode": 1545,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.45/android-luks-mounter-v1.5.45.zip",
+      "changelog": "",
+      "size": 32129,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790403107,
+      "version": "v1.5.44",
+      "versionCode": 1544,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.44/android-luks-mounter-v1.5.44.zip",
+      "changelog": "",
+      "size": 32250,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790399737,
+      "version": "v1.5.43",
+      "versionCode": 1543,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.43/android-luks-mounter-v1.5.43.zip",
+      "changelog": "",
+      "size": 31989,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790397037,
+      "version": "v1.5.42",
+      "versionCode": 1542,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.42/android-luks-mounter-v1.5.42.zip",
+      "changelog": "",
+      "size": 31614,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790395777,
+      "version": "v1.5.41",
+      "versionCode": 1541,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.41/android-luks-mounter-v1.5.41.zip",
+      "changelog": "",
+      "size": 31436,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790393467,
+      "version": "v1.5.40",
+      "versionCode": 1540,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.40/android-luks-mounter-v1.5.40.zip",
+      "changelog": "",
+      "size": 31061,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790389024,
+      "version": "v1.5.39",
+      "versionCode": 1539,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.39/android-luks-mounter-v1.5.39.zip",
+      "changelog": "",
+      "size": 31061,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790388741,
+      "version": "v1.5.38",
+      "versionCode": 1538,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.38/android-luks-mounter-v1.5.38.zip",
+      "changelog": "",
+      "size": 31061,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771166718,
+      "version": "v1.5.37-GOLD",
+      "versionCode": 1537,
+      "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.37-GOLD/android-luks-mounter-v1.5.37-GOLD.zip",
+      "changelog": "",
+      "size": 21829,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.5.89",
+  "versionCode": 1589
 }

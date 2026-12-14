@@ -4,12 +4,140 @@
   "versions": [
     {
       "timestamp": 1797200133,
-      "version": "1.1.10",
-      "versionCode": 127,
+      "version": "v1.1.10",
+      "versionCode": 1110,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.10/OPCamera-v1.1.10-8T-9R.zip",
       "changelog": "",
       "size": 348114360,
-      "sha256": "sha256:a8462c21dbba0d46a5a25ddb99b9f4cccd194c6082d4c0bfe2fbe20477a2ddc2"
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797190945,
+      "version": "v1.1.9",
+      "versionCode": 119,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.9/OPCamera-v1.1.9-8T-9R.zip",
+      "changelog": "",
+      "size": 348115095,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797184666,
+      "version": "v1.1.8",
+      "versionCode": 118,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.8/OPCamera-v1.1.8-8T-9R.zip",
+      "changelog": "",
+      "size": 348116616,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796547906,
+      "version": "v1.1.7",
+      "versionCode": 117,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.7/OPCamera-v1.1.7-8T-9R.zip",
+      "changelog": "",
+      "size": 348115113,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796408155,
+      "version": "v1.1.6",
+      "versionCode": 116,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.6/OPCamera-v1.1.6-8T-9R.zip",
+      "changelog": "",
+      "size": 348112983,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796241025,
+      "version": "v1.1.5",
+      "versionCode": 115,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.5/OPCamera-v1.1.5-8T-9R.zip",
+      "changelog": "",
+      "size": 348110303,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796174806,
+      "version": "v1.1.4",
+      "versionCode": 114,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.4/OPCamera-v1.1.4-8T-9R.zip",
+      "changelog": "",
+      "size": 348110308,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796167221,
+      "version": "v1.1.3",
+      "versionCode": 113,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.3/OPCamera-v1.1.3-8T-9R.zip",
+      "changelog": "",
+      "size": 348107907,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796159041,
+      "version": "v1.1.2",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.2/OPCamera-v1.1.2-8T-9R.zip",
+      "changelog": "",
+      "size": 348107924,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796057921,
+      "version": "v1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.1/OPCamera-v1.1.1-8T-9R.zip",
+      "changelog": "",
+      "size": 348084473,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795995584,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.0/OPCamera-v1.1.0-8T-9R.zip",
+      "changelog": "",
+      "size": 318813221,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795971948,
+      "version": "v1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.6/OPCamera-v1.0.6-8T-9R.zip",
+      "changelog": "",
+      "size": 318813018,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795968508,
+      "version": "v1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.5/OPCamera-v1.0.5-8T-9R.zip",
+      "changelog": "",
+      "size": 318812997,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795958468,
+      "version": "v1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.4/OPCamera-v1.0.4-8T-9R.zip",
+      "changelog": "",
+      "size": 212811729,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795861981,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.0.3/OPCamera-v1.0.3-8T-9R.zip",
+      "changelog": "",
+      "size": 207793420,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.1.10",
+  "versionCode": 1110
 }

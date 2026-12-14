@@ -3,13 +3,268 @@
   "timestamp": 1790619601,
   "versions": [
     {
+      "timestamp": 1790450666,
+      "version": "v1.10",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.10/imgdrive-v1.10.zip",
+      "changelog": "",
+      "size": 171823,
+      "prerelease": false
+    },
+    {
       "timestamp": 1790619601,
       "version": "v4.0",
-      "versionCode": 31,
+      "versionCode": 40,
       "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v4.0/imgdrive-v4.0.zip",
       "changelog": "",
       "size": 180676,
+      "prerelease": false,
       "sha256": "sha256:7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
+    },
+    {
+      "timestamp": 1790604499,
+      "version": "v3.9",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.9/imgdrive-v3.9.zip",
+      "changelog": "",
+      "size": 180648,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790601579,
+      "version": "v3.8",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.8/imgdrive-v3.8.zip",
+      "changelog": "",
+      "size": 179974,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790598785,
+      "version": "v3.7",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.7/imgdrive-v3.7.zip",
+      "changelog": "",
+      "size": 181312,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790598574,
+      "version": "v3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.6/imgdrive-v3.6.zip",
+      "changelog": "",
+      "size": 181272,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790590215,
+      "version": "v3.5",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.5/imgdrive-v3.5.zip",
+      "changelog": "",
+      "size": 181096,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790590201,
+      "version": "v3.4",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.4/imgdrive-v3.4.zip",
+      "changelog": "",
+      "size": 180332,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790586830,
+      "version": "v3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.3/imgdrive-v3.3.zip",
+      "changelog": "",
+      "size": 180164,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790537462,
+      "version": "v3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.2/imgdrive-v3.2.zip",
+      "changelog": "",
+      "size": 179443,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790537329,
+      "version": "v3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.1/imgdrive-v3.1.zip",
+      "changelog": "",
+      "size": 179984,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790500790,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v3.0/imgdrive-v3.0.zip",
+      "changelog": "",
+      "size": 178848,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790500581,
+      "version": "v2.9",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.9/imgdrive-v2.9.zip",
+      "changelog": "",
+      "size": 178803,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790500362,
+      "version": "v2.8",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.8/imgdrive-v2.8.zip",
+      "changelog": "",
+      "size": 178794,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790500239,
+      "version": "v2.7",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.7/imgdrive-v2.7.zip",
+      "changelog": "",
+      "size": 178918,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790498832,
+      "version": "v2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.6/imgdrive-v2.6.zip",
+      "changelog": "",
+      "size": 178511,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790497674,
+      "version": "v2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.5/imgdrive-v2.5.zip",
+      "changelog": "",
+      "size": 178420,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790497231,
+      "version": "v2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.4/imgdrive-v2.4.zip",
+      "changelog": "",
+      "size": 178426,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790478893,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.3/imgdrive-v2.3.zip",
+      "changelog": "",
+      "size": 178204,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790477381,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.2/imgdrive-v2.2.zip",
+      "changelog": "",
+      "size": 176400,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790455349,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.1/imgdrive-v2.1.zip",
+      "changelog": "",
+      "size": 175658,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790451152,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v2.0/imgdrive-v2.0.zip",
+      "changelog": "",
+      "size": 172216,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790449838,
+      "version": "v1.9",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.9/imgdrive-v1.9.zip",
+      "changelog": "",
+      "size": 171836,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790437175,
+      "version": "v1.8",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.8/imgdrive-v1.8.zip",
+      "changelog": "",
+      "size": 171844,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790435024,
+      "version": "v1.7",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.7/imgdrive-v1.7.zip",
+      "changelog": "",
+      "size": 169707,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790434749,
+      "version": "v1.6",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.6/imgdrive-v1.6.zip",
+      "changelog": "",
+      "size": 169707,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790434121,
+      "version": "v1.5",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.5/imgdrive-v1.5.zip",
+      "changelog": "",
+      "size": 169611,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790433606,
+      "version": "v1.4",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.4/imgdrive-v1.4.zip",
+      "changelog": "",
+      "size": 168895,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790425413,
+      "version": "v1.3",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.3/imgdrive-v1.3.zip",
+      "changelog": "",
+      "size": 168301,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.10",
+  "versionCode": 110
 }

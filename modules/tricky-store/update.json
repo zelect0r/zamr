@@ -3,13 +3,132 @@
   "timestamp": 1762077397,
   "versions": [
     {
+      "timestamp": 1727186084,
+      "version": "1.2.0-RC2",
+      "versionCode": 1202,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC2/Tricky-Store-v1.2.0-RC2-149-323b944-release.zip",
+      "changelog": "",
+      "size": 2174188,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1725523190,
+      "version": "1.2.0-RC1",
+      "versionCode": 1201,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC1/Tricky-Store-v1.2.0-RC1-145-8518d4b-release.zip",
+      "changelog": "",
+      "size": 2167336,
+      "prerelease": true
+    },
+    {
       "timestamp": 1762077397,
-      "version": "v1.4.1 (245-72b2e84-release)",
-      "versionCode": 245,
+      "version": "1.4.1",
+      "versionCode": 141,
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip",
       "changelog": "",
       "size": 2840600,
-      "sha256": "sha256:2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760970675,
+      "version": "1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.0/Tricky-Store-v1.4.0-235-e15da3d-release.zip",
+      "changelog": "",
+      "size": 2720036,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750249157,
+      "version": "1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.3.0/Tricky-Store-v1.3.0-180-8acfa57-release.zip",
+      "changelog": "",
+      "size": 2694118,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1738907020,
+      "version": "1.2.1",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.1/Tricky-Store-v1.2.1-158-51390a7-release.zip",
+      "changelog": "",
+      "size": 2350601,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1730124129,
+      "version": "1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0/Tricky-Store-v1.2.0-155-331f6fe-release.zip",
+      "changelog": "",
+      "size": 2277483,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1724602179,
+      "version": "1.1.3",
+      "versionCode": 113,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.3/Tricky-Store-v1.1.3-128-820c2b2-release.zip",
+      "changelog": "",
+      "size": 2164906,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1724396029,
+      "version": "1.1.2",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.2/Tricky-Store-v1.1.2-123-94176b9-release.zip",
+      "changelog": "",
+      "size": 4507154,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1724224760,
+      "version": "1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.1/Tricky-Store-v1.1.1-118-7c164d3-release.zip",
+      "changelog": "",
+      "size": 3381216,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1723940308,
+      "version": "1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.1.0/Tricky-Store-v1.1.0-108-9bf78c0-release.zip",
+      "changelog": "",
+      "size": 3633938,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722176196,
+      "version": "1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.0.3/Tricky-Store-v1.0.3-72-6f82e40-release.zip",
+      "changelog": "",
+      "size": 1048982,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721295998,
+      "version": "1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.0.2/Tricky-Store-v1.0.2-57-62ae132-release.zip",
+      "changelog": "",
+      "size": 1010018,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721130960,
+      "version": "1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.0/Tricky-Store-v1-26-7e7be3f-release.zip",
+      "changelog": "",
+      "size": 997979,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "1.2.0-RC2",
+  "versionCode": 1202
 }

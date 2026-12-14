@@ -9,7 +9,28 @@
       "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.7.1/rdes-v2.7.1.zip",
       "changelog": "",
       "size": 2036988,
+      "prerelease": false,
       "sha256": "sha256:109b81248d704381bf8df3326b4a863afa0861df2ad7c38071df51ff52fbd395"
+    },
+    {
+      "timestamp": 1796719031,
+      "version": "v2.7",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.7/rdes-v2.7.zip",
+      "changelog": "",
+      "size": 2036514,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796660530,
+      "version": "v2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v2.6/rdes-v2.6.zip",
+      "changelog": "",
+      "size": 2012985,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v2.7.1",
+  "versionCode": 271
 }

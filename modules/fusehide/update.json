@@ -9,7 +9,567 @@
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v242/FuseHide-1.242_242-16365fb-release.zip",
       "changelog": "",
       "size": 7498266,
-      "sha256": "sha256:b5e79383e439523c28daad3463fa5987f0687845d83ee3d611486500ba4baf9f"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796998643,
+      "version": "v241",
+      "versionCode": 241,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
+      "changelog": "",
+      "size": 7481882,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796918713,
+      "version": "v240",
+      "versionCode": 240,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v240/FuseHide-1.240_240-d642e7b-release.zip",
+      "changelog": "",
+      "size": 7432730,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796713538,
+      "version": "v239",
+      "versionCode": 239,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v239/FuseHide-1.239_239-89c1e48-release.zip",
+      "changelog": "",
+      "size": 7432730,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796644080,
+      "version": "v238",
+      "versionCode": 238,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v238/FuseHide-1.238_238-349f5c6-release.zip",
+      "changelog": "",
+      "size": 7432730,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796235087,
+      "version": "v237",
+      "versionCode": 237,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v237/FuseHide-1.237_237-98610d4-release.zip",
+      "changelog": "",
+      "size": 7432730,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796231936,
+      "version": "v236",
+      "versionCode": 236,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v236/FuseHide-1.236_236-cfdb52a-release.zip",
+      "changelog": "",
+      "size": 7948826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796051530,
+      "version": "v235",
+      "versionCode": 235,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v235/FuseHide-1.235_235-ebdaeb1-release.zip",
+      "changelog": "",
+      "size": 7969306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796032348,
+      "version": "v234",
+      "versionCode": 234,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v234/FuseHide-1.234_234-c215bff-release.zip",
+      "changelog": "",
+      "size": 7969306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796030814,
+      "version": "v233",
+      "versionCode": 233,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v233/FuseHide-1.233_233-5338294-release.zip",
+      "changelog": "",
+      "size": 7969306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796030227,
+      "version": "v232",
+      "versionCode": 232,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v232/FuseHide-1.232_232-b7a83e6-release.zip",
+      "changelog": "",
+      "size": 7969306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796027738,
+      "version": "v230",
+      "versionCode": 230,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v230/FuseHide-1.230_230-135947e-release.zip",
+      "changelog": "",
+      "size": 7969306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796025253,
+      "version": "v229",
+      "versionCode": 229,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v229/FuseHide-1.229_229-4a30f13-release.zip",
+      "changelog": "",
+      "size": 7969306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796022933,
+      "version": "v227",
+      "versionCode": 227,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v227/FuseHide-1.227_227-c2067e2-release.zip",
+      "changelog": "",
+      "size": 7961114,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796014612,
+      "version": "v226",
+      "versionCode": 226,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v226/FuseHide-1.226_226-751bdeb-release.zip",
+      "changelog": "",
+      "size": 7957018,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796013571,
+      "version": "v225",
+      "versionCode": 225,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v225/FuseHide-1.225_225-d458642-release.zip",
+      "changelog": "",
+      "size": 7952922,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796008300,
+      "version": "v224",
+      "versionCode": 224,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v224/FuseHide-1.224_224-f5141f6-release.zip",
+      "changelog": "",
+      "size": 7952922,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795685926,
+      "version": "v222",
+      "versionCode": 222,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v222/FuseHide-1.222_222-53997de-release.zip",
+      "changelog": "",
+      "size": 7952922,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795424949,
+      "version": "v221",
+      "versionCode": 221,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v221/FuseHide-1.221_221-caffd6f-release.zip",
+      "changelog": "",
+      "size": 7948826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795422621,
+      "version": "v220",
+      "versionCode": 220,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v220/FuseHide-1.220_220-0976471-release.zip",
+      "changelog": "",
+      "size": 7952978,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795418641,
+      "version": "v219",
+      "versionCode": 219,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v219/FuseHide-1.219_219-518b820-release.zip",
+      "changelog": "",
+      "size": 7952978,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795406747,
+      "version": "v218",
+      "versionCode": 218,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v218/FuseHide-1.218_218-11d7059-release.zip",
+      "changelog": "",
+      "size": 7801426,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795403473,
+      "version": "v217",
+      "versionCode": 217,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v217/FuseHide-1.217_217-31d6fa2-release.zip",
+      "changelog": "",
+      "size": 7801426,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795402333,
+      "version": "v216",
+      "versionCode": 216,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v216/FuseHide-1.216_216-1840166-release.zip",
+      "changelog": "",
+      "size": 7801314,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795368512,
+      "version": "v215",
+      "versionCode": 215,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v215/FuseHide-1.215_215-d21bd79-release.zip",
+      "changelog": "",
+      "size": 7759570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795165040,
+      "version": "v214",
+      "versionCode": 214,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v214/FuseHide-1.214_214-15b30cf-release.zip",
+      "changelog": "",
+      "size": 7759570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795155849,
+      "version": "v213",
+      "versionCode": 213,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v213/FuseHide-1.213_213-8be0b7e-release.zip",
+      "changelog": "",
+      "size": 7759570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795100131,
+      "version": "v212",
+      "versionCode": 212,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v212/FuseHide-1.212_212-c3020ab-release.zip",
+      "changelog": "",
+      "size": 7759570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794928259,
+      "version": "v208",
+      "versionCode": 208,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v208/FuseHide-1.208_208-0379a9c-release.zip",
+      "changelog": "",
+      "size": 7759570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794596018,
+      "version": "v206",
+      "versionCode": 206,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v206/FuseHide-1.206_206-b7e36d0-release.zip",
+      "changelog": "",
+      "size": 7677650,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794514410,
+      "version": "v205",
+      "versionCode": 205,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v205/FuseHide-1.205_205-54d38de-release.zip",
+      "changelog": "",
+      "size": 7677650,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794146076,
+      "version": "v204",
+      "versionCode": 204,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v204/FuseHide-1.204_204-d739791-release.zip",
+      "changelog": "",
+      "size": 7677650,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793807732,
+      "version": "v202",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v202/FuseHide-1.202_202-34ca0ce-release.zip",
+      "changelog": "",
+      "size": 7677650,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793803209,
+      "version": "v201",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v201/FuseHide-1.201_201-33b2011-release.zip",
+      "changelog": "",
+      "size": 7677650,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793798664,
+      "version": "v199",
+      "versionCode": 199,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v199/FuseHide-1.199_199-a6e1d36-release.zip",
+      "changelog": "",
+      "size": 7657170,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793784935,
+      "version": "v198",
+      "versionCode": 198,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v198/FuseHide-1.198_198-a8005e2-release.zip",
+      "changelog": "",
+      "size": 7657170,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793780809,
+      "version": "v197",
+      "versionCode": 197,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v197/FuseHide-1.197_197-c59a62b-release.zip",
+      "changelog": "",
+      "size": 7657170,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793338432,
+      "version": "v196",
+      "versionCode": 196,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v196/FuseHide-1.196_196-43ec341-release.zip",
+      "changelog": "",
+      "size": 7657170,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792923392,
+      "version": "v193",
+      "versionCode": 193,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v193/FuseHide-1.193_193-9e0aee5-release.zip",
+      "changelog": "",
+      "size": 7690069,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792605850,
+      "version": "v191",
+      "versionCode": 191,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v191/FuseHide-1.191_191-a1d3c7a-release.zip",
+      "changelog": "",
+      "size": 7690069,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792307261,
+      "version": "v190",
+      "versionCode": 190,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v190/FuseHide-1.190_190-2ea586d-release.zip",
+      "changelog": "",
+      "size": 7550691,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792306305,
+      "version": "v189",
+      "versionCode": 189,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v189/FuseHide-1.189_189-fac2421-release.zip",
+      "changelog": "",
+      "size": 7534307,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792001734,
+      "version": "v188",
+      "versionCode": 188,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v188/FuseHide-1.188_188-9d0104f-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791960946,
+      "version": "v187",
+      "versionCode": 187,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v187/FuseHide-1.187_187-18e93ff-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791954266,
+      "version": "v186",
+      "versionCode": 186,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v186/FuseHide-1.186_186-83c4ac3-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791872544,
+      "version": "v185",
+      "versionCode": 185,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v185/FuseHide-1.185_185-a7e81d7-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791612809,
+      "version": "v184",
+      "versionCode": 184,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v184/FuseHide-1.184_184-7f96a4b-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791099765,
+      "version": "v183",
+      "versionCode": 183,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v183/FuseHide-1.183_183-34aeb4d-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791098826,
+      "version": "v182",
+      "versionCode": 182,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v182/FuseHide-1.182_182-c407f1c-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791097669,
+      "version": "v181",
+      "versionCode": 181,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v181/FuseHide-1.181_181-6136230-release.zip",
+      "changelog": "",
+      "size": 7530211,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791051324,
+      "version": "v180",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v180/FuseHide-1.180_180-399adb5-release.zip",
+      "changelog": "",
+      "size": 7595747,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791048363,
+      "version": "v179",
+      "versionCode": 179,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v179/FuseHide-1.179_179-1954997-release.zip",
+      "changelog": "",
+      "size": 7562979,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791045703,
+      "version": "v178",
+      "versionCode": 178,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v178/FuseHide-1.178_178-8313aa6-release.zip",
+      "changelog": "",
+      "size": 7562979,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791028921,
+      "version": "v177",
+      "versionCode": 177,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v177/FuseHide-1.177_177-fa4ac56-release.zip",
+      "changelog": "",
+      "size": 7595747,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790965511,
+      "version": "v176",
+      "versionCode": 176,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v176/FuseHide-1.176_176-e80b8ec-release.zip",
+      "changelog": "",
+      "size": 7292643,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790848321,
+      "version": "v172",
+      "versionCode": 172,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v172/FuseHide-1.172_172-314bbd5-release.zip",
+      "changelog": "",
+      "size": 7292643,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790579505,
+      "version": "v171",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v171/FuseHide-1.171_171-58e383f-release.zip",
+      "changelog": "",
+      "size": 7276259,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790143918,
+      "version": "v170",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v170/FuseHide-1.170_170-c981383-release.zip",
+      "changelog": "",
+      "size": 7268067,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790143420,
+      "version": "v169",
+      "versionCode": 169,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v169/FuseHide-1.169_169-cbbc736-release.zip",
+      "changelog": "",
+      "size": 7243491,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790051023,
+      "version": "v168",
+      "versionCode": 168,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v168/FuseHide-1.168_168-e587970-release.zip",
+      "changelog": "",
+      "size": 6977522,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789397950,
+      "version": "v167",
+      "versionCode": 167,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v167/FuseHide-1.167_167-6f4d1ee-release.zip",
+      "changelog": "",
+      "size": 6977522,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789395754,
+      "version": "v166",
+      "versionCode": 166,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v166/FuseHide-1.166_166-68a84ef-release.zip",
+      "changelog": "",
+      "size": 6977522,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789129646,
+      "version": "v161",
+      "versionCode": 161,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v161/FuseHide-1.161_161-77385ea-release.zip",
+      "changelog": "",
+      "size": 6944754,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "1.242 (242-16365fb-release)",
+  "versionCode": 242
 }

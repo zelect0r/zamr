@@ -3,13 +3,52 @@
   "timestamp": 1794236496.0,
   "versions": [
     {
-      "timestamp": 1796885007,
+      "timestamp": 1794236496,
       "version": "v4",
-      "versionCode": 4000,
+      "versionCode": 4,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v4/v4-MeowZygisk-09-11-2026.zip",
+      "changelog": "",
+      "size": 693340,
+      "prerelease": false,
+      "sha256": "sha256:03f7c26d4f0faf1278eded6e16eb3b049f6f510fca5b3c5a2d5d696ea0f0b176"
+    },
+    {
+      "timestamp": 1790098367,
+      "version": "v3",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v3/v3-MeowZygisk-22-09-2026.zip",
+      "changelog": "",
+      "size": 392413,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789814972,
+      "version": "v2",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v2/v2-MeowZygisk-19-09-2026.zip",
+      "changelog": "",
+      "size": 378696,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796885007,
+      "version": "Beta-R1",
+      "versionCode": 1,
       "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
       "changelog": "",
       "size": 702664,
-      "sha256": "sha256:03f7c26d4f0faf1278eded6e16eb3b049f6f510fca5b3c5a2d5d696ea0f0b176"
+      "prerelease": true
+    },
+    {
+      "timestamp": 1788332062,
+      "version": "v1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v1/v1-MeowZygisk-02-09-2026.zip",
+      "changelog": "",
+      "size": 380316,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v4",
+  "versionCode": 4
 }

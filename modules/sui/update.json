@@ -9,7 +9,9 @@
       "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_607-d550a7b-release.zip",
       "changelog": "",
       "size": 1632526,
-      "sha256": "sha256:a18ebb1f9b42ae504e559cca252aff4a028e45102db02fa4a0871f4d407fe998"
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v13.5.4.3 (607-d550a7b-release)",
+  "versionCode": 607
 }

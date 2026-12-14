@@ -2,13 +2,222 @@
   "id": "teesimulator-rs",
   "versions": [
     {
-      "version": "6.0.1",
-      "versionCode": 307,
-      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-307/TEESimulator-RS-v6.0.1-307-Release.zip",
-      "changelog": "Release v6.0.1",
       "timestamp": 1783791368,
+      "version": "v6.0.1-307",
+      "versionCode": 601307,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-307/TEESimulator-RS-v6.0.1-307-Release.zip",
+      "changelog": "",
       "size": 2664772,
-      "sha256": "sha256:ea4cfad7312834b4843e1fe2d7107e4d587e8c988eca558e0656985043928051"
+      "prerelease": true
+    },
+    {
+      "timestamp": 1781884487,
+      "version": "v6.0.1-282",
+      "versionCode": 601282,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-282/TEESimulator-RS-v6.0.1-282-Release.zip",
+      "changelog": "",
+      "size": 2765128,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781836959,
+      "version": "v6.0.1-280",
+      "versionCode": 601280,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-280/TEESimulator-RS-v6.0.1-280-Release.zip",
+      "changelog": "",
+      "size": 2765095,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780145229,
+      "version": "v6.0.1-251",
+      "versionCode": 601251,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-251/TEESimulator-RS-v6.0.1-251-Release.zip",
+      "changelog": "",
+      "size": 2760492,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779257181,
+      "version": "v6.0.0-235",
+      "versionCode": 600235,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-235/TEESimulator-RS-v6.0.0-235-Release.zip",
+      "changelog": "",
+      "size": 2760536,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779217905,
+      "version": "v6.0.0-224",
+      "versionCode": 600224,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-224/TEESimulator-RS-v6.0.0-224-Release.zip",
+      "changelog": "",
+      "size": 2760254,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779217945,
+      "version": "v6.0.0-222",
+      "versionCode": 600222,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-222/TEESimulator-RS-v6.0.0-222-Release.zip",
+      "changelog": "",
+      "size": 2754170,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774982869,
+      "version": "v6.0.0-162",
+      "versionCode": 600162,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-162/TEESimulator-RS-v6.0.0-162-Release.zip",
+      "changelog": "",
+      "size": 2741432,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774525134,
+      "version": "v6.0.0-156",
+      "versionCode": 600156,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-156/TEESimulator-RS-v6.0.0-156-Release.zip",
+      "changelog": "",
+      "size": 2740417,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774140890,
+      "version": "v5.1.1-164",
+      "versionCode": 511164,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v5.1.1-164/TEESimulator-RS-v5.1.1-164-Release.zip",
+      "changelog": "",
+      "size": 2739101,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774102246,
+      "version": "v5.1-153",
+      "versionCode": 51153,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v5.1-153/TEESimulator-RS-v5.1-153-Release.zip",
+      "changelog": "",
+      "size": 2733435,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773902469,
+      "version": "v5.0-138",
+      "versionCode": 50138,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v5.0-138/TEESimulator-RS-v5.0-138-Release.zip",
+      "changelog": "",
+      "size": 2735318,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773800978,
+      "version": "v4.8-132",
+      "versionCode": 48132,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.8-132/TEESimulator-RS-v4.8-132-Release.zip",
+      "changelog": "",
+      "size": 2725174,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773774107,
+      "version": "v4.8-130",
+      "versionCode": 48130,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.8-130/TEESimulator-RS-v4.8-130-Release.zip",
+      "changelog": "",
+      "size": 2725083,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773773764,
+      "version": "v4.8-129",
+      "versionCode": 48129,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.8-129/TEESimulator-RS-v4.8-129-Release.zip",
+      "changelog": "",
+      "size": 2724568,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773728262,
+      "version": "v4.7-121",
+      "versionCode": 47121,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.7-121/TEESimulator-RS-v4.7-121-Release.zip",
+      "changelog": "",
+      "size": 2721685,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773715674,
+      "version": "v4.6-118",
+      "versionCode": 46118,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.6-118/TEESimulator-RS-v4.6-118-Release.zip",
+      "changelog": "",
+      "size": 2720053,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773697236,
+      "version": "v4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.5/TEESimulator-v4.5-Release.zip",
+      "changelog": "",
+      "size": 2719476,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773666552,
+      "version": "v4.4",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.4/TEESimulator-v4.4-Release.zip",
+      "changelog": "",
+      "size": 2718569,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773231398,
+      "version": "v4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.3/TEESimulator-v4.3-Release.zip",
+      "changelog": "",
+      "size": 2718357,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773230885,
+      "version": "v4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.2/TEESimulator-v4.2-Release.zip",
+      "changelog": "",
+      "size": 2718013,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773144395,
+      "version": "v4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.1/TEESimulator-v4.1-Release.zip",
+      "changelog": "",
+      "size": 2726157,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773092929,
+      "version": "v4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v4.0/TEESimulator-v4.0-Release.zip",
+      "changelog": "",
+      "size": 2724923,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770418673,
+      "version": "v3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v3.2/TEESimulator-v3.2-82-Release.zip",
+      "changelog": "",
+      "size": 1900529,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v6.0.1-307",
+  "versionCode": 601307
 }

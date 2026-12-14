@@ -2,21 +2,96 @@
   "id": "rezygisk",
   "versions": [
     {
+      "timestamp": 1777779452,
+      "version": "v1.0.0-rc.9",
+      "versionCode": 1009,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.9/ReZygisk-v1.0.0-rc.9-release.zip",
+      "changelog": "",
+      "size": 503427,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777180475,
+      "version": "v1.0.0-rc.8",
+      "versionCode": 1008,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.8/ReZygisk-v1.0.0-rc.8-release.zip",
+      "changelog": "",
+      "size": 518064,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775094140,
+      "version": "v1.0.0-rc.7",
+      "versionCode": 1007,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.7/ReZygisk-v1.0.0-rc.7-release.zip",
+      "changelog": "",
+      "size": 489640,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774374805,
+      "version": "v1.0.0-rc.6",
+      "versionCode": 1006,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.6/ReZygisk-v1.0.0-rc.6-release.zip",
+      "changelog": "",
+      "size": 484886,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773642425,
+      "version": "v1.0.0-rc.5",
+      "versionCode": 1005,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.5/ReZygisk-v1.0.0-rc.5-release.zip",
+      "changelog": "",
+      "size": 482526,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761091255,
+      "version": "v1.0.0-rc.4",
+      "versionCode": 1004,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.4/ReZygisk-v1.0.0-rc.4-release.zip",
+      "changelog": "",
+      "size": 443582,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752459623,
+      "version": "v1.0.0-rc.3",
+      "versionCode": 1003,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.3/ReZygisk-v1.0.0-rc.3-release.zip",
+      "changelog": "",
+      "size": 436048,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745731924,
+      "version": "v1.0.0-rc.2",
+      "versionCode": 1002,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.2/ReZygisk-v1.0.0-rc.2-release.zip",
+      "changelog": "",
+      "size": 254591,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1731293679,
+      "version": "v1.0.0-rc.1",
+      "versionCode": 1001,
+      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0-rc.1/ReZygisk-v1.0.0-rc.1-release.zip",
+      "changelog": "",
+      "size": 290238,
+      "prerelease": true
+    },
+    {
       "timestamp": 1778454538,
-      "version": "v1.0.0 (515-333d423-release)",
-      "versionCode": 515,
+      "version": "v1.0.0",
+      "versionCode": 100,
       "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
       "changelog": "",
       "size": 506334,
-      "sha256": "sha256:7904649b8dcaf2b060c3432df4fee302aeb1258da199d2b425335e82d49510e6"
-    },
-    {
-      "version": "1.0.0",
-      "versionCode": 100,
-      "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
-      "changelog": "Release v1.0.0",
-      "timestamp": 1786750000,
-      "size": 506334
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.0.0-rc.9",
+  "versionCode": 1009
 }

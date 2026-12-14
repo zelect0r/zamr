@@ -5,11 +5,149 @@
     {
       "timestamp": 1788429420,
       "version": "v6.0.1",
-      "versionCode": 60001,
+      "versionCode": 601,
       "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip",
       "changelog": "",
       "size": 2253060,
+      "prerelease": false,
       "sha256": "sha256:33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
+    },
+    {
+      "timestamp": 1788171006,
+      "version": "v6.0.0",
+      "versionCode": 600,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.0/livebootmodule.zip",
+      "changelog": "",
+      "size": 2251965,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752420979,
+      "version": "v5.0.0",
+      "versionCode": 500,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v5.0.0/livebootmodule.zip",
+      "changelog": "",
+      "size": 497217,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744281257,
+      "version": "v4.0.0",
+      "versionCode": 400,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v4.0.0/livebootmodule.zip",
+      "changelog": "",
+      "size": 501367,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1726921999,
+      "version": "v3.0.3",
+      "versionCode": 303,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.3/livebootmodule.zip",
+      "changelog": "",
+      "size": 511964,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725639858,
+      "version": "v3.0.2",
+      "versionCode": 302,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.2/livebootmodule.zip",
+      "changelog": "",
+      "size": 506527,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725604985,
+      "version": "v3.0.1",
+      "versionCode": 301,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.1/livebootmodule.zip",
+      "changelog": "",
+      "size": 506504,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725516990,
+      "version": "v3.0.0",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v3.0.0/livebootmodule.zip",
+      "changelog": "",
+      "size": 505541,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725082148,
+      "version": "v2.0.4",
+      "versionCode": 204,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.4/livebootmodule.zip",
+      "changelog": "",
+      "size": 501282,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725043127,
+      "version": "v2.0.3",
+      "versionCode": 203,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.3/livebootmodule.zip",
+      "changelog": "",
+      "size": 500249,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1713181391,
+      "version": "v2.0.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.2/livebootmodule.zip",
+      "changelog": "",
+      "size": 500199,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710766872,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.1/livebootmodule.zip",
+      "changelog": "",
+      "size": 500150,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710579833,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v2.0.0/livebootmodule.zip",
+      "changelog": "",
+      "size": 499610,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710505244,
+      "version": "v1.1.2",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v1.1.2/livebootmodule.zip",
+      "changelog": "",
+      "size": 192897,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691177153,
+      "version": "v1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v1.1.1/livebootmodule.zip",
+      "changelog": "",
+      "size": 192816,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1690786000,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/symbuzzer/livebootmodule/releases/download/v1.1.0/livebootmodule.zip",
+      "changelog": "",
+      "size": 192766,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v6.0.1",
+  "versionCode": 601
 }

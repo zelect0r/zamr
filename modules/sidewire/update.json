@@ -3,13 +3,141 @@
   "timestamp": 1796113850,
   "versions": [
     {
-      "timestamp": 1796113850,
-      "version": "1.2.1",
-      "versionCode": 38,
+      "timestamp": 1796113781,
+      "version": "v1.2.1",
+      "versionCode": 121,
       "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip",
       "changelog": "",
       "size": 1212709,
-      "sha256": "sha256:84ac75e842fc09c20206d7324d16b3612d66539f3a6952864d67e0d69a947c1f"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795881176,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip",
+      "changelog": "",
+      "size": 1212305,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795138679,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.1.0/SideWire-KernelSU-v1.1.0-arm64.zip",
+      "changelog": "",
+      "size": 1178399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794994181,
+      "version": "v1.0.8",
+      "versionCode": 108,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.8/SideWire-KernelSU-v1.0.8-arm64.zip",
+      "changelog": "",
+      "size": 1217661,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793261085,
+      "version": "v1.0.7",
+      "versionCode": 107,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.7/SideWire-KernelSU-v1.0.7-arm64.zip",
+      "changelog": "",
+      "size": 1244756,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793062984,
+      "version": "v1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.6/SideWire-KernelSU-v1.0.6-arm64.zip",
+      "changelog": "",
+      "size": 1244900,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792838326,
+      "version": "v1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.5/SideWire-KernelSU-v1.0.5-arm64.zip",
+      "changelog": "",
+      "size": 1244915,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792763658,
+      "version": "v1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.4/SideWire-KernelSU-v1.0.4-arm64.zip",
+      "changelog": "",
+      "size": 1244845,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792600096,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.3/SideWire-KernelSU-v1.0.3-arm64.zip",
+      "changelog": "",
+      "size": 1244849,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792599492,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.2/SideWire-KernelSU-v1.0.2-arm64.zip",
+      "changelog": "",
+      "size": 1244853,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789302873,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.1/SideWire-KernelSU-v1.0.1-arm64.zip",
+      "changelog": "",
+      "size": 1241177,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789230978,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.0/SideWire-KernelSU-v1.0.0-arm64.zip",
+      "changelog": "",
+      "size": 1241063,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788961186,
+      "version": "v0.9.9",
+      "versionCode": 99,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v0.9.9/SideWire-KernelSU-v0.9.9-arm64.zip",
+      "changelog": "",
+      "size": 1195903,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1788700303,
+      "version": "v0.9.8",
+      "versionCode": 98,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v0.9.8/SideWire-KernelSU-v0.9.8-arm64.zip",
+      "changelog": "",
+      "size": 1195391,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1788367753,
+      "version": "v0.9.7",
+      "versionCode": 97,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v0.9.7/SideWire-KernelSU-v0.9.7-arm64.zip",
+      "changelog": "",
+      "size": 1188029,
+      "prerelease": true
     }
-  ]
+  ],
+  "version": "v1.2.1",
+  "versionCode": 121
 }

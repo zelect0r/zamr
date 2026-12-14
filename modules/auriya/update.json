@@ -3,13 +3,105 @@
   "timestamp": 1796924806,
   "versions": [
     {
-      "timestamp": 1796924806,
-      "version": "2.3.0 (1108-cfbbf67-release)",
-      "versionCode": 1108,
+      "timestamp": 1796924527,
+      "version": "v2.3.0",
+      "versionCode": 230,
       "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.3.0/auriya-2.3.0-1108-cfbbf67-release.zip",
       "changelog": "",
       "size": 4673703,
-      "sha256": "sha256:b715f24c8ef7d92b53489edc44467d6c3f6f6dbd9ea3a34e053d4e1d21f32ad9"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793714570,
+      "version": "v2.2.2",
+      "versionCode": 222,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.2.2/auriya-2.2.2-870-d62e265-release.zip",
+      "changelog": "",
+      "size": 4027697,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793712672,
+      "version": "v2.2.1",
+      "versionCode": 221,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.2.1/auriya-2.2.1-867-abc6b12-release.zip",
+      "changelog": "",
+      "size": 4028254,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793534585,
+      "version": "v2.2.0",
+      "versionCode": 220,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.2.0/auriya-2.2.0-1-9aef31b-release.zip",
+      "changelog": "",
+      "size": 4019133,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788518347,
+      "version": "v2.1.0",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.1.0/auriya-2.1.0-1-715ff3b-release.zip",
+      "changelog": "",
+      "size": 3691681,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782911122,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v2.0.0/auriya-2.0.0-1-e35735d-release.zip",
+      "changelog": "",
+      "size": 3638965,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774188995,
+      "version": "v1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v1.0.4/auriya-1.0.4-415-7215c11-release.zip",
+      "changelog": "",
+      "size": 2847524,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768656282,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v1.0.3/auriya-1.0.3-306-94deb92-release.zip",
+      "changelog": "",
+      "size": 750417,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766565354,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v1.0.2/auriya-1.0.2-268-5d1c5b2-release.zip",
+      "changelog": "",
+      "size": 733825,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765895817,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/v1.0.1/auriya-1.0.1-238-fcecf29-release.zip",
+      "changelog": "",
+      "size": 713276,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764764786,
+      "version": "1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/pavelc4/auriya/releases/download/1.0.0/auriya-v1.0.0.zip",
+      "changelog": "",
+      "size": 659863,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v2.3.0",
+  "versionCode": 230
 }

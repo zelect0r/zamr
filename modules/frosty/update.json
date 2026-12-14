@@ -9,7 +9,208 @@
       "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip",
       "changelog": "",
       "size": 396647,
+      "prerelease": false,
       "sha256": "sha256:84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
+    },
+    {
+      "timestamp": 1794353017,
+      "version": "4.6",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.6/Frosty-4.6.zip",
+      "changelog": "",
+      "size": 861599,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791596955,
+      "version": "4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.5/Frosty-4.5.zip",
+      "changelog": "",
+      "size": 862117,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788426658,
+      "version": "4.4",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.4/Frosty-4.4.zip",
+      "changelog": "",
+      "size": 347878,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783198619,
+      "version": "4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.3/Frosty-4.3.zip",
+      "changelog": "",
+      "size": 321321,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782903349,
+      "version": "4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.2/Frosty-4.2.zip",
+      "changelog": "",
+      "size": 321192,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781195593,
+      "version": "4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.1/Frosty-4.1.zip",
+      "changelog": "",
+      "size": 331379,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778156791,
+      "version": "4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/4.0/Frosty-4.0.zip",
+      "changelog": "",
+      "size": 617510,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776258179,
+      "version": "3.7",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.7/Frosty-3.7.zip",
+      "changelog": "",
+      "size": 616857,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774125416,
+      "version": "3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.6/Frosty-3.6.zip",
+      "changelog": "",
+      "size": 617933,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773483950,
+      "version": "3.5",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.5/Frosty-3.5.zip",
+      "changelog": "",
+      "size": 606964,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773152686,
+      "version": "3.4",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.4/Frosty-3.4.zip",
+      "changelog": "",
+      "size": 603073,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772901353,
+      "version": "3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.3/Frosty-3.3.zip",
+      "changelog": "",
+      "size": 576297,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772717169,
+      "version": "3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.2/Frosty-3.2.zip",
+      "changelog": "",
+      "size": 576032,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772647436,
+      "version": "3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.1/Frosty-3.1.zip",
+      "changelog": "",
+      "size": 573098,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772561058,
+      "version": "3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/3.0/Frosty-3.0.zip",
+      "changelog": "",
+      "size": 664451,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772291625,
+      "version": "2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/2.5/Frosty-2.5.zip",
+      "changelog": "",
+      "size": 151819,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772205343,
+      "version": "2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/2.4/Frosty-2.4.zip",
+      "changelog": "",
+      "size": 148806,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772141864,
+      "version": "2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/2.3/Frosty-2.3.zip",
+      "changelog": "",
+      "size": 146822,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771221653,
+      "version": "2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/2.2/Frosty-2.2.zip",
+      "changelog": "",
+      "size": 138747,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770756831,
+      "version": "2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/2.1/Frosty-2.1.zip",
+      "changelog": "",
+      "size": 136256,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770097763,
+      "version": "2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/2.0/Frosty-2.0.zip",
+      "changelog": "",
+      "size": 143253,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770021101,
+      "version": "1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/Drsexo/Frosty/releases/download/1.0/Frosty-1.0.zip",
+      "changelog": "",
+      "size": 134720,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "4.7",
+  "versionCode": 47
 }

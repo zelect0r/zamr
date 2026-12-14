@@ -9,7 +9,108 @@
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
       "changelog": "",
       "size": 18262223,
-      "sha256": "sha256:797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
+      "prerelease": true
+    },
+    {
+      "timestamp": 1792777536,
+      "version": "canary-76",
+      "versionCode": 76,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-76/TEESimulator-v4.0-76-06f9f2e-Release.zip",
+      "changelog": "",
+      "size": 18160200,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1792589268,
+      "version": "canary-75",
+      "versionCode": 75,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-75/TEESimulator-v4.0-75-fcf1738-Release.zip",
+      "changelog": "",
+      "size": 18171694,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1792433096,
+      "version": "canary-74",
+      "versionCode": 74,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-74/TEESimulator-v4.0-74-2fda3b1-Release.zip",
+      "changelog": "",
+      "size": 17722891,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1792431025,
+      "version": "canary-73",
+      "versionCode": 73,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-73/TEESimulator-v4.0-73-159a65c-Release.zip",
+      "changelog": "",
+      "size": 17722912,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1786438946,
+      "version": "v4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v4.0/TEESimulator-v4.0-34-Release.zip",
+      "changelog": "",
+      "size": 16702783,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772883633,
+      "version": "v3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v3.2/TEESimulator-v3.2-67-Release.zip",
+      "changelog": "",
+      "size": 1883723,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769896446,
+      "version": "v3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v3.1/TEESimulator-v3.1-59-Release.zip",
+      "changelog": "",
+      "size": 1942370,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765037201,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v3.0/TEESimulator-v3.0-38-Release.zip",
+      "changelog": "",
+      "size": 1659708,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764356786,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v2.1/TEESimulator-v2.1-20-release.zip",
+      "changelog": "",
+      "size": 1649734,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764178812,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v2.0/TEESimulator-v2.0-14-Release.zip",
+      "changelog": "",
+      "size": 1646743,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762106021,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/v1.0/TEESimulator-v1.0-74-release.zip",
+      "changelog": "",
+      "size": 1215224,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v4.0 (77-83f75fc-release)",
+  "versionCode": 77
 }

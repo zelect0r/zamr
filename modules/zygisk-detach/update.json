@@ -2,13 +2,78 @@
   "id": "zygisk-detach",
   "versions": [
     {
-      "version": "1.24.0",
-      "versionCode": 35,
-      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip",
-      "changelog": "Release v1.24.0",
       "timestamp": 1789936239,
+      "version": "v1.24.0",
+      "versionCode": 1240,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip",
+      "changelog": "",
       "size": 371409,
-      "sha256": "sha256:109acaa58bd0eaf9582099a2c3399464580011da8f0b1caeaedb988f2c04235f"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783594313,
+      "version": "v1.23.2",
+      "versionCode": 1232,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.23.2/zygisk-detach-v1.23.2.zip",
+      "changelog": "",
+      "size": 370351,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775565130,
+      "version": "v1.23.1",
+      "versionCode": 1231,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.23.1/zygisk-detach-v1.23.1.zip",
+      "changelog": "",
+      "size": 370346,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775245187,
+      "version": "v1.23.0",
+      "versionCode": 1230,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.23.0/zygisk-detach-v1.23.0.zip",
+      "changelog": "",
+      "size": 370326,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772740852,
+      "version": "v1.22.0",
+      "versionCode": 1220,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.22.0/zygisk-detach-v1.22.0.zip",
+      "changelog": "",
+      "size": 369895,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770490022,
+      "version": "v1.21.0",
+      "versionCode": 1210,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.21.0/zygisk-detach-v1.21.0.zip",
+      "changelog": "",
+      "size": 367327,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748779847,
+      "version": "v1.20.1",
+      "versionCode": 1201,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.20.1/zygisk-detach-v1.20.1.zip",
+      "changelog": "",
+      "size": 178007,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744751429,
+      "version": "v1.20.0",
+      "versionCode": 1200,
+      "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.20.0/zygisk-detach-v1.20.0.zip",
+      "changelog": "",
+      "size": 176813,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.24.0",
+  "versionCode": 1240
 }

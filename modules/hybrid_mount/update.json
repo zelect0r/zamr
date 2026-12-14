@@ -3,13 +3,465 @@
   "timestamp": 1794656373.0,
   "versions": [
     {
+      "timestamp": 1794221348,
+      "version": "v6.2.6-rc.4",
+      "versionCode": 6264,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6-rc.4/Hybrid-Mount-6.2.6-rc.4-2162.zip",
+      "changelog": "",
+      "size": 5427969,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793957641,
+      "version": "v6.2.6-rc.2",
+      "versionCode": 6262,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6-rc.2/Hybrid-Mount-6.2.6-rc.2-2154.zip",
+      "changelog": "",
+      "size": 5430516,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793866555,
+      "version": "v6.2.6-rc.1",
+      "versionCode": 6261,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6-rc.1/Hybrid-Mount-6.2.6-rc.1-2139.zip",
+      "changelog": "",
+      "size": 5032123,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1790988336,
+      "version": "v6.2.3-rc.3",
+      "versionCode": 6233,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.3-rc.3/Hybrid-Mount-6.2.3-rc.3-2083.zip",
+      "changelog": "",
+      "size": 4937628,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1790773917,
+      "version": "v6.2.3-rc.2",
+      "versionCode": 6232,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.3-rc.2/Hybrid-Mount-6.2.3-rc.2-2071.zip",
+      "changelog": "",
+      "size": 4874366,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1790709257,
+      "version": "v6.2.3-rc.1",
+      "versionCode": 6231,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.3-rc.1/Hybrid-Mount-6.2.3-rc.1-2055.zip",
+      "changelog": "",
+      "size": 6728704,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1789967207,
+      "version": "v6.2.1-rc.3",
+      "versionCode": 6213,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.1-rc.3/Hybrid-Mount-6.2.1-rc.3-2032.zip",
+      "changelog": "",
+      "size": 4826117,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1789963860,
+      "version": "v6.2.1-rc.2",
+      "versionCode": 6212,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.1-rc.2/Hybrid-Mount-6.2.1-rc.2-2030.zip",
+      "changelog": "",
+      "size": 4822345,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1789820348,
+      "version": "v6.2.1-rc.1",
+      "versionCode": 6211,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.1-rc.1/Hybrid-Mount-6.2.1-rc.1-2015.zip",
+      "changelog": "",
+      "size": 4791248,
+      "prerelease": true
+    },
+    {
       "timestamp": 1794656373,
-      "version": "6.2.6",
-      "versionCode": 602006999,
+      "version": "v6.2.6",
+      "versionCode": 626,
       "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
       "changelog": "",
       "size": 5453903,
-      "sha256": "sha256:c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792548612,
+      "version": "v6.2.5",
+      "versionCode": 625,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.5/Hybrid-Mount-6.2.5-2118.zip",
+      "changelog": "",
+      "size": 4959776,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791694187,
+      "version": "v6.2.3",
+      "versionCode": 623,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.3/Hybrid-Mount-6.2.3-2090.zip",
+      "changelog": "",
+      "size": 4923231,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790697697,
+      "version": "v6.2.2",
+      "versionCode": 622,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.2/Hybrid-Mount-6.2.2-2053.zip",
+      "changelog": "",
+      "size": 6713210,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789996082,
+      "version": "v6.2.1",
+      "versionCode": 621,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.1/Hybrid-Mount-6.2.1-2042.zip",
+      "changelog": "",
+      "size": 4968062,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789208447,
+      "version": "v6.2.0",
+      "versionCode": 620,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.0/Hybrid-Mount-6.2.0-1929.zip",
+      "changelog": "",
+      "size": 3433818,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788493760,
+      "version": "v6.1.4",
+      "versionCode": 614,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.1.4/Hybrid-Mount-6.1.4-1917.zip",
+      "changelog": "",
+      "size": 3419817,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1788086435,
+      "version": "v6.1.3",
+      "versionCode": 613,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.1.3/Hybrid-Mount-6.1.3-1907.zip",
+      "changelog": "",
+      "size": 3417721,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1788026303,
+      "version": "v6.1.2",
+      "versionCode": 612,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.1.2/Hybrid-Mount-6.1.2-1898.zip",
+      "changelog": "",
+      "size": 3422318,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1788024233,
+      "version": "v6.1.1",
+      "versionCode": 611,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.1.1/Hybrid-Mount-6.1.0-1893.zip",
+      "changelog": "",
+      "size": 3422220,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1787969109,
+      "version": "v6.1.0",
+      "versionCode": 610,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.1.0/Hybrid-Mount-6.1.0-1872.zip",
+      "changelog": "",
+      "size": 2827991,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787747450,
+      "version": "v6.0.1",
+      "versionCode": 601,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.0.1/Hybrid-Mount-6.0.1-1860.zip",
+      "changelog": "",
+      "size": 2803762,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1787738732,
+      "version": "v6.0.0",
+      "versionCode": 600,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.0.0/Hybrid-Mount-6.0.0-1856.zip",
+      "changelog": "",
+      "size": 2764263,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782579917,
+      "version": "v4.2.0",
+      "versionCode": 420,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.2.0/Hybrid-Mount-4.2.0-1815.zip",
+      "changelog": "",
+      "size": 2161504,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779902604,
+      "version": "v4.1.3",
+      "versionCode": 413,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.1.3/Hybrid-Mount-4.1.3-1767.zip",
+      "changelog": "",
+      "size": 2164362,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1779453195,
+      "version": "v4.1.2",
+      "versionCode": 412,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.1.2/Hybrid-Mount-4.1.2-1741.zip",
+      "changelog": "",
+      "size": 2121317,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1778958970,
+      "version": "v4.1.0",
+      "versionCode": 410,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.1.0/Hybrid-Mount-4.1.0-1719.zip",
+      "changelog": "",
+      "size": 2114693,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778610316,
+      "version": "v4.0.5",
+      "versionCode": 405,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.0.5/Hybrid-Mount-4.0.5-1701.zip",
+      "changelog": "",
+      "size": 2087649,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1778606772,
+      "version": "v4.0.3",
+      "versionCode": 403,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.0.3/Hybrid-Mount-lite-4.0.3-1698.zip",
+      "changelog": "",
+      "size": 1142326,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1778605665,
+      "version": "v4.0.2",
+      "versionCode": 402,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.0.2/Hybrid-Mount-4.0.2-1697.zip",
+      "changelog": "",
+      "size": 2080846,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1778426211,
+      "version": "v4.0.1",
+      "versionCode": 401,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.0.1/Hybrid-Mount-4.0.1-1677.zip",
+      "changelog": "",
+      "size": 2388643,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778378984,
+      "version": "v4.0.0",
+      "versionCode": 400,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v4.0.0/Hybrid-Mount-4.0.0-1666.zip",
+      "changelog": "",
+      "size": 2381059,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778090061,
+      "version": "v3.6.1",
+      "versionCode": 361,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.6.1/Hybrid-Mount-3.6.1-1654.zip",
+      "changelog": "",
+      "size": 2337264,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777219072,
+      "version": "v3.5.6",
+      "versionCode": 356,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.5.6/Hybrid-Mount-3.5.6-1618.zip",
+      "changelog": "",
+      "size": 1808692,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777130879,
+      "version": "v3.5.5",
+      "versionCode": 355,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.5.5/Hybrid-Mount-3.5.5-1605.zip",
+      "changelog": "",
+      "size": 1894591,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776614474,
+      "version": "v3.5.1",
+      "versionCode": 351,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.5.1/Hybrid-Mount-3.5.1-1530.zip",
+      "changelog": "",
+      "size": 3986776,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776610554,
+      "version": "v3.5.0",
+      "versionCode": 350,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.5.0/Hybrid-Mount-3.5.0-1528.zip",
+      "changelog": "",
+      "size": 3982944,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776356592,
+      "version": "v3.4.7",
+      "versionCode": 347,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.4.7/Hybrid-Mount-3.4.7-1495.zip",
+      "changelog": "",
+      "size": 3996755,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775711021,
+      "version": "v3.4.6",
+      "versionCode": 346,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.4.6/Hybrid-Mount-3.4.6-1454.zip",
+      "changelog": "",
+      "size": 2837339,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775483963,
+      "version": "v3.4.5",
+      "versionCode": 345,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.4.5/Hybrid-Mount-3.4.5-1444.zip",
+      "changelog": "",
+      "size": 2836993,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775207857,
+      "version": "v3.4.2",
+      "versionCode": 342,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.4.2/Hybrid-Mount-3.4.2-1425.zip",
+      "changelog": "",
+      "size": 2812936,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775147258,
+      "version": "v3.4.1",
+      "versionCode": 341,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.4.1/Hybrid-Mount-3.4.1-1418.zip",
+      "changelog": "",
+      "size": 2795347,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774796624,
+      "version": "v3.3.1",
+      "versionCode": 331,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.3.1/Hybrid-Mount-3.3.1-1375.zip",
+      "changelog": "",
+      "size": 2769760,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774653891,
+      "version": "v3.2.3",
+      "versionCode": 323,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.2.3/Hybrid-Mount-3.2.3-1363.zip",
+      "changelog": "",
+      "size": 3411773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774360873,
+      "version": "v3.2.2",
+      "versionCode": 322,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.2.2/Hybrid-Mount-3.2.2-1342.zip",
+      "changelog": "",
+      "size": 3381703,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774187056,
+      "version": "v3.2.1",
+      "versionCode": 321,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.2.1/Hybrid-Mount-3.2.1-1334.zip",
+      "changelog": "",
+      "size": 3361287,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773540222,
+      "version": "v3.1.6",
+      "versionCode": 316,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.1.6/Hybrid-Mount-3.1.6-1305.zip",
+      "changelog": "",
+      "size": 4085895,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772379581,
+      "version": "v3.1.5",
+      "versionCode": 315,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.1.5/Hybrid-Mount-3.1.5-1268.zip",
+      "changelog": "",
+      "size": 4040859,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772213580,
+      "version": "v3.1.4",
+      "versionCode": 314,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.1.4/Hybrid-Mount-3.1.4-1252.zip",
+      "changelog": "",
+      "size": 4017192,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771847162,
+      "version": "v3.1.2",
+      "versionCode": 312,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.1.2/Hybrid-Mount-3.1.2-1243.zip",
+      "changelog": "",
+      "size": 4018438,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771846458,
+      "version": "v3.1.1",
+      "versionCode": 311,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.1.1/Hybrid-Mount-3.1.1-1240.zip",
+      "changelog": "",
+      "size": 4018527,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771394642,
+      "version": "v3.1.0",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v3.1.0/Hybrid-Mount-3.1.0-1222.zip",
+      "changelog": "",
+      "size": 3913878,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v6.2.6-rc.4",
+  "versionCode": 6264
 }

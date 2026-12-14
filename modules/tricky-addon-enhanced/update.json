@@ -4,19 +4,22 @@
     {
       "timestamp": 1777653186,
       "version": "v5.53.1",
-      "versionCode": 50058,
+      "versionCode": 5531,
       "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip",
-      "changelog": "",
+      "changelog": "Release v5.0-beta.4",
       "size": 11346217,
-      "sha256": "sha256:f2a4c511cf210a96adadea313f983c06a9f8c3762bf6365eda1aa69bf1a67fef"
+      "prerelease": false
     },
     {
-      "version": "v5.53.1",
-      "versionCode": 5531,
-      "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1-debug.zip",
-      "changelog": "Release v5.0-beta.4",
-      "timestamp": 1786750000,
-      "size": 103059350
+      "timestamp": 1777573792,
+      "version": "v5.48.0",
+      "versionCode": 5480,
+      "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.48.0/TA_enhanced-v5.48.0-release.zip",
+      "changelog": "",
+      "size": 10384346,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v5.53.1",
+  "versionCode": 5531
 }

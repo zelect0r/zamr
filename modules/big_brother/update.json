@@ -5,11 +5,95 @@
     {
       "timestamp": 1797108446,
       "version": "v0.6.3",
-      "versionCode": 17,
+      "versionCode": 63,
       "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip",
       "changelog": "",
       "size": 10250861,
+      "prerelease": false,
       "sha256": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f"
+    },
+    {
+      "timestamp": 1796948063,
+      "version": "v0.6.2",
+      "versionCode": 62,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip",
+      "changelog": "",
+      "size": 10071271,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796175940,
+      "version": "v0.6.1",
+      "versionCode": 61,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.1/big_brother-v0.6.1.apk.zip",
+      "changelog": "",
+      "size": 9933931,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796073623,
+      "version": "v0.6.0",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.0/big_brother-v0.6.0.apk.zip",
+      "changelog": "",
+      "size": 9851995,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795713106,
+      "version": "v0.5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.5.0/big_brother-v0.5.0.apk.zip",
+      "changelog": "",
+      "size": 9087687,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795457169,
+      "version": "v0.4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.4.2/big_brother-v0.4.2.apk.zip",
+      "changelog": "",
+      "size": 11339731,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795418602,
+      "version": "v0.4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.4.1/big_brother-v0.4.1.apk.zip",
+      "changelog": "",
+      "size": 11339731,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795402797,
+      "version": "v0.4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.4.0/big_brother-v0.4.0.apk.zip",
+      "changelog": "",
+      "size": 11339731,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795226729,
+      "version": "v0.3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.3.0/big_brother-v0.3.0.apk.zip",
+      "changelog": "",
+      "size": 10563637,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794929060,
+      "version": "v0.2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.2.0/big_brother-v0.2.0.zip",
+      "changelog": "",
+      "size": 8084906,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v0.6.3",
+  "versionCode": 63
 }

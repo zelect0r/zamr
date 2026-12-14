@@ -3,13 +3,546 @@
   "timestamp": 1797018706,
   "versions": [
     {
+      "timestamp": 1796952656,
+      "version": "ci-48690211930",
+      "versionCode": 48690211930,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48690211930/YukiZygisk-v0.6.0-10190-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4126377,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796876954,
+      "version": "ci-48471765622",
+      "versionCode": 48471765622,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48471765622/YukiZygisk-v0.6.0-10184-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4062395,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796802180,
+      "version": "ci-48253670909",
+      "versionCode": 48253670909,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48253670909/YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4061313,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796797581,
+      "version": "ci-48243225537",
+      "versionCode": 48243225537,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48243225537/YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4061481,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796782375,
+      "version": "ci-48210706610",
+      "versionCode": 48210706610,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48210706610/YukiZygisk-v0.5.1-10179-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4018510,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796741582,
+      "version": "ci-48085813614",
+      "versionCode": 48085813614,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48085813614/YukiZygisk-v0.5.1-10178-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4017913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796715593,
+      "version": "ci-48011912533",
+      "versionCode": 48011912533,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48011912533/YukiZygisk-v0.5.1-10176-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4525345,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796709789,
+      "version": "ci-47998444372",
+      "versionCode": 47998444372,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47998444372/YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 4501498,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796568333,
+      "version": "ci-47660763453",
+      "versionCode": 47660763453,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47660763453/YukiZygisk-v0.5.1-10174-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3680543,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796554604,
+      "version": "ci-47640771072",
+      "versionCode": 47640771072,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47640771072/YukiZygisk-v0.5.0-10172-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3802394,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796347737,
+      "version": "ci-47242059708",
+      "versionCode": 47242059708,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3763767,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796313792,
+      "version": "ci-47144940867",
+      "versionCode": 47144940867,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47144940867/YukiZygisk-v0.5.0-10170-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3704878,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796296478,
+      "version": "ci-47093159516",
+      "versionCode": 47093159516,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47093159516/YukiZygisk-v0.5.0-10169-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3703117,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796152534,
+      "version": "ci-46723411359",
+      "versionCode": 46723411359,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46723411359/YukiZygisk-v0.5.0-10168-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3702567,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796148142,
+      "version": "ci-46708742559",
+      "versionCode": 46708742559,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46708742559/YukiZygisk-v0.5.0-10167-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3701488,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796088298,
+      "version": "ci-46552643657",
+      "versionCode": 46552643657,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46552643657/YukiZygisk-v0.5.0-10166-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3688941,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795878030,
+      "version": "ci-46157205923",
+      "versionCode": 46157205923,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46157205923/YukiZygisk-v0.5.0-10165-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3687074,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795826123,
+      "version": "ci-46088250765",
+      "versionCode": 46088250765,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46088250765/YukiZygisk-v0.5.0-10163-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3597856,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795770392,
+      "version": "ci-45970261862",
+      "versionCode": 45970261862,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45970261862/YukiZygisk-v0.5.0-10162-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3587797,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795505068,
+      "version": "ci-45347236241",
+      "versionCode": 45347236241,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45347236241/YukiZygisk-v0.5.0-10159-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3549917,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795429110,
+      "version": "ci-45154188178",
+      "versionCode": 45154188178,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45154188178/YukiZygisk-v0.5.0-10158-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3576001,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794742610,
+      "version": "ci-43709444414",
+      "versionCode": 43709444414,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-43709444414/YukiZygisk-v0.4.0-10151-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3416152,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794281259,
+      "version": "ci-42749029599",
+      "versionCode": 42749029599,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42749029599/YukiZygisk-v0.4.0-10150-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3411996,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794218844,
+      "version": "ci-42598061682",
+      "versionCode": 42598061682,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42598061682/YukiZygisk-v0.4.0-10148-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3411565,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794163824,
+      "version": "ci-42511647457",
+      "versionCode": 42511647457,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42511647457/YukiZygisk-v0.4.0-10147-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3410924,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794105735,
+      "version": "ci-42439380654",
+      "versionCode": 42439380654,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42439380654/YukiZygisk-v0.4.0-10146-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3392351,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794095268,
+      "version": "ci-42426535128",
+      "versionCode": 42426535128,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42426535128/YukiZygisk-v0.4.0-10145-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3391702,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794088116,
+      "version": "ci-42417290425",
+      "versionCode": 42417290425,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42417290425/YukiZygisk-v0.3.0-10144-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3391404,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794000287,
+      "version": "ci-42295927561",
+      "versionCode": 42295927561,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42295927561/YukiZygisk-v0.3.0-10140-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3362900,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793856123,
+      "version": "ci-41973134583",
+      "versionCode": 41973134583,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41973134583/YukiZygisk-v0.3.0-10136-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2909040,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793662553,
+      "version": "ci-41546108840",
+      "versionCode": 41546108840,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41546108840/YukiZygisk-v0.3.0-10135-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2920476,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793643628,
+      "version": "ci-41498994298",
+      "versionCode": 41498994298,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41498994298/YukiZygisk-v0.3.0-10134-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2908143,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793551176,
+      "version": "ci-41327164966",
+      "versionCode": 41327164966,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41327164966/YukiZygisk-v0.3.0-10132-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2905707,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793547403,
+      "version": "ci-41321817309",
+      "versionCode": 41321817309,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41321817309/YukiZygisk-v0.3.0-10131-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2905364,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793489293,
+      "version": "ci-41252401185",
+      "versionCode": 41252401185,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41252401185/YukiZygisk-v0.2.0-10127-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3138544,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793291747,
+      "version": "ci-40911949456",
+      "versionCode": 40911949456,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40911949456/YukiZygisk-v0.2.0-10126-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3125732,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793274059,
+      "version": "ci-40866698598",
+      "versionCode": 40866698598,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40866698598/YukiZygisk-v0.2.0-10124-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3124589,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792984763,
+      "version": "ci-40263138076",
+      "versionCode": 40263138076,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40263138076/YukiZygisk-v0.2.0-10122-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3129773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792874874,
+      "version": "ci-40131096223",
+      "versionCode": 40131096223,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40131096223/YukiZygisk-v0.2.0-10117-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3096835,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792860759,
+      "version": "ci-40113272047",
+      "versionCode": 40113272047,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40113272047/YukiZygisk-v0.2.0-10116-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 3082665,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792845218,
+      "version": "ci-40094185645",
+      "versionCode": 40094185645,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40094185645/YukiZygisk-v0.2.0-10115-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2961283,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792829784,
+      "version": "ci-40077144057",
+      "versionCode": 40077144057,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40077144057/YukiZygisk-v0.2.0-10114-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2959913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792710933,
+      "version": "ci-39870055007",
+      "versionCode": 39870055007,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-39870055007/YukiZygisk-v0.2.0-10113-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2961463,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792610440,
+      "version": "ci-39660213828",
+      "versionCode": 39660213828,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-39660213828/YukiZygisk-v0.2.0-10112-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2957573,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792568702,
+      "version": "ci-39563784180",
+      "versionCode": 39563784180,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-39563784180/YukiZygisk-v0.2.0-10111-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2909451,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791721415,
+      "version": "ci-38138854923",
+      "versionCode": 38138854923,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-38138854923/YukiZygisk-v0.2.0-10100-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2736776,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791717949,
+      "version": "ci-38135296301",
+      "versionCode": 38135296301,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-38135296301/YukiZygisk-v0.2.0-10099-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2732995,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791351064,
+      "version": "ci-37576404782",
+      "versionCode": 37576404782,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37576404782/YukiZygisk-v0.2.0-10098-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2732994,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791237179,
+      "version": "ci-37378070369",
+      "versionCode": 37378070369,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37378070369/YukiZygisk-v0.2.0-10097-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2732549,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791140313,
+      "version": "ci-37226243417",
+      "versionCode": 37226243417,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37226243417/YukiZygisk-v0.2.0-10095-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2704962,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791102568,
+      "version": "ci-37188916368",
+      "versionCode": 37188916368,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37188916368/YukiZygisk-v0.2.0-10088-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2404825,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791077668,
+      "version": "ci-37168260657",
+      "versionCode": 37168260657,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37168260657/YukiZygisk-v0.2.0-10086-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2400874,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791065668,
+      "version": "ci-37157561005",
+      "versionCode": 37157561005,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37157561005/YukiZygisk-v0.2.0-10080-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2236537,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791059177,
+      "version": "ci-37151317837",
+      "versionCode": 37151317837,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37151317837/YukiZygisk-v0.2.0-10079-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2224571,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791058830,
+      "version": "ci-37150999266",
+      "versionCode": 37150999266,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37150999266/YukiZygisk-v0.2.0-10084-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2224536,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1791056553,
+      "version": "ci-37148665277",
+      "versionCode": 37148665277,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37148665277/YukiZygisk-v0.2.0-10083-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 2224503,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1790917995,
+      "version": "ci-36967780601",
+      "versionCode": 36967780601,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36967780601/YukiZygisk-v0.2.0-10078-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 1675753,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790916126,
+      "version": "ci-36965536151",
+      "versionCode": 36965536151,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36965536151/YukiZygisk-v0.2.0-10077-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 1675753,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790915654,
+      "version": "ci-36964925968",
+      "versionCode": 36964925968,
+      "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36964925968/YukiZygisk-v0.2.0-10076-all-kmi-arm64-v8a.zip",
+      "changelog": "",
+      "size": 1675755,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797018706,
       "version": "v0.6.0-10215",
       "versionCode": 10215,
       "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
       "changelog": "",
       "size": 4287063,
-      "sha256": "sha256:ff22b6a2da4c803ee5e4f7ae1de41f41ff2808bda822f813010a987a91d71429"
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "ci-48690211930",
+  "versionCode": 48690211930
 }

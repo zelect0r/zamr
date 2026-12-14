@@ -5,11 +5,32 @@
     {
       "timestamp": 1796924776,
       "version": "v3.0",
-      "versionCode": 3000,
+      "versionCode": 30,
       "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v3.0/StevenBlock.zip",
       "changelog": "",
       "size": 472664,
+      "prerelease": false,
       "sha256": "sha256:a1227f73780652306dc3adb08569344be6a82b59ffb3c43456ed90812bd074a5"
+    },
+    {
+      "timestamp": 1794382985,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v2.0/StevenBlock.zip",
+      "changelog": "",
+      "size": 459862,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793021931,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v1.0/StevenBlock.zip",
+      "changelog": "",
+      "size": 416985,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v3.0",
+  "versionCode": 30
 }

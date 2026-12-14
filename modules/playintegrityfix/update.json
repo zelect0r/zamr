@@ -3,13 +3,133 @@
   "timestamp": 1792073506.0,
   "versions": [
     {
+      "timestamp": 1752370523,
+      "version": "v19.2",
+      "versionCode": 192,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v19.2/PlayIntegrityFix_v19.2.zip",
+      "changelog": "",
+      "size": 537923,
+      "prerelease": false
+    },
+    {
       "timestamp": 1792073506,
       "version": "v4.9-inject-s",
-      "versionCode": 490,
+      "versionCode": 49,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip",
       "changelog": "",
       "size": 692511,
+      "prerelease": false,
       "sha256": "sha256:bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697"
+    },
+    {
+      "timestamp": 1791813366,
+      "version": "v4.8-inject-s",
+      "versionCode": 48,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.8-inject-s/PlayIntegrityFix_v4.8-inject-s.zip",
+      "changelog": "",
+      "size": 691564,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783763923,
+      "version": "v4.7-inject-s",
+      "versionCode": 47,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.7-inject-s/PlayIntegrityFix_v4.7-1-inject-s.zip",
+      "changelog": "",
+      "size": 660329,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782033376,
+      "version": "v4.6-inject-s",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.6-inject-s/PlayIntegrityFix_v4.6-inject-s.zip",
+      "changelog": "",
+      "size": 596228,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774675920,
+      "version": "v4.5-inject-s",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.5-inject-s/PlayIntegrityFix_v4.5-inject-s.zip",
+      "changelog": "",
+      "size": 592915,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762093945,
+      "version": "v4.4-inject-s",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.4-inject-s/PlayIntegrityFix_v4.4-inject-s.zip",
+      "changelog": "",
+      "size": 598301,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756807292,
+      "version": "v4.3-inject-s",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.3-inject-s/PlayIntegrityFix_v4.3-inject-s.zip",
+      "changelog": "",
+      "size": 513982,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752279083,
+      "version": "v4.2-inject-s",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.2-inject-s/PlayIntegrityFix_v4.2-inject-s.zip",
+      "changelog": "",
+      "size": 510952,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752049837,
+      "version": "v4.1-inject-s",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.1-inject-s/PlayIntegrityFix_v4.1-inject-s.zip",
+      "changelog": "",
+      "size": 510760,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749761852,
+      "version": "v3.3-inject-vending",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3.3-inject-vending/PlayIntegrityFix_v3.3-inject-vending.zip",
+      "changelog": "",
+      "size": 550180,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749122699,
+      "version": "v3.2-inject-release",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3.2-inject-release/PlayIntegrityFix_v3.2-inject-vending.zip",
+      "changelog": "",
+      "size": 141135,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747666530,
+      "version": "v3.1-inject-release",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3.1-inject-release/PlayIntegrityFix_v3.1-inject-vending.zip",
+      "changelog": "",
+      "size": 140912,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745752884,
+      "version": "v3-inject-release",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v3-inject-release/PlayIntegrityFix_v3-inject-vending.zip",
+      "changelog": "",
+      "size": 140328,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v19.2",
+  "versionCode": 192
 }

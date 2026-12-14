@@ -30,14 +30,14 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | KernelSU | SUSFS for KernelSU, Hybrid Mount, lkm4ctr, ReSuSFS |
 | Privacy | ADBlocker, Big Brother |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
-| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Root Disable Enable Switch, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts |
+| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace, YukiZygisk, FuseHide, Sui |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, Root Disable Enable Switch, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging |
 
 ## Included modules
 
-The MMRL index currently publishes 61 modules:
+The MMRL index currently publishes 60 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk), [FuseHide](https://github.com/XiaoTong6666/FuseHide), and [Sui](https://github.com/XiaoTong6666/Sui)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -64,7 +64,6 @@ The MMRL index currently publishes 61 modules:
 - [AshReXcue Bootloop Protector](https://github.com/RipperHybrid/AshLooper)
 - [DT2W Fix](https://github.com/zelect0r/dt2w-fix)
 - [OSPL-Fix](https://github.com/zelect0r/ospl-fix)
-- [Root Disable Enable Switch](https://github.com/zelect0r/rdes)
 - [MSD](https://github.com/chenxiaolong/MSD)
 - [Frosty](https://github.com/Drsexo/Frosty)
 - [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff), [HyperCool](https://github.com/yudharn/HyperCool), and [Smart Bypass Charging](https://github.com/mhmithu/Smart-Bypass-Charging)

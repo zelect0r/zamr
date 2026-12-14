@@ -439,6 +439,61 @@ def fetch_latest_release(
     }
 
 
+def fetch_github_versions(
+    gh: str,
+    repo: str,
+    module_id: str,
+    token: str,
+    hint: str = "",
+    require_module_match: bool = False,
+):
+    """Return every installable release of a GitHub project, newest first.
+
+    Mirrors `fetch_gitlab_versions` for GitHub: the full release history is
+    rebuilt from the releases API so older builds stay installable, and each
+    entry carries the upstream `prerelease` flag so apps can distinguish
+    pre-releases from stable releases even when the version string has no
+    alpha/beta/rc label (e.g. `OPCamera-v1.1.10`).
+    """
+    url = f"https://api.github.com/repos/{gh}/{repo}/releases?per_page=100"
+    try:
+        releases = api_get(url, token)
+    except HTTPError as exc:
+        print(f"  http error for {repo}: {exc.code}")
+        return None
+    except (URLError, OSError) as exc:
+        print(f"  network error for {repo}: {exc}")
+        return None
+
+    versions = []
+    for release in releases:
+        tag = release.get("tag_name") or ""
+        asset = pick_asset(
+            module_id,
+            release.get("assets") or [],
+            hint,
+            require_module_match=require_module_match,
+        )
+        if asset is None:
+            continue
+        versions.append(
+            {
+                "timestamp": parse_timestamp(
+                    release.get("published_at") or release.get("created_at") or ""
+                ),
+                "version": tag,
+                "versionCode": version_code_from_tag(tag),
+                "zipUrl": asset["browser_download_url"],
+                "changelog": "",
+                "size": asset.get("size", 0),
+                "prerelease": bool(release.get("prerelease")),
+            }
+        )
+
+    versions.sort(key=lambda v: (v["versionCode"], v["timestamp"]), reverse=True)
+    return versions
+
+
 def patch_versions(versions):
     """Locate the newest version entry (MMRL reads `versions[0]`).
 
@@ -578,7 +633,7 @@ def main():
             if hint.lower().endswith(".zip"):
                 hint = hint[:-4]
         require_match = github_multi_app(track)
-        release = fetch_latest_release(
+        all_versions = fetch_github_versions(
             owner,
             repo,
             module_id,
@@ -589,7 +644,7 @@ def main():
         # Be gentle with the unauthenticated rate limit (60 req/h).
         if not token:
             time.sleep(3)
-        if release is None:
+        if not all_versions:
             # No asset that belongs to this module exists in the newest
             # release. If mmrl-util's sync pulled in a sibling app's artifact
             # from a shared upstream release (e.g. j-hc/revanced-magisk-module
@@ -620,95 +675,90 @@ def main():
                             print(f"[{module_id}] modules.json -> restored")
             continue
 
-        url = release["zipUrl"]
-        size = release["size"]
+        entry = all_versions[0]
+        url = entry["zipUrl"]
+        size = entry["size"]
 
         update_json = load_json(update_file)
-        entry = patch_versions(update_json.get("versions"))
-        if entry is not None:
-            local_changed = False
-            # Verify the stored version label against the module's own
-            # module.prop. mmrl-util can parse the wrong ZIP when one upstream
-            # release contains several apps (it may pick a sibling build), and
-            # the label then describes another app entirely (e.g. YouTube's
-            # version on the Music track). We only repair when the label does
-            # not even reference the version in the asset name, so unrelated
-            # formatting differences are left untouched.
-            asset_name = url.rstrip("/").rsplit("/", 1)[-1]
-            name_version = version_token_from_name(asset_name)
-            stored_version = entry.get("version") or ""
-            if name_version and name_version not in stored_version and name_version.lstrip("v") not in stored_version:
-                prop = read_module_prop_from_zip(url)
-                if prop:
-                    prop_version = ""
-                    prop_code = None
-                    for line in prop.splitlines():
-                        if line.startswith("version="):
-                            prop_version = line.split("=", 1)[1].strip()
-                        elif line.startswith("versionCode="):
-                            try:
-                                prop_code = int(line.split("=", 1)[1].strip())
-                            except ValueError:
-                                prop_code = None
-                    if prop_version and prop_version != entry.get("version"):
-                        local_changed = True
-                        print(
-                            f"[{module_id}] version {entry.get('version')!r} "
-                            f"-> {prop_version!r}"
-                        )
-                        entry["version"] = prop_version
-                    if prop_code is not None and prop_code != entry.get("versionCode"):
-                        local_changed = True
-                        print(f"[{module_id}] versionCode {entry.get('versionCode')!r} -> {prop_code!r}")
-                        entry["versionCode"] = prop_code
-                else:
-                    print(
-                        f"  WARNING [{module_id}] could not read module.prop "
-                        f"of {asset_name}"
-                    )
+        local_changed = False
+        # Preserve previously published changelog/sha256 for releases that are
+        # re-discovered (the GitHub releases API does not carry our stored
+        # fields). The version list itself is rebuilt from the full release
+        # history so every published build stays visible.
+        previous = {
+            version.get("version"): version
+            for version in (update_json.get("versions") or [])
+        }
+        for version in all_versions:
+            old = previous.get(version["version"])
+            if old and old.get("changelog") and not version.get("changelog"):
+                version["changelog"] = old["changelog"]
+            if old and old.get("sha256") and not version.get("sha256"):
+                version["sha256"] = old["sha256"]
+            if old and old.get("timestamp") and not version.get("timestamp"):
+                version["timestamp"] = old["timestamp"]
+        if update_json.get("versions") != all_versions:
+            local_changed = True
 
-            if (
-                entry.get("zipUrl") != url
-                or entry.get("size") != size
-                or (release.get("sha256") and entry.get("sha256") != release["sha256"])
-            ):
-                local_changed = True
-                entry["zipUrl"] = url
-                entry["size"] = size
-                if release.get("sha256"):
-                    entry["sha256"] = release["sha256"]
-                # If the newest tracked entry was stale (e.g. a previous sync
-                # step failed before rewriting it), refresh the timestamp of the
-                # release we are now pointing at. Module version strings come
-                # from the module's module.prop (verified above) and cannot be
-                # derived reliably from the tag alone.
-                if release.get("published_at"):
-                    entry["timestamp"] = parse_timestamp(release["published_at"])
-                tag = release.get("tag") or ""
-                if tag and entry.get("version") != tag:
+        # Verify the stored version label of the newest release against the
+        # module's own module.prop. mmrl-util can parse the wrong ZIP when one
+        # upstream release contains several apps (it may pick a sibling build),
+        # and the label then describes another app entirely (e.g. YouTube's
+        # version on the Music track). We only repair when the label does not
+        # even reference the version in the asset name, so unrelated formatting
+        # differences are left untouched.
+        asset_name = url.rstrip("/").rsplit("/", 1)[-1]
+        name_version = version_token_from_name(asset_name)
+        stored_version = entry.get("version") or ""
+        if name_version and name_version not in stored_version and name_version.lstrip("v") not in stored_version:
+            prop = read_module_prop_from_zip(url)
+            if prop:
+                prop_version = ""
+                prop_code = None
+                for line in prop.splitlines():
+                    if line.startswith("version="):
+                        prop_version = line.split("=", 1)[1].strip()
+                    elif line.startswith("versionCode="):
+                        try:
+                            prop_code = int(line.split("=", 1)[1].strip())
+                        except ValueError:
+                            prop_code = None
+                if prop_version and prop_version != entry.get("version"):
+                    local_changed = True
                     print(
-                        f"  WARNING [{module_id}] version "
-                        f"{entry.get('version')!r} does not match release tag "
-                        f"{tag!r}; run mmrl-util sync to refresh metadata"
+                        f"[{module_id}] version {entry.get('version')!r} "
+                        f"-> {prop_version!r}"
                     )
-            if local_changed:
-                changed = True
-                dump_json(update_file, update_json)
-                print(
-                    f"[{module_id}] update.json  -> {url}"
-                    if entry.get("zipUrl") == url
-                    else f"[{module_id}] update.json  metadata fixed"
-                )
+                    entry["version"] = prop_version
+                if prop_code is not None and prop_code != entry.get("versionCode"):
+                    local_changed = True
+                    print(f"[{module_id}] versionCode {entry.get('versionCode')!r} -> {prop_code!r}")
+                    entry["versionCode"] = prop_code
             else:
-                print(f"[{module_id}] update.json   unchanged")
+                print(
+                    f"  WARNING [{module_id}] could not read module.prop "
+                    f"of {asset_name}"
+                )
+
+        if local_changed:
+            changed = True
+            update_json["versions"] = all_versions
+            update_json["version"] = entry.get("version", update_json.get("version"))
+            update_json["versionCode"] = entry.get("versionCode", update_json.get("versionCode"))
+            dump_json(update_file, update_json)
+            print(
+                f"[{module_id}] update.json  -> {url}"
+                if entry.get("zipUrl") == url
+                else f"[{module_id}] update.json  metadata fixed"
+            )
+        else:
+            print(f"[{module_id}] update.json   unchanged")
 
         mod = index_modules.get(module_id)
         if mod is not None and entry is not None:
-            # mmrl-util's index snapshots whatever versions existed at build
-            # time, which can lag behind update.json (e.g. freshly synced
-            # releases). Mirror the full newest-first history from update.json
-            # so the published index always exposes the current artifact.
-            new_versions = update_json.get("versions", [])
+            # Mirror the full newest-first history from update.json so the
+            # published index always exposes every release.
+            new_versions = all_versions
             old_versions = mod.get("versions", [])
             meta_flip = (
                 mod.get("version") != entry.get("version")

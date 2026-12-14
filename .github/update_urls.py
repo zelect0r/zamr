@@ -668,15 +668,28 @@ def main():
                     committed = committed_update_json(root, module_id)
                     if committed is not None and committed.get("versions") != prev_versions:
                         changed = True
+                        # Committed history may predate the publish-time sort
+                        # and list versions newest-first by version code. Sort
+                        # it by publish time so the restored index still
+                        # satisfies the newest-first assertion.
+                        committed_versions = sorted(
+                            committed.get("versions", []),
+                            key=lambda v: (
+                                v.get("timestamp", 0),
+                                v.get("versionCode", 0),
+                            ),
+                            reverse=True,
+                        )
+                        committed["versions"] = committed_versions
                         dump_json(update_file, committed)
                         print(
                             f"[{module_id}] restored prior metadata "
                             "(no matching asset in latest release)"
                         )
-                        entry = patch_versions(committed.get("versions"))
+                        entry = patch_versions(committed_versions)
                         mod = index_modules.get(module_id)
                         if mod is not None and entry is not None:
-                            mod["versions"] = committed.get("versions", [])
+                            mod["versions"] = committed_versions
                             mod["version"] = entry.get("version", mod.get("version"))
                             mod["versionCode"] = entry.get("versionCode", mod.get("versionCode"))
                             mod["size"] = entry.get("size", mod.get("size"))

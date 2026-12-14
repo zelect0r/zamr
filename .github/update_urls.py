@@ -697,6 +697,11 @@ def main():
                 version["sha256"] = old["sha256"]
             if old and old.get("timestamp") and not version.get("timestamp"):
                 version["timestamp"] = old["timestamp"]
+            if old and old.get("versionCode") is not None and version.get("versionCode") != old["versionCode"]:
+                # Prefer previously published version codes: codes derived from
+                # release tags are synthetic and often differ from the real
+                # module.prop versionCode (e.g. v1.1.10 -> 1110 vs. 127).
+                version["versionCode"] = old["versionCode"]
         if update_json.get("versions") != all_versions:
             local_changed = True
 

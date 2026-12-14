@@ -740,6 +740,14 @@ def main():
                     f"of {asset_name}"
                 )
 
+        # Corrections may have changed the version/versionCode of the newest
+        # entry, so re-sort to keep the true newest release first (MMRL
+        # installs `versions[0]`).
+        all_versions.sort(key=lambda v: (v["versionCode"], v["timestamp"]), reverse=True)
+        entry = all_versions[0]
+        url = entry["zipUrl"]
+        size = entry["size"]
+
         if local_changed:
             changed = True
             update_json["versions"] = all_versions

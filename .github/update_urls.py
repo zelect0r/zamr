@@ -150,7 +150,7 @@ def fetch_gitlab_versions(owner: str, repo: str, module_id: str, variant: str = 
                 "version": tag,
                 "versionCode": version_code_from_tag(tag),
                 "zipUrl": asset["url"],
-                "changelog": "",
+                "changelog": release.get("description") or "",
                 "size": head_size(asset["url"]),
             }
         )
@@ -503,7 +503,7 @@ def fetch_github_versions(
                 "version": tag,
                 "versionCode": version_code_from_tag(tag),
                 "zipUrl": asset["browser_download_url"],
-                "changelog": "",
+                "changelog": release.get("body") or "",
                 "size": asset.get("size", 0),
                 "prerelease": bool(release.get("prerelease")),
             }

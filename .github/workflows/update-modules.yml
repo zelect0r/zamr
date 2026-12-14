@@ -80,9 +80,16 @@ jobs:
           jq -e 'all(.modules[]; (.versions[0].zipUrl? | type) == "string")' json/modules.json
 
           # The newest release must be first, so MMRL installs it.
+          # Sort order is by publish time (timestamp), not version code:
+          # codes derived from release tags are synthetic and may be smaller
+          # than codes preserved from a previously published module.prop.
           jq -e '
-            all(.modules[];
-              (.versions[0].versionCode // 0) >= (.versions[-1].versionCode // 0)
+            .modules as $ms |
+            all($ms[];
+              .versions as $v |
+              all(range(0; ($v | length) - 1);
+                ($v[.] .timestamp // 0) >= ($v[.+1].timestamp // 0)
+              )
             )
           ' json/modules.json
 

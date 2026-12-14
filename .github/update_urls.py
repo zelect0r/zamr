@@ -35,7 +35,7 @@ import zlib
 from datetime import datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 from urllib.request import Request, urlopen
 
 REPO_URL_RE = re.compile(
@@ -232,12 +232,15 @@ def pick_asset(
 
     keywords = module_keywords(module_id)
     if hint and not require_module_match:
-        keywords.append(hint.lower())
+        keywords.append(unquote(hint).lower())
     scored = []
     for asset in zips:
         name = asset["name"].lower()
+        # Upstream asset names may contain URL-encoded characters (e.g. '+' as
+        # '%2B') while the hint was built from a previously published URL.
+        name_decoded = unquote(name)
         score = 0
-        if any(k in name for k in keywords):
+        if any(k in name or k in name_decoded for k in keywords):
             score += 100
             if module_id in ("music-morphe", "youtube-morphe") and (
                 "-all" in name or "arm64" in name

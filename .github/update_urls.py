@@ -190,7 +190,19 @@ def module_tokens(module_id: str):
     every token to appear as its own word in the asset name.
     """
     parts = re.split(r"[^a-z0-9]+", module_id.lower())
-    return [p for p in parts if len(p) >= 2]
+    tokens = []
+    for part in parts:
+        if not part:
+            continue
+        # Also split at digit/letter boundaries so ids like `susfs4ksu`
+        # yield their natural words (`susfs`, `ksu`) even without a
+        # separator: upstream assets spell them apart
+        # (`ksu_module_susfs_1.5.2+.zip`).
+        pieces = re.split(r"(?<=[a-z])([0-9])(?=[a-z])", part)
+        for p in pieces:
+            if len(p) >= 2:
+                tokens.append(p)
+    return tokens
 
 
 def pick_asset(

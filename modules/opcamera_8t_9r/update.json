@@ -3,6 +3,15 @@
   "timestamp": 1797200133.0,
   "versions": [
     {
+      "timestamp": 1797256984,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.0/OPCamera-v1.2.0-8T-9R.zip",
+      "changelog": "## Changelog\r\n\r\n- Restore the 1.1.7-based camera compatibility and simplify boot checks. ([edeb255](https://github.com/juliazero/OPCamera-8t-9r/commit/edeb2555e86ae9b67520a14d557128711762e7dc), [a4297b6](https://github.com/juliazero/OPCamera-8t-9r/commit/a4297b622e02dde757e740fb9da865d8f629f581))\r\n- Fix Polish camera initialization messages and the GitHub issue link. ([a4297b6](https://github.com/juliazero/OPCamera-8t-9r/commit/a4297b622e02dde757e740fb9da865d8f629f581))\r\n- Fix APS mounting in application namespaces using the installed ROM dependencies, without fixed ROM hashes or additional APS audits. Verify the extracted package and retain effective mount checks. ([dfd9e52](https://github.com/juliazero/OPCamera-8t-9r/commit/dfd9e521b69602efc37061f6bbc31cd0ee3abc7a))\r\n- Correct update URLs and release version selection after rollback. ([200cbde](https://github.com/juliazero/OPCamera-8t-9r/commit/200cbde136b90712a6c601f83dd750525dfe93b1), [423eff2](https://github.com/juliazero/OPCamera-8t-9r/commit/423eff21d875009ee09b2ba052803f1096b270a4))\r\n- Standardize Python source formatting. ([a1f87c3](https://github.com/juliazero/OPCamera-8t-9r/commit/a1f87c34f911427f5a24a9e41987c0714e8a2273))\r\n- Update installation, module architecture and local build documentation. ([1042cef](https://github.com/juliazero/OPCamera-8t-9r/commit/1042ceff8717fa9882273ec88c0fc1a1e9ce5d8b))\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
+      "size": 348113901,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797200133,
       "version": "v1.1.10",
       "versionCode": 127,
@@ -138,6 +147,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.1.10",
-  "versionCode": 127
+  "version": "v1.2.0",
+  "versionCode": 120
 }

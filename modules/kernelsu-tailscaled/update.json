@@ -3,9 +3,18 @@
   "timestamp": 1793155975,
   "versions": [
     {
+      "timestamp": 1797258409,
+      "version": "v2.0.6",
+      "versionCode": 206,
+      "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6/KernelSU-Tailscaled-v2.0.6.zip",
+      "changelog": "# KernelSU-Tailscaled v2.0.6\n\n**Recommended download:** `KernelSU-Tailscaled-v2.0.6.zip` (ARM + ARM64).\nModule ID `kernelsu-tailscaled`, versionCode `20000019`.\n\n- Updates the bundled ARM and ARM64 engine to **1.106.5-kst1**. This is a\n  [project build](https://github.com/WayneShao/KernelSU-Tailscaled/tree/v2.0.6/engine/compat)\n  based on upstream 1.106.5 with Android DNS and older-kernel routing fixes.\n  **Change from v2.0.5:** the WebUI checks upstream versions but no longer\n  downloads or applies stock engines. Upgrade via module ZIP to keep the fixes.\n- Guards status updates against incomplete `module.prop` data. The module can\n  restore its name, author and version from the selected release instead of\n  leaving the name blank and showing `Unknown` for the version and author.\n  Unchanged metadata is no longer rewritten on every refresh.\n\nInstall the universal ZIP over the existing `kernelsu-tailscaled` module in\nKernelSU Manager. Do not uninstall first. The installer restarts the module\nservice, so a remote connection through that service may briefly drop.\n\n**Validation limits:** automated tests cover metadata loss and interrupted\nupgrades. Both engines reached `Running` and brought up a TUN interface under\nQEMU with a private test control server. No physical Android device was available\nto verify the manager display, boot behavior or long-term connectivity.\n",
+      "size": 37767298,
+      "prerelease": false
+    },
+    {
       "timestamp": 1793155975,
-      "version": "2.0.6-beta.1",
-      "versionCode": 20000018,
+      "version": "v2.0.6-beta.1",
+      "versionCode": 2061,
       "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6-beta.1/KernelSU-Tailscaled-v2.0.6-beta.1.zip",
       "changelog": "# KernelSU-Tailscaled v2.0.6-beta.1\n\nCompatibility beta for Issue #1. **Not a stable release.**\n\n## Fixes\n\n- Older-kernel route discovery: retry without NETLINK_GET_STRICT_CHK only for\n  unsupported-option errors; preserve permission failures.\n- Android control-plane DNS: use the Android dnsproxyd resolver in dnscache's\n  forwarder instead of accidentally querying loopback DNS.\n- Report outbound-interface discovery errors rather than binding sockets to lo.\n\n## Engine and installation\n\nBundles a project-built, modified **Tailscale 1.104.4-kst1**, not an official\nTailscale binary. Pinned source, patch and rebuild instructions are committed\nunder `engine/compat`; upstream license is included in the ZIP.\n\nInstall the universal ZIP (or the matching ARM/ARM64 ZIP) through your module\nmanager. Existing identity/configuration is retained by the normal installer;\ninstallation restarts the module service, not the device. Do not add hosts\nentries or copy a default route into the main table for this test.\n\nThis beta temporarily pins its compatibility engine: WebUI can check official\nversions but cannot download/apply them and accidentally erase the fix. Existing\nsame/older official overrides are preserved but ignored; a newer external\nengine blocks installation before the old service is stopped. Do not manually\ndowngrade or delete engine state to bypass that safeguard.\n\nStable feed/store stays on **v2.0.5**. This beta is opt-in, not Latest.\n\n## Verification and limits\n\n- Pristine 1.104.4 reproduces both route-binding and control-DNS failures.\n- Patched actual upstream code passes unsupported/supported strict checking,\n  Android DNS, combined failures, interface-change and route-recovery cases.\n  Permission-denied/no-route cases fail explicitly, not by binding to lo.\n- Full native daemon obtains a fresh login URL, completes isolated test-control\n  authorization and reaches Running with a native TUN.\n- Module unit/install/rollback tests, frontend tests, desktop/mobile browser\n  tests, shell checks, package verification and deterministic ZIP build are\n  required before publication.\n\nThe isolated test environment is not a complete replica of the reporter's ROM.\nThe exact Android 13 / kernel 4.19 / SukiSU device and ARM hardware behavior\nstill need beta feedback. No claim of that device being fixed is made yet.\n",
       "size": 37362402,
@@ -75,6 +84,6 @@
       "prerelease": true
     }
   ],
-  "version": "2.0.6-beta.1",
-  "versionCode": 20000018
+  "version": "v2.0.6",
+  "versionCode": 206
 }

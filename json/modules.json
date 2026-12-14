@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797239341.4507146
+    "timestamp": 1797261678.8403788
   },
   "modules": [
     {
@@ -6849,8 +6849,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "v1.1.10",
-      "versionCode": 127,
+      "version": "v1.2.0",
+      "versionCode": 120,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -6866,7 +6866,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 348114360,
+      "size": 348113901,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -6884,6 +6884,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/opcamera_8t_9r/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797256984,
+          "version": "v1.2.0",
+          "versionCode": 120,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.0/OPCamera-v1.2.0-8T-9R.zip",
+          "changelog": "## Changelog\r\n\r\n- Restore the 1.1.7-based camera compatibility and simplify boot checks. ([edeb255](https://github.com/juliazero/OPCamera-8t-9r/commit/edeb2555e86ae9b67520a14d557128711762e7dc), [a4297b6](https://github.com/juliazero/OPCamera-8t-9r/commit/a4297b622e02dde757e740fb9da865d8f629f581))\r\n- Fix Polish camera initialization messages and the GitHub issue link. ([a4297b6](https://github.com/juliazero/OPCamera-8t-9r/commit/a4297b622e02dde757e740fb9da865d8f629f581))\r\n- Fix APS mounting in application namespaces using the installed ROM dependencies, without fixed ROM hashes or additional APS audits. Verify the extracted package and retain effective mount checks. ([dfd9e52](https://github.com/juliazero/OPCamera-8t-9r/commit/dfd9e521b69602efc37061f6bbc31cd0ee3abc7a))\r\n- Correct update URLs and release version selection after rollback. ([200cbde](https://github.com/juliazero/OPCamera-8t-9r/commit/200cbde136b90712a6c601f83dd750525dfe93b1), [423eff2](https://github.com/juliazero/OPCamera-8t-9r/commit/423eff21d875009ee09b2ba052803f1096b270a4))\r\n- Standardize Python source formatting. ([a1f87c3](https://github.com/juliazero/OPCamera-8t-9r/commit/a1f87c34f911427f5a24a9e41987c0714e8a2273))\r\n- Update installation, module architecture and local build documentation. ([1042cef](https://github.com/juliazero/OPCamera-8t-9r/commit/1042ceff8717fa9882273ec88c0fc1a1e9ce5d8b))\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
+          "size": 348113901,
+          "prerelease": false
+        },
         {
           "timestamp": 1797200133,
           "version": "v1.1.10",
@@ -9412,7 +9421,7 @@
         {
           "timestamp": 1788532993,
           "version": "v2.3.0-5556867",
-          "versionCode": 2305556867,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-5556867/ReSuSFS.zip",
           "changelog": "## ReSuSFS v2.3.0-5556867 Changelog\r\n\r\n> [!Important]\r\n> **Hot fix** for the previous version issues\r\n>\r\n> **Breaking changes**\r\n>\r\n> Please backup your settings first, and while flashing input reset.\r\n\r\n### 🧩 Module\r\n\r\n- **fix:** correct ksud command in uname spoofing script (@ahmed-alnassif)\r\n- **fix:** set ksu features correctly (@ahmed-alnassif)\r\n- **fix:** use full KMI tag and correct hash length in uname spoofing (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-5556867 (@ahmed-alnassif)\r\n",
           "size": 215838,
@@ -10316,8 +10325,8 @@
     {
       "id": "kernelsu-tailscaled",
       "name": "KernelSU-Tailscaled",
-      "version": "2.0.6-beta.1",
-      "versionCode": 20000018,
+      "version": "v2.0.6",
+      "versionCode": 206,
       "author": "WayneShao",
       "description": "Tailscale with KernelSU integration and WebUI control",
       "added": 1797103924,
@@ -10330,7 +10339,7 @@
       "homepage": "https://github.com/WayneShao/KernelSU-Tailscaled",
       "license": "UNKNOWN",
       "verified": true,
-      "size": 37362402,
+      "size": 37767298,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -10350,9 +10359,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797258409,
+          "version": "v2.0.6",
+          "versionCode": 206,
+          "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6/KernelSU-Tailscaled-v2.0.6.zip",
+          "changelog": "# KernelSU-Tailscaled v2.0.6\n\n**Recommended download:** `KernelSU-Tailscaled-v2.0.6.zip` (ARM + ARM64).\nModule ID `kernelsu-tailscaled`, versionCode `20000019`.\n\n- Updates the bundled ARM and ARM64 engine to **1.106.5-kst1**. This is a\n  [project build](https://github.com/WayneShao/KernelSU-Tailscaled/tree/v2.0.6/engine/compat)\n  based on upstream 1.106.5 with Android DNS and older-kernel routing fixes.\n  **Change from v2.0.5:** the WebUI checks upstream versions but no longer\n  downloads or applies stock engines. Upgrade via module ZIP to keep the fixes.\n- Guards status updates against incomplete `module.prop` data. The module can\n  restore its name, author and version from the selected release instead of\n  leaving the name blank and showing `Unknown` for the version and author.\n  Unchanged metadata is no longer rewritten on every refresh.\n\nInstall the universal ZIP over the existing `kernelsu-tailscaled` module in\nKernelSU Manager. Do not uninstall first. The installer restarts the module\nservice, so a remote connection through that service may briefly drop.\n\n**Validation limits:** automated tests cover metadata loss and interrupted\nupgrades. Both engines reached `Running` and brought up a TUN interface under\nQEMU with a private test control server. No physical Android device was available\nto verify the manager display, boot behavior or long-term connectivity.\n",
+          "size": 37767298,
+          "prerelease": false
+        },
+        {
           "timestamp": 1793155975,
-          "version": "2.0.6-beta.1",
-          "versionCode": 20000018,
+          "version": "v2.0.6-beta.1",
+          "versionCode": 2061,
           "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6-beta.1/KernelSU-Tailscaled-v2.0.6-beta.1.zip",
           "changelog": "# KernelSU-Tailscaled v2.0.6-beta.1\n\nCompatibility beta for Issue #1. **Not a stable release.**\n\n## Fixes\n\n- Older-kernel route discovery: retry without NETLINK_GET_STRICT_CHK only for\n  unsupported-option errors; preserve permission failures.\n- Android control-plane DNS: use the Android dnsproxyd resolver in dnscache's\n  forwarder instead of accidentally querying loopback DNS.\n- Report outbound-interface discovery errors rather than binding sockets to lo.\n\n## Engine and installation\n\nBundles a project-built, modified **Tailscale 1.104.4-kst1**, not an official\nTailscale binary. Pinned source, patch and rebuild instructions are committed\nunder `engine/compat`; upstream license is included in the ZIP.\n\nInstall the universal ZIP (or the matching ARM/ARM64 ZIP) through your module\nmanager. Existing identity/configuration is retained by the normal installer;\ninstallation restarts the module service, not the device. Do not add hosts\nentries or copy a default route into the main table for this test.\n\nThis beta temporarily pins its compatibility engine: WebUI can check official\nversions but cannot download/apply them and accidentally erase the fix. Existing\nsame/older official overrides are preserved but ignored; a newer external\nengine blocks installation before the old service is stopped. Do not manually\ndowngrade or delete engine state to bypass that safeguard.\n\nStable feed/store stays on **v2.0.5**. This beta is opt-in, not Latest.\n\n## Verification and limits\n\n- Pristine 1.104.4 reproduces both route-binding and control-DNS failures.\n- Patched actual upstream code passes unsupported/supported strict checking,\n  Android DNS, combined failures, interface-change and route-recovery cases.\n  Permission-denied/no-route cases fail explicitly, not by binding to lo.\n- Full native daemon obtains a fresh login URL, completes isolated test-control\n  authorization and reaches Running with a native TUN.\n- Module unit/install/rollback tests, frontend tests, desktop/mobile browser\n  tests, shell checks, package verification and deterministic ZIP build are\n  required before publication.\n\nThe isolated test environment is not a complete replica of the reporter's ROM.\nThe exact Android 13 / kernel 4.19 / SukiSU device and ARM hardware behavior\nstill need beta feedback. No claim of that device being fixed is made yet.\n",
           "size": 37362402,
@@ -11187,8 +11205,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.6.0-10215",
-      "versionCode": 10215,
+      "version": "v0.7.0-10223",
+      "versionCode": 10223,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -11200,7 +11218,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 4287063,
+      "size": 4387727,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -11223,9 +11241,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797239913,
+          "version": "v0.7.0-10223",
+          "versionCode": 10223,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49251985500/YukiZygisk-v0.7.0-10223-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10223`\n- Version code: `10223`\n- Ref: `main`\n- Commit: `d80f6088b2531cd5363a25f13858205f5bcebda4`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49251985500\n",
+          "size": 4387727,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797018706,
-          "version": "v0.6.0-10215",
-          "versionCode": 10215,
+          "version": "ci-48861914317",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10215`\n- Version code: `10215`\n- Ref: `main`\n- Commit: `435e59fb44bdb0c6094c36dd62fd780a686b6ccd`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48861914317\n",
           "size": 4287063,
@@ -11234,7 +11261,7 @@
         {
           "timestamp": 1796952656,
           "version": "ci-48690211930",
-          "versionCode": 48690211930,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48690211930/YukiZygisk-v0.6.0-10190-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10190`\n- Version code: `10190`\n- Ref: `main`\n- Commit: `bcf6fd1081cc5020663e20dc308902c07155de2c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48690211930\n",
           "size": 4126377,
@@ -11243,7 +11270,7 @@
         {
           "timestamp": 1796876954,
           "version": "ci-48471765622",
-          "versionCode": 48471765622,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48471765622/YukiZygisk-v0.6.0-10184-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10184`\n- Version code: `10184`\n- Ref: `main`\n- Commit: `281038a24609d457d1834f509b03bb8f9c5c55c7`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48471765622\n",
           "size": 4062395,
@@ -11252,7 +11279,7 @@
         {
           "timestamp": 1796802180,
           "version": "ci-48253670909",
-          "versionCode": 48253670909,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48253670909/YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10183`\n- Version code: `10183`\n- Ref: `main`\n- Commit: `e7d2aad0696ec5637a2ebc78b1665e2a0bdb9ade`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48253670909\n",
           "size": 4061313,
@@ -11261,7 +11288,7 @@
         {
           "timestamp": 1796797581,
           "version": "ci-48243225537",
-          "versionCode": 48243225537,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48243225537/YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10181`\n- Version code: `10181`\n- Ref: `main`\n- Commit: `ff504e411e6ffe940b54263ad28f1c1aab6088f5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48243225537\n",
           "size": 4061481,
@@ -11270,7 +11297,7 @@
         {
           "timestamp": 1796782375,
           "version": "ci-48210706610",
-          "versionCode": 48210706610,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48210706610/YukiZygisk-v0.5.1-10179-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10179`\n- Version code: `10179`\n- Ref: `main`\n- Commit: `14b98dd833991cc82a2f0225bdc87e3f7b6492c8`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48210706610\n",
           "size": 4018510,
@@ -11279,7 +11306,7 @@
         {
           "timestamp": 1796741582,
           "version": "ci-48085813614",
-          "versionCode": 48085813614,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48085813614/YukiZygisk-v0.5.1-10178-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10178`\n- Version code: `10178`\n- Ref: `main`\n- Commit: `43b0ff22bf392574e3042786d0e92bc071218a6c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48085813614\n",
           "size": 4017913,
@@ -11288,7 +11315,7 @@
         {
           "timestamp": 1796715593,
           "version": "ci-48011912533",
-          "versionCode": 48011912533,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48011912533/YukiZygisk-v0.5.1-10176-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10176`\n- Version code: `10176`\n- Ref: `main`\n- Commit: `be576ed6b785ba35266b6c3e2fcdff2b641560e2`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48011912533\n",
           "size": 4525345,
@@ -11297,7 +11324,7 @@
         {
           "timestamp": 1796709789,
           "version": "ci-47998444372",
-          "versionCode": 47998444372,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47998444372/YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10175`\n- Version code: `10175`\n- Ref: `main`\n- Commit: `cc471d70d171ac41ee3597e764d828f6cfe207aa`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47998444372\n",
           "size": 4501498,
@@ -11306,7 +11333,7 @@
         {
           "timestamp": 1796568333,
           "version": "ci-47660763453",
-          "versionCode": 47660763453,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47660763453/YukiZygisk-v0.5.1-10174-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10174`\n- Version code: `10174`\n- Ref: `main`\n- Commit: `c14fd0170a472338369b2ff8245ce90f0969aa51`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47660763453\n",
           "size": 3680543,
@@ -11315,7 +11342,7 @@
         {
           "timestamp": 1796554604,
           "version": "ci-47640771072",
-          "versionCode": 47640771072,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47640771072/YukiZygisk-v0.5.0-10172-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10172`\n- Version code: `10172`\n- Ref: `main`\n- Commit: `e639b92bfd7286a3f0b139fd5fa08d6018352fa8`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47640771072\n",
           "size": 3802394,
@@ -11324,7 +11351,7 @@
         {
           "timestamp": 1796347737,
           "version": "ci-47242059708",
-          "versionCode": 47242059708,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10171`\n- Version code: `10171`\n- Ref: `main`\n- Commit: `8e192f952eca1f5ba8150bdc492f1a1e1e155433`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47242059708\n",
           "size": 3763767,
@@ -11333,7 +11360,7 @@
         {
           "timestamp": 1796313792,
           "version": "ci-47144940867",
-          "versionCode": 47144940867,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47144940867/YukiZygisk-v0.5.0-10170-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10170`\n- Version code: `10170`\n- Ref: `main`\n- Commit: `59283826d9fd19f630c0e463f0c78798d4f8ad8c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47144940867\n",
           "size": 3704878,
@@ -11342,7 +11369,7 @@
         {
           "timestamp": 1796296478,
           "version": "ci-47093159516",
-          "versionCode": 47093159516,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47093159516/YukiZygisk-v0.5.0-10169-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10169`\n- Version code: `10169`\n- Ref: `main`\n- Commit: `cbd48333708f712d1b20c04d70063d3cd7c47415`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47093159516\n",
           "size": 3703117,
@@ -11351,7 +11378,7 @@
         {
           "timestamp": 1796152534,
           "version": "ci-46723411359",
-          "versionCode": 46723411359,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46723411359/YukiZygisk-v0.5.0-10168-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10168`\n- Version code: `10168`\n- Ref: `main`\n- Commit: `679c515c4f3c50faa514955a2cc60405d2c73b0f`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/46723411359\n",
           "size": 3702567,
@@ -11360,7 +11387,7 @@
         {
           "timestamp": 1796148142,
           "version": "ci-46708742559",
-          "versionCode": 46708742559,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46708742559/YukiZygisk-v0.5.0-10167-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10167`\n- Version code: `10167`\n- Ref: `main`\n- Commit: `f3c077ae0e00aec0c29d516dc050ab833fda8066`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/46708742559\n",
           "size": 3701488,
@@ -11369,7 +11396,7 @@
         {
           "timestamp": 1796088298,
           "version": "ci-46552643657",
-          "versionCode": 46552643657,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46552643657/YukiZygisk-v0.5.0-10166-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10166`\n- Version code: `10166`\n- Ref: `main`\n- Commit: `e97cdde746359e0c3ebb407c36538d7d5392e3a3`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/46552643657\n",
           "size": 3688941,
@@ -11378,7 +11405,7 @@
         {
           "timestamp": 1795878030,
           "version": "ci-46157205923",
-          "versionCode": 46157205923,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46157205923/YukiZygisk-v0.5.0-10165-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10165`\n- Version code: `10165`\n- Ref: `main`\n- Commit: `0ba2cce21cef76e3a21a20eb7346f755adbc0e55`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/46157205923\n",
           "size": 3687074,
@@ -11387,7 +11414,7 @@
         {
           "timestamp": 1795826123,
           "version": "ci-46088250765",
-          "versionCode": 46088250765,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46088250765/YukiZygisk-v0.5.0-10163-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10163`\n- Version code: `10163`\n- Ref: `main`\n- Commit: `db62fb87737026d1eac62a4cbb2092d5a8c00177`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/46088250765\n",
           "size": 3597856,
@@ -11396,7 +11423,7 @@
         {
           "timestamp": 1795770392,
           "version": "ci-45970261862",
-          "versionCode": 45970261862,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45970261862/YukiZygisk-v0.5.0-10162-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10162`\n- Version code: `10162`\n- Ref: `main`\n- Commit: `e010e189870f7e15b7754f35872f7cd471dfe42a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/45970261862\n",
           "size": 3587797,
@@ -11405,7 +11432,7 @@
         {
           "timestamp": 1795505068,
           "version": "ci-45347236241",
-          "versionCode": 45347236241,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45347236241/YukiZygisk-v0.5.0-10159-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10159`\n- Version code: `10159`\n- Ref: `main`\n- Commit: `f37e530f0a02cf8b9d785f20daf21d734f05687f`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/45347236241\n",
           "size": 3549917,
@@ -11414,7 +11441,7 @@
         {
           "timestamp": 1795429110,
           "version": "ci-45154188178",
-          "versionCode": 45154188178,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45154188178/YukiZygisk-v0.5.0-10158-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10158`\n- Version code: `10158`\n- Ref: `main`\n- Commit: `2768aad493d8dd2628b66101aa17e54e6e45cac2`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/45154188178\n",
           "size": 3576001,
@@ -11423,7 +11450,7 @@
         {
           "timestamp": 1794742610,
           "version": "ci-43709444414",
-          "versionCode": 43709444414,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-43709444414/YukiZygisk-v0.4.0-10151-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.4.0-10151`\n- Version code: `10151`\n- Ref: `main`\n- Commit: `452bcdddd0eb330a30d893700f98a6a0b63fd25b`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/43709444414\n",
           "size": 3416152,
@@ -11432,7 +11459,7 @@
         {
           "timestamp": 1794281259,
           "version": "ci-42749029599",
-          "versionCode": 42749029599,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42749029599/YukiZygisk-v0.4.0-10150-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.4.0-10150`\n- Version code: `10150`\n- Ref: `main`\n- Commit: `11179957c99c79cc226218aee3bfc4d1b0706dc7`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42749029599\n",
           "size": 3411996,
@@ -11441,7 +11468,7 @@
         {
           "timestamp": 1794218844,
           "version": "ci-42598061682",
-          "versionCode": 42598061682,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42598061682/YukiZygisk-v0.4.0-10148-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.4.0-10148`\n- Version code: `10148`\n- Ref: `main`\n- Commit: `2a767ad8f6de824895596619a16ff55eb2b0e58f`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42598061682\n",
           "size": 3411565,
@@ -11450,7 +11477,7 @@
         {
           "timestamp": 1794163824,
           "version": "ci-42511647457",
-          "versionCode": 42511647457,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42511647457/YukiZygisk-v0.4.0-10147-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.4.0-10147`\n- Version code: `10147`\n- Ref: `main`\n- Commit: `53349bb1b1c32eae7c3e7a4d6ac21accb43a7a2b`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42511647457\n",
           "size": 3410924,
@@ -11459,7 +11486,7 @@
         {
           "timestamp": 1794105735,
           "version": "ci-42439380654",
-          "versionCode": 42439380654,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42439380654/YukiZygisk-v0.4.0-10146-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.4.0-10146`\n- Version code: `10146`\n- Ref: `main`\n- Commit: `59b17b336f2adfc65ed9cfb0107a7481a56cf305`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42439380654\n",
           "size": 3392351,
@@ -11468,7 +11495,7 @@
         {
           "timestamp": 1794095268,
           "version": "ci-42426535128",
-          "versionCode": 42426535128,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42426535128/YukiZygisk-v0.4.0-10145-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.4.0-10145`\n- Version code: `10145`\n- Ref: `main`\n- Commit: `221c83cb16591dfd7ef0d4fc65a4dee8e0a75643`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42426535128\n",
           "size": 3391702,
@@ -11477,7 +11504,7 @@
         {
           "timestamp": 1794088116,
           "version": "ci-42417290425",
-          "versionCode": 42417290425,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42417290425/YukiZygisk-v0.3.0-10144-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10144`\n- Version code: `10144`\n- Ref: `main`\n- Commit: `ca161e6e1cda8b1deecc73f583174fd452f00b5a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42417290425\n",
           "size": 3391404,
@@ -11486,7 +11513,7 @@
         {
           "timestamp": 1794000287,
           "version": "ci-42295927561",
-          "versionCode": 42295927561,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42295927561/YukiZygisk-v0.3.0-10140-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10140`\n- Version code: `10140`\n- Ref: `main`\n- Commit: `508b84b02869eceb94436d9050f0267989786ed6`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/42295927561\n",
           "size": 3362900,
@@ -11495,7 +11522,7 @@
         {
           "timestamp": 1793856123,
           "version": "ci-41973134583",
-          "versionCode": 41973134583,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41973134583/YukiZygisk-v0.3.0-10136-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10136`\n- Version code: `10136`\n- Ref: `main`\n- Commit: `5f54cad5e0c70bd005e55aa3ab434b5d84a7fc6c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/41973134583\n",
           "size": 2909040,
@@ -11504,7 +11531,7 @@
         {
           "timestamp": 1793662553,
           "version": "ci-41546108840",
-          "versionCode": 41546108840,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41546108840/YukiZygisk-v0.3.0-10135-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10135`\n- Version code: `10135`\n- Ref: `main`\n- Commit: `509417ca93a33fa5fbe4689c7837f09c37cfbb86`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/41546108840\n",
           "size": 2920476,
@@ -11513,7 +11540,7 @@
         {
           "timestamp": 1793643628,
           "version": "ci-41498994298",
-          "versionCode": 41498994298,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41498994298/YukiZygisk-v0.3.0-10134-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10134`\n- Version code: `10134`\n- Ref: `main`\n- Commit: `4e66cdaac1feec855b2dbff57abd9f8316c66602`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/41498994298\n",
           "size": 2908143,
@@ -11522,7 +11549,7 @@
         {
           "timestamp": 1793551176,
           "version": "ci-41327164966",
-          "versionCode": 41327164966,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41327164966/YukiZygisk-v0.3.0-10132-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10132`\n- Version code: `10132`\n- Ref: `main`\n- Commit: `7d676ded27c29c6ce223a0531a649171f075679d`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/41327164966\n",
           "size": 2905707,
@@ -11531,7 +11558,7 @@
         {
           "timestamp": 1793547403,
           "version": "ci-41321817309",
-          "versionCode": 41321817309,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41321817309/YukiZygisk-v0.3.0-10131-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.3.0-10131`\n- Version code: `10131`\n- Ref: `main`\n- Commit: `6b01c3fb2d7dc9a0f70ad446e5d7ab3541268364`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/41321817309\n",
           "size": 2905364,
@@ -11540,7 +11567,7 @@
         {
           "timestamp": 1793489293,
           "version": "ci-41252401185",
-          "versionCode": 41252401185,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-41252401185/YukiZygisk-v0.2.0-10127-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10127`\n- Version code: `10127`\n- Ref: `main`\n- Commit: `baa66284a39a0e63ba85e0e05c5cf72acc2961ba`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/41252401185\n",
           "size": 3138544,
@@ -11549,7 +11576,7 @@
         {
           "timestamp": 1793291747,
           "version": "ci-40911949456",
-          "versionCode": 40911949456,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40911949456/YukiZygisk-v0.2.0-10126-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10126`\n- Version code: `10126`\n- Ref: `main`\n- Commit: `f073dfa3c0bb83300581cffc78948bbec6e3f0b3`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40911949456\n",
           "size": 3125732,
@@ -11558,7 +11585,7 @@
         {
           "timestamp": 1793274059,
           "version": "ci-40866698598",
-          "versionCode": 40866698598,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40866698598/YukiZygisk-v0.2.0-10124-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10124`\n- Version code: `10124`\n- Ref: `main`\n- Commit: `893f4e1b11ab39bb8595b119771e95ba7ee42d9f`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40866698598\n",
           "size": 3124589,
@@ -11567,7 +11594,7 @@
         {
           "timestamp": 1792984763,
           "version": "ci-40263138076",
-          "versionCode": 40263138076,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40263138076/YukiZygisk-v0.2.0-10122-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10122`\n- Version code: `10122`\n- Ref: `main`\n- Commit: `eb161f79d39bccc6a944dab710806cab44474142`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40263138076\n",
           "size": 3129773,
@@ -11576,7 +11603,7 @@
         {
           "timestamp": 1792874874,
           "version": "ci-40131096223",
-          "versionCode": 40131096223,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40131096223/YukiZygisk-v0.2.0-10117-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10117`\n- Version code: `10117`\n- Ref: `main`\n- Commit: `435381dc0b76aa211b4df23b53a411208cdae544`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40131096223\n",
           "size": 3096835,
@@ -11585,7 +11612,7 @@
         {
           "timestamp": 1792860759,
           "version": "ci-40113272047",
-          "versionCode": 40113272047,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40113272047/YukiZygisk-v0.2.0-10116-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10116`\n- Version code: `10116`\n- Ref: `main`\n- Commit: `661082740f1d8550ffaab5592492fd38a37b2179`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40113272047\n",
           "size": 3082665,
@@ -11594,7 +11621,7 @@
         {
           "timestamp": 1792845218,
           "version": "ci-40094185645",
-          "versionCode": 40094185645,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40094185645/YukiZygisk-v0.2.0-10115-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10115`\n- Version code: `10115`\n- Ref: `main`\n- Commit: `86e68689d7c72058fb289e6600f68fcdd20a425c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40094185645\n",
           "size": 2961283,
@@ -11603,7 +11630,7 @@
         {
           "timestamp": 1792829784,
           "version": "ci-40077144057",
-          "versionCode": 40077144057,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-40077144057/YukiZygisk-v0.2.0-10114-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10114`\n- Version code: `10114`\n- Ref: `main`\n- Commit: `b92fbbb04504d8e457b86fe2de2298a424656a52`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/40077144057\n",
           "size": 2959913,
@@ -11612,7 +11639,7 @@
         {
           "timestamp": 1792710933,
           "version": "ci-39870055007",
-          "versionCode": 39870055007,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-39870055007/YukiZygisk-v0.2.0-10113-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10113`\n- Version code: `10113`\n- Ref: `main`\n- Commit: `b50c8d0b55e5c640381b6f87e8e8071a0b667bd6`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/39870055007\n",
           "size": 2961463,
@@ -11621,7 +11648,7 @@
         {
           "timestamp": 1792610440,
           "version": "ci-39660213828",
-          "versionCode": 39660213828,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-39660213828/YukiZygisk-v0.2.0-10112-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10112`\n- Version code: `10112`\n- Ref: `main`\n- Commit: `a4e78bafaf514c9bdd3555603a076896e12edb8c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/39660213828\n",
           "size": 2957573,
@@ -11630,7 +11657,7 @@
         {
           "timestamp": 1792568702,
           "version": "ci-39563784180",
-          "versionCode": 39563784180,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-39563784180/YukiZygisk-v0.2.0-10111-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10111`\n- Version code: `10111`\n- Ref: `main`\n- Commit: `3d1dbdc2ad789e83a7d56706949f0c81f40b6dff`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/39563784180\n",
           "size": 2909451,
@@ -11639,7 +11666,7 @@
         {
           "timestamp": 1791721415,
           "version": "ci-38138854923",
-          "versionCode": 38138854923,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-38138854923/YukiZygisk-v0.2.0-10100-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10100`\n- Version code: `10100`\n- Ref: `main`\n- Commit: `3bc7af7c411715d3ad031d6d521747db48d9642f`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/38138854923\n",
           "size": 2736776,
@@ -11648,7 +11675,7 @@
         {
           "timestamp": 1791717949,
           "version": "ci-38135296301",
-          "versionCode": 38135296301,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-38135296301/YukiZygisk-v0.2.0-10099-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10099`\n- Version code: `10099`\n- Ref: `main`\n- Commit: `773a02fa649a2c8adf581b9cc2b852b1b56b88b9`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/38135296301\n",
           "size": 2732995,
@@ -11657,7 +11684,7 @@
         {
           "timestamp": 1791351064,
           "version": "ci-37576404782",
-          "versionCode": 37576404782,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37576404782/YukiZygisk-v0.2.0-10098-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10098`\n- Version code: `10098`\n- Ref: `main`\n- Commit: `e60cdb2f4caa60b95caced6bfeb186f7bc02486c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37576404782\n",
           "size": 2732994,
@@ -11666,7 +11693,7 @@
         {
           "timestamp": 1791237179,
           "version": "ci-37378070369",
-          "versionCode": 37378070369,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37378070369/YukiZygisk-v0.2.0-10097-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10097`\n- Version code: `10097`\n- Ref: `main`\n- Commit: `eaf56d32078257e9bf423e7737518a1748e22e93`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37378070369\n",
           "size": 2732549,
@@ -11675,7 +11702,7 @@
         {
           "timestamp": 1791140313,
           "version": "ci-37226243417",
-          "versionCode": 37226243417,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37226243417/YukiZygisk-v0.2.0-10095-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10095`\n- Version code: `10095`\n- Ref: `main`\n- Commit: `d4ccfac5b4fe21a7465bdb577d9a52259d1610c9`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37226243417\n",
           "size": 2704962,
@@ -11684,7 +11711,7 @@
         {
           "timestamp": 1791102568,
           "version": "ci-37188916368",
-          "versionCode": 37188916368,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37188916368/YukiZygisk-v0.2.0-10088-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10088`\n- Version code: `10088`\n- Ref: `main`\n- Commit: `d26bea6959512bc4658feb2e43639f1c69e546ae`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37188916368\n",
           "size": 2404825,
@@ -11693,7 +11720,7 @@
         {
           "timestamp": 1791077668,
           "version": "ci-37168260657",
-          "versionCode": 37168260657,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37168260657/YukiZygisk-v0.2.0-10086-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10086`\n- Version code: `10086`\n- Ref: `main`\n- Commit: `c6f79abbf9a8aa71029d49235089eabf88a09c4c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37168260657\n",
           "size": 2400874,
@@ -11702,7 +11729,7 @@
         {
           "timestamp": 1791065668,
           "version": "ci-37157561005",
-          "versionCode": 37157561005,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37157561005/YukiZygisk-v0.2.0-10080-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10080`\n- Version code: `10080`\n- Ref: `main`\n- Commit: `45b1a1f3d41c3702d1f89e69512a4dad562b7d2d`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37157561005\n",
           "size": 2236537,
@@ -11711,7 +11738,7 @@
         {
           "timestamp": 1791059177,
           "version": "ci-37151317837",
-          "versionCode": 37151317837,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37151317837/YukiZygisk-v0.2.0-10079-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10079`\n- Version code: `10079`\n- Ref: `main`\n- Commit: `dc389019e43d69098187689d905844ceace0e6f6`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37151317837\n",
           "size": 2224571,
@@ -11720,7 +11747,7 @@
         {
           "timestamp": 1791058830,
           "version": "ci-37150999266",
-          "versionCode": 37150999266,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37150999266/YukiZygisk-v0.2.0-10084-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10084`\n- Version code: `10084`\n- Ref: `feat/viola`\n- Commit: `24950e2d5dffd2f9fd52e60d539b46d23965e2ba`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37150999266\n",
           "size": 2224536,
@@ -11729,7 +11756,7 @@
         {
           "timestamp": 1791056553,
           "version": "ci-37148665277",
-          "versionCode": 37148665277,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-37148665277/YukiZygisk-v0.2.0-10083-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10083`\n- Version code: `10083`\n- Ref: `feat/viola`\n- Commit: `04043f8b9fb5f8f9154212aebda117c247a73dbc`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/37148665277\n",
           "size": 2224503,
@@ -11738,7 +11765,7 @@
         {
           "timestamp": 1790917995,
           "version": "ci-36967780601",
-          "versionCode": 36967780601,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36967780601/YukiZygisk-v0.2.0-10078-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10078`\n- Version code: `10078`\n- Ref: `main`\n- Commit: `7ea9a52b6a4173e64774936e00cbfcf7894cef4f`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/36967780601\n",
           "size": 1675753,
@@ -11747,7 +11774,7 @@
         {
           "timestamp": 1790916126,
           "version": "ci-36965536151",
-          "versionCode": 36965536151,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36965536151/YukiZygisk-v0.2.0-10077-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10077`\n- Version code: `10077`\n- Ref: `main`\n- Commit: `81851a62ebab4aaa359328ffb2f7f226a6d1877d`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/36965536151\n",
           "size": 1675753,
@@ -11756,7 +11783,7 @@
         {
           "timestamp": 1790915654,
           "version": "ci-36964925968",
-          "versionCode": 36964925968,
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36964925968/YukiZygisk-v0.2.0-10076-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.2.0-10076`\n- Version code: `10076`\n- Ref: `main`\n- Commit: `e456a85ebb5a9a94eb50beae4ebb8454695dfb85`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/36964925968\n",
           "size": 1675755,

@@ -89,6 +89,31 @@ def version_code_from_tag(tag: str):
     return int("".join(digits)) if digits else 0
 
 
+# MMRL/Moshi parse versionCode as a signed 32-bit Int and reject the whole
+# feed if any module exceeds it, while Magisk/KernelSU module.prop files may
+# carry larger build numbers (e.g. ReSuSFS 2305556867, YukI 4.8e10). Clamp
+# when publishing so a single upstream release cannot take the whole
+# repository offline. The original codes stay untouched in modules/<id>/update.json.
+INT32_MIN = -(1 << 31)
+INT32_MAX = (1 << 31) - 1
+
+
+def sanitize_version_code(code, module_id="", version=""):
+    if code is None:
+        return None
+    try:
+        value = int(code)
+    except (TypeError, ValueError):
+        return None
+    if value < INT32_MIN or value > INT32_MAX:
+        print(
+            f"  WARNING [{module_id}] versionCode {value} ({version}) "
+            f"outside int32 range, clamping"
+        )
+        return INT32_MAX if value > INT32_MAX else INT32_MIN
+    return value
+
+
 def parse_timestamp(value: str):
     if not value:
         return int(time.time())
@@ -838,8 +863,25 @@ def main():
                 mod["support"] = f"{homepage.rstrip('/')}/issues"
                 changed = True
 
+    # Clamp versionCode values to MMRL's signed 32-bit range. Moshi fails the
+    # entire feed when a single value overflows an Int, so every module and
+    # version is sanitized here, regardless of which code path built it.
+    clamped = False
     if index is not None:
-        if changed:
+        for mod in index.get("modules") or []:
+            mid = mod.get("id", "")
+            for v in mod.get("versions") or []:
+                c = sanitize_version_code(v.get("versionCode"), mid, v.get("version"))
+                if c is not None and c != v.get("versionCode"):
+                    v["versionCode"] = c
+                    clamped = True
+            c = sanitize_version_code(mod.get("versionCode"), mid, mod.get("version"))
+            if c is not None and c != mod.get("versionCode"):
+                mod["versionCode"] = c
+                clamped = True
+
+    if index is not None:
+        if changed or clamped:
             index["metadata"] = {"version": 1, "timestamp": time.time()}
         else:
             # Keep the previously published timestamp so no-op runs produce no
@@ -848,7 +890,7 @@ def main():
             if prev is not None:
                 index.setdefault("metadata", {})["timestamp"] = prev
         dump_json(index_file, index)
-        print("modules.json metadata timestamp updated" if changed else "modules.json metadata timestamp preserved")
+        print("modules.json metadata timestamp updated" if changed or clamped else "modules.json metadata timestamp preserved")
 
     print("done")
 

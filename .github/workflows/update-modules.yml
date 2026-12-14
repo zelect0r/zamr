@@ -62,6 +62,19 @@ jobs:
           # the self-hosted 404 links that mmrl-util would emit).
           python .github/update_urls.py --root "$GITHUB_WORKSPACE"
 
+          # MMRL parses versionCode as a signed 32-bit Int; a single overflow
+          # rejects the whole repository, so fail before publishing.
+          jq -e '
+            all(.modules[];
+              (.versionCode? // 0) >= -2147483648 and
+              (.versionCode? // 0) <= 2147483647 and
+              all(.versions[];
+                (.versionCode? // 0) >= -2147483648 and
+                (.versionCode? // 0) <= 2147483647
+              )
+            )
+          ' json/modules.json
+
           # Do not publish a partial repository: every enabled track must be
           # represented in MMRL's index and expose its newest ZIP download.
           # MMRL installs the FIRST entry of `versions`, so the newest release

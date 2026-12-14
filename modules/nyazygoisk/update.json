@@ -3,24 +3,6 @@
   "timestamp": 1796574339.0,
   "versions": [
     {
-      "timestamp": 1792925856,
-      "version": "v2.5-r2",
-      "versionCode": 252,
-      "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r2/NyaZygisk-v2.5-364-release.zip",
-      "changelog": "",
-      "size": 1698482,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1792770776,
-      "version": "v2.5-r1",
-      "versionCode": 251,
-      "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r1/NyaZygisk-v2.5-356-release.zip",
-      "changelog": "",
-      "size": 1661318,
-      "prerelease": true
-    },
-    {
       "timestamp": 1796574339,
       "version": "v2.7",
       "versionCode": 27,
@@ -46,6 +28,24 @@
       "changelog": "",
       "size": 2128617,
       "prerelease": false
+    },
+    {
+      "timestamp": 1792925856,
+      "version": "v2.5-r2",
+      "versionCode": 252,
+      "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r2/NyaZygisk-v2.5-364-release.zip",
+      "changelog": "",
+      "size": 1698482,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1792770776,
+      "version": "v2.5-r1",
+      "versionCode": 251,
+      "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r1/NyaZygisk-v2.5-356-release.zip",
+      "changelog": "",
+      "size": 1661318,
+      "prerelease": true
     },
     {
       "timestamp": 1792507236,
@@ -75,6 +75,6 @@
       "prerelease": false
     }
   ],
-  "version": "v2.5-r2",
-  "versionCode": 252
+  "version": "v2.7",
+  "versionCode": 27
 }

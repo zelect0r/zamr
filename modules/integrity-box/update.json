@@ -3,33 +3,6 @@
   "timestamp": 1796551782.0,
   "versions": [
     {
-      "timestamp": 1775321023,
-      "version": "v34.3",
-      "versionCode": 343,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v34.3/v34.3-Integrity-Box-04-04-2026.zip",
-      "changelog": "",
-      "size": 314086,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1757264215,
-      "version": "v17.1",
-      "versionCode": 171,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v17.1/v17.1-Integrity-Box-07-09-2025.zip",
-      "changelog": "",
-      "size": 397861,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1755112358,
-      "version": "v14.1",
-      "versionCode": 141,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v14.1/v14.1-Integrity-Box-CameraFix.zip",
-      "changelog": "",
-      "size": 1248492,
-      "prerelease": false
-    },
-    {
       "timestamp": 1796551782,
       "version": "v52",
       "versionCode": 52000,
@@ -49,6 +22,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1796306582,
+      "version": "Beta-R9",
+      "versionCode": 9,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R9/Integrity-Box-Beta-R8.zip",
+      "changelog": "",
+      "size": 3846141,
+      "prerelease": true
+    },
+    {
       "timestamp": 1796155308,
       "version": "v50",
       "versionCode": 50,
@@ -65,6 +47,33 @@
       "changelog": "",
       "size": 3823913,
       "prerelease": false
+    },
+    {
+      "timestamp": 1795971338,
+      "version": "Beta-R8",
+      "versionCode": 8,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
+      "changelog": "",
+      "size": 3811084,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795810460,
+      "version": "Beta-R7",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R7/Integrity-Box-Beta-7.zip",
+      "changelog": "",
+      "size": 3806905,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795246575,
+      "version": "Beta-R6",
+      "versionCode": 6,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R6/Integrity-Box-Beta-6.zip",
+      "changelog": "",
+      "size": 3015516,
+      "prerelease": true
     },
     {
       "timestamp": 1794807444,
@@ -148,6 +157,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1785026735,
+      "version": "Beta-R3",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R3/R3-Integrity-Box-BETA-25-07-2026.zip",
+      "changelog": "",
+      "size": 584648,
+      "prerelease": true
+    },
+    {
       "timestamp": 1784265614,
       "version": "v39",
       "versionCode": 39,
@@ -157,6 +175,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1783834754,
+      "version": "Beta-R2",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R2/Integrity-Box-Beta-R2-12-07-2026.zip",
+      "changelog": "",
+      "size": 1454572,
+      "prerelease": true
+    },
+    {
       "timestamp": 1783446135,
       "version": "v38",
       "versionCode": 38,
@@ -164,6 +191,15 @@
       "changelog": "",
       "size": 473254,
       "prerelease": false
+    },
+    {
+      "timestamp": 1782190271,
+      "version": "Beta-R1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R1/Integrity-Box-Beta-R1.zip",
+      "changelog": "",
+      "size": 427455,
+      "prerelease": true
     },
     {
       "timestamp": 1781986919,
@@ -190,6 +226,15 @@
       "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v35/v35-Integrity-Box-01-05-2026.zip",
       "changelog": "",
       "size": 402669,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775321023,
+      "version": "v34.3",
+      "versionCode": 343,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v34.3/v34.3-Integrity-Box-04-04-2026.zip",
+      "changelog": "",
+      "size": 314086,
       "prerelease": false
     },
     {
@@ -346,6 +391,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1757264215,
+      "version": "v17.1",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v17.1/v17.1-Integrity-Box-07-09-2025.zip",
+      "changelog": "",
+      "size": 397861,
+      "prerelease": false
+    },
+    {
       "timestamp": 1757171451,
       "version": "v17",
       "versionCode": 17,
@@ -373,6 +427,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1755112358,
+      "version": "v14.1",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v14.1/v14.1-Integrity-Box-CameraFix.zip",
+      "changelog": "",
+      "size": 1248492,
+      "prerelease": false
+    },
+    {
       "timestamp": 1754909228,
       "version": "v14",
       "versionCode": 14,
@@ -389,42 +452,6 @@
       "changelog": "",
       "size": 1714007,
       "prerelease": false
-    },
-    {
-      "timestamp": 1796306582,
-      "version": "Beta-R9",
-      "versionCode": 9,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R9/Integrity-Box-Beta-R8.zip",
-      "changelog": "",
-      "size": 3846141,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1795971338,
-      "version": "Beta-R8",
-      "versionCode": 8,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
-      "changelog": "",
-      "size": 3811084,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1795810460,
-      "version": "Beta-R7",
-      "versionCode": 7,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R7/Integrity-Box-Beta-7.zip",
-      "changelog": "",
-      "size": 3806905,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1795246575,
-      "version": "Beta-R6",
-      "versionCode": 6,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R6/Integrity-Box-Beta-6.zip",
-      "changelog": "",
-      "size": 3015516,
-      "prerelease": true
     },
     {
       "timestamp": 1749619850,
@@ -454,15 +481,6 @@
       "prerelease": false
     },
     {
-      "timestamp": 1785026735,
-      "version": "Beta-R3",
-      "versionCode": 3,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R3/R3-Integrity-Box-BETA-25-07-2026.zip",
-      "changelog": "",
-      "size": 584648,
-      "prerelease": true
-    },
-    {
       "timestamp": 1748244346,
       "version": "v3",
       "versionCode": 3,
@@ -470,26 +488,8 @@
       "changelog": "",
       "size": 5908585,
       "prerelease": false
-    },
-    {
-      "timestamp": 1783834754,
-      "version": "Beta-R2",
-      "versionCode": 2,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R2/Integrity-Box-Beta-R2-12-07-2026.zip",
-      "changelog": "",
-      "size": 1454572,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1782190271,
-      "version": "Beta-R1",
-      "versionCode": 1,
-      "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R1/Integrity-Box-Beta-R1.zip",
-      "changelog": "",
-      "size": 427455,
-      "prerelease": true
     }
   ],
-  "version": "v34.3",
-  "versionCode": 343
+  "version": "v52",
+  "versionCode": 52000
 }

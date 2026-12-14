@@ -3,6 +3,51 @@
   "timestamp": 1794298614.0,
   "versions": [
     {
+      "timestamp": 1794298614,
+      "version": "v2.0.0",
+      "versionCode": 20021,
+      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip",
+      "changelog": "",
+      "size": 600058,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789213298,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.5.0/specter-v1.5.0.zip",
+      "changelog": "",
+      "size": 941568,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788954526,
+      "version": "v1.4.5.2",
+      "versionCode": 1452,
+      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.2/specter-v1.4.5-2.zip",
+      "changelog": "",
+      "size": 454651,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788371944,
+      "version": "v1.4.5.1",
+      "versionCode": 1451,
+      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.1/specter-v1.4.5-1.zip",
+      "changelog": "",
+      "size": 445944,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787365669,
+      "version": "v1.4.5",
+      "versionCode": 145,
+      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5/specter-v1.4.5.zip",
+      "changelog": "",
+      "size": 438412,
+      "prerelease": false
+    },
+    {
       "timestamp": 1782613752,
       "version": "v1.4.4.17",
       "versionCode": 14417,
@@ -90,51 +135,6 @@
       "zipUrl": "https://github.com/dpejoh/specter/releases/download/1.4.4.07/Specter-1.4.4.07.zip",
       "changelog": "",
       "size": 197363,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1788954526,
-      "version": "v1.4.5.2",
-      "versionCode": 1452,
-      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.2/specter-v1.4.5-2.zip",
-      "changelog": "",
-      "size": 454651,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1788371944,
-      "version": "v1.4.5.1",
-      "versionCode": 1451,
-      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.1/specter-v1.4.5-1.zip",
-      "changelog": "",
-      "size": 445944,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1794298614,
-      "version": "v2.0.0",
-      "versionCode": 20021,
-      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip",
-      "changelog": "",
-      "size": 600058,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1789213298,
-      "version": "v1.5.0",
-      "versionCode": 150,
-      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.5.0/specter-v1.5.0.zip",
-      "changelog": "",
-      "size": 941568,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1787365669,
-      "version": "v1.4.5",
-      "versionCode": 145,
-      "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5/specter-v1.4.5.zip",
-      "changelog": "",
-      "size": 438412,
       "prerelease": false
     },
     {
@@ -246,6 +246,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.4.4.17",
-  "versionCode": 14417
+  "version": "v2.0.0",
+  "versionCode": 20021
 }

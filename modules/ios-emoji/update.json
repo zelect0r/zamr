@@ -1,6 +1,16 @@
 {
   "id": "ios-emoji",
+  "timestamp": 1782413177.0,
   "versions": [
+    {
+      "timestamp": 1782413177,
+      "version": "v26.4",
+      "versionCode": 26400,
+      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
+      "changelog": "",
+      "size": 34470804,
+      "prerelease": false
+    },
     {
       "timestamp": 1774459594,
       "version": "v18.4.1",
@@ -8,6 +18,15 @@
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4.1/Magisk_iOS_Emoji_18.4.1.zip",
       "changelog": "",
       "size": 42416591,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745678592,
+      "version": "v18.4",
+      "versionCode": 184,
+      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4/Magisk_iOS_Emoji_18.4.zip",
+      "changelog": "",
+      "size": 42415955,
       "prerelease": false
     },
     {
@@ -53,6 +72,24 @@
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.1/Magisk_iOS_Emoji_17.4.1.zip",
       "changelog": "",
       "size": 46425288,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1714786350,
+      "version": "v17.4",
+      "versionCode": 174,
+      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4/Magisk_iOS_Emoji_17.4.zip",
+      "changelog": "",
+      "size": 46425119,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1680124305,
+      "version": "v16.4",
+      "versionCode": 164,
+      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v16.4/Magisk_iOS_Emoji_16.4.zip",
+      "changelog": "",
+      "size": 29086659,
       "prerelease": false
     },
     {
@@ -110,43 +147,6 @@
       "prerelease": true
     },
     {
-      "timestamp": 1782413177,
-      "version": "v26.4",
-      "versionCode": 264,
-      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
-      "changelog": "",
-      "size": 34470804,
-      "prerelease": false,
-      "sha256": "sha256:6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
-    },
-    {
-      "timestamp": 1745678592,
-      "version": "v18.4",
-      "versionCode": 184,
-      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4/Magisk_iOS_Emoji_18.4.zip",
-      "changelog": "",
-      "size": 42415955,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1714786350,
-      "version": "v17.4",
-      "versionCode": 174,
-      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4/Magisk_iOS_Emoji_17.4.zip",
-      "changelog": "",
-      "size": 46425119,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1680124305,
-      "version": "v16.4",
-      "versionCode": 164,
-      "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v16.4/Magisk_iOS_Emoji_16.4.zip",
-      "changelog": "",
-      "size": 29086659,
-      "prerelease": false
-    },
-    {
       "timestamp": 1653618586,
       "version": "15.4",
       "versionCode": 154,
@@ -174,6 +174,6 @@
       "prerelease": false
     }
   ],
-  "version": "v18.4.1",
-  "versionCode": 1841
+  "version": "v26.4",
+  "versionCode": 26400
 }

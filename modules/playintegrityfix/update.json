@@ -3,15 +3,6 @@
   "timestamp": 1792073506.0,
   "versions": [
     {
-      "timestamp": 1752370523,
-      "version": "v19.2",
-      "versionCode": 192,
-      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v19.2/PlayIntegrityFix_v19.2.zip",
-      "changelog": "",
-      "size": 537923,
-      "prerelease": false
-    },
-    {
       "timestamp": 1792073506,
       "version": "v4.9-inject-s",
       "versionCode": 490,
@@ -76,6 +67,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1752370523,
+      "version": "v19.2",
+      "versionCode": 192,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v19.2/PlayIntegrityFix_v19.2.zip",
+      "changelog": "",
+      "size": 537923,
+      "prerelease": false
+    },
+    {
       "timestamp": 1752279083,
       "version": "v4.2-inject-s",
       "versionCode": 42,
@@ -130,6 +130,6 @@
       "prerelease": false
     }
   ],
-  "version": "v19.2",
-  "versionCode": 192
+  "version": "v4.9-inject-s",
+  "versionCode": 490
 }

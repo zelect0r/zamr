@@ -1,79 +1,7 @@
 {
   "id": "shellscaled",
-  "timestamp": 1796653474,
+  "timestamp": 1796653474.0,
   "versions": [
-    {
-      "timestamp": 1793630473,
-      "version": "v1.104.4-r14",
-      "versionCode": 1104414,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r14/Shellscaled-1.104.4-r14-arm64.zip",
-      "changelog": "",
-      "size": 13454027,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1793627484,
-      "version": "v1.104.4-r13",
-      "versionCode": 1104413,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip",
-      "changelog": "",
-      "size": 13454017,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1793622993,
-      "version": "v1.104.4-r12",
-      "versionCode": 1104412,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r12/Shellscaled-1.104.4-r12-arm64.zip",
-      "changelog": "",
-      "size": 13453130,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1793622726,
-      "version": "v1.104.4-r11",
-      "versionCode": 1104411,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r11/Shellscaled-1.104.4-r11-arm64.zip",
-      "changelog": "",
-      "size": 13346226,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1793607023,
-      "version": "v1.104.4-r10",
-      "versionCode": 1104410,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r10/Shellscaled-1.104.4-r10-arm64.zip",
-      "changelog": "",
-      "size": 13345852,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1793170618,
-      "version": "v1.104.2-r12",
-      "versionCode": 1104212,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r12/Shellscaled-1.104.2-r12-arm64.zip",
-      "changelog": "",
-      "size": 13309364,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1793170563,
-      "version": "v1.104.2-r11",
-      "versionCode": 1104211,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r11/Shellscaled-1.104.2-r11-arm64.zip",
-      "changelog": "",
-      "size": 13309360,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1793167570,
-      "version": "v1.104.2-r10",
-      "versionCode": 1104210,
-      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r10/Shellscaled-1.104.2-r10-arm64.zip",
-      "changelog": "",
-      "size": 13309361,
-      "prerelease": false
-    },
     {
       "timestamp": 1796653474,
       "version": "v1.106.4-r0",
@@ -144,6 +72,51 @@
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r0/Shellscaled-1.104.5-r0-arm64.zip",
       "changelog": "",
       "size": 13452081,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793630473,
+      "version": "v1.104.4-r14",
+      "versionCode": 1104414,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r14/Shellscaled-1.104.4-r14-arm64.zip",
+      "changelog": "",
+      "size": 13454027,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793627484,
+      "version": "v1.104.4-r13",
+      "versionCode": 1104413,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip",
+      "changelog": "",
+      "size": 13454017,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793622993,
+      "version": "v1.104.4-r12",
+      "versionCode": 1104412,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r12/Shellscaled-1.104.4-r12-arm64.zip",
+      "changelog": "",
+      "size": 13453130,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793622726,
+      "version": "v1.104.4-r11",
+      "versionCode": 1104411,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r11/Shellscaled-1.104.4-r11-arm64.zip",
+      "changelog": "",
+      "size": 13346226,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793607023,
+      "version": "v1.104.4-r10",
+      "versionCode": 1104410,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r10/Shellscaled-1.104.4-r10-arm64.zip",
+      "changelog": "",
+      "size": 13345852,
       "prerelease": true
     },
     {
@@ -228,6 +201,33 @@
       "prerelease": true
     },
     {
+      "timestamp": 1793170618,
+      "version": "v1.104.2-r12",
+      "versionCode": 1104212,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r12/Shellscaled-1.104.2-r12-arm64.zip",
+      "changelog": "",
+      "size": 13309364,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793170563,
+      "version": "v1.104.2-r11",
+      "versionCode": 1104211,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r11/Shellscaled-1.104.2-r11-arm64.zip",
+      "changelog": "",
+      "size": 13309360,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793167570,
+      "version": "v1.104.2-r10",
+      "versionCode": 1104210,
+      "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r10/Shellscaled-1.104.2-r10-arm64.zip",
+      "changelog": "",
+      "size": 13309361,
+      "prerelease": false
+    },
+    {
       "timestamp": 1793166673,
       "version": "v1.104.2-r9",
       "versionCode": 110429,
@@ -246,6 +246,6 @@
       "prerelease": true
     }
   ],
-  "version": "v1.104.4-r14",
-  "versionCode": 1104414
+  "version": "v1.106.4-r0",
+  "versionCode": 110640
 }

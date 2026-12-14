@@ -3,15 +3,6 @@
   "timestamp": 1790619601,
   "versions": [
     {
-      "timestamp": 1790450666,
-      "version": "v1.10",
-      "versionCode": 110,
-      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.10/imgdrive-v1.10.zip",
-      "changelog": "",
-      "size": 171823,
-      "prerelease": false
-    },
-    {
       "timestamp": 1790619601,
       "version": "v4.0",
       "versionCode": 31,
@@ -202,6 +193,15 @@
       "prerelease": false
     },
     {
+      "timestamp": 1790450666,
+      "version": "v1.10",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.10/imgdrive-v1.10.zip",
+      "changelog": "",
+      "size": 171823,
+      "prerelease": false
+    },
+    {
       "timestamp": 1790449838,
       "version": "v1.9",
       "versionCode": 19,
@@ -265,6 +265,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.10",
-  "versionCode": 110
+  "version": "v4.0",
+  "versionCode": 31
 }

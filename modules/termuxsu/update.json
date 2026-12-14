@@ -3,60 +3,6 @@
   "timestamp": 1791036038,
   "versions": [
     {
-      "timestamp": 1790573895,
-      "version": "v2.0.5",
-      "versionCode": 205,
-      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.5/TermuxSu-Magisk-v2.0.5.zip",
-      "changelog": "",
-      "size": 11911,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1790573613,
-      "version": "v2.0.4",
-      "versionCode": 204,
-      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.4/TermuxSu-Magisk-v2.0.4.zip",
-      "changelog": "",
-      "size": 12192,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1790573256,
-      "version": "v2.0.3",
-      "versionCode": 203,
-      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.3/TermuxSu-Magisk-v2.0.3.zip",
-      "changelog": "",
-      "size": 12058,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1790572986,
-      "version": "v2.0.2",
-      "versionCode": 202,
-      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.2/TermuxSu-Magisk-v2.0.2.zip",
-      "changelog": "",
-      "size": 11346,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1790568092,
-      "version": "v2.0.1",
-      "versionCode": 201,
-      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.1/TermuxSu-Magisk-v2.0.1.zip",
-      "changelog": "",
-      "size": 10950,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1790566592,
-      "version": "v2.0.0",
-      "versionCode": 200,
-      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.0/TermuxSu-Magisk-v2.0.0.zip",
-      "changelog": "",
-      "size": 10672,
-      "prerelease": false
-    },
-    {
       "timestamp": 1791036038,
       "version": "v2.7",
       "versionCode": 18,
@@ -200,8 +146,62 @@
       "changelog": "",
       "size": 14144,
       "prerelease": false
+    },
+    {
+      "timestamp": 1790573895,
+      "version": "v2.0.5",
+      "versionCode": 205,
+      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.5/TermuxSu-Magisk-v2.0.5.zip",
+      "changelog": "",
+      "size": 11911,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790573613,
+      "version": "v2.0.4",
+      "versionCode": 204,
+      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.4/TermuxSu-Magisk-v2.0.4.zip",
+      "changelog": "",
+      "size": 12192,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790573256,
+      "version": "v2.0.3",
+      "versionCode": 203,
+      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.3/TermuxSu-Magisk-v2.0.3.zip",
+      "changelog": "",
+      "size": 12058,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790572986,
+      "version": "v2.0.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.2/TermuxSu-Magisk-v2.0.2.zip",
+      "changelog": "",
+      "size": 11346,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790568092,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.1/TermuxSu-Magisk-v2.0.1.zip",
+      "changelog": "",
+      "size": 10950,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790566592,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.0/TermuxSu-Magisk-v2.0.0.zip",
+      "changelog": "",
+      "size": 10672,
+      "prerelease": false
     }
   ],
-  "version": "v2.0.5",
-  "versionCode": 205
+  "version": "v2.7",
+  "versionCode": 18
 }

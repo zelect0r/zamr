@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797227310.250296
+    "timestamp": 1797230893.503281
   },
   "modules": [
     {
@@ -631,8 +631,8 @@
     {
       "id": "hybrid_mount",
       "name": "Hybrid Mount",
-      "version": "v6.2.6-rc.4",
-      "versionCode": 6264,
+      "version": "v6.2.6",
+      "versionCode": 602006999,
       "author": "Hybrid Mount Developers",
       "description": "Mount orchestration metamodule for KernelSU and APatch",
       "added": 1782579917,
@@ -646,7 +646,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 5427969,
+      "size": 5453903,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -665,6 +665,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/hybrid_mount/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1794656373,
+          "version": "v6.2.6",
+          "versionCode": 602006999,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
+          "changelog": "",
+          "size": 5453903,
+          "prerelease": false
+        },
         {
           "timestamp": 1794221348,
           "version": "v6.2.6-rc.4",
@@ -691,6 +700,24 @@
           "changelog": "",
           "size": 5032123,
           "prerelease": true
+        },
+        {
+          "timestamp": 1792548612,
+          "version": "v6.2.5",
+          "versionCode": 625,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.5/Hybrid-Mount-6.2.5-2118.zip",
+          "changelog": "",
+          "size": 4959776,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1791694187,
+          "version": "v6.2.3",
+          "versionCode": 623,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.3/Hybrid-Mount-6.2.3-2090.zip",
+          "changelog": "",
+          "size": 4923231,
+          "prerelease": false
         },
         {
           "timestamp": 1790988336,
@@ -720,6 +747,24 @@
           "prerelease": true
         },
         {
+          "timestamp": 1790697697,
+          "version": "v6.2.2",
+          "versionCode": 622,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.2/Hybrid-Mount-6.2.2-2053.zip",
+          "changelog": "",
+          "size": 6713210,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789996082,
+          "version": "v6.2.1",
+          "versionCode": 621,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.1/Hybrid-Mount-6.2.1-2042.zip",
+          "changelog": "",
+          "size": 4968062,
+          "prerelease": false
+        },
+        {
           "timestamp": 1789967207,
           "version": "v6.2.1-rc.3",
           "versionCode": 6213,
@@ -745,51 +790,6 @@
           "changelog": "",
           "size": 4791248,
           "prerelease": true
-        },
-        {
-          "timestamp": 1794656373,
-          "version": "v6.2.6",
-          "versionCode": 602006999,
-          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
-          "changelog": "",
-          "size": 5453903,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1792548612,
-          "version": "v6.2.5",
-          "versionCode": 625,
-          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.5/Hybrid-Mount-6.2.5-2118.zip",
-          "changelog": "",
-          "size": 4959776,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1791694187,
-          "version": "v6.2.3",
-          "versionCode": 623,
-          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.3/Hybrid-Mount-6.2.3-2090.zip",
-          "changelog": "",
-          "size": 4923231,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790697697,
-          "version": "v6.2.2",
-          "versionCode": 622,
-          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.2/Hybrid-Mount-6.2.2-2053.zip",
-          "changelog": "",
-          "size": 6713210,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1789996082,
-          "version": "v6.2.1",
-          "versionCode": 621,
-          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.1/Hybrid-Mount-6.2.1-2042.zip",
-          "changelog": "",
-          "size": 4968062,
-          "prerelease": false
         },
         {
           "timestamp": 1789208447,
@@ -1131,8 +1131,8 @@
     {
       "id": "ios-emoji",
       "name": "iOS 26.4 Emoji font",
-      "version": "v18.4.1",
-      "versionCode": 1841,
+      "version": "v26.4",
+      "versionCode": 26400,
       "author": "Keinta15",
       "description": "Systemlessly replaces emoji font with iOS 26.4 Emoji",
       "added": 1786750000,
@@ -1144,7 +1144,7 @@
       "homepage": "https://github.com/Keinta15/Magisk-iOS-Emoji",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 42416591,
+      "size": 34470804,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -1162,12 +1162,30 @@
       },
       "versions": [
         {
+          "timestamp": 1782413177,
+          "version": "v26.4",
+          "versionCode": 26400,
+          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
+          "changelog": "",
+          "size": 34470804,
+          "prerelease": false
+        },
+        {
           "timestamp": 1774459594,
           "version": "v18.4.1",
           "versionCode": 1841,
           "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4.1/Magisk_iOS_Emoji_18.4.1.zip",
           "changelog": "",
           "size": 42416591,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1745678592,
+          "version": "v18.4",
+          "versionCode": 184,
+          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4/Magisk_iOS_Emoji_18.4.zip",
+          "changelog": "",
+          "size": 42415955,
           "prerelease": false
         },
         {
@@ -1213,6 +1231,24 @@
           "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4.1/Magisk_iOS_Emoji_17.4.1.zip",
           "changelog": "",
           "size": 46425288,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1714786350,
+          "version": "v17.4",
+          "versionCode": 174,
+          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4/Magisk_iOS_Emoji_17.4.zip",
+          "changelog": "",
+          "size": 46425119,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1680124305,
+          "version": "v16.4",
+          "versionCode": 164,
+          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v16.4/Magisk_iOS_Emoji_16.4.zip",
+          "changelog": "",
+          "size": 29086659,
           "prerelease": false
         },
         {
@@ -1270,43 +1306,6 @@
           "prerelease": true
         },
         {
-          "timestamp": 1782413177,
-          "version": "v26.4",
-          "versionCode": 264,
-          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
-          "changelog": "",
-          "size": 34470804,
-          "prerelease": false,
-          "sha256": "sha256:6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
-        },
-        {
-          "timestamp": 1745678592,
-          "version": "v18.4",
-          "versionCode": 184,
-          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v18.4/Magisk_iOS_Emoji_18.4.zip",
-          "changelog": "",
-          "size": 42415955,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1714786350,
-          "version": "v17.4",
-          "versionCode": 174,
-          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v17.4/Magisk_iOS_Emoji_17.4.zip",
-          "changelog": "",
-          "size": 46425119,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1680124305,
-          "version": "v16.4",
-          "versionCode": 164,
-          "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v16.4/Magisk_iOS_Emoji_16.4.zip",
-          "changelog": "",
-          "size": 29086659,
-          "prerelease": false
-        },
-        {
           "timestamp": 1653618586,
           "version": "15.4",
           "versionCode": 154,
@@ -1340,8 +1339,8 @@
     {
       "id": "msd",
       "name": "MSD",
-      "version": "v1.22",
-      "versionCode": 122,
+      "version": "v2.8",
+      "versionCode": 133120,
       "author": "chenxiaolong",
       "description": "Emulate mass storage devices over USB",
       "added": 1785000000,
@@ -1354,7 +1353,7 @@
       "homepage": "https://github.com/chenxiaolong/MSD",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 3652292,
+      "size": 3873857,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1373,6 +1372,88 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/msd/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1796180881,
+          "version": "v2.8",
+          "versionCode": 133120,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
+          "changelog": "",
+          "size": 3873857,
+          "prerelease": false,
+          "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
+        },
+        {
+          "timestamp": 1795223224,
+          "version": "v2.7",
+          "versionCode": 27,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.7/MSD-2.7-release.zip",
+          "changelog": "",
+          "size": 3863102,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1794086298,
+          "version": "v2.6",
+          "versionCode": 26,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.6/MSD-2.6-release.zip",
+          "changelog": "",
+          "size": 3834316,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789768956,
+          "version": "v2.5",
+          "versionCode": 25,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.5/MSD-2.5-release.zip",
+          "changelog": "",
+          "size": 4146040,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1784338011,
+          "version": "v2.4",
+          "versionCode": 24,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.4/MSD-2.4-release.zip",
+          "changelog": "",
+          "size": 4154880,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1782604385,
+          "version": "v2.3",
+          "versionCode": 23,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.3/MSD-2.3-release.zip",
+          "changelog": "",
+          "size": 4174118,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1782514214,
+          "version": "v2.2",
+          "versionCode": 22,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.2/MSD-2.2-release.zip",
+          "changelog": "",
+          "size": 4173360,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1781391449,
+          "version": "v2.1",
+          "versionCode": 21,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.1/MSD-2.1-release.zip",
+          "changelog": "",
+          "size": 4146165,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1779930714,
+          "version": "v2.0",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.0/MSD-2.0-release.zip",
+          "changelog": "",
+          "size": 4237206,
+          "prerelease": false
+        },
         {
           "timestamp": 1777943514,
           "version": "v1.22",
@@ -1488,88 +1569,6 @@
           "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v1.10/MSD-1.10-release.zip",
           "changelog": "",
           "size": 3082942,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796180881,
-          "version": "v2.8",
-          "versionCode": 133120,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
-          "changelog": "",
-          "size": 3873857,
-          "prerelease": false,
-          "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
-        },
-        {
-          "timestamp": 1795223224,
-          "version": "v2.7",
-          "versionCode": 27,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.7/MSD-2.7-release.zip",
-          "changelog": "",
-          "size": 3863102,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1794086298,
-          "version": "v2.6",
-          "versionCode": 26,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.6/MSD-2.6-release.zip",
-          "changelog": "",
-          "size": 3834316,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1789768956,
-          "version": "v2.5",
-          "versionCode": 25,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.5/MSD-2.5-release.zip",
-          "changelog": "",
-          "size": 4146040,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1784338011,
-          "version": "v2.4",
-          "versionCode": 24,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.4/MSD-2.4-release.zip",
-          "changelog": "",
-          "size": 4154880,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1782604385,
-          "version": "v2.3",
-          "versionCode": 23,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.3/MSD-2.3-release.zip",
-          "changelog": "",
-          "size": 4174118,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1782514214,
-          "version": "v2.2",
-          "versionCode": 22,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.2/MSD-2.2-release.zip",
-          "changelog": "",
-          "size": 4173360,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1781391449,
-          "version": "v2.1",
-          "versionCode": 21,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.1/MSD-2.1-release.zip",
-          "changelog": "",
-          "size": 4146165,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1779930714,
-          "version": "v2.0",
-          "versionCode": 20,
-          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.0/MSD-2.0-release.zip",
-          "changelog": "",
-          "size": 4237206,
           "prerelease": false
         },
         {
@@ -1974,8 +1973,8 @@
     {
       "id": "playintegrityfix",
       "name": "Play Integrity Fix [INJECT]",
-      "version": "v19.2",
-      "versionCode": 192,
+      "version": "v4.9-inject-s",
+      "versionCode": 490,
       "author": "chiteroman, KOWX712",
       "description": "Universal modular fix for Play Integrity on devices running Android 8-17",
       "added": 1786750000,
@@ -1987,7 +1986,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 537923,
+      "size": 692511,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2010,15 +2009,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/playintegrityfix/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1752370523,
-          "version": "v19.2",
-          "versionCode": 192,
-          "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v19.2/PlayIntegrityFix_v19.2.zip",
-          "changelog": "",
-          "size": 537923,
-          "prerelease": false
-        },
         {
           "timestamp": 1792073506,
           "version": "v4.9-inject-s",
@@ -2081,6 +2071,15 @@
           "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.3-inject-s/PlayIntegrityFix_v4.3-inject-s.zip",
           "changelog": "",
           "size": 513982,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1752370523,
+          "version": "v19.2",
+          "versionCode": 192,
+          "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v19.2/PlayIntegrityFix_v19.2.zip",
+          "changelog": "",
+          "size": 537923,
           "prerelease": false
         },
         {
@@ -2338,8 +2337,8 @@
     {
       "id": "rezygisk",
       "name": "ReZygisk",
-      "version": "v1.0.0-rc.9",
-      "versionCode": 1009,
+      "version": "v1.0.0",
+      "versionCode": 100,
       "author": "The PerformanC Organization",
       "description": "Standalone implementation of Zygisk.",
       "added": 1786750000,
@@ -2351,7 +2350,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 503427,
+      "size": 506334,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2372,6 +2371,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/rezygisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1778454538,
+          "version": "v1.0.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
+          "changelog": "",
+          "size": 506334,
+          "prerelease": false
+        },
         {
           "timestamp": 1777779452,
           "version": "v1.0.0-rc.9",
@@ -2452,15 +2460,6 @@
           "changelog": "",
           "size": 290238,
           "prerelease": true
-        },
-        {
-          "timestamp": 1778454538,
-          "version": "v1.0.0",
-          "versionCode": 100,
-          "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
-          "changelog": "",
-          "size": 506334,
-          "prerelease": false
         }
       ],
       "support": "https://github.com/PerformanC/ReZygisk/issues",
@@ -2469,8 +2468,8 @@
     {
       "id": "susfs4ksu",
       "name": "SUSFS-FOR-KERNELSU",
-      "version": "v1.5.2-R28",
-      "versionCode": 105002028,
+      "version": "v1.5.2+_R28",
+      "versionCode": 15228,
       "author": "sidex15 & simonpunk",
       "description": "An addon root hiding service for KernelSU compiled with patched kernel source.",
       "added": 1786750000,
@@ -2511,22 +2510,157 @@
       },
       "versions": [
         {
-          "timestamp": 1785057061.0,
-          "version": "v1.5.2-R28",
-          "versionCode": 105002028,
+          "timestamp": 1785057061,
+          "version": "v1.5.2+_R28",
+          "versionCode": 15228,
           "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2%2B.zip",
           "changelog": "",
           "size": 911798,
-          "sha256": "abcd6bf456ea8189298d9e496faa440201d90e4f0bd93b83c0527589001c9376"
+          "prerelease": false
         },
         {
-          "version": "1.5.2",
-          "versionCode": 152,
-          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2+.zip",
-          "changelog": "Release v1.5.2",
-          "timestamp": 1786750000,
-          "size": 911798,
-          "sha256": "abcd6bf456ea8189298d9e496faa440201d90e4f0bd93b83c0527589001c9376"
+          "timestamp": 1774621420,
+          "version": "v1.5.2+_R27",
+          "versionCode": 15227,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R27/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 903621,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772768232,
+          "version": "v1.5.2+_R26",
+          "versionCode": 15226,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R26/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1035452,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1769677370,
+          "version": "v1.5.2+_R25",
+          "versionCode": 15225,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R25/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 983240,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1767435396,
+          "version": "v1.5.2+_R24",
+          "versionCode": 15224,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R24/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1187502,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1760862886,
+          "version": "v1.5.2+_R23",
+          "versionCode": 15223,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R23/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1156068,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1758867251,
+          "version": "v1.5.2+_R22",
+          "versionCode": 15222,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R22/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1161002,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1757250790,
+          "version": "v1.5.2+_R21",
+          "versionCode": 15221,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R21/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1358238,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1751808455,
+          "version": "v1.5.2+_R20",
+          "versionCode": 15220,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R20/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1354763,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1749716400,
+          "version": "v1.5.2+_R19",
+          "versionCode": 15219,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R19/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1276688,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1746190245,
+          "version": "v1.5.2+_R18",
+          "versionCode": 15218,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R18/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1294363,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1744811785,
+          "version": "v1.5.2+_R17",
+          "versionCode": 15217,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R17/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1168730,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1740899713,
+          "version": "v1.5.2+_R16",
+          "versionCode": 15216,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R16/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1005831,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1738880224,
+          "version": "v1.5.2+_R15",
+          "versionCode": 15215,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R15/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1018081,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1738538792,
+          "version": "v1.5.2-v1.5.4-R14",
+          "versionCode": 15215414,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.4-R14/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1273740,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1737970566,
+          "version": "v1.5.2-v1.5.4-R13",
+          "versionCode": 15215413,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.4-R13/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1260474,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1735546275,
+          "version": "v1.5.2-v1.5.3-R12",
+          "versionCode": 15215312,
+          "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.3-R12/ksu_module_susfs_1.5.2%2B.zip",
+          "changelog": "",
+          "size": 1519553,
+          "prerelease": false
         }
       ],
       "support": "https://github.com/sidex15/susfs4ksu-module/issues",
@@ -2762,21 +2896,21 @@
           "prerelease": false
         },
         {
-          "timestamp": 1779217905,
-          "version": "v6.0.0-224",
-          "versionCode": 600224,
-          "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-224/TEESimulator-RS-v6.0.0-224-Release.zip",
-          "changelog": "",
-          "size": 2760254,
-          "prerelease": false
-        },
-        {
           "timestamp": 1779217945,
           "version": "v6.0.0-222",
           "versionCode": 600222,
           "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-222/TEESimulator-RS-v6.0.0-222-Release.zip",
           "changelog": "",
           "size": 2754170,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1779217905,
+          "version": "v6.0.0-224",
+          "versionCode": 600224,
+          "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-224/TEESimulator-RS-v6.0.0-224-Release.zip",
+          "changelog": "",
+          "size": 2760254,
           "prerelease": false
         },
         {
@@ -2939,8 +3073,8 @@
     {
       "id": "tricky-addon-enhanced",
       "name": "Tricky Addon Enhanced",
-      "version": "v5.53.1",
-      "versionCode": 5531,
+      "version": "v5.48.0",
+      "versionCode": 5480,
       "author": "Enginex0",
       "description": "Enhanced TrickyStore addon with dual-source keybox, auto security patch, conflict detection & sleek WebUI",
       "added": 1786750000,
@@ -2958,7 +3092,7 @@
       "note": {
         "message": "This module is not a part of the Tricky Store module. DO NOT report any issues to Tricky Store if encountered"
       },
-      "size": 11346217,
+      "size": 10384346,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -2979,15 +3113,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/tricky-addon-enhanced/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1777653186,
-          "version": "v5.53.1",
-          "versionCode": 5531,
-          "zipUrl": "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.53.1/TA_enhanced-v5.53.1.zip",
-          "changelog": "Release v5.0-beta.4",
-          "size": 11346217,
-          "prerelease": false
-        },
         {
           "timestamp": 1777573792,
           "version": "v5.48.0",
@@ -3138,6 +3263,33 @@
           "prerelease": true
         },
         {
+          "timestamp": 1785836309,
+          "version": "v2.2",
+          "versionCode": 22,
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
+          "changelog": "",
+          "size": 9316843,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1785650520,
+          "version": "v2.1",
+          "versionCode": 21,
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.1/Vector-v2.1-3073-Release.zip",
+          "changelog": "",
+          "size": 9260925,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1774207728,
+          "version": "v2.0",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.0/Vector-v2.0-3021-Release.zip",
+          "changelog": "",
+          "size": 8434264,
+          "prerelease": false
+        },
+        {
           "timestamp": 1769900060,
           "version": "v1.11.0",
           "versionCode": 1110,
@@ -3171,33 +3323,6 @@
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v1.10.0/LSPosed-v1.10.0-7068-zygisk-release.zip",
           "changelog": "",
           "size": 2550309,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1785836309,
-          "version": "v2.2",
-          "versionCode": 22,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
-          "changelog": "",
-          "size": 9316843,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1785650520,
-          "version": "v2.1",
-          "versionCode": 21,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.1/Vector-v2.1-3073-Release.zip",
-          "changelog": "",
-          "size": 9260925,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1774207728,
-          "version": "v2.0",
-          "versionCode": 20,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.0/Vector-v2.0-3021-Release.zip",
-          "changelog": "",
-          "size": 8434264,
           "prerelease": false
         }
       ],
@@ -4141,8 +4266,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "v34.3",
-      "versionCode": 343,
+      "version": "v52",
+      "versionCode": 52000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -4157,7 +4282,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 314086,
+      "size": 4414302,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -4184,33 +4309,6 @@
       },
       "versions": [
         {
-          "timestamp": 1775321023,
-          "version": "v34.3",
-          "versionCode": 343,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v34.3/v34.3-Integrity-Box-04-04-2026.zip",
-          "changelog": "",
-          "size": 314086,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1757264215,
-          "version": "v17.1",
-          "versionCode": 171,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v17.1/v17.1-Integrity-Box-07-09-2025.zip",
-          "changelog": "",
-          "size": 397861,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1755112358,
-          "version": "v14.1",
-          "versionCode": 141,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v14.1/v14.1-Integrity-Box-CameraFix.zip",
-          "changelog": "",
-          "size": 1248492,
-          "prerelease": false
-        },
-        {
           "timestamp": 1796551782,
           "version": "v52",
           "versionCode": 52000,
@@ -4230,6 +4328,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1796306582,
+          "version": "Beta-R9",
+          "versionCode": 9,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R9/Integrity-Box-Beta-R8.zip",
+          "changelog": "",
+          "size": 3846141,
+          "prerelease": true
+        },
+        {
           "timestamp": 1796155308,
           "version": "v50",
           "versionCode": 50,
@@ -4246,6 +4353,33 @@
           "changelog": "",
           "size": 3823913,
           "prerelease": false
+        },
+        {
+          "timestamp": 1795971338,
+          "version": "Beta-R8",
+          "versionCode": 8,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
+          "changelog": "",
+          "size": 3811084,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795810460,
+          "version": "Beta-R7",
+          "versionCode": 7,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R7/Integrity-Box-Beta-7.zip",
+          "changelog": "",
+          "size": 3806905,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795246575,
+          "version": "Beta-R6",
+          "versionCode": 6,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R6/Integrity-Box-Beta-6.zip",
+          "changelog": "",
+          "size": 3015516,
+          "prerelease": true
         },
         {
           "timestamp": 1794807444,
@@ -4329,6 +4463,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1785026735,
+          "version": "Beta-R3",
+          "versionCode": 3,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R3/R3-Integrity-Box-BETA-25-07-2026.zip",
+          "changelog": "",
+          "size": 584648,
+          "prerelease": true
+        },
+        {
           "timestamp": 1784265614,
           "version": "v39",
           "versionCode": 39,
@@ -4338,6 +4481,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1783834754,
+          "version": "Beta-R2",
+          "versionCode": 2,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R2/Integrity-Box-Beta-R2-12-07-2026.zip",
+          "changelog": "",
+          "size": 1454572,
+          "prerelease": true
+        },
+        {
           "timestamp": 1783446135,
           "version": "v38",
           "versionCode": 38,
@@ -4345,6 +4497,15 @@
           "changelog": "",
           "size": 473254,
           "prerelease": false
+        },
+        {
+          "timestamp": 1782190271,
+          "version": "Beta-R1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R1/Integrity-Box-Beta-R1.zip",
+          "changelog": "",
+          "size": 427455,
+          "prerelease": true
         },
         {
           "timestamp": 1781986919,
@@ -4371,6 +4532,15 @@
           "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v35/v35-Integrity-Box-01-05-2026.zip",
           "changelog": "",
           "size": 402669,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1775321023,
+          "version": "v34.3",
+          "versionCode": 343,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v34.3/v34.3-Integrity-Box-04-04-2026.zip",
+          "changelog": "",
+          "size": 314086,
           "prerelease": false
         },
         {
@@ -4527,6 +4697,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1757264215,
+          "version": "v17.1",
+          "versionCode": 171,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v17.1/v17.1-Integrity-Box-07-09-2025.zip",
+          "changelog": "",
+          "size": 397861,
+          "prerelease": false
+        },
+        {
           "timestamp": 1757171451,
           "version": "v17",
           "versionCode": 17,
@@ -4554,6 +4733,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1755112358,
+          "version": "v14.1",
+          "versionCode": 141,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v14.1/v14.1-Integrity-Box-CameraFix.zip",
+          "changelog": "",
+          "size": 1248492,
+          "prerelease": false
+        },
+        {
           "timestamp": 1754909228,
           "version": "v14",
           "versionCode": 14,
@@ -4570,42 +4758,6 @@
           "changelog": "",
           "size": 1714007,
           "prerelease": false
-        },
-        {
-          "timestamp": 1796306582,
-          "version": "Beta-R9",
-          "versionCode": 9,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R9/Integrity-Box-Beta-R8.zip",
-          "changelog": "",
-          "size": 3846141,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795971338,
-          "version": "Beta-R8",
-          "versionCode": 8,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
-          "changelog": "",
-          "size": 3811084,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795810460,
-          "version": "Beta-R7",
-          "versionCode": 7,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R7/Integrity-Box-Beta-7.zip",
-          "changelog": "",
-          "size": 3806905,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795246575,
-          "version": "Beta-R6",
-          "versionCode": 6,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R6/Integrity-Box-Beta-6.zip",
-          "changelog": "",
-          "size": 3015516,
-          "prerelease": true
         },
         {
           "timestamp": 1749619850,
@@ -4635,15 +4787,6 @@
           "prerelease": false
         },
         {
-          "timestamp": 1785026735,
-          "version": "Beta-R3",
-          "versionCode": 3,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R3/R3-Integrity-Box-BETA-25-07-2026.zip",
-          "changelog": "",
-          "size": 584648,
-          "prerelease": true
-        },
-        {
           "timestamp": 1748244346,
           "version": "v3",
           "versionCode": 3,
@@ -4651,24 +4794,6 @@
           "changelog": "",
           "size": 5908585,
           "prerelease": false
-        },
-        {
-          "timestamp": 1783834754,
-          "version": "Beta-R2",
-          "versionCode": 2,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R2/Integrity-Box-Beta-R2-12-07-2026.zip",
-          "changelog": "",
-          "size": 1454572,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1782190271,
-          "version": "Beta-R1",
-          "versionCode": 1,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R1/Integrity-Box-Beta-R1.zip",
-          "changelog": "",
-          "size": 427455,
-          "prerelease": true
         }
       ],
       "readme": "https://raw.githubusercontent.com/MeowDump/Integrity-Box/main/README.md"
@@ -4676,8 +4801,8 @@
     {
       "id": "meowzygisk",
       "name": "Meow Zygisk",
-      "version": "v4",
-      "versionCode": 4000,
+      "version": "Beta-R1",
+      "versionCode": 1,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅 & @PerformanC",
       "description": " ",
       "added": 1792260970,
@@ -4689,7 +4814,7 @@
       "homepage": "https://github.com/MeowDump/MeowZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 693340,
+      "size": 702664,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -4712,6 +4837,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/meowzygisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1796885007,
+          "version": "Beta-R1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
+          "changelog": "",
+          "size": 702664,
+          "prerelease": true
+        },
         {
           "timestamp": 1794236496,
           "version": "v4",
@@ -4739,15 +4873,6 @@
           "changelog": "",
           "size": 378696,
           "prerelease": false
-        },
-        {
-          "timestamp": 1796885007,
-          "version": "Beta-R1",
-          "versionCode": 1,
-          "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
-          "changelog": "",
-          "size": 702664,
-          "prerelease": true
         },
         {
           "timestamp": 1788332062,
@@ -5311,8 +5436,8 @@
     {
       "id": "termuxsu",
       "name": "TermuxSu",
-      "version": "v2.0.5",
-      "versionCode": 205,
+      "version": "v2.7",
+      "versionCode": 18,
       "author": "mariayuno",
       "description": "Full native Termux shell from any root session. Correct UID/GID/groups, SELinux domain, MCS, mount namespace. Donorless architecture.",
       "added": 1794104428,
@@ -5325,7 +5450,7 @@
       "license": "MIT",
       "verified": false,
       "readme": "https://raw.githubusercontent.com/mariayuno/TermuxSu-Magisk/main/README.md",
-      "size": 11911,
+      "size": 25865,
       "track": {
         "type": "GIT",
         "added": 1794104428,
@@ -5334,60 +5459,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/termuxsu/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1790573895,
-          "version": "v2.0.5",
-          "versionCode": 205,
-          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.5/TermuxSu-Magisk-v2.0.5.zip",
-          "changelog": "",
-          "size": 11911,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790573613,
-          "version": "v2.0.4",
-          "versionCode": 204,
-          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.4/TermuxSu-Magisk-v2.0.4.zip",
-          "changelog": "",
-          "size": 12192,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790573256,
-          "version": "v2.0.3",
-          "versionCode": 203,
-          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.3/TermuxSu-Magisk-v2.0.3.zip",
-          "changelog": "",
-          "size": 12058,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790572986,
-          "version": "v2.0.2",
-          "versionCode": 202,
-          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.2/TermuxSu-Magisk-v2.0.2.zip",
-          "changelog": "",
-          "size": 11346,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790568092,
-          "version": "v2.0.1",
-          "versionCode": 201,
-          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.1/TermuxSu-Magisk-v2.0.1.zip",
-          "changelog": "",
-          "size": 10950,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790566592,
-          "version": "v2.0.0",
-          "versionCode": 200,
-          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.0/TermuxSu-Magisk-v2.0.0.zip",
-          "changelog": "",
-          "size": 10672,
-          "prerelease": false
-        },
         {
           "timestamp": 1791036038,
           "version": "v2.7",
@@ -5532,6 +5603,60 @@
           "changelog": "",
           "size": 14144,
           "prerelease": false
+        },
+        {
+          "timestamp": 1790573895,
+          "version": "v2.0.5",
+          "versionCode": 205,
+          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.5/TermuxSu-Magisk-v2.0.5.zip",
+          "changelog": "",
+          "size": 11911,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790573613,
+          "version": "v2.0.4",
+          "versionCode": 204,
+          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.4/TermuxSu-Magisk-v2.0.4.zip",
+          "changelog": "",
+          "size": 12192,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790573256,
+          "version": "v2.0.3",
+          "versionCode": 203,
+          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.3/TermuxSu-Magisk-v2.0.3.zip",
+          "changelog": "",
+          "size": 12058,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790572986,
+          "version": "v2.0.2",
+          "versionCode": 202,
+          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.2/TermuxSu-Magisk-v2.0.2.zip",
+          "changelog": "",
+          "size": 11346,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790568092,
+          "version": "v2.0.1",
+          "versionCode": 201,
+          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.1/TermuxSu-Magisk-v2.0.1.zip",
+          "changelog": "",
+          "size": 10950,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790566592,
+          "version": "v2.0.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.0.0/TermuxSu-Magisk-v2.0.0.zip",
+          "changelog": "",
+          "size": 10672,
+          "prerelease": false
         }
       ],
       "note": {
@@ -5544,8 +5669,8 @@
     {
       "id": "imgdrive",
       "name": "imgdrive",
-      "version": "v1.10",
-      "versionCode": 110,
+      "version": "v4.0",
+      "versionCode": 31,
       "author": "Rex Ackermann",
       "description": "Two-stage encrypted image drive: LUKS2+F2FS local mount or raw USB export via isodrive",
       "added": 1794104428,
@@ -5558,7 +5683,7 @@
       "license": "GPL-3.0",
       "verified": false,
       "readme": "https://raw.githubusercontent.com/rexackermann/imgdrive/main/README.md",
-      "size": 171823,
+      "size": 180676,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -5579,15 +5704,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/imgdrive/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1790450666,
-          "version": "v1.10",
-          "versionCode": 110,
-          "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.10/imgdrive-v1.10.zip",
-          "changelog": "",
-          "size": 171823,
-          "prerelease": false
-        },
         {
           "timestamp": 1790619601,
           "version": "v4.0",
@@ -5779,6 +5895,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1790450666,
+          "version": "v1.10",
+          "versionCode": 110,
+          "zipUrl": "https://github.com/rexackermann/imgdrive/releases/download/v1.10/imgdrive-v1.10.zip",
+          "changelog": "",
+          "size": 171823,
+          "prerelease": false
+        },
+        {
           "timestamp": 1790449838,
           "version": "v1.9",
           "versionCode": 19,
@@ -5852,8 +5977,8 @@
     {
       "id": "tricky-store",
       "name": "Tricky Store",
-      "version": "1.2.0-RC2",
-      "versionCode": 1202,
+      "version": "1.4.1",
+      "versionCode": 141,
       "author": "5ec1cff, aviraxp and Cyberenchanter",
       "description": "A trick of keystore",
       "added": 1794144503,
@@ -5866,7 +5991,7 @@
       "verified": true,
       "support": "https://github.com/5ec1cff/TrickyStore/issues",
       "readme": "https://raw.githubusercontent.com/5ec1cff/TrickyStore/release/README.md",
-      "size": 2174188,
+      "size": 2840600,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -5887,24 +6012,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/tricky-store/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1727186084,
-          "version": "1.2.0-RC2",
-          "versionCode": 1202,
-          "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC2/Tricky-Store-v1.2.0-RC2-149-323b944-release.zip",
-          "changelog": "",
-          "size": 2174188,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1725523190,
-          "version": "1.2.0-RC1",
-          "versionCode": 1201,
-          "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC1/Tricky-Store-v1.2.0-RC1-145-8518d4b-release.zip",
-          "changelog": "",
-          "size": 2167336,
-          "prerelease": true
-        },
         {
           "timestamp": 1762077397,
           "version": "1.4.1",
@@ -5949,6 +6056,24 @@
           "changelog": "",
           "size": 2277483,
           "prerelease": false
+        },
+        {
+          "timestamp": 1727186084,
+          "version": "1.2.0-RC2",
+          "versionCode": 1202,
+          "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC2/Tricky-Store-v1.2.0-RC2-149-323b944-release.zip",
+          "changelog": "",
+          "size": 2174188,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1725523190,
+          "version": "1.2.0-RC1",
+          "versionCode": 1201,
+          "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.2.0-RC1/Tricky-Store-v1.2.0-RC1-145-8518d4b-release.zip",
+          "changelog": "",
+          "size": 2167336,
+          "prerelease": true
         },
         {
           "timestamp": 1724602179,
@@ -6072,39 +6197,21 @@
           "prerelease": false
         },
         {
-          "timestamp": 1789532214,
-          "version": "1.2.0-preview-a1f3241",
-          "versionCode": 12013241,
-          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.2.0-preview-a1f3241/OhMyKeymint-release-arm64-v8a-1.2.0-a1f3241.zip",
-          "changelog": "",
-          "size": 4854133,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1761319860,
-          "version": "v0.1.1-7e79397",
-          "versionCode": 11779397,
-          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v0.1.1-7e79397/OhMyKeymint-release-0.1.1-7e79397.zip",
-          "changelog": "",
-          "size": 2516473,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1779542565,
-          "version": "v1.1.0-424f7b9",
-          "versionCode": 11042479,
-          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v1.1.0-424f7b9/OhMyKeymint-release-arm64-v8a-1.1.0-424f7b9.zip",
-          "changelog": "",
-          "size": 3421977,
-          "prerelease": false
-        },
-        {
           "timestamp": 1793371866,
           "version": "1.2.5-17b0eb6",
           "versionCode": 1251706,
           "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.2.5-17b0eb6/OhMyKeymint-release-arm64-v8a-1.2.5-17b0eb6.zip",
           "changelog": "",
           "size": 4933635,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789532214,
+          "version": "1.2.0-preview-a1f3241",
+          "versionCode": 12013241,
+          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.2.0-preview-a1f3241/OhMyKeymint-release-arm64-v8a-1.2.0-a1f3241.zip",
+          "changelog": "",
+          "size": 4854133,
           "prerelease": false
         },
         {
@@ -6126,12 +6233,12 @@
           "prerelease": false
         },
         {
-          "timestamp": 1763136300,
-          "version": "v0.1.2-e5ac4d6",
-          "versionCode": 12546,
-          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v0.1.2-e5ac4d6/OhMyKeymint-release-0.1.2-e5ac4d6.zip",
+          "timestamp": 1779542565,
+          "version": "v1.1.0-424f7b9",
+          "versionCode": 11042479,
+          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v1.1.0-424f7b9/OhMyKeymint-release-arm64-v8a-1.1.0-424f7b9.zip",
           "changelog": "",
-          "size": 2492023,
+          "size": 3421977,
           "prerelease": false
         },
         {
@@ -6141,6 +6248,24 @@
           "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v1.0.0-e9fecf0/OhMyKeymint-release-arm64-v8a-1.0.0-e9fecf0.zip",
           "changelog": "",
           "size": 3295435,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1763136300,
+          "version": "v0.1.2-e5ac4d6",
+          "versionCode": 12546,
+          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v0.1.2-e5ac4d6/OhMyKeymint-release-0.1.2-e5ac4d6.zip",
+          "changelog": "",
+          "size": 2492023,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1761319860,
+          "version": "v0.1.1-7e79397",
+          "versionCode": 11779397,
+          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/v0.1.1-7e79397/OhMyKeymint-release-0.1.1-7e79397.zip",
+          "changelog": "",
+          "size": 2516473,
           "prerelease": false
         }
       ]
@@ -7004,8 +7129,8 @@
     {
       "id": "nyazygoisk",
       "name": "NyaZygisk",
-      "version": "v2.5-r2",
-      "versionCode": 252,
+      "version": "v2.7",
+      "versionCode": 27,
       "author": "JingMatrix, NkBe",
       "description": "Zygote injection with ptrace.",
       "added": 1796717065,
@@ -7017,7 +7142,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1698482,
+      "size": 2035835,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7040,24 +7165,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/nyazygoisk/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1792925856,
-          "version": "v2.5-r2",
-          "versionCode": 252,
-          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r2/NyaZygisk-v2.5-364-release.zip",
-          "changelog": "",
-          "size": 1698482,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1792770776,
-          "version": "v2.5-r1",
-          "versionCode": 251,
-          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r1/NyaZygisk-v2.5-356-release.zip",
-          "changelog": "",
-          "size": 1661318,
-          "prerelease": true
-        },
         {
           "timestamp": 1796574339,
           "version": "v2.7",
@@ -7084,6 +7191,24 @@
           "changelog": "",
           "size": 2128617,
           "prerelease": false
+        },
+        {
+          "timestamp": 1792925856,
+          "version": "v2.5-r2",
+          "versionCode": 252,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r2/NyaZygisk-v2.5-364-release.zip",
+          "changelog": "",
+          "size": 1698482,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1792770776,
+          "version": "v2.5-r1",
+          "versionCode": 251,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.5-r1/NyaZygisk-v2.5-356-release.zip",
+          "changelog": "",
+          "size": 1661318,
+          "prerelease": true
         },
         {
           "timestamp": 1792507236,
@@ -7119,8 +7244,8 @@
     {
       "id": "specter",
       "name": "Specter",
-      "version": "v1.4.4.17",
-      "versionCode": 14417,
+      "version": "v2.0.0",
+      "versionCode": 20021,
       "author": "dpejoh",
       "description": "Unified Play Integrity and root hiding stack for Android",
       "added": 1797059016,
@@ -7133,7 +7258,7 @@
       "homepage": "https://github.com/dpejoh/specter",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 385951,
+      "size": 600058,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7156,6 +7281,51 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/specter/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1794298614,
+          "version": "v2.0.0",
+          "versionCode": 20021,
+          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip",
+          "changelog": "",
+          "size": 600058,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789213298,
+          "version": "v1.5.0",
+          "versionCode": 150,
+          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.5.0/specter-v1.5.0.zip",
+          "changelog": "",
+          "size": 941568,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788954526,
+          "version": "v1.4.5.2",
+          "versionCode": 1452,
+          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.2/specter-v1.4.5-2.zip",
+          "changelog": "",
+          "size": 454651,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788371944,
+          "version": "v1.4.5.1",
+          "versionCode": 1451,
+          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.1/specter-v1.4.5-1.zip",
+          "changelog": "",
+          "size": 445944,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1787365669,
+          "version": "v1.4.5",
+          "versionCode": 145,
+          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5/specter-v1.4.5.zip",
+          "changelog": "",
+          "size": 438412,
+          "prerelease": false
+        },
         {
           "timestamp": 1782613752,
           "version": "v1.4.4.17",
@@ -7244,51 +7414,6 @@
           "zipUrl": "https://github.com/dpejoh/specter/releases/download/1.4.4.07/Specter-1.4.4.07.zip",
           "changelog": "",
           "size": 197363,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788954526,
-          "version": "v1.4.5.2",
-          "versionCode": 1452,
-          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.2/specter-v1.4.5-2.zip",
-          "changelog": "",
-          "size": 454651,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788371944,
-          "version": "v1.4.5.1",
-          "versionCode": 1451,
-          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5.1/specter-v1.4.5-1.zip",
-          "changelog": "",
-          "size": 445944,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1794298614,
-          "version": "v2.0.0",
-          "versionCode": 20021,
-          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip",
-          "changelog": "",
-          "size": 600058,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1789213298,
-          "version": "v1.5.0",
-          "versionCode": 150,
-          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.5.0/specter-v1.5.0.zip",
-          "changelog": "",
-          "size": 941568,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1787365669,
-          "version": "v1.4.5",
-          "versionCode": 145,
-          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v1.4.5/specter-v1.4.5.zip",
-          "changelog": "",
-          "size": 438412,
           "prerelease": false
         },
         {
@@ -7406,8 +7531,8 @@
     {
       "id": "asb",
       "name": "-𝗔𝗦𝗕 🛸",
-      "version": "19.1",
-      "versionCode": 191,
+      "version": "65",
+      "versionCode": 650,
       "author": "𝗗𝗶𝗺𝗮_𝗞𝗿𝘆𝗹𝗼𝘃 🌙",
       "description": "All-in-one system tweaker for OnePlus: CPU governor, thermal & battery management, Wi-Fi/DSP/display optimizations, with a 13-language WebUI",
       "added": 1797103924,
@@ -7420,7 +7545,7 @@
       "homepage": "https://github.com/krilikd-factory/AutoSystemBoost",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 800442,
+      "size": 3678999,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7446,177 +7571,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/asb/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1773258939,
-          "version": "19.1",
-          "versionCode": 191,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/19.1/ASB-V19.1.zip",
-          "changelog": "",
-          "size": 800442,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772982816,
-          "version": "16.6",
-          "versionCode": 166,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16.6/ASB-V16.6.zip",
-          "changelog": "",
-          "size": 837171,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772928292,
-          "version": "16.5",
-          "versionCode": 165,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16.5/ASB-V16.5.zip",
-          "changelog": "",
-          "size": 839053,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772466012,
-          "version": "15.9",
-          "versionCode": 159,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.9/ASB-V15.9.zip",
-          "changelog": "",
-          "size": 419372,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772427654,
-          "version": "15.7",
-          "versionCode": 157,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.7/ASB-V15.7.zip",
-          "changelog": "",
-          "size": 415960,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772426510,
-          "version": "15.6",
-          "versionCode": 156,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.6/ASB-V15.6.zip",
-          "changelog": "",
-          "size": 415909,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772425531,
-          "version": "15.5",
-          "versionCode": 155,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.5/ASB-V15.5.zip",
-          "changelog": "",
-          "size": 415401,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772422075,
-          "version": "15.4",
-          "versionCode": 154,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.4/ASB-V15.4.zip",
-          "changelog": "",
-          "size": 415019,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772417989,
-          "version": "15.3",
-          "versionCode": 153,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.3/ASB-V15.3.zip",
-          "changelog": "",
-          "size": 419539,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772411437,
-          "version": "15.2",
-          "versionCode": 152,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.2/ASB-V15.2.zip",
-          "changelog": "",
-          "size": 413514,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772398369,
-          "version": "15.1",
-          "versionCode": 151,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.1/ASB-V15.1.zip",
-          "changelog": "",
-          "size": 418744,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772340866,
-          "version": "13.9",
-          "versionCode": 139,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.9/ASB-V13.9.zip",
-          "changelog": "",
-          "size": 419328,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772311968,
-          "version": "13.8",
-          "versionCode": 138,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.8/ASB-V13.8.zip",
-          "changelog": "",
-          "size": 784169,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772301020,
-          "version": "13.7",
-          "versionCode": 137,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.7/ASB-V13.7.zip",
-          "changelog": "",
-          "size": 784187,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772210153,
-          "version": "13.6",
-          "versionCode": 136,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.6/ASB-V13.6.zip",
-          "changelog": "",
-          "size": 784445,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772206042,
-          "version": "13.5",
-          "versionCode": 135,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.5/ASB-V13.5.zip",
-          "changelog": "",
-          "size": 784206,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772200672,
-          "version": "13.4",
-          "versionCode": 134,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.4/ASB-V13.4.zip",
-          "changelog": "",
-          "size": 784025,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772192552,
-          "version": "13.3",
-          "versionCode": 133,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.3/ASB-V13.3.zip",
-          "changelog": "",
-          "size": 798608,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1772178377,
-          "version": "13.2",
-          "versionCode": 132,
-          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.2/ASB-V13.2.zip",
-          "changelog": "",
-          "size": 792351,
-          "prerelease": false
-        },
         {
           "timestamp": 1794143789,
           "version": "65",
@@ -8032,6 +7986,15 @@
           "prerelease": false
         },
         {
+          "timestamp": 1773258939,
+          "version": "19.1",
+          "versionCode": 191,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/19.1/ASB-V19.1.zip",
+          "changelog": "",
+          "size": 800442,
+          "prerelease": false
+        },
+        {
           "timestamp": 1773200884,
           "version": "19",
           "versionCode": 19,
@@ -8059,12 +8022,102 @@
           "prerelease": false
         },
         {
+          "timestamp": 1772982816,
+          "version": "16.6",
+          "versionCode": 166,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16.6/ASB-V16.6.zip",
+          "changelog": "",
+          "size": 837171,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772928292,
+          "version": "16.5",
+          "versionCode": 165,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16.5/ASB-V16.5.zip",
+          "changelog": "",
+          "size": 839053,
+          "prerelease": false
+        },
+        {
           "timestamp": 1772502035,
           "version": "16",
           "versionCode": 16,
           "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/16/ASB-V16.zip",
           "changelog": "",
           "size": 380236,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772466012,
+          "version": "15.9",
+          "versionCode": 159,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.9/ASB-V15.9.zip",
+          "changelog": "",
+          "size": 419372,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772427654,
+          "version": "15.7",
+          "versionCode": 157,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.7/ASB-V15.7.zip",
+          "changelog": "",
+          "size": 415960,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772426510,
+          "version": "15.6",
+          "versionCode": 156,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.6/ASB-V15.6.zip",
+          "changelog": "",
+          "size": 415909,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772425531,
+          "version": "15.5",
+          "versionCode": 155,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.5/ASB-V15.5.zip",
+          "changelog": "",
+          "size": 415401,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772422075,
+          "version": "15.4",
+          "versionCode": 154,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.4/ASB-V15.4.zip",
+          "changelog": "",
+          "size": 415019,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772417989,
+          "version": "15.3",
+          "versionCode": 153,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.3/ASB-V15.3.zip",
+          "changelog": "",
+          "size": 419539,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772411437,
+          "version": "15.2",
+          "versionCode": 152,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.2/ASB-V15.2.zip",
+          "changelog": "",
+          "size": 413514,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772398369,
+          "version": "15.1",
+          "versionCode": 151,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/15.1/ASB-V15.1.zip",
+          "changelog": "",
+          "size": 418744,
           "prerelease": false
         },
         {
@@ -8083,6 +8136,78 @@
           "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/14/ASB-V14.zip",
           "changelog": "",
           "size": 418777,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772340866,
+          "version": "13.9",
+          "versionCode": 139,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.9/ASB-V13.9.zip",
+          "changelog": "",
+          "size": 419328,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772311968,
+          "version": "13.8",
+          "versionCode": 138,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.8/ASB-V13.8.zip",
+          "changelog": "",
+          "size": 784169,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772301020,
+          "version": "13.7",
+          "versionCode": 137,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.7/ASB-V13.7.zip",
+          "changelog": "",
+          "size": 784187,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772210153,
+          "version": "13.6",
+          "versionCode": 136,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.6/ASB-V13.6.zip",
+          "changelog": "",
+          "size": 784445,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772206042,
+          "version": "13.5",
+          "versionCode": 135,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.5/ASB-V13.5.zip",
+          "changelog": "",
+          "size": 784206,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772200672,
+          "version": "13.4",
+          "versionCode": 134,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.4/ASB-V13.4.zip",
+          "changelog": "",
+          "size": 784025,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772192552,
+          "version": "13.3",
+          "versionCode": 133,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.3/ASB-V13.3.zip",
+          "changelog": "",
+          "size": 798608,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1772178377,
+          "version": "13.2",
+          "versionCode": 132,
+          "zipUrl": "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/13.2/ASB-V13.2.zip",
+          "changelog": "",
+          "size": 792351,
           "prerelease": false
         },
         {
@@ -8883,24 +9008,6 @@
           "prerelease": false
         },
         {
-          "timestamp": 1794090057,
-          "version": "v2.1.1",
-          "versionCode": 211,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.1.1/HyperCool_v2.1.1.zip",
-          "changelog": "",
-          "size": 352896,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1794015743,
-          "version": "v2.0.1",
-          "versionCode": 201,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.0.1/HyperCool_v2.0.1.zip",
-          "changelog": "",
-          "size": 343932,
-          "prerelease": false
-        },
-        {
           "timestamp": 1794200776,
           "version": "v2.2",
           "versionCode": 22,
@@ -8910,12 +9017,30 @@
           "prerelease": false
         },
         {
+          "timestamp": 1794090057,
+          "version": "v2.1.1",
+          "versionCode": 211,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.1.1/HyperCool_v2.1.1.zip",
+          "changelog": "",
+          "size": 352896,
+          "prerelease": false
+        },
+        {
           "timestamp": 1794088594,
           "version": "v2.1",
           "versionCode": 21,
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.1/HyperCool_v2.1.zip",
           "changelog": "",
           "size": 352784,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1794015743,
+          "version": "v2.0.1",
+          "versionCode": 201,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.0.1/HyperCool_v2.0.1.zip",
+          "changelog": "",
+          "size": 343932,
           "prerelease": false
         },
         {
@@ -8983,8 +9108,8 @@
     {
       "id": "resusfs",
       "name": "ReSuSFS",
-      "version": "v2.3.0-5556867",
-      "versionCode": 2305556867,
+      "version": "v26.10.23",
+      "versionCode": 22,
       "author": "ahmed-alnassif",
       "description": "SuSFS for KernelSU (built-in & LKM) with strong hiding by default and WebUI",
       "added": 1797103924,
@@ -8997,7 +9122,7 @@
       "homepage": "https://github.com/ahmed-alnassif/ReSuSFS",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 215838,
+      "size": 267182,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -9023,123 +9148,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/resusfs/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1788532993,
-          "version": "v2.3.0-5556867",
-          "versionCode": 2305556867,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-5556867/ReSuSFS.zip",
-          "changelog": "",
-          "size": 215838,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788462747,
-          "version": "v2.3.0-9244d05",
-          "versionCode": 230924405,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-9244d05/ReSuSFS.zip",
-          "changelog": "",
-          "size": 202418,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788223853,
-          "version": "v2.3.0-f454264",
-          "versionCode": 230454264,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f454264/ReSuSFS_v2.3.0-f454264-6dc0868.zip",
-          "changelog": "",
-          "size": 200510,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1789228409,
-          "version": "v2.3.0-d348051",
-          "versionCode": 230348051,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-d348051/ReSuSFS.zip",
-          "changelog": "",
-          "size": 273293,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1791223117,
-          "version": "v2.3.0-f55930f",
-          "versionCode": 23055930,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f55930f/ReSuSFS.zip",
-          "changelog": "",
-          "size": 275752,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788619322,
-          "version": "v2.3.0-4d61c95",
-          "versionCode": 23046195,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-4d61c95/ReSuSFS.zip",
-          "changelog": "",
-          "size": 218568,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788435124,
-          "version": "v2.3.0-4171ba3",
-          "versionCode": 23041713,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-4171ba3/ReSuSFS.zip",
-          "changelog": "",
-          "size": 202414,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788529409,
-          "version": "v2.3.0-145b96d",
-          "versionCode": 23014596,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-145b96d/ReSuSFS.zip",
-          "changelog": "",
-          "size": 215875,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1791039624,
-          "version": "v2.3.0-99af3c2",
-          "versionCode": 2309932,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-99af3c2/ReSuSFS.zip",
-          "changelog": "",
-          "size": 276039,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1788715812,
-          "version": "v2.3.0-f851a6e",
-          "versionCode": 2308516,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f851a6e/ReSuSFS.zip",
-          "changelog": "",
-          "size": 220060,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1789112645,
-          "version": "v2.3.0-47be13c",
-          "versionCode": 2304713,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-47be13c/ReSuSFS.zip",
-          "changelog": "",
-          "size": 235818,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1790338778,
-          "version": "v2.3.0-eb224b2",
-          "versionCode": 2302242,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-eb224b2/ReSuSFS.zip",
-          "changelog": "",
-          "size": 274762,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1791204866,
-          "version": "v2.3.0-1e6fb20",
-          "versionCode": 2301620,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-1e6fb20/ReSuSFS.zip",
-          "changelog": "",
-          "size": 276071,
-          "prerelease": false
-        },
         {
           "timestamp": 1792750946,
           "version": "v26.10.23",
@@ -9187,12 +9195,93 @@
           "prerelease": false
         },
         {
+          "timestamp": 1791223117,
+          "version": "v2.3.0-f55930f",
+          "versionCode": 23055930,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f55930f/ReSuSFS.zip",
+          "changelog": "",
+          "size": 275752,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1791204866,
+          "version": "v2.3.0-1e6fb20",
+          "versionCode": 2301620,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-1e6fb20/ReSuSFS.zip",
+          "changelog": "",
+          "size": 276071,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1791039624,
+          "version": "v2.3.0-99af3c2",
+          "versionCode": 2309932,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-99af3c2/ReSuSFS.zip",
+          "changelog": "",
+          "size": 276039,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790338778,
+          "version": "v2.3.0-eb224b2",
+          "versionCode": 2302242,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-eb224b2/ReSuSFS.zip",
+          "changelog": "",
+          "size": 274762,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790140041,
+          "version": "v2.3.0-edb5e2f",
+          "versionCode": 23052,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-edb5e2f/ReSuSFS.zip",
+          "changelog": "",
+          "size": 274637,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789228409,
+          "version": "v2.3.0-d348051",
+          "versionCode": 230348051,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-d348051/ReSuSFS.zip",
+          "changelog": "",
+          "size": 273293,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789112645,
+          "version": "v2.3.0-47be13c",
+          "versionCode": 2304713,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-47be13c/ReSuSFS.zip",
+          "changelog": "",
+          "size": 235818,
+          "prerelease": false
+        },
+        {
           "timestamp": 1788978011,
           "version": "v2.3.0-bc8e52b",
           "versionCode": 230852,
           "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-bc8e52b/ReSuSFS.zip",
           "changelog": "",
           "size": 219852,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788715812,
+          "version": "v2.3.0-f851a6e",
+          "versionCode": 2308516,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f851a6e/ReSuSFS.zip",
+          "changelog": "",
+          "size": 220060,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788619322,
+          "version": "v2.3.0-4d61c95",
+          "versionCode": 23046195,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-4d61c95/ReSuSFS.zip",
+          "changelog": "",
+          "size": 218568,
           "prerelease": false
         },
         {
@@ -9205,12 +9294,48 @@
           "prerelease": false
         },
         {
-          "timestamp": 1790140041,
-          "version": "v2.3.0-edb5e2f",
-          "versionCode": 23052,
-          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-edb5e2f/ReSuSFS.zip",
+          "timestamp": 1788532993,
+          "version": "v2.3.0-5556867",
+          "versionCode": 2305556867,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-5556867/ReSuSFS.zip",
           "changelog": "",
-          "size": 274637,
+          "size": 215838,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788529409,
+          "version": "v2.3.0-145b96d",
+          "versionCode": 23014596,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-145b96d/ReSuSFS.zip",
+          "changelog": "",
+          "size": 215875,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1788462747,
+          "version": "v2.3.0-9244d05",
+          "versionCode": 230924405,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-9244d05/ReSuSFS.zip",
+          "changelog": "",
+          "size": 202418,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788435124,
+          "version": "v2.3.0-4171ba3",
+          "versionCode": 23041713,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-4171ba3/ReSuSFS.zip",
+          "changelog": "",
+          "size": 202414,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1788223853,
+          "version": "v2.3.0-f454264",
+          "versionCode": 230454264,
+          "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-f454264/ReSuSFS_v2.3.0-f454264-6dc0868.zip",
+          "changelog": "",
+          "size": 200510,
           "prerelease": false
         },
         {
@@ -9229,8 +9354,8 @@
     {
       "id": "rkp-mfr-auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.4.6-canary-81f8cc7-b176",
-      "versionCode": 468187176,
+      "version": "v0.4.6",
+      "versionCode": 1799952749,
       "author": "Najip",
       "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
       "added": 1797103924,
@@ -9242,7 +9367,7 @@
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 153348,
+      "size": 153338,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -9264,6 +9389,16 @@
       },
       "versions": [
         {
+          "timestamp": 1797164944,
+          "version": "v0.4.6",
+          "versionCode": 1799952749,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6/rkp-mfr-auto-v0.4.6.zip",
+          "changelog": "",
+          "size": 153338,
+          "prerelease": false,
+          "sha256": "sha256:a6a89092b9091ebce02675d190e6f3dcdb2409a0b300e9f5869e7d8a0461cb35"
+        },
+        {
           "timestamp": 1797113877,
           "version": "v0.4.6-canary-81f8cc7-b176",
           "versionCode": 468187176,
@@ -9273,103 +9408,13 @@
           "prerelease": true
         },
         {
-          "timestamp": 1795743840,
-          "version": "pre-3-93527ad",
-          "versionCode": 393527,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-3-93527ad/rkp-mfr-auto-pre-3-93527ad.zip",
+          "timestamp": 1796463739,
+          "version": "v0.4.5",
+          "versionCode": 45,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5/rkp-mfr-auto-v0.4.5.zip",
           "changelog": "",
-          "size": 12741,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795743728,
-          "version": "pre-2-93527ad",
-          "versionCode": 293527,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-2-93527ad/rkp-mfr-auto-pre-2-93527ad.zip",
-          "changelog": "",
-          "size": 12741,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795764482,
-          "version": "v0.3.0-pre.18",
-          "versionCode": 3018,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.18/rkp-mfr-auto-v0.3.0-pre.18.zip",
-          "changelog": "",
-          "size": 33063,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795764251,
-          "version": "v0.3.0-pre.17",
-          "versionCode": 3017,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.17/rkp-mfr-auto-v0.3.0-pre.17.zip",
-          "changelog": "",
-          "size": 33072,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795760487,
-          "version": "v0.3.0-pre.16",
-          "versionCode": 3016,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.16/rkp-mfr-auto-v0.3.0-pre.16.zip",
-          "changelog": "",
-          "size": 33072,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795760125,
-          "version": "v0.3.0-pre.15",
-          "versionCode": 3015,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.15/rkp-mfr-auto-v0.3.0-pre.15.zip",
-          "changelog": "",
-          "size": 33072,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795759766,
-          "version": "v0.3.0-pre.14",
-          "versionCode": 3014,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.14/rkp-mfr-auto-v0.3.0-pre.14.zip",
-          "changelog": "",
-          "size": 33071,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795759471,
-          "version": "v0.3.0-pre.13",
-          "versionCode": 3013,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.13/rkp-mfr-auto-v0.3.0-pre.13.zip",
-          "changelog": "",
-          "size": 32027,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795759102,
-          "version": "v0.3.0-pre.12",
-          "versionCode": 3012,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.12/rkp-mfr-auto-v0.3.0-pre.12.zip",
-          "changelog": "",
-          "size": 31820,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795758866,
-          "version": "v0.3.0-pre.11",
-          "versionCode": 3011,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.11/rkp-mfr-auto-v0.3.0-pre.11.zip",
-          "changelog": "",
-          "size": 30868,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1795757953,
-          "version": "v0.3.0-pre.10",
-          "versionCode": 3010,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.10/rkp-mfr-auto-v0.3.0-pre.10.zip",
-          "changelog": "",
-          "size": 30819,
-          "prerelease": true
+          "size": 96827,
+          "prerelease": false
         },
         {
           "timestamp": 1796463390,
@@ -9379,6 +9424,15 @@
           "changelog": "",
           "size": 96831,
           "prerelease": true
+        },
+        {
+          "timestamp": 1796410911,
+          "version": "v0.4.4",
+          "versionCode": 44,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip",
+          "changelog": "",
+          "size": 95892,
+          "prerelease": false
         },
         {
           "timestamp": 1796361859,
@@ -9399,12 +9453,39 @@
           "prerelease": true
         },
         {
+          "timestamp": 1796292071,
+          "version": "v0.4.3",
+          "versionCode": 43,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip",
+          "changelog": "",
+          "size": 95789,
+          "prerelease": true
+        },
+        {
           "timestamp": 1796189649,
           "version": "v0.4.2-hotfix.2",
           "versionCode": 422,
           "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix.2/rkp-mfr-auto-v0.4.2-hotfix.2.zip",
           "changelog": "",
           "size": 71875,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796187640,
+          "version": "v0.4.2-hotfix",
+          "versionCode": 42,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix/rkp-mfr-auto-v0.4.2-hotfix.zip",
+          "changelog": "",
+          "size": 71768,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796179365,
+          "version": "v0.4.1",
+          "versionCode": 41,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1/rkp-mfr-auto-v0.4.1.zip",
+          "changelog": "",
+          "size": 58824,
           "prerelease": false
         },
         {
@@ -9433,6 +9514,15 @@
           "changelog": "",
           "size": 52110,
           "prerelease": true
+        },
+        {
+          "timestamp": 1795838017,
+          "version": "v0.4.0",
+          "versionCode": 40,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip",
+          "changelog": "",
+          "size": 49853,
+          "prerelease": false
         },
         {
           "timestamp": 1795825408,
@@ -9588,12 +9678,111 @@
           "prerelease": true
         },
         {
+          "timestamp": 1795768102,
+          "version": "v0.3.1",
+          "versionCode": 31,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1/rkp-mfr-auto-v0.3.1.zip",
+          "changelog": "",
+          "size": 33057,
+          "prerelease": false
+        },
+        {
           "timestamp": 1795768081,
           "version": "v0.3.1-pre.1",
           "versionCode": 311,
           "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1-pre.1/rkp-mfr-auto-v0.3.1-pre.1.zip",
           "changelog": "",
           "size": 33061,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795764507,
+          "version": "v0.3.0",
+          "versionCode": 30,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0/rkp-mfr-auto-v0.3.0.zip",
+          "changelog": "",
+          "size": 33057,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1795764482,
+          "version": "v0.3.0-pre.18",
+          "versionCode": 3018,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.18/rkp-mfr-auto-v0.3.0-pre.18.zip",
+          "changelog": "",
+          "size": 33063,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795764251,
+          "version": "v0.3.0-pre.17",
+          "versionCode": 3017,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.17/rkp-mfr-auto-v0.3.0-pre.17.zip",
+          "changelog": "",
+          "size": 33072,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795760487,
+          "version": "v0.3.0-pre.16",
+          "versionCode": 3016,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.16/rkp-mfr-auto-v0.3.0-pre.16.zip",
+          "changelog": "",
+          "size": 33072,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795760125,
+          "version": "v0.3.0-pre.15",
+          "versionCode": 3015,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.15/rkp-mfr-auto-v0.3.0-pre.15.zip",
+          "changelog": "",
+          "size": 33072,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795759766,
+          "version": "v0.3.0-pre.14",
+          "versionCode": 3014,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.14/rkp-mfr-auto-v0.3.0-pre.14.zip",
+          "changelog": "",
+          "size": 33071,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795759471,
+          "version": "v0.3.0-pre.13",
+          "versionCode": 3013,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.13/rkp-mfr-auto-v0.3.0-pre.13.zip",
+          "changelog": "",
+          "size": 32027,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795759102,
+          "version": "v0.3.0-pre.12",
+          "versionCode": 3012,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.12/rkp-mfr-auto-v0.3.0-pre.12.zip",
+          "changelog": "",
+          "size": 31820,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795758866,
+          "version": "v0.3.0-pre.11",
+          "versionCode": 3011,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.11/rkp-mfr-auto-v0.3.0-pre.11.zip",
+          "changelog": "",
+          "size": 30868,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795757953,
+          "version": "v0.3.0-pre.10",
+          "versionCode": 3010,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0-pre.10/rkp-mfr-auto-v0.3.0-pre.10.zip",
+          "changelog": "",
+          "size": 30819,
           "prerelease": true
         },
         {
@@ -9660,6 +9849,33 @@
           "prerelease": true
         },
         {
+          "timestamp": 1795743840,
+          "version": "pre-3-93527ad",
+          "versionCode": 393527,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-3-93527ad/rkp-mfr-auto-pre-3-93527ad.zip",
+          "changelog": "",
+          "size": 12741,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795743728,
+          "version": "pre-2-93527ad",
+          "versionCode": 293527,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-2-93527ad/rkp-mfr-auto-pre-2-93527ad.zip",
+          "changelog": "",
+          "size": 12741,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1795743040,
+          "version": "pre-1-2eb9feb",
+          "versionCode": 129,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-1-2eb9feb/rkp-mfr-auto-pre-1-2eb9feb.zip",
+          "changelog": "",
+          "size": 12471,
+          "prerelease": true
+        },
+        {
           "timestamp": 1795742593,
           "version": "v0.3.0-pre.1",
           "versionCode": 301,
@@ -9687,15 +9903,6 @@
           "prerelease": true
         },
         {
-          "timestamp": 1795743040,
-          "version": "pre-1-2eb9feb",
-          "versionCode": 129,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/pre-1-2eb9feb/rkp-mfr-auto-pre-1-2eb9feb.zip",
-          "changelog": "",
-          "size": 12471,
-          "prerelease": true
-        },
-        {
           "timestamp": 1795741628,
           "version": "v0.1.0-pre.1",
           "versionCode": 101,
@@ -9703,88 +9910,6 @@
           "changelog": "",
           "size": 4021,
           "prerelease": true
-        },
-        {
-          "timestamp": 1797164944,
-          "version": "v0.4.6",
-          "versionCode": 1799952749,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.6/rkp-mfr-auto-v0.4.6.zip",
-          "changelog": "",
-          "size": 153338,
-          "prerelease": false,
-          "sha256": "sha256:a6a89092b9091ebce02675d190e6f3dcdb2409a0b300e9f5869e7d8a0461cb35"
-        },
-        {
-          "timestamp": 1796463739,
-          "version": "v0.4.5",
-          "versionCode": 45,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5/rkp-mfr-auto-v0.4.5.zip",
-          "changelog": "",
-          "size": 96827,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796410911,
-          "version": "v0.4.4",
-          "versionCode": 44,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip",
-          "changelog": "",
-          "size": 95892,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796292071,
-          "version": "v0.4.3",
-          "versionCode": 43,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip",
-          "changelog": "",
-          "size": 95789,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1796187640,
-          "version": "v0.4.2-hotfix",
-          "versionCode": 42,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix/rkp-mfr-auto-v0.4.2-hotfix.zip",
-          "changelog": "",
-          "size": 71768,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796179365,
-          "version": "v0.4.1",
-          "versionCode": 41,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1/rkp-mfr-auto-v0.4.1.zip",
-          "changelog": "",
-          "size": 58824,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795838017,
-          "version": "v0.4.0",
-          "versionCode": 40,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip",
-          "changelog": "",
-          "size": 49853,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795768102,
-          "version": "v0.3.1",
-          "versionCode": 31,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.1/rkp-mfr-auto-v0.3.1.zip",
-          "changelog": "",
-          "size": 33057,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795764507,
-          "version": "v0.3.0",
-          "versionCode": 30,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.3.0/rkp-mfr-auto-v0.3.0.zip",
-          "changelog": "",
-          "size": 33057,
-          "prerelease": false
         }
       ],
       "support": "https://github.com/Najip/RKP-Mfr-Auto-Match/issues",
@@ -9793,8 +9918,8 @@
     {
       "id": "shellscaled",
       "name": "Shellscaled",
-      "version": "v1.104.4-r14",
-      "versionCode": 1104414,
+      "version": "v1.106.4-r0",
+      "versionCode": 110640,
       "author": "KyuubiRan",
       "description": "Tailscale for Android running as a Magisk/KernelSU daemon for root users",
       "added": 1797103924,
@@ -9806,7 +9931,7 @@
       "homepage": "https://github.com/KyuubiRan/Shellscaled",
       "license": "UNKNOWN",
       "verified": true,
-      "size": 13454027,
+      "size": 13610975,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -9825,78 +9950,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/shellscaled/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1793630473,
-          "version": "v1.104.4-r14",
-          "versionCode": 1104414,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r14/Shellscaled-1.104.4-r14-arm64.zip",
-          "changelog": "",
-          "size": 13454027,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1793627484,
-          "version": "v1.104.4-r13",
-          "versionCode": 1104413,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip",
-          "changelog": "",
-          "size": 13454017,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1793622993,
-          "version": "v1.104.4-r12",
-          "versionCode": 1104412,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r12/Shellscaled-1.104.4-r12-arm64.zip",
-          "changelog": "",
-          "size": 13453130,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1793622726,
-          "version": "v1.104.4-r11",
-          "versionCode": 1104411,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r11/Shellscaled-1.104.4-r11-arm64.zip",
-          "changelog": "",
-          "size": 13346226,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1793607023,
-          "version": "v1.104.4-r10",
-          "versionCode": 1104410,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r10/Shellscaled-1.104.4-r10-arm64.zip",
-          "changelog": "",
-          "size": 13345852,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1793170618,
-          "version": "v1.104.2-r12",
-          "versionCode": 1104212,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r12/Shellscaled-1.104.2-r12-arm64.zip",
-          "changelog": "",
-          "size": 13309364,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1793170563,
-          "version": "v1.104.2-r11",
-          "versionCode": 1104211,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r11/Shellscaled-1.104.2-r11-arm64.zip",
-          "changelog": "",
-          "size": 13309360,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1793167570,
-          "version": "v1.104.2-r10",
-          "versionCode": 1104210,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r10/Shellscaled-1.104.2-r10-arm64.zip",
-          "changelog": "",
-          "size": 13309361,
-          "prerelease": false
-        },
         {
           "timestamp": 1796653474,
           "version": "v1.106.4-r0",
@@ -9967,6 +10020,51 @@
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r0/Shellscaled-1.104.5-r0-arm64.zip",
           "changelog": "",
           "size": 13452081,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1793630473,
+          "version": "v1.104.4-r14",
+          "versionCode": 1104414,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r14/Shellscaled-1.104.4-r14-arm64.zip",
+          "changelog": "",
+          "size": 13454027,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1793627484,
+          "version": "v1.104.4-r13",
+          "versionCode": 1104413,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip",
+          "changelog": "",
+          "size": 13454017,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1793622993,
+          "version": "v1.104.4-r12",
+          "versionCode": 1104412,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r12/Shellscaled-1.104.4-r12-arm64.zip",
+          "changelog": "",
+          "size": 13453130,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1793622726,
+          "version": "v1.104.4-r11",
+          "versionCode": 1104411,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r11/Shellscaled-1.104.4-r11-arm64.zip",
+          "changelog": "",
+          "size": 13346226,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1793607023,
+          "version": "v1.104.4-r10",
+          "versionCode": 1104410,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r10/Shellscaled-1.104.4-r10-arm64.zip",
+          "changelog": "",
+          "size": 13345852,
           "prerelease": true
         },
         {
@@ -10051,6 +10149,33 @@
           "prerelease": true
         },
         {
+          "timestamp": 1793170618,
+          "version": "v1.104.2-r12",
+          "versionCode": 1104212,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r12/Shellscaled-1.104.2-r12-arm64.zip",
+          "changelog": "",
+          "size": 13309364,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1793170563,
+          "version": "v1.104.2-r11",
+          "versionCode": 1104211,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r11/Shellscaled-1.104.2-r11-arm64.zip",
+          "changelog": "",
+          "size": 13309360,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1793167570,
+          "version": "v1.104.2-r10",
+          "versionCode": 1104210,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.2-r10/Shellscaled-1.104.2-r10-arm64.zip",
+          "changelog": "",
+          "size": 13309361,
+          "prerelease": false
+        },
+        {
           "timestamp": 1793166673,
           "version": "v1.104.2-r9",
           "versionCode": 110429,
@@ -10118,15 +10243,6 @@
           "prerelease": true
         },
         {
-          "timestamp": 1788773941,
-          "version": "v2.0.0-beta.5",
-          "versionCode": 2005,
-          "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.0-beta.5/KernelSU-Tailscaled-v2.0.0-beta.5.zip",
-          "changelog": "",
-          "size": 69591866,
-          "prerelease": true
-        },
-        {
           "timestamp": 1792659288,
           "version": "v2.0.5",
           "versionCode": 205,
@@ -10179,6 +10295,15 @@
           "changelog": "",
           "size": 35354639,
           "prerelease": false
+        },
+        {
+          "timestamp": 1788773941,
+          "version": "v2.0.0-beta.5",
+          "versionCode": 2005,
+          "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.0-beta.5/KernelSU-Tailscaled-v2.0.0-beta.5.zip",
+          "changelog": "",
+          "size": 69591866,
+          "prerelease": true
         }
       ],
       "support": "https://github.com/WayneShao/KernelSU-Tailscaled/issues",
@@ -10262,8 +10387,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.12.20",
-      "versionCode": 1220,
+      "version": "v0.27.0",
+      "versionCode": 270,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10275,7 +10400,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 1971113,
+      "size": 12024539,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10292,150 +10417,6 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1796642357,
-          "version": "v0.12.20",
-          "versionCode": 1220,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1971113,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796573551,
-          "version": "v0.12.19",
-          "versionCode": 1219,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1964614,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796560577,
-          "version": "v0.12.18",
-          "versionCode": 1218,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1933512,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796497610,
-          "version": "v0.12.17",
-          "versionCode": 1217,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1920364,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796487683,
-          "version": "v0.12.16",
-          "versionCode": 1216,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.16/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1910897,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796391627,
-          "version": "v0.12.15",
-          "versionCode": 1215,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.15/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1911045,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796386417,
-          "version": "v0.12.14",
-          "versionCode": 1214,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1910435,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796382193,
-          "version": "v0.12.13",
-          "versionCode": 1213,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1905599,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796381036,
-          "version": "v0.12.12",
-          "versionCode": 1212,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.12/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1905508,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796356344,
-          "version": "v0.12.11",
-          "versionCode": 1211,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.11/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 1898763,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1796200542,
-          "version": "v0.10.64",
-          "versionCode": 1064,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 10103002,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795890341,
-          "version": "v0.10.60",
-          "versionCode": 1060,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 10099938,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795687836,
-          "version": "v0.10.54",
-          "versionCode": 1054,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.54/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 9336404,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795677905,
-          "version": "v0.10.48",
-          "versionCode": 1048,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.48/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 9136285,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795618804,
-          "version": "v0.10.41",
-          "versionCode": 1041,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.41/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 9149310,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795615199,
-          "version": "kernelsu-v0.10.40",
-          "versionCode": 1040,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/kernelsu-v0.10.40/ssmcp-magisk-arm64.zip",
-          "changelog": "",
-          "size": 9129808,
-          "prerelease": false
-        },
         {
           "timestamp": 1797198468,
           "version": "v0.27.0",
@@ -10636,6 +10617,96 @@
           "prerelease": true
         },
         {
+          "timestamp": 1796642357,
+          "version": "v0.12.20",
+          "versionCode": 1220,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1971113,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796573551,
+          "version": "v0.12.19",
+          "versionCode": 1219,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1964614,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796560577,
+          "version": "v0.12.18",
+          "versionCode": 1218,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1933512,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796497610,
+          "version": "v0.12.17",
+          "versionCode": 1217,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1920364,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796487683,
+          "version": "v0.12.16",
+          "versionCode": 1216,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.16/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1910897,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796391627,
+          "version": "v0.12.15",
+          "versionCode": 1215,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.15/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1911045,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796386417,
+          "version": "v0.12.14",
+          "versionCode": 1214,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1910435,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796382193,
+          "version": "v0.12.13",
+          "versionCode": 1213,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1905599,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796381036,
+          "version": "v0.12.12",
+          "versionCode": 1212,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.12/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1905508,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796356344,
+          "version": "v0.12.11",
+          "versionCode": 1211,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.11/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 1898763,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796351935,
           "version": "v0.12.9",
           "versionCode": 129,
@@ -10705,6 +10776,60 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip",
           "changelog": "",
           "size": 1846330,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796200542,
+          "version": "v0.10.64",
+          "versionCode": 1064,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 10103002,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1795890341,
+          "version": "v0.10.60",
+          "versionCode": 1060,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 10099938,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1795687836,
+          "version": "v0.10.54",
+          "versionCode": 1054,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.54/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 9336404,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1795677905,
+          "version": "v0.10.48",
+          "versionCode": 1048,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.48/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 9136285,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1795618804,
+          "version": "v0.10.41",
+          "versionCode": 1041,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.41/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 9149310,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1795615199,
+          "version": "kernelsu-v0.10.40",
+          "versionCode": 1040,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/kernelsu-v0.10.40/ssmcp-magisk-arm64.zip",
+          "changelog": "",
+          "size": 9129808,
           "prerelease": false
         }
       ],
@@ -10937,8 +11062,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "ci-48690211930",
-      "versionCode": 48690211930,
+      "version": "v0.6.0-10215",
+      "versionCode": 10215,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -10950,7 +11075,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 4126377,
+      "size": 4287063,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -10972,6 +11097,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/yukizygisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797018706,
+          "version": "v0.6.0-10215",
+          "versionCode": 10215,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
+          "changelog": "",
+          "size": 4287063,
+          "prerelease": false
+        },
         {
           "timestamp": 1796952656,
           "version": "ci-48690211930",
@@ -11501,15 +11635,6 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-36964925968/YukiZygisk-v0.2.0-10076-all-kmi-arm64-v8a.zip",
           "changelog": "",
           "size": 1675755,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1797018706,
-          "version": "v0.6.0-10215",
-          "versionCode": 10215,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
-          "changelog": "",
-          "size": 4287063,
           "prerelease": false
         }
       ],

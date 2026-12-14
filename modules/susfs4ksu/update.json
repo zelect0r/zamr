@@ -2,20 +2,159 @@
   "id": "susfs4ksu",
   "versions": [
     {
-      "timestamp": 1785057061.0,
-      "version": "v1.5.2-R28",
-      "versionCode": 105002028,
+      "timestamp": 1785057061,
+      "version": "v1.5.2+_R28",
+      "versionCode": 15228,
       "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2%2B.zip",
       "changelog": "",
-      "size": 911798
+      "size": 911798,
+      "prerelease": false
     },
     {
-      "version": "1.5.2",
-      "versionCode": 152,
-      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2+.zip",
-      "changelog": "Release v1.5.2",
-      "timestamp": 1786750000,
-      "size": 911798
+      "timestamp": 1774621420,
+      "version": "v1.5.2+_R27",
+      "versionCode": 15227,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R27/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 903621,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772768232,
+      "version": "v1.5.2+_R26",
+      "versionCode": 15226,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R26/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1035452,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769677370,
+      "version": "v1.5.2+_R25",
+      "versionCode": 15225,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R25/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 983240,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767435396,
+      "version": "v1.5.2+_R24",
+      "versionCode": 15224,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R24/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1187502,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760862886,
+      "version": "v1.5.2+_R23",
+      "versionCode": 15223,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R23/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1156068,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758867251,
+      "version": "v1.5.2+_R22",
+      "versionCode": 15222,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R22/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1161002,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757250790,
+      "version": "v1.5.2+_R21",
+      "versionCode": 15221,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R21/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1358238,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751808455,
+      "version": "v1.5.2+_R20",
+      "versionCode": 15220,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R20/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1354763,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749716400,
+      "version": "v1.5.2+_R19",
+      "versionCode": 15219,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R19/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1276688,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746190245,
+      "version": "v1.5.2+_R18",
+      "versionCode": 15218,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R18/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1294363,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744811785,
+      "version": "v1.5.2+_R17",
+      "versionCode": 15217,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R17/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1168730,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1740899713,
+      "version": "v1.5.2+_R16",
+      "versionCode": 15216,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R16/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1005831,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1738880224,
+      "version": "v1.5.2+_R15",
+      "versionCode": 15215,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R15/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1018081,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1738538792,
+      "version": "v1.5.2-v1.5.4-R14",
+      "versionCode": 15215414,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.4-R14/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1273740,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737970566,
+      "version": "v1.5.2-v1.5.4-R13",
+      "versionCode": 15215413,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.4-R13/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1260474,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1735546275,
+      "version": "v1.5.2-v1.5.3-R12",
+      "versionCode": 15215312,
+      "zipUrl": "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2-v1.5.3-R12/ksu_module_susfs_1.5.2%2B.zip",
+      "changelog": "",
+      "size": 1519553,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.5.2+_R28",
+  "versionCode": 15228
 }

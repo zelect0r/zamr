@@ -3,6 +3,15 @@
   "timestamp": 1794236496.0,
   "versions": [
     {
+      "timestamp": 1796885007,
+      "version": "Beta-R1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
+      "changelog": "",
+      "size": 702664,
+      "prerelease": true
+    },
+    {
       "timestamp": 1794236496,
       "version": "v4",
       "versionCode": 4000,
@@ -31,15 +40,6 @@
       "prerelease": false
     },
     {
-      "timestamp": 1796885007,
-      "version": "Beta-R1",
-      "versionCode": 1,
-      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
-      "changelog": "",
-      "size": 702664,
-      "prerelease": true
-    },
-    {
       "timestamp": 1788332062,
       "version": "v1",
       "versionCode": 1,
@@ -49,6 +49,6 @@
       "prerelease": false
     }
   ],
-  "version": "v4",
-  "versionCode": 4
+  "version": "Beta-R1",
+  "versionCode": 1
 }

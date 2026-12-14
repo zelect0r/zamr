@@ -3,6 +3,88 @@
   "timestamp": 1796180881.0,
   "versions": [
     {
+      "timestamp": 1796180881,
+      "version": "v2.8",
+      "versionCode": 133120,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
+      "changelog": "",
+      "size": 3873857,
+      "prerelease": false,
+      "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
+    },
+    {
+      "timestamp": 1795223224,
+      "version": "v2.7",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.7/MSD-2.7-release.zip",
+      "changelog": "",
+      "size": 3863102,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794086298,
+      "version": "v2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.6/MSD-2.6-release.zip",
+      "changelog": "",
+      "size": 3834316,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789768956,
+      "version": "v2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.5/MSD-2.5-release.zip",
+      "changelog": "",
+      "size": 4146040,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784338011,
+      "version": "v2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.4/MSD-2.4-release.zip",
+      "changelog": "",
+      "size": 4154880,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782604385,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.3/MSD-2.3-release.zip",
+      "changelog": "",
+      "size": 4174118,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782514214,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.2/MSD-2.2-release.zip",
+      "changelog": "",
+      "size": 4173360,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781391449,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.1/MSD-2.1-release.zip",
+      "changelog": "",
+      "size": 4146165,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779930714,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.0/MSD-2.0-release.zip",
+      "changelog": "",
+      "size": 4237206,
+      "prerelease": false
+    },
+    {
       "timestamp": 1777943514,
       "version": "v1.22",
       "versionCode": 122,
@@ -120,88 +202,6 @@
       "prerelease": false
     },
     {
-      "timestamp": 1796180881,
-      "version": "v2.8",
-      "versionCode": 133120,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
-      "changelog": "",
-      "size": 3873857,
-      "prerelease": false,
-      "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
-    },
-    {
-      "timestamp": 1795223224,
-      "version": "v2.7",
-      "versionCode": 27,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.7/MSD-2.7-release.zip",
-      "changelog": "",
-      "size": 3863102,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1794086298,
-      "version": "v2.6",
-      "versionCode": 26,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.6/MSD-2.6-release.zip",
-      "changelog": "",
-      "size": 3834316,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1789768956,
-      "version": "v2.5",
-      "versionCode": 25,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.5/MSD-2.5-release.zip",
-      "changelog": "",
-      "size": 4146040,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1784338011,
-      "version": "v2.4",
-      "versionCode": 24,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.4/MSD-2.4-release.zip",
-      "changelog": "",
-      "size": 4154880,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1782604385,
-      "version": "v2.3",
-      "versionCode": 23,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.3/MSD-2.3-release.zip",
-      "changelog": "",
-      "size": 4174118,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1782514214,
-      "version": "v2.2",
-      "versionCode": 22,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.2/MSD-2.2-release.zip",
-      "changelog": "",
-      "size": 4173360,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1781391449,
-      "version": "v2.1",
-      "versionCode": 21,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.1/MSD-2.1-release.zip",
-      "changelog": "",
-      "size": 4146165,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1779930714,
-      "version": "v2.0",
-      "versionCode": 20,
-      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.0/MSD-2.0-release.zip",
-      "changelog": "",
-      "size": 4237206,
-      "prerelease": false
-    },
-    {
       "timestamp": 1735717701,
       "version": "v1.9",
       "versionCode": 19,
@@ -292,6 +292,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.22",
-  "versionCode": 122
+  "version": "v2.8",
+  "versionCode": 133120
 }

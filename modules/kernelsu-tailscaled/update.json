@@ -12,15 +12,6 @@
       "prerelease": true
     },
     {
-      "timestamp": 1788773941,
-      "version": "v2.0.0-beta.5",
-      "versionCode": 2005,
-      "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.0-beta.5/KernelSU-Tailscaled-v2.0.0-beta.5.zip",
-      "changelog": "",
-      "size": 69591866,
-      "prerelease": true
-    },
-    {
       "timestamp": 1792659288,
       "version": "v2.0.5",
       "versionCode": 205,
@@ -73,6 +64,15 @@
       "changelog": "",
       "size": 35354639,
       "prerelease": false
+    },
+    {
+      "timestamp": 1788773941,
+      "version": "v2.0.0-beta.5",
+      "versionCode": 2005,
+      "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.0-beta.5/KernelSU-Tailscaled-v2.0.0-beta.5.zip",
+      "changelog": "",
+      "size": 69591866,
+      "prerelease": true
     }
   ],
   "version": "2.0.6-beta.1",

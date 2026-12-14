@@ -47,21 +47,21 @@
       "prerelease": false
     },
     {
-      "timestamp": 1779217905,
-      "version": "v6.0.0-224",
-      "versionCode": 600224,
-      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-224/TEESimulator-RS-v6.0.0-224-Release.zip",
-      "changelog": "",
-      "size": 2760254,
-      "prerelease": false
-    },
-    {
       "timestamp": 1779217945,
       "version": "v6.0.0-222",
       "versionCode": 600222,
       "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-222/TEESimulator-RS-v6.0.0-222-Release.zip",
       "changelog": "",
       "size": 2754170,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779217905,
+      "version": "v6.0.0-224",
+      "versionCode": 600224,
+      "zipUrl": "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.0-224/TEESimulator-RS-v6.0.0-224-Release.zip",
+      "changelog": "",
+      "size": 2760254,
       "prerelease": false
     },
     {

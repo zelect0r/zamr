@@ -1,0 +1,29 @@
+{
+  "id": "magic_mount_rs",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Tools-cx-app/meta-magic_mount-rs.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
+  "source": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
+  "maxApi": 36,
+  "category": "KernelSU",
+  "categories": [
+    "KernelSU",
+    "Utility"
+  ],
+  "arch": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "riscv64"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1786750000,
+  "last_update": 1797083767,
+  "versions": 28
+}

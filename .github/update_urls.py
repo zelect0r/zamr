@@ -289,6 +289,11 @@ def pick_asset(
             # Prefer release builds, debug zips can be much larger than the
             # release artifact for the very same tag (e.g. TA_enhanced).
             score -= 10
+        elif score > 0 and "universal" in name:
+            # Multi-arch upstreams publish one ZIP per target plus a universal
+            # build. When several assets matched the module, prefer the
+            # universal artifact so one download installs on every device.
+            score += 1
         scored.append((score, asset.get("updated_at", ""), asset))
 
     scored.sort(key=lambda t: (t[0], t[1]), reverse=True)

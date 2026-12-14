@@ -155,7 +155,11 @@ def fetch_gitlab_versions(owner: str, repo: str, module_id: str, variant: str = 
             }
         )
 
-    versions.sort(key=lambda v: (v["versionCode"], v["timestamp"]), reverse=True)
+    # Sort by release time first: version codes derived from tags/commits are
+    # synthetic and may collide with real (smaller) codes preserved from a
+    # previously published module.prop, which would reorder newer releases
+    # below older ones.
+    versions.sort(key=lambda v: (v["timestamp"], v["versionCode"]), reverse=True)
     return versions
 
 
@@ -490,7 +494,8 @@ def fetch_github_versions(
             }
         )
 
-    versions.sort(key=lambda v: (v["versionCode"], v["timestamp"]), reverse=True)
+    # Sort by release time first, see comment in fetch_gitlab_versions.
+    versions.sort(key=lambda v: (v["timestamp"], v["versionCode"]), reverse=True)
     return versions
 
 
@@ -747,8 +752,9 @@ def main():
 
         # Corrections may have changed the version/versionCode of the newest
         # entry, so re-sort to keep the true newest release first (MMRL
-        # installs `versions[0]`).
-        all_versions.sort(key=lambda v: (v["versionCode"], v["timestamp"]), reverse=True)
+        # installs `versions[0]`). Sort by release time first so preserved
+        # real version codes cannot push newer releases below older ones.
+        all_versions.sort(key=lambda v: (v["timestamp"], v["versionCode"]), reverse=True)
         entry = all_versions[0]
         url = entry["zipUrl"]
         size = entry["size"]

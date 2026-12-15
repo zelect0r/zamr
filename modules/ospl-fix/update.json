@@ -1,16 +1,24 @@
 {
   "id": "ospl-fix",
-  "timestamp": 1796438948.0,
+  "timestamp": 1797329208.0,
   "versions": [
+    {
+      "timestamp": 1797329208,
+      "version": "v2.1",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.1/ospl-fix-v2.1.zip",
+      "changelog": "## v2.1: Fix SPL patching on KernelSU / APatch\n\n- Fixed **\"Error\" when applying the fix** on KernelSU or APatch: `resetprop` is now located on all root solutions (APatch `/data/adb/ap/bin`, Magisk `/data/adb/magisk`, KernelSU `/data/adb/ksu/bin`), matching the lookup used by the rdes project.\n- The boot fix now also runs through the module's `service.sh` hook, which Magisk, KernelSU and APatch execute; the legacy `/data/adb/service.d` copy is kept for older Magisk setups, and the WebUI accepts both.\n- Errors are now printed to stderr, so the WebUI shows the real cause instead of a generic \"Error\", and a failed system SPL write no longer reports success.\n\n### Install\n\nDownload `ospl-fix-v2.1.zip` and install it with your root module manager (Magisk / KernelSU / APatch).\n",
+      "size": 29233,
+      "prerelease": false
+    },
     {
       "timestamp": 1796438948,
       "version": "v2.0",
-      "versionCode": 200,
+      "versionCode": 20,
       "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.0/ospl-fix-v2.0.zip",
       "changelog": "## v2.0: WebUI overhaul - themes and 23 languages\n\n- Added a complete Material 3 theme system to the WebUI: **Dark** (default), **Light** and **AMOLED** modes plus 16 accent colors (blue, green, red, purple, orange, cyan, pink, yellow, teal, indigo, slate, lime, brown, magenta, mint, crimson). Colors tint buttons, menus, highlights and scrollbars; the mode and accent choices are remembered.\n- Extended the WebUI language list to 23 languages (added Korean, Turkish, Swedish, Norwegian and Ukrainian). Every label, message and verdict is translated, including the new theme and accent menus.\n\n### Install\n\nDownload `ospl-fix-v2.0.zip` and install it with your root module manager (Magisk / KernelSU / APatch).\n",
       "size": 28176,
-      "prerelease": false,
-      "sha256": "sha256:5c19de46a30c623f2ffb3ca0bdfd83ac2e9d2868ac0648afffe621ae23b8c15f"
+      "prerelease": false
     },
     {
       "timestamp": 1796012769,
@@ -31,6 +39,6 @@
       "prerelease": false
     }
   ],
-  "version": "v2.0",
-  "versionCode": 200
+  "version": "v2.1",
+  "versionCode": 210
 }

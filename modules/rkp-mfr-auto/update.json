@@ -1,24 +1,24 @@
 {
   "id": "rkp-mfr-auto",
-  "timestamp": 1797289080.0,
+  "timestamp": 1797454931.0,
   "versions": [
+    {
+      "timestamp": 1797454931,
+      "version": "v0.4.8-canary-ec0e5eb-b183",
+      "versionCode": 4805183,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-ec0e5eb-b183/rkp-mfr-auto-canary-v0.4.8-ec0e5eb.zip",
+      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-ec0e5eb\nversionCode: 1799957581\ncommit: ec0e5ebadf110e4009a5c09c13b428defbbeff90\n",
+      "size": 160618,
+      "prerelease": true
+    },
     {
       "timestamp": 1797289080,
       "version": "v0.4.7",
-      "versionCode": 1799954817,
+      "versionCode": 47,
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.7/rkp-mfr-auto-v0.4.7.zip",
       "changelog": "### Changes\r\nFix a hard edge cases where RKP Manufacturer Auto-Match causes camera to stop working.\r\n\r\n- [`5a4ad86`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5a4ad860add3f1b6447e9e7e2b78bbc497446198) Override the attestation manufacturer prop for Duck too\r\n- [`d0831c0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/d0831c063eb8eb6111c39f5bc65b821e45a6bbce) Per-process manufacturer override for Duck on stock phones\r\n\r\n**Full Changelog**: https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.6...v0.4.7\r\n",
       "size": 156526,
       "prerelease": false
-    },
-    {
-      "timestamp": 1797287497,
-      "version": "v0.4.7-canary-a9be55e-b180",
-      "versionCode": 47955180,
-      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.7-canary-a9be55e-b180/rkp-mfr-auto-canary-v0.4.7-a9be55e.zip",
-      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.7-canary-a9be55e\nversionCode: 1799954791\ncommit: a9be55e3e12bf71329c483512240f06c77eb26da\n",
-      "size": 156535,
-      "prerelease": true
     },
     {
       "timestamp": 1797164944,
@@ -534,6 +534,6 @@
       "prerelease": true
     }
   ],
-  "version": "v0.4.7",
-  "versionCode": 1799954817
+  "version": "v0.4.8-canary-ec0e5eb-b183",
+  "versionCode": 4805183
 }

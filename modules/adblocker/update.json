@@ -3,6 +3,15 @@
   "timestamp": 1797109574.0,
   "versions": [
     {
+      "timestamp": 1797452970,
+      "version": "v0.1.23",
+      "versionCode": 123,
+      "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.23/adblocker-v0.1.23.apk.zip",
+      "changelog": "## What's Changed\n* Report why the module could not stop a process by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/178\n* Tighten R8 keep rules and verify obfuscated Xposed entry points by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/172\n* Coordinate certificate store mounts across all cgroup roots by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/179\n\n## New Contributors\n* @My-Responsitories made their first contribution in https://github.com/lihenggui/ADBlocker/pull/172\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.22...v0.1.23",
+      "size": 24071518,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797437943,
       "version": "v0.1.22",
       "versionCode": 122,
@@ -202,6 +211,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.1.22",
-  "versionCode": 122
+  "version": "v0.1.23",
+  "versionCode": 123
 }

@@ -1,16 +1,24 @@
 {
   "id": "playintegrityfix",
-  "timestamp": 1792073506.0,
+  "timestamp": 1797400664.0,
   "versions": [
+    {
+      "timestamp": 1797400664,
+      "version": "v4.10-inject-s",
+      "versionCode": 4100,
+      "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.10-inject-s/PlayIntegrityFix_v4.10-inject-s.zip",
+      "changelog": "- Fix WebUI GitHub fetch cached result\r\n- Fix script only mode\r\n- New dynamic module.prop",
+      "size": 700760,
+      "prerelease": false
+    },
     {
       "timestamp": 1792073506,
       "version": "v4.9-inject-s",
-      "versionCode": 490,
+      "versionCode": 49,
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip",
       "changelog": "- Fix spoofProps, enable by default.\r\n- Fix WebUI toggle prompt.",
       "size": 692511,
-      "prerelease": false,
-      "sha256": "sha256:bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697"
+      "prerelease": false
     },
     {
       "timestamp": 1791813366,
@@ -130,6 +138,6 @@
       "prerelease": false
     }
   ],
-  "version": "v4.9-inject-s",
-  "versionCode": 490
+  "version": "v4.10-inject-s",
+  "versionCode": 4100
 }

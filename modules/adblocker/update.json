@@ -3,6 +3,15 @@
   "timestamp": 1797109574.0,
   "versions": [
     {
+      "timestamp": 1797437943,
+      "version": "v0.1.22",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.22/adblocker-v0.1.22.apk.zip",
+      "changelog": "## What's Changed\n* Fix root mode startup when a thread reuses a saved PID by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/176\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/177\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.21...v0.1.22",
+      "size": 23880126,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797388395,
       "version": "v0.1.21",
       "versionCode": 121,
@@ -193,6 +202,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.1.21",
-  "versionCode": 121
+  "version": "v0.1.22",
+  "versionCode": 122
 }

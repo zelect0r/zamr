@@ -1,15 +1,24 @@
 {
   "id": "rkp-mfr-auto",
-  "timestamp": 1797475785.0,
+  "timestamp": 1797486039.0,
   "versions": [
     {
-      "timestamp": 1797475785,
-      "version": "v0.4.8-canary-2a832af-b198",
-      "versionCode": 482832198,
-      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-2a832af-b198/rkp-mfr-auto-canary-v0.4.8-2a832af.zip",
-      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-2a832af\nversionCode: 1799957928\ncommit: 2a832af11b795c877bd7139b45ee361216787365\n",
-      "size": 555497,
+      "timestamp": 1797486039,
+      "version": "v0.4.9-canary-12d325e-b213",
+      "versionCode": 4912325213,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-12d325e-b213/rkp-mfr-auto-canary-v0.4.9-12d325e.zip",
+      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-12d325e\nversionCode: 1799958099\ncommit: 12d325eb7603433ea80a25674e57b2c07c154bbf\n",
+      "size": 576920,
       "prerelease": true
+    },
+    {
+      "timestamp": 1797484985,
+      "version": "v0.4.8",
+      "versionCode": 48,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8/rkp-mfr-auto-v0.4.8.zip",
+      "changelog": "### Changes\n\n- [`5ecd464`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/5ecd4641fe77a75a74fbfe10b681d999bf6454cd) Show kernel object options only for the matching kernel\n- [`084abb5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/084abb5ef3f95ac76bfdd2a735ede8ab0890712c) Pick files with the module's own file picker\n- [`61920d0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/61920d0ea80d8b818a0392d693f7bdb16f7d69f1) Choose the KMI or make the object from the boot image\n- [`b11aee8`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b11aee8d3a6d46e91d48f4e8b9e082f3b002a56f) Move the boot state switch to Settings\n- [`08d7b8e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/08d7b8e20f590f229476ddf86d4795bfedaf06be) Drop Duck from the Settings tab wording\n- [`2a832af`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/2a832af11b795c877bd7139b45ee361216787365) Open on the kernel patch card from the OMK addon\n- [`638a1d0`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/638a1d0a6873ab3d5640b7a334f45df0c478f8a1) Run slow WebUI jobs in the background\n- [`fac4967`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/fac4967724cc470114aa3a92619237f959ec269a) Grey out busy cards with a spinner during slow jobs\n- [`674ef02`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/674ef024e57cc2b972c1c14193fff93f891cc8a7) Add a fork builder for non-GKI kernel objects\n- [`fdc39e4`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/fdc39e4f53584de52d3e19b481486635105268b5) Add per-app boot-state toggles in the Apps list\n- [`0690b30`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0690b304783afc042305f3494f232161800db1fe) Move the kernel patch controls to Settings\n- [`fc6349d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/fc6349d54f8ce0e7ae62eae7cc07491218317fbd) Show the real and Duck-seen RKP boot state\n- [`f15cd0d`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/f15cd0d0b772d85f45a61e2abfdd28188e9a805f) Read Duck's tagged heap pointers in rkpvb\n- [`d61b1a5`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/d61b1a50c454dd0ef61056e91da0493e85cff4f2) Log each rkpvb hit and add the kernel patch to the log\n- [`6c1a4ad`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/6c1a4ade9aaf2fe4144825441207f432acad9916) Build the 5.10 kernel objects again\n- [`0d5c65e`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/0d5c65e298bf7d3e39502d2aeb7c55925abd4b5f) Fix Duck freeze on hot load and load at boot\n- [`b5eec68`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/b5eec68d2fc9d601c6bcd0d0b378fc3caca3b5de) Fix no-va: find the 64-bit zygote by pid, not comm\n- [`911279a`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/911279abd9d7cc32389f7fc09334502036d73700) Drop the Zygisk vb_state fallback\n- [`bb6772b`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/bb6772bd381f1dd054016b1cdb1eea07c4a3255a) CI: tolerate a stray kernel-header warning on older KMIs\n- [`6e15811`](https://github.com/Najip/RKP-Mfr-Auto-Match/commit/6e15811b0606f48140c69c71a699cc999cb4402f) Add WebUI control and docs for the Duck-only boot-state patch\n\n...and 3 more commits. [See more](https://github.com/Najip/RKP-Mfr-Auto-Match/compare/v0.4.7...v0.4.8)\n",
+      "size": 576851,
+      "prerelease": false
     },
     {
       "timestamp": 1797289080,
@@ -534,6 +543,6 @@
       "prerelease": true
     }
   ],
-  "version": "v0.4.8-canary-2a832af-b198",
-  "versionCode": 482832198
+  "version": "v0.4.9-canary-12d325e-b213",
+  "versionCode": 4912325213
 }

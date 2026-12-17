@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1797459842,
+      "version": "v0.7.0",
+      "versionCode": 70,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.0/big_brother-v0.7.0.apk.zip",
+      "changelog": "## What's Changed\n* Share selected files and clipboard text with jailed apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/287\n* Allow exceptions to Jail's installed app filter by @lihenggui in https://github.com/lihenggui/bigbrother/pull/293\n* Show the app's icon in KernelSU Modules by @lihenggui in https://github.com/lihenggui/bigbrother/pull/295\n* Remove adaptive mask filler wedges from KernelSU module icon by @lihenggui in https://github.com/lihenggui/bigbrother/pull/297\n* Mention Vector alongside LSPosed in docs and UI by @lihenggui in https://github.com/lihenggui/bigbrother/pull/294\n* Bump socket2 from 0.6.5 to 0.6.6 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/288\n* Bump gradle-wrapper from 9.9.3 to 9.9.4 in /android by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/291\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/296\n* Update Coil to 3.7.0 and rusqlite to 0.44.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/298\n* Let isolated apps read selected contact details by @lihenggui in https://github.com/lihenggui/bigbrother/pull/299\n* Publish signed Big Brother releases to the LSPosed catalog by @lihenggui in https://github.com/lihenggui/bigbrother/pull/301\n* Show which module scopes Big Brother needs by @lihenggui in https://github.com/lihenggui/bigbrother/pull/300\n* Support clipboard prompts on Android 12 through 17 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/302\n* Add chronological timeline view to app details by @lihenggui in https://github.com/lihenggui/bigbrother/pull/303\n* Replace org.json with kotlinx-serialization-json in bbd data layer by @lihenggui in https://github.com/lihenggui/bigbrother/pull/304\n* Refine app detail timeline layout, previews and file bursts by @lihenggui in https://github.com/lihenggui/bigbrother/pull/305\n* Redesign clipboard prompt and add global Ask support by @lihenggui in https://github.com/lihenggui/bigbrother/pull/306\n* Compact telemetry storage into packed hourly histories with fair eviction by @lihenggui in https://github.com/lihenggui/bigbrother/pull/307\n* Prompt before clipboard writes and clears in Ask mode by @lihenggui in https://github.com/lihenggui/bigbrother/pull/308\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/309\n* Release v0.7.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/310\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.3...v0.7.0",
+      "size": 11363813,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797108446,
       "version": "v0.6.3",
       "versionCode": 17,
@@ -94,6 +103,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.6.3",
-  "versionCode": 17
+  "version": "v0.7.0",
+  "versionCode": 70
 }

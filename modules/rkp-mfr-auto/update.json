@@ -1,14 +1,14 @@
 {
   "id": "rkp-mfr-auto",
-  "timestamp": 1797474555.0,
+  "timestamp": 1797475785.0,
   "versions": [
     {
-      "timestamp": 1797474555,
-      "version": "v0.4.8-canary-fdc39e4-b194",
-      "versionCode": 48394194,
-      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-fdc39e4-b194/rkp-mfr-auto-canary-v0.4.8-fdc39e4.zip",
-      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-fdc39e4\nversionCode: 1799957908\ncommit: fdc39e4f53584de52d3e19b481486635105268b5\n",
-      "size": 533220,
+      "timestamp": 1797475785,
+      "version": "v0.4.8-canary-2a832af-b198",
+      "versionCode": 482832198,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-2a832af-b198/rkp-mfr-auto-canary-v0.4.8-2a832af.zip",
+      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-2a832af\nversionCode: 1799957928\ncommit: 2a832af11b795c877bd7139b45ee361216787365\n",
+      "size": 555497,
       "prerelease": true
     },
     {
@@ -534,6 +534,6 @@
       "prerelease": true
     }
   ],
-  "version": "v0.4.8-canary-fdc39e4-b194",
-  "versionCode": 48394194
+  "version": "v0.4.8-canary-2a832af-b198",
+  "versionCode": 482832198
 }

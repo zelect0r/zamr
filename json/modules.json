@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797467969.354818
+    "timestamp": 1797474967.0686088
   },
   "modules": [
     {
@@ -9497,8 +9497,8 @@
     {
       "id": "rkp-mfr-auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.4.8-canary-d61b1a5-b190",
-      "versionCode": 486115190,
+      "version": "v0.4.8-canary-fdc39e4-b194",
+      "versionCode": 48394194,
       "author": "Najip",
       "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
       "added": 1797103924,
@@ -9510,7 +9510,7 @@
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 493546,
+      "size": 533220,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -9532,12 +9532,12 @@
       },
       "versions": [
         {
-          "timestamp": 1797467371,
-          "version": "v0.4.8-canary-d61b1a5-b190",
-          "versionCode": 486115190,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-d61b1a5-b190/rkp-mfr-auto-canary-v0.4.8-d61b1a5.zip",
-          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-d61b1a5\nversionCode: 1799957788\ncommit: d61b1a50c454dd0ef61056e91da0493e85cff4f2\n",
-          "size": 493546,
+          "timestamp": 1797474555,
+          "version": "v0.4.8-canary-fdc39e4-b194",
+          "versionCode": 48394194,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-fdc39e4-b194/rkp-mfr-auto-canary-v0.4.8-fdc39e4.zip",
+          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.8-canary-fdc39e4\nversionCode: 1799957908\ncommit: fdc39e4f53584de52d3e19b481486635105268b5\n",
+          "size": 533220,
           "prerelease": true
         },
         {

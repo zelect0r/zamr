@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1797525349,
+      "version": "v0.7.1",
+      "versionCode": 71,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.1/big_brother-v0.7.1.apk.zip",
+      "changelog": "## What's Changed\n* Harden eBPF filters, daemon isolation, Android lifecycle and module scripts by @lihenggui in https://github.com/lihenggui/bigbrother/pull/311\n* Replace raw libc fs/inotify wrappers and hand-rolled base64 in bbd by @lihenggui in https://github.com/lihenggui/bigbrother/pull/312\n* Simplify the visible apps picker layout by @lihenggui in https://github.com/lihenggui/bigbrother/pull/318\n* Bump gradle/actions/setup-gradle from 6.4.1 to 6.5.0 in /.github/actions/gradle in the actions group across 1 directory by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/315\n* Bump socket2 from 0.6.6 to 0.6.7 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/314\n* Bump tokio from 1.54.1 to 1.54.2 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/313\n* Trim redundant descriptions in Jail and Settings screens by @lihenggui in https://github.com/lihenggui/bigbrother/pull/319\n* Say what the app wants to do in the clipboard prompt by @lihenggui in https://github.com/lihenggui/bigbrother/pull/320\n* Harden system_server hooks, expand Settings privacy rules, and record MediaDrm IDs by @lihenggui in https://github.com/lihenggui/bigbrother/pull/321\n* Bump roborazzi from 1.81.0 to 1.82.0 in /android/build-logic by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/317\n* Stop scanning android/build-logic separately in Dependabot by @lihenggui in https://github.com/lihenggui/bigbrother/pull/322\n* Use InlineMessage for empty focused timeline periods by @lihenggui in https://github.com/lihenggui/bigbrother/pull/324\n* Release v0.7.1 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/325\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.0...v0.7.1",
+      "size": 11385509,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797459842,
       "version": "v0.7.0",
       "versionCode": 70,
@@ -103,6 +112,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.0",
-  "versionCode": 70
+  "version": "v0.7.1",
+  "versionCode": 71
 }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797501689.483789
+    "timestamp": 1797525800.1321557
   },
   "modules": [
     {
@@ -6883,8 +6883,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "v1.2.0",
-      "versionCode": 120,
+      "version": "v1.2.2",
+      "versionCode": 122,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -6900,7 +6900,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 348113901,
+      "size": 348115694,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -6918,6 +6918,24 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/opcamera_8t_9r/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797523858,
+          "version": "v1.2.2",
+          "versionCode": 122,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.2/OPCamera-v1.2.2-8T-9R.zip",
+          "changelog": "## Changelog\n\n- Fix camera handoff between applications by releasing the camera immediately on pause and waiting for system camera availability before reopening the device and starting the preview, replacing the Lens-specific fixed delay.\n- Include missing commits in release changelogs. ([4412684](https://github.com/juliazero/OPCamera-8t-9r/commit/441268415aee7669b7b62ed70ba48006ee1f227d))\n- Fix camera handoff using system availability callbacks. ([23a6cf0](https://github.com/juliazero/OPCamera-8t-9r/commit/23a6cf0199c8c0f5f0eb18f19a9e1c220ce7ee09))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+          "size": 348115694,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1797516944,
+          "version": "v1.2.1",
+          "versionCode": 121,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.1/OPCamera-v1.2.1-8T-9R.zip",
+          "changelog": "## Changelog\n\n- Migrate CI and release builds to Ubuntu 26.04. ([95aa81e](https://github.com/juliazero/OPCamera-8t-9r/commit/95aa81e867740a90d83484c8f1148d273d61ed82))\n- Fix Linux metadata library reproducibility while retaining the verified APK contents. ([5ad2939](https://github.com/juliazero/OPCamera-8t-9r/commit/5ad293992ffb6f38ef58d7e4feffb818ed58b879))\n- Restore Google Lens integration with the supported app launcher, hide the icon when required apps are unavailable, fix camera reopening after Lens, and update the monochrome icon. ([d67f3ff](https://github.com/juliazero/OPCamera-8t-9r/commit/d67f3ffc0f5cd58153217ab4539817ac9e008152))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+          "size": 348114483,
+          "prerelease": false
+        },
         {
           "timestamp": 1797256984,
           "version": "v1.2.0",
@@ -8721,8 +8739,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.0",
-      "versionCode": 70,
+      "version": "v0.7.1",
+      "versionCode": 71,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -8735,7 +8753,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 11363813,
+      "size": 11385509,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8755,6 +8773,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797525349,
+          "version": "v0.7.1",
+          "versionCode": 71,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.1/big_brother-v0.7.1.apk.zip",
+          "changelog": "## What's Changed\n* Harden eBPF filters, daemon isolation, Android lifecycle and module scripts by @lihenggui in https://github.com/lihenggui/bigbrother/pull/311\n* Replace raw libc fs/inotify wrappers and hand-rolled base64 in bbd by @lihenggui in https://github.com/lihenggui/bigbrother/pull/312\n* Simplify the visible apps picker layout by @lihenggui in https://github.com/lihenggui/bigbrother/pull/318\n* Bump gradle/actions/setup-gradle from 6.4.1 to 6.5.0 in /.github/actions/gradle in the actions group across 1 directory by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/315\n* Bump socket2 from 0.6.6 to 0.6.7 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/314\n* Bump tokio from 1.54.1 to 1.54.2 by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/313\n* Trim redundant descriptions in Jail and Settings screens by @lihenggui in https://github.com/lihenggui/bigbrother/pull/319\n* Say what the app wants to do in the clipboard prompt by @lihenggui in https://github.com/lihenggui/bigbrother/pull/320\n* Harden system_server hooks, expand Settings privacy rules, and record MediaDrm IDs by @lihenggui in https://github.com/lihenggui/bigbrother/pull/321\n* Bump roborazzi from 1.81.0 to 1.82.0 in /android/build-logic by @dependabot[bot] in https://github.com/lihenggui/bigbrother/pull/317\n* Stop scanning android/build-logic separately in Dependabot by @lihenggui in https://github.com/lihenggui/bigbrother/pull/322\n* Use InlineMessage for empty focused timeline periods by @lihenggui in https://github.com/lihenggui/bigbrother/pull/324\n* Release v0.7.1 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/325\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.0...v0.7.1",
+          "size": 11385509,
+          "prerelease": false
+        },
         {
           "timestamp": 1797459842,
           "version": "v0.7.0",

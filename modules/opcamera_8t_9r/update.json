@@ -3,6 +3,24 @@
   "timestamp": 1797256984.0,
   "versions": [
     {
+      "timestamp": 1797523858,
+      "version": "v1.2.2",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.2/OPCamera-v1.2.2-8T-9R.zip",
+      "changelog": "## Changelog\n\n- Fix camera handoff between applications by releasing the camera immediately on pause and waiting for system camera availability before reopening the device and starting the preview, replacing the Lens-specific fixed delay.\n- Include missing commits in release changelogs. ([4412684](https://github.com/juliazero/OPCamera-8t-9r/commit/441268415aee7669b7b62ed70ba48006ee1f227d))\n- Fix camera handoff using system availability callbacks. ([23a6cf0](https://github.com/juliazero/OPCamera-8t-9r/commit/23a6cf0199c8c0f5f0eb18f19a9e1c220ce7ee09))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+      "size": 348115694,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797516944,
+      "version": "v1.2.1",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.1/OPCamera-v1.2.1-8T-9R.zip",
+      "changelog": "## Changelog\n\n- Migrate CI and release builds to Ubuntu 26.04. ([95aa81e](https://github.com/juliazero/OPCamera-8t-9r/commit/95aa81e867740a90d83484c8f1148d273d61ed82))\n- Fix Linux metadata library reproducibility while retaining the verified APK contents. ([5ad2939](https://github.com/juliazero/OPCamera-8t-9r/commit/5ad293992ffb6f38ef58d7e4feffb818ed58b879))\n- Restore Google Lens integration with the supported app launcher, hide the icon when required apps are unavailable, fix camera reopening after Lens, and update the monochrome icon. ([d67f3ff](https://github.com/juliazero/OPCamera-8t-9r/commit/d67f3ffc0f5cd58153217ab4539817ac9e008152))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+      "size": 348114483,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797256984,
       "version": "v1.2.0",
       "versionCode": 120,
@@ -147,6 +165,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.2.0",
-  "versionCode": 120
+  "version": "v1.2.2",
+  "versionCode": 122
 }

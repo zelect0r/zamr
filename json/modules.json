@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797630978.2140582
+    "timestamp": 1797635693.213355
   },
   "modules": [
     {
@@ -9558,8 +9558,8 @@
     {
       "id": "rkp-mfr-auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.4.9-canary-3a2bfae-b232",
-      "versionCode": 4932232,
+      "version": "v0.4.9-canary-233",
+      "versionCode": 1799960515,
       "author": "Najip",
       "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
       "added": 1797103924,
@@ -9571,7 +9571,7 @@
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 576919,
+      "size": 784089,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -9593,12 +9593,12 @@
       },
       "versions": [
         {
-          "timestamp": 1797629926,
-          "version": "v0.4.9-canary-3a2bfae-b232",
-          "versionCode": 4932232,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-3a2bfae-b232/rkp-mfr-auto-canary-v0.4.9-3a2bfae.zip",
-          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-3a2bfae\nversionCode: 1799960497\ncommit: 3a2bfae795173e352c6e1fb74e8bf4dc5b1e5e9b\n",
-          "size": 576919,
+          "timestamp": 1797631021,
+          "version": "v0.4.9-canary-233",
+          "versionCode": 1799960515,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip",
+          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-233\nversionCode: 1799960515\ncommit: b9a4ddb6d42428bb26877cd40af161796c7ef2ff\n",
+          "size": 784089,
           "prerelease": true
         },
         {

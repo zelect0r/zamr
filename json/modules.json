@@ -12882,6 +12882,119 @@
       ],
       "support": "https://github.com/Tools-cx-app/meta-magic_mount-rs/issues",
       "readme": "https://raw.githubusercontent.com/Tools-cx-app/meta-magic_mount-rs/master/README.md"
+    },
+    {
+      "id": "opcamera_6_6t",
+      "name": "OPCamera for OnePlus 6 / 6T",
+      "author": "OnePlus / DerpFest contributors / juliazero",
+      "description": "OxygenOS Camera 3.14.40 for Android 15/17 on OnePlus 6 / 6T. Magisk / KernelSU / APatch.",
+      "added": 1797606945,
+      "maxApi": 37,
+      "category": "Customization",
+      "categories": [
+        "APatch",
+        "KernelSU",
+        "Magisk",
+        "Customization"
+      ],
+      "homepage": "https://github.com/juliazero/OPCamera-6-6t",
+      "license": "Proprietary",
+      "verified": true,
+      "support": "https://github.com/juliazero/OPCamera-6-6t/issues",
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.POST_FS_DATA",
+        "magisk.permission.SEPOLICY"
+      ],
+      "features": {
+        "service": true,
+        "post_fs_data": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1797606945,
+        "source": "https://github.com/juliazero/OPCamera-6-6t",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/opcamera_6_6t/track.json"
+      },
+      "readme": "https://raw.githubusercontent.com/juliazero/OPCamera-6-6t/main/README.md",
+      "version": "v1.1.1",
+      "versionCode": 111,
+      "versions": [
+        {
+          "timestamp": 1797522840,
+          "version": "v1.1.1",
+          "versionCode": 111,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.1.1/OPCamera-v1.1.1-6-6T.zip",
+          "changelog": "## Changelog\n\n- Restore Google Lens integration through the installed Lens app, with an updated monochrome icon, animated photo-mode visibility, and automatic hiding when the required Google apps are unavailable.\n- Align the panorama tutorial text with the preview and its focus circle with the shutter button.\n- Rotate the zoom preset labels with the camera orientation.\n\n[Installation instructions](https://github.com/juliazero/OPCamera-6-6t/blob/main/README.md#installation)\n",
+          "size": 154470333,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1797259357,
+          "version": "v1.1.0",
+          "versionCode": 110,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.1.0/OPCamera-v1.1.0-6-6T.zip",
+          "changelog": "## Changelog\r\n\r\n- Restore camera startup compatibility on Android 15 and 17 by removing redundant runtime checks; retain payload integrity, mount verification and identity broker authentication. ([62442cb](https://github.com/juliazero/OPCamera-6-6t/commit/62442cbfe312659c516ef22751b30862764cf269))\r\n- Simplify payload checksum manifests and align version selection with the 8T / 9R project. ([62442cb](https://github.com/juliazero/OPCamera-6-6t/commit/62442cbfe312659c516ef22751b30862764cf269))\r\n- Migrate CI and release builds to Ubuntu 26.04, with cross-platform HFR compilation. ([003e9a9](https://github.com/juliazero/OPCamera-6-6t/commit/003e9a9bbb662efc1cf2115ba71242de645b9199))\r\n- Align module and release documentation. ([2ec3d9f](https://github.com/juliazero/OPCamera-6-6t/commit/2ec3d9fa05829a5733340041a721fa2a7feb6a1b))\r\n- Fix Linux HFR build verification using the host-specific checksum of the equivalent ELF. ([d0626b7](https://github.com/juliazero/OPCamera-6-6t/commit/d0626b77382eaa318ccf5eefe521c60ff9803af6))\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-6-6t/blob/main/README.md#installation)\r\n",
+          "size": 154469816,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1797188768,
+          "version": "v1.0.5",
+          "versionCode": 105,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.0.5/OPCamera-v1.0.5-6-6T.zip",
+          "changelog": "## Changelog\n\n- Fix boot-time process discovery failures that prevented the camera from starting.\n- Improved camera startup checks, including HAL responsiveness, process mount views and identity broker readiness.\n- Improved module status reporting.\n- Simplified installer output and clarified installation instructions.\n\n[Installation instructions](https://github.com/juliazero/OPCamera-6-6t/blob/main/README.md#installation)\n",
+          "size": 154471620,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796554522,
+          "version": "v1.0.4",
+          "versionCode": 104,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.0.4/OPCamera-v1.0.4-6-6T.zip",
+          "changelog": "- Ship a single universal ZIP and root-manager update feed for Android 15 / kernel 4.9 (experimental) and Android 17 / kernel 4.19. Select the compatible payload during installation.\n\n- Add Android 15 legacy GraphicBuffer and JNI compatibility and correct HFR timestamp batches for 240/480 fps slow motion. Tested on crDroid 11.12 on OnePlus 6T.\n\n- Recover stale OEM camera identity after other camera apps release CameraService.\n\n- Complete Polish translations for QR, barcode and document detection hints.\n\n- Fix corrupted Polish characters in the camera startup failure message and GitHub issue link.\n\n- Match the portrait processing ring to the current shutter geometry and newer OxygenOS style. Preserve the localized Camera app label instead of the ROM branding overlay.\n\n- Restore low-light Night mode suggestions when the original Qualcomm result tag is missing, using supported low-light metadata and debouncing. Preserve native detection when available.",
+          "size": 154468710,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796408000,
+          "version": "v1.0.3",
+          "versionCode": 103,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.0.3/OPCamera-v1.0.3-6-6T.zip",
+          "changelog": "- Confirm compatibility with DerpFest 17 on OnePlus 6T using APatch.\n\n- Prefer OxygenOS Gallery when available; fall back to the system gallery review action and then the standard viewer. Preserve secure camera handling.\n\n- Avoid dumping the legacy camera HAL during boot: a closed dumpsys pipe can terminate the provider with SIGPIPE. Check Binder registration instead; the app validates the complete camera list.\n\n- Show a delayed initialization message after 1.5 seconds while the camera list is pending. After 30 seconds, display a failure message and an offline QR code and clickable link to GitHub Issues.\n- Use a dedicated authenticated broker socket label on APatch and KernelSU while preserving SELinux Enforcing (KernelSU hardware testing pending).",
+          "size": 67359926,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796239921,
+          "version": "v1.0.2",
+          "versionCode": 102,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.0.2/OPCamera-v1.0.2-6-6T.zip",
+          "changelog": "- Stop requiring matching hashes of ROM files that are fully replaced by bundled camera libraries, including libhalide_hexagon_host.so. Preserve build-time input checks, payload integrity and post-boot mount verification.\r\n\r\n- Improve Android 17 ROM compatibility by detecting the GraphicBuffer ABI during installation and adapting both EIS allocation sites.\r\n- Remove whole-file libui hash requirements without replacing system libraries. Reject unsupported layouts or mismatched system/vendor allocation sizes.\r\n- Evolution X compatibility confirmed by a tester; DerpFest 17 passes static ABI validation (device testing pending).",
+          "size": 67359636,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796174578,
+          "version": "v1.0.1",
+          "versionCode": 101,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.0.1/OPCamera-v1.0.1-6-6T.zip",
+          "changelog": "### Important: upgrading from 1.0.0\r\n\r\n- **Uninstall the old user-installed OPCamera app before installing this version.** This is a one-time migration to a system app. App settings will reset; photos and videos in shared storage are retained.\r\n- ROM-bundled OPCamera and OnePlusCameraService are detected by package name and replaced systemlessly where supported. Remove any installed user update first.\r\n\r\n\r\n- Recover automatically from delayed camera-provider and identity-broker readiness at startup, using nonblocking enumeration retries.\r\n\r\n- Embed the identity broker and its verified DEX dependencies in OnePlusCameraService.apk; retain a separate root worker, validate the service APK before execution and remove the standalone JAR.\r\n\r\n- Port the stock OnePlusCameraService 2.4.3 as a separate regular system app with a signature-protected, UID-authenticated capability interface. Use window-local normal maximum brightness for screen flash; OEM-specific direct hardware operations remain unsupported.\r\n\r\n- Mount OPCamera as a regular system app instead of installing an APK into /data/app after boot. Preserve the authenticated identity broker, verify system package registration and mounted APK hash, and avoid additional privileged-app permissions.\r\n- Never uninstall packages or clear app data automatically.\r\n- Restore battery-temperature monitoring through the camera service and public Android API.\r\n- Show the HDR control by default; retain the user setting to hide it.\r\n- Use explicit Package Manager commands for broker package and unique UID verification. Add an offline local build profile helper.",
+          "size": 67353750,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1796164590,
+          "version": "v1.0.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.0.0/OPCamera-v1.0.0-6-6T.zip",
+          "changelog": "Initial unified OnePlus 6 / 6T port.\r\n\r\n### Added\r\n- Shared source layout, release preparation, update feed and CI workflow matching OPCamera for 8T / 9R.\r\n- Hash-checked build from the official OxygenOS 11.1.2.2 OTA, with no bundled donor binaries in the repository.\r\n- Magisk, KernelSU and APatch installer paths; mount verification after reboot.\r\n- Restricted OEM identity broker and native watermark transfer.\r\n- Eight configurable capture modes, system theme, circular gallery thumbnail and modernized control layout.\r\n- Rear photo/video 1x / 2x zoom presets, tap-to-open zoom dial and automatic dial dismissal.\r\n- PRO dial gesture ownership, automatic dismissal and compact Auto labels.\r\n- 192 kb/s AAC recording cap on the verified ROM media profile.\r\n\r\n### Fixed\r\n- Unsupported preview buffers, stretched preview on aspect/size and lens changes, and stale preview frames.\r\n- Camera session handoff and stale configuration requests during rapid mode changes, including panorama.\r\n- Gallery review intent, gallery provider fallback and cold-start initialization.\r\n- Rear portrait RTB configuration and missing Halide runtime compatibility.\r\n- Front-video EIS GraphicBuffer ABI mismatch, MFNR corner-detector tail overread and face beauty OpenMP affinity abort.\r\n- Native watermark generation and file delivery without JPEG recompression.\r\n- PRO tap dismissal without touch AF/AE, dial alignment, top control styling and switch-camera ripple removal.\r\n\r\n### Compatibility and limitations\r\n- SELinux remains Enforcing; no framework, cameraserver or kernel modifications.\r\n- Tested on OnePlus 6T running LineageOS 24 with Magisk. OnePlus 6 stock input compatibility verified; physical testing pending.\r\n- APatch and KernelSU support is implemented but requires hardware validation.\r\n- Portrait zoom and the experimental preview transitions are not included.",
+          "size": 67330287,
+          "prerelease": true
+        }
+      ],
+      "size": 154470333
     }
   ]
 }

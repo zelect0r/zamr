@@ -1,0 +1,33 @@
+{
+  "id": "opcamera_6_6t",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/juliazero/OPCamera-6-6t.git",
+  "license": "Proprietary",
+  "homepage": "https://github.com/juliazero/OPCamera-6-6t",
+  "source": "https://github.com/juliazero/OPCamera-6-6t",
+  "support": "https://github.com/juliazero/OPCamera-6-6t/issues",
+  "maxApi": 37,
+  "category": "Customization",
+  "categories": [
+    "APatch",
+    "KernelSU",
+    "Magisk",
+    "Customization"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "devices": [
+    "OnePlus 6 (enchilada)",
+    "OnePlus 6T (fajita)"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1797606945,
+  "last_update": 1797522840.0,
+  "versions": 1
+}

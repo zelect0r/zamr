@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797582433.6838107
+    "timestamp": 1797604344.6790106
   },
   "modules": [
     {
@@ -8897,8 +8897,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.6.0",
-      "versionCode": 260,
+      "version": "v2.6.1",
+      "versionCode": 261,
       "author": "Yudharn",
       "description": "Heat and battery fix: keeps the device cool and improves battery life, with an interactive WebUI",
       "added": 1797103924,
@@ -8911,7 +8911,7 @@
       "homepage": "https://github.com/yudharn/HyperCool",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 919483,
+      "size": 950499,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -8933,14 +8933,22 @@
       },
       "versions": [
         {
+          "timestamp": 1797596302,
+          "version": "v2.6.1",
+          "versionCode": 261,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip",
+          "changelog": "\n- New: Optimize new and updated apps (dex2oat), off by default: after you turn it on, only apps installed or updated from then on are compiled, one at a time and without force, after 10 min of screen-off. It uses the Compile mode you pick, the same start limits as Auto optimize apps, and the same result notification. Failed apps are not retried, an app updated again is queued again, and turning it off clears its snapshot so the next start begins fresh.\n- New: Recent activity now shows the result of the new/updated apps optimization (App optimization (new/updated apps, auto)) separately from the weekly one, and Android's own optimizer (Optimize apps, Run now) logs its result too when it finishes, fails or is stopped.\n- New: Android's own optimizer in Optimize apps: Run now starts the dexopt job Android runs by itself while idle and charging (`pm art dexopt-packages -r bg-dexopt`, or `cmd package bg-dexopt-job` on older ROMs), and Clean old files runs `pm art cleanup` to remove compiled files Android no longer needs. They show only when the ROM supports them, stop at 48 °C, at 15% battery without a charger, under 1 GB free storage or after 3 hours, and do not run alongside Optimize apps.\n- New: Smart charge below 80%: on phones with the `smart_chg` switch (Xiaomi), Bypass Charging uses it again whenever the battery is under 80%, instead of staying on `mtbf_current`.\n- Changed: Faster WebUI start: slow readings (idle drain, refresh rates, Monet) run in the background so the page can be tapped right away, and the last idle drain shows at once from cache.\n\n",
+          "size": 950499,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796945306,
           "version": "v2.6.0",
           "versionCode": 260,
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
           "changelog": "\n- New: Apply now in the bottom bar applies the settings that can change live, without a reboot: CPU/GPU caps, refresh rate, Heat guard, Cooler charging and Bypass Charging, the screen-off and battery keepers, app lists and buckets, Doze and the other ROM settings. Turning a cap off puts the stock limits back first. Settings that only apply at boot still say \"Restart to apply\".\n- New: Extra logging props off clears more switches: MIUI/HyperOS log levels and debug toggles, vendor kernel/RIL/modem logging, traced perf, StrictMode and ANR reporting.\n- Changed: The Apply now texts are translated in every WebUI language.\n- Fixed: Adaptive refresh rate no longer drops to an auto 30 Hz idle rate, which blanked the screen on some panels.\n- Fixed: The unsaved-changes text in the bottom bar no longer collides with the Save button.\n\n",
           "size": 919483,
-          "prerelease": false,
-          "sha256": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709"
+          "prerelease": false
         },
         {
           "timestamp": 1796878279,
@@ -12538,8 +12546,8 @@
     {
       "id": "sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (608-17b6f49-release)",
-      "versionCode": 608,
+      "version": "v13.5.4.3 (609-8e2916f-release)",
+      "versionCode": 609,
       "author": "Sui Contributors",
       "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
       "added": 1797103924,
@@ -12551,7 +12559,7 @@
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1632531,
+      "size": 1632410,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -12575,11 +12583,11 @@
       "versions": [
         {
           "timestamp": 1770354192,
-          "version": "v13.5.4.3 (608-17b6f49-release)",
-          "versionCode": 608,
-          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_608-17b6f49-release.zip",
-          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (608-17b6f49-release)`\n- **VersionCode:** `608`\n- **Commit:** [`17b6f49`](https://github.com/XiaoTong6666/Sui/commit/17b6f49901130d6d8a750f6cc3eb40a901f9e125)\n- **Build time:** `5m 14s`\n\n## Assets\n\n- `Sui-v13.5.4.3_608-17b6f49-release.zip`\n- `Sui-v13.5.4.3_608-17b6f49-debug.zip`\n\n## SHA256\n\n- Release: `b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f`\n- Debug: `14ebc3bbb3ad7cc7095a2f1918cc58f488c2b5847d1e32b343ae0ed27a9af449`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 (#166)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.3 to 9.9.4.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.3...v9.9.4)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-          "size": 1632531,
+          "version": "v13.5.4.3 (609-8e2916f-release)",
+          "versionCode": 609,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_609-8e2916f-release.zip",
+          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (609-8e2916f-release)`\n- **VersionCode:** `609`\n- **Commit:** [`8e2916f`](https://github.com/XiaoTong6666/Sui/commit/8e2916f2691e3c347aafbd20d2abebce8780ad06)\n- **Build time:** `1m 06s`\n\n## Assets\n\n- `Sui-v13.5.4.3_609-8e2916f-release.zip`\n- `Sui-v13.5.4.3_609-8e2916f-debug.zip`\n\n## SHA256\n\n- Release: `3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620`\n- Debug: `13c03928edfb3c03a5af3e389ec732c2c4c16be4b71ea9a066dba713bc8ff491`\n\n## Message\n\n```text\nbuild(deps): update Shizuku-API submodule, Meow (#160)\n\n```\n",
+          "size": 1632410,
           "prerelease": false
         }
       ],

@@ -4,14 +4,14 @@
   "versions": [
     {
       "timestamp": 1770354192,
-      "version": "v13.5.4.3 (608-17b6f49-release)",
-      "versionCode": 608,
-      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_608-17b6f49-release.zip",
-      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (608-17b6f49-release)`\n- **VersionCode:** `608`\n- **Commit:** [`17b6f49`](https://github.com/XiaoTong6666/Sui/commit/17b6f49901130d6d8a750f6cc3eb40a901f9e125)\n- **Build time:** `5m 14s`\n\n## Assets\n\n- `Sui-v13.5.4.3_608-17b6f49-release.zip`\n- `Sui-v13.5.4.3_608-17b6f49-debug.zip`\n\n## SHA256\n\n- Release: `b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f`\n- Debug: `14ebc3bbb3ad7cc7095a2f1918cc58f488c2b5847d1e32b343ae0ed27a9af449`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 (#166)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.3 to 9.9.4.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.3...v9.9.4)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-      "size": 1632531,
+      "version": "v13.5.4.3 (609-8e2916f-release)",
+      "versionCode": 609,
+      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_609-8e2916f-release.zip",
+      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (609-8e2916f-release)`\n- **VersionCode:** `609`\n- **Commit:** [`8e2916f`](https://github.com/XiaoTong6666/Sui/commit/8e2916f2691e3c347aafbd20d2abebce8780ad06)\n- **Build time:** `1m 06s`\n\n## Assets\n\n- `Sui-v13.5.4.3_609-8e2916f-release.zip`\n- `Sui-v13.5.4.3_609-8e2916f-debug.zip`\n\n## SHA256\n\n- Release: `3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620`\n- Debug: `13c03928edfb3c03a5af3e389ec732c2c4c16be4b71ea9a066dba713bc8ff491`\n\n## Message\n\n```text\nbuild(deps): update Shizuku-API submodule, Meow (#160)\n\n```\n",
+      "size": 1632410,
       "prerelease": false
     }
   ],
-  "version": "v13.5.4.3 (608-17b6f49-release)",
-  "versionCode": 608
+  "version": "v13.5.4.3 (609-8e2916f-release)",
+  "versionCode": 609
 }

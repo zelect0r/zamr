@@ -1,7 +1,16 @@
 {
   "id": "hypercool",
-  "timestamp": 1796945306,
+  "timestamp": 1797596302.0,
   "versions": [
+    {
+      "timestamp": 1797596302,
+      "version": "v2.6.1",
+      "versionCode": 261,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip",
+      "changelog": "\n- New: Optimize new and updated apps (dex2oat), off by default: after you turn it on, only apps installed or updated from then on are compiled, one at a time and without force, after 10 min of screen-off. It uses the Compile mode you pick, the same start limits as Auto optimize apps, and the same result notification. Failed apps are not retried, an app updated again is queued again, and turning it off clears its snapshot so the next start begins fresh.\n- New: Recent activity now shows the result of the new/updated apps optimization (App optimization (new/updated apps, auto)) separately from the weekly one, and Android's own optimizer (Optimize apps, Run now) logs its result too when it finishes, fails or is stopped.\n- New: Android's own optimizer in Optimize apps: Run now starts the dexopt job Android runs by itself while idle and charging (`pm art dexopt-packages -r bg-dexopt`, or `cmd package bg-dexopt-job` on older ROMs), and Clean old files runs `pm art cleanup` to remove compiled files Android no longer needs. They show only when the ROM supports them, stop at 48 °C, at 15% battery without a charger, under 1 GB free storage or after 3 hours, and do not run alongside Optimize apps.\n- New: Smart charge below 80%: on phones with the `smart_chg` switch (Xiaomi), Bypass Charging uses it again whenever the battery is under 80%, instead of staying on `mtbf_current`.\n- Changed: Faster WebUI start: slow readings (idle drain, refresh rates, Monet) run in the background so the page can be tapped right away, and the last idle drain shows at once from cache.\n\n",
+      "size": 950499,
+      "prerelease": false
+    },
     {
       "timestamp": 1796945306,
       "version": "v2.6.0",
@@ -9,8 +18,7 @@
       "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
       "changelog": "\n- New: Apply now in the bottom bar applies the settings that can change live, without a reboot: CPU/GPU caps, refresh rate, Heat guard, Cooler charging and Bypass Charging, the screen-off and battery keepers, app lists and buckets, Doze and the other ROM settings. Turning a cap off puts the stock limits back first. Settings that only apply at boot still say \"Restart to apply\".\n- New: Extra logging props off clears more switches: MIUI/HyperOS log levels and debug toggles, vendor kernel/RIL/modem logging, traced perf, StrictMode and ANR reporting.\n- Changed: The Apply now texts are translated in every WebUI language.\n- Fixed: Adaptive refresh rate no longer drops to an auto 30 Hz idle rate, which blanked the screen on some panels.\n- Fixed: The unsaved-changes text in the bottom bar no longer collides with the Save button.\n\n",
       "size": 919483,
-      "prerelease": false,
-      "sha256": "sha256:147757a1dca1fcc05b04fa2f39dadfc4034de4984c5d94655cbd479023804709"
+      "prerelease": false
     },
     {
       "timestamp": 1796878279,
@@ -301,6 +309,6 @@
       "prerelease": false
     }
   ],
-  "version": "v2.6.0",
-  "versionCode": 260
+  "version": "v2.6.1",
+  "versionCode": 261
 }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797626307.9166095
+    "timestamp": 1797630978.2140582
   },
   "modules": [
     {
@@ -8756,8 +8756,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.1",
-      "versionCode": 71,
+      "version": "v0.7.2",
+      "versionCode": 72,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -8770,7 +8770,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 11385509,
+      "size": 11372980,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8790,6 +8790,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797630518,
+          "version": "v0.7.2",
+          "versionCode": 72,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.2/big_brother-v0.7.2.apk.zip",
+          "changelog": "## What's Changed\n* Prepare reproducible builds and Fastlane metadata for F-Droid by @lihenggui in https://github.com/lihenggui/bigbrother/pull/327\n* Read app directories through PID 1 on removal and preserve net_names coverage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/328\n* Release v0.7.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/329\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.1...v0.7.2",
+          "size": 11372980,
+          "prerelease": false
+        },
         {
           "timestamp": 1797525349,
           "version": "v0.7.1",
@@ -9549,8 +9558,8 @@
     {
       "id": "rkp-mfr-auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.4.9-canary-12d325e-b213",
-      "versionCode": 2147483647,
+      "version": "v0.4.9-canary-3a2bfae-b232",
+      "versionCode": 4932232,
       "author": "Najip",
       "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
       "added": 1797103924,
@@ -9562,7 +9571,7 @@
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 576920,
+      "size": 576919,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -9584,12 +9593,12 @@
       },
       "versions": [
         {
-          "timestamp": 1797486039,
-          "version": "v0.4.9-canary-12d325e-b213",
-          "versionCode": 2147483647,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-12d325e-b213/rkp-mfr-auto-canary-v0.4.9-12d325e.zip",
-          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-12d325e\nversionCode: 1799958099\ncommit: 12d325eb7603433ea80a25674e57b2c07c154bbf\n",
-          "size": 576920,
+          "timestamp": 1797629926,
+          "version": "v0.4.9-canary-3a2bfae-b232",
+          "versionCode": 4932232,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-3a2bfae-b232/rkp-mfr-auto-canary-v0.4.9-3a2bfae.zip",
+          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-3a2bfae\nversionCode: 1799960497\ncommit: 3a2bfae795173e352c6e1fb74e8bf4dc5b1e5e9b\n",
+          "size": 576919,
           "prerelease": true
         },
         {

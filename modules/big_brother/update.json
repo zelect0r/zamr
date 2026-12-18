@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1797630518,
+      "version": "v0.7.2",
+      "versionCode": 72,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.2/big_brother-v0.7.2.apk.zip",
+      "changelog": "## What's Changed\n* Prepare reproducible builds and Fastlane metadata for F-Droid by @lihenggui in https://github.com/lihenggui/bigbrother/pull/327\n* Read app directories through PID 1 on removal and preserve net_names coverage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/328\n* Release v0.7.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/329\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.1...v0.7.2",
+      "size": 11372980,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797525349,
       "version": "v0.7.1",
       "versionCode": 71,
@@ -112,6 +121,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.1",
-  "versionCode": 71
+  "version": "v0.7.2",
+  "versionCode": 72
 }

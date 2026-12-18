@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797604344.6790106
+    "timestamp": 1797607233.9277372
   },
   "modules": [
     {
@@ -4408,8 +4408,8 @@
     {
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
-      "version": "v53",
-      "versionCode": 53000,
+      "version": "v54",
+      "versionCode": 54000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
       "description": "A comprehensive suite designed to help apps remain compatible with compromised environments ",
       "added": 1792260970,
@@ -4424,7 +4424,7 @@
       "support": "https://t.me/MeowDump",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 4402574,
+      "size": 4496287,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -4451,9 +4451,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797605493,
+          "version": "v54",
+          "versionCode": 54000,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v54/v54-Integrity-Box-18-12-2026.zip",
+          "changelog": "> Note: Make sure to install any meta module if you want to use built-in ad blocker. [Magisk users don't need this.]",
+          "size": 4496287,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797235914,
           "version": "v53",
-          "versionCode": 53000,
+          "versionCode": 53,
           "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v53/v53-Integrity-Box-14-12-2026.zip",
           "changelog": "- Full rebase over previous build \r\n\r\n- Updated built-in Tricky Store and fixed bootloops on some ROMs caused by it.\r\n\r\n- Added support for spoofing attestation props.\r\n\r\n- Switched to github pixel prop downloader\r\n\r\n- Reworked several parts of PIF with a bunch of fixes and improvements.\r\n\r\n- Added an option to reset the current PIF configuration.\r\n\r\n- Fixed conflicts between the built-in host blocker and some third-party ad-blocking modules.\r\n\r\n- Dropped support for `custom.pif.prop`, `custom.pif.json`, `pif.prop`, and `pif.json`. These legacy configuration formats are no longer supported.",
           "size": 4402574,

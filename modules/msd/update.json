@@ -1,16 +1,24 @@
 {
   "id": "msd",
-  "timestamp": 1796180881.0,
+  "timestamp": 1797557930.0,
   "versions": [
+    {
+      "timestamp": 1797557930,
+      "version": "v2.9",
+      "versionCode": 133376,
+      "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.9/MSD-2.9-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use MSD.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because MSD is installed as a privileged system app.\r\n",
+      "size": 3891023,
+      "prerelease": false
+    },
     {
       "timestamp": 1796180881,
       "version": "v2.8",
-      "versionCode": 133120,
+      "versionCode": 28,
       "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
       "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use MSD.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because MSD is installed as a privileged system app.\r\n",
       "size": 3873857,
-      "prerelease": false,
-      "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
+      "prerelease": false
     },
     {
       "timestamp": 1795223224,
@@ -292,6 +300,6 @@
       "prerelease": false
     }
   ],
-  "version": "v2.8",
-  "versionCode": 133120
+  "version": "v2.9",
+  "versionCode": 133376
 }

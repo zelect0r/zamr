@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797557638.4132519
+    "timestamp": 1797560931.4237747
   },
   "modules": [
     {
@@ -1339,8 +1339,8 @@
     {
       "id": "msd",
       "name": "MSD",
-      "version": "v2.8",
-      "versionCode": 133120,
+      "version": "v2.9",
+      "versionCode": 133376,
       "author": "chenxiaolong",
       "description": "Emulate mass storage devices over USB",
       "added": 1785000000,
@@ -1353,7 +1353,7 @@
       "homepage": "https://github.com/chenxiaolong/MSD",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 3873857,
+      "size": 3891023,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -1373,14 +1373,22 @@
       },
       "versions": [
         {
+          "timestamp": 1797557930,
+          "version": "v2.9",
+          "versionCode": 133376,
+          "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.9/MSD-2.9-release.zip",
+          "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use MSD.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because MSD is installed as a privileged system app.\r\n",
+          "size": 3891023,
+          "prerelease": false
+        },
+        {
           "timestamp": 1796180881,
           "version": "v2.8",
-          "versionCode": 133120,
+          "versionCode": 28,
           "zipUrl": "https://github.com/chenxiaolong/MSD/releases/download/v2.8/MSD-2.8-release.zip",
           "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use MSD.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because MSD is installed as a privileged system app.\r\n",
           "size": 3873857,
-          "prerelease": false,
-          "sha256": "sha256:2260bcfd757ad7dcf4b909b234965f3c830db60e596f6d0a4d52f0f6d45e2574"
+          "prerelease": false
         },
         {
           "timestamp": 1795223224,
@@ -11294,8 +11302,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10226",
-      "versionCode": 10226,
+      "version": "v0.7.0-10228",
+      "versionCode": 10228,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -11307,7 +11315,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 4395517,
+      "size": 4613785,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -11330,9 +11338,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797559480,
+          "version": "v0.7.0-10228",
+          "versionCode": 10228,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50205328136/YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10228`\n- Version code: `10228`\n- Ref: `main`\n- Commit: `a8c1cf16fea70010bd18138bf1933aa25a398311`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/50205328136\n",
+          "size": 4613785,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797479594,
-          "version": "v0.7.0-10226",
-          "versionCode": 10226,
+          "version": "ci-49970657825",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49970657825/YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10226`\n- Version code: `10226`\n- Ref: `main`\n- Commit: `99f5385d3e22d64c2739760542adebd8f4adb9b5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49970657825\n",
           "size": 4395517,

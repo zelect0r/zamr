@@ -3,6 +3,15 @@
   "timestamp": 1797109574.0,
   "versions": [
     {
+      "timestamp": 1797714736,
+      "version": "v0.1.24",
+      "versionCode": 124,
+      "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip",
+      "changelog": "## What's Changed\n* Rewrite DNS-over-HTTPS queries in place inside decrypted connections by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/171\n* Use xt_bpf maps for root-mode packet and DNS capture by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/173\n* Harden DoH filtering and xt_bpf fallback edge cases by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/181\n* Update Russian translation and add Russian README/SECURITY by @tommynok in https://github.com/lihenggui/ADBlocker/pull/184\n* Improve filters subscriptions, exclusions inspection, and activity app filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/185\n* Make pause and resume respond immediately without redundant app reloads by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/186\n\n## New Contributors\n* @tommynok made their first contribution in https://github.com/lihenggui/ADBlocker/pull/184\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.23...v0.1.24",
+      "size": 24416106,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797452970,
       "version": "v0.1.23",
       "versionCode": 123,
@@ -211,6 +220,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.1.23",
-  "versionCode": 123
+  "version": "v0.1.24",
+  "versionCode": 124
 }

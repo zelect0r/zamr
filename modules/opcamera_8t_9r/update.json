@@ -7,7 +7,7 @@
       "version": "v1.2.2",
       "versionCode": 122,
       "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.2/OPCamera-v1.2.2-8T-9R.zip",
-      "changelog": "## Changelog\n\n- Fix camera handoff between applications by releasing the camera immediately on pause and waiting for system camera availability before reopening the device and starting the preview, replacing the Lens-specific fixed delay.\n- Include missing commits in release changelogs. ([4412684](https://github.com/juliazero/OPCamera-8t-9r/commit/441268415aee7669b7b62ed70ba48006ee1f227d))\n- Fix camera handoff using system availability callbacks. ([23a6cf0](https://github.com/juliazero/OPCamera-8t-9r/commit/23a6cf0199c8c0f5f0eb18f19a9e1c220ce7ee09))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+      "changelog": "## Changelog\r\n\r\nFix camera handoff between applications by releasing the camera immediately on pause and waiting for system camera availability before reopening the device and starting the preview, replacing the Lens-specific fixed delay.\r\n\r\n- Include missing commits in release changelogs. ([4412684](https://github.com/juliazero/OPCamera-8t-9r/commit/441268415aee7669b7b62ed70ba48006ee1f227d))\r\n- Fix camera handoff using system availability callbacks. ([23a6cf0](https://github.com/juliazero/OPCamera-8t-9r/commit/23a6cf0199c8c0f5f0eb18f19a9e1c220ce7ee09))\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
       "size": 348115694,
       "prerelease": false
     },

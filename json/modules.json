@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797705180.6520956
+    "timestamp": 1797715726.7994041
   },
   "modules": [
     {
@@ -6940,7 +6940,7 @@
           "version": "v1.2.2",
           "versionCode": 122,
           "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.2/OPCamera-v1.2.2-8T-9R.zip",
-          "changelog": "## Changelog\n\n- Fix camera handoff between applications by releasing the camera immediately on pause and waiting for system camera availability before reopening the device and starting the preview, replacing the Lens-specific fixed delay.\n- Include missing commits in release changelogs. ([4412684](https://github.com/juliazero/OPCamera-8t-9r/commit/441268415aee7669b7b62ed70ba48006ee1f227d))\n- Fix camera handoff using system availability callbacks. ([23a6cf0](https://github.com/juliazero/OPCamera-8t-9r/commit/23a6cf0199c8c0f5f0eb18f19a9e1c220ce7ee09))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+          "changelog": "## Changelog\r\n\r\nFix camera handoff between applications by releasing the camera immediately on pause and waiting for system camera availability before reopening the device and starting the preview, replacing the Lens-specific fixed delay.\r\n\r\n- Include missing commits in release changelogs. ([4412684](https://github.com/juliazero/OPCamera-8t-9r/commit/441268415aee7669b7b62ed70ba48006ee1f227d))\r\n- Fix camera handoff using system availability callbacks. ([23a6cf0](https://github.com/juliazero/OPCamera-8t-9r/commit/23a6cf0199c8c0f5f0eb18f19a9e1c220ce7ee09))\r\n\r\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\r\n",
           "size": 348115694,
           "prerelease": false
         },
@@ -8508,8 +8508,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.23",
-      "versionCode": 123,
+      "version": "v0.1.24",
+      "versionCode": 124,
       "author": "Mercury Li",
       "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS",
       "added": 1797103924,
@@ -8523,7 +8523,7 @@
       "homepage": "https://github.com/lihenggui/ADBlocker",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 24071518,
+      "size": 24416106,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8541,6 +8541,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/adblocker/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797714736,
+          "version": "v0.1.24",
+          "versionCode": 124,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip",
+          "changelog": "## What's Changed\n* Rewrite DNS-over-HTTPS queries in place inside decrypted connections by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/171\n* Use xt_bpf maps for root-mode packet and DNS capture by @My-Responsitories in https://github.com/lihenggui/ADBlocker/pull/173\n* Harden DoH filtering and xt_bpf fallback edge cases by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/181\n* Update Russian translation and add Russian README/SECURITY by @tommynok in https://github.com/lihenggui/ADBlocker/pull/184\n* Improve filters subscriptions, exclusions inspection, and activity app filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/185\n* Make pause and resume respond immediately without redundant app reloads by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/186\n\n## New Contributors\n* @tommynok made their first contribution in https://github.com/lihenggui/ADBlocker/pull/184\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.23...v0.1.24",
+          "size": 24416106,
+          "prerelease": false
+        },
         {
           "timestamp": 1797452970,
           "version": "v0.1.23",
@@ -8756,8 +8765,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.2",
-      "versionCode": 72,
+      "version": "v0.7.3",
+      "versionCode": 73,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -8770,7 +8779,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 11372980,
+      "size": 11381856,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8790,6 +8799,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797712400,
+          "version": "v0.7.3",
+          "versionCode": 73,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.3/big_brother-v0.7.3.apk.zip",
+          "changelog": "## What's Changed\n* Allow photos and videos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/331\n* Reconcile stale runtime-permission app op modes on Android 15+ by @lihenggui in https://github.com/lihenggui/bigbrother/pull/333\n* Release v0.7.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/334\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.2...v0.7.3",
+          "size": 11381856,
+          "prerelease": false
+        },
         {
           "timestamp": 1797630518,
           "version": "v0.7.2",

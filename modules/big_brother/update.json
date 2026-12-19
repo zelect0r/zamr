@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1797712400,
+      "version": "v0.7.3",
+      "versionCode": 73,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.3/big_brother-v0.7.3.apk.zip",
+      "changelog": "## What's Changed\n* Allow photos and videos while isolating storage by @lihenggui in https://github.com/lihenggui/bigbrother/pull/331\n* Reconcile stale runtime-permission app op modes on Android 15+ by @lihenggui in https://github.com/lihenggui/bigbrother/pull/333\n* Release v0.7.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/334\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.2...v0.7.3",
+      "size": 11381856,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797630518,
       "version": "v0.7.2",
       "versionCode": 72,
@@ -121,6 +130,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.2",
-  "versionCode": 72
+  "version": "v0.7.3",
+  "versionCode": 73
 }

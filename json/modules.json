@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797748302.2648973
+    "timestamp": 1797768199.2615712
   },
   "modules": [
     {
@@ -7262,8 +7262,8 @@
     {
       "id": "nyazygoisk",
       "name": "NyaZygisk",
-      "version": "v2.7",
-      "versionCode": 27,
+      "version": "v2.7.0",
+      "versionCode": 270,
       "author": "JingMatrix, NkBe",
       "description": "Zygote injection with ptrace.",
       "added": 1796717065,
@@ -7275,7 +7275,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 2035835,
+      "size": 2154342,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7298,6 +7298,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/nyazygoisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797759674,
+          "version": "v2.7.0",
+          "versionCode": 270,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.0/NyaZygisk-v2.7.0-461-release.zip",
+          "changelog": "Changes since v2.7:\n\n### Mount Isolation Subsystem (`v2.7.0` Highlight, #99)\n\n* **CleanNs-only mount isolation (zero `umount2()` in Zygote):** removes direct `umount2()` execution inside Zygote (`unmount.cpp`, `abort_zygote_unmount()`, and `MountNamespace::Root` deleted), leaving zero `mount`/`umount`/`umount2` imports, relocations, or raw syscalls in `libzygisk.so` across all 4 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `riscv64`).\n* **Persistent `nsdaemon` with non-blocking auto-respawn:** replaces on-demand `/proc/1/mountinfo` diffing and per-refresh fork helpers with a persistent `nsdaemon` watching `/proc/self/mountinfo` (`POLLERR|POLLPRI`) to continuously detach propagated root and module mounts inside the pinned `Clean` namespace. If `nsdaemon` exits unexpectedly, `zygiskd` continues serving the pinned `Clean` FD immediately and triggers a single-flight, rate-limited background respawn directly into that pinned `Clean` namespace via `execveat(AT_EMPTY_PATH)` on a pre-opened executable FD (working even after `/data/adb/modules` is detached).\n* **Full mount propagation, overlayfs & loop-device coverage:** enforces explicit `MS_SLAVE | MS_REC` propagation isolation inside `Clean`/`nsdaemon`, parses Linux 6.8+ overlayfs super-options (`lowerdir+`/`datadir+` with octal path unescaping), tracks `/data/adb` loop mounts across both `/dev/block/loop*` and `/dev/loop*`, and maintains KernelSU `kernel_umount` takeover (`managedFeatures=kernel_umount`).\n* **Daemon-side child-zygote FD guard & cross-zygote `UnshareLock`:** moves child-zygote open-FD conflict detection to `zygiskd` (reading `/proc/<pid>/task/<pid>/mountinfo` to prevent `ENOENT` in subsequent `ForkCommon()` calls without touching tgid-level `mountinfo`) and adds `AcquireUnshareLock` (`flock` on `<TMP_PATH>/.ul`) to serialize early `zygote64`/`zygote32` `unshare(CLONE_NEWNS)` calls.\n* **Dual `unshare`/`setresgid` PLT hooks & early mount-init JNI hooks:** pairs a soft-required `setresgid` PLT hook with `unshare` so `webview_zygote` (UID 1053), isolated processes (UID 99000–99999), and `MOUNT_EXTERNAL_NONE` switch into `Clean` before dropping privileges, adds Zygote early mount-init JNI hooks (`nativeUnmountStorageOnInit`/`nativeInitNativeState`), scrubs Bionic's per-thread `mntbuf` (`mntent_strings[BUFSIZ]`) via portable `fmemopen` + `getmntent`, honors `FORCE_DENYLIST_UNMOUNT` even for root/manager apps, and modernizes loader mount IPC and guards with C++23 RAII.\n\n### Stealth & Hardening\n\n* **Restricted workdir & zero-path abstract IPC sockets:** relocates the runtime work directory and WebUI configuration from `/data/system_de/nyazygisk` to `/data/system_de/0/.nz` (`0700 root:root system_file`) with single-file legacy cleanup (`cleanup.sh`) on install and uninstall. Configuration is read solely by root daemon/ptracer and forwarded to `libzygisk.so` as config bits, while daemon (`cp32`/`cp64`) and monitor control IPC move to workdir-hash-named abstract UNIX sockets (`nz_cp32_<hash>`, `nz_cp64_<hash>`, `nz_mo_<hash>`) with no socket paths exposed in `/proc/net/unix`.\n* **In-memory trace scrubbing & daemon cmdline hiding:** stores the workdir XOR-folded in memory, decodes into stack buffers wiped immediately after use, removes plaintext `libzygisk.so` and config-path literals from `.rodata` via compile-time `ObfuscatedString`, renames internal abstract sockets to neutral identifiers, and hides `zygiskd` arguments using `PR_SET_MM_ARG_START`/`ARG_END`.\n\n### Rust Monitor, Init Lifecycle Bridge & Compatibility\n\n* **Single-threaded Rust `zygiskd` monitor & boot stages:** migrates boot stages and monitor control (`monitor`, `stage`, `ctl`, `status`) into single-threaded Rust `zygiskd`, slimming `zygisk-ptrace` into a trace-only injector and dropping legacy v2.6 `ctl` detach and `execv` shim paths.\n* **Rewritten PLT/GOT `init` bridge & cooperative bootstrap deadline (#89, #91):** rewrites the resident `init_agent=1` bridge with Android APS2 (`DT_ANDROID_REL`/`RELA`) SLEB128 decoding, full `exec*` family coverage, `pidfd_open` + `epoll` Zygote exit tracking (removing PID 1 `wait*` hooks, with `kill(pid, 0)` fallback on pre-5.3 kernels), `MissedZygoteWatch` automatic `ptrace` fallback, and a 4-second cooperative `BOOTSTRAP_DEADLINE` with `RemoteMutationGuard` to safely restore PID 1 state if arming stalls.\n* **Linux 3.4–3.16 kernel compatibility (#93):** adds unlinked `system_file`-labeled file fallback when `memfd_create` is unavailable (including `spoof_module_maps()` anonymization), gracefully handles `EINVAL` for `PTRACE_O_EXITKILL` and `PTRACE_O_TRACESECCOMP`, and falls back from `process_vm_readv`/`writev` to `/proc/<pid>/mem` and `PTRACE_PEEKDATA`/`POKEDATA`.\n* **Android 16/17 `solist`, GrapheneOS 17 QPR2 & ZN/linker fixes:** fixes `solist` heuristic offset resolution on Android 16+ devices without vDSO and 32-bit layouts with transactional initialization and guarded `munmap`, adds GrapheneOS 17 QPR2 Zygote JNI hook variants, fixes `ZN_OTHER` FD passing payload alignment / target default linker namespace / race-free staged FDs, fixes custom linker `dl_iterate_phdr` ordering (emitting system phdrs before custom images and reporting real ZN module paths), drops the `www.` subdomain from `nkbe.top` URLs, and removes the unreferenced standalone linker test harness.\n",
+          "size": 2154342,
+          "prerelease": false
+        },
         {
           "timestamp": 1796574339,
           "version": "v2.7",

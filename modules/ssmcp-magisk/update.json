@@ -3,6 +3,15 @@
   "timestamp": 1797072297,
   "versions": [
     {
+      "timestamp": 1797791881,
+      "version": "v0.29.0",
+      "versionCode": 290,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.0/ssmcp-magisk-arm64-with-app.zip",
+      "changelog": "# SSMCP v0.29.0\n\n- Add explicit account-owned Windows CMD/PowerShell terminal support and typed terminal configuration, with separate owner and ordinary OAuth profiles.\n- Save a resource and its mount atomically; preserve complete terminal results across HTTP connection closure without replaying a command.\n- Add Android mobile confirmation login, opt-in PIN/biometric app lock, and authenticated one-click Android MCP setup.\n- Simplify installer entry points and expand isolated native Windows, Meter OAuth, and configuration regression coverage.\n\nRelease binaries and installer verification are built from the immutable version tag. Android app version remains independently managed at 0.2.11.\n",
+      "size": 12095523,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797448521,
       "version": "v0.28.1",
       "versionCode": 281,
@@ -445,6 +454,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.28.1",
-  "versionCode": 281
+  "version": "v0.29.0",
+  "versionCode": 290
 }

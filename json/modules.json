@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797792727.2295082
+    "timestamp": 1797805928.9594054
   },
   "modules": [
     {
@@ -6900,8 +6900,8 @@
     {
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
-      "version": "v1.2.2",
-      "versionCode": 122,
+      "version": "v1.2.3",
+      "versionCode": 123,
       "author": "OnePlus / DerpFest contributors / juliazero",
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
@@ -6917,7 +6917,7 @@
       "license": "Proprietary",
       "verified": true,
       "support": "https://github.com/juliazero/OPCamera-source/issues",
-      "size": 348115694,
+      "size": 348113230,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -6935,6 +6935,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/opcamera_8t_9r/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797804690,
+          "version": "v1.2.3",
+          "versionCode": 123,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.3/OPCamera-v1.2.3-8T-9R.zip",
+          "changelog": "## Changelog\n\n- Adapt Pro controls and animate orientation changes. ([d0481ab](https://github.com/juliazero/OPCamera-8t-9r/commit/d0481abb383db812a6cc8441244f59549173603c))\n- Modernize camera shortcuts with adaptive Material You icons. ([babc626](https://github.com/juliazero/OPCamera-8t-9r/commit/babc6264a48e1b89725cc68e68bcf2f6fb871e78))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+          "size": 348113230,
+          "prerelease": false
+        },
         {
           "timestamp": 1797523858,
           "version": "v1.2.2",
@@ -12981,9 +12990,18 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/opcamera_6_6t/track.json"
       },
       "readme": "https://raw.githubusercontent.com/juliazero/OPCamera-6-6t/main/README.md",
-      "version": "v1.1.1",
-      "versionCode": 111,
+      "version": "v1.1.2",
+      "versionCode": 112,
       "versions": [
+        {
+          "timestamp": 1797804729,
+          "version": "v1.1.2",
+          "versionCode": 112,
+          "zipUrl": "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.1.2/OPCamera-v1.1.2-6-6T.zip",
+          "changelog": "## Changelog\n\n- Generate release changelogs automatically from commits. ([6f6dd46](https://github.com/juliazero/OPCamera-6-6t/commit/6f6dd463be32c82d8400b005dd009f27152dfa17))\n- Polish Pro controls, histogram, timelapse zoom and Lens transitions. ([7c8c340](https://github.com/juliazero/OPCamera-6-6t/commit/7c8c3406b47a0a04b55d2573424fcd218e6899ba))\n- Reconcile preview state after camera switches and explicit stops. ([462f83e](https://github.com/juliazero/OPCamera-6-6t/commit/462f83e39f4b9e4a0a9de32adc3573c4bd2a8233))\n- Modernize camera shortcuts with adaptive Material You icons. ([d098f04](https://github.com/juliazero/OPCamera-6-6t/commit/d098f040a666bc11fbb3b1090b683075d28f245e))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-6-6t/blob/main/README.md#installation)\n",
+          "size": 154471432,
+          "prerelease": false
+        },
         {
           "timestamp": 1797522840,
           "version": "v1.1.1",
@@ -13057,7 +13075,7 @@
           "prerelease": true
         }
       ],
-      "size": 154470333
+      "size": 154471432
     }
   ]
 }

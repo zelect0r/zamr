@@ -3,6 +3,15 @@
   "timestamp": 1797256984.0,
   "versions": [
     {
+      "timestamp": 1797804690,
+      "version": "v1.2.3",
+      "versionCode": 123,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.3/OPCamera-v1.2.3-8T-9R.zip",
+      "changelog": "## Changelog\n\n- Adapt Pro controls and animate orientation changes. ([d0481ab](https://github.com/juliazero/OPCamera-8t-9r/commit/d0481abb383db812a6cc8441244f59549173603c))\n- Modernize camera shortcuts with adaptive Material You icons. ([babc626](https://github.com/juliazero/OPCamera-8t-9r/commit/babc6264a48e1b89725cc68e68bcf2f6fb871e78))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+      "size": 348113230,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797523858,
       "version": "v1.2.2",
       "versionCode": 122,
@@ -165,6 +174,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.2.2",
-  "versionCode": 122
+  "version": "v1.2.3",
+  "versionCode": 123
 }

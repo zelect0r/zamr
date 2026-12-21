@@ -4,11 +4,11 @@
   "versions": [
     {
       "timestamp": 1797443227,
-      "version": "1.243 (243-f6a23c0-release)",
+      "version": "1.243 (243-7a05558-release)",
       "versionCode": 243,
-      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v243/FuseHide-1.243_243-f6a23c0-release.zip",
-      "changelog": "# FuseHide 1.243\n\n- **Version:** `1.243`\n- **VersionCode:** `243`\n- **Commit:** [`f6a23c0`](https://github.com/XiaoTong6666/FuseHide/commit/f6a23c0a89389e8da7e70f3d75aa7a5026160c32)\n- **Build time:** `8m 09s`\n\n## Assets\n\n- `FuseHide_v243.apk`\n- `FuseHide_Debug_v243.apk`\n- `FuseHide-1.243_243-f6a23c0-release.zip`\n\n## SHA256\n\n- Release: `371000dd0b9ad442b15717928b0a0f3e7e91466f881b1cf5cbefc245dca51eb6`\n- Debug: `00e8cac97a7d306a14d16a54588c0f6e86194cf34676f47a4acdb30e2600372c`\n- Zygisk release: `371000dd0b9ad442b15717928b0a0f3e7e91466f881b1cf5cbefc245dca51eb6`\n\n## Message\n\n```text\nbuild(deps): update uihelper and shrink debug APKs, Meow\n\n```\n",
-      "size": 12117213,
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v243/FuseHide-1.243_243-7a05558-release.zip",
+      "changelog": "# FuseHide 1.243\n\n- **Version:** `1.243`\n- **VersionCode:** `243`\n- **Commit:** [`7a05558`](https://github.com/XiaoTong6666/FuseHide/commit/7a055587d3a84e4d6c7c72afb5c5ff576e1d141c)\n- **Build time:** `8m 31s`\n\n## Assets\n\n- `FuseHide_v243.apk`\n- `FuseHide_Debug_v243.apk`\n- `FuseHide-1.243_243-7a05558-release.zip`\n\n## SHA256\n\n- Release: `b8f0d20065e09f58218cd677070a12e2d86d637a646eeb7eb8fdb13da4f79053`\n- Debug: `b4ec7fda1094c2d5fa2ae12deefb0e19cace204ca990d12efe42f88f898c5c55`\n- Zygisk release: `b8f0d20065e09f58218cd677070a12e2d86d637a646eeb7eb8fdb13da4f79053`\n\n## Message\n\n```text\nbuild(deps): update uihelper and shrink debug APKs, Meow\n\n```\n",
+      "size": 12801393,
       "prerelease": false
     },
     {
@@ -579,6 +579,6 @@
       "prerelease": false
     }
   ],
-  "version": "1.243 (243-f6a23c0-release)",
+  "version": "1.243 (243-7a05558-release)",
   "versionCode": 243
 }

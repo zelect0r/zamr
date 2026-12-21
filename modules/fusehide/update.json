@@ -4,10 +4,10 @@
   "versions": [
     {
       "timestamp": 1797443227,
-      "version": "1.243 (243-fecc1d8-release)",
+      "version": "1.243 (243-a2bb50c-release)",
       "versionCode": 243,
-      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v243/FuseHide-1.243_243-fecc1d8-release.zip",
-      "changelog": "# FuseHide 1.243\n\n- **Version:** `1.243`\n- **VersionCode:** `243`\n- **Commit:** [`fecc1d8`](https://github.com/XiaoTong6666/FuseHide/commit/fecc1d8ce9800736eb629b68ef5728535cd9e0c6)\n- **Build time:** `6m 13s`\n\n## Assets\n\n- `FuseHide_v243.apk`\n- `FuseHide_Debug_v243.apk`\n- `FuseHide-1.243_243-fecc1d8-release.zip`\n\n## SHA256\n\n- Release: `45633c9e96821dbfef604a64801eed44c82a8d424050de1ea58e37b348546342`\n- Debug: `4c23cc2929f6dac7f6709d2b178ebca094f7291bab120629fd52dfd6a2f68994`\n- Zygisk release: `45633c9e96821dbfef604a64801eed44c82a8d424050de1ea58e37b348546342`\n\n## Message\n\n```text\nbuild(deps): update uihelper and shrink debug APKs, Meow\n\n```\n",
+      "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v243/FuseHide-1.243_243-a2bb50c-release.zip",
+      "changelog": "# FuseHide 1.243\n\n- **Version:** `1.243`\n- **VersionCode:** `243`\n- **Commit:** [`a2bb50c`](https://github.com/XiaoTong6666/FuseHide/commit/a2bb50cfede7a8e28812e9dc0d68d65600187226)\n- **Build time:** `6m 47s`\n\n## Assets\n\n- `FuseHide_v243.apk`\n- `FuseHide_Debug_v243.apk`\n- `FuseHide-1.243_243-a2bb50c-release.zip`\n\n## SHA256\n\n- Release: `a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938`\n- Debug: `36ab140f3811751cd95f8a7e9d80cfa9db4661d3fa7a0fe63272e8766b16c978`\n- Zygisk release: `a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938`\n\n## Message\n\n```text\nbuild(deps): update uihelper and shrink debug APKs, Meow\n\n```\n",
       "size": 12801393,
       "prerelease": false
     },
@@ -579,6 +579,6 @@
       "prerelease": false
     }
   ],
-  "version": "1.243 (243-fecc1d8-release)",
+  "version": "1.243 (243-a2bb50c-release)",
   "versionCode": 243
 }

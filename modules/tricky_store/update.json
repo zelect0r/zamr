@@ -5,7 +5,7 @@
     {
       "timestamp": 1787691399,
       "version": "v3.1.0",
-      "versionCode": 310,
+      "versionCode": 172,
       "zipUrl": "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.1.0/Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip",
       "changelog": "## Commits\n\n- app: Bump to v3.1.0 (41383f5)\n- logging: Skip logging if logd is unavailable (2696256)\n- module: Point updateJson at main branch (aee57b1)\n- workflows: Fix changelog publish for releases (a8c6963)\n- build(deps): bump agp from 9.3.1 to 9.3.2 (#79) (40e2a00)\n- build(deps): bump gradle-wrapper from 9.7.0 to 9.7.1 (#80) (a8cd945)\n- KeyBoxUtils: Handle ECDSA algorithm alternate name from parseKeyPair (#81) (9096730)\n- app: Reformat kotlin files (f76aac0)\n- interceptors: Pad forged keygen replies to real keygen latency (6361112)\n- interceptors: Forward grant and updateSubcomponent flows for real keys to the real keystore (3f4faae)\n- module: Simplify conflicting module removal and version display (#77) (2445fa7)\n- module: Remove conflicting TEEsim module during install (#76) (bc77356)\n- interceptors: Forward non-attestation keys to real keystore in GENERATE mode (#71) (05cc7a3)\n- androidUtils: resolve attestation versions from active KeyMint backend (#69) (82d51b6)\n- interceptors: Drop dead Parcel from keystore interceptors (430de8c)\n- build(deps): bump gradle-wrapper from 9.6.1 to 9.7.0 (#72) (ce97463)\n- build(deps): bump gradle/actions from 6.2.0 to 6.3.0 (#70) (a28cb31)\n\n## Closed issues\n\n- #78 Failure to generate full EC chain (RSA fine)\n- #75 New issue TEE in latest Duck Detector\n- #74 New issue TEE in latest Duck Detector\n\n## Opened issues\n\n- #73 tee伪造问题\n\n**Full Changelog**: https://github.com/beakthoven/TrickyStoreOSS/compare/v3.0.0...v3.1.0\n",
       "size": 1289252,
@@ -49,5 +49,5 @@
     }
   ],
   "version": "v3.1.0",
-  "versionCode": 310
+  "versionCode": 172
 }

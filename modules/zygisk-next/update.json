@@ -5,7 +5,7 @@
     {
       "timestamp": 1794069352,
       "version": "v1.5.3",
-      "versionCode": 153,
+      "versionCode": 880,
       "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
       "changelog": "---\r\n\r\n- 适配 Android 17 QPR3\r\n- 修复一些死锁问题\r\n- 修复 16KB 页面兼容问题\r\n- 修复其他问题\r\n\r\n---\r\n\r\n- Added support for Android 17 QPR3\r\n- Fixed some deadlock issues\r\n- Fixed compatibility with 16 KB page sizes\r\n- Fixed some other issues\r\n\r\n---\r\n\r\nSHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
       "size": 6638473,
@@ -40,5 +40,5 @@
     }
   ],
   "version": "v1.5.3",
-  "versionCode": 153
+  "versionCode": 880
 }

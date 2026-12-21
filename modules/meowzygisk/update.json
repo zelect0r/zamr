@@ -5,7 +5,7 @@
     {
       "timestamp": 1796885007,
       "version": "Beta-R1",
-      "versionCode": 1,
+      "versionCode": 4000,
       "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
       "changelog": "This is an early test release. Please try it out and report any bugs, issues, or unexpected behaviour you encounter.\r\n\r\nYour feedback is important in helping me identify and fix potential issues before the final stable release.\r\n\r\nPlease include relevant logs and steps to reproduce the issue when reporting a bug.\r\n\r\nThank you for helping test!",
       "size": 702664,
@@ -50,5 +50,5 @@
     }
   ],
   "version": "Beta-R1",
-  "versionCode": 1
+  "versionCode": 4000
 }

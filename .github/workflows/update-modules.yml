@@ -182,4 +182,18 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add json/modules.json json/modules.sig modules .github/update_urls.py
           git commit -m "Update module releases"
-          git push
+
+          # Several runs can finish around the same time (schedule/manual).
+          # If another run pushed first, drop this commit and let the next run
+          # recompute+publish on top of the latest main. This avoids rebase
+          # conflicts and keeps the signed index consistent with its content.
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); another run updated main."
+            git fetch origin main
+            git reset --hard origin/main
+            echo "Dropped local commit; next run will publish any remaining changes."
+            exit 0
+          done

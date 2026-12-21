@@ -1,0 +1,23 @@
+{
+  "id": "acc",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Infiniti151/acc-with-webui.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/Infiniti151/acc-with-webui",
+  "source": "https://github.com/Infiniti151/acc-with-webui",
+  "support": "https://github.com/Infiniti151/acc-with-webui/issues",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "WebUI"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1797846139,
+  "last_update": 1796300601.0,
+  "versions": 1
+}

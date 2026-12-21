@@ -1,0 +1,26 @@
+{
+  "id": "altdb",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Dr-TSNG/altdb.git",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/Dr-TSNG/altdb",
+  "source": "https://github.com/Dr-TSNG/altdb",
+  "support": "https://github.com/Dr-TSNG/altdb/issues",
+  "category": "Utility",
+  "categories": [
+    "KernelSU",
+    "Utility"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1797846139,
+  "last_update": 1796531683.0,
+  "versions": 1
+}

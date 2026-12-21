@@ -1,0 +1,53 @@
+{
+  "id": "altdb",
+  "timestamp": 1796531683.0,
+  "versions": [
+    {
+      "timestamp": 1796531683,
+      "version": "0.4.0",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip",
+      "changelog": "- **vsock backend**: Added `vsock` transport mode alongside TCP for virtual machines. Connects from the VM host on port `5555` without pairing or network dependency, and starts earlier during boot (`post-fs-data`).\r\n- **Network interface binding (#6)**: Added interface checkboxes in the WebUI to bind specific IPv4 interfaces (including Ethernet, VPN, and cellular), defaulting to automatic Wi-Fi matching. mDNS now runs on LAN interfaces only and skips interfaces where multicast fails.\r\n- **Private PTY**: Added an optional **Private PTY** toggle (off by default) to isolate new terminal sessions in a separate `devpts` instance.\r\n- **WebUI redesign**: Polished layout, controls, language switcher, and copy in English and Simplified Chinese.\r\n",
+      "size": 1465923,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792302382,
+      "version": "0.3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.3.0/altdb-v0.3.0-arm64.zip",
+      "changelog": "- Added an mDNS toggle, enabled by default\r\n- Added a module Action button to toggle altdb\r\n- Added KernelSU hot install support, allowing installation and updates without rebooting\r\n- Fixed service startup after hot installation\r\n- Fixed stale connection counts after network loss or abnormal disconnections\r\n\r\nHot updates disconnect active sessions while preserving settings and pairing records. Older KernelSU versions still require a reboot as prompted",
+      "size": 1407652,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792068909,
+      "version": "0.2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.2.1/altdb-v0.2.1-arm64.zip",
+      "changelog": "- Remove independent su permission control\r\n- Keep TLS connection after adb root switch\r\n- Prevent local TCP and mDNS detection\r\n- Fix soft reboot\r\n- Fix runtime environment - now scrcpy should work\r\n- Fix Android property report\r\n- Load KernelSU environment for adb root shells",
+      "size": 1404650,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789345006,
+      "version": "0.1.4",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.1.4/altdb-v0.1.4-arm64.zip",
+      "changelog": "Fix non-interactive adb shell prints nothing thanks to @Dev4Mod",
+      "size": 1462495,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789289182,
+      "version": "0.1.3",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.1.3/altdb-v0.1.3-arm64.zip",
+      "changelog": "Initial release",
+      "size": 1462564,
+      "prerelease": false
+    }
+  ],
+  "version": "0.4.0",
+  "versionCode": 35
+}

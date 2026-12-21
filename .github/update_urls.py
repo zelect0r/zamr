@@ -283,6 +283,9 @@ def pick_asset(
                 "-all" in name or "arm64" in name
             ):
                 score += 5
+        if "uninstall" in name:
+            # Uninstaller archives are not installable module builds.
+            score -= 50
         if "release" in name:
             score += 10
         elif "debug" in name:
@@ -778,7 +781,14 @@ def main():
         asset_name = url.rstrip("/").rsplit("/", 1)[-1]
         name_version = version_token_from_name(asset_name)
         stored_version = entry.get("version") or ""
-        if name_version and name_version not in stored_version and name_version.lstrip("v") not in stored_version:
+        tag_code = version_code_from_tag(name_version or stored_version)
+        name_mismatch = bool(
+            name_version
+            and name_version not in stored_version
+            and name_version.lstrip("v") not in stored_version
+        )
+        code_looks_tag_derived = entry.get("versionCode") == tag_code
+        if name_mismatch or code_looks_tag_derived:
             prop = read_module_prop_from_zip(url)
             if prop:
                 prop_version = ""
@@ -791,7 +801,7 @@ def main():
                             prop_code = int(line.split("=", 1)[1].strip())
                         except ValueError:
                             prop_code = None
-                if prop_version and prop_version != entry.get("version"):
+                if name_mismatch and prop_version and prop_version != entry.get("version"):
                     local_changed = True
                     print(
                         f"[{module_id}] version {entry.get('version')!r} "
@@ -802,7 +812,7 @@ def main():
                     local_changed = True
                     print(f"[{module_id}] versionCode {entry.get('versionCode')!r} -> {prop_code!r}")
                     entry["versionCode"] = prop_code
-            else:
+            elif name_mismatch:
                 print(
                     f"  WARNING [{module_id}] could not read module.prop "
                     f"of {asset_name}"

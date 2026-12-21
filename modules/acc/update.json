@@ -1,0 +1,107 @@
+{
+  "id": "acc",
+  "timestamp": 1796300601.0,
+  "versions": [
+    {
+      "timestamp": 1796300601,
+      "version": "v1.7.0",
+      "versionCode": 10700,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip",
+      "changelog": "### v1.7.0 (10700) - 2026-12-03\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added `Temperature Thresholds` section to control charging as per battery temps.\n- Added `Backup & Restore` section to export and import custom configs.\n- Added indicators for 🟢 `resume_temp`, 🟡 `max_temp` (pause), and 🔴 `shutdown_temp` in module description.\n- Added a PID badge in `Daemon` to show the PID of the `accd` process.\n- Added a `Process Info Modal` that shows details of the `accd` process. It opens on clicking the PID badge.\n- Added per-section reset buttons that restore only that section's defaults.\n- Added Ukrainian translations.\n- Added French translations.\n- `Idle Apps` list now uses the new `pm` package API (`kernelsu` v3.3.0), with a fallback to the older API on root managers that don't support it yet.\n- Renamed `Charging Thresholds` to `Capacity Thresholds` to remove ambiguity.\n- Fixed the `Manual Override` description to accurately explain that manual switches are locked and when ACC falls back to automatic detection.\n- Fixed switch names in the `Working Switches` dropdown breaking mid-word.\n- Fixed `Apply Manual` staying enabled after the switch was already applied, and a switch typed with a trailing -- and no space not being locked.\n- Fixed layout issues with long translations: toolbars, selectors and toggles no longer overflow their cards, and section header icons no longer shrink when a title wraps.\n- Fixed a brief dark flash when opening the `Logs` viewer.\n- Fixed `Logs` export sometimes failing due to low `exec` timeout.\n- Fixed daemon process detection and cgroup assignment to target only the main daemon process, reducing the time required to start or restart the daemon via the Action button/WebUI.\n- Fixed delayed UI updates during daemon start/stop operations.\n- Fixed premature daemon status badge color flashing on daemon status change.\n- Fixed premature `Daemon` buttons re-enabling on daemon status change.\n- Fixed unwanted long-press highlighting of `Idle Apps Modal` items in *WebUI X: Portable (WXP)* while preserving selected item styling.\n- Reduced module zip size by 31% through the exclusion of unused README files.\n- Updated npm dependencies.\n\n",
+      "size": 391550,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793897102,
+      "version": "v1.6.0",
+      "versionCode": 10600,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.6.0/acc-with-webui_v1.6.0_10600.zip",
+      "changelog": "### v1.6.0 (10600) - 2026-11-05\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added language switcher to the WebUI banner.\n- Added animated gradient glow to the WebUI banner border to indicate active charging.\n- Added system information line to the WebUI banner displaying the root solution, Android version, and kernel version.\n- Added automatic daemon restart on configuration reset.\n- Added dynamic `accd` description system with real-time status and charging thresholds (@LegacyFreeman).\n- Added multi-language localization support (de-DE, fr-FR, pt-PT, ru-RU, tr-TR, zh-CN, zh-TW) (@LegacyFreeman). *Only Russian currently has a complete WebUI translation; the other languages currently include shell translations only. WebUI translations can be contributed through [Crowdin](https://crowdin.com/project/acc-with-webui).*\n- Centralized WebUI and Shell (action button, module description, and installation) translations in Crowdin as the single source of truth.\n- Added documentation language switcher and corrected header layout in `README.md` (@LegacyFreeman).\n- Fixed `module.prop` initialization and prevented infinite loops during background state updates (@LegacyFreeman).\n- Fixed WebUI components (`App.svelte`, `Toast.svelte`, `DropdownModal.svelte`, `banner.svelte.js`) and build workflow integration (@LegacyFreeman).\n- Fixed unwanted long-press highlighting of dropdown items in *WebUI X: Portable (WXP)* while preserving selected item styling.\n- Fixed unwanted text selection on the WebUI banner title and subtitle.\n- Fixed `Test All` card not autoscrolling correctly upon opening.\n- Fixed visual synchronization for `Charging Thresholds`, `Idle Mode`, and `Reset Battery Stats` so they update instantly on configuration reset.\n- Updated npm dependencies.\n\n",
+      "size": 548317,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793075618,
+      "version": "v1.5.1",
+      "versionCode": 10501,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.5.1/acc-with-webui_v1.5.1_10501.zip",
+      "changelog": "### v1.5.1 (10501) - 2026-10-27\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Fixed JetBrains Mono font not loading in `Config` and `Logs`.\n\n",
+      "size": 490246,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793037132,
+      "version": "v1.5.0",
+      "versionCode": 10500,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.5.0/acc-with-webui_v1.5.0_10500.zip",
+      "changelog": "### v1.5.0 (10500) - 2026-10-26\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added Action and WebUI shortcut icons.\n- Added `Charging Switch` section to list, test, and set the appropriate switch.\n- Added `Reset` button to `Config` to reset the config to default settings.\n- Added `Clear` button to `Logs` to clear volatile logs.\n- Added search, undo/redo, and top/bottom navigation controls to `Config`.\n- Added search and polling toggle controls to `Logs`.\n- Added orientation persistence for the WebUI so it retains the scroll position when the screen is rotated.\n- Added orientation persistence for toggle descriptions, `Idle Apps Modal`, `Config`, and `Logs` so they remain open and retain their exact scroll position when the screen is rotated.\n- Added banners which guide users (especially first install) on the actions to take when a charging switch is not set making the process more transparent.\n- Added hints to `Charging Thresholds` and `Idle Mode` to indicate that these sections won't be in effect until a charging switch is set.\n- Added app icons in `Idle Apps Modal`.\n- Added sync for `Config Editor`; if the editor is open and any setting is changed via toggles/dropdown/modal/input, it is reflected instantly in the editor.\n- Added multi-type toasts (`info`/`success`/`error`/`warning`/`confirm`) for clearer visual feedback.\n- Added CLI args (`-d/--deploy`) to `build.sh` to enable live-deploying the WebUI (`index.html`) to a device connected via wired/wireless ADB. If a device is connected via both, wired is selected by default (Needs root granted to Shell [com.android.shell] in the root manager app). This saves time and effort when testing compared to manually copying the file from PC to phone.\n- Added ACC base version to module version and WebUI footer to make it easier to know the ACC version on which the WebUI is based.\n- Reorganized sections as per the `Charging Switch` section.\n- Made the sections cleaner by removing the divider lines between each setting and only keeping a single divider under the section title.\n- Fixed `Config` and `Logs` autoscroll; whenever they are opened, the autoscroll will scroll them above the NavBar height instead of partially behind it.\n- Fixed app labels in `Idle Apps Modal`; now they show the correct app names.\n- Fixed daemon status showing `Stopped` for a brief moment after opening the WebUI; now it shows `Checking...`\n- Changed the color of log file paths in `Logs` to make them distinct.\n- Switched from CDN Material icons to bundled Material icons via unplugin-icons (tree-shaken, offline-ready).\n- Switched from system monospace font to bundled JetBrains mono font.\n- Updated npm dependencies.\n\n",
+      "size": 491399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789456237,
+      "version": "v1.4.0",
+      "versionCode": 10400,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.4.0/acc-with-webui_v1.4.0_10400.zip",
+      "changelog": "### v1.4.0 (10400) - 2026-09-15\n\nWebUI 🎛️ ->\n- Added volatile logs (`/dev/.vr25/acc/*.log`) to `Logs` section.\n- Moved existing logs (`/data/adb/vr25/acc-data/logs/*.log`) under persistent logs.\n- Added a button to select volatile/persistent logs.\n- Added text selection in logs viewer.\n\n",
+      "size": 362039,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789289390,
+      "version": "v1.3.0",
+      "versionCode": 10300,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.3.0/acc-with-webui_v1.3.0_10300.zip",
+      "changelog": "### v1.3.0 (10300) - 2026-09-13\n\nWebUI 🎛️ ->\n- Added search functionality inside Idle Apps modal.\n- Added CLI args (`-W/--webui`) to `build.sh` to make building the WebUI easier.\n- Fixed long package names that previously truncated with ...; they now scroll horizontally for full visibility inside Idle Apps modal.\n- Fixed unwanted text selection and long‑press context menu inside Idle Apps modal.\n- Fixed scroll bleed on the Idle Apps modal; scrolling inside the modal no longer scrolls the WebUI behind it.\n- Fixed an issue where selected system apps did not appear in the app list unless the “System Apps” toggle was enabled; selected system apps now always appear regardless of toggle state.\n- Optimized `build.sh`.\n\n",
+      "size": 361820,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789198401,
+      "version": "v1.2.0",
+      "versionCode": 10200,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.2.0/acc-with-webui_v1.2.0_10200.zip",
+      "changelog": "### v1.2.0 (10200) - 2026-09-12\n\nWebUI 🎛️ ->\n- Added `Idle Mode` section with multiple toggles and idle-apps selector.\n- Added info buttons to provide detailed descriptions for each toggle.\n- Updated npm dependencies.\n\n",
+      "size": 360533,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786368434,
+      "version": "v1.1.1",
+      "versionCode": 10101,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.1.1/acc-with-webui_v1.1.1_10101.zip",
+      "changelog": "### v1.1.1 (10101) - 2026-08-10\r\n\r\nWebUI 🎛️ ->\r\n- Fixed `accd` not showing correct status in WebUI for module's initial install.\r\n- Fixed capacity fetching in `action.sh` and `service.sh` to use a single command instead of three.\r\n- Reduced module zip size by 13% by only including files and folders needed by the module.\r\n- Used `latest-release-notes.md` for module changelog instead of `changelog-webui.md` so users are presented only with the latest version changelog instead of the entire project changelog.\r\n- Optimized build workflow\r\n\r\n",
+      "size": 355432,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786303670,
+      "version": "v1.1.0",
+      "versionCode": 10100,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.1.0/acc-with-webui_v1.1.0_10100.zip",
+      "changelog": "### v1.1.0 (10100) - 2026-08-09\n\nWebUI 🎛️ ->\n- Added action button to quickly toggle `accd` state.\n- Added status indicators for `accd` ✅❌, `resume_capacity` 🟢, `pause_capacity` 🟡, and `shutdown_capacity` 🔴 in the description.\n- Added `shutdown_capacity (sc)` slider to `Charging Thresholds`. It's clamped between 0%-20% (`acc` default is 5%). It shuts down the phone at that threshold to preserve battery health.\n- Added `Export Logs` button in `Logs` to export logs. `acc` exports logs as a .tgz file in `/storage/emulated/0/Download`. It takes about 30 seconds to export, so be patient!\n- Added a notification banner to enforce restarting the daemon on any setting change. Needed to do this as some settings weren't being picked up by the daemon automatically. The banner persists until `accd` restarts or the device reboots.\n- Added a toast to notify config file save status and completion of log export.\n- Fixed issue where daemon started/restarted from the WebUI wouldn't persist due to it being in the manager's cgroup instead of the root cgroup.\n- Updated `Save Config` button to show saved status on successful save.\n- Updated sliders to be cascading to enforce `shutdown_capacity < resume_capacity < pause_capacity` and for better UX.\n- Updated `acca` commands to `/dev/acca` to prevent path lookup.\n- Updated readme with build instructions for the WebUI.\n- Updated CSS into sections for better manageability.\n- Updated npm dependencies.\n\n",
+      "size": 410237,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784826688,
+      "version": "v1.0.1",
+      "versionCode": 10001,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.0.1/acc-with-webui_v1.0.1_10001.zip",
+      "changelog": "### v1.0.1 (10001) - 2026-07-23\n\nWebUI 🎛️ ->\n- Fixed inverted array index parsing for `rbsu` (On Unplug) and `rbspl` (On Plug) configuration flags, restoring accurate switch state reporting.\n- Improved `toggleSetting` reliability by extracting input state directly from DOM change events (`e.target.checked`), eliminating race conditions between Svelte bindings and rapid toggles.\n- Cleaned up repetitive inline flexbox styles across M3 card settings using a dedicated `.setting-row` CSS component with automated bottom-border handling.\n- Added automatic state rollback/refresh handling on command execution failures.\n\n",
+      "size": 405344,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784804511,
+      "version": "v1.0.0",
+      "versionCode": 10000,
+      "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.0.0/acc-with-webui_v1.0.0_10000.zip",
+      "changelog": "### v1.0.0 (10000) - 2026-07-23\r\n\r\nWebUI 🎛️ ->\r\n- Battery stats monitor (health, temperature, current and voltage)\r\n- Daemon (accd) control panel\r\n- Charging threshold sliders\r\n- Reset battery stats toggles\r\n- Config file editor\r\n- Logs viewer\r\n\r\nACC ⚡ ->\r\n- dev-908a5a4b716b7f2506a2e1426429293a11f42ab3 - 2025-06-06\r\n",
+      "size": 404486,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.7.0",
+  "versionCode": 10700
+}

@@ -1,11 +1,20 @@
 {
   "id": "ssmcp-magisk",
-  "timestamp": 1797072297,
+  "timestamp": 1797869263.0,
   "versions": [
+    {
+      "timestamp": 1797869263,
+      "version": "v0.30.0",
+      "versionCode": 3000,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.0/ssmcp-magisk-arm64-with-app.zip",
+      "changelog": "# Guided setup for your first relay\n\nOpen a terminal and run `ssmcp setup`. Press Enter for English or select 简体中文. You can also use `ssmcp --interactive` or `ssmcp setup --lang zh-CN`.\n\n- Enter your relay and device name, confirm the TLS fingerprint and sign in with a device code or browser. Review the plan before continuing. Save only or publish in the foreground.\n- Optionally mount a shell on Linux or Android. Shells allow arbitrary commands as the publishing account. The default skips this step. New mounts apply only to the selected relay and use execute-only mode. Windows supports an explicit owner-only terminal on compatible relays. macOS supports file and MCP service publishing.\n- Copy the discovered HTTPS MCP URL and follow the ChatGPT plugin or Codex CLI instructions. Agent authorization is separate from publisher login.\n- Repeat setup to reuse existing permissions and valid credentials. The editor preserves other targets and configuration fragments and skips unchanged writes. Concurrent edits abort the save.\n\nThis release also includes the Android manager 0.2.12 and its time-limited, read-only file sharing support from the previous source tag. Upgrading the CLI does not enable a shell or sign you into another relay.\n\n[English setup guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.md#set-up-your-first-relay) · [中文交互配置指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.zh-CN.md#首次登录与配置)\n\n## 中文\n\n推荐在终端运行 `ssmcp setup --lang zh-CN`，按提示登录中继、设置设备名、按需挂载 Shell。确认后可以直接在前台发布，也可以只保存配置。向导会显示实际 MCP 地址、ChatGPT 插件与 Codex CLI 接入步骤，以及验证设备是否在线的命令。重复运行会复用有效授权，配置不变时不重写文件。升级本身不会开启 Shell 权限。\n",
+      "size": 12157579,
+      "prerelease": false
+    },
     {
       "timestamp": 1797818297,
       "version": "v0.29.2",
-      "versionCode": 2902,
+      "versionCode": 292,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.2/ssmcp-magisk-arm64.zip",
       "changelog": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
       "size": 6358318,
@@ -86,12 +95,11 @@
     {
       "timestamp": 1797072297,
       "version": "v0.24.1",
-      "versionCode": 2401,
+      "versionCode": 241,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64-with-app.zip",
       "changelog": "## SSMCP 0.24.1\n\n- 隧道复用 WebSocket 读取缓冲区，减少传输时的内存分配。\n- Magisk 面板按需读取日志，页面进入后台时暂停轮询，空闲时保留当前视图。\n- Android 管理器 0.2.5 每页显示 24 项，目录、资源和工具均可翻页，工具超过 150 项后仍能查看。安装结果跟随界面语言。\n- 文件系统子命令可直接查看帮助。安装脚本遇到缺失的参数值时会标明对应选项。\n\n## Changes\n\n- Reuse the read buffer for raw and literal WebSocket frames.\n- Load Magisk logs on demand, pause polling in the background and skip unchanged menu updates.\n- Browse Android directories, resources and tools in pages of 24, including tools beyond the previous 150-item limit. Manager 0.2.5 displays installation results in the current language.\n- Show filesystem help before setup and report missing installer option values without consuming the next flag.\n",
       "size": 2745644,
-      "prerelease": false,
-      "sha256": "sha256:30b386164fb4ec90742ab0c0184ee286f79743824a907640962698b7a397dab0"
+      "prerelease": false
     },
     {
       "timestamp": 1797023949,
@@ -472,6 +480,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.29.2",
-  "versionCode": 2902
+  "version": "v0.30.0",
+  "versionCode": 3000
 }

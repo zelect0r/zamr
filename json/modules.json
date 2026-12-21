@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797846700.9262953
+    "timestamp": 1797877311.1104002
   },
   "modules": [
     {
@@ -7280,8 +7280,8 @@
     {
       "id": "nyazygoisk",
       "name": "NyaZygisk",
-      "version": "v2.7.0",
-      "versionCode": 461,
+      "version": "v2.7.1",
+      "versionCode": 475,
       "author": "JingMatrix, NkBe",
       "description": "Zygote injection with ptrace.",
       "added": 1796717065,
@@ -7293,7 +7293,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 2154342,
+      "size": 2244115,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7317,9 +7317,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797865048,
+          "version": "v2.7.1",
+          "versionCode": 475,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.1/NyaZygisk-v2.7.1-475-release.zip",
+          "changelog": "Changes since v2.7.0:\n\n### Memory Lifecycle, CFI Shadow & Mount Symmetry\n\n* **Symmetric ARM64 CFI shadow cleanup:** clears orphaned `[anon:cfi shadow]` unchecked slots symmetrically before `musttail munmap()` in `libzygisk.so`, during custom-linker `Image` teardown, and in `zn_hook` `StubPool` management, keeping per-span original permissions intact without touching `g_dl_mutex`.\n* **Early `app_zygote` teardown & bounded `fossil.cpp` scanning:** restores `libandroid_runtime.so` PLT hooks and anonymizes mappings immediately in `ZygiskContext::~ZygiskContext()` for single-threaded child zygotes (`app_zygote` / `webview_zygote`) while keeping `libart.so:pthread_attr_setstacksize` armed for forked children; switches `fossil.cpp` to `mincore()`-bounded resident-page scanning with compile-time `ObfuscatedString` literals and RAII line buffering.\n* **Pre-mapped Zygote SHM, isolated UID parity & CleanNs symmetry:** pre-maps read-only SHM once in Zygote and unmaps it early before module pre-hooks; excludes isolated UIDs (`99000–99999`) from SHM caching and skips redundant RPCs for unresolved isolated processes; removes the extra `unshare(CLONE_NEWNS)` from `setresgid` and aligns one-time post-clean namespace re-cloning inside `nsdaemon` `Init` mode.\n\n### IPC Hardening, Quiet Release Builds & Hardened `HSSkyBoy/LSPlt`\n\n* **Per-boot salted prefix-free abstract sockets:** rotates a boot-scoped `.salt` (`0600 root:root system_file`, `SYS_getrandom` with `/dev/urandom` fallback) to derive prefix-free 32-hex abstract socket names across `zygiskd`, `monitor`, `ptracer`, and `init_bridge` (keeping `.bridge_v2` hot-install compatibility and passing salts via `\\x1f` so `libzygisk.so` never touches disk); switches `ctl` reply sockets to Linux `AF_UNIX` autobind, enforces `SO_PASSCRED` (`uid == 0`) on the monitor control socket, and fixes the `set_socket_create_context(\"\")` no-op with an RAII `SockcreateResetGuard`.\n* **Quiet Release builds & minimal `sepolicy.rule`:** enables self-contained `ZYGISK_INJECTOR_NO_LOG` on injector targets in Release builds with `-Wl,--as-needed`, neutral `DT_SONAME = libandroid_compat.so`, and stripped daemon root thread names (preserving full logging in `libzygisk_ptrace.so`); removes the dead `appdomain_tmpfs` W+X rule, adds `getattr` on `unlabeled`, and splits `magisk`, `su`, and `ksu` `memfd_file` grants into single-target lines with zero wildcards or semicolons.\n* **Hardened `HSSkyBoy/LSPlt` fork (`19d587d`):** switches `loader/src/external/lsplt` to `HSSkyBoy/LSPlt` (forked from `LSPosed/LSPlt` carrying `JingMatrix/LSPlt` fixes), fixing multi-slot `RestoreFunction()` early `break` and iterator invalidation, adding atomic GOT/PLT updates with read-only pre-checks and foreign-hook preservation (`ScopedPageWrite` + `FinalizeBackupIfEmpty`), hiding backup VMAs as `PROT_NONE`, enforcing strict W^X, adding `LSPLT_NO_LOG` / `LSPLT_NO_DESTRUCTOR`, fixing `-fno-plt` `DT_RELA` detection and 64-bit `SCNu64` scanning, and calling `lsplt::ResetState()` + `zn::hook::trimIdleStorage()` before `musttail munmap()`.\n\n### Android 17, 16 KiB Page Size & P0 Stability Fixes\n\n* **Android 17 JNI, `fdsan` & `zygote_next` fixes:** resolves the duplicate `fas_c` / `fas_samsung_b` JNI signature collision (binding `is_top_app` accurately on Android 17 vs Samsung API <= 36), adds 3 OEM trailing-`Ljava/lang/String;` JNI variants from Zygisk Next 1.5.3-891 with `RegisterNatives` failure checks, adds weak-linked Bionic `android_fdsan_{get,set}_error_level` suppression across child FD sanitization (`O_CLOEXEC` on `/proc/self/fd`), and preserves KernelSU `kernel_umount` as a fallback when `/system/bin/zygote_next` is present.\n* **16 KiB page alignment, BTI/PAC & cross-ABI P0 fixes:** enforces 16 KiB `max-page-size` on all 64-bit `zygiskd` and `loader` binaries, adds `--hash-style=both` across all 4 ABIs, enables ARM64 BTI/PAC on `zygiskd` Release / `libzygisk_ptrace.so` / `libsys_bridge.so`, fixes `elf_util.cpp` / `atexit.hpp` 16 KiB assumptions and `ANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON`, and resolves ARM32/RISC-V P0 bugs (`__riscv_hwprobe`, 40B `Aarch64IfuncArg`, `R_ARM_GLOB_DAT`, ARM32 Thumb PC / `PTRACE_SET_SYSCALL`, `StubPool` read barriers, and RV64 `MADV_DONTNEED`).\n* **Daemon, Root, WebUI & CI hardening:** sets `FD_CLOEXEC` immediately on `[ksu_driver]`, adds KernelSU `0x80104B02` 16-byte `GET_INFO` probing (preserving `0x80004B02` and legacy `prctl` fallbacks), updates multi-user manager matching to `% 100_000` and variadic `prctl` `c_ulong` casts, fixes the `kernelsu.js` 1200ms double-execution bug, hardens `customize.sh` version checks to fail-closed, scopes `ZKSU_VERSION`/`WORK_DIRECTORY` for ccache efficiency, and adds parallel CI host tests (Rust + C++23 ASan/UBSan + lints) with a 4-ABI `scripts/audit_release.py` gate.\n\n### Special Contributors\n\n* **@jichuo1** — special contribution to this release.\n",
+          "size": 2244115,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797759674,
           "version": "v2.7.0",
-          "versionCode": 461,
+          "versionCode": 270,
           "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.0/NyaZygisk-v2.7.0-461-release.zip",
           "changelog": "Changes since v2.7:\n\n### Mount Isolation Subsystem (`v2.7.0` Highlight, #99)\n\n* **CleanNs-only mount isolation (zero `umount2()` in Zygote):** removes direct `umount2()` execution inside Zygote (`unmount.cpp`, `abort_zygote_unmount()`, and `MountNamespace::Root` deleted), leaving zero `mount`/`umount`/`umount2` imports, relocations, or raw syscalls in `libzygisk.so` across all 4 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `riscv64`).\n* **Persistent `nsdaemon` with non-blocking auto-respawn:** replaces on-demand `/proc/1/mountinfo` diffing and per-refresh fork helpers with a persistent `nsdaemon` watching `/proc/self/mountinfo` (`POLLERR|POLLPRI`) to continuously detach propagated root and module mounts inside the pinned `Clean` namespace. If `nsdaemon` exits unexpectedly, `zygiskd` continues serving the pinned `Clean` FD immediately and triggers a single-flight, rate-limited background respawn directly into that pinned `Clean` namespace via `execveat(AT_EMPTY_PATH)` on a pre-opened executable FD (working even after `/data/adb/modules` is detached).\n* **Full mount propagation, overlayfs & loop-device coverage:** enforces explicit `MS_SLAVE | MS_REC` propagation isolation inside `Clean`/`nsdaemon`, parses Linux 6.8+ overlayfs super-options (`lowerdir+`/`datadir+` with octal path unescaping), tracks `/data/adb` loop mounts across both `/dev/block/loop*` and `/dev/loop*`, and maintains KernelSU `kernel_umount` takeover (`managedFeatures=kernel_umount`).\n* **Daemon-side child-zygote FD guard & cross-zygote `UnshareLock`:** moves child-zygote open-FD conflict detection to `zygiskd` (reading `/proc/<pid>/task/<pid>/mountinfo` to prevent `ENOENT` in subsequent `ForkCommon()` calls without touching tgid-level `mountinfo`) and adds `AcquireUnshareLock` (`flock` on `<TMP_PATH>/.ul`) to serialize early `zygote64`/`zygote32` `unshare(CLONE_NEWNS)` calls.\n* **Dual `unshare`/`setresgid` PLT hooks & early mount-init JNI hooks:** pairs a soft-required `setresgid` PLT hook with `unshare` so `webview_zygote` (UID 1053), isolated processes (UID 99000–99999), and `MOUNT_EXTERNAL_NONE` switch into `Clean` before dropping privileges, adds Zygote early mount-init JNI hooks (`nativeUnmountStorageOnInit`/`nativeInitNativeState`), scrubs Bionic's per-thread `mntbuf` (`mntent_strings[BUFSIZ]`) via portable `fmemopen` + `getmntent`, honors `FORCE_DENYLIST_UNMOUNT` even for root/manager apps, and modernizes loader mount IPC and guards with C++23 RAII.\n\n### Stealth & Hardening\n\n* **Restricted workdir & zero-path abstract IPC sockets:** relocates the runtime work directory and WebUI configuration from `/data/system_de/nyazygisk` to `/data/system_de/0/.nz` (`0700 root:root system_file`) with single-file legacy cleanup (`cleanup.sh`) on install and uninstall. Configuration is read solely by root daemon/ptracer and forwarded to `libzygisk.so` as config bits, while daemon (`cp32`/`cp64`) and monitor control IPC move to workdir-hash-named abstract UNIX sockets (`nz_cp32_<hash>`, `nz_cp64_<hash>`, `nz_mo_<hash>`) with no socket paths exposed in `/proc/net/unix`.\n* **In-memory trace scrubbing & daemon cmdline hiding:** stores the workdir XOR-folded in memory, decodes into stack buffers wiped immediately after use, removes plaintext `libzygisk.so` and config-path literals from `.rodata` via compile-time `ObfuscatedString`, renames internal abstract sockets to neutral identifiers, and hides `zygiskd` arguments using `PR_SET_MM_ARG_START`/`ARG_END`.\n\n### Rust Monitor, Init Lifecycle Bridge & Compatibility\n\n* **Single-threaded Rust `zygiskd` monitor & boot stages:** migrates boot stages and monitor control (`monitor`, `stage`, `ctl`, `status`) into single-threaded Rust `zygiskd`, slimming `zygisk-ptrace` into a trace-only injector and dropping legacy v2.6 `ctl` detach and `execv` shim paths.\n* **Rewritten PLT/GOT `init` bridge & cooperative bootstrap deadline (#89, #91):** rewrites the resident `init_agent=1` bridge with Android APS2 (`DT_ANDROID_REL`/`RELA`) SLEB128 decoding, full `exec*` family coverage, `pidfd_open` + `epoll` Zygote exit tracking (removing PID 1 `wait*` hooks, with `kill(pid, 0)` fallback on pre-5.3 kernels), `MissedZygoteWatch` automatic `ptrace` fallback, and a 4-second cooperative `BOOTSTRAP_DEADLINE` with `RemoteMutationGuard` to safely restore PID 1 state if arming stalls.\n* **Linux 3.4–3.16 kernel compatibility (#93):** adds unlinked `system_file`-labeled file fallback when `memfd_create` is unavailable (including `spoof_module_maps()` anonymization), gracefully handles `EINVAL` for `PTRACE_O_EXITKILL` and `PTRACE_O_TRACESECCOMP`, and falls back from `process_vm_readv`/`writev` to `/proc/<pid>/mem` and `PTRACE_PEEKDATA`/`POKEDATA`.\n* **Android 16/17 `solist`, GrapheneOS 17 QPR2 & ZN/linker fixes:** fixes `solist` heuristic offset resolution on Android 16+ devices without vDSO and 32-bit layouts with transactional initialization and guarded `munmap`, adds GrapheneOS 17 QPR2 Zygote JNI hook variants, fixes `ZN_OTHER` FD passing payload alignment / target default linker namespace / race-free staged FDs, fixes custom linker `dl_iterate_phdr` ordering (emitting system phdrs before custom images and reporting real ZN module paths), drops the `www.` subdomain from `nkbe.top` URLs, and removes the unreferenced standalone linker test harness.\n",
           "size": 2154342,
@@ -10671,8 +10680,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.29.2",
-      "versionCode": 2902,
+      "version": "v0.30.0",
+      "versionCode": 3000,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10684,7 +10693,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 6358318,
+      "size": 12157579,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10702,9 +10711,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797869263,
+          "version": "v0.30.0",
+          "versionCode": 3000,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.0/ssmcp-magisk-arm64-with-app.zip",
+          "changelog": "# Guided setup for your first relay\n\nOpen a terminal and run `ssmcp setup`. Press Enter for English or select 简体中文. You can also use `ssmcp --interactive` or `ssmcp setup --lang zh-CN`.\n\n- Enter your relay and device name, confirm the TLS fingerprint and sign in with a device code or browser. Review the plan before continuing. Save only or publish in the foreground.\n- Optionally mount a shell on Linux or Android. Shells allow arbitrary commands as the publishing account. The default skips this step. New mounts apply only to the selected relay and use execute-only mode. Windows supports an explicit owner-only terminal on compatible relays. macOS supports file and MCP service publishing.\n- Copy the discovered HTTPS MCP URL and follow the ChatGPT plugin or Codex CLI instructions. Agent authorization is separate from publisher login.\n- Repeat setup to reuse existing permissions and valid credentials. The editor preserves other targets and configuration fragments and skips unchanged writes. Concurrent edits abort the save.\n\nThis release also includes the Android manager 0.2.12 and its time-limited, read-only file sharing support from the previous source tag. Upgrading the CLI does not enable a shell or sign you into another relay.\n\n[English setup guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.md#set-up-your-first-relay) · [中文交互配置指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.zh-CN.md#首次登录与配置)\n\n## 中文\n\n推荐在终端运行 `ssmcp setup --lang zh-CN`，按提示登录中继、设置设备名、按需挂载 Shell。确认后可以直接在前台发布，也可以只保存配置。向导会显示实际 MCP 地址、ChatGPT 插件与 Codex CLI 接入步骤，以及验证设备是否在线的命令。重复运行会复用有效授权，配置不变时不重写文件。升级本身不会开启 Shell 权限。\n",
+          "size": 12157579,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797818297,
           "version": "v0.29.2",
-          "versionCode": 2902,
+          "versionCode": 292,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.2/ssmcp-magisk-arm64.zip",
           "changelog": "# SSMCP v0.29.1 — verified native updates\n\n- Both `ssmcp update` and `ssmcpd update` now stage and validate official releases before replacing a manually installed native executable.\n- Check a candidate with `--check`, pin a version with `--version`, or restore the previous executable without a download with `--rollback`.\n- Per-component locking prevents concurrent replacement; unchanged binaries preserve the rollback; implicit downgrades are rejected.\n- Running processes keep their loaded image. Updating the executable does not stop services or modify configuration, credentials, or trust. Restart separately to activate a new image; active session migration across a receiver restart is not included.\n- The POSIX and PowerShell installers now accept the receiver component, as well as the default client.\n- Android continues to use the complete Magisk/KernelSU module. Package-manager installations should continue using the package manager.\n\n[CLI update guide](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.md#native-updates) · [中文指南](https://github.com/LIghtJUNction/ssmcp/blob/main/docs/cli-management.zh-CN.md#原生程序更新)\n",
           "size": 6358318,
@@ -10785,12 +10803,11 @@
         {
           "timestamp": 1797072297,
           "version": "v0.24.1",
-          "versionCode": 2401,
+          "versionCode": 241,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.24.1/ssmcp-magisk-arm64-with-app.zip",
           "changelog": "## SSMCP 0.24.1\n\n- 隧道复用 WebSocket 读取缓冲区，减少传输时的内存分配。\n- Magisk 面板按需读取日志，页面进入后台时暂停轮询，空闲时保留当前视图。\n- Android 管理器 0.2.5 每页显示 24 项，目录、资源和工具均可翻页，工具超过 150 项后仍能查看。安装结果跟随界面语言。\n- 文件系统子命令可直接查看帮助。安装脚本遇到缺失的参数值时会标明对应选项。\n\n## Changes\n\n- Reuse the read buffer for raw and literal WebSocket frames.\n- Load Magisk logs on demand, pause polling in the background and skip unchanged menu updates.\n- Browse Android directories, resources and tools in pages of 24, including tools beyond the previous 150-item limit. Manager 0.2.5 displays installation results in the current language.\n- Show filesystem help before setup and report missing installer option values without consuming the next flag.\n",
           "size": 2745644,
-          "prerelease": false,
-          "sha256": "sha256:30b386164fb4ec90742ab0c0184ee286f79743824a907640962698b7a397dab0"
+          "prerelease": false
         },
         {
           "timestamp": 1797023949,

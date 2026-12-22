@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797903248.5131857
+    "timestamp": 1797926889.5830276
   },
   "modules": [
     {
@@ -10202,8 +10202,8 @@
     {
       "id": "shellscaled",
       "name": "Shellscaled",
-      "version": "v1.106.4-r0",
-      "versionCode": 110640,
+      "version": "v1.106.7-r3",
+      "versionCode": 110673,
       "author": "KyuubiRan",
       "description": "Tailscale for Android running as a Magisk/KernelSU daemon for root users",
       "added": 1797103924,
@@ -10215,7 +10215,7 @@
       "homepage": "https://github.com/KyuubiRan/Shellscaled",
       "license": "UNKNOWN",
       "verified": true,
-      "size": 13610975,
+      "size": 13653883,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -10234,6 +10234,33 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/shellscaled/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797920169,
+          "version": "v1.106.7-r3",
+          "versionCode": 110673,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r3/Shellscaled-1.106.7-r3-arm64.zip",
+          "changelog": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-r16](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-r16)\n",
+          "size": 13653883,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797908156,
+          "version": "v1.106.7-r2",
+          "versionCode": 110672,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r2/Shellscaled-1.106.7-r2-arm64.zip",
+          "changelog": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-r16](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-r16)\n",
+          "size": 13619005,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1797906800,
+          "version": "v1.106.7-r1",
+          "versionCode": 110671,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r1/Shellscaled-1.106.7-r1-arm64.zip",
+          "changelog": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-dev.15](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-dev.15)\n",
+          "size": 13619013,
+          "prerelease": true
+        },
         {
           "timestamp": 1796653474,
           "version": "v1.106.4-r0",
@@ -10689,8 +10716,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.30.0",
-      "versionCode": 3000,
+      "version": "v0.30.1",
+      "versionCode": 3001,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10702,7 +10729,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 12157579,
+      "size": 12163126,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10719,6 +10746,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797915517,
+          "version": "v0.30.1",
+          "versionCode": 3001,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.1/ssmcp-magisk-arm64-with-app.zip",
+          "changelog": "# SSMCP v0.30.1\n\n- Device roots use the relay’s read-only `_skills` catalog. Publishers now identify a separate local `/$$skills` directory in mount diagnostics. Explicit shares remain accessible until their owner removes them. [Migration instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.md).\n- Desktop editor suggestions use ordinary project directories. Android examples distinguish current device roots from older shared views.\n- Desktop media refresh and Android storage scan retries improve visibility of newly written files. MCP shell tool annotations describe command effects.\n- Includes the unchanged signed Android manager 0.2.12 and the updated ARM64 publisher.\n\n## 中文\n\n设备技能目录统一使用 `_skills`。发布端会提示单独配置的旧挂载 `/$$skills`，[迁移说明](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.zh-CN.md)介绍如何撤销共享并保留本地文件。更新桌面配置补全和安卓示例，改善文件写入后的媒体刷新。安卓发布端升级至 0.30.1，管理应用沿用已签名的 0.2.12。\n",
+          "size": 12163126,
+          "prerelease": false
+        },
         {
           "timestamp": 1797869263,
           "version": "v0.30.0",
@@ -11426,8 +11462,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10235",
-      "versionCode": 10235,
+      "version": "v0.7.0-10238",
+      "versionCode": 10238,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -11439,7 +11475,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 4746493,
+      "size": 4865206,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -11462,9 +11498,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797922543,
+          "version": "v0.7.0-10238",
+          "versionCode": 10238,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50994271818/YukiZygisk-v0.7.0-10238-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10238`\n- Version code: `10238`\n- Ref: `main`\n- Commit: `7d1f6beca109895f43a59ab19c759b46f09268a1`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/50994271818\n",
+          "size": 4865206,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797782524,
-          "version": "v0.7.0-10235",
-          "versionCode": 10235,
+          "version": "ci-50646751168",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50646751168/YukiZygisk-v0.7.0-10235-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10235`\n- Version code: `10235`\n- Ref: `main`\n- Commit: `e2fd1872a9cd16f0f61f1c4af3185bc792387151`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/50646751168\n",
           "size": 4746493,
@@ -12671,8 +12716,8 @@
     {
       "id": "sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (609-8e2916f-release)",
-      "versionCode": 609,
+      "version": "v13.5.4.3 (611-3b34bc1-release)",
+      "versionCode": 611,
       "author": "Sui Contributors",
       "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
       "added": 1797103924,
@@ -12684,7 +12729,7 @@
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1632410,
+      "size": 1632309,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -12708,11 +12753,11 @@
       "versions": [
         {
           "timestamp": 1770354192,
-          "version": "v13.5.4.3 (609-8e2916f-release)",
-          "versionCode": 609,
-          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_609-8e2916f-release.zip",
-          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (609-8e2916f-release)`\n- **VersionCode:** `609`\n- **Commit:** [`8e2916f`](https://github.com/XiaoTong6666/Sui/commit/8e2916f2691e3c347aafbd20d2abebce8780ad06)\n- **Build time:** `1m 06s`\n\n## Assets\n\n- `Sui-v13.5.4.3_609-8e2916f-release.zip`\n- `Sui-v13.5.4.3_609-8e2916f-debug.zip`\n\n## SHA256\n\n- Release: `3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620`\n- Debug: `13c03928edfb3c03a5af3e389ec732c2c4c16be4b71ea9a066dba713bc8ff491`\n\n## Message\n\n```text\nbuild(deps): update Shizuku-API submodule, Meow (#160)\n\n```\n",
-          "size": 1632410,
+          "version": "v13.5.4.3 (611-3b34bc1-release)",
+          "versionCode": 611,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_611-3b34bc1-release.zip",
+          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (611-3b34bc1-release)`\n- **VersionCode:** `611`\n- **Commit:** [`3b34bc1`](https://github.com/XiaoTong6666/Sui/commit/3b34bc11c548fd114a9d5daca0c04b1bb7d756d7)\n- **Build time:** `2m 51s`\n\n## Assets\n\n- `Sui-v13.5.4.3_611-3b34bc1-release.zip`\n- `Sui-v13.5.4.3_611-3b34bc1-debug.zip`\n\n## SHA256\n\n- Release: `b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86`\n- Debug: `32ef7118ad0aa0b92fbbbad7c5ecfa90b649421b8ef875ee3940936598ad4afd`\n\n## Message\n\n```text\nfix(management): Guard menu callbacks after view teardown, Meow\n\n工具栏初始化完成后，按钮和菜单项的点击回调仍可能晚于页面销毁。用创建菜单时的视图生命周期和锚点挂载状态判断点击是否有效，避免旧回调访问已分离的 Fragment 喵。\n\n关闭菜单时不再通过 requireContext() 查询主题，销毁视图时关闭主菜单，并忽略旧界面的搜索、窗口边距和快速滚动回调。\n\n```\n",
+          "size": 1632309,
           "prerelease": false
         }
       ],

@@ -3,6 +3,15 @@
   "timestamp": 1797869263.0,
   "versions": [
     {
+      "timestamp": 1797915517,
+      "version": "v0.30.1",
+      "versionCode": 3001,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.1/ssmcp-magisk-arm64-with-app.zip",
+      "changelog": "# SSMCP v0.30.1\n\n- Device roots use the relay’s read-only `_skills` catalog. Publishers now identify a separate local `/$$skills` directory in mount diagnostics. Explicit shares remain accessible until their owner removes them. [Migration instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.md).\n- Desktop editor suggestions use ordinary project directories. Android examples distinguish current device roots from older shared views.\n- Desktop media refresh and Android storage scan retries improve visibility of newly written files. MCP shell tool annotations describe command effects.\n- Includes the unchanged signed Android manager 0.2.12 and the updated ARM64 publisher.\n\n## 中文\n\n设备技能目录统一使用 `_skills`。发布端会提示单独配置的旧挂载 `/$$skills`，[迁移说明](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.zh-CN.md)介绍如何撤销共享并保留本地文件。更新桌面配置补全和安卓示例，改善文件写入后的媒体刷新。安卓发布端升级至 0.30.1，管理应用沿用已签名的 0.2.12。\n",
+      "size": 12163126,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797869263,
       "version": "v0.30.0",
       "versionCode": 3000,
@@ -480,6 +489,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.0",
-  "versionCode": 3000
+  "version": "v0.30.1",
+  "versionCode": 3001
 }

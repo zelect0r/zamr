@@ -4,14 +4,14 @@
   "versions": [
     {
       "timestamp": 1770354192,
-      "version": "v13.5.4.3 (609-8e2916f-release)",
-      "versionCode": 609,
-      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_609-8e2916f-release.zip",
-      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (609-8e2916f-release)`\n- **VersionCode:** `609`\n- **Commit:** [`8e2916f`](https://github.com/XiaoTong6666/Sui/commit/8e2916f2691e3c347aafbd20d2abebce8780ad06)\n- **Build time:** `1m 06s`\n\n## Assets\n\n- `Sui-v13.5.4.3_609-8e2916f-release.zip`\n- `Sui-v13.5.4.3_609-8e2916f-debug.zip`\n\n## SHA256\n\n- Release: `3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620`\n- Debug: `13c03928edfb3c03a5af3e389ec732c2c4c16be4b71ea9a066dba713bc8ff491`\n\n## Message\n\n```text\nbuild(deps): update Shizuku-API submodule, Meow (#160)\n\n```\n",
-      "size": 1632410,
+      "version": "v13.5.4.3 (611-3b34bc1-release)",
+      "versionCode": 611,
+      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_611-3b34bc1-release.zip",
+      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (611-3b34bc1-release)`\n- **VersionCode:** `611`\n- **Commit:** [`3b34bc1`](https://github.com/XiaoTong6666/Sui/commit/3b34bc11c548fd114a9d5daca0c04b1bb7d756d7)\n- **Build time:** `2m 51s`\n\n## Assets\n\n- `Sui-v13.5.4.3_611-3b34bc1-release.zip`\n- `Sui-v13.5.4.3_611-3b34bc1-debug.zip`\n\n## SHA256\n\n- Release: `b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86`\n- Debug: `32ef7118ad0aa0b92fbbbad7c5ecfa90b649421b8ef875ee3940936598ad4afd`\n\n## Message\n\n```text\nfix(management): Guard menu callbacks after view teardown, Meow\n\n工具栏初始化完成后，按钮和菜单项的点击回调仍可能晚于页面销毁。用创建菜单时的视图生命周期和锚点挂载状态判断点击是否有效，避免旧回调访问已分离的 Fragment 喵。\n\n关闭菜单时不再通过 requireContext() 查询主题，销毁视图时关闭主菜单，并忽略旧界面的搜索、窗口边距和快速滚动回调。\n\n```\n",
+      "size": 1632309,
       "prerelease": false
     }
   ],
-  "version": "v13.5.4.3 (609-8e2916f-release)",
-  "versionCode": 609
+  "version": "v13.5.4.3 (611-3b34bc1-release)",
+  "versionCode": 611
 }

@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1797896959,
+      "version": "v0.7.4",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.4/big_brother-v0.7.4.apk.zip",
+      "changelog": "## What's Changed\n* Project authorized photos and videos at original paths in storage=photos by @lihenggui in https://github.com/lihenggui/bigbrother/pull/339\n* Release v0.7.4 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/340\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.3...v0.7.4",
+      "size": 11526520,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797712400,
       "version": "v0.7.3",
       "versionCode": 21,
@@ -130,6 +139,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.3",
-  "versionCode": 21
+  "version": "v0.7.4",
+  "versionCode": 22
 }

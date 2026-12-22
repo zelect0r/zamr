@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797880186.889258
+    "timestamp": 1797901645.2147276
   },
   "modules": [
     {
@@ -8801,8 +8801,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.3",
-      "versionCode": 21,
+      "version": "v0.7.4",
+      "versionCode": 22,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -8815,7 +8815,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 11381856,
+      "size": 11526520,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8835,6 +8835,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1797896959,
+          "version": "v0.7.4",
+          "versionCode": 22,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.4/big_brother-v0.7.4.apk.zip",
+          "changelog": "## What's Changed\n* Project authorized photos and videos at original paths in storage=photos by @lihenggui in https://github.com/lihenggui/bigbrother/pull/339\n* Release v0.7.4 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/340\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.3...v0.7.4",
+          "size": 11526520,
+          "prerelease": false
+        },
         {
           "timestamp": 1797712400,
           "version": "v0.7.3",

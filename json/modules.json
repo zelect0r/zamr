@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1797932097.6799846
+    "timestamp": 1797956363.468993
   },
   "modules": [
     {
@@ -1676,8 +1676,8 @@
     {
       "id": "music-morphe",
       "name": "Music Morphe",
-      "version": "v9.35.54 (patches 2.6.0.mpp)",
-      "versionCode": 20221137,
+      "version": "v9.35.54 (patches 2.7.0.mpp)",
+      "versionCode": 20221138,
       "author": "j-hc",
       "description": "Music Morphe module",
       "added": 1786750000,
@@ -1689,7 +1689,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 73714927,
+      "size": 92889724,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -1709,8 +1709,17 @@
       },
       "versions": [
         {
+          "timestamp": 1797955875,
+          "version": "v9.35.54 (patches 2.7.0.mpp)",
+          "versionCode": 20221138,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221138/music-morphe-module-v9.35.54-arm64-v8a.zip",
+          "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.53.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.3.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.3)\n\nPatches: MorpheApp/morphe-patches/patches-2.7.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp      ",
+          "size": 92889724,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797264786,
-          "version": "v9.35.54 (patches 2.6.0.mpp)",
+          "version": "20221137",
           "versionCode": 20221137,
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221137/music-morphe-module-v9.35.54-arm64-v8a.zip",
           "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.50.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.2.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.2)\n\nPatches: MorpheApp/morphe-patches/patches-2.6.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp    ",
@@ -3465,8 +3474,8 @@
     {
       "id": "youtube-morphe",
       "name": "YouTube Morphe",
-      "version": "v21.35.448 (patches 2.6.0.mpp)",
-      "versionCode": 20221137,
+      "version": "v21.35.448 (patches 2.7.0.mpp)",
+      "versionCode": 20221138,
       "author": "j-hc",
       "description": "YouTube Morphe module",
       "added": 1786750000,
@@ -3478,7 +3487,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 245813577,
+      "size": 390700827,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -3498,8 +3507,17 @@
       },
       "versions": [
         {
+          "timestamp": 1797955875,
+          "version": "v21.35.448 (patches 2.7.0.mpp)",
+          "versionCode": 20221138,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221138/youtube-morphe-module-v21.35.448-all.zip",
+          "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.53.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.3.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.3)\n\nPatches: MorpheApp/morphe-patches/patches-2.7.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp      ",
+          "size": 390700827,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797264786,
-          "version": "v21.35.448 (patches 2.6.0.mpp)",
+          "version": "20221137",
           "versionCode": 20221137,
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221137/youtube-morphe-module-v21.35.448-all.zip",
           "changelog": "Music-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nTwitter: 12.50.0-prod.01  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.13.0-dev.2.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.2)\n\nPatches: MorpheApp/morphe-patches/patches-2.6.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp    ",
@@ -7288,8 +7306,8 @@
     {
       "id": "nyazygoisk",
       "name": "NyaZygisk",
-      "version": "v2.7.1",
-      "versionCode": 475,
+      "version": "v2.7.2",
+      "versionCode": 508,
       "author": "JingMatrix, NkBe",
       "description": "Zygote injection with ptrace.",
       "added": 1796717065,
@@ -7301,7 +7319,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 2244115,
+      "size": 2363201,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7325,9 +7343,18 @@
       },
       "versions": [
         {
+          "timestamp": 1797943636,
+          "version": "v2.7.2",
+          "versionCode": 508,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.2/NyaZygisk-v2.7.2-508-release.zip",
+          "changelog": "Changes since v2.7.1:\n\n### Init Bridge, Ptracer & Monitor Hardening\n\n* **PID 1 bootloop sentinel & monitor lock persistence:** persists `<pid> <start_ticks>` in `init_monitor.lock` so `hide_cmdline()` no longer blinds `hotinstall`, `stop_monitor`, or `soft-reboot`; adds a persistent `boot_id`-tagged `.injecting` / `.abort_msg` bootloop sentinel that skips retrying `--init-agent` after a previous-boot PID 1 crash without triggering false positives on same-boot `hotinstall`/`late-load`.\n* **Safe PLT rollback & bounded ptrace timeouts:** makes `rollback_plt_hooks()` return `bool` and propagate `TRACE_ROLLBACK_FAILED` (`4`) without calling `dlclose()` on live PID 1 GOT targets (keeping passthrough `orig` valid) while tightening `BOOTSTRAP_DEADLINE` to `3s`; adds bounded `WNOHANG` timeouts to `ScopedThreadQuiesce` (`150ms`/`500ms`), `wait_for_trace()` / `INIT_AGENT` `remote_call()` (`1500ms` with `PTRACE_INTERRUPT` cleanup), and exec-halt `waitpid` (`500ms`), checks `tracee_skip_syscall()` return values, and switches `seccomp.cpp` to reserved `__NR_prctl` (`0x4E5A0000u`).\n* **Bridge authentication, circuit breaker & register preservation:** enforces `SO_PASSSEC u:r:init:s0` on `BeforeExec` when enforcing (closing unexpected `SCM_RIGHTS` FDs with `MSG_CMSG_CLOEXEC`), randomizes `ZN_OTHER` bootstrap abstract sockets (`SYS_getrandom`) with `SO_PASSCRED` and `ScopedRemoteFd`, filters non-ELF mappings in `init_bridge/plt_hook.cpp` (reserving the main-executable slot), adds a `30s`/`10`-event aux service circuit breaker and zombie daemon (`'Z'`) detection, raises `rearm` timeout to `8000ms` with a 64-event cap and `init_reconfig_injector` tracking, preserves FP/SIMD registers (`ScopedFpRegsGuard`), clears ARM32 `CPSR.IT`, removes `inode=0` disk fallback, and forwards unrelated signals cleanly in `trace_with_seize`/`trace_with_attach`.\n\n### Daemon IPC, Companion Auth & Root Policy\n\n* **Companion authentication & ZN session tokens:** restricts `RequestCompanionSocket` to `uid ∈ {0, AID_SYSTEM}`, issues 128-bit `conn_id` session tokens (`ZnSessionTable` cap `256` / heap-allocated `ZnConnIdRegistry` safe against `anonymous_memory` `mremap`) for `RequestZnCompanionSocket`, caps `request_zn_plan` at `256` (breaking on `lib_fd < 0`), and raises companion wait timeouts to `7000ms`.\n* **ZN broker lifecycle & restart synchronization:** keys `zn_brokers` by `(PathBuf, u64)` (cap `64`, RAII `Drop` guard), prunes on `refresh_modules()`/`ZygoteRestart`, verifies `SO_TYPE == SOCK_STREAM` and `is_allowed_zn_companion()` per forwarded FD, fixes `POLLHUP` busy-looping, restores write timeout before `write_u8(0)` after `send_fd` failure, coordinates `zn_companions_gen`, serializes `ZygoteRestart` and `RefreshModules` with `refresh_lock`, holds `zn_states` lock across `atomic_write_secure_file(..., 0o600)`, and adds a synchronous 1-byte `ZygoteRestart` ack (handling `ECONNREFUSED` + `8000ms` timeout in `daemon.cpp`).\n* **Root policy caching & daemon hygiene:** disables SHM caching for KernelSU to prevent stale flags, adds APatch `(mtime, len)` caching with `/data/adb/apd` fallback, strict CSV validation, and unnamed `/data/adb/ap` `inotify` watching, and updates `exclude.rs` to track `(mtime, len)` and preserve cache on transient non-`NotFound` errors; switches companions to `utils::recv_fd_cloexec()`, re-sets `FD_CLOEXEC` on control sockets, sends `MSG_NOSIGNAL` 2s acks on unnamed 512 KiB threads, validates ZN API `3..=4` + non-null callback, fixes `dl.rs` `-1` FD defaults and `/proc/self/fd` skip, reopens module `memfd`s read-only, latches `MEMFD_UNSUPPORTED` on all fallback errors, adds `.salt`/sentinel/lock-safe stale temp & `zn_libs/*` sweeping, checks all `zn_config` filter tokens with `zygote64`/`zygote32` disambiguation, verifies 20B ELF `e_machine`, and uses compile-time `#[cfg(target_arch)]` in `get_arch()`.\n\n### Custom ELF Linker, Hooks, HYOS & system_server\n\n* **CheckJNI debuggable APK crash fix (#100, closes #101):** fixes double `DeleteLocalRef` on `ScopedLocalRef<jobject>` in `hook_jni_methods_impl`, resolving `CheckJNI` aborts on `android:debuggable=\"true\"` APKs.\n* **Custom linker relocation, BTI/CFI & bounds hardening:** defers `RELOC_IRELATIVE` / local `STT_GNU_IFUNC` until non-IFUNC relocations complete, flushes I-cache immediately after `SetSegmentProtections()` grants `PROT_EXEC`, pre-checks `HWCAP2_BTI`, registers CFI shadow before `Relocate()`, hardens ELF/`PT_LOAD`/`PT_DYNAMIC`/`DT_STRSZ`/`DT_*ENT`/`DT_PLTREL`/`gnu_maskwords_`/`dynsym_count_`/`AddrToSym` `st_size` bounds, `ReadSleb128()` (>10B reject), and `ForEachRelr()->bool` (odd-first reject), replaces two-lock `IsOurHandle` TOCTOU with single-lock `TryDlsym`/`TryDlclose`, and interposes per-image `__cxa_atexit`, `__cxa_finalize` (LIFO unlocked), and `__cxa_thread_atexit_impl` (pinning `shared_ptr<Image>` in `TryDlclose()` while TLS destructors remain active).\n* **HYOS, `zn_hook` & `system_server` hardening:** removes `hyosInstallHooks()` from `hyosAtForkPrepare()` (eagerly installed under heap mutex in `api_hyos_registerModule()`), routes HYOS PLT hooks through `zn::hook::pltHook`, sets unsupported higher-version `ZygiskNextAPI` vtable slots to `nullptr`, heap-allocates `zn_hook` mutexes against `mremap`, locks in fixed order across `fork()`, retains failed unhooks in `zn_hook`, and clears dead handles on retarget double failure; validates `ArtMethod::Init` stride bounds (`second > first`, `2*ptr..=256`), makes `ZygiskModule::tryUnload()` non-const clearing `unload`/`handle`, hardens `system_server` (`getgroups()` count/OOM check, `libnativehelper.so` fallback, `std::atomic_flag` single entry, `ExceptionClear()`), sets `u:r:zygote:s0` `sockcreate` around HYOS broker `socketpair`, drops redundant `F_DUPFD_CLOEXEC`, and fixes the `dropSoPath` short-circuit in `zn_loader.cpp`.\n\n### WebUI & Module Scripts\n\n* **WebUI insets, status authority & atomic config writes:** loads `/internal/insets.css`, uses `NeoZygiskWebUi.getBridge()` in `loadAppLabels()`, treats daemon `root_implementation` and `daemon_{64,32}_error` as authoritative over stale `/data/adb/ksu`, adds 3-locale reboot-required hints, and runs `umask 077` + `chmod 0600`/`chcon`/`chown` before `mv`.\n* **Module lifecycle cleanup & script hardening:** backs up `module.prop.orig` and installs `/data/adb/service.d/.nz_cleanup.sh` to restore module descriptions when disabled/removed (`StatusTracker::load()` prefers `module.prop.orig`), adds safe `uninstall.sh` prefix guards, hardens `spoof-props.sh` (`boot_id`/`pid`-recoverable `.spoof.lock`, `getprop` poll, absent-OEM prop guard, pure-POSIX `trim_ws`, `is_valid_vbmeta_digest`), adds bare `MODDIR` + `log -p e`/`exit 1` to all 6 wrappers, and sets `0755` on all 9 `.sh` scripts in `customize.sh`.\n\n### Special Contributors\n\n* **@jichuo1** — special contribution to this release.\n* **@AkinaHaruka** — fixed double `DeleteLocalRef` on `ScopedLocalRef` in `hook_jni_methods_impl` (#100).\n",
+          "size": 2363201,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797865048,
           "version": "v2.7.1",
-          "versionCode": 475,
+          "versionCode": 271,
           "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.1/NyaZygisk-v2.7.1-475-release.zip",
           "changelog": "Changes since v2.7.0:\n\n### Memory Lifecycle, CFI Shadow & Mount Symmetry\n\n* **Symmetric ARM64 CFI shadow cleanup:** clears orphaned `[anon:cfi shadow]` unchecked slots symmetrically before `musttail munmap()` in `libzygisk.so`, during custom-linker `Image` teardown, and in `zn_hook` `StubPool` management, keeping per-span original permissions intact without touching `g_dl_mutex`.\n* **Early `app_zygote` teardown & bounded `fossil.cpp` scanning:** restores `libandroid_runtime.so` PLT hooks and anonymizes mappings immediately in `ZygiskContext::~ZygiskContext()` for single-threaded child zygotes (`app_zygote` / `webview_zygote`) while keeping `libart.so:pthread_attr_setstacksize` armed for forked children; switches `fossil.cpp` to `mincore()`-bounded resident-page scanning with compile-time `ObfuscatedString` literals and RAII line buffering.\n* **Pre-mapped Zygote SHM, isolated UID parity & CleanNs symmetry:** pre-maps read-only SHM once in Zygote and unmaps it early before module pre-hooks; excludes isolated UIDs (`99000–99999`) from SHM caching and skips redundant RPCs for unresolved isolated processes; removes the extra `unshare(CLONE_NEWNS)` from `setresgid` and aligns one-time post-clean namespace re-cloning inside `nsdaemon` `Init` mode.\n\n### IPC Hardening, Quiet Release Builds & Hardened `HSSkyBoy/LSPlt`\n\n* **Per-boot salted prefix-free abstract sockets:** rotates a boot-scoped `.salt` (`0600 root:root system_file`, `SYS_getrandom` with `/dev/urandom` fallback) to derive prefix-free 32-hex abstract socket names across `zygiskd`, `monitor`, `ptracer`, and `init_bridge` (keeping `.bridge_v2` hot-install compatibility and passing salts via `\\x1f` so `libzygisk.so` never touches disk); switches `ctl` reply sockets to Linux `AF_UNIX` autobind, enforces `SO_PASSCRED` (`uid == 0`) on the monitor control socket, and fixes the `set_socket_create_context(\"\")` no-op with an RAII `SockcreateResetGuard`.\n* **Quiet Release builds & minimal `sepolicy.rule`:** enables self-contained `ZYGISK_INJECTOR_NO_LOG` on injector targets in Release builds with `-Wl,--as-needed`, neutral `DT_SONAME = libandroid_compat.so`, and stripped daemon root thread names (preserving full logging in `libzygisk_ptrace.so`); removes the dead `appdomain_tmpfs` W+X rule, adds `getattr` on `unlabeled`, and splits `magisk`, `su`, and `ksu` `memfd_file` grants into single-target lines with zero wildcards or semicolons.\n* **Hardened `HSSkyBoy/LSPlt` fork (`19d587d`):** switches `loader/src/external/lsplt` to `HSSkyBoy/LSPlt` (forked from `LSPosed/LSPlt` carrying `JingMatrix/LSPlt` fixes), fixing multi-slot `RestoreFunction()` early `break` and iterator invalidation, adding atomic GOT/PLT updates with read-only pre-checks and foreign-hook preservation (`ScopedPageWrite` + `FinalizeBackupIfEmpty`), hiding backup VMAs as `PROT_NONE`, enforcing strict W^X, adding `LSPLT_NO_LOG` / `LSPLT_NO_DESTRUCTOR`, fixing `-fno-plt` `DT_RELA` detection and 64-bit `SCNu64` scanning, and calling `lsplt::ResetState()` + `zn::hook::trimIdleStorage()` before `musttail munmap()`.\n\n### Android 17, 16 KiB Page Size & P0 Stability Fixes\n\n* **Android 17 JNI, `fdsan` & `zygote_next` fixes:** resolves the duplicate `fas_c` / `fas_samsung_b` JNI signature collision (binding `is_top_app` accurately on Android 17 vs Samsung API <= 36), adds 3 OEM trailing-`Ljava/lang/String;` JNI variants from Zygisk Next 1.5.3-891 with `RegisterNatives` failure checks, adds weak-linked Bionic `android_fdsan_{get,set}_error_level` suppression across child FD sanitization (`O_CLOEXEC` on `/proc/self/fd`), and preserves KernelSU `kernel_umount` as a fallback when `/system/bin/zygote_next` is present.\n* **16 KiB page alignment, BTI/PAC & cross-ABI P0 fixes:** enforces 16 KiB `max-page-size` on all 64-bit `zygiskd` and `loader` binaries, adds `--hash-style=both` across all 4 ABIs, enables ARM64 BTI/PAC on `zygiskd` Release / `libzygisk_ptrace.so` / `libsys_bridge.so`, fixes `elf_util.cpp` / `atexit.hpp` 16 KiB assumptions and `ANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON`, and resolves ARM32/RISC-V P0 bugs (`__riscv_hwprobe`, 40B `Aarch64IfuncArg`, `R_ARM_GLOB_DAT`, ARM32 Thumb PC / `PTRACE_SET_SYSCALL`, `StubPool` read barriers, and RV64 `MADV_DONTNEED`).\n* **Daemon, Root, WebUI & CI hardening:** sets `FD_CLOEXEC` immediately on `[ksu_driver]`, adds KernelSU `0x80104B02` 16-byte `GET_INFO` probing (preserving `0x80004B02` and legacy `prctl` fallbacks), updates multi-user manager matching to `% 100_000` and variadic `prctl` `c_ulong` casts, fixes the `kernelsu.js` 1200ms double-execution bug, hardens `customize.sh` version checks to fail-closed, scopes `ZKSU_VERSION`/`WORK_DIRECTORY` for ccache efficiency, and adds parallel CI host tests (Rust + C++23 ASan/UBSan + lints) with a 4-ABI `scripts/audit_release.py` gate.\n\n### Special Contributors\n\n* **@jichuo1** — special contribution to this release.\n",
           "size": 2244115,

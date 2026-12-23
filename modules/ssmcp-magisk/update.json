@@ -3,6 +3,24 @@
   "timestamp": 1797869263.0,
   "versions": [
     {
+      "timestamp": 1797987896,
+      "version": "v0.30.6",
+      "versionCode": 3006,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.6\n\n## 中文\n\n- 本轮包含未正式发布的 0.30.5 功能；固定内置技能文档使用 LF，保证 Windows、Linux 和 macOS 构建的内容、文件大小及 UTF-8 范围读取一致。\n\n- 原生中继支持同一中继的多个 OAuth 消费账号：独立本地身份配置、服务端身份校验、独立凭据和显式路由选择。仅支持旧版接口的中继及 Worker 仍使用旧版单账号模式。\n- Android 管理应用 0.2.17 可区分同一中继下的账号；非 Root 发布端 0.30.6.1 对应核心 0.30.6。\n- Magisk 操作界面采用简洁暖纸风格，自动跟随系统语言与明暗主题，可手动覆盖。\n- 插件目录新增 Unix Runtime，显示实际运行环境、内置回退、独立组件版本及匹配状态。Bash、BusyBox、jq、ripgrep 可通过[独立模块](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest)更新；sudo 与诊断助手继续由主模块管理。\n- 升级保留现有配置、账号及授权；旧中继兼容模式不自动提升权限。\n\n## English\n\n- Includes the unpublished 0.30.5 changes and fixes LF checkout for embedded skill documents, preserving identical content, sizes and UTF-8 ranges on Windows, Linux and macOS.\n\n- Native relays support multiple OAuth consumer accounts on one relay through distinct local profiles, server identity checks, separate credentials and explicit route selection. Older receivers and Workers without identity support retain the legacy single-account mode.\n- Android manager 0.2.17 distinguishes accounts on the same relay; non-root publisher 0.30.6.1 targets core 0.30.6.\n- The Magisk menu has a compact editorial design, automatic system language and color scheme, and explicit overrides.\n- The Unix Runtime plugin catalog exposes actual tools, bundled fallback, companion version and matching status. Bash, BusyBox, jq and ripgrep can be updated through the [independent companion](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest); sudo and the diagnostic helper remain managed by the core module.\n- Upgrades preserve existing configuration, accounts and authorization; compatibility mode does not elevate privileges.\n",
+      "size": 6560390,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797979364,
+      "version": "v0.30.4",
+      "versionCode": 304,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.4/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.4\n\n- Named, versioned plugin configuration fragments with reviewed, explicit activation and updates.\n- Built-in p2mcp and Desktop Commander presets, manifest schema and bilingual plugin catalog.\n- Plugin management in the Magisk Action menu and Android manager (0.2.15); the included non-root publisher companion targets core 0.30.4.\n- The optional [SSMCP Unix Runtime companion](https://github.com/LIghtJUNction/ssmcp-android-unix) independently updates Bash, BusyBox, jq and ripgrep. The main module retains a complete bundled fallback.\n- Release the Android control lock when the operation ends, including when a concurrently forked process temporarily retains the same open file description. Independent operations remain mutually exclusive.\n- Upgrades preserve existing publisher configuration, identities, routing and authorization. Legacy authenticated or host-specific mounts are not overwritten by plugin installation.\n\n## 中文\n\n- 插件配置独立版本、清单审阅、默认禁用安装、明确启用及更新。\n- 内置 p2mcp、Desktop Commander 官方预设和中英文插件目录。\n- Magisk 操作菜单、Android 管理应用（0.2.15）支持插件管理，非 Root 发布端组件对应核心 0.30.4。\n- Unix 环境插件可独立更新 Bash、BusyBox、jq、ripgrep；主模块保留完整内置回退。\n- 修复 Android 控制文件锁在并发子进程暂留同一文件描述时未及时释放的问题，保持操作互斥。\n- 升级保留原有配置、身份、路由及授权；插件安装不覆盖原有冲突挂载。\n",
+      "size": 6505260,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797915517,
       "version": "v0.30.1",
       "versionCode": 3001,
@@ -489,6 +507,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.1",
-  "versionCode": 3001
+  "version": "v0.30.6",
+  "versionCode": 3006
 }

@@ -4,14 +4,14 @@
   "versions": [
     {
       "timestamp": 1770354192,
-      "version": "v13.5.4.3 (611-3b34bc1-release)",
-      "versionCode": 611,
-      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_611-3b34bc1-release.zip",
-      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (611-3b34bc1-release)`\n- **VersionCode:** `611`\n- **Commit:** [`3b34bc1`](https://github.com/XiaoTong6666/Sui/commit/3b34bc11c548fd114a9d5daca0c04b1bb7d756d7)\n- **Build time:** `2m 51s`\n\n## Assets\n\n- `Sui-v13.5.4.3_611-3b34bc1-release.zip`\n- `Sui-v13.5.4.3_611-3b34bc1-debug.zip`\n\n## SHA256\n\n- Release: `b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86`\n- Debug: `32ef7118ad0aa0b92fbbbad7c5ecfa90b649421b8ef875ee3940936598ad4afd`\n\n## Message\n\n```text\nfix(management): Guard menu callbacks after view teardown, Meow\n\n工具栏初始化完成后，按钮和菜单项的点击回调仍可能晚于页面销毁。用创建菜单时的视图生命周期和锚点挂载状态判断点击是否有效，避免旧回调访问已分离的 Fragment 喵。\n\n关闭菜单时不再通过 requireContext() 查询主题，销毁视图时关闭主菜单，并忽略旧界面的搜索、窗口边距和快速滚动回调。\n\n```\n",
-      "size": 1632309,
+      "version": "v13.5.4.3 (612-8f6fbde-release)",
+      "versionCode": 612,
+      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_612-8f6fbde-release.zip",
+      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (612-8f6fbde-release)`\n- **VersionCode:** `612`\n- **Commit:** [`8f6fbde`](https://github.com/XiaoTong6666/Sui/commit/8f6fbdedbc63f5d643a00aa0401a2e5036f4d7f8)\n- **Build time:** `2m 28s`\n\n## Assets\n\n- `Sui-v13.5.4.3_612-8f6fbde-release.zip`\n- `Sui-v13.5.4.3_612-8f6fbde-debug.zip`\n\n## SHA256\n\n- Release: `adc121ed8eca3e2f2238aceda34b322d0d12e6e92d351cef92305f35f470e48f`\n- Debug: `99215a020ae2ddf1527f9b49d2f23e5c0e9d7b37199803b226fa16560663dcb3`\n\n## Message\n\n```text\nfix(supervisor): Restore missing Android runtime variables, Meow #168\n\nSupervisor在late load时可能只继承到部分Android运行时环境变量，软重启后即使再次执行service.sh，常驻的Supervisor也不会继承新进程的环境喵（轻轻摇尾巴）\n\n现在每次确认system_server就绪后，Supervisor都会在启动Installer和服务前检查六个运行时变量，只补齐缺失或为空的项喵\n运行时根目录从/init.environ.rc读取，三个classpath优先采用/data/system/environ/classpath里的有效值，找不到时再用init配置里的值喵\n\n重复启动时会核对实际持锁的进程，确认是同一份可执行文件就保留原来的Supervisor喵\n即使system_server在两次轮询之间已经完成重启和注入，也能通过PID和启动时间识别这次更替，等旧服务退出后再拉起新的Root和Shell服务喵\n\n调试日志会记录复用的Supervisor、补齐前后仍缺失的变量名和Java入口，配合Installer和服务进程的退出信息，就能看出启动停在哪一步喵\n\n```\n",
+      "size": 1647893,
       "prerelease": false
     }
   ],
-  "version": "v13.5.4.3 (611-3b34bc1-release)",
-  "versionCode": 611
+  "version": "v13.5.4.3 (612-8f6fbde-release)",
+  "versionCode": 612
 }

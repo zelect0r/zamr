@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798049724.7145586
+    "timestamp": 1798062332.2917747
   },
   "modules": [
     {
@@ -8836,8 +8836,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.4",
-      "versionCode": 22,
+      "version": "v0.7.5",
+      "versionCode": 23,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -8850,7 +8850,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 11526520,
+      "size": 12160852,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8870,6 +8870,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798058246,
+          "version": "v0.7.5",
+          "versionCode": 23,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.5/big_brother-v0.7.5.apk.zip",
+          "changelog": "## What's Changed\n* Speed up the daemon's queries and the app's pages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/341\n* Shrink path and binder events, and find an app's own files at once by @lihenggui in https://github.com/lihenggui/bigbrother/pull/342\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/336\n* Simplify the app ops state, mediafs and the sandbox hook by @lihenggui in https://github.com/lihenggui/bigbrother/pull/343\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/344\n* Keep apps blocked where a Jail mode cannot work, and show partial file isolation by @lihenggui in https://github.com/lihenggui/bigbrother/pull/345\n* Record opens while many others are waiting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/346\n* Release v0.7.5 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/347\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.4...v0.7.5",
+          "size": 12160852,
+          "prerelease": false
+        },
         {
           "timestamp": 1797896959,
           "version": "v0.7.4",

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798077852.4950035
+    "timestamp": 1798079289.819187
   },
   "modules": [
     {
@@ -8588,8 +8588,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.24",
-      "versionCode": 25,
+      "version": "v0.1.25",
+      "versionCode": 26,
       "author": "Mercury Li",
       "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS",
       "added": 1797103924,
@@ -8603,7 +8603,7 @@
       "homepage": "https://github.com/lihenggui/ADBlocker",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 24416106,
+      "size": 24500174,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8621,6 +8621,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/adblocker/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798078870,
+          "version": "v0.1.25",
+          "versionCode": 26,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.25/adblocker-v0.1.25.apk.zip",
+          "changelog": "## What's Changed\n* Fix VPN connections that hang and DNS queries that skip filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/203\n* Update Rust and Android dependencies by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/204\n* Keep filtering through short resource shortages by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/206\n* Parse each request's URL once by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/207\n* Explain a failed lookup in the device check by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/208\n* Keep the app responsive with many apps and rules by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/209\n* Speed up the VPN with many connections and end the ones an app resets by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/205\n* Color only the visible lines of the rule editor by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/210\n* Keep a failed backup restore recoverable by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/211\n* Report what a command could not read or undo by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/212\n* Make the blocking checks of the data layer main-safe by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/213\n* Import names instead of writing them out in full by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/214\n* Check the shell scripts and the fuzz targets in CI by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/215\n* Bring the Russian README up to date by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/216\n* Correct outdated names in the documentation by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/217\n* Write the README for people new to the app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/218\n* Give the filter rules their own page by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/219\n* Summarize the security page in plain words by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/220\n* Keep what is saved for apps that cannot be listed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/221\n* Survive a power cut after the first start by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/222\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/223\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.24...v0.1.25",
+          "size": 24500174,
+          "prerelease": false
+        },
         {
           "timestamp": 1797714736,
           "version": "v0.1.24",

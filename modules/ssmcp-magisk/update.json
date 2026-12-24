@@ -1,7 +1,16 @@
 {
   "id": "ssmcp-magisk",
-  "timestamp": 1797869263.0,
+  "timestamp": 1798110567.0,
   "versions": [
+    {
+      "timestamp": 1798110567,
+      "version": "v0.30.18",
+      "versionCode": 3018,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.18/ssmcp-magisk-arm64-with-app.zip",
+      "changelog": "# SSMCP v0.30.18\n\n## 中文\n\n- 发布前缀新增**本机预演**：`ssmcp config layout-migrate TARGET --dry-run --prefix /work`，只针对直接本机路径声明给出候选显示名称。拒绝重复、重叠、歧义或保留前缀，修订号绑定所选前缀与原配置快照。它不读取资源文件、不验证注册身份、不检查服务器占用、不写配置、不发布别名；实际迁移和旧路径停用仍未启用。旧配置、路径和授权保持原样。\n- CLI 帮助保留原有 `Usage: ssmcp` 首行合同，随后展示日常命令；中英文 README 说明主配置文件及片段目录，SPEC 明确插件来源、变量、Shell 职责分离与跨中继文件分享均按当前功能或未来规划分别描述。未新增远程操作接口或权限。\n- Android Manager 使用已有协议协商快照提示旧版或未知版本；协议不兼容时停止该操作。Omarchy 插件详情复用统一的次要文字样式，保留既有操作。\n- 正式发布流程仅缓存公开 Cargo 下载，保留完整测试、重新编译、制品与安装验收；命中与否不影响发布门禁。既有跨平台原生 smoke 同时加入日常 Linux CI；未削弱任何断言。0.30.17 候选未发布，保留原签名标签。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.18；Manager 0.2.29（41）；配套 Publisher 0.30.18.1（23）。\n\n## English\n\n- **Local-only prefix rehearsal:** `ssmcp config layout-migrate TARGET --dry-run --prefix /work` proposes display names for direct native path declarations. It rejects duplicate, overlapping, ambiguous or reserved paths and binds the selected prefix to the snapshot revision. It neither opens resource files, verifies registered identities, checks server occupancy, writes configuration, nor publishes aliases. Actual migration and retirement of legacy paths are not enabled. Existing configuration, paths and authorization stay unchanged.\n- CLI help preserves its existing `Usage: ssmcp` first-line contract, followed by everyday commands; bilingual README explains configuration locations. SPEC distinguishes current behavior from proposed plugin sources, variables, shell separation and cross-relay file sharing. No new remote operation interface or grant is added.\n- Android Manager explains old or unknown peer versions using existing handshake state and stops incompatible operations. Omarchy plugin details share consistent secondary text formatting; existing controls remain intact.\n- Release workflow caches public Cargo downloads only; complete tests, rebuilds, artifact verification and installer gates remain required whether or not a cache is hit. The existing portable native smoke now runs in ordinary Linux CI as well, with every assertion retained. The unpublished 0.30.17 candidate retains its immutable signed tag.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.18; Manager 0.2.29 (41); Publisher 0.30.18.1 (23).\n\nSource provenance: stable v0.30.16 `c27248635c45ceebab14606de5a7c35f5395c0e1`; reviewed next candidate `ed2dc7b605f096e11fa2c7bd1af11b4334e536da`, plus the usage-first help correction `596494ce586ad5e476a63b851225b34794b85d40`.\n",
+      "size": 13199613,
+      "prerelease": false
+    },
     {
       "timestamp": 1798101108,
       "version": "v0.30.16",
@@ -59,7 +68,7 @@
     {
       "timestamp": 1798064003,
       "version": "v0.30.9",
-      "versionCode": 3009,
+      "versionCode": 309,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64-with-app.zip",
       "changelog": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
       "size": 13024148,
@@ -68,7 +77,7 @@
     {
       "timestamp": 1798011456,
       "version": "v0.30.8",
-      "versionCode": 3008,
+      "versionCode": 308,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip",
       "changelog": "# SSMCP v0.30.8\n\n## 中文\n\n- 插件管理提供结构化配置查询、安全字段的旧值校验、准确的更新预览，以及基于 SHA-256 指纹的原子审阅安装、更新和启用。清单内容不进入审阅修改命令的进程参数或日志。\n- Omarchy、Magisk WebUI 与 Android Manager 使用统一的插件操作契约；旧 CLI 明确限制不支持的操作。已启用表示配置状态，而非服务运行状态。\n- Android UNIX 命令行环境是独立的运行时伴侣，与本地 MCP 插件分类管理。MCP 插件不会自动安装第三方软件或执行安装脚本。模块管理器负责伴侣升级。\n- Android Manager 0.2.19（31），非 Root 发布端 0.30.8.1（13）。公开指南优化插件信息展示与中英文安装入口。\n- 已有挂载、显式发布设备名和账号配置继续保留。该版本未改变中继身份认证、邮箱登录或生产部署。\n\n## English\n\n- Typed plugin settings, compare-and-set changes, accurate update previews, and atomic SHA-256 fingerprint-reviewed install, update and activation. Reviewed manifest content is excluded from mutation arguments and diagnostics.\n- Unified plugin operations in Omarchy, Magisk WebUI and Android Manager, with explicit legacy-CLI capability checks. Enabled configuration does not assert that a service is running.\n- The Android UNIX environment is a platform-specific runtime companion, separate from local MCP resource plugins. The module manager owns runtime updates; plugin management does not install or execute third-party packages or scripts automatically.\n- Android Manager 0.2.19 (31), non-root publisher 0.30.8.1 (13). Simplified bilingual public guide and plugin catalog.\n- Existing mounts, explicit publisher names and account configuration are retained. This release does not change relay authentication, email login or production deployment.\n",
       "size": 6589268,
@@ -86,7 +95,7 @@
     {
       "timestamp": 1797987896,
       "version": "v0.30.6",
-      "versionCode": 3006,
+      "versionCode": 306,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip",
       "changelog": "# SSMCP v0.30.6\n\n## 中文\n\n- 本轮包含未正式发布的 0.30.5 功能；固定内置技能文档使用 LF，保证 Windows、Linux 和 macOS 构建的内容、文件大小及 UTF-8 范围读取一致。\n\n- 原生中继支持同一中继的多个 OAuth 消费账号：独立本地身份配置、服务端身份校验、独立凭据和显式路由选择。仅支持旧版接口的中继及 Worker 仍使用旧版单账号模式。\n- Android 管理应用 0.2.17 可区分同一中继下的账号；非 Root 发布端 0.30.6.1 对应核心 0.30.6。\n- Magisk 操作界面采用简洁暖纸风格，自动跟随系统语言与明暗主题，可手动覆盖。\n- 插件目录新增 Unix Runtime，显示实际运行环境、内置回退、独立组件版本及匹配状态。Bash、BusyBox、jq、ripgrep 可通过[独立模块](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest)更新；sudo 与诊断助手继续由主模块管理。\n- 升级保留现有配置、账号及授权；旧中继兼容模式不自动提升权限。\n\n## English\n\n- Includes the unpublished 0.30.5 changes and fixes LF checkout for embedded skill documents, preserving identical content, sizes and UTF-8 ranges on Windows, Linux and macOS.\n\n- Native relays support multiple OAuth consumer accounts on one relay through distinct local profiles, server identity checks, separate credentials and explicit route selection. Older receivers and Workers without identity support retain the legacy single-account mode.\n- Android manager 0.2.17 distinguishes accounts on the same relay; non-root publisher 0.30.6.1 targets core 0.30.6.\n- The Magisk menu has a compact editorial design, automatic system language and color scheme, and explicit overrides.\n- The Unix Runtime plugin catalog exposes actual tools, bundled fallback, companion version and matching status. Bash, BusyBox, jq and ripgrep can be updated through the [independent companion](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest); sudo and the diagnostic helper remain managed by the core module.\n- Upgrades preserve existing configuration, accounts and authorization; compatibility mode does not elevate privileges.\n",
       "size": 6560390,
@@ -104,7 +113,7 @@
     {
       "timestamp": 1797915517,
       "version": "v0.30.1",
-      "versionCode": 3001,
+      "versionCode": 301,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.1/ssmcp-magisk-arm64-with-app.zip",
       "changelog": "# SSMCP v0.30.1\n\n- Device roots use the relay’s read-only `_skills` catalog. Publishers now identify a separate local `/$$skills` directory in mount diagnostics. Explicit shares remain accessible until their owner removes them. [Migration instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.md).\n- Desktop editor suggestions use ordinary project directories. Android examples distinguish current device roots from older shared views.\n- Desktop media refresh and Android storage scan retries improve visibility of newly written files. MCP shell tool annotations describe command effects.\n- Includes the unchanged signed Android manager 0.2.12 and the updated ARM64 publisher.\n\n## 中文\n\n设备技能目录统一使用 `_skills`。发布端会提示单独配置的旧挂载 `/$$skills`，[迁移说明](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.zh-CN.md)介绍如何撤销共享并保留本地文件。更新桌面配置补全和安卓示例，改善文件写入后的媒体刷新。安卓发布端升级至 0.30.1，管理应用沿用已签名的 0.2.12。\n",
       "size": 12163126,
@@ -113,7 +122,7 @@
     {
       "timestamp": 1797869263,
       "version": "v0.30.0",
-      "versionCode": 3000,
+      "versionCode": 300,
       "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.0/ssmcp-magisk-arm64-with-app.zip",
       "changelog": "# Guided setup for your first relay\n\nOpen a terminal and run `ssmcp setup`. Press Enter for English or select 简体中文. You can also use `ssmcp --interactive` or `ssmcp setup --lang zh-CN`.\n\n- Enter your relay and device name, confirm the TLS fingerprint and sign in with a device code or browser. Review the plan before continuing. Save only or publish in the foreground.\n- Optionally mount a shell on Linux or Android. Shells allow arbitrary commands as the publishing account. The default skips this step. New mounts apply only to the selected relay and use execute-only mode. Windows supports an explicit owner-only terminal on compatible relays. macOS supports file and MCP service publishing.\n- Copy the discovered HTTPS MCP URL and follow the ChatGPT plugin or Codex CLI instructions. Agent authorization is separate from publisher login.\n- Repeat setup to reuse existing permissions and valid credentials. The editor preserves other targets and configuration fragments and skips unchanged writes. Concurrent edits abort the save.\n\nThis release also includes the Android manager 0.2.12 and its time-limited, read-only file sharing support from the previous source tag. Upgrading the CLI does not enable a shell or sign you into another relay.\n\n[English setup guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.md#set-up-your-first-relay) · [中文交互配置指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.zh-CN.md#首次登录与配置)\n\n## 中文\n\n推荐在终端运行 `ssmcp setup --lang zh-CN`，按提示登录中继、设置设备名、按需挂载 Shell。确认后可以直接在前台发布，也可以只保存配置。向导会显示实际 MCP 地址、ChatGPT 插件与 Codex CLI 接入步骤，以及验证设备是否在线的命令。重复运行会复用有效授权，配置不变时不重写文件。升级本身不会开启 Shell 权限。\n",
       "size": 12157579,
@@ -588,6 +597,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.16",
-  "versionCode": 3016
+  "version": "v0.30.18",
+  "versionCode": 3018
 }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798109113.9300528
+    "timestamp": 1798112454.0888526
   },
   "modules": [
     {
@@ -10778,8 +10778,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.30.16",
-      "versionCode": 3016,
+      "version": "v0.30.18",
+      "versionCode": 3018,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10791,7 +10791,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 13187882,
+      "size": 13199613,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10808,6 +10808,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798110567,
+          "version": "v0.30.18",
+          "versionCode": 3018,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.18/ssmcp-magisk-arm64-with-app.zip",
+          "changelog": "# SSMCP v0.30.18\n\n## 中文\n\n- 发布前缀新增**本机预演**：`ssmcp config layout-migrate TARGET --dry-run --prefix /work`，只针对直接本机路径声明给出候选显示名称。拒绝重复、重叠、歧义或保留前缀，修订号绑定所选前缀与原配置快照。它不读取资源文件、不验证注册身份、不检查服务器占用、不写配置、不发布别名；实际迁移和旧路径停用仍未启用。旧配置、路径和授权保持原样。\n- CLI 帮助保留原有 `Usage: ssmcp` 首行合同，随后展示日常命令；中英文 README 说明主配置文件及片段目录，SPEC 明确插件来源、变量、Shell 职责分离与跨中继文件分享均按当前功能或未来规划分别描述。未新增远程操作接口或权限。\n- Android Manager 使用已有协议协商快照提示旧版或未知版本；协议不兼容时停止该操作。Omarchy 插件详情复用统一的次要文字样式，保留既有操作。\n- 正式发布流程仅缓存公开 Cargo 下载，保留完整测试、重新编译、制品与安装验收；命中与否不影响发布门禁。既有跨平台原生 smoke 同时加入日常 Linux CI；未削弱任何断言。0.30.17 候选未发布，保留原签名标签。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.18；Manager 0.2.29（41）；配套 Publisher 0.30.18.1（23）。\n\n## English\n\n- **Local-only prefix rehearsal:** `ssmcp config layout-migrate TARGET --dry-run --prefix /work` proposes display names for direct native path declarations. It rejects duplicate, overlapping, ambiguous or reserved paths and binds the selected prefix to the snapshot revision. It neither opens resource files, verifies registered identities, checks server occupancy, writes configuration, nor publishes aliases. Actual migration and retirement of legacy paths are not enabled. Existing configuration, paths and authorization stay unchanged.\n- CLI help preserves its existing `Usage: ssmcp` first-line contract, followed by everyday commands; bilingual README explains configuration locations. SPEC distinguishes current behavior from proposed plugin sources, variables, shell separation and cross-relay file sharing. No new remote operation interface or grant is added.\n- Android Manager explains old or unknown peer versions using existing handshake state and stops incompatible operations. Omarchy plugin details share consistent secondary text formatting; existing controls remain intact.\n- Release workflow caches public Cargo downloads only; complete tests, rebuilds, artifact verification and installer gates remain required whether or not a cache is hit. The existing portable native smoke now runs in ordinary Linux CI as well, with every assertion retained. The unpublished 0.30.17 candidate retains its immutable signed tag.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.18; Manager 0.2.29 (41); Publisher 0.30.18.1 (23).\n\nSource provenance: stable v0.30.16 `c27248635c45ceebab14606de5a7c35f5395c0e1`; reviewed next candidate `ed2dc7b605f096e11fa2c7bd1af11b4334e536da`, plus the usage-first help correction `596494ce586ad5e476a63b851225b34794b85d40`.\n",
+          "size": 13199613,
+          "prerelease": false
+        },
         {
           "timestamp": 1798101108,
           "version": "v0.30.16",
@@ -10865,7 +10874,7 @@
         {
           "timestamp": 1798064003,
           "version": "v0.30.9",
-          "versionCode": 3009,
+          "versionCode": 309,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64-with-app.zip",
           "changelog": "# SSMCP v0.30.9\n\n## 中文\n\n- Android Manager 0.2.20（32）新增本机模块流量统计：本机中继传输有效负载当月总量、上传/下载以及各配置连接标签，支持中英文、UTC 自然月和时间戳。\n- 计数基于发布端实际中继 WebSocket 二进制负载（压缩后），账号配额、运营商流量、TLS/WS控制、握手与直连 LAN 分开。\n- 私有持久化有界、原子检查点、独占写锁与正常停止限时补存；时间断层独立隔离，时钟校正/存储延迟/旧模块通过受限或不可用状态明确提示。\n- 核心 0.30.9 与普通模式发布端 0.30.9.1（14）同步构建；本机统计目前仅适用于 Root 模块发布端。\n\n## English\n\n- Android Manager 0.2.20 (32) provides month-to-date device-local relay binary payload totals, upload/download and configured connection labels in the local Root module screen, with UTC dates and bilingual labels.\n- Counts measured publisher relay WebSocket binary payload after compression, separately from account quotas, carrier data, TLS/control/handshake overhead and direct LAN.\n- Bounded private atomic checkpoints, exclusive writer lock and bounded shutdown flush; clock gaps are quarantined, and clock corrections, storage staleness and older modules are shown honestly.\n- Core 0.30.9 and non-root publisher 0.30.9.1 (14) are rebuilt together. The local traffic view currently covers the Root module publisher only.\n",
           "size": 13024148,
@@ -10874,7 +10883,7 @@
         {
           "timestamp": 1798011456,
           "version": "v0.30.8",
-          "versionCode": 3008,
+          "versionCode": 308,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip",
           "changelog": "# SSMCP v0.30.8\n\n## 中文\n\n- 插件管理提供结构化配置查询、安全字段的旧值校验、准确的更新预览，以及基于 SHA-256 指纹的原子审阅安装、更新和启用。清单内容不进入审阅修改命令的进程参数或日志。\n- Omarchy、Magisk WebUI 与 Android Manager 使用统一的插件操作契约；旧 CLI 明确限制不支持的操作。已启用表示配置状态，而非服务运行状态。\n- Android UNIX 命令行环境是独立的运行时伴侣，与本地 MCP 插件分类管理。MCP 插件不会自动安装第三方软件或执行安装脚本。模块管理器负责伴侣升级。\n- Android Manager 0.2.19（31），非 Root 发布端 0.30.8.1（13）。公开指南优化插件信息展示与中英文安装入口。\n- 已有挂载、显式发布设备名和账号配置继续保留。该版本未改变中继身份认证、邮箱登录或生产部署。\n\n## English\n\n- Typed plugin settings, compare-and-set changes, accurate update previews, and atomic SHA-256 fingerprint-reviewed install, update and activation. Reviewed manifest content is excluded from mutation arguments and diagnostics.\n- Unified plugin operations in Omarchy, Magisk WebUI and Android Manager, with explicit legacy-CLI capability checks. Enabled configuration does not assert that a service is running.\n- The Android UNIX environment is a platform-specific runtime companion, separate from local MCP resource plugins. The module manager owns runtime updates; plugin management does not install or execute third-party packages or scripts automatically.\n- Android Manager 0.2.19 (31), non-root publisher 0.30.8.1 (13). Simplified bilingual public guide and plugin catalog.\n- Existing mounts, explicit publisher names and account configuration are retained. This release does not change relay authentication, email login or production deployment.\n",
           "size": 6589268,
@@ -10892,7 +10901,7 @@
         {
           "timestamp": 1797987896,
           "version": "v0.30.6",
-          "versionCode": 3006,
+          "versionCode": 306,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip",
           "changelog": "# SSMCP v0.30.6\n\n## 中文\n\n- 本轮包含未正式发布的 0.30.5 功能；固定内置技能文档使用 LF，保证 Windows、Linux 和 macOS 构建的内容、文件大小及 UTF-8 范围读取一致。\n\n- 原生中继支持同一中继的多个 OAuth 消费账号：独立本地身份配置、服务端身份校验、独立凭据和显式路由选择。仅支持旧版接口的中继及 Worker 仍使用旧版单账号模式。\n- Android 管理应用 0.2.17 可区分同一中继下的账号；非 Root 发布端 0.30.6.1 对应核心 0.30.6。\n- Magisk 操作界面采用简洁暖纸风格，自动跟随系统语言与明暗主题，可手动覆盖。\n- 插件目录新增 Unix Runtime，显示实际运行环境、内置回退、独立组件版本及匹配状态。Bash、BusyBox、jq、ripgrep 可通过[独立模块](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest)更新；sudo 与诊断助手继续由主模块管理。\n- 升级保留现有配置、账号及授权；旧中继兼容模式不自动提升权限。\n\n## English\n\n- Includes the unpublished 0.30.5 changes and fixes LF checkout for embedded skill documents, preserving identical content, sizes and UTF-8 ranges on Windows, Linux and macOS.\n\n- Native relays support multiple OAuth consumer accounts on one relay through distinct local profiles, server identity checks, separate credentials and explicit route selection. Older receivers and Workers without identity support retain the legacy single-account mode.\n- Android manager 0.2.17 distinguishes accounts on the same relay; non-root publisher 0.30.6.1 targets core 0.30.6.\n- The Magisk menu has a compact editorial design, automatic system language and color scheme, and explicit overrides.\n- The Unix Runtime plugin catalog exposes actual tools, bundled fallback, companion version and matching status. Bash, BusyBox, jq and ripgrep can be updated through the [independent companion](https://github.com/LIghtJUNction/ssmcp-android-unix/releases/latest); sudo and the diagnostic helper remain managed by the core module.\n- Upgrades preserve existing configuration, accounts and authorization; compatibility mode does not elevate privileges.\n",
           "size": 6560390,
@@ -10910,7 +10919,7 @@
         {
           "timestamp": 1797915517,
           "version": "v0.30.1",
-          "versionCode": 3001,
+          "versionCode": 301,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.1/ssmcp-magisk-arm64-with-app.zip",
           "changelog": "# SSMCP v0.30.1\n\n- Device roots use the relay’s read-only `_skills` catalog. Publishers now identify a separate local `/$$skills` directory in mount diagnostics. Explicit shares remain accessible until their owner removes them. [Migration instructions](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.md).\n- Desktop editor suggestions use ordinary project directories. Android examples distinguish current device roots from older shared views.\n- Desktop media refresh and Android storage scan retries improve visibility of newly written files. MCP shell tool annotations describe command effects.\n- Includes the unchanged signed Android manager 0.2.12 and the updated ARM64 publisher.\n\n## 中文\n\n设备技能目录统一使用 `_skills`。发布端会提示单独配置的旧挂载 `/$$skills`，[迁移说明](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.1/docs/getting-started.zh-CN.md)介绍如何撤销共享并保留本地文件。更新桌面配置补全和安卓示例，改善文件写入后的媒体刷新。安卓发布端升级至 0.30.1，管理应用沿用已签名的 0.2.12。\n",
           "size": 12163126,
@@ -10919,7 +10928,7 @@
         {
           "timestamp": 1797869263,
           "version": "v0.30.0",
-          "versionCode": 3000,
+          "versionCode": 300,
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.0/ssmcp-magisk-arm64-with-app.zip",
           "changelog": "# Guided setup for your first relay\n\nOpen a terminal and run `ssmcp setup`. Press Enter for English or select 简体中文. You can also use `ssmcp --interactive` or `ssmcp setup --lang zh-CN`.\n\n- Enter your relay and device name, confirm the TLS fingerprint and sign in with a device code or browser. Review the plan before continuing. Save only or publish in the foreground.\n- Optionally mount a shell on Linux or Android. Shells allow arbitrary commands as the publishing account. The default skips this step. New mounts apply only to the selected relay and use execute-only mode. Windows supports an explicit owner-only terminal on compatible relays. macOS supports file and MCP service publishing.\n- Copy the discovered HTTPS MCP URL and follow the ChatGPT plugin or Codex CLI instructions. Agent authorization is separate from publisher login.\n- Repeat setup to reuse existing permissions and valid credentials. The editor preserves other targets and configuration fragments and skips unchanged writes. Concurrent edits abort the save.\n\nThis release also includes the Android manager 0.2.12 and its time-limited, read-only file sharing support from the previous source tag. Upgrading the CLI does not enable a shell or sign you into another relay.\n\n[English setup guide](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.md#set-up-your-first-relay) · [中文交互配置指南](https://github.com/LIghtJUNction/ssmcp/blob/v0.30.0/README.zh-CN.md#首次登录与配置)\n\n## 中文\n\n推荐在终端运行 `ssmcp setup --lang zh-CN`，按提示登录中继、设置设备名、按需挂载 Shell。确认后可以直接在前台发布，也可以只保存配置。向导会显示实际 MCP 地址、ChatGPT 插件与 Codex CLI 接入步骤，以及验证设备是否在线的命令。重复运行会复用有效授权，配置不变时不重写文件。升级本身不会开启 Shell 权限。\n",
           "size": 12157579,
@@ -12268,8 +12277,8 @@
     {
       "id": "fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.243 (243-a2bb50c-release)",
-      "versionCode": 243,
+      "version": "1.244 (244-b28f6cd-release)",
+      "versionCode": 244,
       "author": "XiaoTong",
       "description": "Hides /sdcard paths per-UID in MediaProvider's FUSE filesystem",
       "added": 1797103924,
@@ -12281,7 +12290,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 12801393,
+      "size": 6464881,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -12304,8 +12313,17 @@
       },
       "versions": [
         {
+          "timestamp": 1798111583,
+          "version": "1.244 (244-b28f6cd-release)",
+          "versionCode": 244,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v244/FuseHide-1.244_244-b28f6cd-release.zip",
+          "changelog": "# FuseHide 1.244\n\n- **Version:** `1.244`\n- **VersionCode:** `244`\n- **Commit:** [`b28f6cd`](https://github.com/XiaoTong6666/FuseHide/commit/b28f6cd9afbff3ba14b1ecf00bc18ad48c7dbef2)\n- **Build time:** `8m 05s`\n\n## Assets\n\n- `FuseHide_v244.apk`\n- `FuseHide_Debug_v244.apk`\n- `FuseHide-1.244_244-b28f6cd-release.zip`\n\n## SHA256\n\n- Release: `27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb`\n- Debug: `74323153ffc9f5edfb8bf8547b66e145b6a9d6e64579439f158ba9e671a32d5b`\n- Zygisk release: `27a751e605beb5482dc98bd84c171d038e2f34617c387a01a28638cb5f9270fb`\n\n## Message\n\n```text\nbuild(app): compress release dex and native libraries with Zopfli, Meow\n\nEnable legacy packaging for release dex and JNI libraries. Recompress deflated entries with zipalign before signing the shared APK and module archive. Keep debug packaging unchanged.\n\n```\n",
+          "size": 6464881,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797443227,
-          "version": "1.243 (243-a2bb50c-release)",
+          "version": "v243",
           "versionCode": 243,
           "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v243/FuseHide-1.243_243-a2bb50c-release.zip",
           "changelog": "# FuseHide 1.243\n\n- **Version:** `1.243`\n- **VersionCode:** `243`\n- **Commit:** [`a2bb50c`](https://github.com/XiaoTong6666/FuseHide/commit/a2bb50cfede7a8e28812e9dc0d68d65600187226)\n- **Build time:** `6m 47s`\n\n## Assets\n\n- `FuseHide_v243.apk`\n- `FuseHide_Debug_v243.apk`\n- `FuseHide-1.243_243-a2bb50c-release.zip`\n\n## SHA256\n\n- Release: `a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938`\n- Debug: `36ab140f3811751cd95f8a7e9d80cfa9db4661d3fa7a0fe63272e8766b16c978`\n- Zygisk release: `a6a7031f29693b604444bf816e58049aaf563f596d75f1978fa00dd047a22938`\n\n## Message\n\n```text\nbuild(deps): update uihelper and shrink debug APKs, Meow\n\n```\n",
@@ -12886,8 +12904,8 @@
     {
       "id": "sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (618-0a0e9a7-release)",
-      "versionCode": 618,
+      "version": "v13.5.4.3 (619-51e13db-release)",
+      "versionCode": 619,
       "author": "Sui Contributors",
       "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
       "added": 1797103924,
@@ -12899,7 +12917,7 @@
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1704455,
+      "size": 1706887,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -12923,11 +12941,11 @@
       "versions": [
         {
           "timestamp": 1770354192,
-          "version": "v13.5.4.3 (618-0a0e9a7-release)",
-          "versionCode": 618,
-          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_618-0a0e9a7-release.zip",
-          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n\n## Assets\n\n- `Sui-v13.5.4.3_618-0a0e9a7-release.zip`\n- `Sui-v13.5.4.3_618-0a0e9a7-debug.zip`\n\n## SHA256\n\n- Release: `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n- Debug: `4d23bac9b5109069173515ad8b8edffc107ae9e1d31341e9b11bf0789457ce30`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
-          "size": 1704455,
+          "version": "v13.5.4.3 (619-51e13db-release)",
+          "versionCode": 619,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_619-51e13db-release.zip",
+          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (619-51e13db-release)`\n- **VersionCode:** `619`\n- **Commit:** [`51e13db`](https://github.com/XiaoTong6666/Sui/commit/51e13dbea5aececfb824d76fd7c2d95f2c9e9968)\n- **Build time:** `3m 16s`\n\n## Assets\n\n- `Sui-v13.5.4.3_619-51e13db-release.zip`\n- `Sui-v13.5.4.3_619-51e13db-debug.zip`\n\n## SHA256\n\n- Release: `873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667`\n- Debug: `dcc1dda2de507cfb24544d6edd9c6159fe4017c62e5fcb3943a2bc7aab9694d3`\n\n## Message\n\n```text\nbuild(deps): bump core from 1.19.1 to 1.20.0 (#169)\n\n* build(deps): bump core from 1.19.1 to 1.20.0\n\nBumps `core` from 1.19.1 to 1.20.0.\n\nUpdates `androidx.core:core` from 1.19.1 to 1.20.0\n\nUpdates `androidx.core:core-ktx` from 1.19.1 to 1.20.0\n\n---\nupdated-dependencies:\n- dependency-name: androidx.core:core\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: androidx.core:core-ktx\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* fix(ui): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n* fix(module): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: XiaoTong6666 <xiaotong6666666666@gmail.com>\n```\n",
+          "size": 1706887,
           "prerelease": false
         }
       ],

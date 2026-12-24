@@ -4,14 +4,14 @@
   "versions": [
     {
       "timestamp": 1770354192,
-      "version": "v13.5.4.3 (618-0a0e9a7-release)",
-      "versionCode": 618,
-      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_618-0a0e9a7-release.zip",
-      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n\n## Assets\n\n- `Sui-v13.5.4.3_618-0a0e9a7-release.zip`\n- `Sui-v13.5.4.3_618-0a0e9a7-debug.zip`\n\n## SHA256\n\n- Release: `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n- Debug: `4d23bac9b5109069173515ad8b8edffc107ae9e1d31341e9b11bf0789457ce30`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
-      "size": 1704455,
+      "version": "v13.5.4.3 (619-51e13db-release)",
+      "versionCode": 619,
+      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_619-51e13db-release.zip",
+      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (619-51e13db-release)`\n- **VersionCode:** `619`\n- **Commit:** [`51e13db`](https://github.com/XiaoTong6666/Sui/commit/51e13dbea5aececfb824d76fd7c2d95f2c9e9968)\n- **Build time:** `3m 16s`\n\n## Assets\n\n- `Sui-v13.5.4.3_619-51e13db-release.zip`\n- `Sui-v13.5.4.3_619-51e13db-debug.zip`\n\n## SHA256\n\n- Release: `873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667`\n- Debug: `dcc1dda2de507cfb24544d6edd9c6159fe4017c62e5fcb3943a2bc7aab9694d3`\n\n## Message\n\n```text\nbuild(deps): bump core from 1.19.1 to 1.20.0 (#169)\n\n* build(deps): bump core from 1.19.1 to 1.20.0\n\nBumps `core` from 1.19.1 to 1.20.0.\n\nUpdates `androidx.core:core` from 1.19.1 to 1.20.0\n\nUpdates `androidx.core:core-ktx` from 1.19.1 to 1.20.0\n\n---\nupdated-dependencies:\n- dependency-name: androidx.core:core\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: androidx.core:core-ktx\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* fix(ui): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n* fix(module): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: XiaoTong6666 <xiaotong6666666666@gmail.com>\n```\n",
+      "size": 1706887,
       "prerelease": false
     }
   ],
-  "version": "v13.5.4.3 (618-0a0e9a7-release)",
-  "versionCode": 618
+  "version": "v13.5.4.3 (619-51e13db-release)",
+  "versionCode": 619
 }

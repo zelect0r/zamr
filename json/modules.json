@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798106963.2307851
+    "timestamp": 1798109113.9300528
   },
   "modules": [
     {
@@ -12886,8 +12886,8 @@
     {
       "id": "sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (613-ffd8bd9-release)",
-      "versionCode": 613,
+      "version": "v13.5.4.3 (618-0a0e9a7-release)",
+      "versionCode": 618,
       "author": "Sui Contributors",
       "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
       "added": 1797103924,
@@ -12899,7 +12899,7 @@
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1648017,
+      "size": 1704455,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -12923,11 +12923,11 @@
       "versions": [
         {
           "timestamp": 1770354192,
-          "version": "v13.5.4.3 (613-ffd8bd9-release)",
-          "versionCode": 613,
-          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_613-ffd8bd9-release.zip",
-          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (613-ffd8bd9-release)`\n- **VersionCode:** `613`\n- **Commit:** [`ffd8bd9`](https://github.com/XiaoTong6666/Sui/commit/ffd8bd92484224313f4113bc6a3ed064fdd5a0cb)\n- **Build time:** `1m 59s`\n\n## Assets\n\n- `Sui-v13.5.4.3_613-ffd8bd9-release.zip`\n- `Sui-v13.5.4.3_613-ffd8bd9-debug.zip`\n\n## SHA256\n\n- Release: `cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079`\n- Debug: `5c92315be21fa6ca280e485656760c296d3ebc37bbf0d9306f38f309a1169360`\n\n## Message\n\n```text\nbuild(deps): bump androidx.fragment:fragment from 1.9.1 to 1.9.2 (#171)\n\nBumps androidx.fragment:fragment from 1.9.1 to 1.9.2.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.fragment:fragment\n  dependency-version: 1.9.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
-          "size": 1648017,
+          "version": "v13.5.4.3 (618-0a0e9a7-release)",
+          "versionCode": 618,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_618-0a0e9a7-release.zip",
+          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n\n## Assets\n\n- `Sui-v13.5.4.3_618-0a0e9a7-release.zip`\n- `Sui-v13.5.4.3_618-0a0e9a7-debug.zip`\n\n## SHA256\n\n- Release: `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n- Debug: `4d23bac9b5109069173515ad8b8edffc107ae9e1d31341e9b11bf0789457ce30`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
+          "size": 1704455,
           "prerelease": false
         }
       ],

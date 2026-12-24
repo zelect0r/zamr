@@ -3,6 +3,15 @@
   "timestamp": 1797109574.0,
   "versions": [
     {
+      "timestamp": 1798141038,
+      "version": "v0.1.26",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.26/adblocker-v0.1.26.apk.zip",
+      "changelog": "## What's Changed\n* Decrypt apps that have a native zygote by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/224\n* Install the rules again after netd restarts by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/225\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.25...v0.1.26",
+      "size": 24509490,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798078870,
       "version": "v0.1.25",
       "versionCode": 26,
@@ -229,6 +238,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.1.25",
-  "versionCode": 26
+  "version": "v0.1.26",
+  "versionCode": 27
 }

@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1798148220,
+      "version": "v0.7.6",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.6/big_brother-v0.7.6.apk.zip",
+      "changelog": "## What's Changed\n* Reorganize the documentation for readers by @lihenggui in https://github.com/lihenggui/bigbrother/pull/348\n* Tighten the wording of the user and security documents by @lihenggui in https://github.com/lihenggui/bigbrother/pull/349\n* Check how long starts are held on phones only by @lihenggui in https://github.com/lihenggui/bigbrother/pull/350\n* Load the packet filter's program where netd may run it by @lihenggui in https://github.com/lihenggui/bigbrother/pull/353\n* Release v0.7.6 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/354\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.5...v0.7.6",
+      "size": 12167900,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798058246,
       "version": "v0.7.5",
       "versionCode": 23,
@@ -148,6 +157,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.5",
-  "versionCode": 23
+  "version": "v0.7.6",
+  "versionCode": 24
 }

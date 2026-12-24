@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798083879.6337745
+    "timestamp": 1798104951.526524
   },
   "modules": [
     {
@@ -10778,8 +10778,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.30.13",
-      "versionCode": 3013,
+      "version": "v0.30.16",
+      "versionCode": 3016,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10791,7 +10791,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 13149867,
+      "size": 13187882,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10808,6 +10808,33 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798101108,
+          "version": "v0.30.16",
+          "versionCode": 3016,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.16/ssmcp-magisk-arm64-with-app.zip",
+          "changelog": "# SSMCP v0.30.16\n\n## 中文\n\n- 本机 Android/Magisk 工作台采用真实四页导航：首页、连接、插件和设置；连接状态与登录请求独立呈现，配置及日志沿用原有本地操作。\n- 插件目录区分清单、来源、配置启用及实际运行状态。已安装预设使用审核确认后的启用/禁用开关和受支持的类型化设置；Omarchy 面板同步配置状态及清单来源术语。\n- 文件优先配置是可选示例，不覆盖旧配置，不自动迁移目录。设备相对路径、JSON Pointer、规范化冲突及现有只读 FHS 能力均有明确说明；Android 中继技能目录展示为 `skills`，规范路径 `/_skills` 保持不变。\n- 本机状态区分隧道连接与操作结果；结构化配置编辑在提交锁内复核完整版本，避免陈旧片段写回。FHS 只读读取继续使用实时授权路径；服务日志读取要求私密普通文件。增加既有 TLS 信任边界回归门禁。\n- 中英文 SPEC 与迁移指南区分当前功能、只读预览和未来自选发布前缀设计。本文不新增远程写入/执行接口、权限扩大、自动迁移、自动授权或设备控制。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.16；Manager 0.2.27（39）；配套 Publisher 0.30.16.1（21）。实际安装及更新由通过门禁的正式发布资产决定。\n\n## English\n\n- Native-style four-page local Android/Magisk workbench: Home, Connections, Plugins and Settings; existing local management, approval and login flows are preserved.\n- Installed reviewed presets show authoritative configuration switches and supported typed settings; manifest version, source and runtime readiness are distinct. Omarchy uses matching configuration vocabulary.\n- Optional file-first example preserves existing configuration. Device-relative paths, JSON Pointer, canonical conflicts and negotiated read-only FHS are documented; Android displays the existing relay catalog as `skills` without changing `/_skills`.\n- Local status separates tunnel connectivity from request outcomes. Structured config edits revalidate the complete revision under the commit lock; FHS reads remain on the live authorization path and local service logs require private regular files. Existing TLS trust fixtures join normal CI.\n- Bilingual SPEC and migration notes separate current behavior, read-only preview and proposed user-chosen publication prefixes. No automatic migration, new remote write/execution surface, grants or device controls are introduced.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.16; Manager 0.2.27 (39); Publisher 0.30.16.1 (21). Normal release gates and verified assets determine update availability.\n\nSource provenance: reviewed stable v0.30.15 commit `3accf63561c92eb53907b89666c123e00bcf0772` and reviewed integration `c7ccd7bec5cd6aa8db97d171631de533782e9ada`.\n",
+          "size": 13187882,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798094551,
+          "version": "v0.30.15",
+          "versionCode": 3015,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.15/ssmcp-magisk-arm64.zip",
+          "changelog": "# SSMCP v0.30.15\n\n## 中文\n\n本版以正式 v0.30.14 的已审查发行树为基础，独立纳入本机 Android/Magisk WebUI 的视觉改进。服务状态卡、深浅主题、无衬线排版、图标与圆角分组、更大的触摸区域；底部首页、中继、插件、设置快捷导航保留现有页面内容，授权、确认、错误和配置编辑仍在原流程中。中英文与跟随系统主题沿用既有设置机制，不引入远程访问、权限、命令或新设备行为。\n\n统一版本：CLI/服务端/Magisk v0.30.15；Manager 0.2.26（38）；配套 Publisher 0.30.15.1（20）。Manager 和 Publisher 的新版本值仅用于本次完整发行的一致性，未新增其功能。实际更新源须由通过正式门禁后的发行资产提供。没有新增挂载权限或自动迁移。\n\n## English\n\nThis isolated visual-only release builds on the reviewed v0.30.14 release tree. The local Android/Magisk menu now has a system-style status card, light/dark neutral surfaces, sans-serif typography, icons and larger touch targets. Home, Relays, Plugins and Settings shortcuts retain existing page content and approval, confirmation, error and editing workflows. Existing Chinese/English and system theme settings are preserved; no new remote access, privileges, commands or device behavior are introduced.\n\nAligned versions: CLI/server/Magisk v0.30.15, Manager 0.2.26 (38), Publisher 0.30.15.1 (20). The companion version increments are release metadata only; new functionality is limited to the local menu. Published assets and the normal release gates determine update availability.\n\nSource provenance: v0.30.14 reviewed release commit `98cf67f7690d9ab304a699a9ec62b1a096b24919`, plus independently reviewed local-menu commit `7d0f652ae5306d4da876a0eb2eb9839cfce1cb17` and release metadata. Other rolling-main changes are outside this release.\n",
+          "size": 6662795,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798085388,
+          "version": "v0.30.14",
+          "versionCode": 3014,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.14/ssmcp-magisk-arm64-with-app.zip",
+          "changelog": "# SSMCP v0.30.14\n\n## 中文\n\n- Android 流量页面并列显示中继账户用量，以及自开机以来的整机、移动网络、估算非移动网络和 Manager UID 计数（#270）。非移动网络不等于仅 Wi-Fi；这些范围可能重叠，不能直接相加。屏幕预览、文件传输、工具调用、心跳的独立字节归因尚不可用，模块流量仍通过单独入口查看；不改变计费或权限。\n- 文件浏览在中继明确协商并确认完整 schema-2 只读布局时展示真实 Linux FHS 根目录（#274），包括 `/home` 与 `/mnt`，支持受授权的浏览和有界 UTF-8 文本预览。旧版、默认关闭或部分支持的中继仍通过明确标注的旧版根目录访问；权限、协议错误不会静默回退，不增加写入或执行能力。\n- Android 增加受授权资源通知视图和状态（#262），审批及撤销仍由用户通过同一中继的正常浏览器页面确认。现有设备批准与系统通知选择保持原样，不导出凭证，不声称保存完整历史。\n- 上传助手新增可选 `--progress`（#269）：在 stderr 输出有界、脱敏的 JSON 进度，默认 stdout、服务端确认字节数、同票据续传及现有许可规则保持不变。未实现的临时工作区方案不在本次发行范围。\n- Android 依据实际连接结果提供中英双语故障说明及下一步（#271），包括身份认证、权限、审批、协议和可用性问题，并验证审批链接过期。诊断不新增探测、请求凭证、自动重试敏感操作或更改设备安全设置。\n- 核心/Magisk 0.30.14，Android Manager 0.2.25 (37)，普通应用发布端 0.30.14.1 (19) 同源构建。手机根模块更新仍需正常模块管理器及其激活要求；不强制重启。\n\n本候选的独立发行分支以已审查的 `b3bfa3d784dbf8090c9f0f0c987041d19b0eac0b` 为基线，仅包含上述已批准范围；并行进入主线、尚未完成独立审查的 `wait_event` 功能不包含在此发行分支内。版本以实际签名标签和发行清单固定，主线历史保持原样；Android Manager 更新源只在真实发行物校验后更新。\n\n## English\n\n- Android Traffic & orders distinguishes relay-account usage from Android's since-boot whole-device, mobile, estimated non-mobile, and Manager UID counters (#270). Non-mobile does not mean Wi-Fi only; overlapping measurements must not be added together. Separate byte attribution for screen preview, file transfers, tool calls and heartbeats remains unavailable. Local module usage has a distinct viewer; billing and permissions are unchanged.\n- Files shows the real Linux FHS root, including `/home` and `/mnt`, only when the relay explicitly negotiates and confirms full schema-2 read-only support (#274). Authorized navigation and bounded UTF-8 preview are available. Older, feature-off and partial devices retain an explicit legacy root; access or protocol errors do not silently fall back, and no write or execute capability is added.\n- Android adds an authorized resource notification view and status (#262). Resource approval and revocation still use the user's first-party browser confirmation on the same relay. Existing device approvals and OS alert opt-in remain intact; no bearer credentials are exported or complete historical retention promised.\n- Optional upload-helper `--progress` (#269) emits bounded, redacted JSON on stderr; default stdout, server-confirmed byte counts, same-ticket resume and existing authorization remain unchanged. The prospective temporary-workspace policy is not implemented in this release.\n- Android explains actual connection outcomes and next steps in Chinese and English (#271), including authentication, permissions, approvals, protocol and availability, and checks approval-link expiration. Diagnostics do not add probes, request credentials, retry sensitive actions automatically or modify security settings.\n- Core/Magisk 0.30.14, Android Manager 0.2.25 (37) and ordinary-app Publisher 0.30.14.1 (19) are built from the same source. Root-module updates continue to require the normal module manager and its activation requirements; no forced device reboot.\n\nThis candidate uses an independently reviewed release branch based on `b3bfa3d784dbf8090c9f0f0c987041d19b0eac0b`, containing the approved scope above. The concurrent, unrelated `wait_event` feature on main has not completed independent review and is excluded from this branch. The actual signed tag and release manifest identify the immutable release source; the main branch history is preserved. Manager update metadata changes only after verifying the actual release APK.\n",
+          "size": 13162974,
+          "prerelease": false
+        },
         {
           "timestamp": 1798081231,
           "version": "v0.30.13",
@@ -12859,8 +12886,8 @@
     {
       "id": "sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (612-8f6fbde-release)",
-      "versionCode": 612,
+      "version": "v13.5.4.3 (613-ffd8bd9-release)",
+      "versionCode": 613,
       "author": "Sui Contributors",
       "description": "Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk",
       "added": 1797103924,
@@ -12872,7 +12899,7 @@
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1647893,
+      "size": 1648017,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -12896,11 +12923,11 @@
       "versions": [
         {
           "timestamp": 1770354192,
-          "version": "v13.5.4.3 (612-8f6fbde-release)",
-          "versionCode": 612,
-          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_612-8f6fbde-release.zip",
-          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (612-8f6fbde-release)`\n- **VersionCode:** `612`\n- **Commit:** [`8f6fbde`](https://github.com/XiaoTong6666/Sui/commit/8f6fbdedbc63f5d643a00aa0401a2e5036f4d7f8)\n- **Build time:** `2m 28s`\n\n## Assets\n\n- `Sui-v13.5.4.3_612-8f6fbde-release.zip`\n- `Sui-v13.5.4.3_612-8f6fbde-debug.zip`\n\n## SHA256\n\n- Release: `adc121ed8eca3e2f2238aceda34b322d0d12e6e92d351cef92305f35f470e48f`\n- Debug: `99215a020ae2ddf1527f9b49d2f23e5c0e9d7b37199803b226fa16560663dcb3`\n\n## Message\n\n```text\nfix(supervisor): Restore missing Android runtime variables, Meow #168\n\nSupervisor在late load时可能只继承到部分Android运行时环境变量，软重启后即使再次执行service.sh，常驻的Supervisor也不会继承新进程的环境喵（轻轻摇尾巴）\n\n现在每次确认system_server就绪后，Supervisor都会在启动Installer和服务前检查六个运行时变量，只补齐缺失或为空的项喵\n运行时根目录从/init.environ.rc读取，三个classpath优先采用/data/system/environ/classpath里的有效值，找不到时再用init配置里的值喵\n\n重复启动时会核对实际持锁的进程，确认是同一份可执行文件就保留原来的Supervisor喵\n即使system_server在两次轮询之间已经完成重启和注入，也能通过PID和启动时间识别这次更替，等旧服务退出后再拉起新的Root和Shell服务喵\n\n调试日志会记录复用的Supervisor、补齐前后仍缺失的变量名和Java入口，配合Installer和服务进程的退出信息，就能看出启动停在哪一步喵\n\n```\n",
-          "size": 1647893,
+          "version": "v13.5.4.3 (613-ffd8bd9-release)",
+          "versionCode": 613,
+          "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_613-ffd8bd9-release.zip",
+          "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (613-ffd8bd9-release)`\n- **VersionCode:** `613`\n- **Commit:** [`ffd8bd9`](https://github.com/XiaoTong6666/Sui/commit/ffd8bd92484224313f4113bc6a3ed064fdd5a0cb)\n- **Build time:** `1m 59s`\n\n## Assets\n\n- `Sui-v13.5.4.3_613-ffd8bd9-release.zip`\n- `Sui-v13.5.4.3_613-ffd8bd9-debug.zip`\n\n## SHA256\n\n- Release: `cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079`\n- Debug: `5c92315be21fa6ca280e485656760c296d3ebc37bbf0d9306f38f309a1169360`\n\n## Message\n\n```text\nbuild(deps): bump androidx.fragment:fragment from 1.9.1 to 1.9.2 (#171)\n\nBumps androidx.fragment:fragment from 1.9.1 to 1.9.2.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.fragment:fragment\n  dependency-version: 1.9.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+          "size": 1648017,
           "prerelease": false
         }
       ],

@@ -3,6 +3,24 @@
   "timestamp": 1797869263.0,
   "versions": [
     {
+      "timestamp": 1798077672,
+      "version": "v0.30.12",
+      "versionCode": 3012,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.12/ssmcp-magisk-arm64-with-app.zip",
+      "changelog": "# SSMCP v0.30.12\n\n## 中文\n- Android 管理应用采用文件优先入口，浏览全部挂载、当前目录即时搜索、面包屑导航与文件夹优先排序，保留设备、授权审批以及原有访问权限（#248）。\n- Omarchy 挂载管理采用平铺双栏、紧凑的接收端选择器、明确的新增操作、真实资源类型和权限显示，新增键盘导航及窄屏布局；仅调整 SSMCP 自身界面，不修改系统主题（#250）。\n- Android 原生预览 JPG/JPEG、PNG、WebP，限制 8 MiB 输入、解码像素和输出边长，保留原文件下载。切换账号/页面或退到后台会取消预览，现有访问权限与存储授权保持不变（#253）。PDF 等未支持的格式继续使用下载方式。\n- 统一默认配置、设备名说明、Linux 式虚拟布局预览及文件传输指南；既有设备相对挂载和运行时路径保持不变。旧版完整说明与按需技能目录保持一致（#251、#252、#258）。\n- 标准 MCP 初始化元数据增加 SSMCP 品牌标题与图标（#257），旧协议保持原有兼容结构，客户端决定是否使用图标。\n- 核心/Magisk 0.30.12、Android Manager 0.2.23 (35)、非 Root Companion 0.30.12.1 (17) 同源重建，保留原有配置与设备权限。\n\n## English\n- Android Manager prioritizes files with an all-mounts entry, instant current-folder search, breadcrumbs, and folder-first name ordering. Devices, approvals, and existing access permissions are preserved (#248).\n- Omarchy mount management uses a flat dual-pane layout, compact receiver selection, clear add actions, real resource-type and mode labels, keyboard navigation, and compact layouts. Only the SSMCP interface changes; the shell theme stays intact (#250).\n- Native Android previews for JPG/JPEG, PNG, and WebP limit input to 8 MiB and bound image decoding and dimensions, with the original download available. Account/page changes and backgrounding cancel the preview, preserving existing access/storage permissions (#253). PDF and other unsupported formats retain the download workflow.\n- Configuration defaults, host-name guidance, Linux-style name preview, and transfer instructions are consistent; device-relative mounts and legacy runtime paths remain unchanged. The complete legacy guide and on-demand skill topics are synchronized (#251, #252, #258).\n- Standard MCP initialization metadata advertises SSMCP's title and icon (#257); older protocol revisions keep their compatibility shape, while the host decides whether to render icons.\n- Core/Magisk 0.30.12, Android Manager 0.2.23 (35), and non-root Companion 0.30.12.1 (17) are rebuilt together from the same source; existing configuration and device permissions remain intact.\n",
+      "size": 13119812,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798070950,
+      "version": "v0.30.11",
+      "versionCode": 3011,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.11/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.11\n\n## 中文\n- 修复 Windows 原生发布门禁中的真实中继测试清理竞态（#241）：显式等待测试连接释放资源。v0.30.10 候选未通过双 Windows 门禁，保持原标签且未发布，本版本重新进行全部平台验收。\n- 新增受授权云沙箱文件上传助手（#238）：标准库 Python 流式上传、源文件校验、明确目标和完成回执，使用既有 HTTPS 传输票据及访问权限；断线按确认偏移恢复，默认保留已有文件。\n- 新增有界结构化文件批处理（#240）：一次调用按顺序返回独立文件操作结果，保留逐项权限/账号会话和既有文件安全检查；遇错误、审批、超时或输出上限停止，保留已完成操作的真实结果。\n- 中英文贡献说明与问题/PR 模板帮助贡献者提供可复现证据。\n- 核心与 Magisk 0.30.11、Android Manager 0.2.22 (34)、非 Root Companion 0.30.11.1 (16) 同步构建；保留上一版设备流量统计和配置。\n\n## English\n- Fix the actual Windows-native relay test cleanup race (#241) by joining the test connections before scratch cleanup. The v0.30.10 candidate failed both Windows gates and was never published; its source tag is preserved while this version undergoes all platform gates anew.\n- Authorized cloud-sandbox file upload helper (#238): Python standard-library streaming, explicit destination, integrity checks and completion receipts using existing authenticated HTTPS transfer tickets; interrupted transfer resumes the acknowledged offset, with existing destination files preserved by default.\n- Bounded structured file batches (#240): ordered per-file operation receipts preserve per-operation authorization, account/session isolation and existing file safeguards. Errors, approval requirements, timeouts and output limits stop subsequent operations, with actual earlier outcomes retained.\n- Bilingual contribution guidance, issue and PR templates support reproducible contributions.\n- Core and Magisk 0.30.11, Android Manager 0.2.22 (34), and non-root Companion 0.30.11.1 (16) are rebuilt together; device traffic metering and existing configuration remain supported.\n",
+      "size": 6633461,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798064003,
       "version": "v0.30.9",
       "versionCode": 3009,
@@ -534,6 +552,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.9",
-  "versionCode": 3009
+  "version": "v0.30.12",
+  "versionCode": 3012
 }

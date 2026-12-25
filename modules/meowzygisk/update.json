@@ -1,11 +1,20 @@
 {
   "id": "meowzygisk",
-  "timestamp": 1794236496.0,
+  "timestamp": 1798204544.0,
   "versions": [
+    {
+      "timestamp": 1798204544,
+      "version": "v5",
+      "versionCode": 5000,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v5/v5-MeowZygisk.zip",
+      "changelog": "> Release Date: 25/12/2026\r\n\r\n# What's New? \r\n\r\n## Meow Wheel -\r\n- Clarified root-grant and root-manager exemption logic in the denylist/mount-namespace handling\r\n- Fixed a bug where a single slow app launch could permanently stick the module's status at \"crashed\"\r\n- Fixed a thread-safety bug in the ReVanced-unmount (RVU) companion logic that could crash the companion under concurrent app launches\r\nHardened ELF library parsing against malformed or truncated files\r\n- Fixed several IPC reliability issues (dropped error detection on short reads, file-descriptor leaks, a fork-handling bug that could duplicate process execution)\r\n- Fixed an install-script bug that silently skipped the zip-corruption check\r\n- Removed unused/dead code\r\n\r\n## Meow Zygisk -\r\n- Improved injection lifecycle: the ptrace monitor now detaches once the zygotes are injected (idle detach)\r\n- Improved daemon IPC and error handling\r\n- Added module unmount support, with a WebUI toggle\r\n- Improved Magisk support and denylist handling\r\n- Added removal of the zn_magisk_compat module\r\n- Improved install-time verification (verify.sh)\r\n- Fixed the module status showing ❌ while idle\r\n- action.sh is now only included in debug builds\r\n- Redesigned WebUI\r\n- Removed debug logging toggle from the WebUI",
+      "size": 791981,
+      "prerelease": false
+    },
     {
       "timestamp": 1796885007,
       "version": "Beta-R1",
-      "versionCode": 4000,
+      "versionCode": 1,
       "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/Beta-R1/MeowZygisk-Beta-R1.zip",
       "changelog": "This is an early test release. Please try it out and report any bugs, issues, or unexpected behaviour you encounter.\r\n\r\nYour feedback is important in helping me identify and fix potential issues before the final stable release.\r\n\r\nPlease include relevant logs and steps to reproduce the issue when reporting a bug.\r\n\r\nThank you for helping test!",
       "size": 702664,
@@ -14,12 +23,11 @@
     {
       "timestamp": 1794236496,
       "version": "v4",
-      "versionCode": 4000,
+      "versionCode": 4,
       "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v4/v4-MeowZygisk-09-11-2026.zip",
       "changelog": "### Changelog\r\n- Integrated [Treat Wheel](https://github.com/MeowDump/Meow-Wheel) directly into MeowZygisk.\r\n- Updated WebUI with Meow Wheel controls and settings.\r\n- Improved Zygisk injection and module lifecycle handling.\r\n- Added Morphe module mount hiding support.\r\n- Improved Zygote mountinfo handling and cache management.\r\n- Improved process map and mount information handling.\r\n- Fixed 32-bit atexit boundary handling.\r\n- Improved DenyList handling and compatibility.\r\n- Added migration support for existing Meow Wheel installations.\r\n- Improved installation checks and architecture detection.\r\n- Added KernelSU command timeout handling.\r\n- Fixed WebUI switch state persistence.\r\n- Fixed HMA-OSS compatibility issues.\r\n- Various bug fixes and stability improvements.\r\n\r\n> SHA256 stable: \r\n\r\n       291456e4566b2ef85606a27318f2c2d3c82d7c6f9828e486d02badf7382b58b2\r\n\r\n> SHA256 debug: \r\n\r\n       789bdbf7a27a13108af3922f3f5d66fe695ecdc105e1d2ca1e5d1585a1840905\r\n",
       "size": 693340,
-      "prerelease": false,
-      "sha256": "sha256:03f7c26d4f0faf1278eded6e16eb3b049f6f510fca5b3c5a2d5d696ea0f0b176"
+      "prerelease": false
     },
     {
       "timestamp": 1790098367,
@@ -49,6 +57,6 @@
       "prerelease": false
     }
   ],
-  "version": "Beta-R1",
-  "versionCode": 4000
+  "version": "v5",
+  "versionCode": 5000
 }

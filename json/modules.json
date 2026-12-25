@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798232082.47577
+    "timestamp": 1798237066.208987
   },
   "modules": [
     {
@@ -12348,8 +12348,8 @@
     {
       "id": "fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.247 (247-723efed-release)",
-      "versionCode": 247,
+      "version": "1.248 (248-e0af212-release)",
+      "versionCode": 248,
       "author": "XiaoTong",
       "description": "Hides /sdcard paths per-UID in MediaProvider's FUSE filesystem",
       "added": 1797103924,
@@ -12361,7 +12361,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 9274737,
+      "size": 9307505,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -12384,8 +12384,17 @@
       },
       "versions": [
         {
+          "timestamp": 1798234718,
+          "version": "1.248 (248-e0af212-release)",
+          "versionCode": 248,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v248/FuseHide-1.248_248-e0af212-release.zip",
+          "changelog": "# FuseHide 1.248\n\n- **Version:** `1.248`\n- **VersionCode:** `248`\n- **Commit:** [`e0af212`](https://github.com/XiaoTong6666/FuseHide/commit/e0af212608f2993d3fae448203a74d5c1486e573)\n- **Build time:** `6m 09s`\n\n## Assets\n\n- `FuseHide_v248.apk`\n- `FuseHide_Debug_v248.apk`\n- `FuseHide-1.248_248-e0af212-release.zip`\n\n## SHA256\n\n- Release: `41043dd424900ed2cd682d7fe2912098f857d27b1a74281bacca5ecd5f442e81`\n- Debug: `bd2eef7f40be5b57731c7023d9a214d019244d1161add8a56b1f1a9e12958888`\n- Zygisk release: `41043dd424900ed2cd682d7fe2912098f857d27b1a74281bacca5ecd5f442e81`\n\n## Message\n\n```text\nfix(native): restore BPF parent path tracking, Meow #138\n\nFUSE-BPF 的 readdir postfilter 已经拿到完整子路径，但之前没有据此恢复父 inode 映射，后续 lookup 可能因缺少父路径而漏掉隐藏规则喵\n\n现在从 stat 的子路径回填当前请求的父目录，并允许隐藏目标的关键父目录越过普通路径跟踪容量限制喵\n每次 readdir 都保存自己的 PathObservation，相关 rename、节点删除和路径替换会使旧观察失效，校验与路径发布共用 Session 锁，恢复失败后由下一次 readdir 的新 BuildPath 重试喵（小心地收好父路径）\n\nCo-authored-by: Akiyama-25 <Akiyama-25@users.noreply.github.com>\n\n```\n",
+          "size": 9307505,
+          "prerelease": false
+        },
+        {
           "timestamp": 1798211324,
-          "version": "1.247 (247-723efed-release)",
+          "version": "v247",
           "versionCode": 247,
           "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v247/FuseHide-1.247_247-723efed-release.zip",
           "changelog": "# FuseHide 1.247\n\n- **Version:** `1.247`\n- **VersionCode:** `247`\n- **Commit:** [`723efed`](https://github.com/XiaoTong6666/FuseHide/commit/723efed0e50b41c53209729b758322035e1ba088)\n- **Build time:** `7m 56s`\n\n## Assets\n\n- `FuseHide_v247.apk`\n- `FuseHide_Debug_v247.apk`\n- `FuseHide-1.247_247-723efed-release.zip`\n\n## SHA256\n\n- Release: `850a5d727946d17f1041255c5adda817f618074ecd05d3374c7b162ba9bd575c`\n- Debug: `f49be0a8422dea134269d79a1aefb9f41df0da8d2f00aaab062e3e5c276af82f`\n- Zygisk release: `850a5d727946d17f1041255c5adda817f618074ecd05d3374c7b162ba9bd575c`\n\n## Message\n\n```text\nfix(build): keep JNI libraries uncompressed for LSPosed\n\n```\n",

@@ -3,6 +3,24 @@
   "timestamp": 1798145812.0,
   "versions": [
     {
+      "timestamp": 1798164753,
+      "version": "v0.30.29",
+      "versionCode": 3029,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.29/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.29\n\n## 中文\n\n- **修复 ARM64 `background-multi` 启动竞态**：合入 `tests/background-multi.py` 的 `CountingProxy.stable_count()` 稳定窗口调整（`0.6s → 1.5s`，总超时 `6s → 10s`，提交 `d2443374`），消除 ARM64 发布流水线反复命中的 `(9, 10)` 竞态。\n- **包含 v0.30.28 全部改进**：Magisk 看门狗 `supervisor_alive()` + `publisher_alive()` 双活检测、`status.json`/`service.log` 符号链接防护与持续 `partial` 120s 宽限期自愈（`8e41d481`），`receive-file` 外网 HTTPS 瞬时重试测试修复（`78dc0c50`），以及独立 `agent-hub` wasmcp 插件合约草案（`8a726497`）。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.29（versionCode 3029）。\n\n## English\n\n- **Fixed ARM64 `background-multi` startup race**: Includes the widened `CountingProxy.stable_count()` settle window (`0.6s → 1.5s`, timeout `6s → 10s`, commit `d2443374`) to eliminate the recurring `(9, 10)` race on ARM64 release builds.\n- **Includes all v0.30.28 improvements**: Magisk watchdog dual liveness (`supervisor_alive()` + `publisher_alive()`), symlink guards and rotation for `status.json`/`service.log`, sustained `partial` 120s grace-period self-healing (`8e41d481`), transient HTTPS retry hardening in `receive-file` tests (`78dc0c50`), and the standalone `agent-hub` wasmcp plugin contract draft (`8a726497`).\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.29 (versionCode 3029).\n",
+      "size": 6671147,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798161415,
+      "version": "v0.30.27",
+      "versionCode": 3027,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.27/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.27\n\n## 中文\n\n- **修复多中继后台测试竞态**：合并 `tests/background-multi.py` 代理连接稳定等待窗口放宽修复（`f8f271d1`），消除 ARM64 发布流水线 `Exercise freshly built native binaries` 的 `(9, 10)` 竞态。\n- **集中化 `rustls` ring provider 与 Clippy 清理**：统一初始化入口并清除跨模块 Clippy 告警（`d42eca0f`）。\n- **包含 v0.30.26 全部变更**：Magisk 独立看门狗脚本 `packaging/magisk/src/ssmcp/watchdog.sh`、HTTP 挂载配置校验及文档同步。\n\n统一版本：CLI/服务端/Magisk/Omarchy v0.30.27（versionCode 3027）。\n\n## English\n\n- **Fixed multi-relay background test race**: Includes the widened proxy connection settle window in `tests/background-multi.py` (`f8f271d1`) to resolve the `(9, 10)` race in ARM64 release verification.\n- **Centralized `rustls` ring provider and Clippy cleanup**: Consolidated provider initialization and resolved Clippy warnings across client/proxy/tunnel modules (`d42eca0f`).\n- **Includes all v0.30.26 changes**: Standalone Magisk `watchdog.sh`, HTTP mount config validation, and documentation updates.\n\nAligned versions: CLI/server/Magisk/Omarchy v0.30.27 (versionCode 3027).\n",
+      "size": 6670945,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798145812,
       "version": "v0.30.25",
       "versionCode": 3025,
@@ -606,6 +624,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.25",
-  "versionCode": 3025
+  "version": "v0.30.29",
+  "versionCode": 3029
 }

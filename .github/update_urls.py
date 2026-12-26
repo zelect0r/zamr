@@ -307,15 +307,35 @@ def pick_asset(
         # of the module id to appear as its own word in the asset name. Multi-app
         # upstreams stay strict: they must never pick a sibling artifact.
         tokens = module_tokens(module_id)
-        if tokens:
+        token_sets = [tokens]
+        # Some module IDs carry an author/suffix token that is absent from
+        # asset names (e.g. lmk_controller_feerd -> LMK_Controller-v1.5.0.zip).
+        # As a last resort, drop the final token when there are >= 3.
+        if len(tokens) >= 3:
+            token_sets.append(tokens[:-1])
+        for tset in token_sets:
+            if not tset:
+                continue
             for asset in zips:
                 name = asset["name"].lower()
                 if all(
                     re.search(r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])", name)
-                    for t in tokens
+                    for t in tset
                 ):
                     scored.append((50, asset.get("updated_at", ""), asset))
             scored.sort(key=lambda t: (t[0], t[1]), reverse=True)
+            if scored and scored[0][0] > 0:
+                break
+    if scored[0][0] <= 0 and not require_module_match and module_id == "gms-optimizer-reborn":
+        # Legacy short naming used only by this module's 1.0.0 release.
+        for asset in zips:
+            name = asset["name"].lower()
+            if re.match(r"^gms[_-]", name) and re.search(r"\d+\.\d+", name):
+                s = 30
+                if "debug" in name:
+                    s -= 20
+                scored.append((s, asset.get("updated_at", ""), asset))
+        scored.sort(key=lambda t: (t[0], t[1]), reverse=True)
     if scored[0][0] <= 0:
         # No evidence this asset belongs to the module: never pick a sibling
         # app's artifact from a shared upstream release.

@@ -1,0 +1,25 @@
+{
+  "id": "lmk-controller",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ferrdishx/LMK-Controller.git",
+  "license": "MIT",
+  "homepage": "https://github.com/ferrdishx/LMK-Controller",
+  "source": "https://github.com/ferrdishx/LMK-Controller",
+  "support": "https://github.com/ferrdishx/LMK-Controller/issues",
+  "category": "Utility",
+  "categories": [
+    "KernelSU",
+    "Magisk",
+    "Utility",
+    "WebUI"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798251306,
+  "last_update": 1797006013.0,
+  "versions": 1
+}

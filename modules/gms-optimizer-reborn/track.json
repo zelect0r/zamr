@@ -1,0 +1,25 @@
+{
+  "id": "gms-optimizer-reborn",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ferrdishx/gms-optimizer-reborn.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/ferrdishx/gms-optimizer-reborn",
+  "source": "https://github.com/ferrdishx/gms-optimizer-reborn",
+  "support": "https://github.com/ferrdishx/gms-optimizer-reborn/issues",
+  "category": "Utility",
+  "categories": [
+    "APatch",
+    "KernelSU",
+    "Magisk",
+    "Utility"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798251306,
+  "last_update": 1782388083.0,
+  "versions": 1
+}

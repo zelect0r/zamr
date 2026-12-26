@@ -1,0 +1,35 @@
+{
+  "id": "gms-optimizer-reborn",
+  "timestamp": 1782388083.0,
+  "versions": [
+    {
+      "timestamp": 1782388083,
+      "version": "1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/ferrdishx/gms-optimizer-reborn/releases/download/1.0.2/gms-optimizer-reborn-1.0.2.zip",
+      "changelog": "### What's new\r\n\r\n- **Icons:** fixed clipping caused by img and letter avatar rendering side-by-side; letter clears when icon loads and restores on error\r\n- **App labels:** removed heuristic name guessing entirely — apps now show their real name fetched via `aapt2`/`aapt` as they enter the viewport\r\n- **Search:** filter now uses real cached labels instead of the package name heuristic",
+      "size": 18550,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782346319,
+      "version": "1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/ferrdishx/gms-optimizer-reborn/releases/download/1.0.1/GMS.Optimizer.Reborn-1.0.1.zip",
+      "changelog": "### What's new\r\n\r\n- **Status check fixed** — OEM ROMs (Samsung, Xiaomi) keep GMS in the system-level whitelist by design; the status indicator now checks only the user whitelist, so it reflects actual optimization state correctly\r\n- **RAM metric fixed** — now sums all GMS processes (gms, gms.ui, gms.unstable, gms.persistent and others) instead of only the main PID\r\n- **Icons** — replaced APK extraction with native `ksu://icon/` URI; loads instantly and supports adaptive icons\r\n- **App labels** — real app names resolved via `aapt2`/`aapt` for apps not in the built-in label map",
+      "size": 18078,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782326280,
+      "version": "1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/ferrdishx/gms-optimizer-reborn/releases/download/1.0.0/gms_1.0.0.zip",
+      "changelog": "## GMS Optimizer Reborn v1.0.0\n\nFirst release. Fork of [MarsPatrick/universal-gms-doze](https://github.com/MarsPatrick/universal-gms-doze) 1.9.10, rebuilt from the ground up.\n\n### What's New\n\n- **3 Optimization Profiles** — Balanced, Aggressive and Gaming, persisted across reboots and re-applied on boot\n- **Surgical Notification Fix** — force-stops GMS, trims caches, targets only FCM/GCM database files (no more broad delete)\n- **WebUI with 4 tabs:**\n  - **Home** — live status with active profile, quick actions\n  - **Profiles** — select and apply optimization profile\n  - **Exemptions** — app list with avatars and friendly names, auto-detect messaging apps\n  - **Logs** — Doze state, install log and AppOps dump without a terminal\n- **Auto-detect Messaging** — detects and exempts WhatsApp, Telegram, Signal, Discord and more in one tap\n- **AlarmManager & WAKE_LOCK control** via AppOps in Aggressive profile\n- **OxygenOS detection** with automatic warning banner\n- **crypto.randomUUID()** for safe KernelSU callback IDs\n- All scripts cleaned up, no inline comments, English only\n\n### Supported Root Managers\n\n| Root | Status |\n|---|---|\n| Magisk | ✅ |\n| KernelSU (legacy ≤22091) | ✅ |\n| KernelSU 3.x (≥32302) | ✅ requires [meta-overlayfs](https://github.com/KernelSU-Modules-Repo/meta-overlayfs/releases) |\n| APatch | ✅ |\n\n### Requirements\n- Android 6.0+ (API 23+)\n\n### Credits\n- [gloeyisk](https://github.com/gloeyisk/universal-gms-doze) — original author\n- [MarsPatrick](https://github.com/MarsPatrick/universal-gms-doze) — compatibility base\n",
+      "size": 25898,
+      "prerelease": false
+    }
+  ],
+  "version": "1.0.2",
+  "versionCode": 102
+}

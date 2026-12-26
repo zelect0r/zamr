@@ -1,0 +1,71 @@
+{
+  "id": "lmk-controller",
+  "timestamp": 1797006013.0,
+  "versions": [
+    {
+      "timestamp": 1797006013,
+      "version": "v1.5.0",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.5.0/LMK_Controller-v1.5.0.zip",
+      "changelog": "LMK Controller 1.5.0 brings a redesigned WebUI, live memory diagnostics, and safer profile management.\r\n\r\nHighlights\r\n- New Material inspired interface with local icons, themes, responsive cards and motion.\r\n- RAM, ZRAM, PSI and LMKD readbacks, logs and snapshot comparison.\r\n- Performance, Balanced and Multitasking profiles with saved selection across updates.\r\n- Native module card summary for profile, backend, swappiness and ZRAM.\r\n- Restore from the original installation snapshot.\r\n\r\nInstall the ZIP through KernelSU or Magisk, then reboot. Existing profiles and original snapshots are preserved when updating. Tested on a Galaxy S9 with KernelSU. Check the live readbacks after applying a profile because kernel behavior varies by device.",
+      "size": 1325047,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783560118,
+      "version": "v1.4.1",
+      "versionCode": 5,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.4.1/LMK_Controller-v1.4.1.zip",
+      "changelog": "Patch release fixing a critical whitelist bug reported on Reddit.\r\n\r\nBug: whitelist entries were saved correctly to disk, but only the last package added would display after closing and reopening the WebUI. Removing that displayed entry would then wipe every other saved package too.\r\n\r\nRoot cause: the whitelist was being loaded with a single cat command, and large command output was getting truncated by the KernelSU Next exec bridge, keeping only the last line.\r\n\r\nFix: whitelist is now loaded line by line using wc and sed instead of reading the whole file in one call, avoiding the truncation entirely.\r\n\r\nIf you were affected, just reopen the WebUI after updating and re add any packages you're not sure got kept, the whitelist file itself was never actually corrupted, only the display was wrong.\r\n",
+      "size": 21180,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783179289,
+      "version": "v1.4",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.4/LMK_Controller-v1.4.zip",
+      "changelog": "## What's New\r\n\r\n**Dashboard** — Live RAM and ZRAM usage, current swappiness, and a real kill log straight from `logcat | grep lmkd`, refreshed every 5 seconds.\r\n\r\n**Whitelist** — Protect specific apps from ever being killed. Package names are validated against `pm path` before being accepted, so invalid or non-existent packages are rejected instantly instead of silently saved. A background monitor reapplies `oom_score_adj -1000` every ~20 seconds, no reboot required.\r\n\r\n**Snapshot & Restore** — On first install, the module captures your device's original memory tuning values before touching anything. Uninstalling restores everything exactly as it was found.\r\n\r\n**Reset to Stock** — One tap in the WebUI to revert to default values without uninstalling.\r\n\r\n**RAM-aware PSI scaling** — Gamer, Stable and Normal profiles on PSI LMKD now scale with total device RAM, matching the behavior Classic LMK already had.\r\n\r\n## Fixed\r\n\r\n- RAM dashboard failing to read on some devices due to the KernelSU-Next exec bridge truncating large command output — values are now isolated individually via `awk` instead of parsing the full `/proc/meminfo`\r\n- Removed reliance on shell pipes (`cat | grep`) inside WebUI exec calls for better cross-bridge compatibility\r\n- Recent Kills log matching unrelated lmkd messages as false-positive kills — now filtered on the exact `Kill '...'` pattern\r\n\r\n## Full Changelog\r\n\r\nSee [README changelog section](https://github.com/ferrdishx/LMK-Controller#changelog) for the complete version history.\r\n",
+      "size": 21103,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777124961,
+      "version": "v1.3",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.3/LMK_Controller-v1.3.zip",
+      "changelog": "## [v1.3](https://github.com/ferrdishx/LMK-Controller/releases/tag/v1.3) — Apr 25, 2026\r\n\r\n**Fixed**\r\n\r\n- Performance mode no longer sets all minfree thresholds to zero on Classic LMK devices, which could cause OOM hard bricks on low-RAM hardware. Values now scale with device RAM matching the same ranges already used by the boot script\r\n- Performance mode on PSI LMKD now enables the critical kill tier (`ro.lmk.critical 100`). Previously it was disabled, leaving no safety net before the kernel OOM killer took over\r\n- `ro.lmk.medium` in Performance mode raised from `100` to `200` pages for a more realistic kill threshold\r\n- Same PSI fixes applied to the legacy LMKD path in `service.sh`\r\n- WebUI inline `resetprop` command for Performance mode updated to match corrected values\r\n- PSI props display grid in the WebUI updated to reflect the new `medium` and `critical` values",
+      "size": 46979,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775439818,
+      "version": "v1.2-beta",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.2-beta/LMK_Controller-v1.2-beta.zip",
+      "changelog": "- Added LMKD support, module now works on both Classic LMK and LMKD kernels\r\n- Fixed extraction error on install (`! Unzip error`) affecting some Magisk forks\r\n- Boot script now uses `magisk resetprop --file` for reliable prop application on LMKD\r\n- Improved installation output with clear success/error messages\r\n- Boot log now shows kernel type (`classic` or `lmkd`)",
+      "size": 81828,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775399228,
+      "version": "v1.1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.1/LMK.Controller.v1.1.zip",
+      "changelog": "## Bug fixes\r\n\r\n### Fixed\r\n- Fixed extraction error (\"Error while unpacking.\") during installation\r\n  The ZIP extraction now handles both flat and nested directory structures\r\n\r\n### Improved\r\n- Better compatibility warning during install for LMKD kernels\r\n- Installation now shows how to manually check LMK compatibility\r\n\r\n### Note\r\n- Kitsune Mask (Magisk Delta) users may experience issues — being investigated",
+      "size": 85719,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775334621,
+      "version": "v1.0",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.0/LMK.Controller.V1.0.zip",
+      "changelog": "## Initial release\r\n\r\n### Features\r\n- Three tuning modes: Performance, Stability and Default\r\n- WebUI accessible via MMRL\r\n- Automatic boot persistence via `/data/adb/service.d/`\r\n- Boot log for diagnostics at `/data/adb/modules/lmk_controller_feerd/boot.log`\r\n- Clean uninstall — removes boot service automatically\r\n\r\n### Requirements\r\n- Magisk 20.4+\r\n- Kernel with classic LMK support\r\n- MMRL (for WebUI access)\r\n\r\n### Installation\r\nFlash the `.zip` via MMRL or Magisk and reboot.\r\n<img width=\"600\" height=\"480\" alt=\"logo\" src=\"https://github.com/user-attachments/assets/e341b47e-9272-431d-95a5-f6d7847aa65a\" />\r\n",
+      "size": 82081,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.5.0",
+  "versionCode": 14
+}

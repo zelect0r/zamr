@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1798268554,
+      "version": "v0.7.7",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.7/big_brother-v0.7.7.apk.zip",
+      "changelog": "## What's Changed\n* Probe opens at do_sys_openat2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/356\n* Release v0.7.7 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/357\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.6...v0.7.7",
+      "size": 12164272,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798148220,
       "version": "v0.7.6",
       "versionCode": 24,
@@ -157,6 +166,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.6",
-  "versionCode": 24
+  "version": "v0.7.7",
+  "versionCode": 25
 }

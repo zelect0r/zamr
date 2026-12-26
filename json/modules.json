@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798265222.9151134
+    "timestamp": 1798275878.6338396
   },
   "modules": [
     {
@@ -8889,8 +8889,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.6",
-      "versionCode": 24,
+      "version": "v0.7.7",
+      "versionCode": 25,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -8903,7 +8903,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 12167900,
+      "size": 12164272,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8923,6 +8923,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/big_brother/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798268554,
+          "version": "v0.7.7",
+          "versionCode": 25,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.7/big_brother-v0.7.7.apk.zip",
+          "changelog": "## What's Changed\n* Probe opens at do_sys_openat2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/356\n* Release v0.7.7 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/357\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.6...v0.7.7",
+          "size": 12164272,
+          "prerelease": false
+        },
         {
           "timestamp": 1798148220,
           "version": "v0.7.6",

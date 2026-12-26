@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798318821.5268393
+    "timestamp": 1798325652.1754858
   },
   "modules": [
     {
@@ -10831,8 +10831,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.30.47",
-      "versionCode": 3047,
+      "version": "v0.30.67",
+      "versionCode": 3067,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -10844,7 +10844,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 6729100,
+      "size": 7657551,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -10861,6 +10861,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798318903,
+          "version": "v0.30.67",
+          "versionCode": 3067,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.67/ssmcp-magisk-arm64.zip",
+          "changelog": "# SSMCP 0.30.67\n\n- Remove dead `server/discover -> 400` branch in `ReconnectUpstream` (`tests/https-tunnel.py`).\n",
+          "size": 7657551,
+          "prerelease": false
+        },
         {
           "timestamp": 1798288120,
           "version": "v0.30.47",

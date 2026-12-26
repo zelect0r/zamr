@@ -1,7 +1,16 @@
 {
   "id": "ssmcp-magisk",
-  "timestamp": 1798145812.0,
+  "timestamp": 1798246344.0,
   "versions": [
+    {
+      "timestamp": 1798246344,
+      "version": "v0.30.36",
+      "versionCode": 3036,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.36/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.36\n\n- **Cross-Platform Test Stability**: Ensure local TCP MCP listener tests cleanly await and release all spawned connection tasks and `PublisherProxy` handles before deleting temporary mount directories on Windows, and use short `/tmp` Unix domain socket paths to stay within macOS `SUN_LEN` limits.\n- **Security & Stability (carried from v0.30.35)**: Constant-time secret comparisons across LAN/OAuth/owner-terminal/Android/local-MCP auth, fail-closed single-header checks and 30s header read timeout on `ssmcp serve`, 128-connection concurrency cap with accept-error backoff, 5s per-address TCP connect timeout in `receive_file`, bounded `wait_event` probe timeout, and canonical `/_users/<owner>/<device>/<path>` support in collaboration `probe`.\n",
+      "size": 6716073,
+      "prerelease": false
+    },
     {
       "timestamp": 1798164753,
       "version": "v0.30.29",
@@ -624,6 +633,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.29",
-  "versionCode": 3029
+  "version": "v0.30.36",
+  "versionCode": 3036
 }

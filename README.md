@@ -33,13 +33,13 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Privacy | ADBlocker, Big Brother |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts, altdb, GMS Optimizer Reborn, LMK Controller |
-| Xposed | Vector, Curvexo |
+| Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace, YukiZygisk, FuseHide, Sui |
 | WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging |
 
 ## Included modules
 
-The MMRL index currently publishes 66 modules:
+The MMRL index currently publishes 65 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk), [FuseHide](https://github.com/XiaoTong6666/FuseHide), and [Sui](https://github.com/XiaoTong6666/Sui)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -55,7 +55,6 @@ The MMRL index currently publishes 66 modules:
 - [RKP Manufacturer Auto-Match](https://github.com/Najip/RKP-Mfr-Auto-Match)
 - [SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module), [lkm4ctr](https://github.com/cyanmint/lkm4ctr), and [ReSuSFS](https://github.com/ahmed-alnassif/ReSuSFS)
 - [Vector](https://github.com/JingMatrix/Vector)
-- [Curvexo](https://github.com/ferrdishx/Curvexo)
 - [iOS Emoji](https://github.com/Keinta15/Magisk-iOS-Emoji)
 - [LiveBoot](https://github.com/symbuzzer/livebootmodule)
 - [OPCamera](https://github.com/juliazero/OPCamera-8t-9r) for OnePlus 8T / 9R (kebab, lemonades), tracked from [juliazero/OPCamera-8t-9r](https://github.com/juliazero/OPCamera-8t-9r)

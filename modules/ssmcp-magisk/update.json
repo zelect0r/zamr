@@ -3,6 +3,15 @@
   "timestamp": 1798246344.0,
   "versions": [
     {
+      "timestamp": 1798253330,
+      "version": "v0.30.39",
+      "versionCode": 3039,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.39/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.39\n\n- **Foreground Rescue Mode (`ssmcp rescue <relay>`)**: One-line foreground-only rescue mode requiring only the target relay address, with zero config file required and automatic cross-platform shell discovery and mounting (Unix `bash`/`zsh`/`sh`/`fish`/`dash`/`ash`/`ksh`/`pwsh`, Windows `pwsh.exe`/`powershell.exe`/`cmd.exe`/Git Bash). Supports `--init` / `--save` to initialize `config.toml`.\n- **Terminal QR Code + Link + Code**: Built-in zero-dependency ISO/IEC 18004 QR code encoder renders scannable UTF-8 QR codes alongside the verification link and device authorization code during terminal login.\n- **Optional Username**: Bare relay addresses (`ssmcp <server>`, `ssmcp login <server>`, `ssmcp rescue <server>`) now work without a username prefix, using `/tunnel` discovery and transport; `user@server` remains supported when signing into multiple accounts on the same relay simultaneously.\n- **Portal Guides**: Updated bilingual web guides (`website/guide-zh.html`, `website/guide-en.html`) for Rescue Mode, optional usernames, and Android QR authorization.\n",
+      "size": 6733018,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798246344,
       "version": "v0.30.36",
       "versionCode": 3036,
@@ -633,6 +642,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.36",
-  "versionCode": 3036
+  "version": "v0.30.39",
+  "versionCode": 3039
 }

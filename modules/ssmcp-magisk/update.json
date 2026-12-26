@@ -3,6 +3,33 @@
   "timestamp": 1798246344.0,
   "versions": [
     {
+      "timestamp": 1798288120,
+      "version": "v0.30.47",
+      "versionCode": 3047,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.47/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.47\n\n- Widened relay `PUBLISHER_RECONNECT_GRACE` from 30s to 120s so transient network/proxy/TUN reconnects do not prematurely drop active root sessions with HTTP 404.\n- Capped non-conflict publisher reconnect backoff (`retry_delay`) at 15s (2s -> 4s -> 8s -> 15s) while keeping the 120s HTTP 409 conflict backoff unchanged.\n- Checked `live(entry)` inside `Sessions::contains()` so expired catalog sessions are not treated as active during routing.\n- 将中继 `PUBLISHER_RECONNECT_GRACE` 从 30 秒放宽至 120 秒，并将非冲突重连退避上限从 30 秒降至 15 秒（HTTP 409 仍为 120 秒）；同时在 `Sessions::contains()` 中增加存活检查，减少因瞬时断连或过期会话误判导致的 `MCP session with server terminated`。\n",
+      "size": 6729100,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798287010,
+      "version": "v0.30.46",
+      "versionCode": 3046,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.46/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.46\n\n- Added automatic interface fallback in `tunnel_connect` on Linux: when a pinned `tunnel_connect.interface` disappears or becomes unreachable (`ENODEV`, `ENETDOWN`, `ENETUNREACH`, `EHOSTUNREACH`), SSMCP automatically falls back to the lowest-metric active non-virtual default-route uplink (skipping TUN/bridge devices such as `Mihomo`/`tun*`/`docker*`) and finally to the default route so switching networks, Wi-Fi interface renames (`wlan0` -> `wlan1`), proxy node changes, or TUN toggles self-heal without stalling.\n- 修复 Linux 上 `tunnel_connect.interface` 绑定网卡消失或不可达（如 `wlan0` 变为 `wlan1`、切换网络或开关 TUN 导致 `No such device (os error 19)`）时无限重连的问题：自动回退到当前最低跃点且处于 UP 状态的非虚拟物理上行网卡（跳过 `Mihomo`/`tun*`/`docker*` 等），必要时再回退至默认路由与重新解析地址，实现自动自愈。\n",
+      "size": 6729101,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798283794,
+      "version": "v0.30.45",
+      "versionCode": 3045,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.45/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP v0.30.45\n\n- Fixed `/_users/me` path resolution on multi-account relays so it resolves to the authenticated caller account instead of querying literal owner `\"me\"`.\n- 修复多账号中继上 `/_users/me` 路径解析，将其映射到当前认证账号，避免按字面量用户名 `\"me\"` 查询导致 `user unavailable or access service unavailable`。\n",
+      "size": 6726893,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798253330,
       "version": "v0.30.39",
       "versionCode": 3039,
@@ -642,6 +669,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.39",
-  "versionCode": 3039
+  "version": "v0.30.47",
+  "versionCode": 3047
 }

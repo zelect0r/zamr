@@ -250,6 +250,10 @@ def pick_asset(
     ignored) because their upstream asset names always carry the app prefix.
     """
     zips = [a for a in assets if (a.get("name") or "").lower().endswith(".zip")]
+    if not zips:
+        # Some projects ship APKs (e.g. Xposed/LSPosed modules) instead of
+        # flashable ZIPs. Only fall back to APKs when no ZIP exists.
+        zips = [a for a in assets if (a.get("name") or "").lower().endswith(".apk")]
     if module_id.startswith("alwaysstrong"):
         # Releases ship three variants (default, -inject, -nopif) that only
         # differ in the fingerprint engine. Each track publishes exactly one

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798239823.5671206
+    "timestamp": 1798243941.1153004
   },
   "modules": [
     {
@@ -11480,8 +11480,8 @@
     {
       "id": "sidewire",
       "name": "SideWire",
-      "version": "v1.2.1",
-      "versionCode": 38,
+      "version": "v1.3.0",
+      "versionCode": 39,
       "author": "SideWire contributors",
       "description": "Native Android Bridge (ADB alternative) for KernelSU: manage your device over a network protocol",
       "added": 1797103924,
@@ -11493,7 +11493,7 @@
       "homepage": "https://github.com/mzggr0914/sidewire",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 1212709,
+      "size": 1257861,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -11514,6 +11514,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/sidewire/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798243823,
+          "version": "v1.3.0",
+          "versionCode": 39,
+          "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.3.0/SideWire-KernelSU-v1.3.0-arm64.zip",
+          "changelog": "## What's new\n\n- Press Tab in the Windows shell editor to complete paths containing spaces and shell metacharacters. If you start a quoted path, a unique match closes the quote. For directories, the cursor stays inside it so you can keep typing.\n- See progress, speed and estimated time remaining for `push`, `pull` and APK uploads. `push --all` shows each device separately. Use `--no-progress` to hide the display.\n- Keep the previous file intact if a transfer stops before completion. SideWire stages each regular file in the destination directory and replaces it on success.\n- Removing a paired PC in the WebUI closes its active secure sessions and tunnels. Running `sidewire unpair` on the desktop also disconnects the selected device from the running server.\n- Updated dependencies include Snow 0.10.3, Postcard 1.2.0 and D8 9.6.3.\n\n## Upgrading from v1.2.1\n\nUpdate both the KernelSU module and the desktop CLI, then restart any running `sidewire server`. The wire protocol remains at `1.4`.\n\nFile transfers need write access to the destination directory and enough free space for the incoming file. SideWire refuses to replace symbolic links and special files.\n\nThe supported device baseline is ARM64 Android 12 (API 31) or later with KernelSU v3.3.0 (32601) or later. Hot install is optional and available in official KernelSU v3.3.2 and later.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.2.1...v1.3.0) · [한국어 사용법](https://github.com/mzggr0914/sidewire/blob/v1.3.0/README.ko.md)",
+          "size": 1257861,
+          "prerelease": false
+        },
         {
           "timestamp": 1796113781,
           "version": "v1.2.1",
@@ -11703,8 +11712,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10240",
-      "versionCode": 10240,
+      "version": "v0.7.0-10242",
+      "versionCode": 10242,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -11716,7 +11725,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 4895479,
+      "size": 4908867,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -11739,9 +11748,18 @@
       },
       "versions": [
         {
+          "timestamp": 1798240881,
+          "version": "v0.7.0-10242",
+          "versionCode": 10242,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10242`\n- Version code: `10242`\n- Ref: `main`\n- Commit: `f0e6b1fbf6c26010e35fc16bba12e1465c16818a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51863043943\n",
+          "size": 4908867,
+          "prerelease": false
+        },
+        {
           "timestamp": 1798047626,
-          "version": "v0.7.0-10240",
-          "versionCode": 10240,
+          "version": "ci-51396320819",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51396320819/YukiZygisk-v0.7.0-10240-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10240`\n- Version code: `10240`\n- Ref: `main`\n- Commit: `bc3c142a93e4c9df0db75726c1ffe955e6d888c6`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51396320819\n",
           "size": 4895479,

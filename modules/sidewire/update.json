@@ -3,6 +3,15 @@
   "timestamp": 1796113850,
   "versions": [
     {
+      "timestamp": 1798243823,
+      "version": "v1.3.0",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.3.0/SideWire-KernelSU-v1.3.0-arm64.zip",
+      "changelog": "## What's new\n\n- Press Tab in the Windows shell editor to complete paths containing spaces and shell metacharacters. If you start a quoted path, a unique match closes the quote. For directories, the cursor stays inside it so you can keep typing.\n- See progress, speed and estimated time remaining for `push`, `pull` and APK uploads. `push --all` shows each device separately. Use `--no-progress` to hide the display.\n- Keep the previous file intact if a transfer stops before completion. SideWire stages each regular file in the destination directory and replaces it on success.\n- Removing a paired PC in the WebUI closes its active secure sessions and tunnels. Running `sidewire unpair` on the desktop also disconnects the selected device from the running server.\n- Updated dependencies include Snow 0.10.3, Postcard 1.2.0 and D8 9.6.3.\n\n## Upgrading from v1.2.1\n\nUpdate both the KernelSU module and the desktop CLI, then restart any running `sidewire server`. The wire protocol remains at `1.4`.\n\nFile transfers need write access to the destination directory and enough free space for the incoming file. SideWire refuses to replace symbolic links and special files.\n\nThe supported device baseline is ARM64 Android 12 (API 31) or later with KernelSU v3.3.0 (32601) or later. Hot install is optional and available in official KernelSU v3.3.2 and later.\n\n[Full changelog](https://github.com/mzggr0914/sidewire/compare/v1.2.1...v1.3.0) · [한국어 사용법](https://github.com/mzggr0914/sidewire/blob/v1.3.0/README.ko.md)",
+      "size": 1257861,
+      "prerelease": false
+    },
+    {
       "timestamp": 1796113781,
       "version": "v1.2.1",
       "versionCode": 38,
@@ -138,6 +147,6 @@
       "prerelease": true
     }
   ],
-  "version": "v1.2.1",
-  "versionCode": 38
+  "version": "v1.3.0",
+  "versionCode": 39
 }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798382643.3685985
+    "timestamp": 1798392458.0952117
   },
   "modules": [
     {
@@ -8614,8 +8614,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.26",
-      "versionCode": 27,
+      "version": "v0.1.27",
+      "versionCode": 28,
       "author": "Mercury Li",
       "description": "Filters Android app traffic with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including HTTPS",
       "added": 1797103924,
@@ -8629,7 +8629,7 @@
       "homepage": "https://github.com/lihenggui/ADBlocker",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 24509490,
+      "size": 24638174,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -8647,6 +8647,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/adblocker/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798385197,
+          "version": "v0.1.27",
+          "versionCode": 28,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.27/adblocker-v0.1.27.apk.zip",
+          "changelog": "## What's Changed\n* Stop a list's download when it is unsubscribed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/231\n* Keep a snackbar's time when the tab changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/232\n* Stop capturing IPv6 when it does not answer by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/235\n* Keep proxy bypass addresses out of the log by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/237\n* Name the subscription a tested rule comes from by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/233\n* Say that a VPN app's system proxy bypasses filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/234\n* Download lists over slow and filtered networks by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/236\n* Let an app accept the certificate from ADBlocker by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/239\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/240\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.26...v0.1.27",
+          "size": 24638174,
+          "prerelease": false
+        },
         {
           "timestamp": 1798141038,
           "version": "v0.1.26",

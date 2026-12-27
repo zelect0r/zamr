@@ -3,6 +3,15 @@
   "timestamp": 1797109574.0,
   "versions": [
     {
+      "timestamp": 1798385197,
+      "version": "v0.1.27",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.27/adblocker-v0.1.27.apk.zip",
+      "changelog": "## What's Changed\n* Stop a list's download when it is unsubscribed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/231\n* Keep a snackbar's time when the tab changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/232\n* Stop capturing IPv6 when it does not answer by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/235\n* Keep proxy bypass addresses out of the log by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/237\n* Name the subscription a tested rule comes from by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/233\n* Say that a VPN app's system proxy bypasses filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/234\n* Download lists over slow and filtered networks by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/236\n* Let an app accept the certificate from ADBlocker by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/239\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/240\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.26...v0.1.27",
+      "size": 24638174,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798141038,
       "version": "v0.1.26",
       "versionCode": 27,
@@ -238,6 +247,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.1.26",
-  "versionCode": 27
+  "version": "v0.1.27",
+  "versionCode": 28
 }

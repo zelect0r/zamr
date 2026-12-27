@@ -13934,6 +13934,334 @@
         }
       ],
       "size": 1325047
+    },
+    {
+      "id": "hyperos-torch-hold",
+      "name": "HyperOS Torch Hold",
+      "author": "mchipta",
+      "description": "Hold the physical power button to toggle Xiaomi's stock flashlight on HyperOS (600 ms threshold; Magisk module action also toggles).",
+      "added": 1798371768,
+      "category": "Utility",
+      "categories": [
+        "Magisk",
+        "Utility"
+      ],
+      "homepage": "https://github.com/mchipta/HyperOS-Torch-Hold",
+      "license": null,
+      "verified": true,
+      "support": "https://github.com/mchipta/HyperOS-Torch-Hold/issues",
+      "track": {
+        "type": "GIT",
+        "added": 1798371768,
+        "source": "https://github.com/mchipta/HyperOS-Torch-Hold",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/hyperos-torch-hold/track.json"
+      },
+      "readme": "https://raw.githubusercontent.com/mchipta/HyperOS-Torch-Hold/main/README.md",
+      "version": "v1.2",
+      "versionCode": 4,
+      "size": 4591,
+      "versions": [
+        {
+          "timestamp": 1797142811,
+          "version": "v1.2",
+          "versionCode": 4,
+          "zipUrl": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.2/HyperOS-Torch-Hold-1.2.zip",
+          "changelog": "Updated the installer messages. English comes first, Russian follows; flashlight behavior is unchanged.\r\n\r\n[![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)\r\n\r\n<details>\r\n<summary>Русский</summary>\r\n\r\nОбновлены сообщения установщика: английский сверху, русский ниже. Работа фонарика не изменилась.\r\n\r\n</details>",
+          "size": 4591,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1797005559,
+          "version": "v1.0",
+          "versionCode": 2,
+          "zipUrl": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.0/HyperOS-Torch-Hold-1.0.zip",
+          "changelog": "## Русский\r\n\r\nУдержание по умолчанию 600 мс. Кнопка действия в Magisk тоже переключает фонарик.\r\n\r\n**Установка.** Установи ZIP в Magisk и перезагрузи телефон. Если вместе с фонариком запускается ассистент, выключи его запуск по удержанию питания.\r\n\r\nФайл и контрольная сумма находятся в **Assets**.\r\n\r\n## English\r\n\r\nThe default hold is 600 ms. Magisk’s module action also toggles the flashlight.\r\n\r\n**Installation.** Install the ZIP from Magisk, then reboot. Disable the assistant on Power hold in system settings if both actions fire.\r\n\r\nThe build and checksum are listed in **Assets**.\r\n\r\nMaintainer: **mchipta**.",
+          "size": 4424,
+          "prerelease": false
+        }
+      ]
+    },
+    {
+      "id": "hyperunlocked",
+      "name": "HyperUnlocked",
+      "author": "ukriu",
+      "description": "Unlock high-end features on Xiaomi MIUI/HyperOS devices (advanced blurs, lockstyles, wallpapers, control center; WebUI).",
+      "added": 1798371768,
+      "category": "Customization",
+      "categories": [
+        "APatch",
+        "KernelSU",
+        "Magisk",
+        "Customization",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/ukriu/HyperUnlocked",
+      "license": "GPL-3.0",
+      "verified": true,
+      "support": "https://github.com/ukriu/HyperUnlocked/issues",
+      "permissions": [
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1798371768,
+        "source": "https://github.com/ukriu/HyperUnlocked",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/hyperunlocked/track.json"
+      },
+      "readme": "https://raw.githubusercontent.com/ukriu/HyperUnlocked/main/README.md",
+      "version": "v2.4.0",
+      "versionCode": 240,
+      "size": 80353,
+      "versions": [
+        {
+          "timestamp": 1798288349,
+          "version": "v2.4.0",
+          "versionCode": 240,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.4.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\n\n---\n\n# Changelog:\n### v.2.4.0\n- Add support for bionic material.\n- Add support for glass types in HOS4.\n- Add support for new prop migration in HOS4.\n- **Note:** HyperOS 4 has moved and made the previous deviceLevelList implementation obsolete. This version of the module only has one toggle for level 3 which is baked into high-end mode. So the device level list switcher in the WebUI will not function for HyperOS 4 properly. I simply don't have the time or the motivation to implement full functionality for the option for HyperOS 4, espically since most users use it at the maximum anyway. **So it will stay at the maximum setting if high-end mode is enabled,** until the next update.",
+          "size": 80353,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1792004362,
+          "version": "v2.3.2",
+          "versionCode": 232,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.3.2/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.3.2\r\n- Fix Stacked Recents.\r\n- Might Fix other features too.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.3.1...v2.3.2",
+          "size": 80321,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1790178641,
+          "version": "v2.3.1",
+          "versionCode": 231,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.3.1/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.3.1\r\n- Fix installing module in `MIUI`\r\n- Fix `Battery Protection` charging mode\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.3.0...v2.3.1",
+          "size": 80320,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1789800482,
+          "version": "v2.3.0",
+          "versionCode": 230,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.3.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.3.0\r\n- Add `houji` and `peridot` to HOS3+ fullscreen AOD whitelist.\r\n- Add checks to abort installation if not using MIUI or HyperOS.\r\n- Add blur to MI Freeform Decor.\r\n- Enable MI Font Anim, More Charging Options under \"Battery Protection\", Voice Changer in GameTurbo.\r\n- Add support for `HyperOS 4` Devices.\r\n- Add support for Customisable Screen Resolution under Display Settings.\r\n- **Note**: Changing the screen res might break some UI elements, if that happens just change back.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.2.2...v2.3.0",
+          "size": 80319,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1781893096,
+          "version": "v2.2.2",
+          "versionCode": 222,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.2.2/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.2.2\r\n- Add blur to freeform window switching.\r\n- Add a toggle for Dynamic Island (`HyperOS 3+`).\r\n- Force enable Xiaomi Partial Screenshots for all devices.\r\n- Force enable Mi One-Handed mode for all devices.\r\n- Force enable a few more animations.\r\n- Update high-end props for HyperOS 3 and (upcoming) 4.\r\n- Update high-end powermode props.\r\n- Enable Dynamic Island Shader blur (unsupported on most phones).\r\n- Enable props for AiSubtitle and VoiceTranslate service. (Needs working system apps..)\r\n- Add back the toggle for ssblur while installation for OverlayFS users. (Please select NO, if you don't know what it is.)\r\n- Add the ability to refresh system (`Soft Restart`) from the WebUI without needing to reboot. (Only valid for prop changes.)\r\n- **Note**: It is highly recommended that you choose to use Magic Mount with this module or ssblur toggle in WebUI will not work.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.2.1...v2.2.2",
+          "size": 79778,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1778067807,
+          "version": "v2.2.1",
+          "versionCode": 221,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.2.1/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.2.1\r\n- Fix Screenshot Blur toggle in WebUI.\r\n- Fix Module XML Backup.\r\n- Add a clear requirements in README.\r\n**Note**: A metamodule is required for HyperUnlocked to function properly on any KSU. It is recommended to install a magicmount enabled metamodule.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.2.0...v2.2.1",
+          "size": 78650,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1778003644,
+          "version": "v2.2.0",
+          "versionCode": 220,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.2.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.2.0\r\n- Add a WebUI for more configuration.\r\n- Add LEICA Camera Spoof for some devices. (Check WebUI)\r\n- Add themed icons for Mic, Cam, Extra Dim, Data Saver toggles.  \r\n\r\n**Note:** Use KSU for WebUI, if not possible, download WebUI-X App.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.1.5...v2.2.0",
+          "size": 78647,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1774001197,
+          "version": "v2.1.5",
+          "versionCode": 215,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.1.5/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.1.5\r\n- Fix Ultra Battery Saver and (physical) AI Button options.\r\n- Fix bootloops from `v2.1.4`.\r\n- ONLY allow fullscreen AOD on HyperOS 3 IF device is confimed to support it.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.1.4...v2.1.5",
+          "size": 47577,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1773862663,
+          "version": "v2.1.4",
+          "versionCode": 214,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.1.4/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.1.4\r\n- Fix heavy blur for some devices.\r\n- Add back full screen aod for HyperOS 3. (Still disabled for some devices, if your device doesn't work with fullscreen aod then enter safemode and remove the module and create an issue and report it.)\r\n- Add a toggle to enable Screenshot Blur.\r\nNote: ssblur is not supported with advanced textures enabled and may break.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.1.3...v2.1.4",
+          "size": 47570,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1770404111,
+          "version": "v2.1.3",
+          "versionCode": 213,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.1.3/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.1.3\r\n- Support older MIUI versions for XML changes.\r\n- Glassy Blur in HyperOS3\r\nNote: I still haven't recieved HOS3 for my device and am unable to test any fixes/new features, I really don't have any way to look for new features to add.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.1.2...v2.1.3",
+          "size": 42737,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1764496027,
+          "version": "v2.1.2",
+          "versionCode": 212,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.1.2/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.1.2\r\n- Support Call Recording for all devices on Mi Dialer.\r\n- Fix bootloops on HyperOS 3 by temporarily not unlocking full screen AOD.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.1.1...v2.1.2",
+          "size": 42700,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1763801319,
+          "version": "v2.1.1",
+          "versionCode": 211,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.1.1/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.1.1\r\n- Add Live (video) Wallpaper Support.\r\n- Add option to add unavailable QS Tiles: MicToggle, CameraToggle, Extra Dim, GMS Toggle and others.\r\n- Fix some other known bugs.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.1.0...v2.1.1",
+          "size": 38125,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1760292653,
+          "version": "v2.1.0",
+          "versionCode": 210,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.1.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.1.0\r\n- Fix Control Center flow animation.\r\n- Fix Always on Display to Lockscreen Linkage animation.\r\n- Fix some crashes when opening folders.\r\n- Don't use screenshot blur effect (will always be live blur).\r\n- Use ripple charging animation (if available).\r\n- Unlock Super Wallpapers.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v2.0.0...v2.1.0",
+          "size": 33256,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1756472984,
+          "version": "v2.0.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.0.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v2.0.0\r\n- Add support for ALL Xiaomi/Redmi/POCO devices running MIUI/HyperOS\r\n- Add support for a few more features for a few devices\r\n- Fix existing face unlock issues for a few devices\r\n- **NOTE**: For face unlock issues to be fixed, you need to uninstall the previous HyperUnlocked version and install v2.0.0 or higher again!\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v1.4.0...v2.0.0",
+          "size": 24457,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1752685279,
+          "version": "v1.4.0",
+          "versionCode": 140,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.4.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v1.4.0\r\n- Add support for `gale`/`gust`.\r\n- Add options while installation to choose the feature you want.\r\n- Fix some features on low end devices (unlock new control center on all low ends).\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v1.3.3...v1.4.0",
+          "size": 92342,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1750562875,
+          "version": "v1.3.3",
+          "versionCode": 133,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.3.3/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v1.3.3\r\n- Add support for `tanzanite`.\r\n- Fix face unlock for `sapphire`/`sapphiren` & `river`/`sky`/`XIG03`.\r\n- Fix NFC for `pipa`.\r\n- Update banner.\r\n- Show updated description on first install.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v1.3.2...v1.3.3",
+          "size": 82731,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1749153953,
+          "version": "v1.3.2",
+          "versionCode": 132,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.3.2/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v1.3.2\r\n- Add support for `amethyst` & `garnet`/`XIG05` & `river`/`sky`/`XIG03`.\r\n- Add support to change from high-end mode when clicking `Action` button.\r\n- Allow installing from recovery (experimental).\r\n- Update Banner.\r\n- Add GNU GPLv3.0 LICENSE.\r\n- Dynamic description upon Action.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v1.3.1...v1.3.2",
+          "size": 78840,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1748901473,
+          "version": "v1.3.1",
+          "versionCode": 131,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.3.1/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v1.3.1\r\n- Add support for `pipa`.\r\n- Add a new banner for HyperUnlocked.\r\n\r\n**Full Changelog**: https://github.com/ukriu/HyperUnlocked/compare/v1.3.0...v1.3.1",
+          "size": 39487,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1748757386,
+          "version": "v1.3.0",
+          "versionCode": 130,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.3.0/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\n\n---\n\n# Changelog:\n### v1.3.0\n- Update scripts.\n- Add support for `sapphire`/`sapphiren`.\n- Update README.",
+          "size": 35046,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1748627904,
+          "version": "v1.2.3",
+          "versionCode": 123,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.2.3/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n# Changelog:\r\n### v1.2.3\r\n- Add support for `beryl`/`citrine`.\r\n- Update workflow script.",
+          "size": 25908,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1748105708,
+          "version": "v1.2.2",
+          "versionCode": 122,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.2.2/HyperUnlocked.zip",
+          "changelog": "## HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n---\r\n\r\n## v1.2.2\r\n\\- Add support for `malachite`.",
+          "size": 25908,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1748090514,
+          "version": "v1.2.1",
+          "versionCode": 121,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.2.1/HyperUnlocked.zip",
+          "changelog": "# HyperUnlocked\r\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\r\n\r\n# v1.2.1\r\n\\- Add option to always display AOD\r\n\r\n# v1.2.0\r\n\\- Add a lot more props to enhance blur and other features\r\n\r\n# v1.1.1 - v1.0.0\r\n\\- Add some more features  \r\n\\- Enable video depth effect  \r\n\\- Sync with `xuanyuan`  \r\n\\- Change some other settings  \r\n\\- Enable framepacing if possible  \r\n\\- Show some instructions  \r\n\\- Initial release\r\n",
+          "size": 13802,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1747406249,
+          "version": "v1.2.0",
+          "versionCode": 120,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.2.0/HyperUnlocked.zip",
+          "changelog": "# HyperUnlocked\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\n\n# v1.2.0\n\\- Add a lot more props to enhance blur and other features\n\n# v1.1.1\n\\- Add some more features  \n\\- Enable video depth effect\n\n# v1.1.0\n\\- Sync with `xuanyuan`  \n\\- Change some other settings\n\n# v1.0.1\n\\- Enable framepacing if possible  \n\\- Show some instructions\n\n# v1.0.0\n\\- Initial release\n",
+          "size": 13803,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1744784788,
+          "version": "v1.1.1",
+          "versionCode": 111,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.1.1/HyperUnlocked.zip",
+          "changelog": "# HyperUnlocked\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\n\n# v1.1.1\n\\- Add some more features  \n\\- Enable video depth effect\n\n# v1.1.0\n\\- Sync with `xuanyuan`  \n\\- Change some other settings\n\n# v1.0.1\n\\- Enable framepacing if possible  \n\\- Show some instructions\n\n# v1.0.0\n\\- Initial release\n",
+          "size": 13685,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1740988714,
+          "version": "v1.1.0",
+          "versionCode": 110,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.1.0/HyperUnlocked.zip",
+          "changelog": "# HyperUnlocked\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\n\n# v1.1.0\n\\- Sync with `xuanyuan`  \n\\- Change some other settings\n\n# v1.0.1\n\\- Enable framepacing if possible  \n\\- Show some instructions\n\n# v1.0.0\n\\- Initial release\n",
+          "size": 12726,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1740298455,
+          "version": "v1.0.1",
+          "versionCode": 101,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1.0.1/HyperUnlocked.zip",
+          "changelog": "# HyperUnlocked\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\n\n# v1.0.1\n\\- Enable framepacing if possible\n\\- Show some instructions\n\n# v1.0.0\n\\- Initial release\n",
+          "size": 13013,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1739867773,
+          "version": "v1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v1/HyperUnlocked.zip",
+          "changelog": "# HyperUnlocked\nA Magisk/KernelSU/APatch module made to unlock all high-end features possible to be unlocked on low-end xiaomi devices.\n\n# v1\n- Initial release\n",
+          "size": 12954,
+          "prerelease": false
+        }
+      ]
     }
   ]
 }

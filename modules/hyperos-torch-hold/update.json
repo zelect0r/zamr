@@ -1,0 +1,26 @@
+{
+  "id": "hyperos-torch-hold",
+  "timestamp": 1797142811.0,
+  "versions": [
+    {
+      "timestamp": 1797142811,
+      "version": "v1.2",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.2/HyperOS-Torch-Hold-1.2.zip",
+      "changelog": "Updated the installer messages. English comes first, Russian follows; flashlight behavior is unchanged.\r\n\r\n[![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)\r\n\r\n<details>\r\n<summary>Русский</summary>\r\n\r\nОбновлены сообщения установщика: английский сверху, русский ниже. Работа фонарика не изменилась.\r\n\r\n</details>",
+      "size": 4591,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797005559,
+      "version": "v1.0",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.0/HyperOS-Torch-Hold-1.0.zip",
+      "changelog": "## Русский\r\n\r\nУдержание по умолчанию 600 мс. Кнопка действия в Magisk тоже переключает фонарик.\r\n\r\n**Установка.** Установи ZIP в Magisk и перезагрузи телефон. Если вместе с фонариком запускается ассистент, выключи его запуск по удержанию питания.\r\n\r\nФайл и контрольная сумма находятся в **Assets**.\r\n\r\n## English\r\n\r\nThe default hold is 600 ms. Magisk’s module action also toggles the flashlight.\r\n\r\n**Installation.** Install the ZIP from Magisk, then reboot. Disable the assistant on Power hold in system settings if both actions fire.\r\n\r\nThe build and checksum are listed in **Assets**.\r\n\r\nMaintainer: **mchipta**.",
+      "size": 4424,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.2",
+  "versionCode": 4
+}

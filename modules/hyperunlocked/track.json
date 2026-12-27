@@ -1,0 +1,26 @@
+{
+  "id": "hyperunlocked",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ukriu/HyperUnlocked.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/ukriu/HyperUnlocked",
+  "source": "https://github.com/ukriu/HyperUnlocked",
+  "support": "https://github.com/ukriu/HyperUnlocked/issues",
+  "category": "Customization",
+  "categories": [
+    "APatch",
+    "KernelSU",
+    "Magisk",
+    "Customization",
+    "WebUI"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798371768,
+  "last_update": 1798288349.0,
+  "versions": 1
+}

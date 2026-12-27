@@ -1,7 +1,16 @@
 {
   "id": "ssmcp-magisk",
-  "timestamp": 1798318903.0,
+  "timestamp": 1798379592.0,
   "versions": [
+    {
+      "timestamp": 1798379592,
+      "version": "v0.30.72",
+      "versionCode": 3072,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.72/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP 0.30.72\n\n- Include the inline fast-path completion wait on transfer start and resume (`src/tunnel/server/transfer/jobs.rs`, `src/tunnel/server/transfer/jobs/receive.rs`).\n- Update `tests/device-transfer.py` interruption-and-resume test to use incompressible payload bytes and launch `transfer` concurrently so mid-transfer progress is observed before `INLINE_WAIT` completes on fast Linux loopback hosts.\n",
+      "size": 7655361,
+      "prerelease": false
+    },
     {
       "timestamp": 1798328380,
       "version": "v0.30.69",
@@ -687,6 +696,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.69",
-  "versionCode": 3069
+  "version": "v0.30.72",
+  "versionCode": 3072
 }

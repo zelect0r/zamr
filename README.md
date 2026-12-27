@@ -30,16 +30,16 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Customization | iOS Emoji, LiveBoot, OPCamera, OPCamera 6/6T, HyperUnlocked |
 | Integrity | AlwaysStrong (Fork, Inject, Lite), Integrity Box, Oh My Keymint, Play Integrity Fix, Play Integrity Fork, Specter, TEESimulator, TEESimulator-RS, Tricky Addon Enhanced, Tricky Addon Target List, Tricky Store, Tricky Store OSS, RKP Manufacturer Auto-Match |
 | KernelSU | SUSFS for KernelSU, Hybrid Mount, lkm4ctr, ReSuSFS |
-| Privacy | ADBlocker, Big Brother |
+| Privacy | ADBlocker, Big Brother, IHateAds |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
 | Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts, altdb, GMS Optimizer Reborn, LMK Controller, HyperOS Torch Hold |
 | Xposed | Vector |
 | Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace, YukiZygisk, FuseHide, Sui |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging, HyperUnlocked |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging, HyperUnlocked, IHateAds |
 
 ## Included modules
 
-The MMRL index currently publishes 67 modules:
+The MMRL index currently publishes 68 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk), [FuseHide](https://github.com/XiaoTong6666/FuseHide), and [Sui](https://github.com/XiaoTong6666/Sui)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -63,6 +63,7 @@ The MMRL index currently publishes 67 modules:
 - [HMA-OSS Zygisk](https://github.com/frknkrc44/HMA-OSS)
 - [Hybrid Mount](https://github.com/Hybrid-Mount/meta-hybrid_mount)
 - [bindhosts](https://github.com/bindhosts/bindhosts)
+- [IHateAds](https://github.com/ash-iir/ihateads)
 - [StevenBlock](https://github.com/mikropsoft/StevenBlock)
 - [AshReXcue Bootloop Protector](https://github.com/RipperHybrid/AshLooper)
 - [DT2W Fix](https://github.com/zelect0r/dt2w-fix)

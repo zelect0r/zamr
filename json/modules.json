@@ -14280,6 +14280,946 @@
           "prerelease": false
         }
       ]
+    },
+    {
+      "id": "ihateads",
+      "name": "IHateAds",
+      "author": "ihateads",
+      "description": "Zero-reboot Rust ad blocker (DNS/HTTPS filtering, per-app firewall, DPI bypass, WireGuard) for rooted Android; keeps VPN slot free.",
+      "added": 1798414512,
+      "category": "Adblocking and Hosts Files",
+      "categories": [
+        "Adblocking and Hosts Files",
+        "Privacy",
+        "Utility",
+        "KernelSU",
+        "APatch",
+        "Magisk",
+        "WebUI"
+      ],
+      "homepage": "https://github.com/ash-iir/ihateads",
+      "license": "MIT",
+      "verified": true,
+      "support": "https://github.com/ash-iir/ihateads/issues",
+      "permissions": [
+        "kernelsu.permission.WEBUI"
+      ],
+      "features": {
+        "webroot": true
+      },
+      "track": {
+        "type": "GIT",
+        "added": 1798414512,
+        "source": "https://github.com/ash-iir/ihateads",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/ihateads/track.json"
+      },
+      "readme": "https://raw.githubusercontent.com/ash-iir/ihateads/main/README.md",
+      "version": "v1.0.171",
+      "versionCode": 271,
+      "size": 17645882,
+      "versions": [
+        {
+          "timestamp": 1798326276,
+          "version": "v1.0.171",
+          "versionCode": 271,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.171/ihateads-v1.0.171-universal.zip",
+          "changelog": "- **Dashboard**: the block rate shows since when it counts, the filter shortcut shows how many lists are on, and the 24-hour chart updates smoothly.\n- **Apps**: faster search by name, package or UID; only the open list is drawn; a failed load shows a Retry button instead of an empty page.\n- **Logs**: Allow, Block and Undo buttons carry a text label; the list, filters and app log show Retry when loading fails.\n- **Filter lists**: download progress shows in the Filter lists sheet, also for scheduled updates.\n- **Look**: compact category chips, better contrast in light and AMOLED modes, smoother motion, and labels that fit on narrow screens.\n",
+          "size": 17645882,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798325794,
+          "version": "v1.0.171-canary.1",
+          "versionCode": 101711,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.171-canary.1/ihateads-v1.0.171-canary.1-universal.zip",
+          "changelog": "Release v1.0.171-canary.1\n",
+          "size": 17645889,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798322826,
+          "version": "v1.0.170",
+          "versionCode": 10170,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.170/ihateads-v1.0.170-universal.zip",
+          "changelog": "- **App logs** keep the newest results when two refreshes finish out of order.\n- **KernelSU app names** continue loading if one batch fails. Affected apps keep their existing names.\n- **Module card** includes an offline animated banner. Some managers show a still image or only the description.\n",
+          "size": 17641877,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798322315,
+          "version": "v1.0.170-canary.1",
+          "versionCode": 101701,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.170-canary.1/ihateads-v1.0.170-canary.1-universal.zip",
+          "changelog": "Release v1.0.170-canary.1\n",
+          "size": 17641886,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798304893,
+          "version": "v1.0.169",
+          "versionCode": 10169,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.169/ihateads-v1.0.169-universal.zip",
+          "changelog": "- **Faster app lists in KernelSU**: the app list shows at once; app names from the manager are filled in shortly after, in small steps.\n- **Less to detect**: anti-adblock stand-ins for blocked script requests return empty content.\n- **Leaner requests**: blocked and filtered requests build their log entry only when the query log is on.\n- **Fixes**: long \"Statistics\" titles (French, Spanish, Portuguese, Russian) no longer run into the buttons beside them.\n",
+          "size": 17598374,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798304406,
+          "version": "v1.0.169-canary.1",
+          "versionCode": 101691,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.169-canary.1/ihateads-v1.0.169-canary.1-universal.zip",
+          "changelog": "Release v1.0.169-canary.1\n",
+          "size": 17598381,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798302082,
+          "version": "v1.0.168",
+          "versionCode": 10168,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.168/ihateads-v1.0.168-universal.zip",
+          "changelog": "- **Safer updates**: after an update the previous version is kept until the new one passes its first health check, and the module returns to it if the new version fails later; a rollback that stops half-way is undone instead of leaving a mixed module.\n- **Proxy by host name**: a SOCKS5 or HTTP proxy given by name is resolved without going through the module's own DNS, and the last good address is kept, so DNS no longer stalls when the proxy name cannot be looked up.\n- **Firewall and VPN**: stopping protection retries while the system firewall lock is busy and checks that every rule is gone; the WireGuard kill switch stays intact when rules cannot be added; \"Block new apps\" no longer treats installed apps as new after a partial app list.\n- **DNS**: malformed queries are answered at once, other request types are refused, and stray responses are dropped; the Private DNS host name is cached instead of looked up on every sync.\n- **Downloads**: filter lists and userscripts are fetched through your chosen DNS server, with a hardened fallback; file names and URLs with unusual characters work.\n- **Privacy**: blocked responses no longer carry an identifying header or comment; network recording hides credentials, caps its memory and frees it when stopped.\n- **Faster**: blocked script, style, image and frame stubs keep the connection open; the WebUI checks its token only for pages and uses a cached app list; WebUI access changes no longer rebuild every rule; the scam warning check takes no lock once temporary allows have ended.\n- **Fixes**: turning a network tuning option off restores the phone's own values; app names in logs follow reinstalled apps; inline userscripts escape HTML comment openers; the WebUI follows a custom API port inside root managers; the supervisor's start-up check can no longer hang.\n",
+          "size": 17599496,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798301592,
+          "version": "v1.0.168-canary.1",
+          "versionCode": 101681,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.168-canary.1/ihateads-v1.0.168-canary.1-universal.zip",
+          "changelog": "Release v1.0.168-canary.1\n",
+          "size": 17599503,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798295383,
+          "version": "v1.0.167",
+          "versionCode": 10167,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.167/ihateads-v1.0.167-universal.zip",
+          "changelog": "- **More room for lists**: smaller page titles, top bar, search fields and toolbars; Settings categories sit in one scrolling row and the Logs app filter shares a row with its buttons, so lists start about 100 px higher.\n",
+          "size": 17508141,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798294969,
+          "version": "v1.0.167-canary.1",
+          "versionCode": 101671,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.167-canary.1/ihateads-v1.0.167-canary.1-universal.zip",
+          "changelog": "Release v1.0.167-canary.1\n",
+          "size": 17508149,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798293677,
+          "version": "v1.0.166",
+          "versionCode": 10166,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.166/ihateads-v1.0.166-universal.zip",
+          "changelog": "- **Cleaner Apps page**: the HTTPS filtering switch and the certificate status now live only in Settings → HTTPS Filtering & Bypass; the Apps page shows just the app selection.\n",
+          "size": 17505564,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798293294,
+          "version": "v1.0.166-canary.1",
+          "versionCode": 101661,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.166-canary.1/ihateads-v1.0.166-canary.1-universal.zip",
+          "changelog": "Release v1.0.166-canary.1\n",
+          "size": 17505572,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798290037,
+          "version": "v1.0.165",
+          "versionCode": 10165,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.165/ihateads-v1.0.165-universal.zip",
+          "changelog": "- **Smaller on disk**: after an update the previous version's copy is removed as soon as the new version has started, so the module takes about half the space it did.\n- **Smaller WebUI**: translations store the English text once instead of in every language file, about 0.6 MB less.\n",
+          "size": 17506438,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798289673,
+          "version": "v1.0.165-canary.2",
+          "versionCode": 101652,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.165-canary.2/ihateads-v1.0.165-canary.2-universal.zip",
+          "changelog": "Release v1.0.165-canary.2\n",
+          "size": 17506446,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798289152,
+          "version": "v1.0.165-canary.1",
+          "versionCode": 101651,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.165-canary.1/ihateads-v1.0.165-canary.1-universal.zip",
+          "changelog": "Release v1.0.165-canary.1\n",
+          "size": 17155789,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798281663,
+          "version": "v1.0.164",
+          "versionCode": 10164,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.164/ihateads-v1.0.164-universal.zip",
+          "changelog": "- **Trusted Wi-Fi**: new option to pause protection only on the saved access points of a trusted network, so another network with the same name does not turn it off. Off by default.\n- **Security**: the element picker, the 1-click script installer and userscript menu commands act only on a real tap; the userscript path changes on every start; the WebUI blocks injected scripts with a Content-Security-Policy; app icons load with a separate key instead of the access token.\n- **Faster WebUI**: the release ships minified scripts, styles and page, about a quarter less to load on first open; Site Scripts re-reads settings only after they change.\n- **Faster DNS**: queries read settings from a shared copy rebuilt only after a change, with less copying per query.\n- **Less memory**: userscript download responses count toward the page memory limit and keep fewer copies.\n- **Fixes**: hourly statistics counters are updated atomically.\n",
+          "size": 17701243,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798281089,
+          "version": "v1.0.164-canary.1",
+          "versionCode": 101641,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.164-canary.1/ihateads-v1.0.164-canary.1-universal.zip",
+          "changelog": "Release v1.0.164-canary.1\n",
+          "size": 17701250,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798247434,
+          "version": "v1.0.163",
+          "versionCode": 10163,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.163/ihateads-v1.0.163-universal.zip",
+          "changelog": "- **Security**: websites can no longer add a userscript through the 1-click installer; only its own confirm dialog can. Filter-list scriptlet arguments can no longer break out of their script tag, and websites can no longer add element picker rules or detect installed userscripts.\n- **Home network names** (router, NAS, printer) keep working after their DNS cache entry refreshes and are no longer sent to the public DNS server; right after a network switch they are no longer sent to the previous network's DNS.\n- **Block ECH** stays in effect for frequently visited sites after their DNS answers refresh.\n- **Updates**: the automatic return to the previous version after a failed update now really starts it.\n- **Per-app rules follow the app**: a new app that gets an old app's ID starts clean, and \"Block new apps\" applies to it.\n- **Faster**: quicker DNS and HTTPS rule checks and list loading, DNS filtering starts sooner after start-up, faster first visits to new sites, and page rewriting no longer runs on the network threads.\n- **Less memory** for large pages, userscript downloads, open connections, SNI blocking and imported NordVPN configs.\n- **DNS**: lookups give up within about 5 s on a dead network instead of about 10 s; Bypass apps and per-app DNS rules also apply to DNS over TCP; IPv6 privacy address changes no longer flush the DNS cache or reconnect the VPN.\n- **Scam warning page** also shows for dangerous subdomains of domains already blocked by ad lists.\n- **URL rules** like `||host*` now match the way filter lists expect.\n- **WebUI**: Firewall and Bypass lists react instantly to chip taps and keep focus; Site Scripts and the app page no longer reload unchanged data; faster start in languages other than English.\n- **Fixes**: lowering a performance limit while pages load can no longer leave filtering stuck; a settings change that fails is no longer partly applied; userscript values are saved less often and safely; non-UTF-8 file names and cookies are no longer garbled; crafted certificate files can no longer keep the CPU busy; uninstall removes the DNS redirect before stopping the service.\n",
+          "size": 17653718,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798247006,
+          "version": "v1.0.163-canary.1",
+          "versionCode": 101631,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.163-canary.1/ihateads-v1.0.163-canary.1-universal.zip",
+          "changelog": "Release v1.0.163-canary.1\n",
+          "size": 17653725,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798239683,
+          "version": "v1.0.162",
+          "versionCode": 10162,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.162/ihateads-v1.0.162-universal.zip",
+          "changelog": "- **Apps lists fixed**: on narrow screens or with larger text, rows in Bypass, Gaming & VPN, Firewall and HTTPS no longer overlap; the app name, package and UID are always shown in full and the chips sit on their own line.\n- **Domain menu**: opens at once and shows \"Checking…\" until the domain's status is known; closing it never waits on the lookup.\n- **Accessibility**: Firewall and Bypass chips name their app (for example \"Block Wi-Fi for Chrome\"), log row buttons name their domain, and the Home pin button has one clear name.\n- **SNI rules**: a rule that is off is also shown dimmed, not only by the colour of its dot.\n- **Russian**: correct plural forms in more counted messages.\n",
+          "size": 13404342,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798238795,
+          "version": "v1.0.162-canary.1",
+          "versionCode": 101621,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.162-canary.1/ihateads-v1.0.162-canary.1-universal.zip",
+          "changelog": "Release v1.0.162-canary.1\n",
+          "size": 13404349,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798236703,
+          "version": "v1.0.161",
+          "versionCode": 10161,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.161/ihateads-v1.0.161-universal.zip",
+          "changelog": "- **Custom rules**: saving now tells you how many lines neither filter engine understands, so typos are easy to spot. The lines are still kept.\n- **Logs**: the switch at the top is now called **Record** and explains that turning it off stops logging new queries, here and on the app pages.\n- **Advanced reset** resets only the tab you are on and keeps your lists; all remaining confirms open in the app instead of a system popup.\n- **Safer saves**: userscripts installed from the browser are no longer lost when you edit another script, domain lists are checked before saving, and the proxy port and timeouts are validated.\n- **Translations**: correct singular and plural wording (\"1 domain\", \"2 domains\") in more messages and languages, including all Arabic plural forms.\n- **Text size**: text sizes are now relative, so they grow with a larger base font size; nothing changes at the default size.\n- **Accessibility**: more chips announce whether they are on, and more fields have names.\n",
+          "size": 13400143,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798236256,
+          "version": "v1.0.161-canary.1",
+          "versionCode": 101611,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.161-canary.1/ihateads-v1.0.161-canary.1-universal.zip",
+          "changelog": "Release v1.0.161-canary.1\n",
+          "size": 13400150,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798232124,
+          "version": "v1.0.160",
+          "versionCode": 10160,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.160/ihateads-v1.0.160-universal.zip",
+          "changelog": "- **Unsaved edits stay**: custom rules, DNS, VPN, performance and HTTPS app choices keep what you typed while the page refreshes in the background.\n- **Reset Defaults keeps your own setup**: your rules, filter lists, userscripts, firewall, Focus, Trusted Wi-Fi and VPN profiles are kept, and the confirm says so.\n- **Firewall**: each app is saved on its own, so rules for newly installed apps are never lost, and a failed save shows the real state again.\n- **Back button**: Back now closes the top menu, the privacy report or the update popup first, instead of the screen behind it.\n- **Safer actions**: deleting a filter list, userscript or VPN profile, clearing logs and turning Live logging off now ask first; a double tap on Block or Allow no longer undoes the rule.\n- **Status always current**: the protection switch and online status refresh on every tab and can no longer flip back after a tap.\n- **Urdu and Arabic**: no more clipped or overlapping text, app names are shortened from the correct side, and numbers and units read in the right order.\n- **Translations**: more labels, units, numbers and block reasons are translated and formatted for your language.\n- **Accessibility**: menus and sheets move focus correctly, every switch has a name, rows work with a keyboard, and focus is visible.\n- Many smaller layout fixes in the privacy report, Performance card, filter chips, VPN profiles and the light theme.\n",
+          "size": 13372587,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798231769,
+          "version": "v1.0.160-canary.1",
+          "versionCode": 101601,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.160-canary.1/ihateads-v1.0.160-canary.1-universal.zip",
+          "changelog": "Release v1.0.160-canary.1\n",
+          "size": 13372595,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798227683,
+          "version": "v1.0.159",
+          "versionCode": 10159,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.159/ihateads-v1.0.159-universal.zip",
+          "changelog": "- **Big pages filtered too**: pages up to 40 MB now get in-page filtering (was 4 MB), so very long news and shopping pages are cleaned as well. The extra room for big pages comes from the page filtering memory setting.\n- **Page filtering memory** now starts at 64 MB on new installs (was 32 MB). You can change it in Advanced settings → Filtering → Performance.\n",
+          "size": 13347430,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798227312,
+          "version": "v1.0.159-canary.1",
+          "versionCode": 101591,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.159-canary.1/ihateads-v1.0.159-canary.1-universal.zip",
+          "changelog": "Release v1.0.159-canary.1\n",
+          "size": 13347438,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798226356,
+          "version": "v1.0.158",
+          "versionCode": 10158,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.158/ihateads-v1.0.158-universal.zip",
+          "changelog": "- **Pages for every app**: in-page filtering now only asks websites for compressions the app itself understands, so a page that is passed on unchanged always opens correctly.\n- **DNS watchdog**: the background watchdog now also notices when DNS lookups to the internet get stuck and restarts the blocker, while a real network outage still never turns filtering off.\n",
+          "size": 13346594,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798225854,
+          "version": "v1.0.158-canary.1",
+          "versionCode": 101581,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.158-canary.1/ihateads-v1.0.158-canary.1-universal.zip",
+          "changelog": "Release v1.0.158-canary.1\n",
+          "size": 13346602,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798224529,
+          "version": "v1.0.157",
+          "versionCode": 10157,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.157/ihateads-v1.0.157-universal.zip",
+          "changelog": "- **Performance settings**: Advanced settings → Filtering has a new Performance card. Set the memory for page filtering, how many connections are filtered at once, how many userscript requests run at once, and how many failed checks the watchdog waits for before it turns filtering off. Changes apply within a few seconds.\n- **Busy moments**: a page of unknown length now falls back to 1 MB of buffer when the page filtering memory is busy, so many more pages are filtered at the same time.\n",
+          "size": 13336244,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798224070,
+          "version": "v1.0.157-canary.1",
+          "versionCode": 101571,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.157-canary.1/ihateads-v1.0.157-canary.1-universal.zip",
+          "changelog": "Release v1.0.157-canary.1\n",
+          "size": 13336252,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798220956,
+          "version": "v1.0.156",
+          "versionCode": 10156,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.156/ihateads-v1.0.156-universal.zip",
+          "changelog": "- **Lighter on memory with many tabs**: pages buffered for HTTPS filtering share one memory budget. When many large pages load at once, the extra ones load normally without in-page filtering instead of using more memory, so other apps are not pushed out.\n",
+          "size": 13313638,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798220458,
+          "version": "v1.0.156-canary.1",
+          "versionCode": 101561,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.156-canary.1/ihateads-v1.0.156-canary.1-universal.zip",
+          "changelog": "Release v1.0.156-canary.1\n",
+          "size": 13313646,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798219336,
+          "version": "v1.0.155",
+          "versionCode": 10155,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.155/ihateads-v1.0.155-universal.zip",
+          "changelog": "- **Watchdog from the start**: the background watchdog that keeps the internet working if the blocker stops now starts together with the blocker, not at the end of start-up.\n- **Health check**: a stuck HTTPS filter is now noticed and restarted, even when it still accepts connections.\n- **Second display**: with Android Auto or another display connected, the app in front is read from the phone's own screen.\n",
+          "size": 13308900,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798219010,
+          "version": "v1.0.155-canary.1",
+          "versionCode": 101551,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.155-canary.1/ihateads-v1.0.155-canary.1-universal.zip",
+          "changelog": "Release v1.0.155-canary.1\n",
+          "size": 13308907,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798217094,
+          "version": "v1.0.154",
+          "versionCode": 10154,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.154/ihateads-v1.0.154-universal.zip",
+          "changelog": "- **Trusted Wi-Fi on Android 10**: Trusted Wi-Fi now also works on Android 10.\n- **More robust at boot**: a clock correction right after boot no longer breaks a rule update that is still running, and no longer stops the background watchdog from restarting the blocker.\n- **Fail-open is final**: when the watchdog turns filtering off for a blocker that stopped answering, rule updates that were still running can no longer turn it back on.\n- **Userscripts**: at most 6 web requests from userscripts run at once, so they cannot use up the phone's memory.\n- Root managers show a short changelog with only the newest version.\n",
+          "size": 13309063,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798216770,
+          "version": "v1.0.154-canary.1",
+          "versionCode": 101541,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.154-canary.1/ihateads-v1.0.154-canary.1-universal.zip",
+          "changelog": "Release v1.0.154-canary.1\n",
+          "size": 13309070,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798216096,
+          "version": "v1.0.153-canary.1",
+          "versionCode": 101531,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.153-canary.1/ihateads-v1.0.153-canary.1-universal.zip",
+          "changelog": "Release v1.0.153-canary.1\n",
+          "size": 13307658,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798214626,
+          "version": "v1.0.152",
+          "versionCode": 10152,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.152/ihateads-v1.0.152-universal.zip",
+          "changelog": "- **Works on more networks**: when the chosen DNS and the backup DNS are both blocked (hotel, airport or school Wi-Fi, sign-in pages), IHateAds now falls back to the network's own DNS, and sign-in pages show up again.\n- **DNS blocking stays on with Google or Cloudflare DNS on the network**: Android can no longer move system DNS to DNS-over-HTTP/3 and around the filter.\n- **Android 11–13**: HTTPS filtering uses the right certificate store after a Google Play system update, so apps other than Chrome no longer show certificate errors.\n- **Network switches**: a switch from Wi-Fi without internet to mobile data is now noticed at once, so DNS and the VPN move to the new network instead of stalling for minutes.\n- **Firewall**: Wi-Fi / mobile detection now also works on IPv6-only carriers and Unisoc phones. If the network type cannot be told, apps you blocked stay blocked.\n- **Updates**: Canary updates install from the app again. If a new version cannot start, the previous one is put back by itself. An update that could only be staged for the next boot now says so. The root manager that owns the phone is used first.\n- **Filter lists**: large lists also finish on slow or throttled connections, and a download that failed offline is retried as soon as the network is back.\n- **Settings**: settings from a newer version are kept when you go back to an older one, and settings are saved before each in-app update.\n- **Tidier**: disabling or removing IHateAds puts back the kernel network settings it tuned. With TCP tuning off, the phone's own setting is kept. The Action button works right after a fresh install.\n- Cached DNS answers and **Continue anyway** on the scam warning page now count the time the phone was asleep. Reset to defaults no longer pauses browsing.\n- **Trusted Wi-Fi** no longer turns filtering and the VPN off and on when the Wi-Fi name cannot be read for a moment.\n- **HTTPS filtering** auto-selects only real browsers, not apps that just open web links.\n- Router DNS on a link-local IPv6 address is used. A plain-HTTP filter list cut off mid-download is no longer saved. Leftover temp files are cleaned up, a restart waits for settings to be saved, and the background watchdog is started again if it was stopped.\n",
+          "size": 13302565,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798214036,
+          "version": "v1.0.152-canary.2",
+          "versionCode": 101522,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.152-canary.2/ihateads-v1.0.152-canary.2-universal.zip",
+          "changelog": "Release v1.0.152-canary.2\n",
+          "size": 13302572,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798212445,
+          "version": "v1.0.152-canary.1",
+          "versionCode": 101521,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.152-canary.1/ihateads-v1.0.152-canary.1-universal.zip",
+          "changelog": "Release v1.0.152-canary.1\n",
+          "size": 13285023,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798207209,
+          "version": "v1.0.151",
+          "versionCode": 10151,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.151/ihateads-v1.0.151-universal.zip",
+          "changelog": "- **More reliable**: the internet keeps working in more rare cases, for example when an update is cut short, when storage is full, or when the network changes while the VPN is on and the blocker is not running. HTTPS filtering now recovers by itself when its certificate files are damaged.\n- **Faster and lighter on battery**: settings save without pausing DNS, several rule changes in a row reload the filters once, fewer background checks and wakeups, and less work per DNS query and per HTTPS connection. Busy browsing no longer makes filtered pages hang.\n- **Safer updates**: in-app updates are checked against a signature and the version before they are installed, and an install that hangs now stops with an error.\n- **Scam warning page**: after **Continue anyway**, the site's DNS answers expire quickly, so the warning comes back soon after the hour ends. Prefetches no longer use up the page's buttons, and URL filters still apply to an allowed site. Fixed: **Continue anyway** and **Add to allow list** sometimes showed the warning page again instead of opening the site.\n- **Userscripts**: downloads never replace an existing file. Fixed: **Close tab** did not work for browsers in a work profile or a second user.\n- Fixed: the WebUI could show the blocker as online when another page answered instead of it.\n",
+          "size": 13208764,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798206473,
+          "version": "v1.0.151-canary.2",
+          "versionCode": 101512,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.151-canary.2/ihateads-v1.0.151-canary.2-universal.zip",
+          "changelog": "Release v1.0.151-canary.2\n",
+          "size": 13208771,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798201828,
+          "version": "v1.0.151-canary.1",
+          "versionCode": 101511,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.151-canary.1/ihateads-v1.0.151-canary.1-universal.zip",
+          "changelog": "Release v1.0.151-canary.1\n",
+          "size": 13205036,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798196225,
+          "version": "v1.0.150",
+          "versionCode": 10150,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.150/ihateads-v1.0.150-universal.zip",
+          "changelog": "- **Scam warning page** (Filters → Shields, on by default): when a filtered browser opens a blocked site that a security list marks as scam or phishing, it now shows a clear warning page instead of a connection error. Choose **Close tab** (a large button at the bottom, in Chrome), **Go back**, **Continue anyway** (the site is allowed for 1 hour) or **Add to allow list**. The site itself is never contacted. Works with HTTPS filtering on; other apps and DNS-only mode block these sites as before.\n",
+          "size": 13028984,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798187886,
+          "version": "v1.0.150-canary.4",
+          "versionCode": 101504,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.150-canary.4/ihateads-v1.0.150-canary.4-universal.zip",
+          "changelog": "Release v1.0.150-canary.4\n",
+          "size": 13028992,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798184405,
+          "version": "v1.0.150-canary.2",
+          "versionCode": 101502,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.150-canary.2/ihateads-v1.0.150-canary.2-universal.zip",
+          "changelog": "Release v1.0.150-canary.2\n",
+          "size": 13028700,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798181245,
+          "version": "v1.0.150-canary.1",
+          "versionCode": 101501,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.150-canary.1/ihateads-v1.0.150-canary.1-universal.zip",
+          "changelog": "Release v1.0.150-canary.1\n",
+          "size": 12993286,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798177667,
+          "version": "v1.0.149",
+          "versionCode": 10149,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.149/ihateads-v1.0.149-universal.zip",
+          "changelog": "- **Privacy report in light mode**: with Swiss OLED in Light (or System while your phone is light), the privacy report and the saved image are light too. Dark looks as before.\n",
+          "size": 12891463,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798177260,
+          "version": "v1.0.149-canary.1",
+          "versionCode": 101491,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.149-canary.1/ihateads-v1.0.149-canary.1-universal.zip",
+          "changelog": "Release v1.0.149-canary.1\n",
+          "size": 12891470,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798151544,
+          "version": "v1.0.148",
+          "versionCode": 10148,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.148/ihateads-v1.0.148-universal.zip",
+          "changelog": "- **Swiss OLED light and dark** (Settings → Appearance): Swiss OLED now also comes in a light version. Choose **System**, **Light** or **Dark**. **System** is the default and follows your phone's light or dark mode, also when it changes while the WebUI is open. **Dark** is the pure black look as before.\n",
+          "size": 12890393,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798151204,
+          "version": "v1.0.148-canary.1",
+          "versionCode": 101481,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.148-canary.1/ihateads-v1.0.148-canary.1-universal.zip",
+          "changelog": "Release v1.0.148-canary.1\n",
+          "size": 12890401,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798148868,
+          "version": "v1.0.147",
+          "versionCode": 10147,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.147/ihateads-v1.0.147-universal.zip",
+          "changelog": "- **Auto-reject cookie banners** (Filters → Shields, on by default): cookie popups are answered with **Reject all** (or **Only necessary**), so sites remember your no instead of asking again. Works with OneTrust, Cookiebot, Didomi, Usercentrics, Google consent and more, in many languages. It never taps an Accept button and never opens another page.\n- **Phone maker trackers**: on Xiaomi, Samsung, OPPO, Realme, OnePlus, Huawei, Honor, vivo and iQOO phones, Filters shows a one-tap card that blocks the trackers built into that phone. New lists for Huawei / Honor and vivo / iQOO.\n- **Clean links** (with the URL Tracking Stripper): links you see and share are clean too. The address bar, links you long-press and copy, and the sites' own **Copy link** and **Share** buttons (YouTube, Instagram, X, …) drop utm_*, fbclid, si, igsh and other tracking parts. More tracking parameters are now removed (TikTok, X, LinkedIn, Google Shopping).\n- **Focus mode** (Apps → Firewall): mark apps with **Focus**, then cut them off the internet for 30 minutes, 1 hour or 2 hours, or at set times (for example weekday nights). Focus ends by itself; **Stop** ends it early.\n- **Privacy report** (Home → Statistics → Privacy report): a ready-to-share picture of how many ads and trackers were blocked and where the blocked servers are. It is made on the phone and shows only numbers; app names appear only if you switch them on. **Save image** puts it in the Download folder. New design with country flags.\n- **Leak test** (DNS Test → Run Leak Test) now also checks the VPN: with WireGuard on, it warns when IPv6 traffic goes around the tunnel and says how to fix it.\n",
+          "size": 12883781,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798146754,
+          "version": "v1.0.147-canary.4",
+          "versionCode": 101474,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.147-canary.4/ihateads-v1.0.147-canary.4-universal.zip",
+          "changelog": "Release v1.0.147-canary.4\n",
+          "size": 12883789,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798143734,
+          "version": "v1.0.147-canary.3",
+          "versionCode": 101473,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.147-canary.3/ihateads-v1.0.147-canary.3-universal.zip",
+          "changelog": "Release v1.0.147-canary.3\n",
+          "size": 12882242,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798142928,
+          "version": "v1.0.147-canary.2",
+          "versionCode": 101472,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.147-canary.2/ihateads-v1.0.147-canary.2-universal.zip",
+          "changelog": "Release v1.0.147-canary.2\n",
+          "size": 12849393,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798142497,
+          "version": "v1.0.147-canary.1",
+          "versionCode": 101471,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.147-canary.1/ihateads-v1.0.147-canary.1-universal.zip",
+          "changelog": "Release v1.0.147-canary.1\n",
+          "size": 12831546,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798139223,
+          "version": "v1.0.146",
+          "versionCode": 10146,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.146/ihateads-v1.0.146-universal.zip",
+          "changelog": "- **Element picker**: new **⬇️ Child** button next to **⬆️ Parent**. It goes back down the way Parent went up, so a tap too many on Parent is no longer a dead end.\n- Fixed: on some WebUI apps (for example KsuWebUIStandalone on Magisk) the WebUI could freeze on \"Starting…\", block the other tabs and show a black screen when opened again (#30).\n",
+          "size": 12798750,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798138630,
+          "version": "v1.0.146-canary.2",
+          "versionCode": 101462,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.146-canary.2/ihateads-v1.0.146-canary.2-universal.zip",
+          "changelog": "Release v1.0.146-canary.2\n",
+          "size": 12798758,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798137954,
+          "version": "v1.0.146-canary.1",
+          "versionCode": 101461,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.146-canary.1/ihateads-v1.0.146-canary.1-universal.zip",
+          "changelog": "Release v1.0.146-canary.1\n",
+          "size": 12798594,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798137691,
+          "version": "v1.0.145",
+          "versionCode": 10145,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.145/ihateads-v1.0.145-universal.zip",
+          "changelog": "- **Trusted Wi-Fi** (Settings → Network → Trusted Wi-Fi): save your own Wi-Fi networks and choose what pauses while the phone is on one of them: DNS blocking, HTTPS filtering, the firewall and the VPN. By default only DNS blocking and HTTPS filtering pause. Tap **Trust this network** to add the one you are on, or type a name. Everything comes back on its own as soon as the phone leaves that network. The network name is only read while at least one network is saved.\n- The VPN card shows **Paused on trusted Wi-Fi** while the tunnel is paused there.\n- **Public proxy status** (VPN → Free proxies): when a public proxy is in use, see whether it answers, how fast it was at the last check and when IHateAds last switched to a faster one. **Check now and switch if needed** runs that check on demand.\n- **Own WireGuard server down**: when your own WireGuard server stops answering, IHateAds reconnects once; if it still does not answer, the VPN turns off so the internet keeps working (like NordVPN). With the Kill Switch on, nothing changes. The VPN card says **Turned off: server not answering**.\n- Settings popups: swiping past the first or last tab of a popup (for example Debug in Advanced settings) now moves on to the previous or next settings card.\n- Fixed: some page cleanup scripts (for example the cookie banner fix on GitHub) stopped with \"scriptletGlobals is not defined\".\n- **Allow HTML on strict sites** (per downloaded userscript, in its options): for scripts that stop on YouTube or Google. Off by default, and only that script's pages are affected.\n",
+          "size": 12797412,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798137032,
+          "version": "v1.0.145-canary.5",
+          "versionCode": 101455,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.145-canary.5/ihateads-v1.0.145-canary.5-universal.zip",
+          "changelog": "Release v1.0.145-canary.5\n",
+          "size": 12797419,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798135887,
+          "version": "v1.0.145-canary.4",
+          "versionCode": 101454,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.145-canary.4/ihateads-v1.0.145-canary.4-universal.zip",
+          "changelog": "Release v1.0.145-canary.4\n",
+          "size": 12797288,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798134985,
+          "version": "v1.0.145-canary.3",
+          "versionCode": 101453,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.145-canary.3/ihateads-v1.0.145-canary.3-universal.zip",
+          "changelog": "Release v1.0.145-canary.3\n",
+          "size": 12797390,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798131416,
+          "version": "v1.0.145-canary.2",
+          "versionCode": 101452,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.145-canary.2/ihateads-v1.0.145-canary.2-universal.zip",
+          "changelog": "Release v1.0.145-canary.2\n",
+          "size": 12790307,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798130671,
+          "version": "v1.0.145-canary.1",
+          "versionCode": 101451,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.145-canary.1/ihateads-v1.0.145-canary.1-universal.zip",
+          "changelog": "Release v1.0.145-canary.1\n",
+          "size": 12786210,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798129423,
+          "version": "v1.0.144",
+          "versionCode": 10144,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.144/ihateads-v1.0.144-universal.zip",
+          "changelog": "- **Smoother tab changes**: switching tabs from the bottom bar no longer makes the screen flash or blink. Each page now slides in once, quickly, instead of fading every card in again. Tapping the tab you are already on no longer replays the animation.\n",
+          "size": 12734826,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798128198,
+          "version": "v1.0.144-canary.2",
+          "versionCode": 101442,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.144-canary.2/ihateads-v1.0.144-canary.2-universal.zip",
+          "changelog": "Release v1.0.144-canary.2\n",
+          "size": 12734833,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798127393,
+          "version": "v1.0.144-canary.1",
+          "versionCode": 101441,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.144-canary.1/ihateads-v1.0.144-canary.1-universal.zip",
+          "changelog": "Release v1.0.144-canary.1\n",
+          "size": 12734736,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798125998,
+          "version": "v1.0.143",
+          "versionCode": 10143,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.143/ihateads-v1.0.143-universal.zip",
+          "changelog": "- **Swiss OLED** gets an animated protection dial, interactive hourly charts and Home shortcuts. Pin a frequently used setting with the star in its popup.\n- **Settings** open in floating dialogs over the current screen in Swiss OLED. Jump straight to DNS Test, VPN, SNI or Advanced tabs. Clearer dividers and a slim scroll indicator make long lists easier to read.\n- **Navigation** supports horizontal swipes. Hold the bottom bar, slide to a tab and release to open it. Swipe a popup title to move between categories.\n- **Apps and Logs** have more compact controls and a collapsible list of top blocked domains. Fixed stale log entries after clearing, DNS selection after a failed save and certificate progress feedback.\n- **Spatial Glass** gets updated layouts and interactive activity charts.\n\n- **Debug tools** (Settings → Advanced settings → Debug), off by default, never saved, and they switch themselves off after 30 minutes, so normal browsing pays nothing for them:\n  - Network recording: every request of the HTTPS-filtered apps (blocked ones marked with the reason), saved as a HAR file in the Download folder. Cookies, authorization headers and page contents are left out.\n  - Page log: per page, the scriptlets that ran, the ones that threw an error (with the message), the number of hiding rules, and how many elements they hid, with the selectors that hid the most.\n",
+          "size": 12734634,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798116114,
+          "version": "v1.0.143-canary.2",
+          "versionCode": 101432,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.143-canary.2/ihateads-v1.0.143-canary.2-universal.zip",
+          "changelog": "Release v1.0.143-canary.2\n",
+          "size": 12767564,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798115462,
+          "version": "v1.0.143-canary.1",
+          "versionCode": 101431,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.143-canary.1/ihateads-v1.0.143-canary.1-universal.zip",
+          "changelog": "Release v1.0.143-canary.1\n",
+          "size": 12766447,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798111960,
+          "version": "v1.0.142",
+          "versionCode": 10142,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.142/ihateads-v1.0.142-universal.zip",
+          "changelog": "- **Advanced settings** (Settings → Advanced): one sheet with a DNS and a Filtering part.\n  - DNS: how long apps remember a block (blocked TTL), your own IPv4/IPv6 address for blocked names, bootstrap DNS servers for DoH/DoT, local names (.lan, .home, single words, private reverse lookups) and your own list of names sent to the DNS server of the network in use, hide Encrypted Client Hello, and a test lookup before a new DNS server is saved (`/api/dns/test`).\n  - Filtering: extra HTTPS ports, IP ranges that HTTPS filtering, the SNI check and the QUIC block never touch, and apps allowed to keep QUIC.\n  - A badge shows how many settings differ from the defaults; one button puts them all back. Backups put them in \"DNS & network\" and \"Apps & firewall\".\n- Settings search finds every advanced setting.\n",
+          "size": 12678242,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798103445,
+          "version": "v1.0.142-canary.2",
+          "versionCode": 101422,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.142-canary.2/ihateads-v1.0.142-canary.2-universal.zip",
+          "changelog": "Release v1.0.142-canary.2\n",
+          "size": 12678249,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798102608,
+          "version": "v1.0.142-canary.1",
+          "versionCode": 101421,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.142-canary.1/ihateads-v1.0.142-canary.1-universal.zip",
+          "changelog": "Release v1.0.142-canary.1\n",
+          "size": 12677720,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798101053,
+          "version": "v1.0.141",
+          "versionCode": 10141,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.141/ihateads-v1.0.141-universal.zip",
+          "changelog": "- **Firewall (Apps → Firewall)**: tap ▾ on an app for more: block mobile data only while roaming, block the local network (router, printers, other devices; DNS keeps working) and a schedule (days + from/to time, also past midnight). New **Block new apps** option: apps you install from now on start blocked over Wi-Fi and/or 5G (`src/fw_newapps.rs`, `scripts/iptables.sh`).\n- **Fix: firewall vs HTTPS filtering**: an app in the HTTPS filter list (for example Chrome) that the firewall blocks on the network in use is no longer sent through the HTTPS proxy, whose own connection let its web traffic past the block.\n- **Logs**: **Select** several domains and block or allow them all at once.\n- **Settings search**: finds every category and the settings inside it, opens the right sheet and sub-tab and highlights the setting.\n- **Backup parts**: choose what to export or restore: Filters & rules, Apps & firewall, DNS & network, VPN & proxy (private keys), Userscripts, General.\n- **Livelier WebUI**: springy press feedback, a nav pill that slides between tabs, tabs that slide in from the side you came from, tap ripples. Off with the system's reduce-motion setting.\n",
+          "size": 12577097,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798100387,
+          "version": "v1.0.141-canary.2",
+          "versionCode": 101412,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.141-canary.2/ihateads-v1.0.141-canary.2-universal.zip",
+          "changelog": "Release v1.0.141-canary.2\n",
+          "size": 12577105,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798097998,
+          "version": "v1.0.141-canary.1",
+          "versionCode": 101411,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.141-canary.1/ihateads-v1.0.141-canary.1-universal.zip",
+          "changelog": "Release v1.0.141-canary.1\n",
+          "size": 12576926,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798096095,
+          "version": "v1.0.140",
+          "versionCode": 10140,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.140/ihateads-v1.0.140-universal.zip",
+          "changelog": "- **Smoother in-app updates (`src/main.rs`, `module/service.sh`, WebUI)**: while the module restarts after an update, its card in the root manager says **Starting** instead of **Stopped**, and the WebUI shows **Starting…** instead of **Offline** until protection is back.\n",
+          "size": 12505936,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798094397,
+          "version": "v1.0.140-canary.1",
+          "versionCode": 101401,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.140-canary.1/ihateads-v1.0.140-canary.1-universal.zip",
+          "changelog": "Release v1.0.140-canary.1\n",
+          "size": 12505943,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798093511,
+          "version": "v1.0.139",
+          "versionCode": 10139,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.139/ihateads-v1.0.139-universal.zip",
+          "changelog": "- **NordVPN sign out removes the key everywhere (`src/nordvpn.rs`, `src/api.rs`)**: **Sign out** now also removes the key from the saved VPN settings, their backup copy and the tunnel file, and turns the VPN off if NordVPN was connected.\n- **Backup warning (WebUI)**: exporting a backup that contains VPN private keys first asks you to confirm and keep the file private.\n- **NordVPN after a restore (WebUI)**: when the NordVPN connection is present but you are not signed in (for example after restoring a backup), it is listed under Profiles, so it can be seen, used or removed.\n- **NordVPN switches away from a dead server (`src/proxy.rs`)**: if the server stops answering for about 3 minutes, IHateAds picks another server in the same country and connects to it. If three servers in a row do not answer, the VPN is turned off so the internet keeps working (unless the kill switch is on), and the card says to check the subscription.\n- **\"Server not responding\" (WebUI)**: when a WireGuard tunnel sends but gets no answer, the VPN status shows **Server not responding** instead of **Connected**.\n",
+          "size": 12505494,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798092251,
+          "version": "v1.0.139-canary.1",
+          "versionCode": 101391,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.139-canary.1/ihateads-v1.0.139-canary.1-universal.zip",
+          "changelog": "Release v1.0.139-canary.1\n",
+          "size": 12505501,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798039000,
+          "version": "v1.0.138",
+          "versionCode": 10138,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138/ihateads-v1.0.138-universal.zip",
+          "changelog": "- **NordVPN sign-in (`src/nordvpn.rs`, WebUI)**: VPN → Profiles has a **NordVPN** card. Sign in once with an access token (the card opens the token page). After that, pick a country or the fastest server and tap **Connect**; each connect picks the least busy server. While connected, the card shows the country, server and IP, with **Switch server** and **Disconnect**. The token is never saved, only the WireGuard key, and **Sign out** removes it.\n",
+          "size": 12473231,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798038677,
+          "version": "v1.0.138-canary.6",
+          "versionCode": 101386,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.6/ihateads-v1.0.138-canary.6-universal.zip",
+          "changelog": "Release v1.0.138-canary.6\n",
+          "size": 12473239,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798033487,
+          "version": "v1.0.138-canary.5",
+          "versionCode": 101385,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.5/ihateads-v1.0.138-canary.5-universal.zip",
+          "changelog": "Release v1.0.138-canary.5\n",
+          "size": 12473146,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798031234,
+          "version": "v1.0.138-canary.3",
+          "versionCode": 101383,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.3/ihateads-v1.0.138-canary.3-universal.zip",
+          "changelog": "Release v1.0.138-canary.3\n",
+          "size": 12471976,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798030442,
+          "version": "v1.0.138-canary.2",
+          "versionCode": 101382,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.2/ihateads-v1.0.138-canary.2-universal.zip",
+          "changelog": "Release v1.0.138-canary.2\n",
+          "size": 12464019,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798029635,
+          "version": "v1.0.138-canary.1",
+          "versionCode": 101381,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.1/ihateads-v1.0.138-canary.1-universal.zip",
+          "changelog": "Release v1.0.138-canary.1\n",
+          "size": 12463739,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798028169,
+          "version": "v1.0.137",
+          "versionCode": 10137,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137/ihateads-v1.0.137-universal.zip",
+          "changelog": "- **Install page for script links (`src/https.rs`)**: opening a `.user.js` link from GreasyFork, SleazyFork, OpenUserJS or ScriptCat directly now shows an install page with **Install** and **View code**, instead of the script's raw code.\n- **Works when started from a terminal app (`src/main.rs`, `module/scripts/*.sh`)**: when IHateAds was installed or restarted from a terminal app, it could inherit that app's tool paths, so its network rules were not set and ads and scripts stopped working. It now always uses the system tools.\n",
+          "size": 12419215,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798024648,
+          "version": "v1.0.137-canary.3",
+          "versionCode": 101373,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137-canary.3/ihateads-v1.0.137-canary.3-universal.zip",
+          "changelog": "Release v1.0.137-canary.3\n",
+          "size": 12419223,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798023667,
+          "version": "v1.0.137-canary.2",
+          "versionCode": 101372,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137-canary.2/ihateads-v1.0.137-canary.2-universal.zip",
+          "changelog": "Release v1.0.137-canary.2\n",
+          "size": 12410528,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1798008220,
+          "version": "v1.0.136",
+          "versionCode": 10136,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136/ihateads-v1.0.136-universal.zip",
+          "changelog": "- **Script stores and other outside links open in the default browser (`module/webroot/app.js`)**: inside the root manager, GreasyFork, OpenUserJS, ScriptCat, release notes and the download link opened in the manager's own view, where the in-page installer cannot run, so tapping a script's install button only showed its source. These links now open in the phone's default browser, where the 5 s installer adds the script to IHateAds. Only plain `https://` links are passed on; outside a root manager links open as before.\n- **Installed scripts show up at once (`module/webroot/app.js`)**: a script added from the browser now appears in **Site Scripts → Installed** as soon as the WebUI is back on screen (and every few seconds while **Site Scripts** is open), without closing and opening it again.\n- **Site matching like other script managers (`src/userscripts.rs`)**: `@match` / `@include` rules now ignore upper and lower case, so a rule such as `https://www.tikTok.com/*` also runs on `www.tiktok.com`. Scripts already installed are updated on the next start; browsers load the new copy at once.\n- **Scripts can reach other sites (`src/gm_xhr.rs`, `src/userscripts.rs`)**: `GM_xmlhttpRequest` and `GM.xmlHttpRequest` now work across sites, as script managers do: the request goes to a same-origin endpoint and IHateAds makes it, only to the hosts the script lists in `@connect` (or `self`), never to IP addresses, local names or private networks, and without the browser's cookies. Text and JSON responses up to 16 MB, binary (blob / arraybuffer) up to 64 MB, one binary transfer at a time, with time limits. `GM_download` saves cross-site files through it. Response objects carry status, headers, final URL and `responseType` (text, json, blob, arraybuffer, document), plus `timeout` / `abort`.\n- **`@require` libraries, `@resource` texts and more GM functions (`src/userscripts.rs`)**: libraries a script requires are downloaded with it and run before it (https only, size-capped), so scripts built on a shared library no longer stop with \"… is not defined\". `GM_getResourceText` / `GM_getResourceURL`, `GM_setClipboard`, `GM_notification` and the `urlchange` event now work.\n- **Early scripts on pages without a body yet (`src/userscripts.rs`)**: a `@run-at document-start` script that fails only because the page has no `<body>` yet is run once more when the document is ready, so such scripts start instead of stopping.\n- **Script values shared across sites (`src/gm_values.rs`)**: `GM_getValue` / `GM_setValue` / `GM_listValues` / `GM_deleteValue` now use one store per script kept by IHateAds, as script managers do, so a setting saved on one site is seen on every site the script runs on, and pages cannot read it. Values saved by earlier versions are moved over. Up to 4 MB per script; if the store cannot be reached the page's storage is used.\n- **More of the script-manager API (`src/userscripts.rs`)**: full `GM_info` (namespace, description, author, matches, grants, `scriptMetaStr`, …), `GM_addElement`, `GM_getValues` / `GM_setValues` / `GM_deleteValues`, `GM_addValueChangeListener`, `GM_log`, `GM_getTab` / `GM_saveTab` / `GM_getTabs`, `GM_openInTab` returning a tab object, `GM.*` promise forms of all of these, `onloadstart` / `onprogress` and `user` / `password` in `GM_xmlhttpRequest`, `@noframes`, and `@run-at document-body` / `document-idle`. `GM_cookie` is refused, so scripts never see site cookies.\n- **Tests**: `tests/js/external_links.test.js`, `tests/js/gm_xhr.test.js`, Rust `v136_*` (`@connect` rules, private addresses, headers and methods, chunked limits, case-insensitive matching).\n- **Scripts only load where they run (`src/us_match.rs`, `src/https.rs`)**: IHateAds now checks each script's `@match` / `@include` / `@exclude` itself and adds a script to a page only when it can run there, so pages no script is meant for get nothing extra. `@noframes` scripts are no longer added to frames.\n- **Per-script options (Site Scripts → the tune button on a script)**: **Mobile sites** also runs a script on the `m.` / `mobile.` version of the sites it names (for scripts written for `www.` only); **Desktop mode** loads the sites a script names as the desktop site; **Off on these sites** switches a script off on chosen sites. The panel also shows the script's version, sites, permissions (`@grant`) and the hosts it may reach (`@connect`), lets you edit scripts you added as code, and lists the script's recent errors (kept in memory only, with the site and time, never sent anywhere).\n- **See what a script asks for before installing it (`src/us_installer.js`)**: the in-page installer on script stores shows the script's version, sites, permissions, the hosts it connects to and the libraries it loads.\n- **Update checks (`src/userscripts.rs`)**: a script with `@updateURL` is downloaded again only when its `@version` there is newer (from `@downloadURL` when given, https only); scripts without it are refreshed as before.\n- **Menu commands (`src/userscripts.rs`)**: `GM_registerMenuCommand` / `GM_unregisterMenuCommand` now work: a small ⋮ button on the page lists the commands of every script there, and is shown only while a script has one.\n- **`GM_download` saves to the Download folder (`src/us_download.rs`)**: a script with `@grant GM_download` saves files straight to the phone's Download folder, without the browser's \"multiple downloads\" prompt. Same rules as cross-site requests (https, `@connect` hosts or the page's own host, no cookies, 64 MB), only common media, document, archive and subtitle types, clean names, and an existing file is never replaced. Anything else falls back to the browser's own download.\n- **Scripts on strict sites (`src/https.rs`)**: on pages that get a script, the page's security policy now also allows the script's own requests to the page's host, and a dedicated Trusted Types policy used by `GM_addElement`. Nothing else in the policy changes.\n- **Script values in backups (Settings → Backup)**: exported backups now include the values scripts saved (`GM_setValue`), and importing restores them.\n- **Removing a script removes its data (`src/userscripts.rs`)**: the cached copy, saved values and error list of a deleted script are now deleted too.\n- **README**: Russian, Urdu and Indonesian translations.\n- **Tests**: `tests/js/us_errors.test.js`, `tests/js/us_menu.test.js`, `tests/js/us_options.test.js`, Rust `us_match`, `us_errors`, `us_download`, `v137_*` and userscript CSP / per-site tests.\n",
+          "size": 12401066,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798007872,
+          "version": "v1.0.136-canary.10",
+          "versionCode": 1013610,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.10/ihateads-v1.0.136-canary.10-universal.zip",
+          "changelog": "Release v1.0.136-canary.10\n",
+          "size": 12401075,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797974231,
+          "version": "v1.0.136-canary.9",
+          "versionCode": 101369,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.9/ihateads-v1.0.136-canary.9-universal.zip",
+          "changelog": "Release v1.0.136-canary.9\n",
+          "size": 12394675,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797965809,
+          "version": "v1.0.136-canary.8",
+          "versionCode": 101368,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.8/ihateads-v1.0.136-canary.8-universal.zip",
+          "changelog": "Release v1.0.136-canary.8\n",
+          "size": 12199723,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797964779,
+          "version": "v1.0.136-canary.7",
+          "versionCode": 101367,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.7/ihateads-v1.0.136-canary.7-universal.zip",
+          "changelog": "Release v1.0.136-canary.7\n",
+          "size": 12144749,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797963060,
+          "version": "v1.0.136-canary.6",
+          "versionCode": 101366,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.6/ihateads-v1.0.136-canary.6-universal.zip",
+          "changelog": "Release v1.0.136-canary.6\n",
+          "size": 12144049,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797961050,
+          "version": "v1.0.136-canary.5",
+          "versionCode": 101365,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.5/ihateads-v1.0.136-canary.5-universal.zip",
+          "changelog": "Release v1.0.136-canary.5\n",
+          "size": 12136520,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797959209,
+          "version": "v1.0.136-canary.4",
+          "versionCode": 101364,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.4/ihateads-v1.0.136-canary.4-universal.zip",
+          "changelog": "Release v1.0.136-canary.4\n",
+          "size": 12052048,
+          "prerelease": true
+        },
+        {
+          "timestamp": 1797958315,
+          "version": "v1.0.136-canary.3",
+          "versionCode": 101363,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.3/ihateads-v1.0.136-canary.3-universal.zip",
+          "changelog": "Release v1.0.136-canary.3\n",
+          "size": 12051814,
+          "prerelease": true
+        }
+      ]
     }
   ]
 }

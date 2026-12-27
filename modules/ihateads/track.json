@@ -1,0 +1,28 @@
+{
+  "id": "ihateads",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ash-iir/ihateads.git",
+  "license": "MIT",
+  "homepage": "https://github.com/ash-iir/ihateads",
+  "source": "https://github.com/ash-iir/ihateads",
+  "support": "https://github.com/ash-iir/ihateads/issues",
+  "category": "Adblocking and Hosts Files",
+  "categories": [
+    "Adblocking and Hosts Files",
+    "Privacy",
+    "Utility",
+    "KernelSU",
+    "APatch",
+    "Magisk",
+    "WebUI"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798414512,
+  "last_update": 1798326276.0,
+  "versions": 1
+}

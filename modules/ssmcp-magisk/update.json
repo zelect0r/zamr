@@ -3,6 +3,15 @@
   "timestamp": 1798318903.0,
   "versions": [
     {
+      "timestamp": 1798328380,
+      "version": "v0.30.69",
+      "versionCode": 3069,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.69/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP 0.30.69\n\n- Update `tests/https-tunnel.py` `verify_modern` assertion for dual-mode `supportedVersions` (`2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`).\n- Update `tests/omarchy-plugins.mjs` to match the simplified `packaging/omarchy/Backend.js` (`backend` and `config`).\n- Cut a clean dual-mode release restoring legacy `2025-xx` compatibility alongside stateless `2026-07-28` on both relays.\n",
+      "size": 7658563,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798318903,
       "version": "v0.30.67",
       "versionCode": 3067,
@@ -678,6 +687,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.30.67",
-  "versionCode": 3067
+  "version": "v0.30.69",
+  "versionCode": 3069
 }

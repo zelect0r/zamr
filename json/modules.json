@@ -6976,12 +6976,12 @@
       "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
       "added": 1795862447,
       "maxApi": 37,
-      "category": "Customization",
+      "category": "Apps",
       "categories": [
         "APatch",
         "KernelSU",
         "Magisk",
-        "Customization"
+        "Apps"
       ],
       "homepage": "https://github.com/juliazero/OPCamera-source",
       "license": "Proprietary",
@@ -13472,12 +13472,12 @@
       "description": "OxygenOS Camera 3.14.40 for Android 15/17 on OnePlus 6 / 6T. Magisk / KernelSU / APatch.",
       "added": 1797606945,
       "maxApi": 37,
-      "category": "Customization",
+      "category": "Apps",
       "categories": [
         "APatch",
         "KernelSU",
         "Magisk",
-        "Customization"
+        "Apps"
       ],
       "homepage": "https://github.com/juliazero/OPCamera-6-6t",
       "license": "Proprietary",

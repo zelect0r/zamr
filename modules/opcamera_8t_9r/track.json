@@ -8,12 +8,12 @@
   "source": "https://github.com/juliazero/OPCamera-8t-9r",
   "support": "https://github.com/juliazero/OPCamera-8t-9r/issues",
   "maxApi": 37,
-  "category": "Customization",
+  "category": "Apps",
   "categories": [
     "APatch",
     "KernelSU",
     "Magisk",
-    "Customization"
+    "Apps"
   ],
   "arch": [
     "arm64-v8a"

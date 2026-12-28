@@ -25,10 +25,10 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 | Category | Count | Modules |
 | --- | ---: | --- |
-| Apps | 2 | [Music Morphe](https://github.com/j-hc/revanced-magisk-module), [YouTube Morphe](https://github.com/j-hc/revanced-magisk-module) |
+| Apps | 4 | [Music Morphe](https://github.com/j-hc/revanced-magisk-module), [OPCamera for OnePlus 6 / 6T](https://github.com/juliazero/OPCamera-6-6t), [OPCamera for OnePlus 8T / 9R](https://github.com/juliazero/OPCamera-source), [YouTube Morphe](https://github.com/j-hc/revanced-magisk-module) |
 | Adblocking and Hosts Files | 3 | [bindhosts](https://github.com/bindhosts/bindhosts), [IHateAds](https://github.com/ash-iir/ihateads), [StevenBlock](https://github.com/mikropsoft/StevenBlock) |
 | Battery | 5 | [Advanced Charging Controller (ACC) with WebUI](https://github.com/Infiniti151/acc-with-webui), [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff), [Frosty - Battery Saver](https://github.com/Drsexo/Frosty), [HyperCool - Heat & Battery Fix](https://github.com/yudharn/HyperCool), [Smart Bypass Charging](https://github.com/mhmithu/Smart-Bypass-Charging) |
-| Customization | 6 | [COPG](https://copg.my), [HyperUnlocked](https://github.com/ukriu/HyperUnlocked), [iOS 26.4 Emoji font](https://github.com/Keinta15/Magisk-iOS-Emoji), [LiveBoot](https://github.com/symbuzzer/livebootmodule), [OPCamera for OnePlus 6 / 6T](https://github.com/juliazero/OPCamera-6-6t), [OPCamera for OnePlus 8T / 9R](https://github.com/juliazero/OPCamera-source) |
+| Customization | 4 | [COPG](https://copg.my), [HyperUnlocked](https://github.com/ukriu/HyperUnlocked), [iOS 26.4 Emoji font](https://github.com/Keinta15/Magisk-iOS-Emoji), [LiveBoot](https://github.com/symbuzzer/livebootmodule) |
 | Integrity | 15 | [.𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦](https://github.com/MeowDump/Integrity-Box), [AlwaysStrong](https://gitlab.com/Evokerr/AlwaysStrong), [AlwaysStrong [Inject]](https://gitlab.com/Evokerr/AlwaysStrong), [AlwaysStrong [Lite]](https://gitlab.com/Evokerr/AlwaysStrong), [Oh My Keymint](https://github.com/qwq233/OhMyKeymint), [Play Integrity Fix [INJECT]](https://github.com/KOWX712/PlayIntegrityFix), [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork), [RKP Manufacturer Auto-Match](https://github.com/Najip/RKP-Mfr-Auto-Match), [Specter](https://github.com/dpejoh/specter), [TEESimulator](https://github.com/JingMatrix/TEESimulator), [TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS), [Tricky Addon - Update Target List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List), [Tricky Addon Enhanced](https://github.com/Enginex0/tricky-addon-enhanced), [Tricky Store](https://github.com/5ec1cff/TrickyStore), [Tricky Store OSS](https://github.com/beakthoven/TrickyStoreOSS) |
 | KernelSU | 4 | [lkm4ctr Kernel Module](https://github.com/cyanmint/lkm4ctr), [Magic Mount-rs](https://github.com/Tools-cx-app/meta-magic_mount-rs), [ReSuSFS](https://github.com/ahmed-alnassif/ReSuSFS), [SUSFS-FOR-KERNELSU](https://github.com/sidex15/susfs4ksu-module) |
 | Privacy | 2 | [ADBlocker](https://github.com/lihenggui/ADBlocker), [Big Brother](https://github.com/lihenggui/bigbrother) |
@@ -44,6 +44,8 @@ The full index (all versions/metadata) is in [`json/modules.json`](json/modules.
 
 ### Apps
 - [Music Morphe](https://github.com/j-hc/revanced-magisk-module) — Music Morphe module
+- [OPCamera for OnePlus 6 / 6T](https://github.com/juliazero/OPCamera-6-6t) — OxygenOS Camera 3.14.40 for Android 15/17 on OnePlus 6 / 6T. Magisk / KernelSU / APatch. `APatch`, `KernelSU`, `Magisk`
+- [OPCamera for OnePlus 8T / 9R](https://github.com/juliazero/OPCamera-source) — OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch. `APatch`, `KernelSU`, `Magisk`
 - [YouTube Morphe](https://github.com/j-hc/revanced-magisk-module) — YouTube Morphe module
 
 ### Adblocking and Hosts Files
@@ -63,8 +65,6 @@ The full index (all versions/metadata) is in [`json/modules.json`](json/modules.
 - [HyperUnlocked](https://github.com/ukriu/HyperUnlocked) — Unlock high-end features on Xiaomi MIUI/HyperOS devices (advanced blurs, lockstyles, wallpapers, control center; WebUI). `APatch`, `KernelSU`, `Magisk`, `WebUI`
 - [iOS 26.4 Emoji font](https://github.com/Keinta15/Magisk-iOS-Emoji) — Systemlessly replaces emoji font with iOS 26.4 Emoji
 - [LiveBoot](https://github.com/symbuzzer/livebootmodule) — A Magisk, KernelSU and APatch module that enables unix-style (verbose) boot animation for Android devices
-- [OPCamera for OnePlus 6 / 6T](https://github.com/juliazero/OPCamera-6-6t) — OxygenOS Camera 3.14.40 for Android 15/17 on OnePlus 6 / 6T. Magisk / KernelSU / APatch. `APatch`, `KernelSU`, `Magisk`
-- [OPCamera for OnePlus 8T / 9R](https://github.com/juliazero/OPCamera-source) — OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch. `APatch`, `KernelSU`, `Magisk`
 
 ### Integrity
 - [.𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦](https://github.com/MeowDump/Integrity-Box) — A comprehensive suite designed to help apps remain compatible with compromised environments `WebUI`

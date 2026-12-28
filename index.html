@@ -25,6 +25,9 @@
     h1 { font-size:clamp(2.1rem,5vw,3.6rem); line-height:1.05; margin:14px 0 18px; letter-spacing:-.05em; color:var(--accent2); }
     p { color:var(--muted); margin:0 0 16px; }
     .hero { max-width:860px; }
+    #about { max-width:860px; margin:34px 0 0; padding:18px 20px; border:1px solid var(--line); border-radius:14px; background:color-mix(in srgb,var(--panel) 92%,transparent); }
+    #about h2 { margin-top:0; font-size:1.15rem; }
+    #about p { margin:8px 0 0; color:var(--muted); line-height:1.5; }
     .stats { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 8px; }
     .stat { background:#17233d; border:1px solid var(--line); border-radius:12px; padding:8px 14px; min-width:120px; }
     .stat b { display:block; font-size:1.15rem; color:var(--accent2); }
@@ -118,9 +121,15 @@
         <a class="button primary" href="https://zelect0r.github.io/zamr/">MMRL repository</a>
         <a class="button" href="https://github.com/zelect0r/zamr">Source on GitHub</a>
         <a class="button" href="json/modules.json">Index (JSON)</a>
+        <a class="button" href="#about">About</a>
         <a class="button" href="feed.xml">RSS feed</a>
       </div>
       <div id="stats" class="stats"></div>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>zamr is a curated, automatically updated index of Android root modules for Magisk, KernelSU, APatch and MMRL. Releases are tracked from upstream GitHub/GitLab sources several times per hour, the signed index is served here, and every latest release is checked against VirusTotal daily. The page works as a PWA and can be installed.</p>
     </section>
 
     <section aria-labelledby="top-heading" id="top-section" hidden>
@@ -323,8 +332,8 @@
     };
 
     let all = [];
-    let sortKey = 'name';
-    let sortDir = 1;
+    let sortKey = 'updated';
+    let sortDir = -1;
 
     const formatNumber = (n) => {
       const x = Number(n) || 0;

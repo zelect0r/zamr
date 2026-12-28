@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798461589.3273177
+    "timestamp": 1798474886.2968965
   },
   "modules": [
     {
@@ -14723,10 +14723,28 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ihateads/track.json"
       },
       "readme": "https://raw.githubusercontent.com/ash-iir/ihateads/main/README.md",
-      "version": "v1.0.171",
-      "versionCode": 271,
-      "size": 17645882,
+      "version": "v1.0.172",
+      "versionCode": 272,
+      "size": 17669452,
       "versions": [
+        {
+          "timestamp": 1798470545,
+          "version": "v1.0.172",
+          "versionCode": 272,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.172/ihateads-v1.0.172-universal.zip",
+          "changelog": "- **Certificates**: the system trust store shows the module certificate by name. Export it, or export the CA certificates found in Android Settings, as a PEM file. The module's own certificate is not included in the user export.\n",
+          "size": 17669452,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798470118,
+          "version": "v1.0.172-canary.1",
+          "versionCode": 101721,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.172-canary.1/ihateads-v1.0.172-canary.1-universal.zip",
+          "changelog": "Release v1.0.172-canary.1\n",
+          "size": 17669460,
+          "prerelease": true
+        },
         {
           "timestamp": 1798326276,
           "version": "v1.0.171",
@@ -15608,24 +15626,6 @@
           "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.5/ihateads-v1.0.136-canary.5-universal.zip",
           "changelog": "Release v1.0.136-canary.5\n",
           "size": 12136520,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1797959209,
-          "version": "v1.0.136-canary.4",
-          "versionCode": 101364,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.4/ihateads-v1.0.136-canary.4-universal.zip",
-          "changelog": "Release v1.0.136-canary.4\n",
-          "size": 12052048,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1797958315,
-          "version": "v1.0.136-canary.3",
-          "versionCode": 101363,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.3/ihateads-v1.0.136-canary.3-universal.zip",
-          "changelog": "Release v1.0.136-canary.3\n",
-          "size": 12051814,
           "prerelease": true
         }
       ],

@@ -5008,7 +5008,7 @@
       "version": "v5",
       "versionCode": 5000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅 & @PerformanC",
-      "description": " ",
+      "description": "Transparent Zygisk implementation (ReZygisk-based) for Magisk/KernelSU.",
       "added": 1792260970,
       "maxApi": 36,
       "category": "Zygisk",

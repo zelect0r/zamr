@@ -17,7 +17,7 @@ HEIGHT = 35
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
 FONT_SIZE = 13
 PADDING = 18
-CHAR_W = 7.4  # approximate average glyph width at 13px bold
+CHAR_W = 8.0  # approximate average glyph width at 13px bold (uppercase)
 
 BADGES = [
     # (filename, label, value_fn, link)
@@ -92,15 +92,15 @@ def main():
     <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
     <stop offset="1" stop-opacity=".1"/>
   </linearGradient>
-  <clipPath id="r"><rect width="{total_w}" height="{HEIGHT}" rx="6" fill="#fff"/></clipPath>
+  <clipPath id="r"><rect width="{total_w}" height="{HEIGHT}" rx="16" fill="#fff"/></clipPath>
   <g clip-path="url(#r)">
     <rect width="{label_w}" height="{HEIGHT}" fill="{LABEL_BG}"/>
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
     <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
   </g>
-  <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" text-anchor="middle">
-    <text x="{label_w/2}" y="22">{esc(label)}</text>
-    <text x="{label_w + value_w/2}" y="22">{esc(value)}</text>
+  <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
+    <text x="{PADDING}" y="22" text-anchor="start">{esc(label.upper())}</text>
+    <text x="{total_w - PADDING}" y="22" text-anchor="end">{esc(value.upper())}</text>
   </g>
 </svg>'''
         (out / f"{fname}.svg").write_text(svg)

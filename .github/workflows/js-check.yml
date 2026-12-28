@@ -1,0 +1,38 @@
+name: JS syntax check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - ".github/workflows/js-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: js-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Extract and syntax-check inline script
+        run: |
+          python3 - <<'PY'
+          import re, pathlib
+          html = pathlib.Path("index.html").read_text()
+          m = re.search(r"<script>(.*?)</script>", html, re.S)
+          if not m:
+              raise SystemExit("no <script> block found in index.html")
+          pathlib.Path("/tmp/app.js").write_text(m.group(1))
+          PY
+          node --check /tmp/app.js

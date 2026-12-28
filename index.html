@@ -13,9 +13,11 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='42' font-family='system-ui,Arial' font-size='26' font-weight='700' text-anchor='middle' fill='%238cf0c5'%3Ez%3C/text%3E%3C/svg%3E">
   <meta name="theme-color" content="#0d1526">
   <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" href="./feed.xml" title="zamr releases RSS feed">
   <title>zamr · Android Modules Repository</title>
   <style>
     :root { color-scheme:dark; --bg:#0b1020; --panel:#121a2d; --line:#263451; --text:#edf3ff; --muted:#aab7d0; --accent:#73a7ff; --accent2:#8cf0c5; --danger:#ffb3bf; }
+    [data-theme="light"] { color-scheme:light; --bg:#f5f7fb; --panel:#ffffff; --line:#d6dfeb; --text:#0e1626; --muted:#5b6b84; --accent:#2f6fe0; --accent2:#0e9f6e; --danger:#c0392b; }
     * { box-sizing:border-box; }
     body { margin:0; background:radial-gradient(circle at top right,#1a315b 0,#0b1020 42rem); color:var(--text); font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; }
     main { width:min(1400px,calc(100% - 32px)); margin:auto; padding:56px 0 48px; }
@@ -98,6 +100,12 @@
       .card .links { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
     }
     @media (max-width:700px) { main { padding-top:36px; } input { min-width:100%; width:100%; } .toolbar-left { width:100%; } }
+    .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+    .chip { background:#17233d; color:var(--text); border:1px solid var(--line); border-radius:999px; padding:4px 10px; font-size:.8rem; display:inline-flex; align-items:center; gap:6px; }
+    .chip button { background:none; border:0; color:var(--muted); cursor:pointer; font:inherit; line-height:1; padding:0; }
+    .chip button:hover { color:var(--danger); }
+    a.stale { text-decoration:none; }
+    a.stale:hover { filter:brightness(1.15); }
   </style>
 </head>
 <body>
@@ -140,10 +148,13 @@
           <button id="toggle-top" class="refresh" type="button" aria-expanded="false">Top Downloads</button>
           <button id="export-csv" class="refresh" type="button">CSV</button>
           <button id="export-json" class="refresh" type="button">JSON</button>
+          <button id="theme-toggle" class="refresh" type="button" aria-pressed="false">Light</button>
+          <button id="reset-filters" class="refresh" type="button" hidden>Reset filters</button>
           <button id="refresh" class="refresh" type="button">Refresh</button>
           <div id="status" role="status">Loading index…</div>
         </div>
       </div>
+      <div id="chips" class="chips"></div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -184,6 +195,45 @@
     const topListEl = document.querySelector('#top-list');
     const toggleTopEl = document.querySelector('#toggle-top');
     const refreshEl = document.querySelector('#refresh');
+    const themeBtn = document.querySelector('#theme-toggle');
+    const resetFiltersBtn = document.querySelector('#reset-filters');
+    const chipsEl = document.querySelector('#chips');
+
+    function applyTheme(theme) {
+      document.documentElement.dataset.theme = theme;
+      try { localStorage.setItem('zamr-theme', theme); } catch (_) {}
+      themeBtn.textContent = theme === 'light' ? 'Dark' : 'Light';
+      themeBtn.setAttribute('aria-pressed', String(theme === 'light'));
+    }
+    const savedTheme = (() => { try { return localStorage.getItem('zamr-theme'); } catch (_) { return null; } })();
+    (savedTheme === 'light' ? applyTheme('light') : applyTheme('dark'));
+    themeBtn.addEventListener('click', () => {
+      applyTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light');
+    });
+
+    function renderChips() {
+      const parts = [];
+      if (qEl.value) parts.push(['q', qEl.value]);
+      if (catEl.value) parts.push(['category', catEl.value]);
+      if (compatEl.value) parts.push(['compat', compatEl.value]);
+      chipsEl.innerHTML = parts.map(([k,v]) =>
+        `<span class="chip">${escape(v)}<button type="button" data-chip="${k}" aria-label="Remove filter">×</button></span>`
+      ).join('');
+      resetFiltersBtn.hidden = parts.length === 0;
+    }
+    chipsEl.addEventListener('click', (ev) => {
+      const btn = ev.target.closest('button[data-chip]');
+      if (!btn) return;
+      const k = btn.dataset.chip;
+      if (k === 'q') qEl.value = '';
+      if (k === 'category') catEl.value = '';
+      if (k === 'compat') compatEl.value = '';
+      syncState(); render();
+    });
+    resetFiltersBtn.addEventListener('click', () => {
+      qEl.value = ''; catEl.value = ''; compatEl.value = '';
+      syncState(); render();
+    });
     const cardsEl = document.querySelector('#cards');
     const syncState = () => {
       const p = new URLSearchParams();
@@ -417,7 +467,7 @@
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
-          const stale = isStale(m) ? ' <span class="stale" title="No update for more than 180 days">stale</span>' : '';
+          const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
           const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${escape(m.release.changelog).replace(/\n/g,'<br>')}</td></tr>` : '';
           return `<tr>
             <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
@@ -440,7 +490,7 @@
           const vt = m.vt.url ? `<a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal ${escape(m.vt.resultText || '')}</a>` : '';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
-          const stale = isStale(m) ? '<span class="stale" title="No update for more than 180 days">stale</span>' : '';
+          const stale = isStale(m) ? '<a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
           return `<div class="card">
             <div class="card-top">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${stale}</div>
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
@@ -452,6 +502,7 @@
       }
       const suffix = [indexUpdatedText, vtUpdatedText].filter(Boolean).join(' · ');
       statusEl.textContent = `${items.length} / ${all.length} modules shown${suffix ? ` · ${suffix}` : ''}`;
+      renderChips();
     }
 
     const formatDate = (ts) => ts ? new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date(ts*1000)) : '';

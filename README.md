@@ -3,14 +3,14 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
-[![Check upstream releases](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/check-updates.yml?style=flat-rounded&success_color=4db80f&labelColor=444D56&label=Check%20upstream%20releases)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
-[![Download stats](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/download-stats.yml?style=flat-rounded&success_color=4db80f&labelColor=444D56&label=Download%20stats)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml)
-[![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=flat-rounded&success_color=4db80f&labelColor=444D56&label=Update%20modules)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
-[![VirusTotal scan](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=flat-rounded&success_color=4db80f&labelColor=444D56&label=VirusTotal%20scan)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
+[![Check upstream releases](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/check-updates.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Check%20upstream%20releases&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
+[![Download stats](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/download-stats.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Download%20stats&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml)
+[![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Update%20modules&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
+[![VirusTotal scan](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=VirusTotal%20scan&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
 
 ---
 
-[![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-4db80f?style=flat-rounded&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
+[![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
 
 Browse the full, current module list on the live page:
 - **Search & filter** by module name, category, compatibility, keyword, author, or text

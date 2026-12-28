@@ -185,7 +185,7 @@ def sync_watchdog_issues(repository: str, token: str, findings: list) -> None:
             _gh_request(
                 "POST",
                 f"https://api.github.com/repos/{repository}/issues",
-                {"title": title, "body": body},
+                {"title": title, "body": body, "labels": ["watchdog"]},
                 token,
             )
             print(

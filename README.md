@@ -3,13 +3,16 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
-[![Check upstream releases](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/check-updates.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Check%20upstream%20releases&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
-[![Download stats](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/download-stats.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Download%20stats&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml)
-[![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Update%20modules&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
-[![VirusTotal viruschecker](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=VirusTotal%20viruschecker&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
-[![Total Views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzelect0r.github.io%2Fzamr%2Fjson%2Frepo_views.json&query=%24.total_views&label=Total%20Views&color=4db80f&style=for-the-badge&logo=github&labelColor=444D56&cacheSeconds=600&v=2)](https://github.com/zelect0r/zamr/)
-[![Total module downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzelect0r.github.io%2Fzamr%2Fjson%2Fdownloads.json&query=%24.total_downloads&label=Total%20module%20downloads&color=4db80f&style=for-the-badge&logo=github&labelColor=444D56&cacheSeconds=600&v=3)](https://github.com/zelect0r/zamr/)
-[![Top downloads](https://img.shields.io/badge/Top%20downloads-Open%20live%20index-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/#top-section)
+| |
+|---|
+| [![Check upstream releases](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/check-updates.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Check%20upstream%20releases&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml) |
+| [![Download stats](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/download-stats.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Download%20stats&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml) |
+| [![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Update%20modules&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml) |
+| [![VirusTotal viruschecker](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=VirusTotal%20viruschecker&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml) |
+| [![Watchdog](https://img.shields.io/github/issues/zelect0r/zamr/watchdog?style=for-the-badge&color=4db80f&logo=github&labelColor=444D56&cacheSeconds=600&v=2)](https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog) |
+| [![Total Views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzelect0r.github.io%2Fzamr%2Fjson%2Frepo_views.json&query=%24.total_views&label=Total%20Views&color=4db80f&style=for-the-badge&logo=github&labelColor=444D56&cacheSeconds=600&v=2)](https://github.com/zelect0r/zamr/) |
+| [![Total module downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzelect0r.github.io%2Fzamr%2Fjson%2Fdownloads.json&query=%24.total_downloads&label=Total%20module%20downloads&color=4db80f&style=for-the-badge&logo=github&labelColor=444D56&cacheSeconds=600&v=3)](https://github.com/zelect0r/zamr/) |
+| [![Top downloads](https://img.shields.io/badge/Top%20downloads-Open%20live%20index-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/#top-section) |
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
 <sub>Download counts aggregate the latest release of each published module (GitHub release assets).</sub>

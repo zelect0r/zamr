@@ -483,7 +483,7 @@
         [total ? `${clean}/${total}` : '', 'VT clean'],
         [views, 'Views']
       ];
-      el.innerHTML = tiles.map(([v,l]) => `<div class="stat"><b>${escape(String(v))}</b><span>${escape(l)}</span></div>`).join('');
+      el.innerHTML = tiles.map(([v,l]) => `<div class="stat"><b>${escape(typeof v === 'number' ? v.toLocaleString('de-DE') : String(v))}</b><span>${escape(l)}</span></div>`).join('');
     }
 
     async function load() {

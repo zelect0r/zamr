@@ -1,0 +1,50 @@
+name: Weekly digest
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Monday 08:00 UTC after the weekend's index updates have settled.
+    - cron: "0 8 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Generate weekly digest
+        run: python .github/weekly_digest.py --root "$GITHUB_WORKSPACE"
+
+      - name: Commit weekly digest
+        run: |
+          files="docs/weekly"
+          if [ -z "$(git status --porcelain -- $files)" ]; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "Update weekly digest"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git fetch origin main
+            git reset --hard origin/main
+            if [ -z "$(git status --porcelain -- $files)" ]; then
+              exit 0
+            fi
+            git add $files
+            git commit -m "Update weekly digest" || exit 0
+          done

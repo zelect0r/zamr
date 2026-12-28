@@ -479,6 +479,7 @@
       const tiles = [
         [index.modules.length, 'Modules'],
         [withDownloads, 'Modules with downloads'],
+        [dlPayload.total_downloads != null ? dlPayload.total_downloads : '', 'Downloads'],
         [total ? `${clean}/${total}` : '', 'VT clean'],
         [views, 'Views']
       ];

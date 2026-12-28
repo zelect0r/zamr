@@ -568,6 +568,15 @@
       window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
     }
     load();
+
+    // Open the downloads leaderboard directly when arriving via the
+    // "#top-section" anchor (e.g. from the README badge).
+    if (location.hash === '#top-section') {
+      topSection.hidden = false;
+      toggleTopEl?.setAttribute('aria-expanded', 'true');
+      if (toggleTopEl) toggleTopEl.textContent = 'Hide Top downloads';
+      setTimeout(() => topSection.scrollIntoView({ behavior: 'smooth', block: 'start' }), 300);
+    }
   </script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
-  "updated": 1798458431,
+  "updated": 1798460837,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -980,6 +980,48 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01hZ2lzay1Nb2R1bGVzLUFsdC1SZXBvL1lldEFub3RoZXJCb290bG9vcFByb3RlY3Rvci9yZWxlYXNlcy9kb3dubG9hZC92OC4xNTItMzVmMzdkYi9ZZXRBbm90aGVyQm9vdGxvb3BQcm90ZWN0b3ItMTUyLXY4LjE1Mi0zNWYzN2RiLnppcA",
       "scanned_at": 1798421020,
       "checked_at": 1798423729
+    },
+    "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.92/android-luks-mounter-v1.5.92.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JleGFja2VybWFubi9hbmRyb2lkLWx1a3MtbW91bnRlci9yZWxlYXNlcy9kb3dubG9hZC92MS41LjkyL2FuZHJvaWQtbHVrcy1tb3VudGVyLXYxLjUuOTIuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798460838
+    },
+    "https://github.com/mikropsoft/StevenBlock/releases/download/v5.0/StevenBlock.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL21pa3JvcHNvZnQvU3RldmVuQmxvY2svcmVsZWFzZXMvZG93bmxvYWQvdjUuMC9TdGV2ZW5CbG9jay56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798460854
+    },
+    "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vc3NtY3AvcmVsZWFzZXMvZG93bmxvYWQvdjAuMzAuNzQvc3NtY3AtbWFnaXNrLWFybTY0LnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798460870
     }
   }
 }

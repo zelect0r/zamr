@@ -4,12 +4,19 @@
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
 <a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg" width="375" height="20" alt="Check upstream releases"></a>
+
 <a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg" width="375" height="20" alt="Download stats"></a>
+
 <a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg" width="375" height="20" alt="Update modules"></a>
+
 <a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg" width="375" height="20" alt="VirusTotal viruschecker"></a>
+
 <a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg" width="375" height="20" alt="Watchdog"></a>
+
 <a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg" width="375" height="20" alt="Total Views"></a>
+
 <a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg" width="375" height="20" alt="Total module downloads"></a>
+
 <a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg" width="375" height="20" alt="Top downloads"></a>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>

@@ -22,7 +22,7 @@
     <section class="hero">
       <div class="eyebrow">Android Modules Repository</div>
       <h1>zamr</h1>
-      <p>Current root modules for Magisk, KernelSU, APatch and MMRL. The list and the download links are loaded directly from the published release index.</p>
+      <p>Current root modules for Magisk, KernelSU, APatch and MMRL. The list and the download links are loaded directly from the published release index. Each release has a VirusTotal link (by file hash when available, otherwise by download URL) so you can check the file on demand.</p>
       <p class="notice"><strong>MMRL:</strong> Please use <a href="https://github.com/MMRLApp/MMRL/releases/tag/v34016">MMRL v34016</a>. Other MMRL versions are currently broken.</p>
       <div class="actions"><a class="button primary" href="https://zelect0r.github.io/zamr/">MMRL repository</a><a class="button" href="app/">zamrm App</a><a class="button" href="https://github.com/zelect0r/zamr">Source code on GitHub</a><a class="button" href="json/modules.json">Module index (JSON)</a></div>
     </section>
@@ -41,6 +41,16 @@
       const anchor = document.createElement('a'); anchor.textContent = label; anchor.href = url; anchor.className = className;
       anchor.target = '_blank'; anchor.rel = 'noopener noreferrer'; return anchor;
     };
+    const vtUrl = (release) => {
+      const sha = asText(release?.sha256).trim().toLowerCase();
+      if (/^[a-f0-9]{64}$/.test(sha)) return `https://www.virustotal.com/gui/file/${sha}`;
+      const zip = asText(release?.zipUrl).trim();
+      if (!zip) return '';
+      const bytes = new TextEncoder().encode(zip);
+      let bin = ''; for (const b of bytes) bin += String.fromCharCode(b);
+      const id = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/,'');
+      return `https://www.virustotal.com/gui/url/${id}`;
+    };
     function renderModule(module) {
       const release = module.versions?.[0];
       if (!release?.zipUrl) return;
@@ -50,6 +60,8 @@
       const description = document.createElement('p'); description.textContent = asText(module.description || 'No description available.');
       const meta = document.createElement('div'); meta.className = 'meta'; meta.textContent = [module.author, formatDate(release.timestamp || module.added)].filter(Boolean).join(' · ');
       const links = document.createElement('div'); links.className = 'links'; links.append(externalLink('Download', release.zipUrl, 'download'));
+      const vt = vtUrl(release);
+      if (vt) links.append(externalLink('VirusTotal', vt));
       if (module.homepage) links.append(externalLink('Project', module.homepage));
       card.append(heading, version, description, meta, links); modulesElement.append(card);
     }

@@ -99,12 +99,14 @@
               <th><button data-sort="compat" type="button">Compatibility <span class="dir"></span></button></th>
               <th><button data-sort="webui" type="button">WebUI <span class="dir"></span></button></th>
               <th><button data-sort="license" type="button">License <span class="dir"></span></button></th>
+              <th><button data-sort="api" type="button">API <span class="dir"></span></button></th>
+              <th><button data-sort="arch" type="button">Arch <span class="dir"></span></button></th>
               <th><button data-sort="vt" type="button">VirusTotal <span class="dir"></span></button></th>
               <th>Links</th>
             </tr>
           </thead>
           <tbody id="rows">
-            <tr><td colspan="8" class="empty">Loading modules…</td></tr>
+            <tr><td colspan="10" class="empty">Loading modules…</td></tr>
           </tbody>
         </table>
       </div>
@@ -237,12 +239,14 @@
           const counts = `malicious ${stats.malicious||0}, suspicious ${stats.suspicious||0}, harmless ${stats.harmless||0}, undetected ${stats.undetected||0}`;
           if (total > 0) {
             const clean = bad === 0;
+            const verified = info.checked_at ? formatDate(info.checked_at) : '';
             m.vt = {
               status: clean ? 'clean' : 'flagged',
               label: 'VirusTotal',
               resultText: clean ? `✓ ${bad}/${total} detections` : `⚠ ${bad}/${total} detections`,
               target,
-              detail: `${targetDetail} — ${counts}`,
+              verified,
+              detail: `${targetDetail} — ${counts}${verified ? ` · verified ${verified}` : ''}`,
               className: clean ? 'vt-clean' : 'vt-flagged',
               url: m.vt.url,
               sort: bad * 100000 + total
@@ -277,7 +281,7 @@
       }
 
       if (!items.length) {
-        rowsEl.innerHTML = '<tr><td colspan="8" class="empty">No modules match the current filter.</td></tr>';
+        rowsEl.innerHTML = '<tr><td colspan="10" class="empty">No modules match the current filter.</td></tr>';
       } else {
         rowsEl.innerHTML = items.map(m => {
           const name = escape(m.name);
@@ -286,7 +290,7 @@
           const compat = escape(m.compat);
           const webui = m.webui ? '<span class="pill yes">Yes</span>' : '<span class="pill">No</span>';
           const vt = m.vt.url
-            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}<small>${escape(m.vt.target || '')}</small></div></div>`
+            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}<small>${escape(m.vt.target || '')}${m.vt.verified ? ` · verified ${escape(m.vt.verified)}` : ''}</small></div></div>`
             : '<span class="pill">—</span>';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
@@ -297,6 +301,8 @@
             <td>${compat}</td>
             <td>${webui}</td>
             <td>${escape(m.license)}</td>
+            <td>${escape(m.api)}</td>
+            <td>${escape(m.arch)}</td>
             <td>${vt}</td>
             <td><div class="links">${dl}${proj}</div></td>
           </tr>`;
@@ -351,9 +357,11 @@
             compat,
             webui,
             license: asText(m.license || '—'),
+            api: m.maxApi ? `≤ ${m.maxApi}` : '',
+            arch: Array.isArray(m.arch) && m.arch.length ? m.arch.join(', ') : '',
             release,
             vt: { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
-            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, ...(m.categories||[])].join(' '))
+            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, m.maxApi ? `api ${m.maxApi}` : '', ...(m.arch||[]), ...(m.categories||[])].join(' '))
           };
           return item;
         });
@@ -380,7 +388,7 @@
         }
         render();
       } catch (e) {
-        rowsEl.innerHTML = '<tr><td colspan="8" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
+        rowsEl.innerHTML = '<tr><td colspan="10" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
         statusEl.textContent = 'Index unavailable';
       } finally {
         refreshEl.disabled = false;

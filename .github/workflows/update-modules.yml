@@ -120,12 +120,25 @@ jobs:
             exit 1
           }
 
-          # Assert that MMRL will install the current artifact for every module.
+          # Assert that MMRL will install the current artifact for every module
+          # and that the published index and each per-module update.json agree
+          # on the newest version (version string, URL, sha256, version code).
           for update_file in modules/*/update.json; do
             module_id="$(jq -r '.id' "$update_file")"
-            latest_zip_url="$(jq -r '.versions[0].zipUrl' "$update_file")"
-            jq -e --arg id "$module_id" --arg url "$latest_zip_url" \
-              'any(.modules[]; .id == $id and .versions[0].zipUrl == $url)' \
+            uver="$(jq -r '.versions[0].version' "$update_file")"
+            uzip="$(jq -r '.versions[0].zipUrl' "$update_file")"
+            usha="$(jq -r '.versions[0].sha256 // ""' "$update_file")"
+            uvc="$(jq -r '.versions[0].versionCode // ""' "$update_file")"
+            jq -e --arg id "$module_id" \
+              --arg uver "$uver" --arg uzip "$uzip" \
+              --arg usha "$usha" --arg uvc "$uvc" \
+              'any(.modules[];
+                .id == $id and
+                .versions[0].version == $uver and
+                .versions[0].zipUrl == $uzip and
+                ((.versions[0].sha256 // "") == $usha) and
+                ((.versions[0].versionCode // "") == $uvc)
+              )' \
               json/modules.json > /dev/null
           done
 

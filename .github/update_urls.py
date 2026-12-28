@@ -902,6 +902,20 @@ def main():
                 mod["support"] = f"{homepage.rstrip('/')}/issues"
                 changed = True
 
+    # Mirror API-level and architecture metadata from each track.json into the
+    # published index so the landing page can filter and display them.
+    if index is not None:
+        for mod in index.get("modules") or []:
+            track_file = modules_dir / mod.get("id", "") / "track.json"
+            if not track_file.is_file():
+                continue
+            track = load_json(track_file)
+            for key in ("minApi", "maxApi", "arch"):
+                val = track.get(key)
+                if val is not None and mod.get(key) != val:
+                    mod[key] = val
+                    changed = True
+
     # Clamp versionCode values to MMRL's signed 32-bit range. Moshi fails the
     # entire feed when a single value overflows an Int, so every module and
     # version is sanitized here, regardless of which code path built it.

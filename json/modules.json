@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798426834.983572
+    "timestamp": 1798427142.7191281
   },
   "modules": [
     {
@@ -459,6 +459,9 @@
           "size": 17341,
           "prerelease": false
         }
+      ],
+      "arch": [
+        "arm64-v8a"
       ]
     },
     {
@@ -516,7 +519,10 @@
         }
       ],
       "support": "https://github.com/zelect0r/dt2w-fix/issues",
-      "readme": "https://raw.githubusercontent.com/zelect0r/dt2w-fix/main/README.md"
+      "readme": "https://raw.githubusercontent.com/zelect0r/dt2w-fix/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "hma_oss_zygisk",
@@ -633,7 +639,10 @@
         }
       ],
       "support": "https://github.com/frknkrc44/HMA-OSS/issues",
-      "readme": "https://raw.githubusercontent.com/frknkrc44/HMA-OSS/master/README.md"
+      "readme": "https://raw.githubusercontent.com/frknkrc44/HMA-OSS/master/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "hybrid_mount",
@@ -1143,7 +1152,10 @@
         }
       ],
       "support": "https://github.com/Hybrid-Mount/meta-hybrid_mount/issues",
-      "readme": "https://raw.githubusercontent.com/Hybrid-Mount/meta-hybrid_mount/main/README.md"
+      "readme": "https://raw.githubusercontent.com/Hybrid-Mount/meta-hybrid_mount/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "ios-emoji",
@@ -1353,7 +1365,10 @@
         }
       ],
       "support": "https://github.com/Keinta15/Magisk-iOS-Emoji/issues",
-      "readme": "https://raw.githubusercontent.com/Keinta15/Magisk-iOS-Emoji/main/README.md"
+      "readme": "https://raw.githubusercontent.com/Keinta15/Magisk-iOS-Emoji/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "msd",
@@ -1693,7 +1708,12 @@
         }
       ],
       "support": "https://github.com/chenxiaolong/MSD/issues",
-      "readme": "https://raw.githubusercontent.com/chenxiaolong/MSD/master/README.md"
+      "readme": "https://raw.githubusercontent.com/chenxiaolong/MSD/master/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
     },
     {
       "id": "music-morphe",
@@ -1923,7 +1943,10 @@
         }
       ],
       "support": "https://github.com/j-hc/revanced-magisk-module/issues",
-      "readme": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/main/README.md"
+      "readme": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "neozygisk",
@@ -2031,7 +2054,10 @@
         }
       ],
       "support": "https://github.com/JingMatrix/NeoZygisk/issues",
-      "readme": "https://raw.githubusercontent.com/JingMatrix/NeoZygisk/master/README.md"
+      "readme": "https://raw.githubusercontent.com/JingMatrix/NeoZygisk/master/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "playintegrityfix",
@@ -2213,7 +2239,10 @@
         }
       ],
       "support": "https://github.com/KOWX712/PlayIntegrityFix/issues",
-      "readme": "https://raw.githubusercontent.com/KOWX712/PlayIntegrityFix/main/README.md"
+      "readme": "https://raw.githubusercontent.com/KOWX712/PlayIntegrityFix/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "playintegrityfork",
@@ -2410,7 +2439,10 @@
         }
       ],
       "support": "https://github.com/osm0sis/PlayIntegrityFork/issues",
-      "readme": "https://raw.githubusercontent.com/osm0sis/PlayIntegrityFork/main/README.md"
+      "readme": "https://raw.githubusercontent.com/osm0sis/PlayIntegrityFork/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "rezygisk",
@@ -2545,7 +2577,10 @@
         }
       ],
       "support": "https://github.com/PerformanC/ReZygisk/issues",
-      "readme": "https://raw.githubusercontent.com/PerformanC/ReZygisk/main/README.md"
+      "readme": "https://raw.githubusercontent.com/PerformanC/ReZygisk/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "susfs4ksu",
@@ -2855,7 +2890,10 @@
         }
       ],
       "support": "https://github.com/sidex15/susfs4ksu-module/issues",
-      "readme": "https://raw.githubusercontent.com/sidex15/susfs4ksu-module/main/README.md"
+      "readme": "https://raw.githubusercontent.com/sidex15/susfs4ksu-module/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "teesimulator",
@@ -3006,7 +3044,10 @@
         }
       ],
       "support": "https://github.com/JingMatrix/TEESimulator/issues",
-      "readme": "https://raw.githubusercontent.com/JingMatrix/TEESimulator/main/README.md"
+      "readme": "https://raw.githubusercontent.com/JingMatrix/TEESimulator/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "teesimulator-rs",
@@ -3266,7 +3307,10 @@
         }
       ],
       "support": "https://github.com/Enginex0/TEESimulator-RS/issues",
-      "readme": "https://raw.githubusercontent.com/Enginex0/TEESimulator-RS/main/README.md"
+      "readme": "https://raw.githubusercontent.com/Enginex0/TEESimulator-RS/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "tricky-addon-enhanced",
@@ -3324,6 +3368,9 @@
           "prerelease": false,
           "sha256": "f731f447fa0e6ffb1495c5382814edee327698dbd9b90340c47af2731b075fa8"
         }
+      ],
+      "arch": [
+        "arm64-v8a"
       ]
     },
     {
@@ -3380,6 +3427,9 @@
           "prerelease": true,
           "sha256": "5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
         }
+      ],
+      "arch": [
+        "arm64-v8a"
       ]
     },
     {
@@ -3534,7 +3584,10 @@
         }
       ],
       "support": "https://github.com/JingMatrix/Vector/issues",
-      "readme": "https://raw.githubusercontent.com/JingMatrix/Vector/master/README.md"
+      "readme": "https://raw.githubusercontent.com/JingMatrix/Vector/master/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "youtube-morphe",
@@ -3764,7 +3817,10 @@
         }
       ],
       "support": "https://github.com/j-hc/revanced-magisk-module/issues",
-      "readme": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/main/README.md"
+      "readme": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "zygisk-assistant",
@@ -3879,7 +3935,10 @@
         }
       ],
       "support": "https://github.com/snake-4/Zygisk-Assistant/issues",
-      "readme": "https://raw.githubusercontent.com/snake-4/Zygisk-Assistant/main/README.md"
+      "readme": "https://raw.githubusercontent.com/snake-4/Zygisk-Assistant/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "zygisk-detach",
@@ -3994,7 +4053,10 @@
         }
       ],
       "support": "https://github.com/j-hc/zygisk-detach/issues",
-      "readme": "https://raw.githubusercontent.com/j-hc/zygisk-detach/master/README.md"
+      "readme": "https://raw.githubusercontent.com/j-hc/zygisk-detach/master/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "zygisk-next",
@@ -4077,7 +4139,10 @@
         }
       ],
       "support": "https://github.com/LSPosed/ZygiskNext/issues",
-      "readme": "https://raw.githubusercontent.com/LSPosed/ZygiskNext/main/README.md"
+      "readme": "https://raw.githubusercontent.com/LSPosed/ZygiskNext/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "frosty",
@@ -4514,7 +4579,10 @@
           "prerelease": false
         }
       ],
-      "support": "https://github.com/symbuzzer/livebootmodule/issues"
+      "support": "https://github.com/symbuzzer/livebootmodule/issues",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "integrity-box",
@@ -5070,7 +5138,12 @@
           "prerelease": false
         }
       ],
-      "readme": "https://raw.githubusercontent.com/MeowDump/Integrity-Box/main/README.md"
+      "readme": "https://raw.githubusercontent.com/MeowDump/Integrity-Box/main/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
     },
     {
       "id": "meowzygisk",
@@ -5171,7 +5244,13 @@
         }
       ],
       "support": "https://github.com/MeowDump/MeowZygisk/issues",
-      "readme": "https://raw.githubusercontent.com/MeowDump/MeowZygisk/main/README.md"
+      "readme": "https://raw.githubusercontent.com/MeowDump/MeowZygisk/main/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ]
     },
     {
       "id": "tricky_store",
@@ -5259,7 +5338,13 @@
         }
       ],
       "support": "https://github.com/beakthoven/TrickyStoreOSS/issues",
-      "readme": "https://raw.githubusercontent.com/beakthoven/TrickyStoreOSS/main/README.md"
+      "readme": "https://raw.githubusercontent.com/beakthoven/TrickyStoreOSS/main/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ]
     },
     {
       "id": "cpu-screenoff",
@@ -6460,7 +6545,12 @@
           "prerelease": false
         }
       ],
-      "license": "Proprietary"
+      "license": "Proprietary",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
     },
     {
       "id": "oh_my_keymint",
@@ -6592,6 +6682,9 @@
           "size": 2516473,
           "prerelease": false
         }
+      ],
+      "arch": [
+        "arm64-v8a"
       ]
     },
     {
@@ -7284,7 +7377,10 @@
           "prerelease": false
         }
       ],
-      "readme": "https://raw.githubusercontent.com/juliazero/OPCamera-source/main/README.md"
+      "readme": "https://raw.githubusercontent.com/juliazero/OPCamera-source/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "ospl-fix",
@@ -7362,7 +7458,10 @@
         }
       ],
       "support": "https://github.com/zelect0r/ospl-fix/issues",
-      "readme": "https://raw.githubusercontent.com/zelect0r/ospl-fix/main/README.md"
+      "readme": "https://raw.githubusercontent.com/zelect0r/ospl-fix/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "mmfu",
@@ -7448,7 +7547,11 @@
         }
       ],
       "support": "https://github.com/zelect0r/mmfu/issues",
-      "readme": "https://raw.githubusercontent.com/zelect0r/mmfu/main/README.md"
+      "readme": "https://raw.githubusercontent.com/zelect0r/mmfu/main/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ]
     },
     {
       "id": "nyazygoisk",
@@ -7594,7 +7697,13 @@
         }
       ],
       "support": "https://github.com/HSSkyBoy/NyaZygisk/issues",
-      "readme": "https://raw.githubusercontent.com/HSSkyBoy/NyaZygisk/main/README.md"
+      "readme": "https://raw.githubusercontent.com/HSSkyBoy/NyaZygisk/main/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "riscv64",
+        "x86_64"
+      ]
     },
     {
       "id": "specter",
@@ -8593,7 +8702,10 @@
         }
       ],
       "support": "https://github.com/krilikd-factory/AutoSystemBoost/issues",
-      "readme": "https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/README.md"
+      "readme": "https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "auriya",
@@ -8737,7 +8849,10 @@
         }
       ],
       "support": "https://github.com/pavelc4/auriya/issues",
-      "readme": "https://raw.githubusercontent.com/pavelc4/auriya/main/README.md"
+      "readme": "https://raw.githubusercontent.com/pavelc4/auriya/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "adblocker",
@@ -9025,7 +9140,10 @@
         }
       ],
       "support": "https://github.com/lihenggui/ADBlocker/issues",
-      "readme": "https://raw.githubusercontent.com/lihenggui/ADBlocker/main/README.md"
+      "readme": "https://raw.githubusercontent.com/lihenggui/ADBlocker/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "big_brother",
@@ -9233,7 +9351,10 @@
         }
       ],
       "support": "https://github.com/lihenggui/bigbrother/issues",
-      "readme": "https://raw.githubusercontent.com/lihenggui/bigbrother/main/README.md"
+      "readme": "https://raw.githubusercontent.com/lihenggui/bigbrother/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "hypercool",
@@ -9585,7 +9706,10 @@
         }
       ],
       "support": "https://github.com/yudharn/HyperCool/issues",
-      "readme": "https://raw.githubusercontent.com/yudharn/HyperCool/master/README.md"
+      "readme": "https://raw.githubusercontent.com/yudharn/HyperCool/master/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "lkm4ctr",
@@ -9634,7 +9758,10 @@
         }
       ],
       "support": "https://github.com/cyanmint/lkm4ctr/issues",
-      "readme": "https://raw.githubusercontent.com/cyanmint/lkm4ctr/lkm4ctr/README.md"
+      "readme": "https://raw.githubusercontent.com/cyanmint/lkm4ctr/lkm4ctr/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "resusfs",
@@ -9880,7 +10007,10 @@
         }
       ],
       "support": "https://github.com/ahmed-alnassif/ReSuSFS/issues",
-      "readme": "https://raw.githubusercontent.com/ahmed-alnassif/ReSuSFS/dev/README.md"
+      "readme": "https://raw.githubusercontent.com/ahmed-alnassif/ReSuSFS/dev/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "rkp-mfr-auto",
@@ -10465,7 +10595,10 @@
         }
       ],
       "support": "https://github.com/Najip/RKP-Mfr-Auto-Match/issues",
-      "readme": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/README.md"
+      "readme": "https://raw.githubusercontent.com/Najip/RKP-Mfr-Auto-Match/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "shellscaled",
@@ -10778,7 +10911,10 @@
         }
       ],
       "support": "https://github.com/KyuubiRan/Shellscaled/issues",
-      "readme": "https://raw.githubusercontent.com/KyuubiRan/Shellscaled/main/README.md"
+      "readme": "https://raw.githubusercontent.com/KyuubiRan/Shellscaled/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "kernelsu-tailscaled",
@@ -10910,7 +11046,10 @@
         }
       ],
       "support": "https://github.com/WayneShao/KernelSU-Tailscaled/issues",
-      "readme": "https://raw.githubusercontent.com/WayneShao/KernelSU-Tailscaled/main/README.md"
+      "readme": "https://raw.githubusercontent.com/WayneShao/KernelSU-Tailscaled/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "smart-bypass-charging",
@@ -10988,7 +11127,10 @@
         }
       ],
       "support": "https://github.com/mhmithu/Smart-Bypass-Charging/issues",
-      "readme": "https://raw.githubusercontent.com/mhmithu/Smart-Bypass-Charging/main/README.md"
+      "readme": "https://raw.githubusercontent.com/mhmithu/Smart-Bypass-Charging/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "ssmcp-magisk",
@@ -11721,7 +11863,10 @@
         }
       ],
       "support": "https://github.com/LIghtJUNction/ssmcp/issues",
-      "readme": "https://raw.githubusercontent.com/LIghtJUNction/ssmcp/main/README.md"
+      "readme": "https://raw.githubusercontent.com/LIghtJUNction/ssmcp/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "sidewire",
@@ -11908,7 +12053,10 @@
         }
       ],
       "support": "https://github.com/mzggr0914/sidewire/issues",
-      "readme": "https://raw.githubusercontent.com/mzggr0914/sidewire/master/README.md"
+      "readme": "https://raw.githubusercontent.com/mzggr0914/sidewire/master/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "tailscale-bindhosts",
@@ -11958,7 +12106,10 @@
         }
       ],
       "support": "https://github.com/PEMessage/tailscale-bindhosts/issues",
-      "readme": "https://raw.githubusercontent.com/PEMessage/tailscale-bindhosts/main/README.md"
+      "readme": "https://raw.githubusercontent.com/PEMessage/tailscale-bindhosts/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "yukizygisk",
@@ -12614,7 +12765,10 @@
         }
       ],
       "support": "https://github.com/Rouyashiki/YukiZygisk/issues",
-      "readme": "https://raw.githubusercontent.com/Rouyashiki/YukiZygisk/main/README.md"
+      "readme": "https://raw.githubusercontent.com/Rouyashiki/YukiZygisk/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "fusehide",
@@ -13279,7 +13433,10 @@
         }
       ],
       "support": "https://github.com/XiaoTong6666/FuseHide/issues",
-      "readme": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/main/README.md"
+      "readme": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "sui",
@@ -13333,7 +13490,10 @@
         }
       ],
       "support": "https://github.com/XiaoTong6666/Sui/issues",
-      "readme": "https://raw.githubusercontent.com/XiaoTong6666/Sui/main/README.md"
+      "readme": "https://raw.githubusercontent.com/XiaoTong6666/Sui/main/README.md",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "magic_mount_rs",
@@ -13632,7 +13792,13 @@
         }
       ],
       "support": "https://github.com/Tools-cx-app/meta-magic_mount-rs/issues",
-      "readme": "https://raw.githubusercontent.com/Tools-cx-app/meta-magic_mount-rs/master/README.md"
+      "readme": "https://raw.githubusercontent.com/Tools-cx-app/meta-magic_mount-rs/master/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64",
+        "riscv64"
+      ]
     },
     {
       "id": "opcamera_6_6t",
@@ -13755,7 +13921,10 @@
           "prerelease": true
         }
       ],
-      "size": 154471432
+      "size": 154471432,
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "altdb",
@@ -13830,7 +13999,10 @@
           "prerelease": false
         }
       ],
-      "size": 1465923
+      "size": 1465923,
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "acc",

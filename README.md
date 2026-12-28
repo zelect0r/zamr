@@ -3,6 +3,10 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
+[![Update modules](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
+[![VirusTotal scan](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
+[![Check upstream releases](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
+
 ---
 
 ### Module index: [zelect0r's android modules repository overview](https://zelect0r.github.io/zamr/)

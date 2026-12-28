@@ -6,7 +6,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 [![Check upstream releases](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/check-updates.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Check%20upstream%20releases&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
 [![Download stats](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/download-stats.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Download%20stats&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml)
 [![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Update%20modules&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
-[![VirusTotal scan](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=VirusTotal%20scan&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
+[![VirusTotal viruschecker](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=VirusTotal%20viruschecker&logo=github)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
 
 ---
 

@@ -3,6 +3,15 @@
   "timestamp": 1798326276.0,
   "versions": [
     {
+      "timestamp": 1798479768,
+      "version": "v1.0.173-canary.1",
+      "versionCode": 101731,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.173-canary.1/ihateads-v1.0.173-canary.1-universal.zip",
+      "changelog": "Release v1.0.173-canary.1\n",
+      "size": 17670900,
+      "prerelease": true
+    },
+    {
       "timestamp": 1798470545,
       "version": "v1.0.172",
       "versionCode": 272,
@@ -893,17 +902,8 @@
       "changelog": "Release v1.0.136-canary.6\n",
       "size": 12144049,
       "prerelease": true
-    },
-    {
-      "timestamp": 1797961050,
-      "version": "v1.0.136-canary.5",
-      "versionCode": 101365,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136-canary.5/ihateads-v1.0.136-canary.5-universal.zip",
-      "changelog": "Release v1.0.136-canary.5\n",
-      "size": 12136520,
-      "prerelease": true
     }
   ],
-  "version": "v1.0.172",
-  "versionCode": 272
+  "version": "v1.0.173-canary.1",
+  "versionCode": 101731
 }

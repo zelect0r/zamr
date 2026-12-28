@@ -3,14 +3,14 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
-[![Check upstream releases](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
-[![Download stats](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml)
-[![Update modules](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
-[![VirusTotal scan](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
+[![Check upstream releases](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/check-updates.yml?style=flat-rounded&success_color=32a54c&labelColor=444D56)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
+[![Download stats](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/download-stats.yml?style=flat-rounded&success_color=32a54c&labelColor=444D56)](https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml)
+[![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=flat-rounded&success_color=32a54c&labelColor=444D56)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
+[![VirusTotal scan](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=flat-rounded&success_color=32a54c&labelColor=444D56)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
 
 ---
 
-[![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-28A745?style=flat-rounded&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
+[![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-32a54c?style=flat-rounded&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
 
 Browse the full, current module list on the live page:
 - **Search & filter** by module name, category, compatibility, keyword, author, or text

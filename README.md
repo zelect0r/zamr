@@ -24,12 +24,19 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 [![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
 
 Browse the full, current module list on the live page:
-- **Search & filter** by module name, category, compatibility, keyword, author, or text
-- **Sortable columns** for module, updated, category, keywords, compatibility, WebUI, license, API, arch, and VirusTotal
-- **Top 10 downloads** leaderboard from GitHub release download counts
-- **VirusTotal results** per release (`detections/total`) with a direct VirusTotal report link
+- **Search & filter** by module name, category, compatibility, keyword, author, or text — filters are reflected in the URL and shareable
+- **Sortable columns** for module, updated, category, keywords, compatibility, WebUI, license, API, arch, downloads, and VirusTotal
+- **Statistics tiles**: modules, modules with downloads, total downloads, VirusTotal clean/total, and views
+- **Downloads leaderboard** of all modules ranked by GitHub release downloads, behind the “Top Downloads” button
+- **VirusTotal results** for the latest release (`detections/total`) with scan date and a direct report link; `?sort=vt` shows flagged modules first
+- **Changelog toggle** per module to expand the latest release notes
+- **Stale indicator** for modules without an update in more than 180 days, linked to open watchdog issues
 - **CSV / JSON export** of the filtered index
+- **Light / dark theme** toggle with saved preference
+- **Installable PWA** with offline caching
+- **About section** and **RSS feed** available on the landing page
 - **Download & project links** for every module
+- **Mobile card layout** below 700 px viewport width
 
 **Update schedule**
 - **Modules/index:** upstream GitHub/GitLab releases are checked automatically several times per hour; new versions usually appear within a few minutes after the index updates

@@ -5,7 +5,7 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 07:20:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:55:45 +0000</lastBuildDate>
     <item>
       <title>bindhosts v2.1.5</title>
       <link>https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip</link>
@@ -196,11 +196,11 @@
       <pubDate>Wed, 23 Sep 2026 14:14:07 +0000</pubDate>
     </item>
     <item>
-      <title>Android LUKS Mounter v1.5.91</title>
-      <link>https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.91/android-luks-mounter-v1.5.91.zip</link>
+      <title>Android LUKS Mounter v1.5.92</title>
+      <link>https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.92/android-luks-mounter-v1.5.92.zip</link>
       <description>Professional storage management for LUKS and plain drives on Android. Supports auto-mounting, Termux integration, and more.</description>
-      <guid isPermaLink="false">android_luks_mounter-v1.5.91</guid>
-      <pubDate>Mon, 21 Dec 2026 08:36:58 +0000</pubDate>
+      <guid isPermaLink="false">android_luks_mounter-v1.5.92</guid>
+      <pubDate>Mon, 28 Dec 2026 09:31:49 +0000</pubDate>
     </item>
     <item>
       <title>TermuxSu v2.7</title>
@@ -252,11 +252,11 @@
       <pubDate>Thu, 12 Nov 2026 00:21:42 +0000</pubDate>
     </item>
     <item>
-      <title>StevenBlock v4.0</title>
-      <link>https://github.com/mikropsoft/StevenBlock/releases/download/v4.0/StevenBlock.zip</link>
+      <title>StevenBlock v5.0</title>
+      <link>https://github.com/mikropsoft/StevenBlock/releases/download/v5.0/StevenBlock.zip</link>
       <description>Systemless ad blocker with 7 curated lists, add-ons, live apply, WebUI, health check and automatic rollback</description>
-      <guid isPermaLink="false">stevenblock-v4.0</guid>
-      <pubDate>Tue, 22 Dec 2026 08:12:35 +0000</pubDate>
+      <guid isPermaLink="false">stevenblock-v5.0</guid>
+      <pubDate>Mon, 28 Dec 2026 09:02:19 +0000</pubDate>
     </item>
     <item>
       <title>AshReXcue BootLoop Protector v10.1</title>
@@ -378,11 +378,11 @@
       <pubDate>Sat, 21 Nov 2026 13:13:33 +0000</pubDate>
     </item>
     <item>
-      <title>SSMCP v0.30.72</title>
-      <link>https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.72/ssmcp-magisk-arm64.zip</link>
+      <title>SSMCP v0.30.74</title>
+      <link>https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip</link>
       <description>MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device</description>
-      <guid isPermaLink="false">ssmcp-magisk-v0.30.72</guid>
-      <pubDate>Sun, 27 Dec 2026 13:53:12 +0000</pubDate>
+      <guid isPermaLink="false">ssmcp-magisk-v0.30.74</guid>
+      <pubDate>Mon, 28 Dec 2026 11:44:26 +0000</pubDate>
     </item>
     <item>
       <title>SideWire v1.3.0</title>
@@ -406,11 +406,11 @@
       <pubDate>Fri, 25 Dec 2026 23:21:21 +0000</pubDate>
     </item>
     <item>
-      <title>Zygisk - FuseHide 1.249 (249-ed525fd-release)</title>
-      <link>https://github.com/XiaoTong6666/FuseHide/releases/download/v249/FuseHide-1.249_249-ed525fd-release.zip</link>
+      <title>Zygisk - FuseHide 1.250 (250-ebe569a-release)</title>
+      <link>https://github.com/XiaoTong6666/FuseHide/releases/download/v250/FuseHide-1.250_250-ebe569a-release.zip</link>
       <description>Hides /sdcard paths per-UID in MediaProvider&#x27;s FUSE filesystem</description>
-      <guid isPermaLink="false">fusehide-1.249 (249-ed525fd-release)</guid>
-      <pubDate>Sat, 26 Dec 2026 03:25:35 +0000</pubDate>
+      <guid isPermaLink="false">fusehide-1.250 (250-ebe569a-release)</guid>
+      <pubDate>Mon, 28 Dec 2026 17:35:22 +0000</pubDate>
     </item>
     <item>
       <title>Zygisk - Sui v13.5.4.3 (620-7e28ed4-release)</title>
@@ -476,11 +476,11 @@
       <pubDate>Sat, 26 Dec 2026 12:32:29 +0000</pubDate>
     </item>
     <item>
-      <title>IHateAds v1.0.171</title>
-      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.171/ihateads-v1.0.171-universal.zip</link>
+      <title>IHateAds v1.0.173-canary.1</title>
+      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.173-canary.1/ihateads-v1.0.173-canary.1-universal.zip</link>
       <description>Zero-reboot Rust ad blocker (DNS/HTTPS filtering, per-app firewall, DPI bypass, WireGuard) for rooted Android; keeps VPN slot free.</description>
-      <guid isPermaLink="false">ihateads-v1.0.171</guid>
-      <pubDate>Sat, 26 Dec 2026 23:04:36 +0000</pubDate>
+      <guid isPermaLink="false">ihateads-v1.0.173-canary.1</guid>
+      <pubDate>Mon, 28 Dec 2026 17:42:48 +0000</pubDate>
     </item>
     <item>
       <title>COPG v7.9.7</title>

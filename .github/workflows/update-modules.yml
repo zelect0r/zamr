@@ -124,24 +124,40 @@ jobs:
           # Assert that MMRL will install the current artifact for every module
           # and that the published index and each per-module update.json agree
           # on the newest version (version string, URL, sha256, version code).
+          # Report the exact difference instead of failing silently, so a bad
+          # module is identifiable in the log.
+          failed=0
           for update_file in modules/*/update.json; do
             module_id="$(jq -r '.id' "$update_file")"
-            uver="$(jq -r '.versions[0].version' "$update_file")"
-            uzip="$(jq -r '.versions[0].zipUrl' "$update_file")"
+            uver="$(jq -r '.versions[0].version // ""' "$update_file")"
+            uzip="$(jq -r '.versions[0].zipUrl // ""' "$update_file")"
             usha="$(jq -r '.versions[0].sha256 // ""' "$update_file")"
             uvc="$(jq -r '.versions[0].versionCode // ""' "$update_file")"
-            jq -e --arg id "$module_id" \
-              --arg uver "$uver" --arg uzip "$uzip" \
-              --arg usha "$usha" --arg uvc "$uvc" \
-              'any(.modules[];
-                .id == $id and
-                .versions[0].version == $uver and
-                .versions[0].zipUrl == $uzip and
-                ((.versions[0].sha256 // "") == $usha) and
-                ((.versions[0].versionCode // "") == $uvc)
-              )' \
-              json/modules.json > /dev/null
+            row="$(jq -c --arg id "$module_id" \
+              '[.modules[] | select(.id == $id)][0] | {
+                 ver: .versions[0].version // "",
+                 zip: .versions[0].zipUrl // "",
+                 sha: .versions[0].sha256 // "",
+                 vc: .versions[0].versionCode // ""
+               }' json/modules.json)"
+            if [ -z "$row" ] || [ "$row" = "null" ]; then
+              echo "::error::Module $module_id is missing from json/modules.json"
+              failed=1
+              continue
+            fi
+            mver="$(jq -r '.ver' <<< "$row")"
+            mzip="$(jq -r '.zip' <<< "$row")"
+            msha="$(jq -r '.sha' <<< "$row")"
+            mvc="$(jq -r '.vc' <<< "$row")"
+            if [ "$uver" != "$mver" ] || [ "$uzip" != "$mzip" ] || \
+               [ "$usha" != "$msha" ] || [ "$uvc" != "$mvc" ]; then
+              echo "::error::Module $module_id out of sync with json/modules.json:"
+              echo "::error::  update.json: version=$uver zip=$uzip sha256=$usha versionCode=$uvc"
+              echo "::error::  modules.json: version=$mver zip=$mzip sha256=$msha versionCode=$mvc"
+              failed=1
+            fi
           done
+          exit "$failed"
 
       - name: Verify published download links resolve
         # MMRL installs versions[0], if that upstream link is dead (repository

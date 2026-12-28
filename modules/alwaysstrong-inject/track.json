@@ -33,5 +33,11 @@
   },
   "added": 1794228497,
   "last_update": 1794261827.0,
-  "versions": 1
+  "versions": 1,
+  "arch": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ]
 }

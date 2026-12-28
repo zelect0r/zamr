@@ -22,5 +22,8 @@
   },
   "added": 1795075987,
   "last_update": 1793860707,
-  "versions": 1
+  "versions": 1,
+  "arch": [
+    "arm64-v8a"
+  ]
 }

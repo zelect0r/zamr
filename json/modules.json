@@ -6375,7 +6375,10 @@
         "title": "Not tested",
         "message": "This module has not yet been tested by the repository maintainer. Use it at your own risk. For issues, please contact the module maintainer Rex Ackermann (@rexackermann)."
       },
-      "support": "https://github.com/rexackermann/imgdrive/issues"
+      "support": "https://github.com/rexackermann/imgdrive/issues",
+      "arch": [
+        "arm64-v8a"
+      ]
     },
     {
       "id": "tricky-store",
@@ -6779,6 +6782,12 @@
           "changelog": "",
           "size": 4808985
         }
+      ],
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
       ]
     },
     {
@@ -6873,6 +6882,12 @@
           "changelog": "",
           "size": 4620141
         }
+      ],
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
       ]
     },
     {
@@ -6956,6 +6971,12 @@
           "changelog": "",
           "size": 4590097
         }
+      ],
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
       ]
     },
     {
@@ -7164,6 +7185,9 @@
           "size": 5169,
           "prerelease": false
         }
+      ],
+      "arch": [
+        "arm64-v8a"
       ]
     },
     {
@@ -7994,7 +8018,13 @@
         }
       ],
       "support": "https://github.com/dpejoh/specter/issues",
-      "readme": "https://raw.githubusercontent.com/dpejoh/specter/main/README.md"
+      "readme": "https://raw.githubusercontent.com/dpejoh/specter/main/README.md",
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ]
     },
     {
       "id": "asb",
@@ -15570,6 +15600,12 @@
           "size": 12051814,
           "prerelease": true
         }
+      ],
+      "arch": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
       ]
     },
     {
@@ -16222,6 +16258,9 @@
           "size": 282330,
           "prerelease": false
         }
+      ],
+      "arch": [
+        "arm64-v8a"
       ]
     },
     {

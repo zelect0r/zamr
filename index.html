@@ -358,10 +358,10 @@
             webui,
             license: asText(m.license || '—'),
             api: m.maxApi ? `≤ ${m.maxApi}` : '',
-            arch: Array.isArray(m.arch) && m.arch.length ? m.arch.join(', ') : '',
+            arch: Array.isArray(m.arch) && m.arch.length ? m.arch.join(', ') : 'All',
             release,
             vt: { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
-            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, m.maxApi ? `api ${m.maxApi}` : '', ...(m.arch||[]), ...(m.categories||[])].join(' '))
+            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, m.maxApi ? `api ${m.maxApi}` : '', Array.isArray(m.arch) && m.arch.length ? m.arch.join(' ') : 'all', ...(m.categories||[])].join(' '))
           };
           return item;
         });

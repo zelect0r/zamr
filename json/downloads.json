@@ -1,14 +1,14 @@
 {
-  "updated": 1798434570,
+  "updated": 1798434625,
   "downloads": {
     "bindhosts": 41402,
     "dt2w-fix": 1254,
-    "hma_oss_zygisk": 167269,
+    "hma_oss_zygisk": 167270,
     "hybrid_mount": 16890,
     "ios-emoji": 35398,
     "msd": 999,
     "music-morphe": 27500,
-    "neozygisk": 107391,
+    "neozygisk": 107392,
     "playintegrityfix": 49691,
     "playintegrityfork": 110005,
     "rezygisk": 211283,
@@ -17,7 +17,7 @@
     "teesimulator-rs": 184433,
     "tricky-addon-enhanced": 2913,
     "tricky-addon-target-list": 36092,
-    "vector": 36215,
+    "vector": 36216,
     "youtube-morphe": 27500,
     "zygisk-assistant": 404094,
     "zygisk-detach": 75757,
@@ -69,5 +69,5 @@
     "copg": 3451,
     "yetanotherbootloopprotector": 1963
   },
-  "total_downloads": 3122530
+  "total_downloads": 3122533
 }

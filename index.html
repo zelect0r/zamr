@@ -374,6 +374,7 @@
         let av = a[sortKey], bv = b[sortKey];
         if (sortKey === 'webui') { av = a.webui ? 1 : 0; bv = b.webui ? 1 : 0; }
         if (sortKey === 'updated') { av = a.updatedTs || 0; bv = b.updatedTs || 0; }
+        if (sortKey === 'vt') { av = a.vt?.sort ?? -1; bv = b.vt?.sort ?? -1; }
         if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * sortDir;
         return asText(av).localeCompare(asText(bv), 'en', {sensitivity:'base'}) * sortDir;
       });
@@ -510,6 +511,7 @@
           if (params.has('q')) qEl.value = params.get('q');
           if (params.has('category')) catEl.value = params.get('category');
           if (params.has('compat')) compatEl.value = params.get('compat');
+          if (params.get('sort') === 'vt') { sortKey = 'vt'; sortDir = -1; }
           for (const btn of document.querySelectorAll('th button[data-sort]')) {
             btn.addEventListener('click', () => {
               const key = btn.dataset.sort;

@@ -1,0 +1,26 @@
+name: VirusTotal scan
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run once daily after index updates have settled.
+    - cron: "45 3 * * *"
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Submit latest release URLs to VirusTotal
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+        run: python .github/vt_scan.py

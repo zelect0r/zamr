@@ -5,7 +5,10 @@ on:
   schedule:
     # Daily after the download stats run; traffic data refreshes on GitHub's
     # side throughout the day.
-    - cron: "15 5 * * *"
+    - cron: "15 3 * * *"
+    - cron: "15 9 * * *"
+    - cron: "15 15 * * *"
+    - cron: "15 21 * * *"
 
 permissions:
   contents: write

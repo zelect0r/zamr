@@ -1,0 +1,51 @@
+name: RSS feed
+
+on:
+  schedule:
+    - cron: "10 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rss
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Generate RSS feed
+        run: python .github/gen_rss.py --root "$GITHUB_WORKSPACE"
+
+      - name: Commit feed
+        run: |
+          files="feed.xml"
+          if [ -z "$(git status --porcelain -- $files)" ]; then
+            exit 0
+          fi
+          cp feed.xml /tmp/feed.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "Update RSS feed"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/feed.xml feed.xml
+            if [ -z "$(git status --porcelain -- $files)" ]; then
+              exit 0
+            fi
+            git add $files
+            git commit -m "Update RSS feed" || exit 0
+          done

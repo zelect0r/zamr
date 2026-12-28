@@ -11,6 +11,10 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 <a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg" width="375" height="20" alt="Total Views"></a>
 <a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg" width="375" height="20" alt="Total module downloads"></a>
 <a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg" width="375" height="20" alt="Top downloads"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg" width="375" height="20" alt="Modules"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg" width="375" height="20" alt="Modules with downloads"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg" width="375" height="20" alt="VirusTotal clean"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-flagged.svg" width="375" height="20" alt="VirusTotal flagged"></a>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
 <sub>Download counts aggregate the latest release of each published module (GitHub release assets).</sub>

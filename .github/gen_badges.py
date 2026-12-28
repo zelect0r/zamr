@@ -41,6 +41,10 @@ BADGES = [
     ("total-views", "Total Views", "total_views"),
     ("total-downloads", "Total module downloads", "total_downloads"),
     ("top-downloads", "Top downloads", "Open live index"),
+    ("modules", "Modules", "modules"),
+    ("modules-with-downloads", "Modules with downloads", "modules_with_downloads"),
+    ("vt-clean", "VirusTotal clean", "vt_clean"),
+    ("vt-flagged", "VirusTotal flagged", "vt_flagged"),
 ]
 
 
@@ -84,6 +88,26 @@ def main():
         for fname, _, _ in BADGES[:4]:
             state[f"{fname}_status"] = fetch_workflow_status(fname, token)
 
+    # Derived module statistics (modules count, count with downloads, VT stats)
+    try:
+        mod_index = json.loads((root / "json/modules.json").read_text())
+        state["modules"] = len(mod_index.get("modules", []))
+    except Exception:
+        state["modules"] = 0
+    state["modules_with_downloads"] = sum(
+        1 for v in state.get("downloads", {}).values() if v
+    )
+    try:
+        vt_payload = json.loads((root / "json/vt.json").read_text())
+        results = vt_payload.get("results", {})
+        clean = sum(1 for r in results.values() if isinstance(r, dict) and r.get("status") == "clean")
+        flagged = sum(1 for r in results.values() if isinstance(r, dict) and r.get("status") == "flagged")
+        total = len(results)
+    except Exception:
+        clean, flagged, total = 0, 0, 0
+    state["vt_clean"] = f"{clean}/{total}"
+    state["vt_flagged"] = flagged
+
     longest = max(len(label) for _, label, _ in BADGES)
     label_w = int(longest * CHAR_W + 2 * PADDING + LOGO_W + LOGO_GAP)
     total_w = label_w + VALUE_MIN_W
@@ -97,7 +121,7 @@ def main():
     for fname, label, key in BADGES:
         if key == "state":
             value = state.get("watchdog", 0)
-        elif key in ("total_views", "total_downloads"):
+        elif key in ("total_views", "total_downloads", "modules", "modules_with_downloads", "vt_clean", "vt_flagged"):
             value = state.get(key, 0)
         else:
             value = key

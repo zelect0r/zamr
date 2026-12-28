@@ -21,6 +21,83 @@ https://zelect0r.github.io/zamr/
 
 Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index from the base URL automatically.
 
+## Modul-Tabelle
+
+> Hinweis: Die README-Tabelle ist auf GitHub nicht per Klick sortierbar (statisches Markdown). Für die Übersicht nach Kategorien siehe unten.
+
+| Modul | Kategorie | Stichwörter | Kompatibilität | WebUI | Lizenz |
+| --- | --- | --- | --- | :---: | --- |
+| [bindhosts](https://github.com/bindhosts/bindhosts) | Adblocking and Hosts Files | systemless-hosts, Adblock, DNS/Hosts | Magisk, KernelSU, APatch | ✅ | WTFPL |
+| [IHateAds](https://github.com/ash-iir/ihateads) | Adblocking and Hosts Files | DNS/HTTPS-Block, Firewall, WireGuard, Adblock | Magisk, KernelSU, APatch | ✅ | MIT |
+| [StevenBlock](https://github.com/mikropsoft/StevenBlock) | Adblocking and Hosts Files | Adblock, Hosts-Listen, WebUI | Magisk, KernelSU, APatch | ✅ | GPL-2.0 |
+| [Music Morphe](https://github.com/j-hc/revanced-magisk-module) | Apps | YouTube-Music, Revanced, Morphe | — | — | GPL-3.0 |
+| [OPCamera for OnePlus 6 / 6T](https://github.com/juliazero/OPCamera-6-6t) | Apps | OnePlus-6/6T, OxygenOS-Kamera | Magisk, KernelSU, APatch | — | Proprietary |
+| [OPCamera for OnePlus 8T / 9R](https://github.com/juliazero/OPCamera-source) | Apps | OnePlus-8T/9R, OxygenOS-Kamera | Magisk, KernelSU, APatch | — | Proprietary |
+| [YouTube Morphe](https://github.com/j-hc/revanced-magisk-module) | Apps | YouTube, Revanced, Morphe | — | — | GPL-3.0 |
+| [Advanced Charging Controller (ACC) with WebUI](https://github.com/Infiniti151/acc-with-webui) | Battery | Akku-Laden, Limits, Temperatur, WebUI | — | ✅ | GPL-3.0 |
+| [CPU Screen Off](https://github.com/rexackermann/magisk-cpu-disable-screenoff) | Battery | CPU-Cores, Screen-off, Akku | — | ✅ | MIT |
+| [Frosty - Battery Saver](https://github.com/Drsexo/Frosty) | Battery | GMS-Freeze, Doze, Akku, WebUI | — | ✅ | GPL-3.0 |
+| [HyperCool - Heat & Battery Fix](https://github.com/yudharn/HyperCool) | Battery | Hitze, Akku, Kernel-Tweaks, WebUI | — | ✅ | GPL-3.0 |
+| [Smart Bypass Charging](https://github.com/mhmithu/Smart-Bypass-Charging) | Battery | Bypass-Charging, Akku, WebUI | — | ✅ | GPL-3.0 |
+| [COPG](https://copg.my) | Customization | Spoofing, Device/CPU/GPU/GPS, FPS, WebUI | Magisk, KernelSU, APatch | ✅ | Apache-2.0 |
+| [HyperUnlocked](https://github.com/ukriu/HyperUnlocked) | Customization | Xiaomi/HyperOS, Features, Spoofing, WebUI | Magisk, KernelSU, APatch | ✅ | GPL-3.0 |
+| [iOS 26.4 Emoji font](https://github.com/Keinta15/Magisk-iOS-Emoji) | Customization | iOS-Emoji, Schriftart | — | — | Apache-2.0 |
+| [LiveBoot](https://github.com/symbuzzer/livebootmodule) | Customization | Boot-Animation, verbose | — | — | GPL-3.0 |
+| [.𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦](https://github.com/MeowDump/Integrity-Box) | Integrity | Play-Integrity, Kompatibilität, WebUI | — | ✅ | GPL-3.0 |
+| [AlwaysStrong](https://gitlab.com/Evokerr/AlwaysStrong) | Integrity | Play-Integrity, Keybox, TEESimulator+PIF | — | ✅ | GPL-3.0 |
+| [AlwaysStrong [Inject]](https://gitlab.com/Evokerr/AlwaysStrong) | Integrity | Play-Integrity, Hardware-Attestation, Inject | — | ✅ | GPL-3.0 |
+| [AlwaysStrong [Lite]](https://gitlab.com/Evokerr/AlwaysStrong) | Integrity | Play-Integrity, Hardware-Attestation, Lite | — | ✅ | GPL-3.0 |
+| [Oh My Keymint](https://github.com/qwq233/OhMyKeymint) | Integrity | KeyMint/Keystore-Spoof | — | — | custom |
+| [Play Integrity Fix [INJECT]](https://github.com/KOWX712/PlayIntegrityFix) | Integrity | Play-Integrity, Inject-Fix | — | ✅ | GPL-3.0 |
+| [Play Integrity Fork](https://github.com/osm0sis/PlayIntegrityFork) | Integrity | Play-Integrity, Device-Verdict, Fork | — | — | GPL-3.0 |
+| [RKP Manufacturer Auto-Match](https://github.com/Najip/RKP-Mfr-Auto-Match) | Integrity | RKP, Keybox-Hersteller, Props | — | ✅ | GPL-3.0 |
+| [Specter](https://github.com/dpejoh/specter) | Integrity | Play-Integrity, Root-Hiding, WebUI | — | ✅ | GPL-3.0 |
+| [TEESimulator](https://github.com/JingMatrix/TEESimulator) | Integrity | TEE/Key-Attestation, Simulation | — | ✅ | GPL-3.0 |
+| [TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS) | Integrity | TEE/Key-Attestation, Rust | — | — | GPL-3.0 |
+| [Tricky Addon - Update Target List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) | Integrity | TrickyStore, target.txt, WebUI | — | ✅ | Apache-2.0 |
+| [Tricky Addon Enhanced](https://github.com/Enginex0/tricky-addon-enhanced) | Integrity | TrickyStore, Keybox, Security-Patch, WebUI | — | ✅ | GPL-3.0 |
+| [Tricky Store](https://github.com/5ec1cff/TrickyStore) | Integrity | Keystore, TrickyStore | — | — | — |
+| [Tricky Store OSS](https://github.com/beakthoven/TrickyStoreOSS) | Integrity | Keystore, TrickyStore, OSS | — | — | GPL-3.0 |
+| [lkm4ctr Kernel Module](https://github.com/cyanmint/lkm4ctr) | KernelSU | Kernel-Modul, Docker, arm64-GKI | KernelSU | ✅ | UNKNOWN |
+| [Magic Mount-rs](https://github.com/Tools-cx-app/meta-magic_mount-rs) | KernelSU | Magic-Mount, Metamodul | KernelSU | ✅ | GPL-3.0 |
+| [ReSuSFS](https://github.com/ahmed-alnassif/ReSuSFS) | KernelSU | SuSFS, Hiding, WebUI | KernelSU | ✅ | GPL-3.0 |
+| [SUSFS-FOR-KERNELSU](https://github.com/sidex15/susfs4ksu-module) | KernelSU | SuSFS, Root-Hiding, KernelSU | KernelSU | ✅ | GPL-3.0 |
+| [ADBlocker](https://github.com/lihenggui/ADBlocker) | Privacy | Adblock, Tracker, Privacy | — | — | GPL-3.0 |
+| [Big Brother](https://github.com/lihenggui/bigbrother) | Privacy | Privacy, Überwachungsschutz | — | — | GPL-3.0 |
+| [HMA-OSS Zygisk](https://github.com/frknkrc44/HMA-OSS) | Root Hide | Hide-My-Applist, App-Hiding, Zygisk | — | — | GPL-3.0 |
+| [Mount Mask For Userspace](https://github.com/zelect0r/mmfu) | Root Hide | Mount-Mask, Userspace, Zygisk, WebUI | — | ✅ | GPL-3.0 |
+| [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) | Root Hide | Root-Hiding, Zygisk-Assistant | — | — | GPL-3.0 |
+| [-𝗔𝗦𝗕 🛸](https://github.com/krilikd-factory/AutoSystemBoost) | Utility | System-Boost, Performance, WebUI | — | ✅ | GPL-3.0 |
+| [altdb](https://github.com/Dr-TSNG/altdb) | Utility | Alt-DB, Utility | KernelSU | — | Apache-2.0 |
+| [Android LUKS Mounter](https://github.com/rexackermann/android-luks-mounter) | Utility | LUKS, verschlüsselte-Images, Mount | — | ✅ | MIT |
+| [AshReXcue BootLoop Protector](https://github.com/RipperHybrid/AshLooper) | Utility | Bootloop-Schutz, Recovery, WebUI | Magisk, KernelSU, APatch | ✅ | GPL-3.0 |
+| [Auriya](https://github.com/pavelc4/auriya) | Utility | Utility, Tweaks | — | — | GPL-3.0 |
+| [DT2W Fix for OnePlus 8T](https://github.com/zelect0r/dt2w-fix) | Utility | Double-Tap-to-Wake, OnePlus-8T | — | — | GPL-3.0 |
+| [GMS Optimizer Reborn](https://github.com/ferrdishx/gms-optimizer-reborn) | Utility | GMS-Doze, Akku, Optimierung | Magisk, KernelSU, APatch | — | GPL-2.0 |
+| [Hybrid Mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) | Utility | Mount, Metamodul, WebUI | KernelSU | ✅ | GPL-3.0 |
+| [HyperOS Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold) | Utility | HyperOS, Taschenlampe, Power-Taste | Magisk | — | — |
+| [imgdrive](https://github.com/rexackermann/imgdrive) | Utility | Image-Mount, Laufwerke | — | ✅ | GPL-3.0 |
+| [KernelSU-Tailscaled](https://github.com/WayneShao/KernelSU-Tailscaled) | Utility | Tailscale, VPN, WebUI | — | ✅ | UNKNOWN |
+| [LMK Controller](https://github.com/ferrdishx/LMK-Controller) | Utility | LMK-Tuning, RAM, WebUI | Magisk, KernelSU | ✅ | MIT |
+| [MSD](https://github.com/chenxiaolong/MSD) | Utility | Mass-Storage-Device, USB | — | — | GPL-3.0 |
+| [OTA Security Patch Level Fix](https://github.com/zelect0r/ospl-fix) | Utility | OTA, Security-Patch-Level, WebUI | — | ✅ | GPL-3.0 |
+| [Shellscaled](https://github.com/KyuubiRan/Shellscaled) | Utility | Shell, Scaling, Utility | — | ✅ | UNKNOWN |
+| [SideWire](https://github.com/mzggr0914/sidewire) | Utility | ADB/Wireless, Sidewire | — | ✅ | GPL-3.0 |
+| [SSMCP](https://github.com/LIghtJUNction/ssmcp) | Utility | SSMCP, MCP-Server | — | — | MIT |
+| [tailscale-bindhosts](https://github.com/PEMessage/tailscale-bindhosts) | Utility | Tailscale, Bindhosts | — | — | GPL-3.0 |
+| [TermuxSu](https://github.com/mariayuno/TermuxSu-Magisk) | Utility | Termux, su, Root-Shell | — | — | MIT |
+| [Yet Another Bootloop Protector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) | Utility | Bootloop-Schutz, SystemUI, Recovery, WebUI | Magisk, KernelSU, APatch | ✅ | — |
+| [zygisk-detach](https://github.com/j-hc/zygisk-detach) | Utility | Play-Store, App-Detach, Zygisk | — | ✅ | GPL-3.0 |
+| [Vector](https://github.com/JingMatrix/Vector) | Xposed | LSPosed/Xposed, Mod-Framework | — | — | GPL-3.0 |
+| [Meow Zygisk](https://github.com/MeowDump/MeowZygisk) | Zygisk | Zygisk, ReZygisk-basiert | — | ✅ | GPL-3.0 |
+| [NeoZygisk](https://github.com/JingMatrix/NeoZygisk) | Zygisk | Zygisk-Implementierung | — | — | GPL-3.0 |
+| [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk) | Zygisk | Zygisk-Implementierung, WebUI | — | ✅ | GPL-3.0 |
+| [ReZygisk](https://github.com/PerformanC/ReZygisk) | Zygisk | Zygisk-Implementierung | — | ✅ | GPL-3.0 |
+| [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | Zygisk-Implementierung, WebUI | — | ✅ | Apache-2.0 |
+| [Zygisk - FuseHide](https://github.com/XiaoTong6666/FuseHide) | Zygisk | Zygisk, Hide/Mount | — | — | Apache-2.0 |
+| [Zygisk - Sui](https://github.com/XiaoTong6666/Sui) | Zygisk | Zygisk, Root-API (Shizuku-artig) | — | — | GPL-3.0 |
+| [Zygisk Next](https://github.com/LSPosed/ZygiskNext) | Zygisk | Zygisk-Implementierung | — | ✅ | Proprietary |
+
 ## Categories
 
 | Category | Count | Modules |

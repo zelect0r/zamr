@@ -1,6 +1,8 @@
 # zamr - zelect0r's Android Modules Repository
 ![](https://raw.githubusercontent.com/zelect0r/zamr/main/assets/zelect0r-banner.png)
 
+[![Module overview](https://img.shields.io/badge/Module%20overview-Open%20live%20index-8cf0c5?style=for-the-badge)](https://zelect0r.github.io/zamr/)
+
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
 [![Check upstream releases](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)

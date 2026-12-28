@@ -1,8 +1,6 @@
 # zamr - zelect0r's Android Modules Repository
 ![](https://raw.githubusercontent.com/zelect0r/zamr/main/assets/zelect0r-banner.png)
 
-[![Module overview](https://img.shields.io/badge/Module%20overview-Open%20live%20index-8cf0c5?style=for-the-badge)](https://zelect0r.github.io/zamr/)
-
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
 [![Check upstream releases](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml/badge.svg)](https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml)
@@ -12,7 +10,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 
 ---
 
-### Module index: [zelect0r's android modules repository overview](https://zelect0r.github.io/zamr/)
+[![Module overview](https://img.shields.io/badge/Module%20overview-Open%20live%20index-8cf0c5?style=for-the-badge)](https://zelect0r.github.io/zamr/)
 
 Browse the full, current module list on the live page:
 - **Search & filter** by module name, category, compatibility, keyword, author, or text

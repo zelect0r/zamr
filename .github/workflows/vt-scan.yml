@@ -34,6 +34,7 @@ jobs:
           if [ -z "$(git status --porcelain -- json/vt.json)" ]; then
             exit 0
           fi
+          cp json/vt.json /tmp/vt.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add json/vt.json
@@ -44,7 +45,7 @@ jobs:
             fi
             git fetch origin main
             git reset --hard origin/main
-            python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
+            cp /tmp/vt.json json/vt.json
             if [ -z "$(git status --porcelain -- json/vt.json)" ]; then
               exit 0
             fi

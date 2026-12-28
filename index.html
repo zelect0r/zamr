@@ -373,6 +373,7 @@
       items.sort((a,b) => {
         let av = a[sortKey], bv = b[sortKey];
         if (sortKey === 'webui') { av = a.webui ? 1 : 0; bv = b.webui ? 1 : 0; }
+        if (sortKey === 'updated') { av = a.updatedTs || 0; bv = b.updatedTs || 0; }
         if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * sortDir;
         return asText(av).localeCompare(asText(bv), 'en', {sensitivity:'base'}) * sortDir;
       });
@@ -512,7 +513,7 @@
           for (const btn of document.querySelectorAll('th button[data-sort]')) {
             btn.addEventListener('click', () => {
               const key = btn.dataset.sort;
-              if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = key === 'vt' ? -1 : 1; }
+              if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = (key === 'vt' || key === 'updated') ? -1 : 1; }
               render();
             });
           }

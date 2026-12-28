@@ -1,5 +1,5 @@
 {
-  "updated": 1798482417,
+  "updated": 1798482604,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -954,32 +954,32 @@
       "checked_at": 1798461116
     },
     "https://github.com/XiaoTong6666/FuseHide/releases/download/v250/FuseHide-1.250_250-ebe569a-release.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9GdXNlSGlkZS9yZWxlYXNlcy9kb3dubG9hZC92MjUwL0Z1c2VIaWRlLTEuMjUwXzI1MC1lYmU1NjlhLXJlbGVhc2Uuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798482418
+      "scanned_at": 1798482418,
+      "checked_at": 1798482604
     },
     "https://github.com/ash-iir/ihateads/releases/download/v1.0.173-canary.1/ihateads-v1.0.173-canary.1-universal.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xNzMtY2FuYXJ5LjEvaWhhdGVhZHMtdjEuMC4xNzMtY2FuYXJ5LjEtdW5pdmVyc2FsLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798482434
+      "scanned_at": 1798482434,
+      "checked_at": 1798482619
     }
   }
 }

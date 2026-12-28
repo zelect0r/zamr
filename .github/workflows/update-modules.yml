@@ -8,6 +8,7 @@ on:
       - ".github/workflows/update-modules.yml"
       - ".github/update_urls.py"
       - "json/config.json"
+      - "json/modules.json"
       - "modules/**"
   schedule:
     # The offset avoids the busiest point of the hour.

@@ -3,9 +3,7 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
-## Module overview
-
-### [zelect0r's android modules repository overview](https://zelect0r.github.io/zamr/)
+## [zelect0r's android modules repository overview](https://zelect0r.github.io/zamr/)
 
 Browse the full, current module list on the live page:
 - **Search & filter** by module name, category, keyword, author, or compatibility

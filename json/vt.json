@@ -1,5 +1,5 @@
 {
-  "updated": 1798474916,
+  "updated": 1798480701,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1022,6 +1022,20 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vc3NtY3AvcmVsZWFzZXMvZG93bmxvYWQvdjAuMzAuNzQvc3NtY3AtbWFnaXNrLWFybTY0LnppcA",
       "scanned_at": 1798460869,
       "checked_at": 1798461116
+    },
+    "https://github.com/ash-iir/ihateads/releases/download/v1.0.172/ihateads-v1.0.172-universal.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xNzIvaWhhdGVhZHMtdjEuMC4xNzItdW5pdmVyc2FsLnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798480702
     }
   }
 }

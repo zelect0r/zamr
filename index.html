@@ -43,6 +43,14 @@
     .links a.vt-clean { color:var(--accent2); }
     .links a.vt-flagged { color:var(--danger); }
     .links a.vt-pending { color:var(--muted); }
+    .vt-cell { display:flex; flex-direction:column; align-items:flex-start; gap:4px; }
+    .vt-btn { color:var(--text); text-decoration:none; font-weight:700; white-space:nowrap; }
+    .vt-btn.vt-clean { color:var(--accent2); }
+    .vt-btn.vt-flagged { color:var(--danger); }
+    .vt-btn.vt-pending { color:var(--muted); }
+    .vt-result { color:var(--muted); font-size:.76rem; line-height:1.2; white-space:nowrap; }\n    .vt-result small { color:var(--muted); display:block; }
+    .vt-result.vt-clean { color:var(--accent2); }
+    .vt-result.vt-flagged { color:var(--danger); }
     .empty, .error { padding:20px; color:var(--muted); }
     .error { color:#ffd9df; background:#351b28; border:1px solid #a9576a; border-radius:12px; }
     footer { color:var(--muted); border-top:1px solid var(--line); margin-top:28px; padding-top:22px; font-size:.9rem; }
@@ -208,16 +216,27 @@
       for (const m of mods) {
         const r = m.release || {};
         const info = results?.[r.zipUrl] || null;
-        m.vt = { status: 'unknown', label: 'VirusTotal', className: 'vt-pending', url: vtGuiUrl(r), sort: -1 };
+        m.vt = { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(r), sort: -1 };
         if (info) {
           const stats = info.stats || {};
           const total = Number(stats.total || 0);
           const bad = Number(stats.malicious || 0) + Number(stats.suspicious || 0);
           if (info.url) m.vt.url = info.url;
           if (total > 0) {
-            m.vt = { status: bad > 0 ? 'flagged' : 'clean', label: `VT ${bad}/${total}`, className: bad > 0 ? 'vt-flagged' : 'vt-clean', url: m.vt.url, sort: bad * 100000 + total };
+            const clean = bad === 0;
+            m.vt = {
+              status: clean ? 'clean' : 'flagged',
+              label: 'VirusTotal',
+              resultText: clean ? `✓ ${bad}/${total} detections` : `⚠ ${bad}/${total} detections`,
+              detail: `malicious ${stats.malicious||0}, suspicious ${stats.suspicious||0}, harmless ${stats.harmless||0}, undetected ${stats.undetected||0}`,
+              className: clean ? 'vt-clean' : 'vt-flagged',
+              url: m.vt.url,
+              sort: bad * 100000 + total
+            };
           } else if (info.status === 'pending') {
-            m.vt = { status: 'pending', label: 'VT pending', className: 'vt-pending', url: m.vt.url, sort: -1 };
+            m.vt = { status: 'pending', label: 'VirusTotal', resultText: 'Scan pending', detail: 'No analysis result yet', className: 'vt-pending', url: m.vt.url, sort: -1 };
+          } else if (info.status === 'error') {
+            m.vt = { status: 'error', label: 'VirusTotal', resultText: 'Scan error', detail: 'Could not fetch VirusTotal result', className: 'vt-pending', url: m.vt.url, sort: -1 };
           }
         }
       }
@@ -252,7 +271,9 @@
           const meta = [m.author, m.version].filter(Boolean).map(escape).join(' · ');
           const compat = escape(m.compat);
           const webui = m.webui ? '<span class="pill yes">Yes</span>' : '<span class="pill">No</span>';
-          const vt = m.vt.url ? `<a class="${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer">${escape(m.vt.label)}</a>` : '<span class="pill">—</span>';
+          const vt = m.vt.url
+            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}</div></div>`
+            : '<span class="pill">—</span>';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           return `<tr>

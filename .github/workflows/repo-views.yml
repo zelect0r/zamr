@@ -1,0 +1,57 @@
+name: Repo views
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily after the download stats run; traffic data refreshes on GitHub's
+    # side throughout the day.
+    - cron: "15 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-views
+  cancel-in-progress: false
+
+jobs:
+  views:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Fetch repository traffic views
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views" \
+            | jq '{count, uniques, updated: now}' > json/repo_views.json
+          cat json/repo_views.json
+
+      - name: Commit views count
+        run: |
+          files="json/repo_views.json"
+          if [ -z "$(git status --porcelain -- $files)" ]; then
+            exit 0
+          fi
+          cp json/repo_views.json /tmp/repo_views.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "Update repository views count"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/repo_views.json json/repo_views.json
+            if [ -z "$(git status --porcelain -- $files)" ]; then
+              exit 0
+            fi
+            git add $files
+            git commit -m "Update repository views count" || exit 0
+          done

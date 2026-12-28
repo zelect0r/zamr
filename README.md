@@ -19,6 +19,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
 <sub>Download counts aggregate the latest release of each published module (GitHub release assets).</sub>
 
+
 [![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
 
 Browse the full, current module list on the live page:

@@ -92,7 +92,7 @@ def main():
     <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
     <stop offset="1" stop-opacity=".1"/>
   </linearGradient>
-  <clipPath id="r"><rect width="{total_w}" height="{HEIGHT}" rx="16" fill="#fff"/></clipPath>
+  <clipPath id="r"><rect width="{total_w}" height="{HEIGHT}" rx="1" fill="#fff"/></clipPath>
   <g clip-path="url(#r)">
     <rect width="{label_w}" height="{HEIGHT}" fill="{LABEL_BG}"/>
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>

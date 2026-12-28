@@ -3,7 +3,19 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
-**Live module index (search/sort/filter):** https://zelect0r.github.io/zamr/
+## Module overview
+
+**Live index:** https://zelect0r.github.io/zamr/
+
+Browse the full, current module list on the live page:
+- **Search & filter** by module name, category, keyword, author, or compatibility
+- **Sortable columns** for module, category, keywords, compatibility, WebUI, license, and VirusTotal
+- **VirusTotal results** per release (`detections/total`) with a direct VirusTotal report link
+- **Download & project links** for every module
+
+**Update schedule**
+- **Modules/index:** upstream GitHub/GitLab releases are checked automatically several times per hour; new versions usually appear within a few minutes after the index updates
+- **VirusTotal:** latest release URLs are scanned automatically once daily (`03:45 UTC`) and can also be triggered manually; results appear on the live page after `json/vt.json` is updated
 
 ## Add to MMRL
 
@@ -22,13 +34,6 @@ https://zelect0r.github.io/zamr/
 ```
 
 Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index from the base URL automatically.
-
-## Modules
-
-The full, up-to-date module list is available on the live page:
-
-- **Live index:** https://zelect0r.github.io/zamr/ (search, filter, sortable columns, download/VirusTotal links)
-- **Machine-readable index:** [`json/modules.json`](json/modules.json)
 
 ## Automatic updates
 

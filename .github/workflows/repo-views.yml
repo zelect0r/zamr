@@ -27,11 +27,13 @@ jobs:
         run: |
           set -euo pipefail
           TOKEN="${TRAFFIC_TOKEN:-$GITHUB_TOKEN}"
-          resp="$(curl -fsSL \
+          curl -fsSL \
             -H "Authorization: Bearer $TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views")"
-          echo "$resp" | jq '{count, uniques, updated: now}' > json/repo_views.json
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views" \
+            -o /tmp/traffic.json
+          python .github/repo_views.py --input /tmp/traffic.json --output json/repo_views.json
+          cat json/repo_views.json
           test -s json/repo_views.json || { echo "::error::repo_views.json was empty; aborting"; exit 1; }
           cat json/repo_views.json
 

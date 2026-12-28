@@ -214,8 +214,13 @@ jobs:
           FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
           FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
         run: |
+          # The keystore may contain only the private key (no certificate), so
+          # derive the public key from the private key instead of extracting a
+          # certificate. The signature step above already proved the private
+          # key is readable; this yields the matching public key reliably.
           openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
-            -clcerts -nokeys -out /tmp/feed-public.pem 2>/dev/null
+            -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
+          openssl pkey -in /tmp/feed-key.pem -pubout -out /tmp/feed-public.pem
           mkdir -p keys
           if [ ! -f keys/feed-public.pem ] || ! cmp -s /tmp/feed-public.pem keys/feed-public.pem; then
             cp /tmp/feed-public.pem keys/feed-public.pem
@@ -226,7 +231,7 @@ jobs:
             echo "::error::Module index signature does not match json/modules.json"
             exit 1
           fi
-          rm -f /tmp/feed.jks /tmp/feed-public.pem /tmp/modules.sig
+          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/feed-public.pem /tmp/modules.sig
 
       - name: Commit updated modules
         id: commit

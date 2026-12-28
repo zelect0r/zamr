@@ -29,7 +29,8 @@
     .refresh:hover { border-color:var(--accent); color:var(--accent); }
     .top-section { margin:0 0 26px; padding:18px 20px; background:color-mix(in srgb,var(--panel) 92%,transparent); border:1px solid var(--line); border-radius:14px; }
     .top-section h2 { margin:0 0 12px; font-size:1.25rem; }
-    .top10 { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:8px 22px; }
+    .top-section .muted { margin:0 0 12px; font-size:.9rem; color:var(--muted); }
+    .top10 { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px; }
     .top10 li { display:flex; align-items:center; gap:10px; min-width:0; }
     .rank { flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:#17233d; color:var(--accent2); font-size:.78rem; font-weight:700; display:inline-flex; align-items:center; justify-content:center; }
     .top10 .name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--text); text-decoration:none; }
@@ -85,7 +86,8 @@
     </section>
 
     <section aria-labelledby="top-heading" id="top-section" hidden>
-      <h2 id="top-heading">Top 10 downloads</h2>
+      <h2 id="top-heading">Downloads</h2>
+      <p class="muted">All modules ranked by GitHub release downloads.</p>
       <ol id="top-list" class="top10"></ol>
     </section>
 
@@ -261,7 +263,7 @@
       const entries = Object.entries(dl).map(([id, c]) => ({ id, c: Number(c) || 0 }));
       if (!entries.length) return;
       entries.sort((a,b) => b.c - a.c);
-      topListEl.innerHTML = entries.slice(0,10).map((e,i) => {
+      topListEl.innerHTML = entries.map((e,i) => {
         const m = all.find(x => x.id === e.id);
         const href = m?.homepage ? ` href="${escape(m.homepage)}"` : '';
         const name = m ? escape(m.name) : escape(e.id);

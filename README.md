@@ -8,8 +8,10 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 [![Update modules](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/update-modules.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=Update%20modules&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml)
 [![VirusTotal viruschecker](https://img.shields.io/github/actions/workflow/status/zelect0r/zamr/vt-scan.yml?style=for-the-badge&success_color=4db80f&labelColor=444D56&label=VirusTotal%20viruschecker&logo=github&cacheSeconds=600)](https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml)
 [![Total Views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzelect0r.github.io%2Fzamr%2Fjson%2Frepo_views.json&query=%24.total_views&label=Total%20Views&color=4db80f&style=for-the-badge&logo=github&labelColor=444D56&cacheSeconds=600&v=2)](https://github.com/zelect0r/zamr/)
+[![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzelect0r.github.io%2Fzamr%2Fjson%2Fdownloads.json&query=%24.total_downloads&label=Total%20downloads&color=4db80f&style=for-the-badge&logo=github&labelColor=444D56&cacheSeconds=600&v=2)](https://github.com/zelect0r/zamr/)
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
+<sub>Download counts aggregate the latest release of each published module (GitHub release assets).</sub>
 
 ---
 

@@ -141,10 +141,11 @@ def main():
         time.sleep(0.4)
 
     out = {"updated": int(time.time()), "downloads": results}
+    out["total_downloads"] = sum(results.values())
     (root / "json/downloads.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2) + "\n"
     )
-    print(f"wrote json/downloads.json with {len(results)} modules")
+    print(f"wrote json/downloads.json with {len(results)} modules, total_downloads={out['total_downloads']}")
     for e in errors:
         print(f"  warn: {e}", file=sys.stderr)
     return 0

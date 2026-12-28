@@ -116,9 +116,9 @@ def main():
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
     <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
   </g>
-  <g fill="{TEXT}" transform="translate({PADDING},{logo_y}) scale({LOGO_W / 16:.4f})">
-    <path d="{GH_LOGO}"/>
-  </g>
+  <svg x="{PADDING}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="0 0 16 16" aria-hidden="true">
+    <path fill="{TEXT}" d="{GH_LOGO}"/>
+  </svg>
   <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
     <text x="{PADDING + LOGO_W + LOGO_GAP}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>
     <text x="{total_w - PADDING}" y="{text_y}" text-anchor="end">{esc(value_upper)}</text>

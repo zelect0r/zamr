@@ -108,6 +108,7 @@
           </div>
         </div>
         <div class="toolbar-right">
+          <button id="toggle-top" class="refresh" type="button" aria-expanded="false">Downloads</button>
           <button id="export-csv" class="refresh" type="button">CSV</button>
           <button id="export-json" class="refresh" type="button">JSON</button>
           <button id="refresh" class="refresh" type="button">Refresh</button>
@@ -150,6 +151,7 @@
     const exportJsonEl = document.querySelector('#export-json');
     const topSection = document.querySelector('#top-section');
     const topListEl = document.querySelector('#top-list');
+    const toggleTopEl = document.querySelector('#toggle-top');
     const refreshEl = document.querySelector('#refresh');
     let indexUpdatedText = '';
     let vtUpdatedText = '';
@@ -269,7 +271,6 @@
         const name = m ? escape(m.name) : escape(e.id);
         return `<li><span class="rank">${i+1}</span><a class="name"${href} target="_blank" rel="noopener noreferrer">${name}</a><span class="dl">⬇ ${formatNumber(e.c)}</span></li>`;
       }).join('');
-      topSection.hidden = false;
     }
 
     const escape = (s) => asText(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -464,6 +465,12 @@
           qEl.addEventListener('input', render);
           catEl.addEventListener('change', render);
           compatEl.addEventListener('change', render);
+          toggleTopEl.addEventListener('click', () => {
+            const show = topSection.hidden;
+            topSection.hidden = !show;
+            toggleTopEl.setAttribute('aria-expanded', String(show));
+            toggleTopEl.textContent = show ? 'Hide downloads' : 'Downloads';
+          });
           exportCsvEl.addEventListener('click', () => {
             const head = ['id','name','author','version','updated','category','keywords','compat','webui','license','api','arch','download','homepage','vtStatus','vtDetections','vtUrl'];
             const lines = [head.join(',')].concat(all.map(m => [

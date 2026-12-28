@@ -135,8 +135,25 @@ def _gh_request(method: str, url: str, payload: dict, token: str):
             "User-Agent": "zamr-watchdog",
         },
     )
-    with urlopen(request, timeout=60) as response:
-        return json.load(response)
+    # Back off on rate limits (403/429); the API reports a retry-after
+    # time. Retry a few times before giving up on the request.
+    last_error = None
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=60) as response:
+                return json.load(response)
+        except HTTPError as e:
+            if e.code in (403, 429) and attempt < 2:
+                retry_after = e.headers.get("Retry-After")
+                try:
+                    delay = float(retry_after) if retry_after else 60.0
+                except (TypeError, ValueError):
+                    delay = 60.0
+                time.sleep(delay)
+                last_error = e
+                continue
+            raise
+    raise last_error
 
 
 def _open_watchdog_issues(repository: str, token: str) -> list:

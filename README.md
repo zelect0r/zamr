@@ -61,6 +61,7 @@ AlwaysStrong is tracked from its GitLab releases. Its three variants are publish
 
 Both OPCamera variants are tracked from [juliazero/OPCamera-8t-9r](https://github.com/juliazero/OPCamera-8t-9r) and [juliazero/OPCamera-6-6t](https://github.com/juliazero/OPCamera-6-6t) like the other GitHub projects: every new upstream release is synchronized automatically, so MMRL installs the ZIP directly from the upstream release.
 
+Additionally, a **weekly digest** is generated under `docs/weekly/<YYYY-WW>.md` (Mondays 08:00 UTC) and an **RSS feed** at `feed.xml` (Mondays 08:10 UTC). The landing page now also verifies the index signature ("signature verified") and offers a Downloads column plus statistics tiles.
 ## Adding a new module
 
 Each module lives in `modules/<id>/track.json` plus an auto-generated `update.json`. A minimal track looks like this:
@@ -117,6 +118,8 @@ Root modules modify system behavior. Create a full backup before installation an
 Licenses may differ between modules and are listed in their `track.json` and module metadata. Repository metadata is Apache-2.0 unless stated otherwise.
 
 ## Links
+[![Top contributors](https://img.shields.io/badge/Top%20contributors-View-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://github.com/zelect0r/zamr/graphs/contributors)
+
 
 - [Module index (JSON)](json/modules.json)
 - [VirusTotal results (JSON)](json/vt.json)

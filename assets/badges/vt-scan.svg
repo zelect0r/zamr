@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="35" viewBox="0 0 282 35" role="img" aria-label="VirusTotal viruschecker: passing">
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r"><rect width="282" height="35" rx="6" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="206" height="35" fill="#444d56"/>
+    <rect x="206" width="120" height="35" fill="#4db80f"/>
+    <rect width="282" height="35" fill="url(#s)"/>
+  </g>
+  <g fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
+    <text x="103.0" y="22">VirusTotal viruschecker</text>
+    <text x="266.0" y="22">passing</text>
+  </g>
+</svg>

@@ -3,18 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="zamr - current Android root modules for Magisk, KernelSU, APatch and MMRL.">
+  <meta name="description" content="zamr - live Android root module index for Magisk, KernelSU, APatch and MMRL.">
   <title>zamr · Android Modules Repository</title>
   <style>
-    :root { color-scheme:dark; --bg:#0b1020; --panel:#121a2d; --line:#263451; --text:#edf3ff; --muted:#aab7d0; --accent:#73a7ff; --accent2:#8cf0c5; }
-    * { box-sizing:border-box; } body { margin:0; background:radial-gradient(circle at top right,#1a315b 0,#0b1020 42rem); color:var(--text); font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif; }
-    main { width:min(1120px,calc(100% - 32px)); margin:auto; padding:72px 0 56px; } .eyebrow { color:var(--accent2); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
-    h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1; margin:14px 0 20px; letter-spacing:-.06em; } h2 { margin:0; font-size:1.35rem; } p { color:var(--muted); margin:0 0 18px; } .hero { max-width:780px; }
-    .actions { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 54px; } .button { display:inline-block; padding:11px 17px; border:1px solid var(--line); border-radius:10px; color:var(--text); text-decoration:none; font-weight:650; background:#17233d; } .button.primary { background:var(--accent); border-color:var(--accent); color:#081225; }
-    .info { display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:0 0 16px; } #release-status { color:var(--muted); font-size:.9rem; }
-    .modules { display:grid; grid-template-columns:repeat(auto-fit,minmax(265px,1fr)); gap:16px; } .module { display:flex; flex-direction:column; min-height:220px; background:color-mix(in srgb,var(--panel) 92%,transparent); border:1px solid var(--line); border-radius:14px; padding:20px; } .module h3 { font-size:1.12rem; line-height:1.25; margin:0 0 7px; } .version { color:var(--accent2); font-size:.9rem; font-weight:700; } .module p { font-size:.92rem; margin:12px 0; } .meta { color:var(--muted); font-size:.8rem; margin-top:auto; } .links { display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; align-items:center; } .links a { color:var(--text); text-decoration:none; font-weight:650; font-size:.9rem; } .links a.download { color:var(--accent2); } .links a.vt-clean { color:#8cf0c5; } .links a.vt-flagged { color:#ffb3bf; } .links a.vt-pending { color:var(--muted); }
-    .notice { color:var(--text); } .notice a { color:var(--accent2); }
-    .error { border:1px solid #a9576a; border-radius:12px; padding:18px; color:#ffd9df; background:#351b28; } footer { color:var(--muted); border-top:1px solid var(--line); margin-top:48px; padding-top:22px; font-size:.9rem; } @media (max-width:600px) { main { padding-top:44px; } }
+    :root { color-scheme:dark; --bg:#0b1020; --panel:#121a2d; --line:#263451; --text:#edf3ff; --muted:#aab7d0; --accent:#73a7ff; --accent2:#8cf0c5; --danger:#ffb3bf; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at top right,#1a315b 0,#0b1020 42rem); color:var(--text); font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; }
+    main { width:min(1400px,calc(100% - 32px)); margin:auto; padding:56px 0 48px; }
+    .eyebrow { color:var(--accent2); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    h1 { font-size:clamp(2.4rem,7vw,4.6rem); line-height:1; margin:14px 0 18px; letter-spacing:-.06em; }
+    p { color:var(--muted); margin:0 0 16px; }
+    .hero { max-width:860px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 34px; }
+    .button { display:inline-block; padding:11px 17px; border:1px solid var(--line); border-radius:10px; color:var(--text); text-decoration:none; font-weight:650; background:#17233d; }
+    .button.primary { background:var(--accent); border-color:var(--accent); color:#081225; }
+    .toolbar { display:flex; gap:12px; flex-wrap:wrap; align-items:end; justify-content:space-between; margin:0 0 14px; }
+    .toolbar-left { display:flex; gap:12px; flex-wrap:wrap; align-items:end; }
+    label { display:block; font-size:.8rem; color:var(--muted); margin-bottom:6px; }
+    input, select { background:#10192c; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; min-height:42px; }
+    input { min-width:min(360px,100vw - 64px); }
+    #status { color:var(--muted); font-size:.9rem; padding-bottom:10px; }
+    .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:14px; background:color-mix(in srgb,var(--panel) 92%,transparent); }
+    table { width:100%; border-collapse:collapse; min-width:1080px; }
+    th, td { padding:12px 12px; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { position:sticky; top:0; background:#141d32; font-size:.82rem; color:var(--muted); user-select:none; white-space:nowrap; }
+    th button { all:unset; cursor:pointer; color:inherit; font:inherit; font-weight:700; display:inline-flex; gap:6px; align-items:center; }
+    th button:hover { color:var(--text); }
+    th .dir { color:var(--accent2); min-width:10px; display:inline-block; }
+    tr:hover td { background:#16213a; }
+    td.module .name { color:var(--text); font-weight:700; text-decoration:none; }
+    td.module .name:hover { color:var(--accent); }
+    td.module .meta { display:block; color:var(--muted); font-size:.78rem; margin-top:4px; }
+    td.keywords { color:var(--muted); font-size:.88rem; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); font-size:.76rem; white-space:nowrap; }
+    .pill.yes { color:var(--accent2); border-color:#2f5f57; background:#112b2a; }
+    .links { display:flex; gap:10px; flex-wrap:wrap; }
+    .links a { color:var(--text); text-decoration:none; font-weight:650; white-space:nowrap; }
+    .links a.download { color:var(--accent2); }
+    .links a.vt-clean { color:var(--accent2); }
+    .links a.vt-flagged { color:var(--danger); }
+    .links a.vt-pending { color:var(--muted); }
+    .empty, .error { padding:20px; color:var(--muted); }
+    .error { color:#ffd9df; background:#351b28; border:1px solid #a9576a; border-radius:12px; }
+    footer { color:var(--muted); border-top:1px solid var(--line); margin-top:28px; padding-top:22px; font-size:.9rem; }
+    @media (max-width:700px) { main { padding-top:36px; } input { min-width:100%; width:100%; } .toolbar-left { width:100%; } }
   </style>
 </head>
 <body>
@@ -22,99 +54,285 @@
     <section class="hero">
       <div class="eyebrow">Android Modules Repository</div>
       <h1>zamr</h1>
-      <p>Current root modules for Magisk, KernelSU, APatch and MMRL. The list and the download links are loaded directly from the published release index. Each release has a VirusTotal link (by file hash when available, otherwise by download URL) so you can check the file on demand.</p>
-      <div class="actions"><a class="button primary" href="https://zelect0r.github.io/zamr/">MMRL repository</a><a class="button" href="app/">zamrm App</a><a class="button" href="https://github.com/zelect0r/zamr">Source code on GitHub</a><a class="button" href="json/modules.json">Module index (JSON)</a></div>
+      <p>Live module index for Magisk, KernelSU, APatch and MMRL. Data is loaded directly from the published index and can be searched and sorted.</p>
+      <div class="actions">
+        <a class="button primary" href="https://zelect0r.github.io/zamr/">MMRL repository</a>
+        <a class="button" href="https://github.com/zelect0r/zamr">Source on GitHub</a>
+        <a class="button" href="json/modules.json">Index (JSON)</a>
+      </div>
     </section>
-    <section aria-labelledby="releases-heading">
-      <div class="info"><h2 id="releases-heading">Latest releases</h2><span id="release-status" role="status">Loading releases …</span></div>
-      <div id="modules" class="modules" aria-live="polite"></div>
+
+    <section aria-labelledby="modules-heading">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <div>
+            <label for="q">Search</label>
+            <input id="q" type="search" placeholder="Module, category, keyword, author..." autocomplete="off">
+          </div>
+          <div>
+            <label for="category">Category</label>
+            <select id="category"><option value="">All categories</option></select>
+          </div>
+        </div>
+        <div id="status" role="status">Loading index…</div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><button data-sort="name" type="button">Module <span class="dir"></span></button></th>
+              <th><button data-sort="category" type="button">Category <span class="dir"></span></button></th>
+              <th><button data-sort="keywords" type="button">Keywords <span class="dir"></span></button></th>
+              <th><button data-sort="compat" type="button">Compatibility <span class="dir"></span></button></th>
+              <th><button data-sort="webui" type="button">WebUI <span class="dir"></span></button></th>
+              <th><button data-sort="license" type="button">License <span class="dir"></span></button></th>
+              <th><button data-sort="vt" type="button">VirusTotal <span class="dir"></span></button></th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody id="rows">
+            <tr><td colspan="8" class="empty">Loading modules…</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
-    <footer>Release data is synchronized hourly with the upstream releases. Root modules modify your system: please create a backup first.</footer>
+
+    <footer>Release data is synchronized automatically from upstream releases. Root modules modify your system: create a backup first.</footer>
   </main>
   <script>
-    const modulesElement = document.querySelector('#modules');
-    const statusElement = document.querySelector('#release-status');
-    const asText = value => value == null ? '' : String(value);
-    const formatDate = timestamp => timestamp ? new Intl.DateTimeFormat('en-US', { dateStyle: 'medium' }).format(new Date(timestamp * 1000)) : '';
-    const externalLink = (label, url, className = '') => {
-      const anchor = document.createElement('a'); anchor.textContent = label; anchor.href = url; anchor.className = className;
-      anchor.target = '_blank'; anchor.rel = 'noopener noreferrer'; return anchor;
+    const rowsEl = document.querySelector('#rows');
+    const statusEl = document.querySelector('#status');
+    const qEl = document.querySelector('#q');
+    const catEl = document.querySelector('#category');
+    const asText = (v) => v == null ? '' : String(v);
+    const lower = (v) => asText(v).toLowerCase();
+    const keywordsMap = {
+      'music-morphe':'YouTube Music, Revanced, Morphe',
+      'youtube-morphe':'YouTube, Revanced, Morphe',
+      'opcamera_6_6t':'OnePlus 6/6T, OxygenOS camera',
+      'opcamera_8t_9r':'OnePlus 8T/9R, OxygenOS camera',
+      'bindhosts':'systemless hosts, adblock, DNS/hosts',
+      'ihateads':'DNS/HTTPS block, firewall, WireGuard, adblock',
+      'stevenblock':'adblock, host lists, WebUI',
+      'acc':'battery charging, limits, temperature, WebUI',
+      'cpu-screenoff':'CPU cores, screen-off, battery',
+      'frosty':'GMS freeze, Doze, battery, WebUI',
+      'hypercool':'heat, battery, kernel tweaks, WebUI',
+      'smart-bypass-charging':'bypass charging, battery, WebUI',
+      'hyperunlocked':'Xiaomi/HyperOS, features, spoofing, WebUI',
+      'ios-emoji':'iOS emoji, font',
+      'livebootmodule':'boot animation, verbose',
+      'integrity-box':'Play Integrity, compatibility, WebUI',
+      'alwaysstrong':'Play Integrity, keybox, TEESimulator+PIF',
+      'alwaysstrong-inject':'Play Integrity, hardware attestation, inject',
+      'alwaysstrong-nopif':'Play Integrity, hardware attestation, lite',
+      'oh_my_keymint':'KeyMint/keystore spoof',
+      'playintegrityfix':'Play Integrity, inject fix',
+      'playintegrityfork':'Play Integrity, device verdict, fork',
+      'rkp-mfr-auto':'RKP, keybox manufacturer, props',
+      'specter':'Play Integrity, root hiding, WebUI',
+      'teesimulator':'TEE/key attestation, simulation',
+      'teesimulator-rs':'TEE/key attestation, Rust',
+      'tricky-addon-target-list':'TrickyStore, target.txt, WebUI',
+      'tricky-addon-enhanced':'TrickyStore, keybox, security patch, WebUI',
+      'tricky-store':'keystore, TrickyStore',
+      'tricky_store':'keystore, TrickyStore, OSS',
+      'lkm4ctr':'kernel module, Docker, arm64 GKI',
+      'magic_mount_rs':'Magic Mount, metamodule',
+      'resusfs':'SuSFS, hiding, WebUI',
+      'susfs4ksu':'SuSFS, root hiding, KernelSU',
+      'adblocker':'adblock, trackers, privacy',
+      'big_brother':'privacy, anti-tracking',
+      'hma_oss_zygisk':'Hide My Applist, app hiding, Zygisk',
+      'mmfu':'mount mask, userspace, Zygisk, WebUI',
+      'zygisk-assistant':'root hiding, Zygisk assistant',
+      'asb':'system boost, performance, WebUI',
+      'altdb':'alt DB, utility',
+      'android_luks_mounter':'LUKS, encrypted images, mount',
+      'ashlooper':'bootloop protection, recovery, WebUI',
+      'auriya':'utility, tweaks',
+      'copg':'spoofing, device/CPU/GPU/GPS, FPS, WebUI',
+      'dt2w-fix':'double-tap-to-wake, OnePlus 8T',
+      'gms-optimizer-reborn':'GMS Doze, battery, optimization',
+      'hybrid_mount':'mount, metamodule, WebUI',
+      'hyperos-torch-hold':'HyperOS, flashlight, power button',
+      'imgdrive':'image mount, drives',
+      'kernelsu-tailscaled':'Tailscale, VPN, WebUI',
+      'lmk-controller':'LMK tuning, RAM, WebUI',
+      'msd':'mass storage device, USB',
+      'ospl-fix':'OTA, security patch level, WebUI',
+      'shellscaled':'shell, scaling, utility',
+      'sidewire':'ADB/wireless, Sidewire',
+      'ssmcp-magisk':'SSMCP, MCP server',
+      'tailscale-bindhosts':'Tailscale, bindhosts',
+      'termuxsu':'Termux, su, root shell',
+      'yetanotherbootloopprotector':'bootloop protection, SystemUI, recovery, WebUI',
+      'zygisk-detach':'Play Store, app detach, Zygisk',
+      'vector':'LSPosed/Xposed, mod framework',
+      'meowzygisk':'Zygisk, ReZygisk-based',
+      'neozygisk':'Zygisk implementation',
+      'nyazygoisk':'Zygisk implementation, WebUI',
+      'rezygisk':'Zygisk implementation',
+      'yukizygisk':'Zygisk implementation, WebUI',
+      'fusehide':'Zygisk, hide/mount',
+      'sui':'Zygisk, root API (Shizuku-like)',
+      'zygisk-next':'Zygisk implementation'
     };
-    const vtUrl = (release) => {
+
+    let all = [];
+    let sortKey = 'name';
+    let sortDir = 1;
+
+    const escape = (s) => asText(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const compatOf = (m) => {
+      const cats = Array.isArray(m.categories) ? m.categories : [];
+      const vals = ['Magisk','KernelSU','APatch'].filter(x => cats.includes(x));
+      return vals.length ? vals.join(', ') : 'Not tagged';
+    };
+    const webUiOf = (m) => Boolean(m?.features?.webroot) || (Array.isArray(m.categories) && m.categories.includes('WebUI')) || (Array.isArray(m.permissions) && m.permissions.some(p => asText(p).includes('WEBUI')));
+    const keywordsOf = (m) => keywordsMap[m.id] || asText(m.description).replace(/\s+/g,' ').trim().slice(0, 72);
+    const vtGuiUrl = (release) => {
       const zip = asText(release?.zipUrl).trim();
       if (zip) {
         const bytes = new TextEncoder().encode(zip);
         let bin = ''; for (const b of bytes) bin += String.fromCharCode(b);
-        const id = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/,'');
+        const id = btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
         return `https://www.virustotal.com/gui/url/${id}`;
       }
-      const sha = asText(release?.sha256).trim().toLowerCase();
+      const sha = lower(release?.sha256).trim();
       if (/^[a-f0-9]{64}$/.test(sha)) return `https://www.virustotal.com/gui/file/${sha}`;
       return '';
     };
-    function renderModule(module) {
-      const release = module.versions?.[0];
-      if (!release?.zipUrl) return;
-      const card = document.createElement('article'); card.className = 'module';
-      const heading = document.createElement('h3'); heading.textContent = asText(module.name || module.id);
-      const version = document.createElement('div'); version.className = 'version'; version.textContent = asText(release.version || module.version || 'Latest version');
-      const description = document.createElement('p'); description.textContent = asText(module.description || 'No description available.');
-      const meta = document.createElement('div'); meta.className = 'meta'; meta.textContent = [module.author, formatDate(release.timestamp || module.added)].filter(Boolean).join(' · ');
-      const links = document.createElement('div'); links.className = 'links'; links.append(externalLink('Download', release.zipUrl, 'download'));
-      const vt = vtUrl(release);
-      if (vt) {
-        const vtLink = externalLink('VirusTotal', vt);
-        vtLink.dataset.vtUrl = asText(release?.zipUrl).trim();
-        links.append(vtLink);
-      }
-      if (module.homepage) links.append(externalLink('Project', module.homepage));
-      card.append(heading, version, description, meta, links); modulesElement.append(card);
-    }
-    const applyVtResults = (results) => {
-      for (const link of modulesElement.querySelectorAll('a[data-vt-url]')) {
-        const info = results?.[link.dataset.vtUrl];
-        if (!info) continue;
-        const stats = info.stats || {};
-        const total = Number(stats.total || 0);
-        const malicious = Number(stats.malicious || 0) + Number(stats.suspicious || 0);
-        if (total > 0) {
-          link.textContent = `VirusTotal ${malicious}/${total}`;
-          link.title = `malicious ${stats.malicious||0}, suspicious ${stats.suspicious||0}, harmless ${stats.harmless||0}, undetected ${stats.undetected||0}`;
-          link.className = malicious > 0 ? 'vt-flagged' : 'vt-clean';
-        } else if (info.status === 'pending') {
-          link.textContent = 'VirusTotal pending';
-          link.className = 'vt-pending';
+
+    function decorateWithVt(mods, results) {
+      for (const m of mods) {
+        const r = m.release || {};
+        const info = results?.[r.zipUrl] || null;
+        m.vt = { status: 'unknown', label: 'VirusTotal', className: 'vt-pending', url: vtGuiUrl(r), sort: -1 };
+        if (info) {
+          const stats = info.stats || {};
+          const total = Number(stats.total || 0);
+          const bad = Number(stats.malicious || 0) + Number(stats.suspicious || 0);
+          if (info.url) m.vt.url = info.url;
+          if (total > 0) {
+            m.vt = { status: bad > 0 ? 'flagged' : 'clean', label: `VT ${bad}/${total}`, className: bad > 0 ? 'vt-flagged' : 'vt-clean', url: m.vt.url, sort: bad * 100000 + total };
+          } else if (info.status === 'pending') {
+            m.vt = { status: 'pending', label: 'VT pending', className: 'vt-pending', url: m.vt.url, sort: -1 };
+          }
         }
-        if (info.url) link.href = info.url;
       }
-    };
-    async function loadVtResults() {
+    }
+
+    function render() {
+      const q = lower(qEl.value).trim();
+      const cat = catEl.value;
+      let items = all.filter(m => {
+        if (cat && m.category !== cat) return false;
+        if (!q) return true;
+        return m.search.includes(q);
+      });
+      items.sort((a,b) => {
+        let av = a[sortKey], bv = b[sortKey];
+        if (sortKey === 'webui') { av = a.webui ? 1 : 0; bv = b.webui ? 1 : 0; }
+        if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * sortDir;
+        return asText(av).localeCompare(asText(bv), 'en', {sensitivity:'base'}) * sortDir;
+      });
+
+      for (const btn of document.querySelectorAll('th button[data-sort]')) {
+        const dir = btn.querySelector('.dir');
+        dir.textContent = btn.dataset.sort === sortKey ? (sortDir === 1 ? '▲' : '▼') : '';
+      }
+
+      if (!items.length) {
+        rowsEl.innerHTML = '<tr><td colspan="8" class="empty">No modules match the current filter.</td></tr>';
+      } else {
+        rowsEl.innerHTML = items.map(m => {
+          const name = escape(m.name);
+          const home = escape(m.homepage);
+          const meta = [m.author, m.version].filter(Boolean).map(escape).join(' · ');
+          const compat = escape(m.compat);
+          const webui = m.webui ? '<span class="pill yes">Yes</span>' : '<span class="pill">No</span>';
+          const vt = m.vt.url ? `<a class="${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer">${escape(m.vt.label)}</a>` : '<span class="pill">—</span>';
+          const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
+          const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
+          return `<tr>
+            <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
+            <td>${escape(m.category)}</td>
+            <td class="keywords">${escape(m.keywords)}</td>
+            <td>${compat}</td>
+            <td>${webui}</td>
+            <td>${escape(m.license)}</td>
+            <td>${vt}</td>
+            <td><div class="links">${dl}${proj}</div></td>
+          </tr>`;
+        }).join('');
+      }
+      statusEl.textContent = `${items.length} / ${all.length} modules shown`;
+    }
+
+    async function load() {
       try {
-        const response = await fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' });
-        if (!response.ok) return;
-        const payload = await response.json();
-        applyVtResults(payload.results || {});
-        if (payload.updated) {
-          statusElement.textContent += ` · VT ${formatDate(payload.updated) || 'updated'}`;
+        const [idxRes, vtRes] = await Promise.all([
+          fetch(`json/modules.json?v=${Date.now()}`, { cache: 'no-store' }),
+          fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null)
+        ]);
+        if (!idxRes.ok) throw new Error(`HTTP ${idxRes.status}`);
+        const index = await idxRes.json();
+        const vtPayload = vtRes && vtRes.ok ? await vtRes.json().catch(() => ({})) : {};
+        const vtResults = vtPayload.results || {};
+
+        all = (index.modules || []).map(m => {
+          const release = (m.versions && m.versions[0]) || {};
+          const category = asText(m.category || 'Uncategorized');
+          const keywords = keywordsOf(m);
+          const compat = compatOf(m);
+          const webui = webUiOf(m);
+          const item = {
+            id: asText(m.id),
+            name: asText(m.name || m.id),
+            author: asText(m.author),
+            version: asText(release.version || m.version),
+            description: asText(m.description),
+            homepage: asText(m.homepage || m.track?.source),
+            download: asText(release.zipUrl),
+            category,
+            keywords,
+            compat,
+            webui,
+            license: asText(m.license || '—'),
+            release,
+            vt: { status: 'unknown', label: 'VirusTotal', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
+            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, ...(m.categories||[])].join(' '))
+          };
+          return item;
+        });
+        decorateWithVt(all, vtResults);
+
+        const categories = [...new Set(all.map(m => m.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en'));
+        for (const c of categories) {
+          const opt = document.createElement('option');
+          opt.value = c; opt.textContent = c; catEl.append(opt);
         }
-      } catch (_) { /* optional */ }
-    }
-    async function loadReleases() {
-      try {
-        // Avoid showing a stale Pages/browser cache after a fresh index deployment.
-        const response = await fetch(`json/modules.json?v=${Date.now()}`, { cache: 'no-store' });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const index = await response.json();
-        const modules = [...(index.modules || [])].sort((a, b) => asText(a.name).localeCompare(asText(b.name), 'en'));
-        modules.forEach(renderModule);
-        statusElement.textContent = `${modules.length} modules · index updated ${formatDate(index.metadata?.timestamp) || 'just now'}`;
-        loadVtResults();
-      } catch (_) {
-        modulesElement.innerHTML = '<p class="error">The release index could not be loaded right now. Please try again later or open the JSON index directly.</p>';
-        statusElement.textContent = 'Release index unavailable';
+
+        for (const btn of document.querySelectorAll('th button[data-sort]')) {
+          btn.addEventListener('click', () => {
+            const key = btn.dataset.sort;
+            if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = key === 'vt' ? -1 : 1; }
+            render();
+          });
+        }
+        qEl.addEventListener('input', render);
+        catEl.addEventListener('change', render);
+        render();
+        const updated = index.metadata?.timestamp ? new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date(index.metadata.timestamp*1000)) : 'just now';
+        const vtUpdated = vtPayload.updated ? new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date(vtPayload.updated*1000)) : null;
+        statusEl.textContent = `${all.length} modules · index updated ${updated}${vtUpdated ? ` · VT ${vtUpdated}` : ''}`;
+      } catch (e) {
+        rowsEl.innerHTML = '<tr><td colspan="8" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
+        statusEl.textContent = 'Index unavailable';
       }
     }
-    loadReleases();
+    load();
   </script>
 </body>
 </html>

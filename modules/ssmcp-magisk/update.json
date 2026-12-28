@@ -3,6 +3,24 @@
   "timestamp": 1798379592.0,
   "versions": [
     {
+      "timestamp": 1798458266,
+      "version": "v0.30.74",
+      "versionCode": 3074,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP 0.30.74\n\n- **MCP 会话稳定性修复**：将 `src/proxy/shell.rs` 的会话空闲回收超时（`IDLE_TIMEOUT`）从 5 分钟对齐至 60 分钟（与中继 `ROOT_SESSION_IDLE` 一致），修复空闲超过 5 分钟后返回 `404` 导致客户端报 `MCP session with server terminated` 的问题。\n- **单用户会话上限与淘汰**：将单用户 `SESSION_LIMIT` 从 `64` 提升至 `256`，达到上限时优先淘汰最久未活跃且未加锁的空闲会话，避免多会话/定时任务并发时直接触发 `503`。\n",
+      "size": 7658418,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798455358,
+      "version": "v0.30.73",
+      "versionCode": 3073,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.73/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP 0.30.73\n\n- **Android WebUI**：将 `src/client/android-menu.html` 切换为极客克制暗色单色风格，去除渐变投影、装饰性图标与胶囊标签，改用 1px 细分割线、小圆角、等宽延迟与顶部细激活线。\n- **配置默认项与文档迁移**：将 `src/client/android.rs` 默认写入的配置键、全部文档/示例、`packaging/magisk/src/ssmcp/defaults/config.toml`、`packaging/omarchy/ConfigSyntax.js` 中的已弃用 `publisher_name` 统一迁移为 `prefix`（`prefix = \"${HOSTNAME}\"` 或 `prefix = \"/<device>\"`）。\n- **Magisk 模块文档**：新增 `packaging/magisk/README.zh-CN.md` 并更新模块元数据与徽章。\n",
+      "size": 7655290,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798379592,
       "version": "v0.30.72",
       "versionCode": 3072,
@@ -686,17 +704,8 @@
       "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.41 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
       "size": 9149310,
       "prerelease": false
-    },
-    {
-      "timestamp": 1795615199,
-      "version": "kernelsu-v0.10.40",
-      "versionCode": 1040,
-      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/kernelsu-v0.10.40/ssmcp-magisk-arm64.zip",
-      "changelog": "适用于 Android 8 及以上版本的 arm64 设备。从模块管理器刷入 `ssmcp-magisk-arm64.zip`，按引导设置账号和中继，并在设备上确认 root 授权。完成配置后，设备会在每次开机后启动终端会话。\n\n日常使用时，从 KernelSU WebUI 打开终端。点屏幕输入，按 Tab 补全，用标签栏切换会话。在黑色终端区域双指捏合可调整字号，重新打开后会记住。模块的 Action 使用音量键查看状态或启动服务。\n\n已在 PHK110（Android 16，KernelSU 3.3.1）安装验证。此 Android 模块的版本为 v0.10.40，versionCode 为 1040。\n\nSHA-256 `ba852c558285e59f7f303dae4b7dd7d188c2c39ce835144639ae82fb94c62341`\n",
-      "size": 9129808,
-      "prerelease": false
     }
   ],
-  "version": "v0.30.72",
-  "versionCode": 3072
+  "version": "v0.30.74",
+  "versionCode": 3074
 }

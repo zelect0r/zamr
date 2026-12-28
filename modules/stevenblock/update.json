@@ -1,7 +1,16 @@
 {
   "id": "stevenblock",
-  "timestamp": 1797927155.0,
+  "timestamp": 1798448539.0,
   "versions": [
+    {
+      "timestamp": 1798448539,
+      "version": "v5.0",
+      "versionCode": 5000,
+      "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v5.0/StevenBlock.zip",
+      "changelog": "# 🛡️ StevenBlock v5.0\n\nv5.0 brings a WebUI written from scratch, a website with a live demo, and a long list of fixes that make every existing feature more reliable. Your lists, rules and settings are carried over automatically.\n\n## 🚀 Highlights\n\n- 🖥️ **A completely new WebUI** — five tabs, a first screen that says in plain words whether you're protected, and every feature two taps away.\n- 🕘 **History & Undo works for everyone** — setups were only saved while a timed rule existed. Now every change is saved, as it was always meant to be.\n- 🧪 **Trials switch back on time** — a list trial now reliably ends by itself, even when no other timer is running.\n- 🌍 **A website** — with the real WebUI as a live demo.\n\n## 🖥️ New WebUI\n\n- 🧭 **🏠 Home, 📋 Lists, 🧩 Rules, 🧰 Tools and ⚙️ Settings** replace the single long page. Phones get a bar at the bottom, tablets and wide windows a sidebar.\n- 🛡️ **An honest headline.** *You're protected*, *Taking a break*, *Almost there* or *Not protected* — with the reason and the button that fixes it.\n- 📊 The main card shows where the blocked domains come from: main list, add-ons and your own rules.\n- ◀️ Android's back gesture closes a dialog first and then goes back a page, instead of leaving the WebUI.\n- 🧰 The Block Recorder, Protection Test, Speed Test, Health check, Family Mode, Profiles, History, Backup and Logs each have their own page.\n- 🎨 Dark, light or the system's theme. All text meets the WCAG AA contrast level, touch targets are large, and the layout fits screens from 320 px up.\n- 📥 One call loads the first screen instead of several, logs are only read while you look at them, and progress checks slow down on slow phones.\n- 🪶 Animations stay short, follow the system's reduced motion setting and are cut down further on phones with little memory.\n- 🔒 In a browser, a strict content security policy blocks everything that isn't part of the module.\n\n## 🌍 Website\n\n- 🚀 A page that explains StevenBlock, compares the lists and helps you install it — no cookies, no requests to other servers.\n- 📱 The live demo is the real WebUI with simulated data, so you can try it before you install anything.\n\n## 🐛 Fixed\n\n- 🕘 History and undo saved nothing unless a timed rule existed.\n- 🧪 A list trial could stay active after its time was up.\n- 💾 Profiles without add-ons were lost when a backup was restored.\n- ↩️ When an undo or a restore failed halfway, some settings stayed changed. Now everything goes back to how it was.\n- 🧯 A Connectivity Guard rollback brings back the previous lists, setup and trial too, not only the hosts file.\n- 🩹 Removing a block rule while a fix pack was on could leave a domain blocked that the pack lets through.\n- 🔐 Two commands at the same moment could both get past the lock.\n- 🧾 Unusual characters in a name or an address could break the answer to the WebUI.\n- ✖️ Cancelling a task right after it started was ignored.\n- 🧩 Modules that don't mount anything are no longer reported as a conflict.\n- 📊 A failed refresh no longer wipes the last known entry count and date of a list.\n- 💻 On x86 and x86_64 devices and emulators, the installation often ended with “Unknown list”, because Magisk’s BusyBox crashes on some text patterns there. StevenBlock avoids those patterns now.\n- 🧪 The built-in self-test reported false errors on some devices.\n\n## ⚡ Faster and lighter\n\n- ⏱️ The timer only runs while something is scheduled, and stops right after the last event.\n- 🎬 The Block Recorder no longer reserves 4 MB of memory for every recorded connection.\n- 🌐 A download that crawls ends after about 15 minutes instead of blocking everything else, and an offline phone stops a refresh early.\n- 🔄 Automatic updates wait quietly while the phone is offline.\n\n## 🛟 More reliable\n\n- 📥 If the first download fails, StevenBlock retries every 30 minutes while the phone is on, not only a few times after a boot.\n- ☕ If the Android helper fails once, StevenBlock tries it again after 10 minutes instead of using the slower fallback until the next reboot.\n- 👨‍👩‍👧 Family Mode looks up the SafeSearch addresses again after an hour when a lookup failed.\n- 🔑 The local server only accepts `POST` requests.\n\n## 🧹 Removed\n\n- 🗑️ The old WebUI and every file it needed.\n- 📦 The installed module no longer keeps the readme, changelog and sources on your phone.\n\n## 💻 Command line\n\n- ➕ `bundle <command,command,…>` returns several read-only answers in one call, for example `bundle status,rules`.\n- ✅ Every other command and JSON field works as before.\n\n## ⬆️ Upgrading\n\n- ♻️ Everything is kept: main list, add-ons, custom lists, domain rules, profiles and settings. Nothing is downloaded again.\n- 🔁 Reboot once after installing the update.\n",
+      "size": 232781,
+      "prerelease": false
+    },
     {
       "timestamp": 1797927155,
       "version": "v4.0",
@@ -40,6 +49,6 @@
       "prerelease": false
     }
   ],
-  "version": "v4.0",
-  "versionCode": 4000
+  "version": "v5.0",
+  "versionCode": 5000
 }

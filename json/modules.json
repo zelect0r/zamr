@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798440643.4322908
+    "timestamp": 1798458401.4557822
   },
   "modules": [
     {
@@ -5405,8 +5405,8 @@
     {
       "id": "android_luks_mounter",
       "name": "Android LUKS Mounter",
-      "version": "v1.5.91",
-      "versionCode": 1591,
+      "version": "v1.5.92",
+      "versionCode": 1592,
       "author": "Rex Ackermann",
       "description": "Professional storage management for LUKS and plain drives on Android. Supports auto-mounting, Termux integration, and more.",
       "added": 1794104428,
@@ -5443,6 +5443,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/android_luks_mounter/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798450309,
+          "version": "v1.5.92",
+          "versionCode": 1592,
+          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.92/android-luks-mounter-v1.5.92.zip",
+          "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: e5296a849305e01f06b51c1f525c6b69183ba502a72d98ef9159d133e3a2f5f6  android-luks-mounter-v1.5.92.zip\n",
+          "size": 47641,
+          "prerelease": false
+        },
         {
           "timestamp": 1797842218,
           "version": "v1.5.91",
@@ -6982,8 +6991,8 @@
     {
       "id": "stevenblock",
       "name": "StevenBlock",
-      "version": "v4.0",
-      "versionCode": 4000,
+      "version": "v5.0",
+      "versionCode": 5000,
       "author": "mikropsoft",
       "description": "Systemless ad blocker with 7 curated lists, add-ons, live apply, WebUI, health check and automatic rollback",
       "added": 1795067069,
@@ -7005,7 +7014,7 @@
         "https://raw.githubusercontent.com/mikropsoft/StevenBlock/refs/heads/main/assets/cover.png"
       ],
       "support": "https://github.com/mikropsoft/StevenBlock/issues",
-      "size": 539843,
+      "size": 232781,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -7027,6 +7036,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/stevenblock/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798448539,
+          "version": "v5.0",
+          "versionCode": 5000,
+          "zipUrl": "https://github.com/mikropsoft/StevenBlock/releases/download/v5.0/StevenBlock.zip",
+          "changelog": "# 🛡️ StevenBlock v5.0\n\nv5.0 brings a WebUI written from scratch, a website with a live demo, and a long list of fixes that make every existing feature more reliable. Your lists, rules and settings are carried over automatically.\n\n## 🚀 Highlights\n\n- 🖥️ **A completely new WebUI** — five tabs, a first screen that says in plain words whether you're protected, and every feature two taps away.\n- 🕘 **History & Undo works for everyone** — setups were only saved while a timed rule existed. Now every change is saved, as it was always meant to be.\n- 🧪 **Trials switch back on time** — a list trial now reliably ends by itself, even when no other timer is running.\n- 🌍 **A website** — with the real WebUI as a live demo.\n\n## 🖥️ New WebUI\n\n- 🧭 **🏠 Home, 📋 Lists, 🧩 Rules, 🧰 Tools and ⚙️ Settings** replace the single long page. Phones get a bar at the bottom, tablets and wide windows a sidebar.\n- 🛡️ **An honest headline.** *You're protected*, *Taking a break*, *Almost there* or *Not protected* — with the reason and the button that fixes it.\n- 📊 The main card shows where the blocked domains come from: main list, add-ons and your own rules.\n- ◀️ Android's back gesture closes a dialog first and then goes back a page, instead of leaving the WebUI.\n- 🧰 The Block Recorder, Protection Test, Speed Test, Health check, Family Mode, Profiles, History, Backup and Logs each have their own page.\n- 🎨 Dark, light or the system's theme. All text meets the WCAG AA contrast level, touch targets are large, and the layout fits screens from 320 px up.\n- 📥 One call loads the first screen instead of several, logs are only read while you look at them, and progress checks slow down on slow phones.\n- 🪶 Animations stay short, follow the system's reduced motion setting and are cut down further on phones with little memory.\n- 🔒 In a browser, a strict content security policy blocks everything that isn't part of the module.\n\n## 🌍 Website\n\n- 🚀 A page that explains StevenBlock, compares the lists and helps you install it — no cookies, no requests to other servers.\n- 📱 The live demo is the real WebUI with simulated data, so you can try it before you install anything.\n\n## 🐛 Fixed\n\n- 🕘 History and undo saved nothing unless a timed rule existed.\n- 🧪 A list trial could stay active after its time was up.\n- 💾 Profiles without add-ons were lost when a backup was restored.\n- ↩️ When an undo or a restore failed halfway, some settings stayed changed. Now everything goes back to how it was.\n- 🧯 A Connectivity Guard rollback brings back the previous lists, setup and trial too, not only the hosts file.\n- 🩹 Removing a block rule while a fix pack was on could leave a domain blocked that the pack lets through.\n- 🔐 Two commands at the same moment could both get past the lock.\n- 🧾 Unusual characters in a name or an address could break the answer to the WebUI.\n- ✖️ Cancelling a task right after it started was ignored.\n- 🧩 Modules that don't mount anything are no longer reported as a conflict.\n- 📊 A failed refresh no longer wipes the last known entry count and date of a list.\n- 💻 On x86 and x86_64 devices and emulators, the installation often ended with “Unknown list”, because Magisk’s BusyBox crashes on some text patterns there. StevenBlock avoids those patterns now.\n- 🧪 The built-in self-test reported false errors on some devices.\n\n## ⚡ Faster and lighter\n\n- ⏱️ The timer only runs while something is scheduled, and stops right after the last event.\n- 🎬 The Block Recorder no longer reserves 4 MB of memory for every recorded connection.\n- 🌐 A download that crawls ends after about 15 minutes instead of blocking everything else, and an offline phone stops a refresh early.\n- 🔄 Automatic updates wait quietly while the phone is offline.\n\n## 🛟 More reliable\n\n- 📥 If the first download fails, StevenBlock retries every 30 minutes while the phone is on, not only a few times after a boot.\n- ☕ If the Android helper fails once, StevenBlock tries it again after 10 minutes instead of using the slower fallback until the next reboot.\n- 👨‍👩‍👧 Family Mode looks up the SafeSearch addresses again after an hour when a lookup failed.\n- 🔑 The local server only accepts `POST` requests.\n\n## 🧹 Removed\n\n- 🗑️ The old WebUI and every file it needed.\n- 📦 The installed module no longer keeps the readme, changelog and sources on your phone.\n\n## 💻 Command line\n\n- ➕ `bundle <command,command,…>` returns several read-only answers in one call, for example `bundle status,rules`.\n- ✅ Every other command and JSON field works as before.\n\n## ⬆️ Upgrading\n\n- ♻️ Everything is kept: main list, add-ons, custom lists, domain rules, profiles and settings. Nothing is downloaded again.\n- 🔁 Reboot once after installing the update.\n",
+          "size": 232781,
+          "prerelease": false
+        },
         {
           "timestamp": 1797927155,
           "version": "v4.0",
@@ -11165,8 +11183,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.30.72",
-      "versionCode": 3072,
+      "version": "v0.30.74",
+      "versionCode": 3074,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -11180,7 +11198,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 7655361,
+      "size": 7658418,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -11197,6 +11215,24 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798458266,
+          "version": "v0.30.74",
+          "versionCode": 3074,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip",
+          "changelog": "# SSMCP 0.30.74\n\n- **MCP 会话稳定性修复**：将 `src/proxy/shell.rs` 的会话空闲回收超时（`IDLE_TIMEOUT`）从 5 分钟对齐至 60 分钟（与中继 `ROOT_SESSION_IDLE` 一致），修复空闲超过 5 分钟后返回 `404` 导致客户端报 `MCP session with server terminated` 的问题。\n- **单用户会话上限与淘汰**：将单用户 `SESSION_LIMIT` 从 `64` 提升至 `256`，达到上限时优先淘汰最久未活跃且未加锁的空闲会话，避免多会话/定时任务并发时直接触发 `503`。\n",
+          "size": 7658418,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798455358,
+          "version": "v0.30.73",
+          "versionCode": 3073,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.73/ssmcp-magisk-arm64.zip",
+          "changelog": "# SSMCP 0.30.73\n\n- **Android WebUI**：将 `src/client/android-menu.html` 切换为极客克制暗色单色风格，去除渐变投影、装饰性图标与胶囊标签，改用 1px 细分割线、小圆角、等宽延迟与顶部细激活线。\n- **配置默认项与文档迁移**：将 `src/client/android.rs` 默认写入的配置键、全部文档/示例、`packaging/magisk/src/ssmcp/defaults/config.toml`、`packaging/omarchy/ConfigSyntax.js` 中的已弃用 `publisher_name` 统一迁移为 `prefix`（`prefix = \"${HOSTNAME}\"` 或 `prefix = \"/<device>\"`）。\n- **Magisk 模块文档**：新增 `packaging/magisk/README.zh-CN.md` 并更新模块元数据与徽章。\n",
+          "size": 7655290,
+          "prerelease": false
+        },
         {
           "timestamp": 1798379592,
           "version": "v0.30.72",
@@ -11880,15 +11916,6 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.41/ssmcp-magisk-arm64.zip",
           "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.41 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
           "size": 9149310,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795615199,
-          "version": "kernelsu-v0.10.40",
-          "versionCode": 1040,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/kernelsu-v0.10.40/ssmcp-magisk-arm64.zip",
-          "changelog": "适用于 Android 8 及以上版本的 arm64 设备。从模块管理器刷入 `ssmcp-magisk-arm64.zip`，按引导设置账号和中继，并在设备上确认 root 授权。完成配置后，设备会在每次开机后启动终端会话。\n\n日常使用时，从 KernelSU WebUI 打开终端。点屏幕输入，按 Tab 补全，用标签栏切换会话。在黑色终端区域双指捏合可调整字号，重新打开后会记住。模块的 Action 使用音量键查看状态或启动服务。\n\n已在 PHK110（Android 16，KernelSU 3.3.1）安装验证。此 Android 模块的版本为 v0.10.40，versionCode 为 1040。\n\nSHA-256 `ba852c558285e59f7f303dae4b7dd7d188c2c39ce835144639ae82fb94c62341`\n",
-          "size": 9129808,
           "prerelease": false
         }
       ],

@@ -33,13 +33,17 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python .github/download_stats.py --root "$GITHUB_WORKSPACE"
 
+      - name: Refresh badge SVGs
+        run: python .github/gen_badges.py --root "$GITHUB_WORKSPACE"
+
       - name: Commit download statistics
         run: |
-          files="json/downloads.json"
+          files="json/downloads.json assets/badges"
           if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi
           cp json/downloads.json /tmp/downloads.json
+          cp -r assets/badges /tmp/badges
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $files
@@ -51,6 +55,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/downloads.json json/downloads.json
+            cp -r /tmp/badges/. assets/badges/
             if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi

@@ -20,6 +20,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
       - name: Fetch repository traffic views
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -37,13 +41,17 @@ jobs:
           test -s json/repo_views.json || { echo "::error::repo_views.json was empty; aborting"; exit 1; }
           cat json/repo_views.json
 
+      - name: Refresh badge SVGs
+        run: python .github/gen_badges.py --root "$GITHUB_WORKSPACE"
+
       - name: Commit views count
         run: |
-          files="json/repo_views.json"
+          files="json/repo_views.json assets/badges"
           if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi
           cp json/repo_views.json /tmp/repo_views.json
+          cp -r assets/badges /tmp/badges
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $files
@@ -55,6 +63,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/repo_views.json json/repo_views.json
+            cp -r /tmp/badges/. assets/badges/
             if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi

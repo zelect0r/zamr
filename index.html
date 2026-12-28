@@ -17,6 +17,10 @@
     h1 { font-size:clamp(2.1rem,5vw,3.6rem); line-height:1.05; margin:14px 0 18px; letter-spacing:-.05em; color:var(--accent2); }
     p { color:var(--muted); margin:0 0 16px; }
     .hero { max-width:860px; }
+    .stats { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 8px; }
+    .stat { background:#17233d; border:1px solid var(--line); border-radius:12px; padding:8px 14px; min-width:120px; }
+    .stat b { display:block; font-size:1.15rem; color:var(--accent2); }
+    .stat span { font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; }
     .actions { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 34px; }
     .button { display:inline-block; padding:11px 17px; border:1px solid var(--line); border-radius:10px; color:var(--text); text-decoration:none; font-weight:650; background:#17233d; }
     .button.primary { background:var(--accent); border-color:var(--accent); color:#081225; }
@@ -101,6 +105,7 @@
         <a class="button" href="https://github.com/zelect0r/zamr">Source on GitHub</a>
         <a class="button" href="json/modules.json">Index (JSON)</a>
       </div>
+      <div id="stats" class="stats"></div>
     </section>
 
     <section aria-labelledby="top-heading" id="top-section" hidden>
@@ -146,12 +151,13 @@
               <th><button data-sort="license" type="button">License <span class="dir"></span></button></th>
               <th><button data-sort="api" type="button">API <span class="dir"></span></button></th>
               <th><button data-sort="arch" type="button">Arch <span class="dir"></span></button></th>
+              <th><button data-sort="downloads" type="button">Downloads <span class="dir"></span></button></th>
               <th><button data-sort="vt" type="button">VirusTotal <span class="dir"></span></button></th>
               <th>Links</th>
             </tr>
           </thead>
           <tbody id="rows">
-            <tr><td colspan="11" class="empty">Loading modules…</td></tr>
+            <tr><td colspan="12" class="empty">Loading modules…</td></tr>
           </tbody>
         </table>
       </div>
@@ -375,6 +381,7 @@
         if (sortKey === 'webui') { av = a.webui ? 1 : 0; bv = b.webui ? 1 : 0; }
         if (sortKey === 'updated') { av = a.updatedTs || 0; bv = b.updatedTs || 0; }
         if (sortKey === 'vt') { av = a.vt?.sort ?? -1; bv = b.vt?.sort ?? -1; }
+        if (sortKey === 'downloads') { av = a.downloads ?? -1; bv = b.downloads ?? -1; }
         if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * sortDir;
         return asText(av).localeCompare(asText(bv), 'en', {sensitivity:'base'}) * sortDir;
       });
@@ -388,7 +395,7 @@
       const isStale = (m) => m.updatedTs > 0 && (now - m.updatedTs) > 180 * 86400;
 
       if (!items.length) {
-        rowsEl.innerHTML = '<tr><td colspan="11" class="empty">No modules match the current filter.</td></tr>';
+        rowsEl.innerHTML = '<tr><td colspan="12" class="empty">No modules match the current filter.</td></tr>';
         cardsEl.innerHTML = '';
       } else {
         rowsEl.innerHTML = items.map(m => {
@@ -404,7 +411,7 @@
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
           const stale = isStale(m) ? ' <span class="stale" title="No update for more than 180 days">stale</span>' : '';
-          const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="11">${escape(m.release.changelog).replace(/\n/g,'<br>')}</td></tr>` : '';
+          const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${escape(m.release.changelog).replace(/\n/g,'<br>')}</td></tr>` : '';
           return `<tr>
             <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
             <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}${stale}</td>
@@ -415,6 +422,7 @@
             <td>${escape(m.license)}</td>
             <td>${escape(m.api)}</td>
             <td>${escape(m.arch)}</td>
+            <td>${m.downloads != null ? escape(m.downloads.toLocaleString('de-DE')) : ''}</td>
             <td>${vt}</td>
             <td><div class="links">${dl}${proj}${clog}</div></td>
           </tr>${clogRow}`;
@@ -430,7 +438,7 @@
             <div class="card-top">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${stale}</div>
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
-            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}</div>
+            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(m.downloads.toLocaleString('de-DE'))}` : ''}</div>
             <div class="links">${dl}${proj}${vt}</div>
           </div>`;
         }).join('');
@@ -452,20 +460,40 @@
       } catch (_) { /* optional */ }
     }
 
+    function fillStats(index, vtResults, dlPayload, viewsPayload) {
+      const el = document.querySelector('#stats');
+      if (!el) return;
+      const results = Object.values(vtResults).filter(x => x && typeof x === 'object');
+      const clean = results.filter(x => x.status === 'clean').length;
+      const total = results.length;
+      const downloads = dlPayload.downloads || {};
+      const withDownloads = Object.values(downloads).filter(v => v > 0).length;
+      const views = viewsPayload && viewsPayload.total_views != null ? viewsPayload.total_views : '';
+      const tiles = [
+        [index.modules.length, 'Modules'],
+        [withDownloads, 'Modules with downloads'],
+        [total ? `${clean}/${total}` : '', 'VT clean'],
+        [views, 'Views']
+      ];
+      el.innerHTML = tiles.map(([v,l]) => `<div class="stat"><b>${escape(String(v))}</b><span>${escape(l)}</span></div>`).join('');
+    }
+
     async function load() {
       refreshEl.disabled = true;
       refreshEl.textContent = 'Refresh…';
       try {
-        const [idxRes, vtRes, dlRes] = await Promise.all([
+        const [idxRes, vtRes, dlRes, viewsRes] = await Promise.all([
           fetch(`json/modules.json?v=${Date.now()}`, { cache: 'no-store' }),
           fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
-          fetch(`json/downloads.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null)
+          fetch(`json/downloads.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
+          fetch(`json/repo_views.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null)
         ]);
         if (!idxRes.ok) throw new Error(`HTTP ${idxRes.status}`);
         const index = await idxRes.json();
         const vtPayload = vtRes && vtRes.ok ? await vtRes.json().catch(() => ({})) : {};
         const vtResults = vtPayload.results || {};
         const dlPayload = dlRes && dlRes.ok ? await dlRes.json().catch(() => ({})) : {};
+        const viewsPayload = viewsRes && viewsRes.ok ? await viewsRes.json().catch(() => ({})) : {};
 
         all = (index.modules || []).map(m => {
           const release = (m.versions && m.versions[0]) || {};
@@ -490,6 +518,7 @@
             license: asText(m.license || '—'),
             api: m.maxApi ? `≤ ${m.maxApi}` : '',
             arch: Array.isArray(m.arch) && m.arch.length ? m.arch.join(', ') : 'All',
+            downloads: dlPayload.downloads ? (dlPayload.downloads[m.id] || 0) : null,
             release,
             vt: { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
             search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, m.maxApi ? `api ${m.maxApi}` : '', Array.isArray(m.arch) && m.arch.length ? m.arch.join(' ') : 'all', ...(m.categories||[])].join(' '))
@@ -497,6 +526,7 @@
           return item;
         });
         decorateWithVt(all, vtResults);
+        fillStats(index, vtResults, dlPayload, viewsPayload);
         fillTop10(dlPayload);
 
         indexUpdatedText = `index updated ${formatDate(index.metadata?.timestamp) || 'just now'}`;
@@ -537,11 +567,11 @@
             toggleTopEl.textContent = show ? 'Hide Top downloads' : 'Top Downloads';
           });
           exportCsvEl.addEventListener('click', () => {
-            const head = ['id','name','author','version','updated','category','keywords','compat','webui','license','api','arch','download','homepage','vtStatus','vtDetections','vtUrl'];
+            const head = ['id','name','author','version','updated','category','keywords','compat','webui','license','api','arch','downloads','download','homepage','vtStatus','vtDetections','vtUrl'];
             const lines = [head.join(',')].concat(all.map(m => [
               m.id, m.name, m.author, m.version, m.updatedTs ? formatDate(m.updatedTs) : '', m.category,
               m.keywords, m.compat, m.webui ? 'yes' : 'no', m.license, m.api, m.arch,
-              m.download, m.homepage, m.vt.status, m.vt.resultText.replace(/[✓⚠]/g,'').trim(), m.vt.url || ''
+              m.downloads != null ? m.downloads : '', m.download, m.homepage, m.vt.status, m.vt.resultText.replace(/[✓⚠]/g,'').trim(), m.vt.url || ''
             ].map(csvCell).join(',')));
             downloadText('zamr-modules.csv', lines.join('\n'), 'text/csv;charset=utf-8');
           });
@@ -549,7 +579,7 @@
             downloadText('zamr-modules.json', JSON.stringify(all.map(m => ({
               id: m.id, name: m.name, author: m.author, version: m.version, category: m.category,
               keywords: m.keywords, compat: m.compat, webui: m.webui, license: m.license,
-              api: m.api, arch: m.arch, download: m.download, homepage: m.homepage,
+              api: m.api, arch: m.arch, downloads: m.downloads != null ? m.downloads : null, download: m.download, homepage: m.homepage,
               vt: { status: m.vt.status, detections: m.vt.resultText.replace(/[✓⚠]/g,'').trim(), url: m.vt.url }
             })), null, 2), 'application/json');
           });
@@ -557,7 +587,7 @@
         }
         render();
       } catch (e) {
-        rowsEl.innerHTML = '<tr><td colspan="11" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
+        rowsEl.innerHTML = '<tr><td colspan="12" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
         statusEl.textContent = 'Index unavailable';
       } finally {
         refreshEl.disabled = false;

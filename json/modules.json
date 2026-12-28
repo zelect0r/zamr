@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798425510.5285134
+    "timestamp": 1798426834.983572
   },
   "modules": [
     {
@@ -70,7 +70,7 @@
           "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.5\n- webui: use codemirror editor\n- scripts: support KSU late load\n- scripts/post-fs-data: add nomount metamodule support",
           "size": 258303,
           "prerelease": false,
-          "sha256": "sha256:1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
+          "sha256": "1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
         },
         {
           "timestamp": 1782357243,
@@ -566,7 +566,7 @@
           "changelog": "Prepare the new version (#197) with New Crowdin updates (#193)\n\nWe did so many things in this release, but here is a summary of them, and some behavior changes.\n\nBehavior changes:\n\n- Hiding apps from the Play Store now requires you to use the \"X additional apps invisible\" section to match the presets' behavior. A toggle may be added to ignore the risky apps protection in next releases.\n- This version will not cover the ADB detection through Broadcast events anymore, because it was futile. You should disable USB debugging while not using it, for your safety.\n\nHighlights:\n\n- Rewrite ContentProviderHook to fix all known detections\n- Fix race conditions for Android 12 or below\n- Fix crashes in some Android 12 ROMs\n- Refactor logging options (moved into a separate menu)\n- Fix some permissions related detections (it was a bug caused by Google, this addition patches an Android bug)\n- Add new hooks to cover more areas for potential package detections (more hooks may be added later)\n- Fix vold app data isolation issues for initial sdk < 29 devices (by @Zaptyp)\n- Add another search path for getArchivedPackage (by @ad4mts)\n- Update all dependencies\n- Other fixes, improvements and (maybe) new bugs\n\n---------\n\nCo-authored-by: Patryk <43276401+Zaptyp@users.noreply.github.com>\nCo-authored-by: Ayham <joe0hauk@gmail.com>",
           "size": 2631968,
           "prerelease": false,
-          "sha256": "sha256:c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
+          "sha256": "c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
         },
         {
           "timestamp": 1795034400,
@@ -1739,8 +1739,7 @@
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221141/music-morphe-module-v9.35.54-arm64-v8a.zip",
           "changelog": "GooglePhotos: 8.2.1.1030128190  \nMusic-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.8.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)\n\nPatches: RookieEnough/De-Vanced/patches-1.8.0.mpp  \n[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    \n\nSkipped:  \nPatches: crimera/piko/patches-3.13.0.mpp    ",
           "size": 75442413,
-          "prerelease": false,
-          "sha256": "5093884127b50975b23e7311cc93afb95292ec101f9b82ff6e7b6983cf992a49"
+          "prerelease": false
         },
         {
           "timestamp": 1797955875,
@@ -2263,7 +2262,7 @@
           "changelog": "- Improve autopif4 to fallback to a random device when no matching Pixel Canary build is found\r\n- Add optional skipping of device matching from Action button if skipmatchdevice file exists\r\n- Fix autopif4 Platform Beta check and erroneously commented security_patch on TEESimulator v4.x/Oh My Keymint\r\n- Update autopif4 and migrate for new enforced prop check on all and RKP keybox requirement for some Pixel Canary prints\r\n\r\nNote: Due to a currently unknown further check added by Google some devices can only pass when using bluejay, felix or tangorpro Pixel Canary fingerprints (plus Pixel 11 Series fingerprints if using an RKP keybox).\r\n",
           "size": 341951,
           "prerelease": false,
-          "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
+          "sha256": "83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
         },
         {
           "timestamp": 1788024836,
@@ -2904,8 +2903,7 @@
           "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
           "changelog": "**Add `late-load` mode and improved RKP keyboxes support (#327)**\n\nBuilt from [`83f75fc`](https://github.com/JingMatrix/TEESimulator/commit/83f75fceda18c771052a8066723881c8dab955b6) by [run 46510451155](https://github.com/JingMatrix/TEESimulator/actions/runs/46510451155).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
           "size": 18262223,
-          "prerelease": true,
-          "sha256": "797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
+          "prerelease": true
         },
         {
           "timestamp": 1792777536,
@@ -3380,7 +3378,7 @@
           "changelog": "### Tricky Addon module\r\n\r\n#### Breaking Change: Dropped support for old KernelSU and APatch versions - This release requires KernelSU 32234+ or APatch 11159+. For Magisk user, use [KSUWebUIStandalone fork](https://github.com/KOWX712/KSUWebUIStandalone/releases/latest) instead.\r\n\r\n- Add support for [OhMyKeymint](https://github.com/qwq233/OhMyKeymint) (#140).",
           "size": 567058,
           "prerelease": true,
-          "sha256": "sha256:5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
+          "sha256": "5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
         }
       ]
     },
@@ -3433,8 +3431,7 @@
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
           "changelog": "**Update dependencies and rebase LSPlant (#1111)**\n\nBuilt from [`7afa2b83`](https://github.com/JingMatrix/Vector/commit/7afa2b83a37c53403fb06b95045e5875344dd52c) by [run 46513092358](https://github.com/JingMatrix/Vector/actions/runs/46513092358).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3120-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3120-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
           "size": 7534147,
-          "prerelease": true,
-          "sha256": "9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
+          "prerelease": true
         },
         {
           "timestamp": 1794735915,
@@ -3583,8 +3580,7 @@
           "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221141/youtube-morphe-module-v21.35.448-all.zip",
           "changelog": "GooglePhotos: 8.2.1.1030128190  \nMusic-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.8.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)\n\nPatches: RookieEnough/De-Vanced/patches-1.8.0.mpp  \n[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    \n\nSkipped:  \nPatches: crimera/piko/patches-3.13.0.mpp    ",
           "size": 246856267,
-          "prerelease": false,
-          "sha256": "7d9002e9a7cf4538a4ea368b7c3b295a9b59270c818eaae454f7a2f86815754c"
+          "prerelease": false
         },
         {
           "timestamp": 1797955875,
@@ -4131,7 +4127,7 @@
           "changelog": "### WebUI\r\n- New interface: Material 3 look with a modern design with smoother animations\r\n- New Liquid glass on the menu and choice lists, with Frosted and Off options for slower devices\r\n- New Appearance page in the menu: 19 color palettes, AMOLED black, an animations switch and the glass style\r\n- New presets: Safe, Moderate and Extreme, with a confirmation that lists every change\r\n- Stock preset turns everything off. Revert All and Force Reapply are gone: tap the status chip to apply when it says not applied, and imports apply automatically\r\n- Every switch and preset, Stock included, now checks the result and undoes itself if it did not apply, with the failing feature and reason in the toast and log\r\n- Deleting a backup or bug report now asks first and reports failures\r\n- Uses the new KernelSU package API (`ksu.pm`) for app names and lists, with the old API as fallback\r\n- Slow App Doze actions no longer freeze the page\r\n### Multitasking\r\n- Unsupported command error on Android 11 and older is now properly reported instead of a \"Bad JSON\" error, and logs when memory-factor is unavailable\r\n- The WebUI ignores stray script output before a result instead of failing\r\n- A failed apply no longer leaves Multitasking showing as enabled\r\n### Screen Off Optimization\r\n- Custom delay for connections and RAM clean with hours and minutes\r\n- The Bluetooth and call recheck now runs every 2 minutes instead of 1\r\n- Bluetooth is no longer kept on by a player that still reports playing when no Bluetooth audio device is connected\r\n- Bluetooth is no longer switched off while a Bluetooth audio device is connected. This caused earbuds to disconnect a few seconds after reconnecting\r\n- Connections are no longer switched off, and the RAM clean no longer starts, while the screen is on at the lock screen. This caused Bluetooth to turn off and back on right after waking the phone\r\n- The log now notes when the monitor resumes after the phone was asleep\r\n- The monitor now starts detached from the WebUI and logs an error if it exits right after start\r\n- Fixed the monitor freezing after the first unlock, which left Wi-Fi and data off\r\n- Connections now come back within 3 seconds of unlocking instead of up to 30\r\n- Without the event feed (Log Killing) checks run every 10 seconds instead of 5 once everything is applied\r\n- Mobile data state now follows the default data SIM instead of assuming SIM 1\r\n- Unsupported \"Disable sensors\" no longer retries and logs on every check\r\n### GMS Freezing\r\n- A stale lock from a killed run no longer delays boot by up to 2 minutes\r\n### GMS Isolator\r\n- New operation in the GMS tab: limits Google apps only, in three levels\r\n- Minimum tidies Google helper apps. Moderate lets Google sleep while the phone is locked. Maximum also cuts Google's network while locked, so push waits until you unlock\r\n- Choose which Google apps are isolated. Play Store is left out by default\r\n- Everything is undone on unlock, when switched off, at boot after an interrupted run and on uninstall. Other apps' background and wakelock settings are never touched\r\n### App Doze\r\n- Fixed valid XML overlays being rejected (\"0 lines removed, ranges expect N\") by rewriting the overlay builder\r\n- On KernelSU and APatch with a metamodule (NoMount, Hybrid Mount), overlays are now mounted by the metamodule instead of Frosty bind mounts. Magisk and setups without a metamodule are unchanged. With meta-overlayfs, XML overlays are skipped and the runtime protection still applies\r\n- The log confirms after boot whether each overlay is mounted\r\n- The app list now has an Apply button: one overlay rebuild per selection and one reboot instead of two\r\n- Opening the app list removes selected packages that are no longer installed. Removed names are kept in `backup/doze_patches.pruned.txt`\r\n- The XML scan is much faster (minutes down to seconds on some devices) and the apply log shows timing\r\n- Overlay builds no longer leave temporary files inside partition folders\r\n- Fixed an empty `deviceidle.xml` (`<config />`) turning into invalid XML at boot\r\n- Removed duplicate blocked-package checks\r\n### Deep Doze\r\n- Standby buckets are only lowered, never raised: apps already in an equal or lower bucket, such as ones set by Device Health Services, are left alone. GMS Isolator follows the same rule\r\n### RAM Optimizer\r\n- Settings added in newer versions are now backed up too, so Revert restores them after an update\r\n- Classic LMK now follows the same 4 GB or less cap as LMKD at Maximum\r\n### RAM Cleaner\r\n- Aggressive mode no longer force-stops a third-party default launcher\r\n### Props\r\n- Persist props changed through resetprop are now backed up and restored on revert and uninstall instead of deleted\r\n### Backup\r\n- Removed the leftover `WEBUI_THEME` setting from export, import and config\r\n### Uninstall\r\n- Waits for boot to finish before reverting, so GMS components and settings are restored reliably",
           "size": 396647,
           "prerelease": false,
-          "sha256": "sha256:84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
+          "sha256": "84d018a951776609b87581aaf633b6fe7392b476ec85bc53d2ee1076fd6d1210"
         },
         {
           "timestamp": 1794353017,
@@ -4380,7 +4376,7 @@
           "changelog": "Please check [changelog](https://github.com/symbuzzer/livebootmodule/blob/main/CHANGELOG.md) for changes",
           "size": 2253060,
           "prerelease": false,
-          "sha256": "sha256:33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
+          "sha256": "33cf2c1a4ce84226de6f8eec5204b249d0d0fe38413aada5cbffbbcad4c655cd"
         },
         {
           "timestamp": 1788171006,
@@ -5311,7 +5307,7 @@
           "changelog": "## v3.7 — Installer & Runtime Hardening\n\nBug fixes and hardening across the installer, service, and WebUI. No new features — just making everything more robust and correct.\n\n### Fixes\n- **Installer** — version banner now reads directly from `module.prop` (was hardcoded v2.9)\n- **Installer** — `config.sh` now actually deployed to module directory on install (was in zip but never extracted)\n- **Installer** — fresh-install default config no longer contains removed variables (`TOAST`, `NOTIFY_BAR`, stale `SETTLE_DELAY=1`)\n- **Installer** — cleans up logcat FIFO and background process before replacing files\n- **Installer** — sysfs hotplug check reads `CORES_OFF` from config instead of hardcoding cores 2-7\n- **service.sh** — log rotation now gzips old logs (`.1.gz`, `.2.gz`) instead of raw `mv`; bounded disk use\n- **service.sh** — `apply_governors` / `apply_freq_caps` / `apply_freq_on` now detect actual CPU count at runtime; works on 6, 10, 12-core devices\n- **service.sh** — active core count in status JSON uses sysfs read instead of `nproc` (avoids process fork)\n- **service.sh** — EXIT trap restores freq caps and cleans up `orig_freq` files if service stops during screen-off\n- **WebUI** — poll intervals relaxed (status: 10s→15s, log: 5s→8s, freq: 10s→15s)\n\n### Installation\nFlash `CPU-Screen-Off-v3.7.zip` via Magisk Manager or KernelSU. Existing `postboot.sh` and `cpu_screenoff.conf` are preserved on update.\n\nSee [README](https://github.com/rexackermann/magisk-cpu-disable-screenoff/blob/main/README.md) for full configuration reference and changelog.\n",
           "size": 30183,
           "prerelease": false,
-          "sha256": "sha256:a258f5a2046ef3ac62635def3da1f29229634ee2cca38c2112fe68bed8b6305e"
+          "sha256": "a258f5a2046ef3ac62635def3da1f29229634ee2cca38c2112fe68bed8b6305e"
         }
       ],
       "note": {
@@ -5786,7 +5782,7 @@
           "changelog": "## What's changed\n\n- fix: export TXSU_MODE; fix ns hardcoded fallback; fix child error msg; README: add missing env vars (abf41b6)\n\n## Checksums\n\n```\nSHA256  ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2  TermuxSu-v2.7.zip\n```\n",
           "size": 25865,
           "prerelease": false,
-          "sha256": "sha256:ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
+          "sha256": "ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
         },
         {
           "timestamp": 1791034870,
@@ -6034,7 +6030,7 @@
           "changelog": "## What's changed\n\n- Add inotify block-device watcher for SD card (64ba6e7)\n\n## Checksums\n\n```\nSHA256  7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d  imgdrive-v4.0.zip\n```\n\nEnjoy !!!\n",
           "size": 180676,
           "prerelease": false,
-          "sha256": "sha256:7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
+          "sha256": "7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
         },
         {
           "timestamp": 1790604499,
@@ -6513,7 +6509,7 @@
           "changelog": "## What's changed\r\n\r\nThis release migrates OMK and the injector from `rsbinder` to Android's native Binder runtime. Binder objects, Parcels, and private Unix-socket RPC now use the device's Binder libraries, with shared interfaces generated by the official Android SDK Rust AIDL backend. Android 13 or above is now required.\r\n\r\nKeystore interception now runs through native Binder callbacks and generated AIDL dispatchers. The ioctl hook redirects validated local receivers and tracks transaction lifetimes, replacing the previous manual Parcel parsing, reply rewriting, and operation-publication machinery. Caller UID, PID, and SELinux identity, transaction flags, interface metadata, and one-way calls follow the native dispatch path, with version-specific handling for older framework layouts and KeyMint parameter decoding.\r\n\r\nLive security-level handles now follow the current caller filter and per-method intercept settings, returning to System when interception is disabled or the caller is no longer selected. Existing OMK operations remain bound to the RPC session that created them. RPC connection recovery now runs in the background and publishes the main, auth-token, and lifecycle connections together. Ordinary requests remain on System while connections are unavailable or confirmed stale, and OMK routing resumes after recovery. Calls already dispatched to OMK preserve its business errors and actual Binder failures without synthetic middleware error codes.\r\n\r\nAuthentication tokens now retain their original System MAC when received and cached. Before an OMK operation uses a token, System KeyMint verifies the MAC and OMK translates it for its own KeyMint. Successful translation is cached per operation for subsequent AAD, update, and finish calls, and translation failures trigger operation cleanup. The existing `force_skip_system_biometric_hat_verification` switch remains the explicit MAC-verification bypass.\r\n\r\nSystem HAT verification now supports KeyMint devices exposed through `android.security.compat`, explicitly requests SHA-256 for HMAC verifier operations, and preserves authentication failures instead of collapsing them into a generic system error. Cached verifier keys are regenerated only when invalid or requiring an upgrade.\r\n\r\nPayload fd handoff and remote-call cleanup were tightened, dependencies were updated, and builds now require Android SDK Build Tools 37.0.0 for AIDL generation.\r\n\r\n## Attestation\r\n\r\n- https://github.com/qwq233/OhMyKeymint/attestations/70519211\r\n\r\n**Full Changelog**: https://github.com/qwq233/OhMyKeymint/compare/1.2.6-9069c6c...1.3.0-7742865",
           "size": 4511524,
           "prerelease": false,
-          "sha256": "sha256:8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8"
+          "sha256": "8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8"
         },
         {
           "timestamp": 1793941233,
@@ -6656,8 +6652,7 @@
           "versionCode": 1061,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1.zip",
           "changelog": "A small follow-up to v1.0.6: one new feature and two fixes.\n\n**New**\n- **Status notification (opt-in, Advanced > Automatic, default off).** When on, AlwaysStrong posts one notification with the current integrity level (STRONG / DEVICE / BASIC / CHANGE KEY) after each hourly check and on every Action. It updates the same notification in place instead of stacking new ones, and only re-posts when the level actually changes, so it never spams.\n\n**Fixes**\n- **Install no longer fails on some KernelSU-Next setups.** On a device whose root manager could not create its temp dir (the install log shows \"/dev/tmp: No such file or directory\"), busybox \"mkdir -p\" aborted on the root path and the install died with \"extract failed\". Module subdirectories are now created without that pitfall, and the optional helper binaries (aswatcher, asfetch) warn instead of aborting when they cannot be extracted, so the attestation core still installs.\n- **\"Block ROM spoof\" now also stops Infinity-X's Play Store spoof.** On ProjectInfinity-X's Android 16 scheme, the Play Store kept being spoofed after a reboot because the ROM's real master switch (spoof_pif_enabled) was never turned off. It is now set correctly, verified against the ROM source.\n\n**Builds:** three zips as before, `AlwaysStrong-v1.0.6.1.zip` (default / Fork), `-inject.zip`, `-nopif.zip` (Lite), all on the patched TEESimulator-RS.\n",
-          "size": 5312661,
-          "sha256": "560b69fb5b30999004f2a02bb2ffbe73567e61656bfb6ecf629c7a9803218636"
+          "size": 5312661
         },
         {
           "timestamp": 1794258855,
@@ -6751,8 +6746,7 @@
           "versionCode": 1061,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-inject.zip",
           "changelog": "A small follow-up to v1.0.6: one new feature and two fixes.\n\n**New**\n- **Status notification (opt-in, Advanced > Automatic, default off).** When on, AlwaysStrong posts one notification with the current integrity level (STRONG / DEVICE / BASIC / CHANGE KEY) after each hourly check and on every Action. It updates the same notification in place instead of stacking new ones, and only re-posts when the level actually changes, so it never spams.\n\n**Fixes**\n- **Install no longer fails on some KernelSU-Next setups.** On a device whose root manager could not create its temp dir (the install log shows \"/dev/tmp: No such file or directory\"), busybox \"mkdir -p\" aborted on the root path and the install died with \"extract failed\". Module subdirectories are now created without that pitfall, and the optional helper binaries (aswatcher, asfetch) warn instead of aborting when they cannot be extracted, so the attestation core still installs.\n- **\"Block ROM spoof\" now also stops Infinity-X's Play Store spoof.** On ProjectInfinity-X's Android 16 scheme, the Play Store kept being spoofed after a reboot because the ROM's real master switch (spoof_pif_enabled) was never turned off. It is now set correctly, verified against the ROM source.\n\n**Builds:** three zips as before, `AlwaysStrong-v1.0.6.1.zip` (default / Fork), `-inject.zip`, `-nopif.zip` (Lite), all on the patched TEESimulator-RS.\n",
-          "size": 5094039,
-          "sha256": "6ec79a881bc5e9ec1f89fe03cad9fe6c958e09f967fd8a800ef6575384fc8837"
+          "size": 5094039
         },
         {
           "timestamp": 1794258855,
@@ -6843,8 +6837,7 @@
           "versionCode": 1061,
           "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-nopif.zip",
           "changelog": "A small follow-up to v1.0.6: one new feature and two fixes.\n\n**New**\n- **Status notification (opt-in, Advanced > Automatic, default off).** When on, AlwaysStrong posts one notification with the current integrity level (STRONG / DEVICE / BASIC / CHANGE KEY) after each hourly check and on every Action. It updates the same notification in place instead of stacking new ones, and only re-posts when the level actually changes, so it never spams.\n\n**Fixes**\n- **Install no longer fails on some KernelSU-Next setups.** On a device whose root manager could not create its temp dir (the install log shows \"/dev/tmp: No such file or directory\"), busybox \"mkdir -p\" aborted on the root path and the install died with \"extract failed\". Module subdirectories are now created without that pitfall, and the optional helper binaries (aswatcher, asfetch) warn instead of aborting when they cannot be extracted, so the attestation core still installs.\n- **\"Block ROM spoof\" now also stops Infinity-X's Play Store spoof.** On ProjectInfinity-X's Android 16 scheme, the Play Store kept being spoofed after a reboot because the ROM's real master switch (spoof_pif_enabled) was never turned off. It is now set correctly, verified against the ROM source.\n\n**Builds:** three zips as before, `AlwaysStrong-v1.0.6.1.zip` (default / Fork), `-inject.zip`, `-nopif.zip` (Lite), all on the patched TEESimulator-RS.\n",
-          "size": 4993985,
-          "sha256": "f216d8511c99f3e066675c7dd72b34c60c9ad20d3e647b06f2bcfa96351b19ba"
+          "size": 4993985
         },
         {
           "timestamp": 1794258855,
@@ -7415,7 +7408,7 @@
           "changelog": "## What is new\n\n- **Rebuilt binaries** from the current sources (NDK r27c, API 34).\n- **Fixed the config path** to `/data/adb/modules/mmfu/config` — WebUI edits now actually take effect.\n- **Fixed** `hide_module_mounts=0` not disabling the forced denylist unmount.\n- **Fixed** the companion acknowledgement timeout mismatch, SIGPIPE handling and fork error handling.\n- **Material Design WebUI** (rdes style): dark/light/AMOLED themes, 16 accent colors, 23 languages. The language switch now also refreshes theme/accent labels and placeholders.\n- **webui.sh** now tolerates comments, blank lines and CRLF, and cleans up its temporary file.\n- **README**: new Scope / Limitations documentation and changelog.\n\nNo config format changes. Flashing over v1.3 keeps your existing config (customize.sh preserves it).\n\n## Support\n\nIf you find mmfu useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining mmfu. Thank you! ❤️",
           "size": 751028,
           "prerelease": false,
-          "sha256": "sha256:dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
+          "sha256": "dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
         },
         {
           "timestamp": 1796012769,
@@ -8857,7 +8850,7 @@
           "changelog": "## What's Changed\n* Copy the current Activity screenshots to the store listings by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/139\n* Update serde past its yanked release by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/141\n* Add a workflow that regenerates the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/140\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/142\n* Keep a test's fork from reordering other tests' close events by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/143\n* Preserve VPN forwarding decisions under load and reduce TCP scans by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/145\n* Keep active rules in sync with list changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/144\n* Bound encrypted DNS failover and reuse verified connections per route by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/146\n* Load larger filter subscriptions and confirm each active copy by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/147\n* Separate recorded filtering decisions from current rule tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/148\n* Build and test scoped rules from recorded requests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/149\n* Allow temporary filtering exceptions for the recorded app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/150\n* Show how each app’s traffic was filtered over seven days by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/151\n* Filter app-directed DNS in the VPN and show lookup results in Activity by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/152\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/153\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.19...v0.1.20",
           "size": 23869630,
           "prerelease": false,
-          "sha256": "sha256:969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f"
+          "sha256": "969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f"
         },
         {
           "timestamp": 1796702286,
@@ -9155,7 +9148,7 @@
           "changelog": "## What's Changed\n* Let the guard flex on the splash screen by @lihenggui in https://github.com/lihenggui/bigbrother/pull/264\n* Tighten list summaries, search results and record wording by @lihenggui in https://github.com/lihenggui/bigbrother/pull/265\n* Name media collections in search and complete wording across languages by @lihenggui in https://github.com/lihenggui/bigbrother/pull/267\n* Show system apps by default by @lihenggui in https://github.com/lihenggui/bigbrother/pull/268\n* Make the network row a Block network switch and simplify item overrides by @lihenggui in https://github.com/lihenggui/bigbrother/pull/269\n* Group repeated accesses and name system properties in records by @lihenggui in https://github.com/lihenggui/bigbrother/pull/266\n* Count only accesses inside the selected time range by @lihenggui in https://github.com/lihenggui/bigbrother/pull/270\n* Prepare timeline pages and visibility filters off the main thread by @lihenggui in https://github.com/lihenggui/bigbrother/pull/275\n* Match syscall results to their original calls by @lihenggui in https://github.com/lihenggui/bigbrother/pull/271\n* Keep connections recorded after a network history clear by @lihenggui in https://github.com/lihenggui/bigbrother/pull/272\n* Separate sandbox request handling and enforcement reporting by @lihenggui in https://github.com/lihenggui/bigbrother/pull/274\n* Keep app and isolated process histories separate by @lihenggui in https://github.com/lihenggui/bigbrother/pull/273\n* Group repeated accesses once and search interned paths by @lihenggui in https://github.com/lihenggui/bigbrother/pull/276\n* Avoid scanning access history for recorder status by @lihenggui in https://github.com/lihenggui/bigbrother/pull/277\n* Use one time range chip and show isolation on the app page by @lihenggui in https://github.com/lihenggui/bigbrother/pull/278\n* Speed up global search over the full recording history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/279\n* Record less noise and say how often apps act by @lihenggui in https://github.com/lihenggui/bigbrother/pull/280\n* Rank apps by the kinds of data they obtained by @lihenggui in https://github.com/lihenggui/bigbrother/pull/281\n* Maintain a bounded incremental summary for all-time app reports by @lihenggui in https://github.com/lihenggui/bigbrother/pull/282\n* Flush access bursts before the recording buffer fills by @lihenggui in https://github.com/lihenggui/bigbrother/pull/283\n* Rank large timestamp ties before reading file history by @lihenggui in https://github.com/lihenggui/bigbrother/pull/284\n* Keep per-second counts with each buffered hourly record by @lihenggui in https://github.com/lihenggui/bigbrother/pull/285\n* Release v0.6.3 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/286\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.6.2...v0.6.3",
           "size": 10250861,
           "prerelease": false,
-          "sha256": "sha256:c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f"
+          "sha256": "c9ce26a3d5ec3a29b0a146379ffa4d6d589cbf5aa2f4340d4842f591c5f4018f"
         },
         {
           "timestamp": 1796948063,
@@ -9637,7 +9630,7 @@
           "changelog": "## 4.0.5 (4.0.4 → 4.0.5)\n\n### Highlights\n\n- Added a KernelSU module package containing the supported KMI builds and userspace checker. It detects the device KMI, enables boot auto-load by default, and provides an Action button and multilingual WebUI for module controls and checker output.\n- Added KernelSU Manager update metadata (`update.json`) and automated publication of versioned module assets, the checker, and the KernelSU ZIP. Release tags are checked against the module version; release creation accepts an HTTPS URL for release notes.\n- Hardened controlled unload and hot-reload around live namespace and IPC state. The module tracks vendored namespace proxies, namespace-filesystem inode pins, IPC objects, and deferred cleanup; unsafe teardown is refused until references and work drain. Diagnostic resource counters help identify remaining blockers.\n- Added procfs lookup fallbacks for `/proc/<pid>/ns/ipc` and `/proc/<pid>/ns/pid` when native namespace entries are unavailable, including an Android 17 / 6.18 path using that KMI's procfs PID accessor.\n\n### Compatibility and testing\n\n- The QEMU workflow exercises the checker before and after module load, namespace/procfs behavior, container workloads, and post-use module unload using pinned official Google GKI images across eight KMIs: `android12-5.10`, `android13-5.10`, `android13-5.15`, `android14-5.15`, `android14-6.1`, `android15-6.6`, `android16-6.12`, and `android17-6.18`.\n- KernelSU ZIP and release packaging require a complete supported-KMI build matrix.\n- `NET_NS` remains bookkeeping-only; use host networking (`--network=host`). The module must match the device's exact KMI. On Android data filesystems with casefold support, configure Docker to use `fuse-overlayfs` as described in the user guide.\n\n### Changes\n\n**fix:**\n- Improved namespace/IPC lifetime handling, task-exit cleanup, and Android 5.10 compatibility; fixed KernelSU install permissions and shell invocation of control scripts.\n\n**docs and licensing:**\n- Added consolidated `copying.txt` terms to the project and KernelSU package, with clarified attribution and provenance metadata.\n\n> This AI-generated release note is Public Domain.\n",
           "size": 27300879,
           "prerelease": false,
-          "sha256": "sha256:7922a8a36522549f338c9c5dbfa5d2c063311e61cf55e6db4177a6e7e421f58e"
+          "sha256": "7922a8a36522549f338c9c5dbfa5d2c063311e61cf55e6db4177a6e7e421f58e"
         }
       ],
       "support": "https://github.com/cyanmint/lkm4ctr/issues",
@@ -9694,7 +9687,7 @@
           "changelog": "## ReSuSFS v26.10.23 Changelog\r\n\r\n> [!Note]\r\n> This release is the same as previous release (v26.10.21) but released to list the module in KernelSU modules repo\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to 26.10.23 (@ahmed-alnassif)\r\n\r\n## Previous release\r\n\r\n### 🌐 WebUI\r\n\r\n- **fix:** fix the editor throwing an error when it closes (@ahmed-alnassif)\r\n\r\n### 🧩 Module\r\n\r\n- **refactor:** skip config prompts on fresh installs with no configs (@ahmed-alnassif)\r\n- **fix:** default CONFIGURE to true so ReSuSFS dir isn't left empty (@ahmed-alnassif)\r\n\r\n### ✨ Features\r\n\r\n- update the module icon (@ahmed-alnassif)\r\n\r\n### 📚 Documentation\r\n\r\n- update README for LKM support, scheduling and UserHub (@ahmed-alnassif)\r\n- update ReSuSFS description (@ahmed-alnassif)\r\n\r\n### ⚙️ CI/CD\r\n\r\n- use -9 max compression for smaller release zip to speed up user downloads (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v26.10.21 (@ahmed-alnassif)\r\n\r\n### 🤖 Automated\r\n\r\n- webui(deps): Bump marked in /webui in the webui-deps group (#26)\r\n- ",
           "size": 267182,
           "prerelease": false,
-          "sha256": "sha256:e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
+          "sha256": "e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
         },
         {
           "timestamp": 1792579508,
@@ -10964,7 +10957,7 @@
           "changelog": "# Changelog\n\n## 🛠️ Bug Fixes & Core Improvements\n- **Multi-Stage Fuel Gauge Polling:** Added a 3-step settling check (up to 6s) during initial switch detection so high-wattage fast-charging devices (Xiaomi/Qualcomm/OEM kernels) have enough time for `current_now` sensors to drop before validating bypass state.\n- **Accurate Bypass & Idle Verification:**\n  * Aligned the current threshold in `is_charging_paused()` to `< 100mA` (`100000 uA`) to accurately detect hardware idle/bypass mode.\n  * Explicitly rejected `Discharging` battery status and removed `input_suspend` nodes so forced battery discharging is never misidentified as bypass charging.\n  * Removed non-stopping `night_charging` node and prioritized `constant_charge_current` for reliable OEM compatibility.\n- **Switch Probe Failure Caching:** If no compatible charging control node is found on a device, `service.sh` now caches `NONE` in `active_switch.conf` instead of re-probing sysfs nodes every 2 seconds. (Automatically resets on a fresh reboot to support kernel updates).\n- **Standard Magisk & KernelSU Installer:** Replaced the custom `update-binary` with the official Magisk `util_functions.sh` installer (`install_module`) for 100% compatibility across Magisk, KernelSU, and APatch.\n- **Safety Documentation:** Added a detailed **Hardware & Kernel Risk Notice** in `README.md` explaining how sysfs power-supply node manipulation works.\n\n## v1.1.1\n- **Fixed (Installer):** Replaced the custom 6-line `update-binary` with the official standard Magisk `util_functions.sh` installer for full Magisk & KernelSU compatibility.\n- **Fixed (Bypass Detection):** Corrected current threshold to `50000 uA` (`50mA`), removed `input_suspend`, and explicitly rejected `Discharging` status so battery discharge is never misidentified as valid bypass/idle mode.\n- **Fixed (Switch Probing):** Cached probe failure (`NONE` in `active_switch.conf`) when no compatible kernel switch is found, preventing continuous sysfs re-probing every 2 seconds on unsupported devices.\n- **Docs:** Added a clear **Risk Notice & Disclaimer** in `README.md` regarding writing directly to kernel charging control `sysfs` nodes.\n\n## v1.1.0\n- **Fixed:** Resolved 14W (3A) fast charging ceiling cap issue on first charger plug-in.\n- **New:** Added **Charging Speed Controller** (Fast Max, Balanced 10W, and Cool Night 5W modes).\n- **New:** Added **Live Power & Health Telemetry** in WebUI (Live Wattage, Current mA, Voltage, Battery Health %, and Cycle Count).\n- **New:** Added **Smart Thermal Auto-Pause** (Automatically pauses charging at >=42°C and resumes at <=38°C).\n- **New:** Added **Auto-Bypass in Games** (Automatically activates bypass mode when a configured game is in the foreground).\n- **New:** Added **Charge to 100% Once** toggle.\n\n## v1.0.1\n- Added Universal Auto-Detection Engine for charging & bypass switches.\n- Added Material Design 3 WebUI (Auto Light/Dark theme).\n- Added Force Bypass Mode for gaming and Smart Charging Limits.\n- Added Smart Notifications (Plug/Unplug, State changes, and >=42°C Overheating warning).\n\n## v1.0.0 (Initial Release)\n- Initial stable release with Universal Auto-Detection Engine and Material 3 WebUI.\n",
           "size": 11109,
           "prerelease": false,
-          "sha256": "sha256:5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524"
+          "sha256": "5877cf6ad64daee3003227f6144f045b306e026d89d0700d6780e63c9ea5e524"
         },
         {
           "timestamp": 1795204750,
@@ -11961,7 +11954,7 @@
           "changelog": "",
           "size": 32979,
           "prerelease": false,
-          "sha256": "sha256:447c69fbe91574486209570cb78ec79b51a0e34a723004bb6186ad7280d7601a"
+          "sha256": "447c69fbe91574486209570cb78ec79b51a0e34a723004bb6186ad7280d7601a"
         }
       ],
       "support": "https://github.com/PEMessage/tailscale-bindhosts/issues",
@@ -12014,8 +12007,7 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10242`\n- Version code: `10242`\n- Ref: `main`\n- Commit: `f0e6b1fbf6c26010e35fc16bba12e1465c16818a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51863043943\n",
           "size": 4908867,
-          "prerelease": false,
-          "sha256": "798e888d20ecaa63efd4b86dba4de3c4364d3fe21d8dcbd5b8e684d693f01be1"
+          "prerelease": false
         },
         {
           "timestamp": 1798047626,
@@ -12671,8 +12663,7 @@
           "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v249/FuseHide-1.249_249-ed525fd-release.zip",
           "changelog": "# FuseHide 1.249\n\n- **Version:** `1.249`\n- **VersionCode:** `249`\n- **Commit:** [`ed525fd`](https://github.com/XiaoTong6666/FuseHide/commit/ed525fd91dd5e5e9306b6df4112af83568d64e24)\n- **Build time:** `5m 13s`\n\n## Assets\n\n- `FuseHide_v249.apk`\n- `FuseHide_Debug_v249.apk`\n- `FuseHide-1.249_249-ed525fd-release.zip`\n\n## SHA256\n\n- Release: `00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7`\n- Debug: `4b7664e49fce7017e52fa649b40de578b3911568d77489236d4a31c8d3a96b9d`\n- Zygisk release: `00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7`\n\n## Message\n\n```text\nfix(hooks): support versioned FUSE session imports, Meow\n\n之前只识别 `_fuse_session_new_317`，遇到 AVD 的 `fuse_session_new_versioned` 就无法安装 Session hook 喵\n现在按实际 ELF relocation 汇总两个五参数入口，只有唯一匹配时才安装对应 wrapper，并在日志中注明选中的符号喵\n\n```\n",
           "size": 9307505,
-          "prerelease": false,
-          "sha256": "00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7"
+          "prerelease": false
         },
         {
           "timestamp": 1798234718,
@@ -13338,8 +13329,7 @@
           "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_620-7e28ed4-release.zip",
           "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (620-7e28ed4-release)`\n- **VersionCode:** `620`\n- **Commit:** [`7e28ed4`](https://github.com/XiaoTong6666/Sui/commit/7e28ed4dfdb06790dbee0ea11d179bd950f8884d)\n- **Build time:** `2m 05s`\n\n## Assets\n\n- `Sui-v13.5.4.3_620-7e28ed4-release.zip`\n- `Sui-v13.5.4.3_620-7e28ed4-debug.zip`\n\n## SHA256\n\n- Release: `2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb`\n- Debug: `ebbf4ecbd78ea44f2d58720544dfe1178bc54010d4e384c7591f7a6a0b806ef5`\n\n## Message\n\n```text\nrefactor(storage): Consolidate Sui configuration and runtime files, Meow\n\n从旧版升级后请完整冷重启一次，热更新和软重启都无法保证旧进程退出并重新生成运行状态喵（认真地竖起耳朵）\n\n原本一次设置变更要分别写入好几个标记，Supervisor可能读到不同批次的开关和请求号喵 现在由root server把ADB Root开关、后端、请求号和KernelSU no-escape一起写进/data/adb/sui/settings.conf，同一次更新共用一份快照，临时文件同步到磁盘后再原子替换，Supervisor和shell子进程只读，Native和Java都能识别LF、CRLF和CR换行喵\n\n首次迁移按已发布版本的enable_adb_root、enable_adb_root_injection和ksu_no_escape标记恢复开关，已开启时生成新请求号，旧请求和回执都不沿用，新配置写入成功才清理旧标记喵 文件格式损坏时用默认设置重建，遇到I/O读取异常则保留原文件，查询暂用默认值并拒绝基于这次读取保存修改喵（小心地收好旧配置）\n\nsui_main探测到KernelSU不支持no-escape时通过启动参数通知root server关闭该选项，写回失败只记录警告，继续启动服务喵 Supervisor读不到有效配置时跳过本轮协调，确认ADB Root关闭且请求仍匹配后清理seclabel喵\n\nSystemUI和Settings的身份信息合并到/data/adb/sui/packages，Installer写入临时文件并回读校验后再原子替换喵 Supervisor定期检查磁盘文件，发现缺失、损坏或身份不一致时停止两个server并安排重建，保留上次确认的身份用于比较，重建失败就等待重试，正常后台刷新期间仍可用有效缓存拉起服务喵\n\n每次启动前清理旧的sui_shell运行目录，生成随机路径并通过参数交给root server，省去shell_dir_name喵 root server先给授权快照的临时文件设置0644权限再原子替换，避免shell收到通知时还读不了文件喵 shell server先注册FileObserver再读sui_uids.txt，核对切换编号、每行授权和末尾记录数后才替换内存快照，这样也能分清合法的空授权和被截断的文件喵（轻轻摇了摇尾巴）\n\n保留uid_configs表结构，把快捷方式Token迁入新增的metadata表，已有的非空Token优先，只有记录缺失或值为空时才补写，回读成功才缓存并删除旧文件，拿不到Token时跳过快捷方式创建，数据库损坏重建后原Token也会丢失喵\n\n日志采集器把PID写进持有的logcat.lock，启动时清理旧logcat.pid和shell_dir_name，旧固定运行目录清理成功或确认不存在后才删除install_boot_id喵 示例脚本post-install.example.sh随模块发布，用户自己的post-install.sh仍放在数据目录喵（收好工具）\n\n```\n",
           "size": 1712683,
-          "prerelease": false,
-          "sha256": "2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb"
+          "prerelease": false
         }
       ],
       "support": "https://github.com/XiaoTong6666/Sui/issues",

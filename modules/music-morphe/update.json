@@ -9,8 +9,7 @@
       "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221141/music-morphe-module-v9.35.54-arm64-v8a.zip",
       "changelog": "GooglePhotos: 8.2.1.1030128190  \nMusic-Morphe (arm64-v8a): 9.35.54  \nMusic-Morphe (arm-v7a): 9.35.54  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.35.448  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.8.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)\n\nPatches: RookieEnough/De-Vanced/patches-1.8.0.mpp  \n[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    \n\nSkipped:  \nPatches: crimera/piko/patches-3.13.0.mpp    ",
       "size": 75442413,
-      "prerelease": false,
-      "sha256": "5093884127b50975b23e7311cc93afb95292ec101f9b82ff6e7b6983cf992a49"
+      "prerelease": false
     },
     {
       "timestamp": 1797955875,

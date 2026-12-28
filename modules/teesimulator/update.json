@@ -9,8 +9,7 @@
       "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
       "changelog": "**Add `late-load` mode and improved RKP keyboxes support (#327)**\n\nBuilt from [`83f75fc`](https://github.com/JingMatrix/TEESimulator/commit/83f75fceda18c771052a8066723881c8dab955b6) by [run 46510451155](https://github.com/JingMatrix/TEESimulator/actions/runs/46510451155).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 18262223,
-      "prerelease": true,
-      "sha256": "797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
+      "prerelease": true
     },
     {
       "timestamp": 1792777536,

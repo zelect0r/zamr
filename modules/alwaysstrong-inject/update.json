@@ -8,8 +8,7 @@
       "versionCode": 1061,
       "zipUrl": "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-inject.zip",
       "changelog": "A small follow-up to v1.0.6: one new feature and two fixes.\n\n**New**\n- **Status notification (opt-in, Advanced > Automatic, default off).** When on, AlwaysStrong posts one notification with the current integrity level (STRONG / DEVICE / BASIC / CHANGE KEY) after each hourly check and on every Action. It updates the same notification in place instead of stacking new ones, and only re-posts when the level actually changes, so it never spams.\n\n**Fixes**\n- **Install no longer fails on some KernelSU-Next setups.** On a device whose root manager could not create its temp dir (the install log shows \"/dev/tmp: No such file or directory\"), busybox \"mkdir -p\" aborted on the root path and the install died with \"extract failed\". Module subdirectories are now created without that pitfall, and the optional helper binaries (aswatcher, asfetch) warn instead of aborting when they cannot be extracted, so the attestation core still installs.\n- **\"Block ROM spoof\" now also stops Infinity-X's Play Store spoof.** On ProjectInfinity-X's Android 16 scheme, the Play Store kept being spoofed after a reboot because the ROM's real master switch (spoof_pif_enabled) was never turned off. It is now set correctly, verified against the ROM source.\n\n**Builds:** three zips as before, `AlwaysStrong-v1.0.6.1.zip` (default / Fork), `-inject.zip`, `-nopif.zip` (Lite), all on the patched TEESimulator-RS.\n",
-      "size": 5094039,
-      "sha256": "6ec79a881bc5e9ec1f89fe03cad9fe6c958e09f967fd8a800ef6575384fc8837"
+      "size": 5094039
     },
     {
       "timestamp": 1794258855,

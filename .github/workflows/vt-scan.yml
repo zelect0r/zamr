@@ -31,7 +31,7 @@ jobs:
 
       - name: Commit VirusTotal results
         run: |
-          if git diff --quiet -- json/vt.json; then
+          if [ -z "$(git status --porcelain -- json/vt.json)" ]; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -45,6 +45,9 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
+            if [ -z "$(git status --porcelain -- json/vt.json)" ]; then
+              exit 0
+            fi
             git add json/vt.json
             git commit -m "Update VirusTotal scan results" || exit 0
           done

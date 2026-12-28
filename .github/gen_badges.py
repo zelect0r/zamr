@@ -128,6 +128,8 @@ def main():
 
         if isinstance(value, int):
             value_text = f"{int(value):,}".replace(",", ".")
+            if key == "total_downloads":
+                value_text += "M"
         else:
             value_text = str(value)
         label_upper = label.upper()

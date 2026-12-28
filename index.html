@@ -12,7 +12,7 @@
     h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1; margin:14px 0 20px; letter-spacing:-.06em; } h2 { margin:0; font-size:1.35rem; } p { color:var(--muted); margin:0 0 18px; } .hero { max-width:780px; }
     .actions { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 54px; } .button { display:inline-block; padding:11px 17px; border:1px solid var(--line); border-radius:10px; color:var(--text); text-decoration:none; font-weight:650; background:#17233d; } .button.primary { background:var(--accent); border-color:var(--accent); color:#081225; }
     .info { display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:0 0 16px; } #release-status { color:var(--muted); font-size:.9rem; }
-    .modules { display:grid; grid-template-columns:repeat(auto-fit,minmax(265px,1fr)); gap:16px; } .module { display:flex; flex-direction:column; min-height:220px; background:color-mix(in srgb,var(--panel) 92%,transparent); border:1px solid var(--line); border-radius:14px; padding:20px; } .module h3 { font-size:1.12rem; line-height:1.25; margin:0 0 7px; } .version { color:var(--accent2); font-size:.9rem; font-weight:700; } .module p { font-size:.92rem; margin:12px 0; } .meta { color:var(--muted); font-size:.8rem; margin-top:auto; } .links { display:flex; gap:10px; margin-top:16px; } .links a { color:var(--text); text-decoration:none; font-weight:650; font-size:.9rem; } .links a.download { color:var(--accent2); }
+    .modules { display:grid; grid-template-columns:repeat(auto-fit,minmax(265px,1fr)); gap:16px; } .module { display:flex; flex-direction:column; min-height:220px; background:color-mix(in srgb,var(--panel) 92%,transparent); border:1px solid var(--line); border-radius:14px; padding:20px; } .module h3 { font-size:1.12rem; line-height:1.25; margin:0 0 7px; } .version { color:var(--accent2); font-size:.9rem; font-weight:700; } .module p { font-size:.92rem; margin:12px 0; } .meta { color:var(--muted); font-size:.8rem; margin-top:auto; } .links { display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; align-items:center; } .links a { color:var(--text); text-decoration:none; font-weight:650; font-size:.9rem; } .links a.download { color:var(--accent2); } .links a.vt-clean { color:#8cf0c5; } .links a.vt-flagged { color:#ffb3bf; } .links a.vt-pending { color:var(--muted); }
     .notice { color:var(--text); } .notice a { color:var(--accent2); }
     .error { border:1px solid #a9576a; border-radius:12px; padding:18px; color:#ffd9df; background:#351b28; } footer { color:var(--muted); border-top:1px solid var(--line); margin-top:48px; padding-top:22px; font-size:.9rem; } @media (max-width:600px) { main { padding-top:44px; } }
   </style>
@@ -63,9 +63,42 @@
       const meta = document.createElement('div'); meta.className = 'meta'; meta.textContent = [module.author, formatDate(release.timestamp || module.added)].filter(Boolean).join(' · ');
       const links = document.createElement('div'); links.className = 'links'; links.append(externalLink('Download', release.zipUrl, 'download'));
       const vt = vtUrl(release);
-      if (vt) links.append(externalLink('VirusTotal', vt));
+      if (vt) {
+        const vtLink = externalLink('VirusTotal', vt);
+        vtLink.dataset.vtUrl = asText(release?.zipUrl).trim();
+        links.append(vtLink);
+      }
       if (module.homepage) links.append(externalLink('Project', module.homepage));
       card.append(heading, version, description, meta, links); modulesElement.append(card);
+    }
+    const applyVtResults = (results) => {
+      for (const link of modulesElement.querySelectorAll('a[data-vt-url]')) {
+        const info = results?.[link.dataset.vtUrl];
+        if (!info) continue;
+        const stats = info.stats || {};
+        const total = Number(stats.total || 0);
+        const malicious = Number(stats.malicious || 0) + Number(stats.suspicious || 0);
+        if (total > 0) {
+          link.textContent = `VirusTotal ${malicious}/${total}`;
+          link.title = `malicious ${stats.malicious||0}, suspicious ${stats.suspicious||0}, harmless ${stats.harmless||0}, undetected ${stats.undetected||0}`;
+          link.className = malicious > 0 ? 'vt-flagged' : 'vt-clean';
+        } else if (info.status === 'pending') {
+          link.textContent = 'VirusTotal pending';
+          link.className = 'vt-pending';
+        }
+        if (info.url) link.href = info.url;
+      }
+    };
+    async function loadVtResults() {
+      try {
+        const response = await fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) return;
+        const payload = await response.json();
+        applyVtResults(payload.results || {});
+        if (payload.updated) {
+          statusElement.textContent += ` · VT ${formatDate(payload.updated) || 'updated'}`;
+        }
+      } catch (_) { /* optional */ }
     }
     async function loadReleases() {
       try {
@@ -76,6 +109,7 @@
         const modules = [...(index.modules || [])].sort((a, b) => asText(a.name).localeCompare(asText(b.name), 'en'));
         modules.forEach(renderModule);
         statusElement.textContent = `${modules.length} modules · index updated ${formatDate(index.metadata?.timestamp) || 'just now'}`;
+        loadVtResults();
       } catch (_) {
         modulesElement.innerHTML = '<p class="error">The release index could not be loaded right now. Please try again later or open the JSON index directly.</p>';
         statusElement.textContent = 'Release index unavailable';

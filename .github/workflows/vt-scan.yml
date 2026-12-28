@@ -8,7 +8,11 @@ on:
   workflow_call:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: vt-scan
+  cancel-in-progress: false
 
 jobs:
   scan:
@@ -23,4 +27,24 @@ jobs:
       - name: Submit latest release URLs to VirusTotal
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
-        run: python .github/vt_scan.py
+        run: python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
+
+      - name: Commit VirusTotal results
+        run: |
+          if git diff --quiet -- json/vt.json; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add json/vt.json
+          git commit -m "Update VirusTotal scan results"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git fetch origin main
+            git reset --hard origin/main
+            python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
+            git add json/vt.json
+            git commit -m "Update VirusTotal scan results" || exit 0
+          done

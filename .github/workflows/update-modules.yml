@@ -173,13 +173,6 @@ jobs:
           base64 -w0 /tmp/modules.sig > json/modules.sig
           rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/modules.sig
 
-      - name: Submit latest release URLs to VirusTotal
-        env:
-          VT_API_KEY: ${{ secrets.VT_API_KEY }}
-        # Best-effort: do not fail index publishing because of VT rate limits.
-        continue-on-error: true
-        run: python .github/vt_scan.py
-
       - name: Commit updated modules
         run: |
           if git diff --quiet; then

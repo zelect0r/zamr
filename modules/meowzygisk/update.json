@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v5/v5-MeowZygisk.zip",
       "changelog": "> Release Date: 25/12/2026\r\n\r\n# What's New? \r\n\r\n## Meow Wheel -\r\n- Clarified root-grant and root-manager exemption logic in the denylist/mount-namespace handling\r\n- Fixed a bug where a single slow app launch could permanently stick the module's status at \"crashed\"\r\n- Fixed a thread-safety bug in the ReVanced-unmount (RVU) companion logic that could crash the companion under concurrent app launches\r\nHardened ELF library parsing against malformed or truncated files\r\n- Fixed several IPC reliability issues (dropped error detection on short reads, file-descriptor leaks, a fork-handling bug that could duplicate process execution)\r\n- Fixed an install-script bug that silently skipped the zip-corruption check\r\n- Removed unused/dead code\r\n\r\n## Meow Zygisk -\r\n- Improved injection lifecycle: the ptrace monitor now detaches once the zygotes are injected (idle detach)\r\n- Improved daemon IPC and error handling\r\n- Added module unmount support, with a WebUI toggle\r\n- Improved Magisk support and denylist handling\r\n- Added removal of the zn_magisk_compat module\r\n- Improved install-time verification (verify.sh)\r\n- Fixed the module status showing ❌ while idle\r\n- action.sh is now only included in debug builds\r\n- Redesigned WebUI\r\n- Removed debug logging toggle from the WebUI",
       "size": 791981,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "c35559018b6ed375b102278b93669a6784ac7b38de62ad9c9a5ab61bdbc5a907"
     },
     {
       "timestamp": 1796885007,

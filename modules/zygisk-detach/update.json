@@ -8,7 +8,8 @@
       "zipUrl": "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip",
       "changelog": "## What's Changed\r\n* Fix MTE process-name overread during specialization by @henriqueimoveis in https://github.com/j-hc/zygisk-detach/pull/113\r\n\r\n## New Contributors\r\n* @henriqueimoveis made their first contribution in https://github.com/j-hc/zygisk-detach/pull/113\r\n\r\n**Full Changelog**: https://github.com/j-hc/zygisk-detach/compare/v1.23.2...v1.24.0",
       "size": 371409,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "109acaa58bd0eaf9582099a2c3399464580011da8f0b1caeaedb988f2c04235f"
     },
     {
       "timestamp": 1783594313,

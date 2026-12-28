@@ -10,7 +10,7 @@
       "changelog": "## ReSuSFS v26.10.23 Changelog\r\n\r\n> [!Note]\r\n> This release is the same as previous release (v26.10.21) but released to list the module in KernelSU modules repo\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to 26.10.23 (@ahmed-alnassif)\r\n\r\n## Previous release\r\n\r\n### 🌐 WebUI\r\n\r\n- **fix:** fix the editor throwing an error when it closes (@ahmed-alnassif)\r\n\r\n### 🧩 Module\r\n\r\n- **refactor:** skip config prompts on fresh installs with no configs (@ahmed-alnassif)\r\n- **fix:** default CONFIGURE to true so ReSuSFS dir isn't left empty (@ahmed-alnassif)\r\n\r\n### ✨ Features\r\n\r\n- update the module icon (@ahmed-alnassif)\r\n\r\n### 📚 Documentation\r\n\r\n- update README for LKM support, scheduling and UserHub (@ahmed-alnassif)\r\n- update ReSuSFS description (@ahmed-alnassif)\r\n\r\n### ⚙️ CI/CD\r\n\r\n- use -9 max compression for smaller release zip to speed up user downloads (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v26.10.21 (@ahmed-alnassif)\r\n\r\n### 🤖 Automated\r\n\r\n- webui(deps): Bump marked in /webui in the webui-deps group (#26)\r\n- ",
       "size": 267182,
       "prerelease": false,
-      "sha256": "sha256:e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
+      "sha256": "e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34"
     },
     {
       "timestamp": 1792579508,

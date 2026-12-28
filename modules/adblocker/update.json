@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.27/adblocker-v0.1.27.apk.zip",
       "changelog": "## What's Changed\n* Stop a list's download when it is unsubscribed by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/231\n* Keep a snackbar's time when the tab changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/232\n* Stop capturing IPv6 when it does not answer by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/235\n* Keep proxy bypass addresses out of the log by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/237\n* Name the subscription a tested rule comes from by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/233\n* Say that a VPN app's system proxy bypasses filtering by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/234\n* Download lists over slow and filtered networks by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/236\n* Let an app accept the certificate from ADBlocker by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/239\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/240\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.26...v0.1.27",
       "size": 24638174,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "9160b6dcf84fee04971fcefa6dc2476f5499177a49d01af0bfc06c7d0bcebe77"
     },
     {
       "timestamp": 1798141038,
@@ -73,7 +74,7 @@
       "changelog": "## What's Changed\n* Copy the current Activity screenshots to the store listings by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/139\n* Update serde past its yanked release by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/141\n* Add a workflow that regenerates the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/140\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/142\n* Keep a test's fork from reordering other tests' close events by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/143\n* Preserve VPN forwarding decisions under load and reduce TCP scans by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/145\n* Keep active rules in sync with list changes by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/144\n* Bound encrypted DNS failover and reuse verified connections per route by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/146\n* Load larger filter subscriptions and confirm each active copy by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/147\n* Separate recorded filtering decisions from current rule tests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/148\n* Build and test scoped rules from recorded requests by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/149\n* Allow temporary filtering exceptions for the recorded app by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/150\n* Show how each app’s traffic was filtered over seven days by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/151\n* Filter app-directed DNS in the VPN and show lookup results in Activity by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/152\n* Update the Baseline Profile by @lihenggui in https://github.com/lihenggui/ADBlocker/pull/153\n\n\n**Full Changelog**: https://github.com/lihenggui/ADBlocker/compare/v0.1.19...v0.1.20",
       "size": 23869630,
       "prerelease": false,
-      "sha256": "sha256:969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f"
+      "sha256": "969c69f041e22d5ad18288fc27c33c891563f05f44fcc01129a9992250839d7f"
     },
     {
       "timestamp": 1796702286,

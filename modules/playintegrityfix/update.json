@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.10-inject-s/PlayIntegrityFix_v4.10-inject-s.zip",
       "changelog": "- Fix WebUI GitHub fetch cached result\r\n- Fix script only mode\r\n- New dynamic module.prop",
       "size": 700760,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "b09329b77d10316b3b07005c0f2c4873625433bb5a3cb70e8fa792b0ffb1a92f"
     },
     {
       "timestamp": 1792073506,

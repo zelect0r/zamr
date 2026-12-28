@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.91/android-luks-mounter-v1.5.91.zip",
       "changelog": "## What's changed\n\n- Minor update\n\n---\nSHA256 checksum is listed below.\nSHA256: 47fdad7e66d5517d47ebc87cbc290bb4c801a6715bc3ca74e0500b55259666a9  android-luks-mounter-v1.5.91.zip\n",
       "size": 47641,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "47fdad7e66d5517d47ebc87cbc290bb4c801a6715bc3ca74e0500b55259666a9"
     },
     {
       "timestamp": 1797267738,

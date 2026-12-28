@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.5.0/LMK_Controller-v1.5.0.zip",
       "changelog": "LMK Controller 1.5.0 brings a redesigned WebUI, live memory diagnostics, and safer profile management.\r\n\r\nHighlights\r\n- New Material inspired interface with local icons, themes, responsive cards and motion.\r\n- RAM, ZRAM, PSI and LMKD readbacks, logs and snapshot comparison.\r\n- Performance, Balanced and Multitasking profiles with saved selection across updates.\r\n- Native module card summary for profile, backend, swappiness and ZRAM.\r\n- Restore from the original installation snapshot.\r\n\r\nInstall the ZIP through KernelSU or Magisk, then reboot. Existing profiles and original snapshots are preserved when updating. Tested on a Galaxy S9 with KernelSU. Check the live readbacks after applying a profile because kernel behavior varies by device.",
       "size": 1325047,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "15763858c1d8957b48a622eb1942f8c525c8c481f5c061db76179faca19050b9"
     },
     {
       "timestamp": 1783560118,

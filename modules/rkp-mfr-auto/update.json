@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip",
       "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-233\nversionCode: 1799960515\ncommit: b9a4ddb6d42428bb26877cd40af161796c7ef2ff\n",
       "size": 784089,
-      "prerelease": true
+      "prerelease": true,
+      "sha256": "b0ae4abf0b1998b396da97bea8bd2b1d8bb5c99187e84d86aac2deb87c0217f3"
     },
     {
       "timestamp": 1797484985,

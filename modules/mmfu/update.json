@@ -10,7 +10,7 @@
       "changelog": "## What is new\n\n- **Rebuilt binaries** from the current sources (NDK r27c, API 34).\n- **Fixed the config path** to `/data/adb/modules/mmfu/config` — WebUI edits now actually take effect.\n- **Fixed** `hide_module_mounts=0` not disabling the forced denylist unmount.\n- **Fixed** the companion acknowledgement timeout mismatch, SIGPIPE handling and fork error handling.\n- **Material Design WebUI** (rdes style): dark/light/AMOLED themes, 16 accent colors, 23 languages. The language switch now also refreshes theme/accent labels and placeholders.\n- **webui.sh** now tolerates comments, blank lines and CRLF, and cleans up its temporary file.\n- **README**: new Scope / Limitations documentation and changelog.\n\nNo config format changes. Flashing over v1.3 keeps your existing config (customize.sh preserves it).\n\n## Support\n\nIf you find mmfu useful and would like to support its development and maintenance, you can support me on Ko-fi.\n\n[☕️ Support zelect0r/mmfu on Ko-fi](https://ko-fi.com/zelect0r)\n\nYour support helps me continue developing and maintaining mmfu. Thank you! ❤️",
       "size": 751028,
       "prerelease": false,
-      "sha256": "sha256:dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
+      "sha256": "dff237b177535aa2bdcfdd1b869f0eee3f102050d069bd0b0ab1b06cbd99f444"
     },
     {
       "timestamp": 1796012769,

@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v54/v54-Integrity-Box-18-12-2026.zip",
       "changelog": "> Note: Make sure to install any meta module if you want to use built-in ad blocker. [Magisk users don't need this.]",
       "size": 4496287,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "a142ddaaab605ee4d395319661d089cf04f863dc93983350a385c45c4571d728"
     },
     {
       "timestamp": 1797235914,

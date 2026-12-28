@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip",
       "changelog": "## What's Changed\r\n* Update emoji font to iOS 26.4 with ([Unicode 17.0](https://emojipedia.org/unicode-17.0)) support by @newhertz in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/143  Thanks to [mistu01/MEEMEmoji](https://github.com/mistu01/MEEMEmoji) for the source.\r\n\r\n## New Contributors\r\n* @newhertz made their first contribution in https://github.com/Keinta15/Magisk-iOS-Emoji/pull/143\r\n\r\n**Full Changelog**: https://github.com/Keinta15/Magisk-iOS-Emoji/compare/v18.4.1...v26.4",
       "size": 34470804,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "6bc1b10a3af903e7e55d1a70d45896275e827d19514a7f3883a4334912142a8d"
     },
     {
       "timestamp": 1774459594,

@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v2.1/ospl-fix-v2.1.zip",
       "changelog": "## v2.1: Fix SPL patching on KernelSU / APatch\n\n- Fixed **\"Error\" when applying the fix** on KernelSU or APatch: `resetprop` is now located on all root solutions (APatch `/data/adb/ap/bin`, Magisk `/data/adb/magisk`, KernelSU `/data/adb/ksu/bin`), matching the lookup used by the rdes project.\n- The boot fix now also runs through the module's `service.sh` hook, which Magisk, KernelSU and APatch execute; the legacy `/data/adb/service.d` copy is kept for older Magisk setups, and the WebUI accepts both.\n- Errors are now printed to stderr, so the WebUI shows the real cause instead of a generic \"Error\", and a failed system SPL write no longer reports success.\n\n### Install\n\nDownload `ospl-fix-v2.1.zip` and install it with your root module manager (Magisk / KernelSU / APatch).\n",
       "size": 29233,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "f8af2e9a3c3454f2907b05297885a96968059ef56886882070eafce76f8d8900"
     },
     {
       "timestamp": 1796438948,

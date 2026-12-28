@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip",
       "changelog": "- 修复一些问题\r\n\r\n---\r\n\r\n- Fix some issues\r\n\r\n---\r\n\r\nSHA256: 2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9",
       "size": 2840600,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9"
     },
     {
       "timestamp": 1760970675,

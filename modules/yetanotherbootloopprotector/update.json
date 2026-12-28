@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v8.152-35f37db/YetAnotherBootloopProtector-152-v8.152-35f37db.zip",
       "changelog": "- Fix false SystemUI bootloop triggers when secondary/clone-profile SystemUI PIDs appear, disappear, or reorder while the primary user-0 SystemUI PID remains alive (#10).\n- Whitelist ; The files `/data/adb/YABL/allowed-modules.txt` and `/data/adb/YABP/allowed-scripts.txt` can be used to customize the module disable behavior.\n\nIf a bootloop is detected, the modules listed in `allowed-modules.txt` will not be disabled, and the permissions of the scripts listed in `allowed-scripts.txt` will remain unchanged.\n\nYou can customize these files manually or use `webUI`\n",
       "size": 56060,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "f90302da153ee8880cc7a667aed9c48b86416e2eb1960da4161527f5a8e1877c"
     },
     {
       "timestamp": 1775546806,

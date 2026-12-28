@@ -10,7 +10,7 @@
       "changelog": "## What's changed\n\n- Add inotify block-device watcher for SD card (64ba6e7)\n\n## Checksums\n\n```\nSHA256  7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d  imgdrive-v4.0.zip\n```\n\nEnjoy !!!\n",
       "size": 180676,
       "prerelease": false,
-      "sha256": "sha256:7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
+      "sha256": "7c470346a9be14cb220c76b902837dc4ffbdc2a2cf817caee428faf746350a7d"
     },
     {
       "timestamp": 1790604499,

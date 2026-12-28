@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v249/FuseHide-1.249_249-ed525fd-release.zip",
       "changelog": "# FuseHide 1.249\n\n- **Version:** `1.249`\n- **VersionCode:** `249`\n- **Commit:** [`ed525fd`](https://github.com/XiaoTong6666/FuseHide/commit/ed525fd91dd5e5e9306b6df4112af83568d64e24)\n- **Build time:** `5m 13s`\n\n## Assets\n\n- `FuseHide_v249.apk`\n- `FuseHide_Debug_v249.apk`\n- `FuseHide-1.249_249-ed525fd-release.zip`\n\n## SHA256\n\n- Release: `00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7`\n- Debug: `4b7664e49fce7017e52fa649b40de578b3911568d77489236d4a31c8d3a96b9d`\n- Zygisk release: `00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7`\n\n## Message\n\n```text\nfix(hooks): support versioned FUSE session imports, Meow\n\n之前只识别 `_fuse_session_new_317`，遇到 AVD 的 `fuse_session_new_versioned` 就无法安装 Session hook 喵\n现在按实际 ELF relocation 汇总两个五参数入口，只有唯一匹配时才安装对应 wrapper，并在日志中注明选中的符号喵\n\n```\n",
       "size": 9307505,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7"
     },
     {
       "timestamp": 1798234718,

@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r3/Shellscaled-1.106.7-r3-arm64.zip",
       "changelog": "Tailscale 1.106.7 for ARM64 Android (Magisk / KernelSU).\n\nDownload the ZIP, install it in your root manager, and reboot. Updating preserves your login and settings.\n\n[CLI source: android-v1.106.7-r16](https://github.com/KyuubiRan/tailscale-android-cli/releases/tag/android-v1.106.7-r16)\n",
       "size": 13653883,
-      "prerelease": true
+      "prerelease": true,
+      "sha256": "1cfe6ea3292b85533aef723bfbde543aa684d0db97f34adbee40a357014b93fc"
     },
     {
       "timestamp": 1797908156,

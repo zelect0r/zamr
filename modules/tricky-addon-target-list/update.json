@@ -9,7 +9,7 @@
       "changelog": "### Tricky Addon module\r\n\r\n#### Breaking Change: Dropped support for old KernelSU and APatch versions - This release requires KernelSU 32234+ or APatch 11159+. For Magisk user, use [KSUWebUIStandalone fork](https://github.com/KOWX712/KSUWebUIStandalone/releases/latest) instead.\r\n\r\n- Add support for [OhMyKeymint](https://github.com/qwq233/OhMyKeymint) (#140).",
       "size": 567058,
       "prerelease": true,
-      "sha256": "sha256:5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
+      "sha256": "5da34d79ab064555357a3d2783a8ec8a19744b2aeb02c2597f60e2f42dd865d1"
     }
   ],
   "version": "v5.0-beta.4",

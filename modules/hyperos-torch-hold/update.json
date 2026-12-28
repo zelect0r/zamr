@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.2/HyperOS-Torch-Hold-1.2.zip",
       "changelog": "Updated the installer messages. English comes first, Russian follows; flashlight behavior is unchanged.\r\n\r\n[![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)\r\n\r\n<details>\r\n<summary>Русский</summary>\r\n\r\nОбновлены сообщения установщика: английский сверху, русский ниже. Работа фонарика не изменилась.\r\n\r\n</details>",
       "size": 4591,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "36f9f892b923a0bbd2e2666e9f294a55966a224f49b701838ae490267d0f5f82"
     },
     {
       "timestamp": 1797005559,

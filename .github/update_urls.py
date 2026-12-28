@@ -775,6 +775,10 @@ def main():
             version.get("version"): version
             for version in (update_json.get("versions") or [])
         }
+        # mmrl-util sync rewrites update.json without our stored fields, so
+        # also preserve them from the committed index (json/modules.json).
+        for version in (index_modules.get(module_id) or {}).get("versions") or []:
+            previous.setdefault(version.get("version"), version)
         for version in all_versions:
             old = previous.get(version["version"])
             if old and old.get("changelog") and not version.get("changelog"):

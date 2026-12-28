@@ -10,7 +10,7 @@
       "changelog": "Prepare the new version (#197) with New Crowdin updates (#193)\n\nWe did so many things in this release, but here is a summary of them, and some behavior changes.\n\nBehavior changes:\n\n- Hiding apps from the Play Store now requires you to use the \"X additional apps invisible\" section to match the presets' behavior. A toggle may be added to ignore the risky apps protection in next releases.\n- This version will not cover the ADB detection through Broadcast events anymore, because it was futile. You should disable USB debugging while not using it, for your safety.\n\nHighlights:\n\n- Rewrite ContentProviderHook to fix all known detections\n- Fix race conditions for Android 12 or below\n- Fix crashes in some Android 12 ROMs\n- Refactor logging options (moved into a separate menu)\n- Fix some permissions related detections (it was a bug caused by Google, this addition patches an Android bug)\n- Add new hooks to cover more areas for potential package detections (more hooks may be added later)\n- Fix vold app data isolation issues for initial sdk < 29 devices (by @Zaptyp)\n- Add another search path for getArchivedPackage (by @ad4mts)\n- Update all dependencies\n- Other fixes, improvements and (maybe) new bugs\n\n---------\n\nCo-authored-by: Patryk <43276401+Zaptyp@users.noreply.github.com>\nCo-authored-by: Ayham <joe0hauk@gmail.com>",
       "size": 2631968,
       "prerelease": false,
-      "sha256": "sha256:c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
+      "sha256": "c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
     },
     {
       "timestamp": 1795034400,

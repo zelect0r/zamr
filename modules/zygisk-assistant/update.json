@@ -8,7 +8,8 @@
       "zipUrl": "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.4/Zygisk-Assistant-v2.1.4-1013f8a-release.zip",
       "changelog": "Fixed a problem causing Zygisk Assistant to be detectable.\r\nUpdated prop scripts.\r\nCompiled with a newer compiler.",
       "size": 392961,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "9eca30a269dc676a66f67a9339185dee55cccd47dc1fc8eeea5416124626d67a"
     },
     {
       "timestamp": 1723905222,

@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.171/ihateads-v1.0.171-universal.zip",
       "changelog": "- **Dashboard**: the block rate shows since when it counts, the filter shortcut shows how many lists are on, and the 24-hour chart updates smoothly.\n- **Apps**: faster search by name, package or UID; only the open list is drawn; a failed load shows a Retry button instead of an empty page.\n- **Logs**: Allow, Block and Undo buttons carry a text label; the list, filters and app log show Retry when loading fails.\n- **Filter lists**: download progress shows in the Filter lists sheet, also for scheduled updates.\n- **Look**: compact category chips, better contrast in light and AMOLED modes, smoother motion, and labels that fit on narrow screens.\n",
       "size": 17645882,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "69d54c5ffd39aeb80298f21a286efa210c81fc79fda2eb4fea27da2f2a8afac2"
     },
     {
       "timestamp": 1798325794,

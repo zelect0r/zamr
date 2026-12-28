@@ -10,7 +10,7 @@
       "changelog": "- Improve autopif4 to fallback to a random device when no matching Pixel Canary build is found\r\n- Add optional skipping of device matching from Action button if skipmatchdevice file exists\r\n- Fix autopif4 Platform Beta check and erroneously commented security_patch on TEESimulator v4.x/Oh My Keymint\r\n- Update autopif4 and migrate for new enforced prop check on all and RKP keybox requirement for some Pixel Canary prints\r\n\r\nNote: Due to a currently unknown further check added by Google some devices can only pass when using bluejay, felix or tangorpro Pixel Canary fingerprints (plus Pixel 11 Series fingerprints if using an RKP keybox).\r\n",
       "size": 341951,
       "prerelease": false,
-      "sha256": "sha256:83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
+      "sha256": "83b4d5f32743805c5b5a69361d73b8ab9c095325e24f20711afa1abea837b58f"
     },
     {
       "timestamp": 1788024836,

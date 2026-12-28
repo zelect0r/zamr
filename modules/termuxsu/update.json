@@ -10,7 +10,7 @@
       "changelog": "## What's changed\n\n- fix: export TXSU_MODE; fix ns hardcoded fallback; fix child error msg; README: add missing env vars (abf41b6)\n\n## Checksums\n\n```\nSHA256  ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2  TermuxSu-v2.7.zip\n```\n",
       "size": 25865,
       "prerelease": false,
-      "sha256": "sha256:ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
+      "sha256": "ab5afcffda7ca43915f879d5195d44b7377a822e34da7c1f80e5e07ca88d1bf2"
     },
     {
       "timestamp": 1791034870,

@@ -9,7 +9,7 @@
       "changelog": "## bindhosts\nSystemless hosts for APatch, KernelSU and Magisk.\n\n---\n\n# Changelog:\n### 2.1.5\n- webui: use codemirror editor\n- scripts: support KSU late load\n- scripts/post-fs-data: add nomount metamodule support",
       "size": 258303,
       "prerelease": false,
-      "sha256": "sha256:1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
+      "sha256": "1568c00bbaddf94a10f191b27c0fe68690375ed0c90cc409c095a53b195f6b13"
     },
     {
       "timestamp": 1782357243,

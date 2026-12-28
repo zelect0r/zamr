@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip",
       "changelog": "## 🚀 v2.4 - Android 17 & Device Compatibility 🚀\n\nThis release adds Android 17 support and resolves injection failures across a range of device, kernel, and emulator configurations.\n\n### 📱 Android 17\n*   **Zygote Signatures**: Added the reworked app-specialize signatures for Android 17 (`useFifoUi`, and `cgroupUid` on QPR2) and GrapheneOS 17 (relocated `extraLongArgs`); outdated signatures previously left app processes uninjected. Unresolved signatures are now logged rather than skipped silently.\n*   **ProtectedData Symbols**: Added a fallback for the `ProtectedData` (de-)constructor symbols absent on the Android 17 preview.\n\n### 🖥 Device & Kernel Compatibility\n*   **ARMv9 BTI**: Cleared the stale `PSTATE.BTYPE` before remote calls, fixing a SIGILL on `dlopen` via ptrace on BTI-enabled hardware such as the Pixel 10 Pro XL.\n*   **Nested Zygote Startup**: Added hierarchical tracing through stub processes for `init → stub_zygote → zygote` boot chains, such as some VR headsets.\n*   **Emulators**: Updated the SELinux policy to permit reading the mount namespace, fixing root-process namespace updates under AVD (qemu) emulators.\n*   **Stack Guard Pages**: Skipped non-readable guard pages when scanning the main stack, fixing a SIGSEGV during system server fork on kernels that report the guard page inside the stack region.\n\n### 🔒 Root & Mounting\n*   **KernelSU Unmount**: Disabled KernelSU's in-kernel `kernel_umount`; NeoZygisk now performs module unmounting itself.\n*   **Isolated Processes**: Skipped module loading and process-flag retrieval for isolated processes when the daemon is unreachable.\n",
       "size": 2401208,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1"
     },
     {
       "timestamp": 1771031336,

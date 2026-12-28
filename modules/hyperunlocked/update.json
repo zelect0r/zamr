@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/ukriu/HyperUnlocked/releases/download/v2.4.0/HyperUnlocked.zip",
       "changelog": "## HyperUnlocked\nA Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.\n\n---\n\n# Changelog:\n### v.2.4.0\n- Add support for bionic material.\n- Add support for glass types in HOS4.\n- Add support for new prop migration in HOS4.\n- **Note:** HyperOS 4 has moved and made the previous deviceLevelList implementation obsolete. This version of the module only has one toggle for level 3 which is baked into high-end mode. So the device level list switcher in the WebUI will not function for HyperOS 4 properly. I simply don't have the time or the motivation to implement full functionality for the option for HyperOS 4, espically since most users use it at the maximum anyway. **So it will stay at the maximum setting if high-end mode is enabled,** until the next update.",
       "size": 80353,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "7c8b5fe5aa5b4ffdbdf6b5904a89a5b02d5b358bcc99ef906d41a987a552e02a"
     },
     {
       "timestamp": 1792004362,

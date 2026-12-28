@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip",
       "changelog": "- **vsock backend**: Added `vsock` transport mode alongside TCP for virtual machines. Connects from the VM host on port `5555` without pairing or network dependency, and starts earlier during boot (`post-fs-data`).\r\n- **Network interface binding (#6)**: Added interface checkboxes in the WebUI to bind specific IPv4 interfaces (including Ethernet, VPN, and cellular), defaulting to automatic Wi-Fi matching. mDNS now runs on LAN interfaces only and skips interfaces where multicast fails.\r\n- **Private PTY**: Added an optional **Private PTY** toggle (off by default) to isolate new terminal sessions in a separate `devpts` instance.\r\n- **WebUI redesign**: Polished layout, controls, language switcher, and copy in English and Simplified Chinese.\r\n",
       "size": 1465923,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "c79c54505c48a63e5d470ae6c679f2a29cbbe6efce79533deef016ce9c4d8070"
     },
     {
       "timestamp": 1792302382,

@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
       "changelog": "**Update dependencies and rebase LSPlant (#1111)**\n\nBuilt from [`7afa2b83`](https://github.com/JingMatrix/Vector/commit/7afa2b83a37c53403fb06b95045e5875344dd52c) by [run 46513092358](https://github.com/JingMatrix/Vector/actions/runs/46513092358).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3120-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3120-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
       "size": 7534147,
-      "prerelease": true
+      "prerelease": true,
+      "sha256": "9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
     },
     {
       "timestamp": 1794735915,

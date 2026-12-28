@@ -9,7 +9,8 @@
       "zipUrl": "https://github.com/ferrdishx/gms-optimizer-reborn/releases/download/1.0.2/gms-optimizer-reborn-1.0.2.zip",
       "changelog": "### What's new\r\n\r\n- **Icons:** fixed clipping caused by img and letter avatar rendering side-by-side; letter clears when icon loads and restores on error\r\n- **App labels:** removed heuristic name guessing entirely — apps now show their real name fetched via `aapt2`/`aapt` as they enter the viewport\r\n- **Search:** filter now uses real cached labels instead of the package name heuristic",
       "size": 18550,
-      "prerelease": false
+      "prerelease": false,
+      "sha256": "13a29f7a52611163a59f1a38f0d98eaa41f356175f3b2c2b5f8dfe02ec0d1ab2"
     },
     {
       "timestamp": 1782346319,

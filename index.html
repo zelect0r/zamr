@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="zamr - live Android root module index for Magisk, KernelSU, APatch and MMRL.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='42' font-family='system-ui,Arial' font-size='26' font-weight='700' text-anchor='middle' fill='%238cf0c5'%3Ez%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0d1526">
+  <link rel="manifest" href="./manifest.webmanifest">
   <title>zamr · Android Modules Repository</title>
   <style>
     :root { color-scheme:dark; --bg:#0b1020; --panel:#121a2d; --line:#263451; --text:#edf3ff; --muted:#aab7d0; --accent:#73a7ff; --accent2:#8cf0c5; --danger:#ffb3bf; }
@@ -69,6 +71,22 @@
     .empty, .error { padding:20px; color:var(--muted); }
     .error { color:#ffd9df; background:#351b28; border:1px solid #a9576a; border-radius:12px; }
     footer { color:var(--muted); border-top:1px solid var(--line); margin-top:28px; padding-top:22px; font-size:.9rem; }
+    .stale { background:#3a2a16; color:#e0a95c; border-radius:999px; padding:1px 7px; font-size:.66rem; font-weight:600; margin-left:6px; white-space:nowrap; vertical-align:middle; }
+    .clog-toggle { background:none; border:0; color:var(--accent); cursor:pointer; font:inherit; font-size:.8rem; padding:0; text-decoration:underline; }
+    .clog-toggle:hover { color:var(--accent2); }
+    .clog-row td { background:color-mix(in srgb, var(--panel) 55%, transparent); font-size:.85rem; line-height:1.5; }
+    .cards { display:none; }
+    @media (max-width:700px) {
+      .table-wrap { display:none; }
+      .cards { display:flex; flex-direction:column; gap:12px; }
+      .card { background:color-mix(in srgb,var(--panel) 92%,transparent); border:1px solid var(--line); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:8px; }
+      .card-top { display:flex; align-items:center; gap:8px; justify-content:space-between; }
+      .card .name { font-weight:700; color:var(--text); text-decoration:none; }
+      .card-ver { color:var(--muted); font-size:.82rem; }
+      .card-desc { font-size:.9rem; }
+      .card-meta { color:var(--muted); font-size:.78rem; }
+      .card .links { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+    }
     @media (max-width:700px) { main { padding-top:36px; } input { min-width:100%; width:100%; } .toolbar-left { width:100%; } }
   </style>
 </head>
@@ -137,6 +155,7 @@
           </tbody>
         </table>
       </div>
+      <div id="cards" class="cards"></div>
     </section>
 
     <footer>Release data is synchronized automatically from upstream releases. Root modules modify your system: create a backup first.</footer>
@@ -153,6 +172,15 @@
     const topListEl = document.querySelector('#top-list');
     const toggleTopEl = document.querySelector('#toggle-top');
     const refreshEl = document.querySelector('#refresh');
+    const cardsEl = document.querySelector('#cards');
+    const syncState = () => {
+      const p = new URLSearchParams();
+      if (qEl.value) p.set('q', qEl.value);
+      if (catEl.value) p.set('category', catEl.value);
+      if (compatEl.value) p.set('compat', compatEl.value);
+      const s = p.toString();
+      history.replaceState(null, '', s ? '?' + s : location.pathname);
+    };
     let indexUpdatedText = '';
     let vtUpdatedText = '';
     const asText = (v) => v == null ? '' : String(v);
@@ -354,8 +382,12 @@
         dir.textContent = btn.dataset.sort === sortKey ? (sortDir === 1 ? '▲' : '▼') : '';
       }
 
+      const now = Date.now() / 1000;
+      const isStale = (m) => m.updatedTs > 0 && (now - m.updatedTs) > 180 * 86400;
+
       if (!items.length) {
         rowsEl.innerHTML = '<tr><td colspan="11" class="empty">No modules match the current filter.</td></tr>';
+        cardsEl.innerHTML = '';
       } else {
         rowsEl.innerHTML = items.map(m => {
           const name = escape(m.name);
@@ -368,9 +400,12 @@
             : '<span class="pill">—</span>';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
+          const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
+          const stale = isStale(m) ? ' <span class="stale" title="No update for more than 180 days">stale</span>' : '';
+          const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="11">${escape(m.release.changelog).replace(/\n/g,'<br>')}</td></tr>` : '';
           return `<tr>
             <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
-            <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}</td>
+            <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}${stale}</td>
             <td>${escape(m.category)}</td>
             <td class="keywords">${escape(m.keywords)}</td>
             <td>${compat}</td>
@@ -379,8 +414,23 @@
             <td>${escape(m.api)}</td>
             <td>${escape(m.arch)}</td>
             <td>${vt}</td>
-            <td><div class="links">${dl}${proj}</div></td>
-          </tr>`;
+            <td><div class="links">${dl}${proj}${clog}</div></td>
+          </tr>${clogRow}`;
+        }).join('');
+        cardsEl.innerHTML = items.map(m => {
+          const name = escape(m.name);
+          const home = escape(m.homepage);
+          const vt = m.vt.url ? `<a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal ${escape(m.vt.resultText || '')}</a>` : '';
+          const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
+          const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
+          const stale = isStale(m) ? '<span class="stale" title="No update for more than 180 days">stale</span>' : '';
+          return `<div class="card">
+            <div class="card-top">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${stale}</div>
+            <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
+            <div class="card-desc">${escape(m.description)}</div>
+            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}</div>
+            <div class="links">${dl}${proj}${vt}</div>
+          </div>`;
         }).join('');
       }
       const suffix = [indexUpdatedText, vtUpdatedText].filter(Boolean).join(' · ');
@@ -455,6 +505,10 @@
             const opt = document.createElement('option');
             opt.value = c; opt.textContent = c; catEl.append(opt);
           }
+          const params = new URLSearchParams(location.search);
+          if (params.has('q')) qEl.value = params.get('q');
+          if (params.has('category')) catEl.value = params.get('category');
+          if (params.has('compat')) compatEl.value = params.get('compat');
           for (const btn of document.querySelectorAll('th button[data-sort]')) {
             btn.addEventListener('click', () => {
               const key = btn.dataset.sort;
@@ -462,9 +516,17 @@
               render();
             });
           }
-          qEl.addEventListener('input', render);
-          catEl.addEventListener('change', render);
-          compatEl.addEventListener('change', render);
+          qEl.addEventListener('input', () => { render(); syncState(); });
+          catEl.addEventListener('change', () => { render(); syncState(); });
+          compatEl.addEventListener('change', () => { render(); syncState(); });
+          rowsEl.addEventListener('click', (ev) => {
+            const btn = ev.target.closest('.clog-toggle');
+            if (!btn) return;
+            const row = document.querySelector(`tr.clog-row[data-for="${btn.dataset.id}"]`);
+            if (!row) return;
+            row.hidden = !row.hidden;
+            btn.textContent = row.hidden ? 'Changelog' : 'Hide changelog';
+          });
           toggleTopEl.addEventListener('click', () => {
             const show = topSection.hidden;
             topSection.hidden = !show;
@@ -501,6 +563,9 @@
     }
     refreshEl.addEventListener('click', load);
     setInterval(() => { if (!document.hidden) refreshVt(); }, 600000);
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+    }
     load();
   </script>
 </body>

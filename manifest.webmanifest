@@ -1,0 +1,20 @@
+{
+  "name": "zelect0r's Android Modules Repository",
+  "short_name": "ZAMR",
+  "description": "Live index of root modules for Magisk, KernelSU, APatch and MMRL, with VirusTotal scan results.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1526",
+  "theme_color": "#0d1526",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -42,14 +42,16 @@
       anchor.target = '_blank'; anchor.rel = 'noopener noreferrer'; return anchor;
     };
     const vtUrl = (release) => {
+      const zip = asText(release?.zipUrl).trim();
+      if (zip) {
+        const bytes = new TextEncoder().encode(zip);
+        let bin = ''; for (const b of bytes) bin += String.fromCharCode(b);
+        const id = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/,'');
+        return `https://www.virustotal.com/gui/url/${id}`;
+      }
       const sha = asText(release?.sha256).trim().toLowerCase();
       if (/^[a-f0-9]{64}$/.test(sha)) return `https://www.virustotal.com/gui/file/${sha}`;
-      const zip = asText(release?.zipUrl).trim();
-      if (!zip) return '';
-      const bytes = new TextEncoder().encode(zip);
-      let bin = ''; for (const b of bytes) bin += String.fromCharCode(b);
-      const id = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/,'');
-      return `https://www.virustotal.com/gui/url/${id}`;
+      return '';
     };
     function renderModule(module) {
       const release = module.versions?.[0];

@@ -141,7 +141,9 @@ def main():
 
     now = int(time.time())
     print(f'Found {len(urls)} latest release URLs')
-    results = dict(existing)
+    # Drop entries whose zipUrl is no longer referenced by the current index so
+    # stale results do not accumulate (the front-end counts only current URLs).
+    results = {u: info for u, info in existing.items() if u in seen}
     submitted = 0
     failed = 0
     rate_limited = 0

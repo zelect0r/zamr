@@ -471,8 +471,21 @@
       const el = document.querySelector('#stats');
       if (!el) return;
       const results = Object.values(vtResults).filter(x => x && typeof x === 'object');
-      const clean = results.filter(x => x.status === 'clean').length;
-      const total = results.length;
+      const currentUrls = new Set((index.modules || []).map(m => ((m.versions || [])[0] || {}).zipUrl).filter(Boolean));
+      let clean = 0, flagged = 0, total = 0;
+      if (currentUrls.size) {
+        for (const u of currentUrls) {
+          const info = vtResults[u];
+          if (!info || typeof info !== 'object') continue;
+          total++;
+          if (info.status === 'clean') clean++;
+          else if (info.status === 'flagged') flagged++;
+        }
+      } else {
+        clean = results.filter(x => x.status === 'clean').length;
+        flagged = results.filter(x => x.status === 'flagged').length;
+        total = results.length;
+      }
       const downloads = dlPayload.downloads || {};
       const withDownloads = Object.values(downloads).filter(v => v > 0).length;
       const views = viewsPayload && viewsPayload.total_views != null ? viewsPayload.total_views : '';

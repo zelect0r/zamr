@@ -24,11 +24,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          curl -fsSL \
+          set -euo pipefail
+          resp="$(curl -fsSL \
             -H "Authorization: Bearer $GITHUB_TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views" \
-            | jq '{count, uniques, updated: now}' > json/repo_views.json
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views")"
+          echo "$resp" | jq '{count, uniques, updated: now}' > json/repo_views.json
+          test -s json/repo_views.json || { echo "::error::repo_views.json was empty; aborting"; exit 1; }
           cat json/repo_views.json
 
       - name: Commit views count

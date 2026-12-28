@@ -1,5 +1,5 @@
 {
-  "updated": 1798498921,
+  "updated": 1798499346,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -954,32 +954,32 @@
       "checked_at": 1798482604
     },
     "https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2xpaGVuZ2d1aS9iaWdicm90aGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjguMC9iaWdfYnJvdGhlci12MC44LjAuYXBrLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798498921
+      "scanned_at": 1798498921,
+      "checked_at": 1798499347
     },
     "https://github.com/ash-iir/ihateads/releases/download/v1.0.176/ihateads-v1.0.176-universal.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xNzYvaWhhdGVhZHMtdjEuMC4xNzYtdW5pdmVyc2FsLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798498937
+      "scanned_at": 1798498936,
+      "checked_at": 1798499362
     }
   }
 }

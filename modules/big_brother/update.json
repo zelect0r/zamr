@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1798497098,
+      "version": "v0.8.0",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip",
+      "changelog": "## What's Changed\n* Add missing module scopes from the app and ask for fewer restarts by @lihenggui in https://github.com/lihenggui/bigbrother/pull/358\n* Regenerate the baseline and startup profiles by @github-actions[bot] in https://github.com/lihenggui/bigbrother/pull/360\n* Write less while recording and read an app's records faster by @lihenggui in https://github.com/lihenggui/bigbrother/pull/362\n* Move the probes of faccessat and opens by @lihenggui in https://github.com/lihenggui/bigbrother/pull/361\n* Answer an app's checks of its own app ops by @lihenggui in https://github.com/lihenggui/bigbrother/pull/367\n* Update dependencies to their latest stable versions by @lihenggui in https://github.com/lihenggui/bigbrother/pull/368\n* Show what apps obtained by @lihenggui in https://github.com/lihenggui/bigbrother/pull/369\n* Release v0.8.0 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/370\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.7.7...v0.8.0",
+      "size": 12377620,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798268554,
       "version": "v0.7.7",
       "versionCode": 25,
@@ -167,6 +176,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.7.7",
-  "versionCode": 25
+  "version": "v0.8.0",
+  "versionCode": 26
 }

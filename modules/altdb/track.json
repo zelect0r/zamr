@@ -22,5 +22,6 @@
   },
   "added": 1797846139,
   "last_update": 1796531683.0,
-  "versions": 1
+  "versions": 1,
+  "minApi": 30
 }

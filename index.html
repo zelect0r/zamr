@@ -27,6 +27,15 @@
     #status { color:var(--muted); font-size:.9rem; padding-bottom:10px; }
     .refresh { background:#17233d; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:8px 14px; font:inherit; font-weight:650; cursor:pointer; }
     .refresh:hover { border-color:var(--accent); color:var(--accent); }
+    .top-section { margin:0 0 26px; padding:18px 20px; background:color-mix(in srgb,var(--panel) 92%,transparent); border:1px solid var(--line); border-radius:14px; }
+    .top-section h2 { margin:0 0 12px; font-size:1.25rem; }
+    .top10 { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:8px 22px; }
+    .top10 li { display:flex; align-items:center; gap:10px; min-width:0; }
+    .rank { flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:#17233d; color:var(--accent2); font-size:.78rem; font-weight:700; display:inline-flex; align-items:center; justify-content:center; }
+    .top10 .name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--text); text-decoration:none; }
+    .top10 .name:hover { color:var(--accent); }
+    .top10 .dl { margin-left:auto; color:var(--muted); font-size:.82rem; white-space:nowrap; }
+    td.updated { white-space:nowrap; color:var(--muted); font-size:.86rem; }
     .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:14px; background:color-mix(in srgb,var(--panel) 92%,transparent); }
     table { width:100%; border-collapse:collapse; min-width:1260px; }
     th, td { padding:12px 12px; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
@@ -75,6 +84,11 @@
       </div>
     </section>
 
+    <section aria-labelledby="top-heading" id="top-section" hidden>
+      <h2 id="top-heading">Top 10 downloads</h2>
+      <ol id="top-list" class="top10"></ol>
+    </section>
+
     <section aria-labelledby="modules-heading">
       <div class="toolbar">
         <div class="toolbar-left">
@@ -86,14 +100,24 @@
             <label for="category">Category</label>
             <select id="category"><option value="">All categories</option></select>
           </div>
+          <div>
+            <label for="compat">Compatibility</label>
+            <select id="compat"><option value="">All</option><option>Magisk</option><option>KernelSU</option><option>APatch</option></select>
+          </div>
         </div>
-        <div class="toolbar-right"><button id="refresh" class="refresh" type="button">Refresh</button><div id="status" role="status">Loading index…</div></div>
+        <div class="toolbar-right">
+          <button id="export-csv" class="refresh" type="button">CSV</button>
+          <button id="export-json" class="refresh" type="button">JSON</button>
+          <button id="refresh" class="refresh" type="button">Refresh</button>
+          <div id="status" role="status">Loading index…</div>
+        </div>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th><button data-sort="name" type="button">Module <span class="dir"></span></button></th>
+              <th><button data-sort="updated" type="button">Updated <span class="dir"></span></button></th>
               <th><button data-sort="category" type="button">Category <span class="dir"></span></button></th>
               <th><button data-sort="keywords" type="button">Keywords <span class="dir"></span></button></th>
               <th><button data-sort="compat" type="button">Compatibility <span class="dir"></span></button></th>
@@ -106,7 +130,7 @@
             </tr>
           </thead>
           <tbody id="rows">
-            <tr><td colspan="10" class="empty">Loading modules…</td></tr>
+            <tr><td colspan="11" class="empty">Loading modules…</td></tr>
           </tbody>
         </table>
       </div>
@@ -119,6 +143,11 @@
     const statusEl = document.querySelector('#status');
     const qEl = document.querySelector('#q');
     const catEl = document.querySelector('#category');
+    const compatEl = document.querySelector('#compat');
+    const exportCsvEl = document.querySelector('#export-csv');
+    const exportJsonEl = document.querySelector('#export-json');
+    const topSection = document.querySelector('#top-section');
+    const topListEl = document.querySelector('#top-list');
     const refreshEl = document.querySelector('#refresh');
     let indexUpdatedText = '';
     let vtUpdatedText = '';
@@ -201,6 +230,46 @@
     let sortKey = 'name';
     let sortDir = 1;
 
+    const formatNumber = (n) => {
+      const x = Number(n) || 0;
+      if (x >= 1e6) return (x/1e6).toFixed(1).replace(/\.0$/,'') + 'M';
+      if (x >= 1e3) return (x/1e3).toFixed(1).replace(/\.0$/,'') + 'k';
+      return String(x);
+    };
+    const timeAgo = (ts) => {
+      if (!ts) return '';
+      const s = Math.max(0, Math.floor(Date.now()/1000 - ts));
+      if (s < 60) return 'just now';
+      if (s < 3600) return `${Math.floor(s/60)} min ago`;
+      if (s < 86400) return `${Math.floor(s/3600)} h ago`;
+      const d = Math.floor(s/86400);
+      return d === 1 ? 'yesterday' : `${d} days ago`;
+    };
+    const csvCell = (v) => {
+      const s = asText(v);
+      return /[",\n]/.test(s) ? '"' + s.replace(/"/g,'""') + '"' : s;
+    };
+    function downloadText(name, content, type) {
+      const blob = new Blob([content], {type});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = name; document.body.append(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    }
+    function fillTop10(payload) {
+      const dl = payload?.downloads || {};
+      const entries = Object.entries(dl).map(([id, c]) => ({ id, c: Number(c) || 0 }));
+      if (!entries.length) return;
+      entries.sort((a,b) => b.c - a.c);
+      topListEl.innerHTML = entries.slice(0,10).map((e,i) => {
+        const m = all.find(x => x.id === e.id);
+        const href = m?.homepage ? ` href="${escape(m.homepage)}"` : '';
+        const name = m ? escape(m.name) : escape(e.id);
+        return `<li><span class="rank">${i+1}</span><a class="name"${href} target="_blank" rel="noopener noreferrer">${name}</a><span class="dl">⬇ ${formatNumber(e.c)}</span></li>`;
+      }).join('');
+      topSection.hidden = false;
+    }
+
     const escape = (s) => asText(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     const compatOf = (m) => {
       const cats = Array.isArray(m.categories) ? m.categories : [];
@@ -263,8 +332,10 @@
     function render() {
       const q = lower(qEl.value).trim();
       const cat = catEl.value;
+      const compatFilter = compatEl.value;
       let items = all.filter(m => {
         if (cat && m.category !== cat) return false;
+        if (compatFilter && !m.compat.includes(compatFilter)) return false;
         if (!q) return true;
         return m.search.includes(q);
       });
@@ -281,7 +352,7 @@
       }
 
       if (!items.length) {
-        rowsEl.innerHTML = '<tr><td colspan="10" class="empty">No modules match the current filter.</td></tr>';
+        rowsEl.innerHTML = '<tr><td colspan="11" class="empty">No modules match the current filter.</td></tr>';
       } else {
         rowsEl.innerHTML = items.map(m => {
           const name = escape(m.name);
@@ -296,6 +367,7 @@
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           return `<tr>
             <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
+            <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}</td>
             <td>${escape(m.category)}</td>
             <td class="keywords">${escape(m.keywords)}</td>
             <td>${compat}</td>
@@ -329,14 +401,16 @@
       refreshEl.disabled = true;
       refreshEl.textContent = 'Refresh…';
       try {
-        const [idxRes, vtRes] = await Promise.all([
+        const [idxRes, vtRes, dlRes] = await Promise.all([
           fetch(`json/modules.json?v=${Date.now()}`, { cache: 'no-store' }),
-          fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null)
+          fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
+          fetch(`json/downloads.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null)
         ]);
         if (!idxRes.ok) throw new Error(`HTTP ${idxRes.status}`);
         const index = await idxRes.json();
         const vtPayload = vtRes && vtRes.ok ? await vtRes.json().catch(() => ({})) : {};
         const vtResults = vtPayload.results || {};
+        const dlPayload = dlRes && dlRes.ok ? await dlRes.json().catch(() => ({})) : {};
 
         all = (index.modules || []).map(m => {
           const release = (m.versions && m.versions[0]) || {};
@@ -349,6 +423,8 @@
             name: asText(m.name || m.id),
             author: asText(m.author),
             version: asText(release.version || m.version),
+            updated: release.timestamp ? timeAgo(release.timestamp) : '',
+            updatedTs: Number(release.timestamp) || 0,
             description: asText(m.description),
             homepage: asText(m.homepage || m.track?.source),
             download: asText(release.zipUrl),
@@ -366,6 +442,7 @@
           return item;
         });
         decorateWithVt(all, vtResults);
+        fillTop10(dlPayload);
 
         indexUpdatedText = `index updated ${formatDate(index.metadata?.timestamp) || 'just now'}`;
         vtUpdatedText = vtPayload.updated ? `VT ${formatDate(vtPayload.updated)}` : '';
@@ -384,11 +461,29 @@
           }
           qEl.addEventListener('input', render);
           catEl.addEventListener('change', render);
+          compatEl.addEventListener('change', render);
+          exportCsvEl.addEventListener('click', () => {
+            const head = ['id','name','author','version','updated','category','keywords','compat','webui','license','api','arch','download','homepage','vtStatus','vtDetections','vtUrl'];
+            const lines = [head.join(',')].concat(all.map(m => [
+              m.id, m.name, m.author, m.version, m.updatedTs ? formatDate(m.updatedTs) : '', m.category,
+              m.keywords, m.compat, m.webui ? 'yes' : 'no', m.license, m.api, m.arch,
+              m.download, m.homepage, m.vt.status, m.vt.resultText.replace(/[✓⚠]/g,'').trim(), m.vt.url || ''
+            ].map(csvCell).join(',')));
+            downloadText('zamr-modules.csv', lines.join('\n'), 'text/csv;charset=utf-8');
+          });
+          exportJsonEl.addEventListener('click', () => {
+            downloadText('zamr-modules.json', JSON.stringify(all.map(m => ({
+              id: m.id, name: m.name, author: m.author, version: m.version, category: m.category,
+              keywords: m.keywords, compat: m.compat, webui: m.webui, license: m.license,
+              api: m.api, arch: m.arch, download: m.download, homepage: m.homepage,
+              vt: { status: m.vt.status, detections: m.vt.resultText.replace(/[✓⚠]/g,'').trim(), url: m.vt.url }
+            })), null, 2), 'application/json');
+          });
           catEl.dataset.ready = '1';
         }
         render();
       } catch (e) {
-        rowsEl.innerHTML = '<tr><td colspan="10" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
+        rowsEl.innerHTML = '<tr><td colspan="11" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
         statusEl.textContent = 'Index unavailable';
       } finally {
         refreshEl.disabled = false;

@@ -1,0 +1,59 @@
+name: Download statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Once daily, after the VT scan has settled.
+    - cron: "30 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/download_stats.py"
+      - ".github/workflows/download-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Collect release download counts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python .github/download_stats.py --root "$GITHUB_WORKSPACE"
+
+      - name: Commit download statistics
+        run: |
+          files="json/downloads.json"
+          if [ -z "$(git status --porcelain -- $files)" ]; then
+            exit 0
+          fi
+          cp json/downloads.json /tmp/downloads.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "Update download statistics"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/downloads.json json/downloads.json
+            if [ -z "$(git status --porcelain -- $files)" ]; then
+              exit 0
+            fi
+            git add $files
+            git commit -m "Update download statistics" || exit 0
+          done

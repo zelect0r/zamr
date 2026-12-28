@@ -203,18 +203,41 @@ jobs:
             -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
           openssl dgst -sha256 -sign /tmp/feed-key.pem -out /tmp/modules.sig json/modules.json
           base64 -w0 /tmp/modules.sig > json/modules.sig
-          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/modules.sig
+          rm -f /tmp/feed-key.pem
+
+      - name: Verify module index signature
+        # Extracts the matching public key (committed under keys/ so anyone can
+        # verify the index) and checks the committed signature. Fails the
+        # build if the signature does not match the index content.
+        env:
+          FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
+          FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
+          FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
+        run: |
+          openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
+            -clcerts -nokeys -out /tmp/feed-public.pem 2>/dev/null
+          mkdir -p keys
+          if [ ! -f keys/feed-public.pem ] || ! cmp -s /tmp/feed-public.pem keys/feed-public.pem; then
+            cp /tmp/feed-public.pem keys/feed-public.pem
+          fi
+          base64 -d json/modules.sig > /tmp/modules.sig
+          if ! openssl dgst -sha256 -verify keys/feed-public.pem \
+               -signature /tmp/modules.sig json/modules.json > /dev/null 2>&1; then
+            echo "::error::Module index signature does not match json/modules.json"
+            exit 1
+          fi
+          rm -f /tmp/feed.jks /tmp/feed-public.pem /tmp/modules.sig
 
       - name: Commit updated modules
         id: commit
         run: |
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain -- json/modules.json json/modules.sig keys)" ]; then
             echo "index_changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add json/modules.json json/modules.sig modules .github/update_urls.py
+          git add json/modules.json json/modules.sig keys modules .github/update_urls.py
           git commit -m "Update module releases"
 
           # Several runs can finish around the same time (schedule/manual).

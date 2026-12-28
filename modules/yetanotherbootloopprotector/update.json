@@ -1,0 +1,80 @@
+{
+  "id": "yetanotherbootloopprotector",
+  "timestamp": 1798223216.0,
+  "versions": [
+    {
+      "timestamp": 1798223216,
+      "version": "v8.152-35f37db",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v8.152-35f37db/YetAnotherBootloopProtector-152-v8.152-35f37db.zip",
+      "changelog": "- Fix false SystemUI bootloop triggers when secondary/clone-profile SystemUI PIDs appear, disappear, or reorder while the primary user-0 SystemUI PID remains alive (#10).\n- Whitelist ; The files `/data/adb/YABL/allowed-modules.txt` and `/data/adb/YABP/allowed-scripts.txt` can be used to customize the module disable behavior.\n\nIf a bootloop is detected, the modules listed in `allowed-modules.txt` will not be disabled, and the permissions of the scripts listed in `allowed-scripts.txt` will remain unchanged.\n\nYou can customize these files manually or use `webUI`\n",
+      "size": 56060,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775546806,
+      "version": "v8.138-6537c16",
+      "versionCode": 138,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v8.138-6537c16/YetAnotherBootloopProtector-138-v8.138-6537c16.zip",
+      "changelog": "- Whitelist ; The files `/data/adb/YABL/allowed-modules.txt` and `/data/adb/YABP/allowed-scripts.txt` can be used to customize the module disable behavior.\r\n\r\nIf a bootloop is detected, the modules listed in `allowed-modules.txt` will not be disabled, and the permissions of the scripts listed in `allowed-scripts.txt` will remain unchanged.\r\n\r\nYou can customize these files manually or use `webUI`\r\n",
+      "size": 55026,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741073179,
+      "version": "4.4",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/4.4/YetAnotherBootloopProtector-21-4.4.zip",
+      "changelog": "- Whitelist ; The files `/data/adb/YABL/allowed-modules.txt` and `/data/adb/YABP/allowed-scripts.txt` can be used to customize the module disable behavior.\r\n\r\nIf a bootloop is detected, the modules listed in `allowed-modules.txt` will not be disabled, and the permissions of the scripts listed in `allowed-scripts.txt` will remain unchanged.\r\n\r\nYou can customize these files manually or use `webUI`\r\n",
+      "size": 16401,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1739712232,
+      "version": "v4.3.2",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v4.3.2/YetAnotherBootloopProtector-v4.3.2-fix.zip",
+      "changelog": "- Added a simple webui",
+      "size": 13218,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737690972,
+      "version": "v4.3.1",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v4.3.1/YetAnotherBootloopProtector-v4.3.1.zip",
+      "changelog": "",
+      "size": 8120,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737531289,
+      "version": "v4.3",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v4.3/YetAnotherBootloopProtector-v4.3.zip",
+      "changelog": "",
+      "size": 8018,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1736686273,
+      "version": "V4.2",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/V4.2/YetAnotherBootloopProtector-main-v4.2.zip",
+      "changelog": "- Now Disables [General Scripts](https://topjohnwu.github.io/Magisk/guides.html#boot-scripts) Too if a Bootloop is detected.\r\n- TWRP : if flashed in `TWRP` , it will disable every Modules and General Scripts\r\n- Added some extra checks",
+      "size": 7437,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1736596139,
+      "version": "V4.1",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/V4.1/YetAnotherBootloopProtector-main.zip",
+      "changelog": "",
+      "size": 5726,
+      "prerelease": false
+    }
+  ],
+  "version": "v8.152-35f37db",
+  "versionCode": 152
+}

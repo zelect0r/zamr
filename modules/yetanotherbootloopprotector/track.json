@@ -1,0 +1,26 @@
+{
+  "id": "yetanotherbootloopprotector",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector.git",
+  "license": null,
+  "homepage": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
+  "source": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
+  "support": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/issues",
+  "category": "Utility",
+  "categories": [
+    "APatch",
+    "KernelSU",
+    "Magisk",
+    "Utility",
+    "WebUI"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798416300,
+  "last_update": 1798223216.0,
+  "versions": 1
+}

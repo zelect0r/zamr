@@ -1,0 +1,27 @@
+{
+  "id": "copg",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/AlirezaParsi/COPG.git",
+  "license": "Apache-2.0",
+  "homepage": "https://copg.my",
+  "source": "https://github.com/AlirezaParsi/COPG",
+  "support": "https://t.me/theaosp",
+  "category": "Utility",
+  "categories": [
+    "APatch",
+    "KernelSU",
+    "Magisk",
+    "Utility",
+    "WebUI",
+    "Zygisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798416020,
+  "last_update": 1798200507.0,
+  "versions": 1
+}

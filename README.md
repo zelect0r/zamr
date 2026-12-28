@@ -32,14 +32,14 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | KernelSU | SUSFS for KernelSU, Hybrid Mount, lkm4ctr, ReSuSFS |
 | Privacy | ADBlocker, Big Brother, IHateAds |
 | Root Hide | Zygisk Assistant, HMA-OSS Zygisk, Mount Mask For Userspace |
-| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts, altdb, GMS Optimizer Reborn, LMK Controller, HyperOS Torch Hold |
+| Utility | AshReXcue, zygisk-detach, bindhosts, StevenBlock, MSD, DT2W Fix, OSPL-Fix, Android LUKS Mounter, TermuxSu, imgdrive, AutoSystemBoost, Auriya, Shellscaled, KernelSU-Tailscaled, SSMCP, SideWire, Tailscale Bindhosts, altdb, GMS Optimizer Reborn, LMK Controller, HyperOS Torch Hold, COPG, Yet Another Bootloop Protector |
 | Xposed | Vector |
-| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace, YukiZygisk, FuseHide, Sui |
-| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging, HyperUnlocked, IHateAds |
+| Zygisk | Zygisk Next, NeoZygisk, ReZygisk, Meow Zygisk, NyaZygisk, Mount Mask For Userspace, YukiZygisk, FuseHide, Sui, COPG |
+| WebUI | AshReXcue, Tricky Addon Enhanced, Tricky Addon Target List, Integrity Box, StevenBlock, OSPL-Fix, Mount Mask For Userspace, NyaZygisk, Specter, AutoSystemBoost, HyperCool, ReSuSFS, KernelSU-Tailscaled, Smart Bypass Charging, HyperUnlocked, IHateAds, COPG, Yet Another Bootloop Protector |
 
 ## Included modules
 
-The MMRL index currently publishes 68 modules:
+The MMRL index currently publishes 70 modules:
 
 - [Zygisk Next](https://github.com/LSPosed/ZygiskNext), [NeoZygisk](https://github.com/JingMatrix/NeoZygisk), [ReZygisk](https://github.com/PerformanC/ReZygisk), [Meow Zygisk](https://github.com/MeowDump/MeowZygisk), [NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk), [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk), [FuseHide](https://github.com/XiaoTong6666/FuseHide), and [Sui](https://github.com/XiaoTong6666/Sui)
 - [Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) and [zygisk-detach](https://github.com/j-hc/zygisk-detach)
@@ -74,7 +74,7 @@ The MMRL index currently publishes 68 modules:
 - [Android LUKS Mounter](https://github.com/rexackermann/android-luks-mounter)
 - [TermuxSu](https://github.com/mariayuno/TermuxSu-Magisk)
 - [imgdrive](https://github.com/rexackermann/imgdrive)
-- [AutoSystemBoost](https://github.com/krilikd-factory/AutoSystemBoost), [Auriya](https://github.com/pavelc4/auriya), [Shellscaled](https://github.com/KyuubiRan/Shellscaled), [KernelSU-Tailscaled](https://github.com/WayneShao/KernelSU-Tailscaled), [SSMCP](https://github.com/LIghtJUNction/ssmcp), [SideWire](https://github.com/mzggr0914/sidewire), [Tailscale Bindhosts](https://github.com/PEMessage/tailscale-bindhosts), [altdb](https://github.com/Dr-TSNG/altdb), [GMS Optimizer Reborn](https://github.com/ferrdishx/gms-optimizer-reborn), [LMK Controller](https://github.com/ferrdishx/LMK-Controller), [HyperOS Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold), and [HyperUnlocked](https://github.com/ukriu/HyperUnlocked)
+- [AutoSystemBoost](https://github.com/krilikd-factory/AutoSystemBoost), [Auriya](https://github.com/pavelc4/auriya), [Shellscaled](https://github.com/KyuubiRan/Shellscaled), [KernelSU-Tailscaled](https://github.com/WayneShao/KernelSU-Tailscaled), [SSMCP](https://github.com/LIghtJUNction/ssmcp), [SideWire](https://github.com/mzggr0914/sidewire), [Tailscale Bindhosts](https://github.com/PEMessage/tailscale-bindhosts), [altdb](https://github.com/Dr-TSNG/altdb), [GMS Optimizer Reborn](https://github.com/ferrdishx/gms-optimizer-reborn), [LMK Controller](https://github.com/ferrdishx/LMK-Controller), [HyperOS Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold), [HyperUnlocked](https://github.com/ukriu/HyperUnlocked), [COPG](https://github.com/AlirezaParsi/COPG), and [Yet Another Bootloop Protector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector)
 
 The complete index is available at [`json/modules.json`](json/modules.json).
 

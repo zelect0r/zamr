@@ -1,11 +1,11 @@
 {
-  "updated": 1798434486,
+  "updated": 1798434570,
   "downloads": {
-    "bindhosts": 41401,
+    "bindhosts": 41402,
     "dt2w-fix": 1254,
     "hma_oss_zygisk": 167269,
     "hybrid_mount": 16890,
-    "ios-emoji": 35397,
+    "ios-emoji": 35398,
     "msd": 999,
     "music-morphe": 27500,
     "neozygisk": 107391,
@@ -45,8 +45,8 @@
     "adblocker": 252,
     "big_brother": 308,
     "hypercool": 5610,
-    "lkm4ctr": 21411,
-    "resusfs": 27598,
+    "lkm4ctr": 21412,
+    "resusfs": 27599,
     "rkp-mfr-auto": 701,
     "shellscaled": 161,
     "kernelsu-tailscaled": 993,
@@ -69,5 +69,5 @@
     "copg": 3451,
     "yetanotherbootloopprotector": 1963
   },
-  "total_downloads": 3122526
+  "total_downloads": 3122530
 }

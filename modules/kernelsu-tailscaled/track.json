@@ -10,7 +10,8 @@
   "category": "Utility",
   "categories": [
     "Utility",
-    "WebUI"
+    "WebUI",
+    "KernelSU"
   ],
   "arch": [
     "arm64-v8a"

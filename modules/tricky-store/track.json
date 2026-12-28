@@ -9,7 +9,9 @@
   "maxApi": 36,
   "category": "Integrity",
   "categories": [
-    "Integrity"
+    "Integrity",
+    "Magisk",
+    "KernelSU"
   ],
   "arch": [
     "arm64-v8a",

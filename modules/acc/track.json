@@ -10,7 +10,9 @@
   "category": "Battery",
   "categories": [
     "Battery",
-    "WebUI"
+    "WebUI",
+    "Magisk",
+    "KernelSU"
   ],
   "options": {
     "github": {

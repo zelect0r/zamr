@@ -9,7 +9,8 @@
   "license": "GPL-3.0",
   "category": "Utility",
   "categories": [
-    "Utility"
+    "Utility",
+    "KernelSU"
   ],
   "maxApi": 36,
   "arch": [

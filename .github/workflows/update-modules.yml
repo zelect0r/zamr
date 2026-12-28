@@ -24,6 +24,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    outputs:
+      index_changed: ${{ steps.commit.outputs.index_changed }}
     steps:
       - uses: actions/checkout@v7
 
@@ -174,8 +176,10 @@ jobs:
           rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/modules.sig
 
       - name: Commit updated modules
+        id: commit
         run: |
           if git diff --quiet; then
+            echo "index_changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -189,11 +193,22 @@ jobs:
           # conflicts and keeps the signed index consistent with its content.
           for attempt in 1 2 3; do
             if git push; then
+              echo "index_changed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "Push rejected (attempt $attempt); another run updated main."
             git fetch origin main
             git reset --hard origin/main
             echo "Dropped local commit; next run will publish any remaining changes."
+            echo "index_changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           done
+          echo "index_changed=false" >> "$GITHUB_OUTPUT"
+
+  vt_scan:
+    needs: update
+    # Only scan when the published index actually changed, so hourly update
+    # runs do not burn the daily VirusTotal API quota.
+    if: needs.update.outputs.index_changed == 'true'
+    uses: ./.github/workflows/vt-scan.yml
+    secrets: inherit

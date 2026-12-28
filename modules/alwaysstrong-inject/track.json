@@ -11,7 +11,10 @@
   "maxApi": 36,
   "category": "Integrity",
   "categories": [
-    "Integrity"
+    "Integrity",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "screenshots": [
     "https://gitlab.com/Evokerr/AlwaysStrong/-/raw/main/screenshots/webui.jpg",

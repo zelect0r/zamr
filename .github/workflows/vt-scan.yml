@@ -29,15 +29,34 @@ jobs:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
         run: python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
 
+      - name: Sign VirusTotal results
+        env:
+          FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
+          FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
+          FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
+        run: |
+          if [ ! -f json/vt.json ]; then
+            echo "No VirusTotal results to sign."
+            exit 0
+          fi
+          printf '%s' "$FEED_KEYSTORE_B64" | base64 -d > /tmp/feed.jks
+          openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
+            -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
+          openssl dgst -sha256 -sign /tmp/feed-key.pem -out /tmp/vt.sig json/vt.json
+          base64 -w0 /tmp/vt.sig > json/vt.sig
+          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/vt.sig
+
       - name: Commit VirusTotal results
         run: |
-          if [ -z "$(git status --porcelain -- json/vt.json)" ]; then
+          files="json/vt.json json/vt.sig"
+          if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi
           cp json/vt.json /tmp/vt.json
+          cp json/vt.sig /tmp/vt.sig
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add json/vt.json
+          git add $files
           git commit -m "Update VirusTotal scan results"
           for attempt in 1 2 3; do
             if git push; then
@@ -46,9 +65,10 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/vt.json json/vt.json
-            if [ -z "$(git status --porcelain -- json/vt.json)" ]; then
+            cp /tmp/vt.sig json/vt.sig
+            if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi
-            git add json/vt.json
+            git add $files
             git commit -m "Update VirusTotal scan results" || exit 0
           done

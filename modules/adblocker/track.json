@@ -11,7 +11,10 @@
   "categories": [
     "Privacy",
     "Adblocking and Hosts Files",
-    "Utility"
+    "Utility",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "arch": [
     "arm64-v8a"

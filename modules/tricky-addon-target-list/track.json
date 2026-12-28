@@ -8,10 +8,20 @@
   "source": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
   "license": "Apache-2.0",
   "category": "Integrity",
-  "categories": ["Integrity", "WebUI"],
+  "categories": [
+    "Integrity",
+    "WebUI",
+    "Magisk",
+    "KernelSU",
+    "APatch"
+  ],
   "maxApi": 36,
   "arch": [
     "arm64-v8a"
   ],
-  "options": { "github": { "source": "releases" } }
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
 }

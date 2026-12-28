@@ -8,10 +8,18 @@
   "source": "https://github.com/j-hc/zygisk-detach",
   "license": "GPL-3.0",
   "category": "Utility",
-  "categories": ["Utility"],
+  "categories": [
+    "Utility",
+    "Magisk",
+    "KernelSU"
+  ],
   "maxApi": 36,
   "arch": [
     "arm64-v8a"
   ],
-  "options": { "github": { "source": "releases" } }
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
 }

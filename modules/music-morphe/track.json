@@ -9,7 +9,9 @@
   "maxApi": 36,
   "category": "Apps",
   "categories": [
-    "Apps"
+    "Apps",
+    "Magisk",
+    "KernelSU"
   ],
   "arch": [
     "arm64-v8a"

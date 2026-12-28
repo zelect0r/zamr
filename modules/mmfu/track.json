@@ -11,7 +11,8 @@
   "categories": [
     "Root Hide",
     "Zygisk",
-    "WebUI"
+    "WebUI",
+    "APatch"
   ],
   "arch": [
     "arm64-v8a",

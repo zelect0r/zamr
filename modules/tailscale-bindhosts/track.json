@@ -9,7 +9,10 @@
   "license": "GPL-3.0",
   "category": "Utility",
   "categories": [
-    "Utility"
+    "Utility",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "maxApi": 36,
   "arch": [

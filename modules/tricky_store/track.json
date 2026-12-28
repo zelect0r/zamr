@@ -8,8 +8,21 @@
   "source": "https://github.com/beakthoven/TrickyStoreOSS",
   "license": "GPL-3.0",
   "category": "Integrity",
-  "categories": ["Integrity"],
+  "categories": [
+    "Integrity",
+    "Magisk",
+    "KernelSU"
+  ],
   "maxApi": 36,
-  "arch": ["arm64-v8a", "armeabi-v7a", "x86", "x86_64"],
-  "options": { "github": { "source": "releases" } }
+  "arch": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  }
 }

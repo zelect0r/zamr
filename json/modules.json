@@ -472,7 +472,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/zelect0r/dt2w-fix",
       "license": "GPL-3.0",
@@ -526,7 +529,10 @@
       "category": "Root Hide",
       "categories": [
         "Root Hide",
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "GPL-3.0",
@@ -1148,7 +1154,8 @@
       "maxApi": 36,
       "category": "Customization",
       "categories": [
-        "Customization"
+        "Customization",
+        "Magisk"
       ],
       "homepage": "https://github.com/Keinta15/Magisk-iOS-Emoji",
       "license": "Apache-2.0",
@@ -1357,7 +1364,9 @@
       "category": "Utility",
       "categories": [
         "Utility",
-        "System"
+        "System",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/chenxiaolong/MSD",
       "license": "GPL-3.0",
@@ -1693,7 +1702,9 @@
       "maxApi": 36,
       "category": "Apps",
       "categories": [
-        "Apps"
+        "Apps",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
@@ -1921,7 +1932,10 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
@@ -2025,7 +2039,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
@@ -2203,7 +2220,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
@@ -2397,7 +2417,10 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
@@ -2837,7 +2860,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
@@ -2985,7 +3011,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/Enginex0/TEESimulator-RS",
       "license": "GPL-3.0",
@@ -3242,7 +3271,10 @@
       "category": "Integrity",
       "categories": [
         "WebUI",
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/Enginex0/tricky-addon-enhanced",
       "license": "GPL-3.0",
@@ -3296,7 +3328,10 @@
       "category": "Integrity",
       "categories": [
         "WebUI",
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
@@ -3348,7 +3383,9 @@
       "maxApi": 36,
       "category": "Xposed",
       "categories": [
-        "Xposed"
+        "Xposed",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
@@ -3500,7 +3537,9 @@
       "maxApi": 36,
       "category": "Apps",
       "categories": [
-        "Apps"
+        "Apps",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
@@ -3728,7 +3767,10 @@
       "maxApi": 36,
       "category": "Root Hide",
       "categories": [
-        "Root Hide"
+        "Root Hide",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/snake-4/Zygisk-Assistant",
       "license": "GPL-3.0",
@@ -3840,7 +3882,9 @@
       "category": "Utility",
       "categories": [
         "Utility",
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "GPL-3.0",
@@ -3951,7 +3995,10 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "Proprietary",
@@ -4030,7 +4077,10 @@
       "maxApi": 36,
       "category": "Battery",
       "categories": [
-        "Battery"
+        "Battery",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/Drsexo/Frosty",
       "license": "GPL-3.0",
@@ -4278,7 +4328,10 @@
       "maxApi": 36,
       "category": "Customization",
       "categories": [
-        "Customization"
+        "Customization",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/symbuzzer/livebootmodule",
       "license": "GPL-3.0",
@@ -4462,7 +4515,10 @@
       "category": "Integrity",
       "categories": [
         "Integrity",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/MeowDump/Integrity-Box",
       "donate": "https://MeowDump.github.io",
@@ -5013,7 +5069,10 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/MeowDump/MeowZygisk",
       "license": "GPL-3.0",
@@ -5110,7 +5169,9 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
@@ -5195,7 +5256,9 @@
       "maxApi": 36,
       "category": "Battery",
       "categories": [
-        "Battery"
+        "Battery",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/rexackermann/magisk-cpu-disable-screenoff",
       "license": "MIT",
@@ -5249,7 +5312,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/rexackermann/android-luks-mounter",
       "license": "MIT",
@@ -5673,7 +5739,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/mariayuno/TermuxSu-Magisk",
       "license": "MIT",
@@ -5906,7 +5975,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/rexackermann/imgdrive",
       "license": "GPL-3.0",
@@ -6214,7 +6286,9 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "verified": true,
@@ -6380,7 +6454,9 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "custom",
@@ -6510,7 +6586,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://gitlab.com/Evokerr/AlwaysStrong",
       "license": "GPL-3.0",
@@ -6601,7 +6680,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://gitlab.com/Evokerr/AlwaysStrong",
       "license": "GPL-3.0",
@@ -6692,7 +6774,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://gitlab.com/Evokerr/AlwaysStrong",
       "license": "GPL-3.0",
@@ -7191,7 +7276,10 @@
       "category": "Utility",
       "categories": [
         "Utility",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/zelect0r/ospl-fix",
       "license": "GPL-3.0",
@@ -7266,7 +7354,8 @@
       "categories": [
         "Root Hide",
         "Zygisk",
-        "WebUI"
+        "WebUI",
+        "APatch"
       ],
       "homepage": "https://github.com/zelect0r/mmfu",
       "license": "GPL-3.0",
@@ -7349,7 +7438,10 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
@@ -7492,7 +7584,10 @@
       "category": "Integrity",
       "categories": [
         "Integrity",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/dpejoh/specter",
       "license": "GPL-3.0",
@@ -7779,7 +7874,10 @@
       "category": "Utility",
       "categories": [
         "Utility",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/krilikd-factory/AutoSystemBoost",
       "license": "GPL-3.0",
@@ -8482,7 +8580,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/pavelc4/auriya",
       "license": "GPL-3.0",
@@ -8624,7 +8725,10 @@
       "categories": [
         "Privacy",
         "Adblocking and Hosts Files",
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/lihenggui/ADBlocker",
       "license": "GPL-3.0",
@@ -8907,7 +9011,10 @@
       "category": "Privacy",
       "categories": [
         "Privacy",
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
@@ -9111,7 +9218,10 @@
       "category": "Battery",
       "categories": [
         "Battery",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/yudharn/HyperCool",
       "license": "GPL-3.0",
@@ -9753,7 +9863,10 @@
       "maxApi": 36,
       "category": "Integrity",
       "categories": [
-        "Integrity"
+        "Integrity",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
@@ -10334,7 +10447,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/KyuubiRan/Shellscaled",
       "license": "UNKNOWN",
@@ -10644,7 +10760,8 @@
       "category": "Utility",
       "categories": [
         "Utility",
-        "WebUI"
+        "WebUI",
+        "KernelSU"
       ],
       "homepage": "https://github.com/WayneShao/KernelSU-Tailscaled",
       "license": "UNKNOWN",
@@ -10774,7 +10891,10 @@
       "category": "Battery",
       "categories": [
         "Battery",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/mhmithu/Smart-Bypass-Charging",
       "license": "GPL-3.0",
@@ -10848,7 +10968,9 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
@@ -11578,7 +11700,8 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "KernelSU"
       ],
       "homepage": "https://github.com/mzggr0914/sidewire",
       "license": "GPL-3.0",
@@ -11763,7 +11886,10 @@
       "maxApi": 36,
       "category": "Utility",
       "categories": [
-        "Utility"
+        "Utility",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/PEMessage/tailscale-bindhosts",
       "license": "GPL-3.0",
@@ -11810,7 +11936,9 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
@@ -12464,7 +12592,9 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
@@ -13127,7 +13257,10 @@
       "maxApi": 36,
       "category": "Zygisk",
       "categories": [
-        "Zygisk"
+        "Zygisk",
+        "Magisk",
+        "KernelSU",
+        "APatch"
       ],
       "homepage": "https://github.com/XiaoTong6666/Sui",
       "license": "GPL-3.0",
@@ -13670,7 +13803,9 @@
       "category": "Battery",
       "categories": [
         "Battery",
-        "WebUI"
+        "WebUI",
+        "Magisk",
+        "KernelSU"
       ],
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",

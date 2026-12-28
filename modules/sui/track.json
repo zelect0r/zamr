@@ -9,7 +9,10 @@
   "maxApi": 36,
   "category": "Zygisk",
   "categories": [
-    "Zygisk"
+    "Zygisk",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "arch": [
     "arm64-v8a"

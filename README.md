@@ -71,6 +71,8 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 
 ## Links
 
-- [MMRL repository](https://zelect0r.github.io/zamr/)
-- [Module index](json/modules.json)
+- [Module index (JSON)](json/modules.json)
+- [VirusTotal results (JSON)](json/vt.json)
+- [Source code](https://github.com/zelect0r/zamr)
 - [GitHub Issues](https://github.com/zelect0r/zamr/issues)
+- [Support on Ko-fi](https://ko-fi.com/zelect0r)

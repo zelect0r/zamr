@@ -11,6 +11,7 @@ import urllib.request
 from pathlib import Path
 
 VT = 'https://www.virustotal.com/api/v3'
+DEFAULT_TTL = 86400  # 24 h
 
 
 def req(method, path, key, data=None):
@@ -72,23 +73,37 @@ def fetch_or_submit(url, key):
             'stats': stats,
             'url': gui,
             'scanned_at': attrs.get('last_analysis_date') or 0,
+            'checked_at': int(time.time()),
         }
         return result, False
     if status == 404:
         s2, p2 = req('POST', '/urls', key, {'url': url})
         if s2 in (200, 201):
-            return {'status': 'pending', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0}, True
+            return {'status': 'pending', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'checked_at': int(time.time())}, True
         if s2 == 429:
-            return {'status': 'rate_limited', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0}, True
-        return {'status': 'error', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'error': str(p2)[:200]}, True
+            return {'status': 'rate_limited', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'checked_at': int(time.time())}, True
+        return {'status': 'error', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'checked_at': int(time.time()), 'error': str(p2)[:200]}, True
     if status == 429:
-        return {'status': 'rate_limited', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0}, False
-    return {'status': 'error', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'error': str(payload)[:200]}, False
+        return {'status': 'rate_limited', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'checked_at': int(time.time())}, False
+    return {'status': 'error', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'checked_at': int(time.time()), 'error': str(payload)[:200]}, False
+
+
+def is_fresh(info, now, ttl):
+    if not info or info.get('status') not in ('clean', 'flagged'):
+        return False
+    checked = info.get('checked_at') or 0
+    try:
+        checked = float(checked)
+    except Exception:
+        return False
+    return checked > 0 and now - checked < ttl
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--root', default=Path(__file__).resolve().parent.parent)
+    parser.add_argument('--ttl', type=int, default=DEFAULT_TTL, help='Cache TTL in seconds (default: 86400)')
+    parser.add_argument('--force', action='store_true', help='Ignore cached results and re-check every URL')
     args = parser.parse_args()
     root = Path(args.root)
 
@@ -109,19 +124,37 @@ def main():
 
     out_path = root / 'json/vt.json'
     existing = {}
+    existing_updated = 0
     if out_path.exists():
         try:
-            existing = json.loads(out_path.read_text()).get('results') or {}
+            payload = json.loads(out_path.read_text())
+            existing = payload.get('results') or {}
+            existing_updated = int(payload.get('updated') or 0)
         except Exception:
             existing = {}
 
+    # Legacy entries predate checked_at: treat the file's update time as their
+    # check time so the first cached run does not burn quota re-fetching all 70.
+    for info in existing.values():
+        if isinstance(info, dict) and not info.get('checked_at') and existing_updated:
+            info['checked_at'] = existing_updated
+
+    now = int(time.time())
     print(f'Found {len(urls)} latest release URLs')
     results = dict(existing)
     submitted = 0
     failed = 0
     rate_limited = 0
+    skipped = 0
+    queried = 0
 
     for i, (mid, url) in enumerate(urls, 1):
+        if not args.force and is_fresh(results.get(url), now, args.ttl):
+            skipped += 1
+            stats = results[url].get('stats') or {}
+            print(f'[{i}/{len(urls)}] {mid}: cached {stats.get("malicious",0)}/{stats.get("total",0)}')
+            continue
+        queried += 1
         result, did_submit = fetch_or_submit(url, key)
         if result.get('status') == 'rate_limited':
             rate_limited += 1
@@ -135,15 +168,15 @@ def main():
         results[url] = result
         stats = result.get('stats') or {}
         print(f'[{i}/{len(urls)}] {mid}: {result.get("status")} {stats.get("malicious",0)}/{stats.get("total",0)}')
-        # VT public API: 4 requests/minute. Sleep between requests.
+        # VT public API: 4 requests/minute. Sleep between actual requests only.
         time.sleep(15)
 
     out = {
-        'updated': int(time.time()),
+        'updated': now,
         'results': results,
     }
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n')
-    print(f'submitted={submitted} failed={failed} rate_limited={rate_limited} wrote={out_path}')
+    print(f'queried={queried} skipped={skipped} submitted={submitted} failed={failed} rate_limited={rate_limited} wrote={out_path}')
     return 0
 
 

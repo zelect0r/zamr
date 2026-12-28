@@ -9,7 +9,10 @@
   "maxApi": 36,
   "category": "Utility",
   "categories": [
-    "Utility"
+    "Utility",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "note": {
     "color": "yellow",

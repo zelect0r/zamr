@@ -9,7 +9,9 @@
   "maxApi": 36,
   "category": "Utility",
   "categories": [
-    "Utility"
+    "Utility",
+    "Magisk",
+    "KernelSU"
   ],
   "arch": [
     "arm64-v8a"

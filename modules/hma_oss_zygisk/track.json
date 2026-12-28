@@ -10,7 +10,10 @@
   "category": "Root Hide",
   "categories": [
     "Root Hide",
-    "Zygisk"
+    "Zygisk",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "arch": [
     "arm64-v8a"

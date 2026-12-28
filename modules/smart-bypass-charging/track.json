@@ -10,7 +10,10 @@
   "category": "Battery",
   "categories": [
     "Battery",
-    "WebUI"
+    "WebUI",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "maxApi": 36,
   "arch": [

@@ -9,7 +9,9 @@
   "maxApi": 36,
   "category": "Xposed",
   "categories": [
-    "Xposed"
+    "Xposed",
+    "Magisk",
+    "KernelSU"
   ],
   "arch": [
     "arm64-v8a"

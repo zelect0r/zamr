@@ -10,7 +10,9 @@
   "maxApi": 36,
   "category": "Integrity",
   "categories": [
-    "Integrity"
+    "Integrity",
+    "Magisk",
+    "KernelSU"
   ],
   "readme": "https://raw.githubusercontent.com/qwq233/OhMyKeymint/master/README.md",
   "arch": [

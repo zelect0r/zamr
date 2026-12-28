@@ -10,7 +10,10 @@
   "category": "Utility",
   "categories": [
     "Utility",
-    "Privacy"
+    "Privacy",
+    "APatch",
+    "KernelSU",
+    "Magisk"
   ],
   "arch": [
     "arm64-v8a"

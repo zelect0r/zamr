@@ -22,7 +22,10 @@
     label { display:block; font-size:.8rem; color:var(--muted); margin-bottom:6px; }
     input, select { background:#10192c; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; min-height:42px; }
     input { min-width:min(360px,100vw - 64px); }
+    .toolbar-right { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
     #status { color:var(--muted); font-size:.9rem; padding-bottom:10px; }
+    .refresh { background:#17233d; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:8px 14px; font:inherit; font-weight:650; cursor:pointer; }
+    .refresh:hover { border-color:var(--accent); color:var(--accent); }
     .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:14px; background:color-mix(in srgb,var(--panel) 92%,transparent); }
     table { width:100%; border-collapse:collapse; min-width:1080px; }
     th, td { padding:12px 12px; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
@@ -48,7 +51,8 @@
     .vt-btn.vt-clean { color:var(--accent2); }
     .vt-btn.vt-flagged { color:var(--danger); }
     .vt-btn.vt-pending { color:var(--muted); }
-    .vt-result { color:var(--muted); font-size:.76rem; line-height:1.2; white-space:nowrap; }\n    .vt-result small { color:var(--muted); display:block; }
+    .vt-result { color:var(--muted); font-size:.76rem; line-height:1.2; white-space:nowrap; }
+    .vt-result small { color:var(--muted); display:block; font-size:.72rem; max-width:170px; overflow:hidden; text-overflow:ellipsis; }
     .vt-result.vt-clean { color:var(--accent2); }
     .vt-result.vt-flagged { color:var(--danger); }
     .empty, .error { padding:20px; color:var(--muted); }
@@ -82,7 +86,7 @@
             <select id="category"><option value="">All categories</option></select>
           </div>
         </div>
-        <div id="status" role="status">Loading index…</div>
+        <div class="toolbar-right"><button id="refresh" class="refresh" type="button">Refresh</button><div id="status" role="status">Loading index…</div></div>
       </div>
       <div class="table-wrap">
         <table>
@@ -112,6 +116,9 @@
     const statusEl = document.querySelector('#status');
     const qEl = document.querySelector('#q');
     const catEl = document.querySelector('#category');
+    const refreshEl = document.querySelector('#refresh');
+    let indexUpdatedText = '';
+    let vtUpdatedText = '';
     const asText = (v) => v == null ? '' : String(v);
     const lower = (v) => asText(v).toLowerCase();
     const keywordsMap = {
@@ -215,28 +222,34 @@
     function decorateWithVt(mods, results) {
       for (const m of mods) {
         const r = m.release || {};
+        const zip = asText(r.zipUrl).trim();
+        const zipName = zip ? zip.split('/').pop() : '';
+        const target = r.version ? `Latest: ${r.version}` : (zipName || 'Latest release');
+        const targetDetail = `VirusTotal URL analysis for ${r.version || 'latest release'}${zipName ? ` (${zipName})` : ''}`;
         const info = results?.[r.zipUrl] || null;
-        m.vt = { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(r), sort: -1 };
+        m.vt = { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', target, detail: `${targetDetail} — not scanned yet`, className: 'vt-pending', url: vtGuiUrl(r), sort: -1 };
         if (info) {
           const stats = info.stats || {};
           const total = Number(stats.total || 0);
           const bad = Number(stats.malicious || 0) + Number(stats.suspicious || 0);
           if (info.url) m.vt.url = info.url;
+          const counts = `malicious ${stats.malicious||0}, suspicious ${stats.suspicious||0}, harmless ${stats.harmless||0}, undetected ${stats.undetected||0}`;
           if (total > 0) {
             const clean = bad === 0;
             m.vt = {
               status: clean ? 'clean' : 'flagged',
               label: 'VirusTotal',
               resultText: clean ? `✓ ${bad}/${total} detections` : `⚠ ${bad}/${total} detections`,
-              detail: `malicious ${stats.malicious||0}, suspicious ${stats.suspicious||0}, harmless ${stats.harmless||0}, undetected ${stats.undetected||0}`,
+              target,
+              detail: `${targetDetail} — ${counts}`,
               className: clean ? 'vt-clean' : 'vt-flagged',
               url: m.vt.url,
               sort: bad * 100000 + total
             };
           } else if (info.status === 'pending') {
-            m.vt = { status: 'pending', label: 'VirusTotal', resultText: 'Scan pending', detail: 'No analysis result yet', className: 'vt-pending', url: m.vt.url, sort: -1 };
+            m.vt = { status: 'pending', label: 'VirusTotal', resultText: 'Scan pending', target, detail: `${targetDetail} — no analysis result yet`, className: 'vt-pending', url: m.vt.url, sort: -1 };
           } else if (info.status === 'error') {
-            m.vt = { status: 'error', label: 'VirusTotal', resultText: 'Scan error', detail: 'Could not fetch VirusTotal result', className: 'vt-pending', url: m.vt.url, sort: -1 };
+            m.vt = { status: 'error', label: 'VirusTotal', resultText: 'Scan error', target, detail: `${targetDetail} — could not fetch result`, className: 'vt-pending', url: m.vt.url, sort: -1 };
           }
         }
       }
@@ -272,7 +285,7 @@
           const compat = escape(m.compat);
           const webui = m.webui ? '<span class="pill yes">Yes</span>' : '<span class="pill">No</span>';
           const vt = m.vt.url
-            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}</div></div>`
+            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}<small>${escape(m.vt.target || '')}</small></div></div>`
             : '<span class="pill">—</span>';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
@@ -288,10 +301,26 @@
           </tr>`;
         }).join('');
       }
-      statusEl.textContent = `${items.length} / ${all.length} modules shown`;
+      const suffix = [indexUpdatedText, vtUpdatedText].filter(Boolean).join(' · ');
+      statusEl.textContent = `${items.length} / ${all.length} modules shown${suffix ? ` · ${suffix}` : ''}`;
+    }
+
+    const formatDate = (ts) => ts ? new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date(ts*1000)) : '';
+
+    async function refreshVt() {
+      try {
+        const res = await fetch(`json/vt.json?v=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const payload = await res.json().catch(() => ({}));
+        vtUpdatedText = payload.updated ? `VT ${formatDate(payload.updated)}` : '';
+        decorateWithVt(all, payload.results || {});
+        render();
+      } catch (_) { /* optional */ }
     }
 
     async function load() {
+      refreshEl.disabled = true;
+      refreshEl.textContent = 'Refresh…';
       try {
         const [idxRes, vtRes] = await Promise.all([
           fetch(`json/modules.json?v=${Date.now()}`, { cache: 'no-store' }),
@@ -322,37 +351,43 @@
             webui,
             license: asText(m.license || '—'),
             release,
-            vt: { status: 'unknown', label: 'VirusTotal', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
+            vt: { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
             search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, ...(m.categories||[])].join(' '))
           };
           return item;
         });
         decorateWithVt(all, vtResults);
 
-        const categories = [...new Set(all.map(m => m.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en'));
-        for (const c of categories) {
-          const opt = document.createElement('option');
-          opt.value = c; opt.textContent = c; catEl.append(opt);
+        indexUpdatedText = `index updated ${formatDate(index.metadata?.timestamp) || 'just now'}`;
+        vtUpdatedText = vtPayload.updated ? `VT ${formatDate(vtPayload.updated)}` : '';
+        if (!catEl.dataset.ready) {
+          const categories = [...new Set(all.map(m => m.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en'));
+          for (const c of categories) {
+            const opt = document.createElement('option');
+            opt.value = c; opt.textContent = c; catEl.append(opt);
+          }
+          for (const btn of document.querySelectorAll('th button[data-sort]')) {
+            btn.addEventListener('click', () => {
+              const key = btn.dataset.sort;
+              if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = key === 'vt' ? -1 : 1; }
+              render();
+            });
+          }
+          qEl.addEventListener('input', render);
+          catEl.addEventListener('change', render);
+          catEl.dataset.ready = '1';
         }
-
-        for (const btn of document.querySelectorAll('th button[data-sort]')) {
-          btn.addEventListener('click', () => {
-            const key = btn.dataset.sort;
-            if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = key === 'vt' ? -1 : 1; }
-            render();
-          });
-        }
-        qEl.addEventListener('input', render);
-        catEl.addEventListener('change', render);
         render();
-        const updated = index.metadata?.timestamp ? new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date(index.metadata.timestamp*1000)) : 'just now';
-        const vtUpdated = vtPayload.updated ? new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date(vtPayload.updated*1000)) : null;
-        statusEl.textContent = `${all.length} modules · index updated ${updated}${vtUpdated ? ` · VT ${vtUpdated}` : ''}`;
       } catch (e) {
         rowsEl.innerHTML = '<tr><td colspan="8" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
         statusEl.textContent = 'Index unavailable';
+      } finally {
+        refreshEl.disabled = false;
+        refreshEl.textContent = 'Refresh';
       }
     }
+    refreshEl.addEventListener('click', load);
+    setInterval(() => { if (!document.hidden) refreshVt(); }, 600000);
     load();
   </script>
 </body>

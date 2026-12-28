@@ -10,7 +10,10 @@
   "category": "Battery",
   "categories": [
     "Battery",
-    "WebUI"
+    "WebUI",
+    "Magisk",
+    "KernelSU",
+    "APatch"
   ],
   "arch": [
     "arm64-v8a"

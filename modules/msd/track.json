@@ -10,7 +10,9 @@
   "category": "Utility",
   "categories": [
     "Utility",
-    "System"
+    "System",
+    "Magisk",
+    "KernelSU"
   ],
   "arch": [
     "arm64-v8a",

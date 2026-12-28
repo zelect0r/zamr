@@ -9,7 +9,8 @@
   "maxApi": 36,
   "category": "Customization",
   "categories": [
-    "Customization"
+    "Customization",
+    "Magisk"
   ],
   "arch": [
     "arm64-v8a"

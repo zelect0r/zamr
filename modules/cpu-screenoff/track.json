@@ -9,7 +9,9 @@
   "maxApi": 36,
   "category": "Battery",
   "categories": [
-    "Battery"
+    "Battery",
+    "Magisk",
+    "KernelSU"
   ],
   "options": {
     "github": {

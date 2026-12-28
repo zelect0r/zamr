@@ -23,10 +23,12 @@ jobs:
       - name: Fetch repository traffic views
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          TRAFFIC_TOKEN: ${{ secrets.ZAMR_TRAFFIC_TOKEN }}
         run: |
           set -euo pipefail
+          TOKEN="${TRAFFIC_TOKEN:-$GITHUB_TOKEN}"
           resp="$(curl -fsSL \
-            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Authorization: Bearer $TOKEN" \
             -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views")"
           echo "$resp" | jq '{count, uniques, updated: now}' > json/repo_views.json

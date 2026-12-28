@@ -37,7 +37,7 @@ BADGES = [
     ("download-stats", "Download stats", "passing"),
     ("update-modules", "Update modules", "passing"),
     ("vt-scan", "VirusTotal viruschecker", "passing"),
-    ("watchdog", "Watchdog", "state"),
+    ("watchdog", "Issues", "state"),
     ("total-views", "Total Views", "total_views"),
     ("total-downloads", "Total module downloads", "total_downloads"),
     ("top-downloads", "Top downloads", "Open live index"),
@@ -101,7 +101,12 @@ def main():
             value = state.get(key, 0)
         else:
             value = key
-        value_text = f"{int(value):,}" if isinstance(value, int) else str(value)
+        if key == "total_downloads" and isinstance(value, int):
+            value_text = f"{value/1e6:.1f} M" if value >= 1_000_000 else f"{value:,}"
+        elif isinstance(value, int):
+            value_text = f"{int(value):,}"
+        else:
+            value_text = str(value)
         label_upper = label.upper()
         value_upper = value_text.upper()
 

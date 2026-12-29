@@ -24,7 +24,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg?v=12" width="400" height="30" alt="VirusTotal viruschecker"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/virustotal-scan.svg" width="400" height="30" alt="VirusTotal viruschecker"></a>
 </p>
 
 <p align="center">
@@ -40,11 +40,11 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-clean.svg?v=12" width="400" height="30" alt="VirusTotal clean"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/virustotal-clean.svg" width="400" height="30" alt="VirusTotal clean"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg?v=12" width="400" height="30" alt="VirusTotal flagged"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/virustotal-flagged.svg" width="400" height="30" alt="VirusTotal flagged"></a>
 </p>
 
 <p align="center">
@@ -210,7 +210,7 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 <a href="json/modules.json"><img src="assets/badges/module-index.svg?v=16" width="400" height="30" alt="Module index"></a>
 </p>
 <p align="center">
-<a href="json/vt.json"><img src="assets/badges/vt-results.svg?v=16" width="400" height="30" alt="VirusTotal results"></a>
+<a href="json/vt.json"><img src="assets/badges/virustotal-results.svg" width="400" height="30" alt="VirusTotal results"></a>
 </p>
 <p align="center">
 <a href="CHANGELOG.md"><img src="assets/badges/changelog.svg?v=16" width="400" height="30" alt="Changelog"></a>

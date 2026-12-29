@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate fixed-width SVG badges for the README (with GitHub logo)."""
 import argparse
+import base64
 import html
 import json
 import os
@@ -56,6 +57,16 @@ BADGES = [
     ("source-code", "Source Code", "Open"),
     ("kofi-badge", "Support zelect0r/zamr", "Ko-fi"),
 ]
+
+# VirusTotal badges use the white VirusTotal shield logo.
+VT_BADGES = {"vt-scan", "vt-clean", "vt-flagged", "vt-results"}
+# Fresh filenames invalidate GitHub's aggressive README image cache.
+OUT_NAMES = {
+    "vt-scan": "virustotal-scan",
+    "vt-clean": "virustotal-clean",
+    "vt-flagged": "virustotal-flagged",
+    "vt-results": "virustotal-results",
+}
 
 
 COFFEE_LOGO = (
@@ -133,6 +144,11 @@ def main():
 
     out_dir = root / "assets/badges"
     out_dir.mkdir(parents=True, exist_ok=True)
+    vt_png = out_dir / "vt-logo-white.png"
+    vt_logo_uri = (
+        "data:image/png;base64," + base64.b64encode(vt_png.read_bytes()).decode("ascii")
+        if vt_png.exists() else ""
+    )
 
     for fname, label, key in BADGES:
         if key == "state":
@@ -174,6 +190,19 @@ def main():
         label_x = PADDING + LOGO_W + LOGO_GAP
         icon_y = 5.6 if "kofi" in fname else logo_y
 
+        if fname in VT_BADGES and vt_logo_uri:
+            logo_markup = (
+                f'  <image x="{logo_x}" y="{icon_y}" width="{LOGO_W}" '
+                f'height="{LOGO_W}" href="{vt_logo_uri}" aria-hidden="true"/>\n'
+            )
+        else:
+            logo_markup = (
+                f'  <svg x="{logo_x}" y="{icon_y}" width="{LOGO_W}" height="{LOGO_W}" '
+                f'viewBox="{vb}" aria-hidden="true">\n'
+                f'    <path fill="{TEXT}" d="{logo_d}"/>\n'
+                f'  </svg>\n'
+            )
+
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{HEIGHT}" viewBox="0 0 {total_w} {HEIGHT}" role="img" aria-label="{esc(label)}: {esc(value_text)}">
   <linearGradient id="s" x2="0" y2="1">
     <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
@@ -185,18 +214,16 @@ def main():
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
     <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
   </g>
-  <svg x="{logo_x}" y="{icon_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="{vb}" aria-hidden="true">
-    <path fill="{TEXT}" d="{logo_d}"/>
-  </svg>
-  <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
+{logo_markup}  <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
     <text x="{label_x}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>
     <text x="{value_x}" y="{text_y}" text-anchor="end">{esc(value_upper)}</text>
   </g>
 {ext_icon}</svg>
 '''
-        target = out_dir / f"{fname}.svg"
+        out_name = OUT_NAMES.get(fname, fname)
+        target = out_dir / f"{out_name}.svg"
         target.write_text(svg)
-        print(f"wrote {fname}.svg ({total_w}x{HEIGHT}, label={label_w})")
+        print(f"wrote {out_name}.svg ({total_w}x{HEIGHT}, label={label_w})")
 
 
 if __name__ == "__main__":

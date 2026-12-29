@@ -185,12 +185,30 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 <a href="https://github.com/zelect0r/zamr/commits"><img src="https://img.shields.io/github/last-commit/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Last commit"></a>
 </p>
 
-- [Module index (JSON)](json/modules.json)
-- [VirusTotal results (JSON)](json/vt.json)
-- [Changelog](CHANGELOG.md)
-- [RSS feed](feed.xml)
-- [Weekly digests](docs/weekly/)
-- [Contributors](https://github.com/zelect0r/zamr/graphs/contributors)
-- [Open issues](https://github.com/zelect0r/zamr/issues)
-- [Source code](https://github.com/zelect0r/zamr)
-- [Support on Ko-fi](https://ko-fi.com/zelect0r)
+<p align="center">
+<a href="json/modules.json"><img src="assets/badges/module-index.svg?v=16" width="400" height="30" alt="Module index"></a>
+</p>
+<p align="center">
+<a href="json/vt.json"><img src="assets/badges/vt-results.svg?v=16" width="400" height="30" alt="VirusTotal results"></a>
+</p>
+<p align="center">
+<a href="CHANGELOG.md"><img src="assets/badges/changelog.svg?v=16" width="400" height="30" alt="Changelog"></a>
+</p>
+<p align="center">
+<a href="feed.xml"><img src="assets/badges/rss-feed.svg?v=16" width="400" height="30" alt="RSS feed"></a>
+</p>
+<p align="center">
+<a href="docs/weekly/"><img src="assets/badges/weekly-digests.svg?v=16" width="400" height="30" alt="Weekly digests"></a>
+</p>
+<p align="center">
+<a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="assets/badges/contributors.svg?v=16" width="400" height="30" alt="Contributors"></a>
+</p>
+<p align="center">
+<a href="https://github.com/zelect0r/zamr/issues"><img src="assets/badges/open-issues.svg?v=16" width="400" height="30" alt="Open issues"></a>
+</p>
+<p align="center">
+<a href="https://github.com/zelect0r/zamr"><img src="assets/badges/source-code.svg?v=16" width="400" height="30" alt="Source code"></a>
+</p>
+<p align="center">
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=16" width="400" height="30" alt="Support on Ko-fi"></a>
+</p>

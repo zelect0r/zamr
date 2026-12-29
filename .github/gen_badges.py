@@ -46,6 +46,15 @@ BADGES = [
     ("vt-clean", "VirusTotal clean", "vt_clean"),
     ("vt-flagged", "VirusTotal flagged", "vt_flagged"),
     ("module-overview", "Module Overview", "Open Live Page"),
+    ("module-index", "Module Index", "JSON"),
+    ("vt-results", "VirusTotal Results", "JSON"),
+    ("changelog", "Changelog", "Open"),
+    ("rss-feed", "RSS Feed", "Feed"),
+    ("weekly-digests", "Weekly Digests", "Open"),
+    ("contributors", "Contributors", "Open"),
+    ("open-issues", "Open Issues", "Open"),
+    ("source-code", "Source Code", "Open"),
+    ("kofi", "Support on Ko-fi", "Ko-fi"),
 ]
 
 

@@ -16840,7 +16840,14 @@
       ],
       "readme": "https://raw.githubusercontent.com/LSPosed/LSPosed/main/README.md",
       "support": "https://github.com/LSPosed/LSPosed/issues",
-      "size": 6466915
+      "size": 6466915,
+      "track": {
+        "type": "GIT",
+        "added": 1782357243,
+        "source": "https://github.com/LSPosed/LSPosed",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/lsposed/track.json"
+      }
     },
     {
       "id": "netproxy",

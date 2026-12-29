@@ -904,7 +904,7 @@
       const tiles = [
         { value: index.modules.length, label: 'Modules' },
         { value: withDownloads, label: 'Modules with downloads' },
-        { value: dlPayload.total_downloads != null ? dlPayload.total_downloads.toLocaleString('de-DE') + 'M' : '', label: 'Downloads' },
+        { value: dlPayload.total_downloads != null ? dlPayload.total_downloads.toLocaleString('de-DE') : '', label: 'Downloads' },
         { value: total ? `${clean}/${total}` : '', label: 'VT clean' },
         { value: views, label: 'Views', title: viewsTitle }
       ];

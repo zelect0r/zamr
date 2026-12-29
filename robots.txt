@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zelect0r.github.io/zamr/sitemap.xml

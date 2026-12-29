@@ -131,6 +131,7 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 - [Module index (JSON)](json/modules.json)
 - [VirusTotal results (JSON)](json/vt.json)
 - [RSS feed](feed.xml)
+- [Weekly digests](docs/weekly/)
 - [Contributors](https://github.com/zelect0r/zamr/graphs/contributors)
 - [Open issues](https://github.com/zelect0r/zamr/issues)
 - [Source code](https://github.com/zelect0r/zamr)

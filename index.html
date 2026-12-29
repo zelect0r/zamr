@@ -8,8 +8,12 @@
   <meta property="og:description" content="Live Android root module index for Magisk, KernelSU, APatch and MMRL.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zelect0r.github.io/zamr/">
-  <meta property="og:image" content="https://raw.githubusercontent.com/zelect0r/zamr/main/assets/zelect0r-banner.png">
+  <meta property="og:image" content="https://raw.githubusercontent.com/zelect0r/zamr/main/assets/og-image.png">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/zelect0r/zamr/main/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"zelect0r's Android Modules Repository","url":"https://zelect0r.github.io/zamr/","description":"Live Android root module index for Magisk, KernelSU, APatch and MMRL.","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://zelect0r.github.io/zamr/?q={search_term_string}"},"query-input":"required name=search_term_string"}}
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='42' font-family='system-ui,Arial' font-size='26' font-weight='700' text-anchor='middle' fill='%238cf0c5'%3Ez%3C/text%3E%3C/svg%3E">
   <meta name="theme-color" content="#0d1526">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -62,6 +66,10 @@
     th button:hover { color:var(--text); }
     th .dir { color:var(--accent2); min-width:10px; display:inline-block; }
     tr:hover td { background:#16213a; }
+    tr:hover td:first-child { background:#16213a; }
+    th:first-child, td:first-child { position:sticky; left:0; }
+    th:first-child { background:#141d32; z-index:3; }
+    td:first-child { background:var(--panel); z-index:1; min-width:190px; }
     td.module .name { color:var(--text); font-weight:700; text-decoration:none; }
     td.module .name:hover { color:var(--accent); }
     td.module .meta { display:block; color:var(--muted); font-size:.78rem; margin-top:4px; }
@@ -70,6 +78,8 @@
     .pill.yes { color:var(--accent2); border-color:#2f5f57; background:#112b2a; }
     .links { display:flex; gap:10px; flex-wrap:wrap; }
     .links a { color:var(--text); text-decoration:none; font-weight:650; white-space:nowrap; }
+    .links .copy-link { background:#17233d; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:2px 8px; font:inherit; font-size:.8rem; cursor:pointer; }
+    .links .copy-link:hover { border-color:var(--accent); color:var(--accent); }
     .links a.download { color:var(--accent2); }
     .links a.vt-clean { color:var(--accent2); }
     .links a.vt-flagged { color:var(--danger); }
@@ -216,7 +226,24 @@
       themeBtn.setAttribute('aria-pressed', String(theme === 'light'));
     }
     const savedTheme = (() => { try { return localStorage.getItem('zamr-theme'); } catch (_) { return null; } })();
-    (savedTheme === 'light' ? applyTheme('light') : applyTheme('dark'));
+    const systemLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    applyTheme(savedTheme || (systemLight ? 'light' : 'dark'));
+
+    document.addEventListener('click', (ev) => {
+      const btn = ev.target.closest('.copy-link');
+      if (!btn) return;
+      const url = btn.dataset.copy || '';
+      const done = () => { const old = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = old; }, 1200); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(() => {});
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.append(ta); ta.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        ta.remove(); done();
+      }
+    });
     themeBtn.addEventListener('click', () => {
       applyTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light');
     });
@@ -475,6 +502,7 @@
             ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}<small>${escape(m.vt.target || '')}${m.vt.verified ? ` · verified ${escape(m.vt.verified)}` : ''}</small></div></div>`
             : '<span class="pill">—</span>';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
+          const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">Copy</button>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
           const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
@@ -491,7 +519,7 @@
             <td>${escape(m.arch)}</td>
             <td>${m.downloads != null ? escape(m.downloads.toLocaleString('de-DE')) : ''}</td>
             <td>${vt}</td>
-            <td><div class="links">${dl}${proj}${clog}</div></td>
+            <td><div class="links">${dl}${copy}${proj}${clog}</div></td>
           </tr>${clogRow}`;
         }).join('');
         cardsEl.innerHTML = items.map(m => {
@@ -499,6 +527,7 @@
           const home = escape(m.homepage);
           const vt = m.vt.url ? `<a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal ${escape(m.vt.resultText || '')}</a>` : '';
           const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
+          const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">Copy</button>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const stale = isStale(m) ? '<a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
           return `<div class="card">
@@ -506,7 +535,7 @@
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
             <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(m.downloads.toLocaleString('de-DE'))}` : ''}</div>
-            <div class="links">${dl}${proj}${vt}</div>
+            <div class="links">${dl}${copy}${proj}${vt}</div>
           </div>`;
         }).join('');
       }
@@ -550,14 +579,15 @@
       const downloads = dlPayload.downloads || {};
       const withDownloads = Object.values(downloads).filter(v => v > 0).length;
       const views = viewsPayload && viewsPayload.total_views != null ? viewsPayload.total_views : '';
+      const viewsTitle = viewsPayload && viewsPayload.total_uniques != null && viewsPayload.total_uniques !== '' ? `Views ${views} · Unique visitors ${viewsPayload.total_uniques.toLocaleString('de-DE')}` : '';
       const tiles = [
-        [index.modules.length, 'Modules'],
-        [withDownloads, 'Modules with downloads'],
-        [dlPayload.total_downloads != null ? dlPayload.total_downloads : '', 'Downloads'],
-        [total ? `${clean}/${total}` : '', 'VT clean'],
-        [views, 'Views']
+        { value: index.modules.length, label: 'Modules' },
+        { value: withDownloads, label: 'Modules with downloads' },
+        { value: dlPayload.total_downloads != null ? dlPayload.total_downloads : '', label: 'Downloads' },
+        { value: total ? `${clean}/${total}` : '', label: 'VT clean' },
+        { value: views, label: 'Views', title: viewsTitle }
       ];
-      el.innerHTML = tiles.map(([v,l]) => `<div class="stat"><b>${escape(typeof v === 'number' ? v.toLocaleString('de-DE') : String(v))}</b><span>${escape(l)}</span></div>`).join('');
+      el.innerHTML = tiles.map(t => `<div class="stat"${t.title ? ` title="${escape(t.title)}"` : ''}><b>${escape(typeof t.value === 'number' ? t.value.toLocaleString('de-DE') : String(t.value))}</b><span>${escape(t.label)}</span></div>`).join('');
     }
 
     async function load() {

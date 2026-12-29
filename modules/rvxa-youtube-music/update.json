@@ -1,0 +1,18 @@
+{
+  "id": "rvxa-youtube-music",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797964441,
+      "version": "78",
+      "versionCode": 78,
+      "zipUrl": "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-music-rvxa-module-v9.45.51-arm-v7a.zip",
+      "sha256": "eccd3510ca87616fcf108edfca60c0803953ad40433be4a48f654ef0324b6384",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "78",
+  "versionCode": 78
+}

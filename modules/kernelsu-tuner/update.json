@@ -1,0 +1,18 @@
+{
+  "id": "kernelsu-tuner",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797137165,
+      "version": "v3.6.2",
+      "versionCode": 362,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.2/KernelSU-Tuner-30062-v3.6.2.zip",
+      "sha256": "ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v3.6.2",
+  "versionCode": 362
+}

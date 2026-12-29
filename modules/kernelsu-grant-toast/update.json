@@ -1,0 +1,18 @@
+{
+  "id": "kernelsu-grant-toast",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797003337,
+      "version": "2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip",
+      "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "2.6",
+  "versionCode": 26
+}

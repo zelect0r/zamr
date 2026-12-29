@@ -1,0 +1,25 @@
+{
+  "id": "netproxy",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/NetProxy-Project/NetProxy.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/NetProxy-Project/NetProxy",
+  "source": "https://github.com/NetProxy-Project/NetProxy",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798526760.0,
+  "versions": 1
+}

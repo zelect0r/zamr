@@ -1,0 +1,18 @@
+{
+  "id": "device-faker",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1794218023,
+      "version": "v1.7.0",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.7.0/device_faker_v1.7.0.zip",
+      "sha256": "28ebf8d4791d63eff9d9a3a99831a438d84fde1f2c7ea2e9abaa2bb2e760c043",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.7.0",
+  "versionCode": 170
+}

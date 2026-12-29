@@ -1,0 +1,18 @@
+{
+  "id": "svchub",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798186695,
+      "version": "v1.6.1",
+      "versionCode": 161,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip",
+      "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.6.1",
+  "versionCode": 161
+}

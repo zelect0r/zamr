@@ -1,0 +1,18 @@
+{
+  "id": "netproxy",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798526760,
+      "version": "v9.2.6",
+      "versionCode": 926,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.6/NetProxy_v9.2.6_1350_android_arm64.zip",
+      "sha256": "9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v9.2.6",
+  "versionCode": 926
+}

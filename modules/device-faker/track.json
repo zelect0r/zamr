@@ -1,0 +1,25 @@
+{
+  "id": "device-faker",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Seyud/device_faker.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Seyud/device_faker",
+  "source": "https://github.com/Seyud/device_faker",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1794218023.0,
+  "versions": 1
+}

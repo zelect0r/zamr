@@ -1,0 +1,25 @@
+{
+  "id": "waenhancer-zygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/BhargavPalan/WaEnhancerZygisk.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/BhargavPalan/WaEnhancerZygisk",
+  "source": "https://github.com/BhargavPalan/WaEnhancerZygisk",
+  "category": "Zygisk",
+  "categories": [
+    "Zygisk",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798137573.0,
+  "versions": 1
+}

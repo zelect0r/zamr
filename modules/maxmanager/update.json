@@ -1,0 +1,18 @@
+{
+  "id": "maxmanager",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797136564,
+      "version": "v5.3",
+      "versionCode": 53,
+      "zipUrl": "https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager-V5.3.zip",
+      "sha256": "c70d0a1269857b2e9a6b99c571f0c1890f21e221e963129fbd268bdd0875f7b8",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v5.3",
+  "versionCode": 53
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bipan",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/OmarMesqq/Bipan.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/OmarMesqq/Bipan",
+  "source": "https://github.com/OmarMesqq/Bipan",
+  "category": "Apps",
+  "categories": [
+    "Apps",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798097116.0,
+  "versions": 1
+}

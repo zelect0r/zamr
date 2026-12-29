@@ -1,0 +1,18 @@
+{
+  "id": "susfs-guard-lkm",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797762859,
+      "version": "v2.4.0-r9",
+      "versionCode": 2409,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r9/susfs_guard_lkm-module-v2.4.0-r9-arm64.zip",
+      "sha256": "d9061b64b7f4e99e36bb1690d24b8252372fd14c40cc6dea8ed4ac223f12d126",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v2.4.0-r9",
+  "versionCode": 2409
+}

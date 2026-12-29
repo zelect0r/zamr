@@ -1,0 +1,25 @@
+{
+  "id": "network-tools",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/bnsmb/Magisk-Module-with-network-tools.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/bnsmb/Magisk-Module-with-network-tools",
+  "source": "https://github.com/bnsmb/Magisk-Module-with-network-tools",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797868954.0,
+  "versions": 1
+}

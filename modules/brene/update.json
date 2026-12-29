@@ -1,0 +1,18 @@
+{
+  "id": "brene",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797863830,
+      "version": "v0.0.79",
+      "versionCode": 79,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
+      "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v0.0.79",
+  "versionCode": 79
+}

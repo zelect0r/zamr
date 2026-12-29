@@ -1,0 +1,25 @@
+{
+  "id": "svchub",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LimpidMo/SvcHub.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LimpidMo/SvcHub",
+  "source": "https://github.com/LimpidMo/SvcHub",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798186695.0,
+  "versions": 1
+}

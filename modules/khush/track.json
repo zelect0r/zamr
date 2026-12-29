@@ -1,0 +1,25 @@
+{
+  "id": "khush",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/RabehX/KHush.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/RabehX/KHush",
+  "source": "https://github.com/RabehX/KHush",
+  "category": "Privacy",
+  "categories": [
+    "Privacy",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798480332.0,
+  "versions": 1
+}

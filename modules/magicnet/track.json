@@ -1,0 +1,25 @@
+{
+  "id": "magicnet",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LIghtJUNction/MagicNet.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LIghtJUNction/MagicNet",
+  "source": "https://github.com/LIghtJUNction/MagicNet",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798542384.0,
+  "versions": 1
+}

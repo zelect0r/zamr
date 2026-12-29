@@ -1,0 +1,18 @@
+{
+  "id": "audio-jitter-silencer",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1795962701,
+      "version": "v1.0.13",
+      "versionCode": 1013,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.13/magisk-module-audio-jitter-silencer-v1.0.13.zip",
+      "sha256": "47e11d5b5f85aa9ec85dbeef4c1be3969dcdcaceb714b02423b55536c43028eb",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.0.13",
+  "versionCode": 1013
+}

@@ -1,0 +1,25 @@
+{
+  "id": "certbridge",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Eikeitsu/CertBridge.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Eikeitsu/CertBridge",
+  "source": "https://github.com/Eikeitsu/CertBridge",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1796285633.0,
+  "versions": 1
+}

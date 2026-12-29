@@ -1,0 +1,18 @@
+{
+  "id": "skiavk",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797418050,
+      "version": "v4.0.1",
+      "versionCode": 401,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/v4.0.1/SkiaVK-v4.0.1.zip",
+      "sha256": "3be87d68bc5c3b1b04c4db63830f199abe55b5b8dcebd9cfa91880ceedaa03b6",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v4.0.1",
+  "versionCode": 401
+}

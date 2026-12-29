@@ -1,0 +1,18 @@
+{
+  "id": "certbridge",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1796285633,
+      "version": "v5.2.1",
+      "versionCode": 521,
+      "zipUrl": "https://github.com/Eikeitsu/CertBridge/releases/download/v5.2.1/CertBridge_v5.2.1_arm32.zip",
+      "sha256": "f8e2bd01f74963bf653b090e377bac12b484aa7fd4077f06083bc63bd1808b75",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v5.2.1",
+  "versionCode": 521
+}

@@ -1,0 +1,18 @@
+{
+  "id": "nomount",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798496363,
+      "version": "v2.4.1",
+      "versionCode": 241,
+      "zipUrl": "https://github.com/maxsteeel/nomount/releases/download/v2.4.1/NoMount-v2.4.1-release-900.zip",
+      "sha256": "a57a4f525b4e8a7cadb87787858ae679acd2dacd5984559a58f0cef8309036d2",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v2.4.1",
+  "versionCode": 241
+}

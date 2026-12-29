@@ -16841,6 +16841,576 @@
       "readme": "https://raw.githubusercontent.com/LSPosed/LSPosed/main/README.md",
       "support": "https://github.com/LSPosed/LSPosed/issues",
       "size": 6466915
+    },
+    {
+      "id": "netproxy",
+      "name": "NetProxy",
+      "version": "v9.2.6",
+      "versionCode": 926,
+      "author": "NetProxy-Project",
+      "description": "Proxy/Netzwerk",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/NetProxy-Project/NetProxy",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v9.2.6",
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.6/NetProxy_v9.2.6_1350_android_arm64.zip",
+          "sha256": "9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8",
+          "versionCode": 926,
+          "timestamp": 1798526760
+        }
+      ],
+      "track": {
+        "source": "https://github.com/NetProxy-Project/NetProxy",
+        "update_to": "https://github.com/NetProxy-Project/NetProxy.git"
+      }
+    },
+    {
+      "id": "magicnet",
+      "name": "MagicNet",
+      "version": "v1.9.41",
+      "versionCode": 1941,
+      "author": "LIghtJUNction",
+      "description": "Performance/Tweaks",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/LIghtJUNction/MagicNet",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.9.41",
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/MagicNet-component-bin-curl-26f3e83d0799f0dc9068ae553e3fccb4fbd07d7f507d34e851d9524952825a79.zip",
+          "sha256": "26f3e83d0799f0dc9068ae553e3fccb4fbd07d7f507d34e851d9524952825a79",
+          "versionCode": 1941,
+          "timestamp": 1798542384
+        }
+      ],
+      "track": {
+        "source": "https://github.com/LIghtJUNction/MagicNet",
+        "update_to": "https://github.com/LIghtJUNction/MagicNet.git"
+      }
+    },
+    {
+      "id": "brene",
+      "name": "BRENE",
+      "version": "v0.0.79",
+      "versionCode": 79,
+      "author": "rrr333nnn333",
+      "description": "Netzwerk/Optimierung",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/rrr333nnn333/BRENE",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v0.0.79",
+          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
+          "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc",
+          "versionCode": 79,
+          "timestamp": 1797863830
+        }
+      ],
+      "track": {
+        "source": "https://github.com/rrr333nnn333/BRENE",
+        "update_to": "https://github.com/rrr333nnn333/BRENE.git"
+      }
+    },
+    {
+      "id": "stellar-tweaks",
+      "name": "Stellar Tweaks",
+      "version": "23.0",
+      "versionCode": 230,
+      "author": "kanaodnd",
+      "description": "Gaming/Performance",
+      "added": 1782357243,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/kanaodnd/Stellar-Tweaks",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "23.0",
+          "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/23.0/Stellar-V23.0-release-Ataraxia-181226.zip",
+          "sha256": "6368e111ea5e4752aa02eb386524df6ed1df701fbdd46ca034f1d608780cd3a5",
+          "versionCode": 230,
+          "timestamp": 1797533569
+        }
+      ],
+      "track": {
+        "source": "https://github.com/kanaodnd/Stellar-Tweaks",
+        "update_to": "https://github.com/kanaodnd/Stellar-Tweaks.git"
+      }
+    },
+    {
+      "id": "nomount",
+      "name": "NoMount",
+      "version": "v2.4.1",
+      "versionCode": 241,
+      "author": "maxsteeel",
+      "description": "Storage/Debloat",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/maxsteeel/nomount",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v2.4.1",
+          "zipUrl": "https://github.com/maxsteeel/nomount/releases/download/v2.4.1/NoMount-v2.4.1-release-900.zip",
+          "sha256": "a57a4f525b4e8a7cadb87787858ae679acd2dacd5984559a58f0cef8309036d2",
+          "versionCode": 241,
+          "timestamp": 1798496363
+        }
+      ],
+      "track": {
+        "source": "https://github.com/maxsteeel/nomount",
+        "update_to": "https://github.com/maxsteeel/nomount.git"
+      }
+    },
+    {
+      "id": "skiavk",
+      "name": "SkiaVK",
+      "version": "v4.0.1",
+      "versionCode": 401,
+      "author": "dyokism",
+      "description": "Rendering/GPU",
+      "added": 1782357243,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/dyokism/SkiaVK",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v4.0.1",
+          "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/v4.0.1/SkiaVK-v4.0.1.zip",
+          "sha256": "3be87d68bc5c3b1b04c4db63830f199abe55b5b8dcebd9cfa91880ceedaa03b6",
+          "versionCode": 401,
+          "timestamp": 1797418050
+        }
+      ],
+      "track": {
+        "source": "https://github.com/dyokism/SkiaVK",
+        "update_to": "https://github.com/dyokism/SkiaVK.git"
+      }
+    },
+    {
+      "id": "certbridge",
+      "name": "CertBridge",
+      "version": "v5.2.1",
+      "versionCode": 521,
+      "author": "Eikeitsu",
+      "description": "Zertifikate",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Eikeitsu/CertBridge",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v5.2.1",
+          "zipUrl": "https://github.com/Eikeitsu/CertBridge/releases/download/v5.2.1/CertBridge_v5.2.1_arm32.zip",
+          "sha256": "f8e2bd01f74963bf653b090e377bac12b484aa7fd4077f06083bc63bd1808b75",
+          "versionCode": 521,
+          "timestamp": 1796285633
+        }
+      ],
+      "track": {
+        "source": "https://github.com/Eikeitsu/CertBridge",
+        "update_to": "https://github.com/Eikeitsu/CertBridge.git"
+      }
+    },
+    {
+      "id": "susfs-guard-lkm",
+      "name": "SUSFS Guard LKM",
+      "version": "v2.4.0-r9",
+      "versionCode": 2409,
+      "author": "inforcqb",
+      "description": "Root-Hiding",
+      "added": 1782357243,
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v2.4.0-r9",
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r9/susfs_guard_lkm-module-v2.4.0-r9-arm64.zip",
+          "sha256": "d9061b64b7f4e99e36bb1690d24b8252372fd14c40cc6dea8ed4ac223f12d126",
+          "versionCode": 2409,
+          "timestamp": 1797762859
+        }
+      ],
+      "track": {
+        "source": "https://github.com/inforcqb/susfs4ksu-for-lkm",
+        "update_to": "https://github.com/inforcqb/susfs4ksu-for-lkm.git"
+      }
+    },
+    {
+      "id": "audio-jitter-silencer",
+      "name": "Audio Jitter Silencer",
+      "version": "v1.0.13",
+      "versionCode": 1013,
+      "author": "Magisk-Modules-Alt-Repo",
+      "description": "Audio",
+      "added": 1782357243,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.0.13",
+          "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.13/magisk-module-audio-jitter-silencer-v1.0.13.zip",
+          "sha256": "47e11d5b5f85aa9ec85dbeef4c1be3969dcdcaceb714b02423b55536c43028eb",
+          "versionCode": 1013,
+          "timestamp": 1795962701
+        }
+      ],
+      "track": {
+        "source": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer",
+        "update_to": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer.git"
+      }
+    },
+    {
+      "id": "kernelsu-grant-toast",
+      "name": "KernelSU Grant Toast",
+      "version": "2.6",
+      "versionCode": 26,
+      "author": "NativeStar",
+      "description": "KernelSU-Tool",
+      "added": 1782357243,
+      "category": "KernelSU",
+      "categories": [
+        "KernelSU",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/NativeStar/KernelSUGrantToast",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "2.6",
+          "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip",
+          "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
+          "versionCode": 26,
+          "timestamp": 1797003337
+        }
+      ],
+      "track": {
+        "source": "https://github.com/NativeStar/KernelSUGrantToast",
+        "update_to": "https://github.com/NativeStar/KernelSUGrantToast.git"
+      }
+    },
+    {
+      "id": "kernelsu-tuner",
+      "name": "KernelSU Tuner",
+      "version": "v3.6.2",
+      "versionCode": 362,
+      "author": "ylh440104",
+      "description": "KernelSU-Tuning",
+      "added": 1782357243,
+      "category": "KernelSU",
+      "categories": [
+        "KernelSU",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/ylh440104/KernelSU-Tuner",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v3.6.2",
+          "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.2/KernelSU-Tuner-30062-v3.6.2.zip",
+          "sha256": "ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
+          "versionCode": 362,
+          "timestamp": 1797137165
+        }
+      ],
+      "track": {
+        "source": "https://github.com/ylh440104/KernelSU-Tuner",
+        "update_to": "https://github.com/ylh440104/KernelSU-Tuner.git"
+      }
+    },
+    {
+      "id": "maxmanager",
+      "name": "MaxManager",
+      "version": "v5.3",
+      "versionCode": 53,
+      "author": "nader295",
+      "description": "System-Manager",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/nader295/MaxManager",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v5.3",
+          "zipUrl": "https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager-V5.3.zip",
+          "sha256": "c70d0a1269857b2e9a6b99c571f0c1890f21e221e963129fbd268bdd0875f7b8",
+          "versionCode": 53,
+          "timestamp": 1797136564
+        }
+      ],
+      "track": {
+        "source": "https://github.com/nader295/MaxManager",
+        "update_to": "https://github.com/nader295/MaxManager.git"
+      }
+    },
+    {
+      "id": "svchub",
+      "name": "SvcHub",
+      "version": "v1.6.1",
+      "versionCode": 161,
+      "author": "LimpidMo",
+      "description": "App-Manager",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/LimpidMo/SvcHub",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.6.1",
+          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip",
+          "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
+          "versionCode": 161,
+          "timestamp": 1798186695
+        }
+      ],
+      "track": {
+        "source": "https://github.com/LimpidMo/SvcHub",
+        "update_to": "https://github.com/LimpidMo/SvcHub.git"
+      }
+    },
+    {
+      "id": "device-faker",
+      "name": "device_faker",
+      "version": "v1.7.0",
+      "versionCode": 170,
+      "author": "Seyud",
+      "description": "Spoofing",
+      "added": 1782357243,
+      "category": "Integrity",
+      "categories": [
+        "Integrity",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Seyud/device_faker",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.7.0",
+          "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.7.0/device_faker_v1.7.0.zip",
+          "sha256": "28ebf8d4791d63eff9d9a3a99831a438d84fde1f2c7ea2e9abaa2bb2e760c043",
+          "versionCode": 170,
+          "timestamp": 1794218023
+        }
+      ],
+      "track": {
+        "source": "https://github.com/Seyud/device_faker",
+        "update_to": "https://github.com/Seyud/device_faker.git"
+      }
+    },
+    {
+      "id": "waenhancer-zygisk",
+      "name": "WaEnhancer Zygisk",
+      "version": "v1.7.2",
+      "versionCode": 172,
+      "author": "BhargavPalan",
+      "description": "WhatsApp",
+      "added": 1782357243,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/BhargavPalan/WaEnhancerZygisk",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.7.2",
+          "zipUrl": "https://github.com/BhargavPalan/WaEnhancerZygisk/releases/download/v1.7.2/WaEnhancer-1.7.2-zygisk.zip",
+          "sha256": "ec5296db3352b979048263c03535309a309ab90853ab89966c4910a1027f0361",
+          "versionCode": 172,
+          "timestamp": 1798137573
+        }
+      ],
+      "track": {
+        "source": "https://github.com/BhargavPalan/WaEnhancerZygisk",
+        "update_to": "https://github.com/BhargavPalan/WaEnhancerZygisk.git"
+      }
+    },
+    {
+      "id": "rvxa-youtube-music",
+      "name": "RVXA YouTube Music",
+      "version": "78",
+      "versionCode": 78,
+      "author": "askthekaif",
+      "description": "ReVanced",
+      "added": 1782357243,
+      "category": "Apps",
+      "categories": [
+        "Apps",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/askthekaif/RVXA-magisk-module",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "78",
+          "zipUrl": "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-music-rvxa-module-v9.45.51-arm-v7a.zip",
+          "sha256": "eccd3510ca87616fcf108edfca60c0803953ad40433be4a48f654ef0324b6384",
+          "versionCode": 78,
+          "timestamp": 1797964441
+        }
+      ],
+      "track": {
+        "source": "https://github.com/askthekaif/RVXA-magisk-module",
+        "update_to": "https://github.com/askthekaif/RVXA-magisk-module.git"
+      }
+    },
+    {
+      "id": "network-tools",
+      "name": "Network Tools",
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "author": "bnsmb",
+      "description": "Tools",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/bnsmb/Magisk-Module-with-network-tools",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v2.0.0",
+          "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-network-tools/releases/download/v2.0.0/network_tools_2.0.0.zip",
+          "sha256": "32058b83e886d8ba71a31e81240e5ff00af7e16ae829fbe637bcfe1d832cca70",
+          "versionCode": 200,
+          "timestamp": 1797868954
+        }
+      ],
+      "track": {
+        "source": "https://github.com/bnsmb/Magisk-Module-with-network-tools",
+        "update_to": "https://github.com/bnsmb/Magisk-Module-with-network-tools.git"
+      }
+    },
+    {
+      "id": "khush",
+      "name": "KHush",
+      "version": "v0.2-beta.4",
+      "versionCode": 24,
+      "author": "RabehX",
+      "description": "Privacy/Einstellungen",
+      "added": 1782357243,
+      "category": "Privacy",
+      "categories": [
+        "Privacy",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/RabehX/KHush",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v0.2-beta.4",
+          "zipUrl": "https://github.com/RabehX/KHush/releases/download/v0.2-beta.4/KHush-v0.2-beta.4-debug.zip",
+          "sha256": "23228b854f7e2e468c2f6e06657f4889cf345893235d222098ceece89d87b589",
+          "versionCode": 24,
+          "timestamp": 1798480332
+        }
+      ],
+      "track": {
+        "source": "https://github.com/RabehX/KHush",
+        "update_to": "https://github.com/RabehX/KHush.git"
+      }
+    },
+    {
+      "id": "bipan",
+      "name": "Bipan",
+      "version": "6.10.1",
+      "versionCode": 6101,
+      "author": "OmarMesqq",
+      "description": "Antivirus/Scan",
+      "added": 1782357243,
+      "category": "Apps",
+      "categories": [
+        "Apps",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/OmarMesqq/Bipan",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "6.10.1",
+          "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.1/bipan-6.10.1.zip",
+          "sha256": "4a5cf71983cdf779fde723aca14da4811c2a9652809d4747efc5e79630e02101",
+          "versionCode": 6101,
+          "timestamp": 1798097116
+        }
+      ],
+      "track": {
+        "source": "https://github.com/OmarMesqq/Bipan",
+        "update_to": "https://github.com/OmarMesqq/Bipan.git"
+      }
     }
   ]
 }

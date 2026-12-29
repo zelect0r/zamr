@@ -1,0 +1,18 @@
+{
+  "id": "network-tools",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797868954,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-network-tools/releases/download/v2.0.0/network_tools_2.0.0.zip",
+      "sha256": "32058b83e886d8ba71a31e81240e5ff00af7e16ae829fbe637bcfe1d832cca70",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v2.0.0",
+  "versionCode": 200
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bipan",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798097116,
+      "version": "6.10.1",
+      "versionCode": 6101,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.1/bipan-6.10.1.zip",
+      "sha256": "4a5cf71983cdf779fde723aca14da4811c2a9652809d4747efc5e79630e02101",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "6.10.1",
+  "versionCode": 6101
+}

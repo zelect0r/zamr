@@ -1,0 +1,25 @@
+{
+  "id": "brene",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/rrr333nnn333/BRENE.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/rrr333nnn333/BRENE",
+  "source": "https://github.com/rrr333nnn333/BRENE",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797863830.0,
+  "versions": 1
+}

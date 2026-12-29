@@ -1,0 +1,25 @@
+{
+  "id": "susfs-guard-lkm",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/inforcqb/susfs4ksu-for-lkm.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
+  "source": "https://github.com/inforcqb/susfs4ksu-for-lkm",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797762859.0,
+  "versions": 1
+}

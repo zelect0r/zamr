@@ -1,0 +1,25 @@
+{
+  "id": "stellar-tweaks",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/kanaodnd/Stellar-Tweaks.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/kanaodnd/Stellar-Tweaks",
+  "source": "https://github.com/kanaodnd/Stellar-Tweaks",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797533569.0,
+  "versions": 1
+}

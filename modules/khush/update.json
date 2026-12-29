@@ -1,0 +1,18 @@
+{
+  "id": "khush",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798480332,
+      "version": "v0.2-beta.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/RabehX/KHush/releases/download/v0.2-beta.4/KHush-v0.2-beta.4-debug.zip",
+      "sha256": "23228b854f7e2e468c2f6e06657f4889cf345893235d222098ceece89d87b589",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v0.2-beta.4",
+  "versionCode": 24
+}

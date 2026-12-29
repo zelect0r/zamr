@@ -1,0 +1,25 @@
+{
+  "id": "kernelsu-grant-toast",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/NativeStar/KernelSUGrantToast.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/NativeStar/KernelSUGrantToast",
+  "source": "https://github.com/NativeStar/KernelSUGrantToast",
+  "category": "KernelSU",
+  "categories": [
+    "KernelSU",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797003337.0,
+  "versions": 1
+}

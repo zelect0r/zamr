@@ -1,0 +1,18 @@
+{
+  "id": "waenhancer-zygisk",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798137573,
+      "version": "v1.7.2",
+      "versionCode": 172,
+      "zipUrl": "https://github.com/BhargavPalan/WaEnhancerZygisk/releases/download/v1.7.2/WaEnhancer-1.7.2-zygisk.zip",
+      "sha256": "ec5296db3352b979048263c03535309a309ab90853ab89966c4910a1027f0361",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.7.2",
+  "versionCode": 172
+}

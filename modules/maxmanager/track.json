@@ -1,0 +1,25 @@
+{
+  "id": "maxmanager",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/nader295/MaxManager.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/nader295/MaxManager",
+  "source": "https://github.com/nader295/MaxManager",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797136564.0,
+  "versions": 1
+}

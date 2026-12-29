@@ -1,0 +1,18 @@
+{
+  "id": "magicnet",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1798542384,
+      "version": "v1.9.41",
+      "versionCode": 1941,
+      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/MagicNet-component-bin-curl-26f3e83d0799f0dc9068ae553e3fccb4fbd07d7f507d34e851d9524952825a79.zip",
+      "sha256": "26f3e83d0799f0dc9068ae553e3fccb4fbd07d7f507d34e851d9524952825a79",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "v1.9.41",
+  "versionCode": 1941
+}

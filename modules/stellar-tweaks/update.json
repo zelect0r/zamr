@@ -1,0 +1,18 @@
+{
+  "id": "stellar-tweaks",
+  "timestamp": 1798552255.3600752,
+  "versions": [
+    {
+      "timestamp": 1797533569,
+      "version": "23.0",
+      "versionCode": 230,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/23.0/Stellar-V23.0-release-Ataraxia-181226.zip",
+      "sha256": "6368e111ea5e4752aa02eb386524df6ed1df701fbdd46ca034f1d608780cd3a5",
+      "changelog": "",
+      "size": 0,
+      "prerelease": false
+    }
+  ],
+  "version": "23.0",
+  "versionCode": 230
+}

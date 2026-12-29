@@ -1,0 +1,25 @@
+{
+  "id": "audio-jitter-silencer",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer",
+  "source": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "arch": [
+    "arm64-v8a"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1795962701.0,
+  "versions": 1
+}

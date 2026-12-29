@@ -3,11 +3,16 @@
   "timestamp": 1797880984,
   "versions": [
     {
+      "timestamp": 1797884584,
       "version": "v9.3.4.20",
-      "versionCode": 93420,
+      "versionCode": 3,
       "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip",
-      "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f",
-      "changelog": ""
+      "changelog": "  **21.12.2026 9.3.4.20 /bs**\r\n```\r\n   added omnidiff 0.7.0\r\n   added the script myfile (a wrapper script for file)\r\n   updated tmux to version 3.8a\r\n   added nmon version 16t\r\n   updated strace to version 7.3\r\n   updated dua to version 3.1.1\r\n   updated bat to version 0.27.0\r\n   updated dust to version 1.2.8\r\n   updated ripgrep to version 16.0.0\r\n   added repgrep 0.17.1\r\n   updated less to version 710 and removed lesskey (lesskey is not used with this version of less anymore)\r\n   removed gdb 17.2\r\n   added a dynamically linked gdb 18.1 binary\r\n   removed pipesz\r\n   added knife 1.8.3 \r\n   updated tcpdump to version 4.99.7\r\n   updated the script sudo\r\n```",
+      "size": 92737922,
+      "prerelease": false,
+      "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f"
     }
-  ]
+  ],
+  "version": "v9.3.4.20",
+  "versionCode": 3
 }

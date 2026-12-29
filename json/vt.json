@@ -1,5 +1,5 @@
 {
-  "updated": 1798559738,
+  "updated": 1798561370,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1262,46 +1262,46 @@
       "checked_at": 1798557541
     },
     "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.7/NetProxy_v9.2.7_1353_android_arm64.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi43L05ldFByb3h5X3Y5LjIuN18xMzUzX2FuZHJvaWRfYXJtNjQuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798559739
+      "scanned_at": 1798559739,
+      "checked_at": 1798561371
     },
     "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1EZWJ1Zy10b29scy9yZWxlYXNlcy9kb3dubG9hZC92OS4zLjQuMjAvRGVidWdUb29sc185LjMuNC4yMC56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798559754
+      "scanned_at": 1798559754,
+      "checked_at": 1798561386
     },
     "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1jb21wcmVzc2lvbi10b29scy1mb3ItQW5kcm9pZC9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjAvY29tcHJlc3Npb25fdG9vbHNfMi4wLjAuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798559771
+      "scanned_at": 1798559770,
+      "checked_at": 1798561401
     }
   }
 }

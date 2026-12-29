@@ -118,6 +118,10 @@
     .button.primary:hover { box-shadow: 0 14px 34px color-mix(in srgb, var(--accent2) 45%, transparent); }
     /* ---------- Stats ---------- */
     .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 42px; }
+    .charts { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin: -24px 0 8px; }
+    .chart { flex: 1 1 240px; min-width: 220px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+    .chart h3 { margin: 0 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .chart svg { width: 100%; height: 40px; display: block; }
     .stat {
       display: flex; flex-direction: column; gap: 3px; align-items: flex-start;
       min-width: 150px; padding: 16px 20px; border-radius: var(--radius-sm);
@@ -377,6 +381,7 @@
         <a class="button" href="feed.xml">RSS feed</a>
       </div>
       <div id="stats" class="stats"></div>
+      <div id="charts" class="charts"></div>
     </section>
 
     <section id="about" aria-labelledby="about-heading">
@@ -415,6 +420,7 @@
           <button id="export-json" class="refresh" type="button">JSON</button>
           <button id="theme-toggle" class="refresh" type="button" aria-pressed="false">Light</button>
           <button id="reset-filters" class="refresh" type="button" hidden>Reset filters</button>
+          <button id="new-btn" class="refresh" type="button" hidden></button>
           <button id="refresh" class="refresh" type="button">Refresh</button>
           <div id="status" role="status">Loading index…</div>
         </div>
@@ -467,6 +473,7 @@
     const refreshEl = document.querySelector('#refresh');
     const themeBtn = document.querySelector('#theme-toggle');
     const resetFiltersBtn = document.querySelector('#reset-filters');
+    const newBtn = document.querySelector('#new-btn');
     const chipsEl = document.querySelector('#chips');
 
     function applyTheme(theme) {
@@ -521,6 +528,12 @@
       qEl.value = ''; catEl.value = ''; compatEl.value = '';
       syncState(); render();
     });
+    newBtn.addEventListener('click', () => {
+      onlyNew = !onlyNew;
+      newBtn.setAttribute('aria-pressed', String(onlyNew));
+      newBtn.textContent = onlyNew ? `Hide ${newSince.length} new` : `${newSince.length} new`;
+      render();
+    });
     const cardsEl = document.querySelector('#cards');
     const syncState = () => {
       const p = new URLSearchParams();
@@ -535,6 +548,8 @@
     };
     let indexUpdatedText = '';
     let dlPayloadGlobal = null;
+    let newSince = [];
+    let onlyNew = false;
     let targetModule = '';
     let deepLinked = false;
     let signatureText = '';
@@ -759,6 +774,7 @@
       const cat = catEl.value;
       const compatFilter = compatEl.value;
       let items = all.filter(m => {
+        if (onlyNew && !newSince.includes(m)) return false;
         if (cat && m.category !== cat) return false;
         if (compatFilter && !m.compat.includes(compatFilter)) return false;
         if (!q) return true;
@@ -884,6 +900,34 @@
       el.innerHTML = tiles.map(t => `<div class="stat"${t.title ? ` title="${escape(t.title)}"` : ''}><b>${escape(typeof t.value === 'number' ? t.value.toLocaleString('de-DE') : String(t.value))}</b><span>${escape(t.label)}</span></div>`).join('');
     }
 
+    function sparkline(hist, gid) {
+      if (!hist) return '';
+      const dates = Object.keys(hist).sort();
+      const vals = dates.map(d => Number(hist[d]) || 0);
+      if (vals.length < 2) return '';
+      const W = 300, H = 40, pad = 2;
+      const max = Math.max(...vals), min = Math.min(...vals);
+      const span = (max - min) || 1;
+      const pts = vals.map((v, i) => [
+        pad + i * (W - 2 * pad) / (vals.length - 1),
+        H - pad - (v - min) / span * (H - 2 * pad)
+      ]);
+      const line = 'M' + pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L');
+      const area = line + `L${pts[pts.length-1][0].toFixed(1)},${H-pad}L${pts[0][0].toFixed(1)},${H-pad}Z`;
+      return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-hidden="true"><defs><linearGradient id="g${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent2)" stop-opacity=".35"/><stop offset="1" stop-color="var(--accent2)" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#g${gid})"/><path d="${line}" fill="none" stroke="var(--accent2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+    }
+
+    function renderCharts(viewsPayload, dlPayload) {
+      const el = document.querySelector('#charts');
+      if (!el) return;
+      const vh = viewsPayload?.history || {};
+      const dh = dlPayload?.history || {};
+      const parts = [];
+      if (Object.keys(vh).length >= 2) parts.push(`<div class="chart"><h3>Views (cumulative)</h3>${sparkline(vh, 1)}</div>`);
+      if (Object.keys(dh).length >= 2) parts.push(`<div class="chart"><h3>Downloads (cumulative)</h3>${sparkline(dh, 2)}</div>`);
+      el.innerHTML = parts.join('');
+    }
+
     async function load() {
       refreshEl.disabled = true;
       refreshEl.textContent = 'Refresh…';
@@ -928,7 +972,7 @@
             downloads: dlPayload.downloads ? (dlPayload.downloads[m.id] || 0) : null,
             release,
             vt: { status: 'unknown', label: 'VirusTotal', resultText: 'No scan yet', detail: 'VirusTotal scan result not available yet', className: 'vt-pending', url: vtGuiUrl(release), sort: -1 },
-            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, m.maxApi ? `api ${m.maxApi}` : '', Array.isArray(m.arch) && m.arch.length ? m.arch.join(' ') : 'all', ...(m.categories||[])].join(' '))
+            search: lower([m.name, m.id, m.author, m.description, category, keywords, compat, m.license, m.maxApi ? `api ${m.maxApi}` : '', Array.isArray(m.arch) && m.arch.length ? m.arch.join(' ') : 'all', release.changelog || '', ...(m.categories||[])].join(' '))
           };
           return item;
         });
@@ -936,6 +980,15 @@
         fillStats(index, vtResults, dlPayload, viewsPayload);
         dlPayloadGlobal = dlPayload;
         fillTop10(dlPayload);
+        renderCharts(viewsPayload, dlPayload);
+
+        const lastVisit = Number(localStorage.getItem('zamr-last-visit') || 0);
+        newSince = lastVisit ? all.filter(i => i.updatedTs > lastVisit) : [];
+        if (newBtn) {
+          newBtn.hidden = !newSince.length;
+          newBtn.textContent = newSince.length ? `${newSince.length} new` : '';
+        }
+        localStorage.setItem('zamr-last-visit', String(Math.floor(Date.now() / 1000)));
 
         // Verify the signed index against the repository public key.
         try {

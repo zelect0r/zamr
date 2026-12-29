@@ -1,0 +1,49 @@
+name: Issue auto-labeler
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+concurrency:
+  group: issue-labeler
+  cancel-in-progress: false
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Apply labels by content
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          TITLE: ${{ github.event.issue.title }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import subprocess
+
+          def add_label(label):
+              subprocess.run(
+                  ["gh", "issue", "edit", os.environ["ISSUE_NUMBER"], "--add-label", label],
+                  check=False,
+              )
+
+          text = (os.environ.get("TITLE", "") + " " + os.environ.get("BODY", "")).lower()
+          rules = [
+              ("bug", "bug"),
+              ("module", "module request"),
+              ("landing page", "landing page"),
+              ("badge", "badges"),
+              ("workflow", "workflows"),
+              ("readme", "readme"),
+          ]
+          for token, label in rules:
+              if token in text:
+                  add_label(label)
+          PY

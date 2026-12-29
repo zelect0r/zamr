@@ -20,6 +20,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 API = "https://api.github.com"
@@ -142,7 +143,17 @@ def main():
 
     out = {"updated": int(time.time()), "downloads": results}
     out["total_downloads"] = sum(results.values())
-    (root / "json/downloads.json").write_text(
+    # Keep a daily history of the cumulative total for charts.
+    history = {}
+    dl_path = root / "json/downloads.json"
+    if dl_path.exists():
+        try:
+            history = json.loads(dl_path.read_text()).get('history') or {}
+        except Exception:
+            history = {}
+    history[datetime.now(timezone.utc).date().isoformat()] = out["total_downloads"]
+    out["history"] = history
+    dl_path.write_text(
         json.dumps(out, ensure_ascii=False, indent=2) + "\n"
     )
     print(f"wrote json/downloads.json with {len(results)} modules, total_downloads={out['total_downloads']}")

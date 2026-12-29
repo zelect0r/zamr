@@ -1,0 +1,85 @@
+name: CI watchdog
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: ci-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Scan recent workflow runs for failures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import json
+          import subprocess
+
+          workflows = [
+              "check-updates", "update-modules", "vt-scan", "download-stats",
+              "repo-views", "rss", "weekly-digest", "js-check",
+              "python-check", "shellcheck",
+          ]
+          failed = []
+          cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=24)
+          for wf in workflows:
+              p = subprocess.run(
+                  ["gh", "run", "list", "--workflow", f"{wf}.yml", "--limit", "3",
+                   "--json", "status,conclusion,databaseId,createdAt"],
+                  capture_output=True, text=True,
+              )
+              if p.returncode != 0:
+                  continue
+              try:
+                  runs = json.loads(p.stdout or "[]")
+              except Exception:
+                  continue
+              for r in runs:
+                  try:
+                      created = datetime.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))
+                  except Exception:
+                      continue
+                  if (r.get("status") == "completed"
+                          and r.get("conclusion") in ("failure", "cancelled")
+                          and created >= cutoff):
+                      failed.append((wf, r["databaseId"], r["conclusion"]))
+
+          marker = "[ci-watchdog]"
+          title = f"{marker} Recent workflow failures"
+          if failed:
+              body = ("The following workflows failed within the last 24 hours:\n\n"
+                      + "\n".join(
+                          f"- {wf}: [run {rid}](https://github.com/zelect0r/zamr/actions/runs/{rid}) ({conc})"
+                          for wf, rid, conc in failed)
+                      + "\n")
+          else:
+              body = "All monitored workflows are green.\n"
+
+          lp = subprocess.run(
+              ["gh", "api", "repos/zelect0r/zamr/issues?state=open&per_page=100",
+               "--jq", f".[] | select(.title | startswith(\"{marker}\")) | .number"],
+              capture_output=True, text=True,
+          )
+          existing = [int(x) for x in lp.stdout.split() if x.strip().isdigit()]
+
+          if failed:
+              if existing:
+                  subprocess.run(["gh", "issue", "edit", str(existing[0]), "--body", body], check=True)
+              else:
+                  subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+          else:
+              for n in existing:
+                  subprocess.run(["gh", "issue", "close", str(n)], check=True)
+          PY

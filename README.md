@@ -156,6 +156,11 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 ## Links
 [![Top contributors](https://img.shields.io/badge/Top%20contributors-View-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://github.com/zelect0r/zamr/graphs/contributors)
 
+[![Stars](https://img.shields.io/github/stars/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f)](https://github.com/zelect0r/zamr)
+[![Forks](https://img.shields.io/github/forks/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f)](https://github.com/zelect0r/zamr)
+[![Watchers](https://img.shields.io/github/watchers/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f)](https://github.com/zelect0r/zamr)
+[![Last commit](https://img.shields.io/github/last-commit/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f)](https://github.com/zelect0r/zamr/commits)
+
 
 - [Module index (JSON)](json/modules.json)
 - [VirusTotal results (JSON)](json/vt.json)

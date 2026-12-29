@@ -11,6 +11,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - ShellCheck workflow that statically checks every `run:` block in the workflows.
 - Python smoke test that runs the generators (RSS, badges, weekly digest) in CI.
 - Changelog file for this repository.
+- Daily history archives for views and downloads with sparkline charts on the landing page.
+- "New since your last visit" filter on the landing page.
+- Changelog content included in the landing page search.
+- Offline fallback page (`offline.html`) served by the service worker.
+- CI watchdog workflow that files an issue when a workflow run fails.
+- Issue auto-labeler workflow.
+- Repo badges (stars, forks, watchers, last commit) in the README links section.
 
 ## [2026-12-29]
 

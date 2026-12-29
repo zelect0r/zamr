@@ -1,10 +1,11 @@
 // Minimum PWA service worker for the zamr live index.
 // Strategy: network-first with a cache fallback so the page stays usable
 // offline once it has been visited.
-const CACHE = 'zamr-v2';
+const CACHE = 'zamr-v3';
 const CORE = [
   './',
   './index.html',
+  './offline.html',
   './manifest.webmanifest',
   './assets/icon.svg'
 ];
@@ -34,6 +35,11 @@ self.addEventListener('fetch', (event) => {
         caches.open(CACHE).then((cache) => cache.put(event.request, copy));
         return response;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() => {
+        if (event.request.mode === 'navigate') {
+          return caches.match('./offline.html');
+        }
+        return caches.match(event.request);
+      })
   );
 });

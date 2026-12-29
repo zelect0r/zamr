@@ -16426,6 +16426,33 @@
           "prerelease": false
         }
       ]
+    },
+    {
+      "id": "busybox-ndk",
+      "name": "Busybox for Android NDK",
+      "version": "v1.36.1",
+      "versionCode": 13614,
+      "author": "Magisk-Modules-Repo",
+      "description": "Systemless BusyBox for Android NDK — full busybox binary for Magisk/KernelSU.",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk",
+        "KernelSU"
+      ],
+      "homepage": "https://github.com/Magisk-Modules-Repo/busybox-ndk",
+      "license": "GPL-3.0",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.36.1",
+          "versionCode": 13614,
+          "zipUrl": "https://github.com/Magisk-Modules-Repo/busybox-ndk/releases/download/13614/UPDATE-Busybox.Installer.v1.36.1-ALL-signed.zip",
+          "sha256": "d6b0baeb4f224e994113d29c2d47e6df2413b6cd65fd8b88c2b7d53e0db26c09",
+          "timestamp": 1782979200
+        }
+      ]
     }
   ]
 }

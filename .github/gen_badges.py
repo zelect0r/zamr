@@ -54,7 +54,7 @@ BADGES = [
     ("contributors", "Contributors", "Open"),
     ("open-issues", "Open Issues", "Open"),
     ("source-code", "Source Code", "Open"),
-    ("support-kofi", "Support zelect0r/zamr", "Ko-fi"),
+    ("kofi-badge", "Support zelect0r/zamr", "Ko-fi"),
 ]
 
 
@@ -167,12 +167,12 @@ def main():
   </svg>
 '''
 
-        # Same left padding as every other badge; on the Ko-fi badge shift the
-        # cup's vertical position so its ink center (y=13.71 at y=7) matches the
-        # visual center of the label text (y=14) exactly.
+        # Same left padding as every other badge; on the Ko-fi badge align the
+        # rendered ink center of the cup (body dominates over the thin steam)
+        # with the rendered ink center of the label text (y=13.83).
         logo_x = PADDING
         label_x = PADDING + LOGO_W + LOGO_GAP
-        icon_y = 7.3 if "kofi" in fname else logo_y
+        icon_y = 5.6 if "kofi" in fname else logo_y
 
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{HEIGHT}" viewBox="0 0 {total_w} {HEIGHT}" role="img" aria-label="{esc(label)}: {esc(value_text)}">
   <linearGradient id="s" x2="0" y2="1">

@@ -123,7 +123,7 @@
     .chart h3 { margin: 0 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
     .chart svg { width: 100%; height: 40px; display: block; }
     .stat {
-      display: flex; flex-direction: column; gap: 3px; align-items: flex-start;
+      display: flex; flex-direction: column; gap: 3px; align-items: center; text-align: center;
       min-width: 150px; padding: 16px 20px; border-radius: var(--radius-sm);
       background: var(--panel); border: 1px solid var(--line);
       backdrop-filter: blur(var(--blur));
@@ -837,7 +837,7 @@
             <td>${escape(m.license)}</td>
             <td>${escape(m.api)}</td>
             <td>${escape(m.arch)}</td>
-            <td>${m.downloads != null ? escape(m.downloads.toLocaleString('de-DE')) : ''}</td>
+            <td>${m.downloads != null ? escape(formatNumber(m.downloads)) : ''}</td>
             <td>${vt}</td>
             <td><div class="links">${clog}${copy}${dl}${proj}</div></td>
           </tr>${clogRow}`;
@@ -855,7 +855,7 @@
             <div class="card-top"><span class="dot ${h.c}" title="${escape(h.t)}"></span>${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${m.author ? `<span class="meta">${authorLinks(m.author)}</span>` : ''}${stale}</div>
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
-            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(m.downloads.toLocaleString('de-DE'))}` : ''}</div>
+            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(formatNumber(m.downloads))}` : ''}</div>
             <div class="links">${copy}${dl}${proj}${vt}</div>
           </div>`;
         }).join('');

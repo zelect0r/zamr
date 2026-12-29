@@ -1,5 +1,5 @@
 {
-  "updated": 1798555273,
+  "updated": 1798555946,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1260,6 +1260,20 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JhYmVoWC9LSHVzaC9yZWxlYXNlcy9kb3dubG9hZC92MC4yLWJldGEuNC9LSHVzaC12MC4yLWJldGEuNC1yZWxlYXNlLnppcA",
       "scanned_at": 1798554725,
       "checked_at": 1798555319
+    },
+    "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-rvxa-module-v21.45.90-all.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtcnZ4YS1tb2R1bGUtdjIxLjQ1LjkwLWFsbC56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798555946
     }
   }
 }

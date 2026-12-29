@@ -5,7 +5,7 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 18:55:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:15:16 +0000</lastBuildDate>
     <item>
       <title>bindhosts v2.1.5</title>
       <link>https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip</link>
@@ -231,25 +231,25 @@
       <pubDate>Sun, 22 Nov 2026 09:25:29 +0000</pubDate>
     </item>
     <item>
-      <title>AlwaysStrong v1.0.6.1</title>
-      <link>https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1.zip</link>
+      <title>AlwaysStrong v1.0.7</title>
+      <link>https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7.zip</link>
       <description>Strong Play Integrity in one drop-in module. TEESimulator-RS + PlayIntegrityFork, auto-refreshed. Tap Action.</description>
-      <guid isPermaLink="false">alwaysstrong-v1.0.6.1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:21:42 +0000</pubDate>
+      <guid isPermaLink="false">alwaysstrong-v1.0.7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:27 +0000</pubDate>
     </item>
     <item>
-      <title>AlwaysStrong [Inject] v1.0.6.1</title>
-      <link>https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-inject.zip</link>
+      <title>AlwaysStrong [Inject] v1.0.7</title>
+      <link>https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7-inject.zip</link>
       <description>[Inject build] Strong Play Integrity in one drop-in module. Hardware attestation + an auto-refreshed Pixel fingerprint. Tap Action.</description>
-      <guid isPermaLink="false">alwaysstrong-inject-v1.0.6.1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:21:42 +0000</pubDate>
+      <guid isPermaLink="false">alwaysstrong-inject-v1.0.7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:27 +0000</pubDate>
     </item>
     <item>
-      <title>AlwaysStrong [Lite] v1.0.6.1</title>
-      <link>https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-nopif.zip</link>
+      <title>AlwaysStrong [Lite] v1.0.7</title>
+      <link>https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7-nopif.zip</link>
       <description>[PIF-less / Lite] Hardware attestation + auto keybox updates, no PlayIntegrityFork. For setups where the bundled PIF conflicts with Google Mobile Services.</description>
-      <guid isPermaLink="false">alwaysstrong-nopif-v1.0.6.1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:21:42 +0000</pubDate>
+      <guid isPermaLink="false">alwaysstrong-nopif-v1.0.7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:27 +0000</pubDate>
     </item>
     <item>
       <title>StevenBlock v5.0</title>
@@ -266,11 +266,11 @@
       <pubDate>Thu, 05 Nov 2026 06:38:27 +0000</pubDate>
     </item>
     <item>
-      <title>OPCamera for OnePlus 8T / 9R v1.2.3</title>
-      <link>https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.3/OPCamera-v1.2.3-8T-9R.zip</link>
+      <title>OPCamera for OnePlus 8T / 9R v1.2.4</title>
+      <link>https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.4/OPCamera-v1.2.4-8T-9R.zip</link>
       <description>OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.</description>
-      <guid isPermaLink="false">opcamera_8t_9r-v1.2.3</guid>
-      <pubDate>Sun, 20 Dec 2026 22:11:30 +0000</pubDate>
+      <guid isPermaLink="false">opcamera_8t_9r-v1.2.4</guid>
+      <pubDate>Tue, 29 Dec 2026 14:50:53 +0000</pubDate>
     </item>
     <item>
       <title>OTA Security Patch Level Fix v2.1</title>
@@ -322,11 +322,11 @@
       <pubDate>Sun, 27 Dec 2026 15:26:37 +0000</pubDate>
     </item>
     <item>
-      <title>Big Brother v0.7.7</title>
-      <link>https://github.com/lihenggui/bigbrother/releases/download/v0.7.7/big_brother-v0.7.7.apk.zip</link>
+      <title>Big Brother v0.8.0</title>
+      <link>https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip</link>
       <description>Records app access to private data and shows you what apps look at behind your back</description>
-      <guid isPermaLink="false">big_brother-v0.7.7</guid>
-      <pubDate>Sat, 26 Dec 2026 07:02:34 +0000</pubDate>
+      <guid isPermaLink="false">big_brother-v0.8.0</guid>
+      <pubDate>Mon, 28 Dec 2026 22:31:38 +0000</pubDate>
     </item>
     <item>
       <title>HyperCool - Heat &amp; Battery Fix v2.6.1</title>
@@ -378,11 +378,11 @@
       <pubDate>Sat, 21 Nov 2026 13:13:33 +0000</pubDate>
     </item>
     <item>
-      <title>SSMCP v0.30.74</title>
-      <link>https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip</link>
+      <title>SSMCP v0.30.77</title>
+      <link>https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.77/ssmcp-magisk-arm64.zip</link>
       <description>MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device</description>
-      <guid isPermaLink="false">ssmcp-magisk-v0.30.74</guid>
-      <pubDate>Mon, 28 Dec 2026 11:44:26 +0000</pubDate>
+      <guid isPermaLink="false">ssmcp-magisk-v0.30.77</guid>
+      <pubDate>Tue, 29 Dec 2026 13:54:18 +0000</pubDate>
     </item>
     <item>
       <title>SideWire v1.3.0</title>
@@ -413,10 +413,10 @@
       <pubDate>Mon, 28 Dec 2026 17:35:22 +0000</pubDate>
     </item>
     <item>
-      <title>Zygisk - Sui v13.5.4.3 (620-7e28ed4-release)</title>
-      <link>https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_620-7e28ed4-release.zip</link>
+      <title>Zygisk - Sui v13.5.4.3 (621-e79cb0c-release)</title>
+      <link>https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_621-e79cb0c-release.zip</link>
       <description>Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk</description>
-      <guid isPermaLink="false">sui-v13.5.4.3 (620-7e28ed4-release)</guid>
+      <guid isPermaLink="false">sui-v13.5.4.3 (621-e79cb0c-release)</guid>
       <pubDate>Fri, 06 Feb 2026 05:03:12 +0000</pubDate>
     </item>
     <item>
@@ -476,11 +476,11 @@
       <pubDate>Sat, 26 Dec 2026 12:32:29 +0000</pubDate>
     </item>
     <item>
-      <title>IHateAds v1.0.173-canary.1</title>
-      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.173-canary.1/ihateads-v1.0.173-canary.1-universal.zip</link>
+      <title>IHateAds v1.0.179</title>
+      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.179/ihateads-v1.0.179-universal.zip</link>
       <description>Zero-reboot Rust ad blocker (DNS/HTTPS filtering, per-app firewall, DPI bypass, WireGuard) for rooted Android; keeps VPN slot free.</description>
-      <guid isPermaLink="false">ihateads-v1.0.173-canary.1</guid>
-      <pubDate>Mon, 28 Dec 2026 17:42:48 +0000</pubDate>
+      <guid isPermaLink="false">ihateads-v1.0.179</guid>
+      <pubDate>Tue, 29 Dec 2026 00:23:48 +0000</pubDate>
     </item>
     <item>
       <title>COPG v7.9.7</title>
@@ -495,6 +495,167 @@
       <description>Monitors boot/system and disables Magisk/KernelSU/APatch modules on bootloop or SystemUI failure to recover the device.</description>
       <guid isPermaLink="false">yetanotherbootloopprotector-v8.152-35f37db</guid>
       <pubDate>Fri, 25 Dec 2026 18:26:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>LSPosed v2.2.3-log (7995)</title>
+      <link>https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release-log.zip</link>
+      <description>Rooted Android hook framework (Zygisk).</description>
+      <guid isPermaLink="false">lsposed-v2.2.3-log (7995)</guid>
+      <pubDate>Tue, 29 Dec 2026 09:37:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>NetProxy v9.2.7</title>
+      <link>https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.7/NetProxy_v9.2.7_1353_android_arm64.zip</link>
+      <description>Proxy/Netzwerk</description>
+      <guid isPermaLink="false">netproxy-v9.2.7</guid>
+      <pubDate>Tue, 29 Dec 2026 15:11:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>MagicNet v1.9.41</title>
+      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/magicnet_installer.zip</link>
+      <description>Performance/Tweaks</description>
+      <guid isPermaLink="false">magicnet-v1.9.41</guid>
+      <pubDate>Tue, 29 Dec 2026 11:06:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>BRENE v0.0.79</title>
+      <link>https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip</link>
+      <description>Netzwerk/Optimierung</description>
+      <guid isPermaLink="false">brene-v0.0.79</guid>
+      <pubDate>Mon, 21 Dec 2026 14:37:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stellar Tweaks 23.0</title>
+      <link>https://github.com/kanaodnd/Stellar-Tweaks/releases/download/23.0/Stellar-V23.0-release-Ataraxia-181226.zip</link>
+      <description>Gaming/Performance</description>
+      <guid isPermaLink="false">stellar-tweaks-23.0</guid>
+      <pubDate>Thu, 17 Dec 2026 18:52:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>NoMount v2.4.1</title>
+      <link>https://github.com/maxsteeel/nomount/releases/download/v2.4.1/NoMount-v2.4.1-release-900.zip</link>
+      <description>Storage/Debloat</description>
+      <guid isPermaLink="false">nomount-v2.4.1</guid>
+      <pubDate>Mon, 28 Dec 2026 22:19:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>SkiaVK v4.0.1</title>
+      <link>https://github.com/dyokism/SkiaVK/releases/download/v4.0.1/SkiaVK-v4.0.1.zip</link>
+      <description>Rendering/GPU</description>
+      <guid isPermaLink="false">skiavk-v4.0.1</guid>
+      <pubDate>Wed, 16 Dec 2026 10:47:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>CertBridge v5.2.1</title>
+      <link>https://github.com/Eikeitsu/CertBridge/releases/download/v5.2.1/CertBridge_v5.2.1_arm32.zip</link>
+      <description>Zertifikate</description>
+      <guid isPermaLink="false">certbridge-v5.2.1</guid>
+      <pubDate>Thu, 03 Dec 2026 08:13:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>SUSFS Guard LKM v2.4.0-r9</title>
+      <link>https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r9/susfs_guard_lkm-module-v2.4.0-r9-arm64.zip</link>
+      <description>Root-Hiding</description>
+      <guid isPermaLink="false">susfs-guard-lkm-v2.4.0-r9</guid>
+      <pubDate>Sun, 20 Dec 2026 10:34:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Audio Jitter Silencer v1.0.13</title>
+      <link>https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.13/magisk-module-audio-jitter-silencer-v1.0.13.zip</link>
+      <description>Audio</description>
+      <guid isPermaLink="false">audio-jitter-silencer-v1.0.13</guid>
+      <pubDate>Sun, 29 Nov 2026 14:31:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>KernelSU Grant Toast 2.6</title>
+      <link>https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip</link>
+      <description>KernelSU-Tool</description>
+      <guid isPermaLink="false">kernelsu-grant-toast-2.6</guid>
+      <pubDate>Fri, 11 Dec 2026 15:35:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>KernelSU Tuner v3.6.2</title>
+      <link>https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.2/KernelSU-Tuner-30062-v3.6.2.zip</link>
+      <description>KernelSU-Tuning</description>
+      <guid isPermaLink="false">kernelsu-tuner-v3.6.2</guid>
+      <pubDate>Sun, 13 Dec 2026 04:46:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>MaxManager v5.3</title>
+      <link>https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager-V5.3.zip</link>
+      <description>System-Manager</description>
+      <guid isPermaLink="false">maxmanager-v5.3</guid>
+      <pubDate>Sun, 13 Dec 2026 04:36:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>SvcHub v1.6.1</title>
+      <link>https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip</link>
+      <description>App-Manager</description>
+      <guid isPermaLink="false">svchub-v1.6.1</guid>
+      <pubDate>Fri, 25 Dec 2026 08:18:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>device_faker v1.7.0</title>
+      <link>https://github.com/Seyud/device_faker/releases/download/v1.7.0/device_faker_v1.7.0.zip</link>
+      <description>Spoofing</description>
+      <guid isPermaLink="false">device-faker-v1.7.0</guid>
+      <pubDate>Mon, 09 Nov 2026 09:53:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>WaEnhancer Zygisk v1.7.2</title>
+      <link>https://github.com/BhargavPalan/WaEnhancerZygisk/releases/download/v1.7.2/WaEnhancer-1.7.2-zygisk.zip</link>
+      <description>WhatsApp</description>
+      <guid isPermaLink="false">waenhancer-zygisk-v1.7.2</guid>
+      <pubDate>Thu, 24 Dec 2026 18:39:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>RVXA YouTube Music v9.45.51 (v5.0.0-dev.6)</title>
+      <link>https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-music-rvxa-module-v9.45.51-arm64-v8a.zip</link>
+      <description>ReVanced</description>
+      <guid isPermaLink="false">rvxa-youtube-music-v9.45.51 (v5.0.0-dev.6)</guid>
+      <pubDate>Tue, 22 Dec 2026 18:34:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Network Tools v2.0.0</title>
+      <link>https://github.com/bnsmb/Magisk-Module-with-network-tools/releases/download/v2.0.0/network_tools_2.0.0.zip</link>
+      <description>Tools</description>
+      <guid isPermaLink="false">network-tools-v2.0.0</guid>
+      <pubDate>Mon, 21 Dec 2026 16:02:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>KHush v0.2-beta.4</title>
+      <link>https://github.com/RabehX/KHush/releases/download/v0.2-beta.4/KHush-v0.2-beta.4-release.zip</link>
+      <description>Privacy/Einstellungen</description>
+      <guid isPermaLink="false">khush-v0.2-beta.4</guid>
+      <pubDate>Mon, 28 Dec 2026 17:52:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bipan 6.10.1</title>
+      <link>https://github.com/OmarMesqq/Bipan/releases/download/6.10.1/bipan-6.10.1.zip</link>
+      <description>Antivirus/Scan</description>
+      <guid isPermaLink="false">bipan-6.10.1</guid>
+      <pubDate>Thu, 24 Dec 2026 07:25:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>RVXA YouTube v21.45.90 (v5.0.0-dev.6)</title>
+      <link>https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-rvxa-module-v21.45.90-all.zip</link>
+      <description>YouTube module from RVXA multi-repo</description>
+      <guid isPermaLink="false">rvxa-youtube-v21.45.90 (v5.0.0-dev.6)</guid>
+      <pubDate>Tue, 22 Dec 2026 18:34:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Debug Tools v9.3.4.20</title>
+      <link>https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip</link>
+      <description>Debug Tools Magisk module</description>
+      <guid isPermaLink="false">debug-tools-v9.3.4.20</guid>
+      <pubDate>Mon, 21 Dec 2026 19:23:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compression Tools v2.0.0</title>
+      <link>https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip</link>
+      <description>Compression Tools Magisk module</description>
+      <guid isPermaLink="false">compression-tools-v2.0.0</guid>
+      <pubDate>Wed, 23 Dec 2026 17:22:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

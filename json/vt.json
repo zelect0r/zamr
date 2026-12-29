@@ -1,5 +1,5 @@
 {
-  "updated": 1798557525,
+  "updated": 1798558456,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1274,62 +1274,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtbXVzaWMtcnZ4YS1tb2R1bGUtdjkuNDUuNTEtYXJtNjQtdjhhLnppcA",
       "scanned_at": 1798556831,
       "checked_at": 1798557541
-    },
-    "https://github.com/CHIZI-0618/box4magisk/releases/download/Prerelease/box4_v5.2pre.zip": {
-      "status": "pending",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
-        "timeout": 0,
-        "total": 0
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0NISVpJLTA2MTgvYm94NG1hZ2lzay9yZWxlYXNlcy9kb3dubG9hZC9QcmVyZWxlYXNlL2JveDRfdjUuMnByZS56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798557556
-    },
-    "https://github.com/taamarin/box_for_magisk/releases/download/pre-v1.10.2(4cec20f)/box_for_root-v1.10.2.4cec20f.zip": {
-      "status": "pending",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
-        "timeout": 0,
-        "total": 0
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3RhYW1hcmluL2JveF9mb3JfbWFnaXNrL3JlbGVhc2VzL2Rvd25sb2FkL3ByZS12MS4xMC4yKDRjZWMyMGYpL2JveF9mb3Jfcm9vdC12MS4xMC4yLjRjZWMyMGYuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798557572
-    },
-    "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.11.13/noogle-microg-v2026.11.13.zip": {
-      "status": "pending",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
-        "timeout": 0,
-        "total": 0
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1NlbGZSZWYvbm9vZ2xlLW1hZ2lzay9yZWxlYXNlcy9kb3dubG9hZC92MjAyNi4xMS4xMy9ub29nbGUtbWljcm9nLXYyMDI2LjExLjEzLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798557588
-    },
-    "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v10.1/Simple_Flag_Secure_v10.1.zip": {
-      "status": "pending",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
-        "timeout": 0,
-        "total": 0
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1NoaXZhbVhENi9TaW1wbGUtRmxhZy1TZWN1cmUvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEvU2ltcGxlX0ZsYWdfU2VjdXJlX3YxMC4xLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798557603
     }
   }
 }

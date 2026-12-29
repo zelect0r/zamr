@@ -25,7 +25,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=8" width="100%" alt="Module overview - open live index"></a>
+<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=9" width="230" height="17" alt="Module Overview - Open ZAMR Live Index"></a>
 </p>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>

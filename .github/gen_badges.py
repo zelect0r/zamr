@@ -45,7 +45,7 @@ BADGES = [
     ("modules-with-downloads", "Modules with downloads", "modules_with_downloads"),
     ("vt-clean", "VirusTotal clean", "vt_clean"),
     ("vt-flagged", "VirusTotal flagged", "vt_flagged"),
-    ("module-overview", "Module Overview", "Open ZAMR Live Index"),
+    ("module-overview", "Module Overview", "Open Live Index"),
 ]
 
 

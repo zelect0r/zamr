@@ -52,7 +52,7 @@ Browse the full, current module list on the live page:
 | Total views (cumulative since 28 Dec 2026) | 88 |
 | VirusTotal clean / flagged | 69 / 1 |
 
-Live values are always in the badges above; this table is refreshed manually along with releases.
+Download counts reflect GitHub-hosted modules only; GitLab-hosted modules (AlwaysStrong variants) do not expose public download counters. Live values are always in the badges above; this table is refreshed manually along with releases.
 
 ## Add to MMRL
 

@@ -1,5 +1,5 @@
 {
-  "updated": 1798568011,
+  "updated": 1798579240,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -867,7 +867,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9GdXNlSGlkZS9yZWxlYXNlcy9kb3dubG9hZC92MjUwL0Z1c2VIaWRlLTEuMjUwXzI1MC1lYmU1NjlhLXJlbGVhc2Uuemlw",
       "scanned_at": 1798482418,
-      "checked_at": 1798482604
+      "checked_at": 1798579241
     },
     "https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip": {
       "status": "clean",
@@ -1191,20 +1191,6 @@
       "scanned_at": 1798554463,
       "checked_at": 1798555273
     },
-    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/magicnet_installer.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40MS9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 1798554495,
-      "checked_at": 1798555303
-    },
     "https://github.com/RabehX/KHush/releases/download/v0.2-beta.4/KHush-v0.2-beta.4-release.zip": {
       "status": "clean",
       "stats": {
@@ -1302,6 +1288,20 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1jb21wcmVzc2lvbi10b29scy1mb3ItQW5kcm9pZC9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjAvY29tcHJlc3Npb25fdG9vbHNfMi4wLjAuemlw",
       "scanned_at": 1798559770,
       "checked_at": 1798561401
+    },
+    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/magicnet_installer.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40Mi9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798579257
     }
   }
 }

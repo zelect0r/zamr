@@ -3,6 +3,33 @@
   "timestamp": 1798326276.0,
   "versions": [
     {
+      "timestamp": 1798503828,
+      "version": "v1.0.179",
+      "versionCode": 279,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.179/ihateads-v1.0.179-universal.zip",
+      "changelog": "- **Website controls** (Filters): per-site settings for ad cleanup, link cleanup, cookie banners and userscripts, 5/15/60-minute pauses, and optional distraction filters. Everything is off until you turn it on.\n- **Data usage** (Settings → Network): optional traffic counters per app, daily or monthly app data limits, and hotspot client controls. Off by default; counts are estimates.\n- **Protection profiles**: switch between ready-made profiles (balanced, privacy, gaming, battery, family, DNS only) or on a schedule, and undo the last changes.\n- **DNS**: temporary exceptions that end by themselves, local address overrides for private networks, automatic choice of the fastest encrypted DNS provider, and a preview of what a filter list would block before you add it.\n",
+      "size": 18409790,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798502272,
+      "version": "v1.0.178",
+      "versionCode": 10178,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.178/ihateads-v1.0.178-universal.zip",
+      "changelog": "- **Certificates**: while the IHateAds certificate is not in Android Settings yet, the page shows three short steps to install it, with an **Open Android Settings** button and **Check again**. When you come back from Android Settings, the status updates by itself.\n",
+      "size": 17673513,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798501281,
+      "version": "v1.0.177",
+      "versionCode": 10177,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.177/ihateads-v1.0.177-universal.zip",
+      "changelog": "- **Under the hood**: test-only helpers are no longer built into the daemon, and unused code was removed. No change in behaviour.\n",
+      "size": 17672615,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798484440,
       "version": "v1.0.176",
       "versionCode": 276,
@@ -875,35 +902,8 @@
       "changelog": "- **Install page for script links (`src/https.rs`)**: opening a `.user.js` link from GreasyFork, SleazyFork, OpenUserJS or ScriptCat directly now shows an install page with **Install** and **View code**, instead of the script's raw code.\n- **Works when started from a terminal app (`src/main.rs`, `module/scripts/*.sh`)**: when IHateAds was installed or restarted from a terminal app, it could inherit that app's tool paths, so its network rules were not set and ads and scripts stopped working. It now always uses the system tools.\n",
       "size": 12419215,
       "prerelease": false
-    },
-    {
-      "timestamp": 1798024648,
-      "version": "v1.0.137-canary.3",
-      "versionCode": 101373,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137-canary.3/ihateads-v1.0.137-canary.3-universal.zip",
-      "changelog": "Release v1.0.137-canary.3\n",
-      "size": 12419223,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1798023667,
-      "version": "v1.0.137-canary.2",
-      "versionCode": 101372,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137-canary.2/ihateads-v1.0.137-canary.2-universal.zip",
-      "changelog": "Release v1.0.137-canary.2\n",
-      "size": 12410528,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1798008220,
-      "version": "v1.0.136",
-      "versionCode": 10136,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.136/ihateads-v1.0.136-universal.zip",
-      "changelog": "- **Script stores and other outside links open in the default browser (`module/webroot/app.js`)**: inside the root manager, GreasyFork, OpenUserJS, ScriptCat, release notes and the download link opened in the manager's own view, where the in-page installer cannot run, so tapping a script's install button only showed its source. These links now open in the phone's default browser, where the 5 s installer adds the script to IHateAds. Only plain `https://` links are passed on; outside a root manager links open as before.\n- **Installed scripts show up at once (`module/webroot/app.js`)**: a script added from the browser now appears in **Site Scripts → Installed** as soon as the WebUI is back on screen (and every few seconds while **Site Scripts** is open), without closing and opening it again.\n- **Site matching like other script managers (`src/userscripts.rs`)**: `@match` / `@include` rules now ignore upper and lower case, so a rule such as `https://www.tikTok.com/*` also runs on `www.tiktok.com`. Scripts already installed are updated on the next start; browsers load the new copy at once.\n- **Scripts can reach other sites (`src/gm_xhr.rs`, `src/userscripts.rs`)**: `GM_xmlhttpRequest` and `GM.xmlHttpRequest` now work across sites, as script managers do: the request goes to a same-origin endpoint and IHateAds makes it, only to the hosts the script lists in `@connect` (or `self`), never to IP addresses, local names or private networks, and without the browser's cookies. Text and JSON responses up to 16 MB, binary (blob / arraybuffer) up to 64 MB, one binary transfer at a time, with time limits. `GM_download` saves cross-site files through it. Response objects carry status, headers, final URL and `responseType` (text, json, blob, arraybuffer, document), plus `timeout` / `abort`.\n- **`@require` libraries, `@resource` texts and more GM functions (`src/userscripts.rs`)**: libraries a script requires are downloaded with it and run before it (https only, size-capped), so scripts built on a shared library no longer stop with \"… is not defined\". `GM_getResourceText` / `GM_getResourceURL`, `GM_setClipboard`, `GM_notification` and the `urlchange` event now work.\n- **Early scripts on pages without a body yet (`src/userscripts.rs`)**: a `@run-at document-start` script that fails only because the page has no `<body>` yet is run once more when the document is ready, so such scripts start instead of stopping.\n- **Script values shared across sites (`src/gm_values.rs`)**: `GM_getValue` / `GM_setValue` / `GM_listValues` / `GM_deleteValue` now use one store per script kept by IHateAds, as script managers do, so a setting saved on one site is seen on every site the script runs on, and pages cannot read it. Values saved by earlier versions are moved over. Up to 4 MB per script; if the store cannot be reached the page's storage is used.\n- **More of the script-manager API (`src/userscripts.rs`)**: full `GM_info` (namespace, description, author, matches, grants, `scriptMetaStr`, …), `GM_addElement`, `GM_getValues` / `GM_setValues` / `GM_deleteValues`, `GM_addValueChangeListener`, `GM_log`, `GM_getTab` / `GM_saveTab` / `GM_getTabs`, `GM_openInTab` returning a tab object, `GM.*` promise forms of all of these, `onloadstart` / `onprogress` and `user` / `password` in `GM_xmlhttpRequest`, `@noframes`, and `@run-at document-body` / `document-idle`. `GM_cookie` is refused, so scripts never see site cookies.\n- **Tests**: `tests/js/external_links.test.js`, `tests/js/gm_xhr.test.js`, Rust `v136_*` (`@connect` rules, private addresses, headers and methods, chunked limits, case-insensitive matching).\n- **Scripts only load where they run (`src/us_match.rs`, `src/https.rs`)**: IHateAds now checks each script's `@match` / `@include` / `@exclude` itself and adds a script to a page only when it can run there, so pages no script is meant for get nothing extra. `@noframes` scripts are no longer added to frames.\n- **Per-script options (Site Scripts → the tune button on a script)**: **Mobile sites** also runs a script on the `m.` / `mobile.` version of the sites it names (for scripts written for `www.` only); **Desktop mode** loads the sites a script names as the desktop site; **Off on these sites** switches a script off on chosen sites. The panel also shows the script's version, sites, permissions (`@grant`) and the hosts it may reach (`@connect`), lets you edit scripts you added as code, and lists the script's recent errors (kept in memory only, with the site and time, never sent anywhere).\n- **See what a script asks for before installing it (`src/us_installer.js`)**: the in-page installer on script stores shows the script's version, sites, permissions, the hosts it connects to and the libraries it loads.\n- **Update checks (`src/userscripts.rs`)**: a script with `@updateURL` is downloaded again only when its `@version` there is newer (from `@downloadURL` when given, https only); scripts without it are refreshed as before.\n- **Menu commands (`src/userscripts.rs`)**: `GM_registerMenuCommand` / `GM_unregisterMenuCommand` now work: a small ⋮ button on the page lists the commands of every script there, and is shown only while a script has one.\n- **`GM_download` saves to the Download folder (`src/us_download.rs`)**: a script with `@grant GM_download` saves files straight to the phone's Download folder, without the browser's \"multiple downloads\" prompt. Same rules as cross-site requests (https, `@connect` hosts or the page's own host, no cookies, 64 MB), only common media, document, archive and subtitle types, clean names, and an existing file is never replaced. Anything else falls back to the browser's own download.\n- **Scripts on strict sites (`src/https.rs`)**: on pages that get a script, the page's security policy now also allows the script's own requests to the page's host, and a dedicated Trusted Types policy used by `GM_addElement`. Nothing else in the policy changes.\n- **Script values in backups (Settings → Backup)**: exported backups now include the values scripts saved (`GM_setValue`), and importing restores them.\n- **Removing a script removes its data (`src/userscripts.rs`)**: the cached copy, saved values and error list of a deleted script are now deleted too.\n- **README**: Russian, Urdu and Indonesian translations.\n- **Tests**: `tests/js/us_errors.test.js`, `tests/js/us_menu.test.js`, `tests/js/us_options.test.js`, Rust `us_match`, `us_errors`, `us_download`, `v137_*` and userscript CSP / per-site tests.\n",
-      "size": 12401066,
-      "prerelease": false
     }
   ],
-  "version": "v1.0.176",
-  "versionCode": 276
+  "version": "v1.0.179",
+  "versionCode": 279
 }

@@ -12,55 +12,55 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 ## Status
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg?v=12" width="400" height="30" alt="Check upstream releases"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/white/check-updates.svg" width="400" height="30" alt="Check upstream releases"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg?v=12" width="400" height="30" alt="Download stats"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/white/download-stats.svg" width="400" height="30" alt="Download stats"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg?v=12" width="400" height="30" alt="Update modules"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/white/update-modules.svg" width="400" height="30" alt="Update modules"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/virustotal-scan.svg" width="400" height="30" alt="VirusTotal viruschecker"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/white/virustotal-scan.svg" width="400" height="30" alt="VirusTotal viruschecker"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg?v=12" width="400" height="30" alt="Watchdog"></a>
+<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/white/watchdog.svg" width="400" height="30" alt="Watchdog"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/tree/main/modules"><img src="assets/badges/modules.svg?v=12" width="400" height="30" alt="Modules"></a>
+<a href="https://github.com/zelect0r/zamr/tree/main/modules"><img src="assets/badges/white/modules.svg" width="400" height="30" alt="Modules"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/?sort=downloads&amp;dir=-1"><img src="assets/badges/modules-with-downloads.svg?v=12" width="400" height="30" alt="Modules with downloads"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=downloads&amp;dir=-1"><img src="assets/badges/white/modules-with-downloads.svg" width="400" height="30" alt="Modules with downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/virustotal-clean.svg" width="400" height="30" alt="VirusTotal clean"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/white/virustotal-clean.svg" width="400" height="30" alt="VirusTotal clean"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/virustotal-flagged.svg" width="400" height="30" alt="VirusTotal flagged"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/white/virustotal-flagged.svg" width="400" height="30" alt="VirusTotal flagged"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/total-downloads.svg?v=12" width="400" height="30" alt="Total module downloads"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/white/total-downloads.svg" width="400" height="30" alt="Total module downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=13" width="400" height="30" alt="Top downloads"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/white/top-downloads.svg" width="400" height="30" alt="Top downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=15" width="400" height="30" alt="Module Overview - Open Live Index"></a>
+<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/white/module-overview.svg" width="400" height="30" alt="Module Overview - Open Live Index"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/total-views.svg?v=12" width="400" height="30" alt="Total Views"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/white/total-views.svg" width="400" height="30" alt="Total Views"></a>
 </p>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
@@ -161,7 +161,7 @@ If a module in this repository has been archived, paused, moved to a new upstrea
 If you find this repository useful and would like to support its development and maintenance, you can support me on Ko-fi.
 
 <p align="left">
-<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi-badge.svg" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/white/kofi-badge.svg" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
 </p>
 
 Your support helps me continue developing and maintaining zamr. Thank you! ❤️
@@ -207,29 +207,29 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 </p>
 
 <p align="center">
-<a href="json/modules.json"><img src="assets/badges/module-index.svg?v=16" width="400" height="30" alt="Module index"></a>
+<a href="json/modules.json"><img src="assets/badges/white/module-index.svg" width="400" height="30" alt="Module index"></a>
 </p>
 <p align="center">
-<a href="json/vt.json"><img src="assets/badges/virustotal-results.svg" width="400" height="30" alt="VirusTotal results"></a>
+<a href="json/vt.json"><img src="assets/badges/white/virustotal-results.svg" width="400" height="30" alt="VirusTotal results"></a>
 </p>
 <p align="center">
-<a href="CHANGELOG.md"><img src="assets/badges/changelog.svg?v=16" width="400" height="30" alt="Changelog"></a>
+<a href="CHANGELOG.md"><img src="assets/badges/white/changelog.svg" width="400" height="30" alt="Changelog"></a>
 </p>
 <p align="center">
-<a href="feed.xml"><img src="assets/badges/rss-feed.svg?v=16" width="400" height="30" alt="RSS feed"></a>
+<a href="feed.xml"><img src="assets/badges/white/rss-feed.svg" width="400" height="30" alt="RSS feed"></a>
 </p>
 <p align="center">
-<a href="docs/weekly/"><img src="assets/badges/weekly-digests.svg?v=16" width="400" height="30" alt="Weekly digests"></a>
+<a href="docs/weekly/"><img src="assets/badges/white/weekly-digests.svg" width="400" height="30" alt="Weekly digests"></a>
 </p>
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="assets/badges/contributors.svg?v=16" width="400" height="30" alt="Contributors"></a>
+<a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="assets/badges/white/contributors.svg" width="400" height="30" alt="Contributors"></a>
 </p>
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/issues"><img src="assets/badges/open-issues.svg?v=16" width="400" height="30" alt="Open issues"></a>
+<a href="https://github.com/zelect0r/zamr/issues"><img src="assets/badges/white/open-issues.svg" width="400" height="30" alt="Open issues"></a>
 </p>
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/tree/main"><img src="assets/badges/source-code.svg?v=16" width="400" height="30" alt="Source code"></a>
+<a href="https://github.com/zelect0r/zamr/tree/main"><img src="assets/badges/white/source-code.svg" width="400" height="30" alt="Source code"></a>
 </p>
 <p align="center">
-<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi-badge.svg" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/white/kofi-badge.svg" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
 </p>

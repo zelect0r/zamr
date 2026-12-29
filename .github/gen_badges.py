@@ -68,6 +68,44 @@ OUT_NAMES = {
     "vt-results": "virustotal-results",
 }
 
+# Dedicated white icons (16x16, stroke-style like Octicons) for non-GitHub
+# badges. Badges that represent GitHub Actions, Issues, Contributors or the
+# repository itself intentionally keep the GitHub mark.
+CUSTOM_ICONS = {
+    "download-stats": "M8 2v8m0 0l-3-3m3 3l3-3M2.5 13.5h11",
+    "update-modules": (
+        "M13 7a5 5 0 0 0-8.7-3.2L3 5m0-3v3h3"
+        "M3 9a5 5 0 0 0 8.7 3.2L13 11m0 3v-3h-3"
+    ),
+    "total-views": (
+        "M1.5 8s2.6-4.5 6.5-4.5S14.5 8 14.5 8 11.9 12.5 8 12.5 1.5 8 1.5 8z"
+        "M8 9.7a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4z"
+    ),
+    "total-downloads": "M8 2v8m0 0l-3-3m3 3l3-3M2.5 13.5h11",
+    "top-downloads": (
+        "M5 2.5h6v4a3 3 0 0 1-6 0v-4z"
+        "M5 3.5H3v1.5A2.5 2.5 0 0 0 5.5 7.5"
+        "M11 3.5h2v1.5A2.5 2.5 0 0 1 10.5 7.5"
+        "M8 9.5v2.5M5.5 13h5"
+    ),
+    "modules": "M8 1.5l6 3.2v6.6L8 14.5l-6-3.2V4.7L8 1.5zM2 4.7l6 3.2 6-3.2M8 7.9v6.6",
+    "modules-with-downloads": (
+        "M8 1.5l6 3.2v6.6L8 14.5l-6-3.2V4.7L8 1.5zM2 4.7l6 3.2 6-3.2"
+        "M8 8.7v3m0 0l-1.3-1.3M8 11.7l1.3-1.3"
+    ),
+    "module-overview": "M2 2.5h5v5H2zM9 2.5h5v5H9zM2 9h5v5H2zM9 9h5v5H9z",
+    "module-index": (
+        "M4 1.5h5l3 3v10H4zM9 1.5v3h3"
+        "M6.5 8.5L5 10l1.5 1.5M9.5 8.5L11 10l-1.5 1.5"
+    ),
+    "changelog": "M3 8a5 5 0 1 0 1.4-3.5M3 3v2.5h2.5M8 5v3.3l2.2 1.3",
+    "rss-feed": "M2.6 7.4a6 6 0 0 1 6 6M2.6 3.4a10 10 0 0 1 10 10M3.4 12.6h.01",
+    "weekly-digests": (
+        "M2.5 4h11v9.5h-11zM5 2.5v3M11 2.5v3M2.5 7h11"
+        "M5 9.5h2M5 11.5h4"
+    ),
+}
+
 
 COFFEE_LOGO = (
     "M17 8h1a4 4 0 1 1 0 8h-1"
@@ -142,7 +180,7 @@ def main():
     logo_y = (HEIGHT - LOGO_W) // 2
     text_y = logo_y + LOGO_W // 2 + round(FONT_SIZE * 0.35)  # = 18 → visual text center matches icon center (14)
 
-    out_dir = root / "assets/badges"
+    out_dir = root / "assets/badges/white"
     out_dir.mkdir(parents=True, exist_ok=True)
     vt_png = out_dir / "vt-logo-white.png"
     vt_logo_uri = (
@@ -194,6 +232,14 @@ def main():
             logo_markup = (
                 f'  <image x="{logo_x}" y="{icon_y}" width="{LOGO_W}" '
                 f'height="{LOGO_W}" href="{vt_logo_uri}" aria-hidden="true"/>\n'
+            )
+        elif fname in CUSTOM_ICONS:
+            logo_markup = (
+                f'  <svg x="{logo_x}" y="{icon_y}" width="{LOGO_W}" height="{LOGO_W}" '
+                f'viewBox="0 0 16 16" fill="none" stroke="{TEXT}" stroke-width="1.5" '
+                f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">\n'
+                f'    <path d="{CUSTOM_ICONS[fname]}"/>\n'
+                f'  </svg>\n'
             )
         else:
             logo_markup = (

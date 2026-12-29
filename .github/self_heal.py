@@ -274,7 +274,7 @@ def main():
     if broken_json:
         fixes.append(f"UNRESOLVED: invalid JSON in {', '.join(broken_json)}")
 
-    badges = sorted((root / "assets/badges").glob("*.svg"))
+    badges = sorted((root / "assets/badges").rglob("*.svg"))
     if len(badges) < 10 or any(not check_xml(b) for b in badges):
         subprocess.run([sys.executable, str(root / ".github/gen_badges.py"), "--root", str(root)], check=True)
         fixes.append("regenerated broken SVG badges")

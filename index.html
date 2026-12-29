@@ -320,6 +320,21 @@
     .vt-pending { background: color-mix(in srgb, var(--muted) 12%, transparent); color: var(--muted) !important; }
     .vt-result { color: var(--muted); font-size: .76rem; line-height: 1.3; white-space: normal; }
     .vt-result small { color: var(--muted); display: block; max-width: 220px; white-space: normal; overflow-wrap: anywhere; font-size: .68rem; }
+
+    /* ---------- Latest / Compare ---------- */
+    .latest { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 20px; }
+    .latest-label { font-size: .82rem; color: var(--muted); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+    .latest-chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: .82rem; font-weight: 600; color: var(--text); text-decoration: none; }
+    .latest-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .cmp { margin: 0 0 24px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--panel); }
+    .cmp h2 { margin: 0 0 10px; font-size: 1rem; }
+    .cmp-row { display: grid; grid-template-columns: minmax(140px,2fr) repeat(7,auto); gap: 10px; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); font-size: .84rem; }
+    .cmp-row:first-of-type { border-top: 0; }
+    .cmp-name { font-weight: 700; }
+    .cmp-remove { background: transparent; border: 1px solid var(--line); color: var(--danger); border-radius: 999px; cursor: pointer; padding: 2px 10px; font-size: .8rem; }
+    .cmp-toggle { background: transparent; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: .76rem; font-weight: 700; cursor: pointer; }
+    .cmp-toggle[aria-pressed="true"] { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+
     /* ---------- Empty / Error ---------- */
     .empty, .error { text-align: center; padding: 40px 20px; color: var(--muted); }
     .error a { color: var(--accent); }
@@ -383,6 +398,7 @@
         <a class="button" href="json/modules.json">Index (JSON)</a>
         <a class="button" href="#about">About</a>
         <a class="button" href="feed.xml">RSS feed</a>
+        <a class="button" href="https://ko-fi.com/zelect0r">Ko-fi</a>
       </div>
       <div id="stats" class="stats"></div>
       <div id="charts" class="charts"></div>
@@ -393,6 +409,7 @@
       <p>zamr is a curated, automatically updated index of Android root modules for Magisk, KernelSU, APatch and MMRL. Releases are tracked from upstream GitHub/GitLab sources several times per hour, the signed index is served here, and every latest release is checked against VirusTotal daily. The page works as a PWA and can be installed.</p>
     </section>
 
+    <div id="latest" class="latest" hidden></div>
     <section aria-labelledby="top-heading" id="top-section" hidden>
       <div class="tophead">
         <h2 id="top-heading">Downloads</h2>
@@ -400,6 +417,11 @@
       </div>
       <p class="muted">All modules ranked by GitHub release downloads (GitHub-hosted modules only).</p>
       <ol id="top-list" class="top10"></ol>
+    </section>
+
+    <section id="compare-panel" class="cmp" aria-labelledby="compare-heading" hidden>
+      <h2 id="compare-heading">Compare</h2>
+      <div id="compare-rows"></div>
     </section>
 
     <section aria-labelledby="modules-heading">
@@ -479,6 +501,10 @@
     const resetFiltersBtn = document.querySelector('#reset-filters');
     const newBtn = document.querySelector('#new-btn');
     const chipsEl = document.querySelector('#chips');
+    const latestEl = document.querySelector('#latest');
+    const cmpPanel = document.querySelector('#compare-panel');
+    const cmpRowsEl = document.querySelector('#compare-rows');
+    let compareIds = new Set();
 
     function applyTheme(theme) {
       document.documentElement.dataset.theme = theme;
@@ -773,6 +799,23 @@
       }
     }
 
+    function buildLatest(mods) {
+      const lst = [...mods].sort((a,b) => b.updatedTs - a.updatedTs).slice(0, 5);
+      if (!lst.length) return;
+      latestEl.hidden = false;
+      latestEl.innerHTML = '<span class="latest-label">Latest updates:</span>' + lst.map(m => {
+        const url = m.homepage || '#';
+        return `<a class="latest-chip" href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(m.name)} ${escape(m.version)}</a>`;
+      }).join('');
+    }
+    function renderCompare() {
+      if (!cmpPanel) return;
+      const sel = [...compareIds].map(id => all.find(x => x.id === id)).filter(Boolean);
+      cmpPanel.hidden = !sel.length;
+      cmpRowsEl.innerHTML = sel.map(m => {
+        return `<div class="cmp-row"><span class="cmp-name">${escape(m.name)}</span><span>${escape(m.version)}</span><span>${m.downloads != null ? formatNumber(m.downloads) : ''}</span><span>${escape(m.vt.resultText || '')}</span><span>${escape(m.updated)}</span><span>${escape(m.license)}</span><span>${escape(m.api)}</span><span>${escape(m.arch)}</span><button type="button" class="cmp-remove" data-id="${escape(m.id)}">✕</button></div>`;
+      }).join('');
+    }
     function render() {
       const q = lower(qEl.value).trim();
       const cat = catEl.value;
@@ -824,6 +867,7 @@
           const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">Copy</button>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
+          const cmpBtn = `<button type="button" class="cmp-toggle" data-id="${escape(m.id)}" aria-pressed="${compareIds.has(m.id) ? 'true' : 'false'}">${compareIds.has(m.id) ? 'In compare' : 'Compare'}</button>`;
           const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
           const h = healthOf(m);
           const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${renderClog(m.release.changelog)}</td></tr>` : '';
@@ -839,7 +883,7 @@
             <td>${escape(m.arch)}</td>
             <td>${m.downloads != null ? escape(formatNumber(m.downloads)) : ''}</td>
             <td>${vt}</td>
-            <td><div class="links">${clog}${copy}${dl}${proj}</div></td>
+            <td><div class="links">${clog}${copy}${dl}${proj}${cmpBtn}</div></td>
           </tr>${clogRow}`;
         }).join('');
         cardsEl.innerHTML = items.map(m => {
@@ -901,12 +945,15 @@
       const withDownloads = Object.values(downloads).filter(v => v > 0).length;
       const views = viewsPayload && viewsPayload.total_views != null ? viewsPayload.total_views : '';
       const viewsTitle = viewsPayload && viewsPayload.total_uniques != null && viewsPayload.total_uniques !== '' ? `Views ${views} · Unique visitors ${viewsPayload.total_uniques.toLocaleString('de-DE')}` : '';
+      const tss = all.map(i => i.updatedTs).filter(Boolean);
+      const avgDays = tss.length ? Math.round((Date.now()/1000 - tss.reduce((a,b)=>a+b,0)/tss.length) / 86400) : '';
       const tiles = [
         { value: index.modules.length, label: 'Modules' },
         { value: withDownloads, label: 'Modules with downloads' },
         { value: dlPayload.total_downloads != null ? dlPayload.total_downloads.toLocaleString('de-DE') : '', label: 'Downloads' },
         { value: total ? `${clean}/${total}` : '', label: 'VT clean' },
-        { value: views, label: 'Views', title: viewsTitle }
+        { value: views, label: 'Views', title: viewsTitle },
+        { value: avgDays ? `${avgDays}d` : '', label: 'Ø Update age' }
       ];
       el.innerHTML = tiles.map(t => `<div class="stat"${t.title ? ` title="${escape(t.title)}"` : ''}><b>${escape(typeof t.value === 'number' ? t.value.toLocaleString('de-DE') : String(t.value))}</b><span>${escape(t.label)}</span></div>`).join('');
     }
@@ -991,6 +1038,7 @@
         fillStats(index, vtResults, dlPayload, viewsPayload);
         dlPayloadGlobal = dlPayload;
         fillTop10(dlPayload);
+        buildLatest(all);
         renderCharts(viewsPayload, dlPayload);
 
         const lastVisit = Number(localStorage.getItem('zamr-last-visit') || 0);
@@ -1077,12 +1125,25 @@
             }
           });
           rowsEl.addEventListener('click', (ev) => {
+            const cmpBtn = ev.target.closest('.cmp-toggle');
+            if (cmpBtn) {
+              const id = cmpBtn.dataset.id;
+              if (compareIds.has(id)) compareIds.delete(id); else { if (compareIds.size >= 3) return; compareIds.add(id); }
+              render(); renderCompare();
+              return;
+            }
             const btn = ev.target.closest('.clog-toggle');
             if (!btn) return;
             const row = document.querySelector(`tr.clog-row[data-for="${btn.dataset.id}"]`);
             if (!row) return;
             row.hidden = !row.hidden;
             btn.textContent = row.hidden ? 'Changelog' : 'Hide changelog';
+          });
+          cmpRowsEl.addEventListener('click', (ev) => {
+            const rm = ev.target.closest('.cmp-remove');
+            if (!rm) return;
+            compareIds.delete(rm.dataset.id);
+            render(); renderCompare();
           });
           toggleTopEl.addEventListener('click', () => {
             const show = topSection.hidden;

@@ -4,6 +4,9 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL** — kept up to date automatically, verified with VirusTotal, and browsable on a live page.
 
+<p align="center"><img src="assets/landing-preview.svg?v=1" width="100%" alt="Landing page preview"></p>
+
+
 ---
 
 ## Status
@@ -157,7 +160,9 @@ If a module in this repository has been archived, paused, moved to a new upstrea
 
 If you find this repository useful and would like to support its development and maintenance, you can support me on Ko-fi.
 
-[☕️ Support zelect0r/zamr on Ko-fi](https://ko-fi.com/zelect0r)
+<p align="center">
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=18" width="400" height="30" alt="Support on Ko-fi"></a>
+</p>
 
 Your support helps me continue developing and maintaining zamr. Thank you! ❤️
 
@@ -174,6 +179,23 @@ Root modules modify system behavior. Create a full backup before installation an
 ## License
 
 Licenses may differ between modules and are listed in their `track.json` and module metadata. Repository metadata is Apache-2.0 unless stated otherwise.
+
+## Roadmap / Status
+
+**Done**
+- [x] Live landing page (search/filter/sort, stats, leaderboard, changelog, CSV/JSON export, light/dark, PWA, deep links)
+- [x] Automatic index updates, VirusTotal scans, download & view statistics, RSS feed, weekly digest
+- [x] Badges for status, statistics and repository links; signed index verification
+- [x] CI quality checks (JS, Python, ShellCheck, licenses, links), Dependabot auto-merge, branch protection
+- [x] Documentation (CHANGELOG, CONTRIBUTING, issue/PR templates)
+
+**Planned / Ideas**
+- [ ] Module comparison view on the landing page
+- [ ] “Latest updates” highlight section on the landing page
+- [ ] New-release notifications as GitHub releases
+- [ ] VirusTotal history archive across scans
+- [ ] Average update-age statistic tile
+- [ ] Issue forms with dropdowns (category, compatibility)
 
 ## Links
 
@@ -210,5 +232,5 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 <a href="https://github.com/zelect0r/zamr"><img src="assets/badges/source-code.svg?v=16" width="400" height="30" alt="Source code"></a>
 </p>
 <p align="center">
-<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=16" width="400" height="30" alt="Support on Ko-fi"></a>
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=18" width="400" height="30" alt="Support on Ko-fi"></a>
 </p>

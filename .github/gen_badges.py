@@ -58,6 +58,12 @@ BADGES = [
 ]
 
 
+COFFEE_LOGO = (
+    "M17 8h1a4 4 0 1 1 0 8h-1"
+    "M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"
+    "M6 2v2M10 2v2M14 2v2"
+)
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -142,6 +148,8 @@ def main():
                 pass
         else:
             value_text = str(value)
+        logo_d = COFFEE_LOGO if fname == "kofi" else GH_LOGO
+        vb = "0 0 24 24" if fname == "kofi" else "0 0 16 16"
         label_upper = label.upper()
         value_upper = value_text.upper()
 
@@ -170,8 +178,8 @@ def main():
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
     <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
   </g>
-  <svg x="{PADDING}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="0 0 16 16" aria-hidden="true">
-    <path fill="{TEXT}" d="{GH_LOGO}"/>
+  <svg x="{PADDING}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="{vb}" aria-hidden="true">
+    <path fill="{TEXT}" d="{logo_d}"/>
   </svg>
   <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
     <text x="{PADDING + LOGO_W + LOGO_GAP}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>

@@ -161,7 +161,7 @@ If a module in this repository has been archived, paused, moved to a new upstrea
 If you find this repository useful and would like to support its development and maintenance, you can support me on Ko-fi.
 
 <p align="left">
-<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=19" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi-support.svg" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
 </p>
 
 Your support helps me continue developing and maintaining zamr. Thank you! ❤️
@@ -231,5 +231,5 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 <a href="https://github.com/zelect0r/zamr/tree/main"><img src="assets/badges/source-code.svg?v=16" width="400" height="30" alt="Source code"></a>
 </p>
 <p align="center">
-<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=19" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
+<a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi-support.svg" width="400" height="30" alt="Support zelect0r/zamr on Ko-fi"></a>
 </p>

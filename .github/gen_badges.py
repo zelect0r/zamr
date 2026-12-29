@@ -54,7 +54,7 @@ BADGES = [
     ("contributors", "Contributors", "Open"),
     ("open-issues", "Open Issues", "Open"),
     ("source-code", "Source Code", "Open"),
-    ("kofi", "Support zelect0r/zamr", "Ko-fi"),
+    ("kofi-support", "Support zelect0r/zamr", "Ko-fi"),
 ]
 
 
@@ -148,8 +148,8 @@ def main():
                 pass
         else:
             value_text = str(value)
-        logo_d = COFFEE_LOGO if fname == "kofi" else GH_LOGO
-        vb = "0 0 24 24" if fname == "kofi" else "0 0 16 16"
+        logo_d = COFFEE_LOGO if fname.startswith("kofi") else GH_LOGO
+        vb = "0 0 24 24" if fname.startswith("kofi") else "0 0 16 16"
         label_upper = label.upper()
         value_upper = value_text.upper()
 
@@ -169,8 +169,9 @@ def main():
 
         # On the Ko-fi badge, center the coffee cup together with the label text
         # inside the label segment instead of pinning both to the left edge.
-        if fname == "kofi":
-            label_text_w = round(len(label_upper) * (CHAR_W + 0.5))
+        # Measured width of "SUPPORT ZELECT0R/ZAMR" in the badge font (11px bold, .5 letter-spacing).
+        if fname.startswith("kofi"):
+            label_text_w = 159
             start_x = max(PADDING, round((label_w - (LOGO_W + LOGO_GAP + label_text_w)) / 2))
             logo_x = start_x
             label_x = start_x + LOGO_W + LOGO_GAP

@@ -785,7 +785,7 @@
             <td>${escape(m.arch)}</td>
             <td>${m.downloads != null ? escape(m.downloads.toLocaleString('de-DE')) : ''}</td>
             <td>${vt}</td>
-            <td><div class="links">${dl}${copy}${proj}${clog}</div></td>
+            <td><div class="links">${clog}${copy}${dl}${proj}</div></td>
           </tr>${clogRow}`;
         }).join('');
         cardsEl.innerHTML = items.map(m => {
@@ -801,7 +801,7 @@
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
             <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(m.downloads.toLocaleString('de-DE'))}` : ''}</div>
-            <div class="links">${dl}${copy}${proj}${vt}</div>
+            <div class="links">${copy}${dl}${proj}${vt}</div>
           </div>`;
         }).join('');
       }

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" role="img" aria-label="Module overview: Click or tap to open live index">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="44" rx="2" fill="#4db80f"/>
+  <rect width="1200" height="44" rx="2" fill="url(#s)"/>
+  <text x="600" y="28" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#ffffff">MODULE OVERVIEW — CLICK OR TAP TO OPEN LIVE INDEX</text>
+</svg>

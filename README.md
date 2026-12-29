@@ -38,7 +38,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 
 
 
-[![Module overview](https://img.shields.io/badge/Module%20overview-Click%20or%20tap%20to%20open%20live%20index-4db80f?style=for-the-badge&logo=github&labelColor=444D56)](https://zelect0r.github.io/zamr/)
+<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg" width="100%" alt="Module overview - open live index"></a>
 
 Browse the full, current module list on the live page:
 - **Search & filter** by module name, category, compatibility, keyword, author, or text — filters are reflected in the URL and shareable

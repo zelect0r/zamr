@@ -38,7 +38,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 
 
 
-<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg" width="100%" alt="Module overview - open live index"></a>
+<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=5" width="100%" alt="Module overview - open live index"></a>
 
 Browse the full, current module list on the live page:
 - **Search & filter** by module name, category, compatibility, keyword, author, or text — filters are reflected in the URL and shareable

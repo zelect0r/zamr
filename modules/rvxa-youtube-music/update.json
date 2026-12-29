@@ -9,8 +9,7 @@
       "zipUrl": "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-music-rvxa-module-v9.45.51-arm-v7a.zip",
       "changelog": "Music (arm64-v8a): 9.45.51  \nMusic (arm-v7a): 9.45.51  \nYouTube: 21.45.90  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music from Play Store  \n\n[rvxa-magisk-module](https://github.com/askthekaif/rvxa-magisk-module)\n  \nPatches: anddea/patches-5.0.0-dev.6.reseam  \n[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.6)  ",
       "size": 71342445,
-      "prerelease": false,
-      "sha256": "eccd3510ca87616fcf108edfca60c0803953ad40433be4a48f654ef0324b6384"
+      "prerelease": false
     },
     {
       "timestamp": 1797694859,

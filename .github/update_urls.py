@@ -934,6 +934,19 @@ def main():
                 clamped = True
 
     if index is not None:
+        # Drop modules that no longer have a track directory (user-requested
+        # removals) so they are not re-created on every run.
+        track_ids = set()
+        for tf in modules_dir.glob("*/track.json"):
+            t = load_json(tf)
+            if t.get("id") and t.get("enable") is not False:
+                track_ids.add(t.get("id"))
+        removed = [m.get("id") for m in index.get("modules", []) if m.get("id") not in track_ids]
+        if removed:
+            print("dropping modules without tracks:", removed)
+            index["modules"] = [m for m in index.get("modules", []) if m.get("id") in track_ids]
+            changed = True
+
         if changed or clamped:
             index["metadata"] = {"version": 1, "timestamp": time.time()}
         else:

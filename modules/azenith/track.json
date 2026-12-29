@@ -1,0 +1,22 @@
+{
+  "id": "azenith",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Liliya2727/AZenith.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Liliya2727/AZenith",
+  "source": "https://github.com/Liliya2727/AZenith",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk",
+    "KernelSU",
+    "APatch"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243
+}

@@ -1,0 +1,197 @@
+{
+  "id": "lynx",
+  "timestamp": 1798543012.0,
+  "versions": [
+    {
+      "timestamp": 1746930493,
+      "version": "Deity-v3.0-beta",
+      "versionCode": 20250511,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Deity-v3.0-beta/Lynx.-.Deity.v3.0-Beta.zip",
+      "changelog": "> This release introduces a major overhaul with new features, logic enhancements, and support for newer Android versions. Below is the full list of changes.\r\n\r\n---\r\n\r\n## ✨ New Features\r\n\r\n- **New Version Codename: \"Deity\"**\r\n- Added support for **new DNS services**.\r\n- Introduced **Lxcore**, a new logic engine to enhance system optimization.\r\n- Added internal **library (Lib)** for Lxcore and script dependencies.\r\n- Included a **debug version** with log notifications for troubleshooting.\r\n- Added `action.sh` script optimized for **latest Magisk versions**, including automatic **dalvik cache removal**.\r\n- Implemented **cron-based scheduler** for cache cleaning (more schedulers will be added in future updates).\r\n- Added initial **Android 15 Beta support**.\r\n- Added multiple **BusyBox versions** (credits to Feravolt).\r\n- Introduced new constant modes besides AI Mode:\r\n  - **Aggressive Mode (added)**\r\n  - **High Performance Mode (added)**\r\n  - **PowerSave Mode (coming soon)**\r\n\r\n---\r\n\r\n## 🔧 Fixes & Improvements\r\n\r\n- Full support maintained up to **Android 14**.\r\n- Removed unused system properties.\r\n- Improved overall **compatibility across devices**.\r\n- Removed scripts causing performance slowdowns.\r\n- Updated installation interface UI/UX.\r\n- Planning to deprecate **Eterna** and **Flow** features for better compatibility.\r\n- Slight performance improvements over previous versions.\r\n- Removed outdated thermal configs.\r\n- Updated SQLite file for better Android version compatibility.\r\n- Rewritten GPU logic script.\r\n- Fixed cache cleaner path issues and bugs.\r\n\r\n---\r\n\r\n## ⚠️ Known Issues / Limitations\r\n\r\n- **GMS Doze bug** present on Android 15.\r\n- **Eterna** and **Flow** may not work properly; use at your own risk or avoid until further notice.\r\n- Some documentation files (`ReadMe.md`, `UserGuide-*.html`, `credit.md`) may be outdated — currently not updated.\r\n- Changing graphics renderers (e.g., `skiavk`, etc.) may cause boot issues depending on device support — switch back to default renderer if bootloop occurs.\r\n- Tested on:\r\n  - Redmi Note 7 (Matrixx OS A14, EvoX A15)\r\n  - Sony Xperia XZ3 (Stock ROM A10 - Temproot)\r\n  - Sony Xperia 5 (Stock ROM A11)\r\n  - Poco F1 (Project Elixir A14)\r\n- **Termux-only tools** such as `su -c lynx` may have limited functionality — only some commands are working. Full support will be added in the next stable release.\r\n- Use the Termux tool `su -c Lxcore` to access the new logic features.\r\n\r\n---\r\n\r\n## 🚀 Tools (Termux only)\r\nMain Logic\r\n````bash\r\nsu -c lynx\r\n````\r\nAdditional Logic\r\n````bash\r\nsu -c Lxcore\r\n````",
+      "size": 7906813,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1719852457,
+      "version": "Velocity2.9",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.9/Lynx.-.Velocity.v2.9.zip",
+      "changelog": "### New\r\n- Added module update checking\r\n- Added Kyber scheduler for some blocks\r\n- Added additional gpu tweak for hardware rendering\r\n- Change the thermal sector policy\r\n- Change schedtune boost settings\r\n\r\n### Fixes & Improvements\r\n- Change the module notification category\r\n- Optimize R/W RAM, ZRAM, and DM\r\n- Increase CPU time max percent for event\r\n- Remove LMK property for Android 14 compatibility (RDP kernel or Rom with LMK integrated)\r\n- Enable schedboost only for performance mode\r\n- Enable EGL hardware acceleration\r\n- Removed several properties related to surfaceflinger\r\n- Increase max event per second (beta)\r\n- Remove SQlite Properties\r\n\r\n### Bug & Solving\r\n#### Android 14\r\n\r\n> - The home screen display is destroyed but not other applications. Try to reboot the device.\r\n> - Can't boot. Delete the file ```/data/adb/modules/Lynx/system/lib64/libsqlite.so``` or ```/data/adb/modules/Lynx/system.prop``` and Tell me!\r\n\r\n#### Android 13\r\n\r\n> - The home screen display is destroyed but not other applications. Try to reboot the device.\r\n\r\n#### Android A10 - A12\r\n\r\n> Tell me if u found some bug!\r\n\r\n### Tools (Termux only)\r\n````bash\r\nsu -c lynx\r\n````",
+      "size": 970396,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1719809787,
+      "version": "Velocity2.8",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.8/Lynx.-.Velocity.v2.8.zip",
+      "changelog": "### New\r\n- Added new scheduler \"kyber\" for looping\r\n- Added new tcp congestion control (if supported)\r\n- Added new game (WhuteringWaves)\r\n- Added new zram algorithm\r\n- Added notification when a module requires lock screen access\r\n- Disable Log and Traced\r\n\r\n### Fixes & Improvements\r\n- Increase CPU time max percent\r\n- Limit restricted CPU\r\n- Disable sched boost\r\n- Disable core control in mode performance\r\n- remove some system properties\r\n- Changed some directories for Internet Tweak\r\n- Changed UFS power mode\r\n- Increase limit thermal in mode performance\r\n\r\n### Bug\r\nTell me if u found some bug!\r\n",
+      "size": 2011799,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712572392,
+      "version": "Velocity2.7",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.7/Lynx.-.Velocity.v2.7.zip",
+      "changelog": "### New\r\n- Added Misc. menu\r\n- Added some tweak in misc. menu\r\n- New sqlite3 version\r\n\r\n### Fixes & Improvements\r\n- Limit background service & app\r\n- Improve some tweak for disable thermal\r\n- Improve charging control thermal\r\n- Improve surfaceflinger \r\n- Improve some gpuservice\r\n- Removed app compiler scripts at boot time. Can be activated manually via Termux (BETA)\r\n- Fixed several issues that could cause lag in previous versions\r\n- Improves device looping block\r\n- Other\r\n",
+      "size": 2004631,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710264983,
+      "version": "Velocity2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.6/Lynx.-.Velocity.v2.6.zip",
+      "changelog": "### New\r\n- New User Experience!\r\n- Added custom programs for a simpler and more accessible user experience, use this command ( su -c lynx ) in termux only!\r\n- Added app compiler module\r\n\r\n### Fixes & Improvements\r\n- Improve GPU latency\r\n- Improve flush rate rendering\r\n- Maintains device performance even if device is overheating (BETA)\r\n- Improve dex2oat thread\r\n\r\n\r\n*Before installing the module, please read README.md or open UserGuide-(ENG/IN).html to understand how to use the module*\r\n-----\r\n### Bugs\r\nIf u faced display crash on A12+ (especially A13 & A14) then reboot device or clear cache launcher. \r\n*Recommended to clean all cache with SD-Maid or other apps*",
+      "size": 960837,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1708429498,
+      "version": "Velocity2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.5/Lynx.-.Velocity.v2.5.zip",
+      "changelog": "### New\r\n- New AI Controller (Very Faster)\r\n- Added new feature AutoCut Charger (based on the minimum and maximum battery percentages)\r\n- New Charging Control for true Fast Charging (close to the actual value)\r\n- New props for GPU optimization\r\n- New props for AI Controller\r\n- Added UserGuide.html (IN/ENG) file in /InternalStorage/Lynx/ for read long user guide, open with browser\r\n- Added README.md file in /InternalStorage/Lynx/ for read short user guide, open with text editor or viewer\r\n\r\n### Fixes & Improvements\r\n- Optimized the AI Controller to run faster when changing modes\r\n- Optimize the Charging Controller so that the charging speed matches the set value\r\n- True Fast Charging\r\n- Optimized graphics cache size and rendering\r\n- Make several optimal settings for the AutoCut Charger feature according to the set minimum and maximum battery percentages\r\n- Making the module as a whole more flexible for user customization\r\n\r\n*Before installing the module, please read README.md or open UserGuide-(ENG/IN).html to understand how to use the module*\r\n-----\r\n### Bugs\r\nIf u faced display crash on A12+ (especially A13 & A14) then reboot device or clear cache launcher. \r\n*Recommended to clean all cache with SD-Maid or other apps*",
+      "size": 950103,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1707240519,
+      "version": "Velocity2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.4/Lynx.-.Velocity.v2.4.zip",
+      "changelog": "### New\r\n- Fully Supported Magisk v27+\r\n- Supports some MediaTek processors (BETA)\r\n- Added some built-in disable thermal engine files\r\n- Limits charging speed in performance mode (to 1500mA) for temperature stability and gaming performance (battery will remain charged)\r\n- Added some system.prop code for GPU optimization\r\n- Added several Ram Cleaner scripts \r\n\r\n### Fixes & Improvements\r\n- Optimized the performance mode script to speed up entering the mode\r\n- Reduced the distance of GPU rendered objects in one run \r\n- Optimize the priority CPU cores used in Performance Mode (requires a lot of battery power)\r\n- Removed \"Supercell\" game from performance mode \r\n- Optimizes ZRAM/SWAP for background processes\r\n- Migrating set CPU for audio processing (synchronize audio and reduce lag)\r\n-----\r\n### Bugs\r\nIf u faced display crash on A12+ (especially A13 & A14) then reboot device or clear cache launcher. \r\n*Recommended to clean all cache with SD-Maid or other apps*\r\n",
+      "size": 946103,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1706212415,
+      "version": "Velocity2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.3/Lynx.-.Velocity.v2.3.zip",
+      "changelog": "### New\r\n- New UI Notification & Toast\r\n- Nothing Special:v\r\n\r\n### Fixes & Improvements\r\n- Rename Fast Charge script to Charging Control\r\n- Remake script Charging Control for Fast Charge (Tested on Sony XZ3, Xperia 5, Redmi Note 7, Redmi Note 8)\r\n- Improved built-in BusyBox\r\n- Reduce commands that don't have a big impact (in service.sh)\r\n- Added some Charging Control option (1500mA & 2000mA)\r\n- Removes scripts that cause mobile network internet not to work (bug on previous version)\r\n- Removed duplicate scripts for efficiency\r\n- Deleted the Charging Control pid file (not working properly)\r\n- Changed the entire GPU script to performance and balance mode (reduce gap GPU)\r\n- Restores some schedtune boost settings in background processes (reduces lag on A12+ with 4GB RAM and below)  *need tested*\r\n\r\n### Bugs\r\nIf u faced display crash on A12+ (especially A13 & A14) then reboot device or clear cache launcher. \r\n*Recommended to clean all cache with SD-Maid or other apps*",
+      "size": 949951,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1705346264,
+      "version": "Velocity2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.2/Lynx.-.Velocity.v2.2.Stable.Release.zip",
+      "changelog": "### New\r\n- Now fully supported Android 14 or SDK 34\r\n- Full support with KernelSU, Magisk Official/Delta\r\n- Added some props for Streaming & Media Enhancement\r\n- Added some additional props (BETA)\r\n- Added built-in Busybox (support KernelSU Busybox)\r\n\r\n### Fixes & Improvements\r\n- Improve Fast Charging Script (fully working on kernel support)\r\n- Decrease limit thermal charge (BETA)\r\n- Remove sqlite3 from module (not impactful)\r\n- Changed most of the performance and balance modes (for efficiency & fast run)\r\n- Remake script Busybox for compatibility both KernelSU & Magisk\r\n\r\n### Bugs\r\nif u faced display crash on A12+ (especially A13 & A14) then reboot device, i will fix it for next update. Then, If you use cellular data (not Wi-Fi) and experience problems with inaccessible internet or other problems related to cellular data internet, try reinstalling the module and do not activate Internet Tweak! (bug on A12+).\r\n\r\n",
+      "size": 946058,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703609834,
+      "version": "Velocity2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.1/Lynx.-.Velocity.v2.1.Stable.Release.zip",
+      "changelog": "### New\r\nNothing special:)\r\n\r\n### Fixes & Improvements\r\n- Fixed fastcharging\r\n- Fixed Eterna mode\r\n- Fixed Flow mode\r\n- Fixed chrome crash\r\n- Improve speed storage (Internal & Eksternal)\r\n- Improve UI/UX (more speed)\r\n- Reduce value scrolling (speeds up rendering but reduces the level of smooth scrolling)\r\n- Faster and more stable than the previous version\r\n\r\n### Bugs\r\nsome low end devices will find it difficult to adapt to this module.\r\n",
+      "size": 1848684,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702948435,
+      "version": "Velocity2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Velocity2.0/Lynx.-.Velocity.v2.0.Stable.Release.zip",
+      "changelog": "## VELOCITY 2.0\r\nIntroducing new features, Eterna and Flow. \"Eterna\" is an additional supporting feature to freeze apps in the background during performance mode for a better gaming experience and no interruption from other apps. \"Flow\" is the main feature that replaces flush RAM (extra RAM cleaner) which can now be activated directly without having to install additional modules. Both features can be customized in the mode file in /internal/Lynx/mode.\r\n#### Eterna\r\nToogle activate (0/1)\r\n\r\n#### Flow\r\nToggle activate (0/1)\r\nMode (1/2/3/5)\r\n- (1) For normal cleaning\r\n- (2) For advance cleaning\r\n- (3) For high cleaning\r\n- (5) for extreme cleaning\r\n\r\nWe can exclude this feature manually by adding the name of the application package you want to exclude in /Internal/Lynx/applist_flow.conf\r\n\r\n### New\r\n- Added new features Eterna and Flow\r\n- Added ram cache cleaner every 30 seconds\r\n- Added several new DNS such as AdGuard, OpenDNS, Quad9\r\n\r\n### Fixes & Improvements\r\n- Scripts run faster\r\n- Fixed apk and system cache cleaning script (speeded up)\r\n- Changed some I/O queues for external storage (latency and transfer speed\r\n- Added several DNS for devices that support IPv6\r\n- Changed the Internet Tweak script (now embedded directly in the kernel but still temporary for flexibility)\r\n- Increased activity_manager_max_cached_processes value to 128 (for daily use) previously 64 ~ (BETA)\r\n- Add some script system.prop ~ (BETA)\r\n\r\n### Bugs\r\nIn some cases and devices, enabling flow may result in some applications running in performance mode.\r\n\r\n### Solution\r\nWhen the app starts, wait until the flow script runs before entering the app's main page.\r\n",
+      "size": 1848562,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701006975,
+      "version": "Quiet1.9",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.9/Lynx.-.Quiet.v1.9.Stable.Release.zip",
+      "changelog": "## Last Version of Quiet\r\n### New\r\n- Add some thermal management\r\n- Remove Powerhint for limit power of processor\r\n- Add tweak Fast Charging\r\n- Add more configuration for Skia Vulkan renderer\r\n- Add auto cut charging in 100% and start again at 90% (maybe in the next version it will be an option if the device supports it)\r\n- Add Auto Ram Cleaner\r\n\r\n### Fix & Improvement\r\n- Move touch improvement for compatibility\r\n- Many choices of fast charging modes\r\n- Improve thermal\r\n- Fix load-balance bug \r\n- Added some internal and redundant cache cleaning scripts (Maybe the next version will be added for external storage)\r\n- Fixed some tweak\r\n- Removed the system.prop script which is less compatible on some devices\r\n\r\n### Bug\r\n- For Android 13 & 14 there is a bottleneck in installing the Toast application (use the previous version for the solution)\r\n",
+      "size": 1835420,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1700995740,
+      "version": "Quiet1.8",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.8/Lynx.-.Quiet.v1.8.Stable.Release.zip",
+      "changelog": "### New\r\n- Add more thermal configuration\r\n- Improve some system.prop\r\n- Increase Read-Ahead internal and external storage for speed transfer data\r\n\r\n### Fix & Improvement\r\n- Colder than before\r\n- More speed for transfer rate\r\n\r\n### Bug\r\n- Still feels hot (45° - 52°) but better then before\r\n",
+      "size": 1836047,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1700995218,
+      "version": "Quiet1.7",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.7/Lynx.-.Quiet.v1.7.Stable.Release.zip",
+      "changelog": "### New\r\n- Add IRQ Balance for battery balance and performance\r\n- Add Hardware Graphics Composser for quality\r\n\r\n### Fix & Improvement\r\n- Moving some directories for efficiency\r\n- Compatibility for A12 and A13\r\n\r\n### Bug\r\n- Stable but gets hot easily\r\n",
+      "size": 916673,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1695564643,
+      "version": "Quiet1.6",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.6/Lynx.-.Quiet.v1.6.zip",
+      "changelog": "### New\r\n- Remove unsupported script in Magisk v26.3\r\n- Remove some tweak that could cause issue on some devices\r\n- Move udp & tcp to sepolicy.rule\r\n- etc\r\n\r\n### Fix & Improvement\r\n- Speedup change Zram\r\n- More stability\r\n- Improve Balance mode for Batery Backup\r\n\r\n### Bug\r\n- For user temproot, must keep the screen on from when zram's changing. If not, the zram will not be executed\r\n",
+      "size": 914888,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1693314069,
+      "version": "Quiet1.5",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.5/Lynx.-.Quiet.v1.5.zip",
+      "changelog": "# Changelog?\r\n\r\n- .\r\n- .\r\n- .\r\n- etc\r\n\r\nLazy to write 🥱",
+      "size": 922891,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691567511,
+      "version": "Quiet1.4",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.4/Lynx.-.Quiet.v1.4.zip",
+      "changelog": "### New\r\n- Add display color mode\r\n- Add more anti-aliasing mode\r\n- Add more notification\r\n\r\n### Fix & Improvement\r\n- No waiting boot time, script will run\r\n- Speedup change zram\r\n- Improve DNS\r\n- Fix bug animation scale\r\n- Fix some broken script\r\n",
+      "size": 923389,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691328863,
+      "version": "Quiet1.3",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.3/Lynx.-.Quiet.v1.3.zip",
+      "changelog": "### New\r\n- Add option Internet Tweak\r\n- Add option DNS Changer\r\n\r\n### Fix & Improvement\r\n- Fixed some tweak\r\n- Add more tweak internet\r\n- Add DNS Google & Cloudflare\r\n- Smooth UI\r\n- Fixed low latency mode (hopefully can reach under 5ms)",
+      "size": 922524,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691288916,
+      "version": "Quiet1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.2/Lynx.-.Quiet.v1.2.zip",
+      "changelog": "### New\r\n- Add option window scale\r\n- Add option transition scale\r\n- Add option animator scale\r\n\r\n### Fix & Improvement\r\n- Improvement surfaceflinger for UI System\r\n",
+      "size": 917518,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691241844,
+      "version": "Quiet1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet1.1/Lynx.-.Quiet.v1.1.zip",
+      "changelog": "### New\r\n- Add new thermal\r\n\r\n### Fix\r\n- Bug on mode balance",
+      "size": 916780,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691233572,
+      "version": "Quiet",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/Zy0x/Lynx/releases/download/Quiet/Lynx.-.Quiet.v1.0.zip",
+      "changelog": "Added some tweaks and integrated AI according to the application!\r\n\r\n1. **More Balance Mode Options**\r\nThis tweak functions to adjust the CPU frequency during Balance Mode, as a balancer for Battery and Performance.\r\n   \r\n\r\n> - Defaults\r\nSets the CPU frequency to its original setting.\r\n\r\n> - Downclock CPU Freq\r\nDecreases CPU frequency (4, 5, 6, 7) to the 7th level from the highest.\r\n\r\n> - Disable 2 CPU Cores\r\nDisabling CPUs 3 and 6\r\n\r\n> - Powersave Governor CPU 4 - 7\r\nChanging CPU governor 4 - 7 to \"powersave\"\r\n\r\n2. **Disable Thermal Engine**\r\nDisable android thermal engine (not all) in balance mode.\r\n\r\n3. **Dex2oat Optimizer**\r\nOptimizing the application by using dex files and compiling them to speed up application loading\r\n\r\n4. **Zram Size**\r\nResize zram android.\r\n\r\n5. **Swap Size**\r\nChanging android swap size.\r\n\r\n6. **Deepsleep Enhance Mode**\r\nSets the time limit for android to go to sleep for battery life.\r\n> - Defaults\r\nUses the device's default deepsleep setting\r\n\r\n> - Light\r\nSet light deepsleep mode.\r\n\r\n> - Moderate\r\nAdjusts the general level of deepsleep for the device.\r\n\r\n> - High\r\nDeep deep sleep settings on the device.\r\n\r\n> - Extreme\r\nSet deepsleep to the extreme setting (puts the device into deepsleep mode quickly).\r\n\r\n7. **Unity Big. Little Force**\r\nUsing CPU tricks to balance and divide the CPU frequency evenly.\r\n\r\n8. **Wi-Fi Bonding**\r\nStabilizes dual band Wi-Fi (2.4GHz & 5GHz) by using multiple Wi-Fi channels to get higher data transfer rates.\r\n\r\n9. **Touch Optimization**\r\nIncreases the device's touchscreen sensitivity.\r\n\r\n10. **Built-in Magisk Busybox**\r\nInstalling integrated Busybox from magisk.\r\n\r\n11. **GMS Doze**\r\nReducing the use of Google Services that are rarely used.\r\n\r\n12. **Renderer**\r\nChanging the device rendering system.\r\n\r\n13. **Anti-Aliasing**\r\nChanges the device's default Anti-Aliasing for a balance of performance and graphics quality.",
+      "size": 916783,
+      "prerelease": false
+    }
+  ],
+  "version": "Deity-v3.0-beta",
+  "versionCode": 20250511
+}

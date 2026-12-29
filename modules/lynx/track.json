@@ -1,0 +1,24 @@
+{
+  "id": "lynx",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Zy0x/Lynx.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Zy0x/Lynx",
+  "source": "https://github.com/Zy0x/Lynx",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk",
+    "KernelSU",
+    "APatch"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798543012.0,
+  "versions": 1
+}

@@ -1,0 +1,22 @@
+{
+  "id": "krizygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/krilikd-factory/KriZygisk.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/krilikd-factory/KriZygisk",
+  "source": "https://github.com/krilikd-factory/KriZygisk",
+  "category": "Zygisk",
+  "categories": [
+    "Zygisk",
+    "Magisk",
+    "KernelSU",
+    "APatch"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243
+}

@@ -1,5 +1,5 @@
 {
-  "updated": 1798561499,
+  "updated": 1798561595,
   "downloads": {
     "bindhosts": 42246,
     "dt2w-fix": 1329,
@@ -16,7 +16,7 @@
     "teesimulator": 13903,
     "teesimulator-rs": 185120,
     "tricky-addon-enhanced": 2962,
-    "tricky-addon-target-list": 36442,
+    "tricky-addon-target-list": 36447,
     "vector": 37869,
     "youtube-morphe": 34508,
     "zygisk-assistant": 405544,
@@ -29,11 +29,11 @@
     "tricky_store": 77769,
     "cpu-screenoff": 1120,
     "android_luks_mounter": 125,
-    "termuxsu": 1849,
+    "termuxsu": 1851,
     "imgdrive": 932,
     "tricky-store": 1092613,
     "oh_my_keymint": 24247,
-    "stevenblock": 133,
+    "stevenblock": 135,
     "ashlooper": 10908,
     "opcamera_8t_9r": 39,
     "ospl-fix": 456,
@@ -53,7 +53,7 @@
     "smart-bypass-charging": 2374,
     "ssmcp-magisk": 137,
     "sidewire": 307,
-    "tailscale-bindhosts": 940,
+    "tailscale-bindhosts": 942,
     "yukizygisk": 997,
     "fusehide": 2726,
     "sui": 692,
@@ -68,7 +68,7 @@
     "ihateads": 205,
     "copg": 5061,
     "yetanotherbootloopprotector": 2824,
-    "lsposed": 117,
+    "lsposed": 120,
     "netproxy": 484,
     "magicnet": 230,
     "brene": 5794,
@@ -83,7 +83,7 @@
     "maxmanager": 3538,
     "svchub": 1708,
     "device-faker": 6829,
-    "waenhancer-zygisk": 92,
+    "waenhancer-zygisk": 95,
     "rvxa-youtube-music": 131,
     "network-tools": 50,
     "khush": 62,
@@ -92,8 +92,8 @@
     "debug-tools": 22,
     "compression-tools": 19
   },
-  "total_downloads": 3240737,
+  "total_downloads": 3240754,
   "history": {
-    "2026-12-29": 3240737
+    "2026-12-29": 3240754
   }
 }

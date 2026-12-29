@@ -4,7 +4,7 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL** — kept up to date automatically, verified with VirusTotal, and browsable on a live page.
 
-<p align="center"><img src="assets/landing-preview.png?v=3" width="100%" alt="Landing page preview"></p>
+<p align="center"><img src="assets/landing-preview.png?v=4" width="100%" alt="Landing page preview (dark mode)"></p>
 
 
 ---

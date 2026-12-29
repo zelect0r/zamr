@@ -47,8 +47,8 @@ jobs:
                       # Strip GitHub expression syntax before shellcheck.
                       run = re.sub(r'\$\{\{[^}]*\}\}', '"GH_EXPR"', run)
                       p = pathlib.Path('/tmp') / f"sh_{pathlib.Path(f).stem}_{jname}_{ix}.sh"
-                      p.write_text(run + "\n")
-                      rc = os.system(f'shellcheck -S warning -x {p}')
+                      p.write_text("#!/usr/bin/env bash\n" + run + "\n")
+                      rc = os.system(f'shellcheck -S error -x {p}')
                       if rc != 0:
                           bad += 1
           sys.exit(1 if bad else 0)

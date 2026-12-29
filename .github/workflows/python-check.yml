@@ -36,3 +36,9 @@ jobs:
 
       - name: Run offline smoke tests for update_urls helpers
         run: python3 .github/tests/test_update_urls_smoke.py
+
+      - name: Validate module licenses
+        run: python3 .github/tests/test_licenses.py
+
+      - name: Check README and weekly digest links
+        run: python3 .github/tests/test_readme_links.py

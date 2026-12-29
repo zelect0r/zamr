@@ -6580,7 +6580,7 @@
         "KernelSU"
       ],
       "homepage": "https://github.com/qwq233/OhMyKeymint",
-      "license": "custom",
+      "license": "Unknown",
       "verified": true,
       "support": "https://github.com/qwq233/OhMyKeymint/issues",
       "readme": "https://raw.githubusercontent.com/qwq233/OhMyKeymint/master/README.md",
@@ -9782,7 +9782,7 @@
         "KernelSU"
       ],
       "homepage": "https://github.com/cyanmint/lkm4ctr",
-      "license": "UNKNOWN",
+      "license": "Unknown",
       "verified": true,
       "size": 27300879,
       "permissions": [
@@ -10674,7 +10674,7 @@
         "APatch"
       ],
       "homepage": "https://github.com/KyuubiRan/Shellscaled",
-      "license": "UNKNOWN",
+      "license": "Unknown",
       "verified": true,
       "size": 13653883,
       "permissions": [
@@ -10989,7 +10989,7 @@
         "KernelSU"
       ],
       "homepage": "https://github.com/WayneShao/KernelSU-Tailscaled",
-      "license": "UNKNOWN",
+      "license": "Unknown",
       "verified": true,
       "size": 37819482,
       "permissions": [

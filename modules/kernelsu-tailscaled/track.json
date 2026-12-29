@@ -3,7 +3,7 @@
   "enable": true,
   "verified": true,
   "update_to": "https://github.com/WayneShao/KernelSU-Tailscaled.git",
-  "license": "UNKNOWN",
+  "license": "Unknown",
   "homepage": "https://github.com/WayneShao/KernelSU-Tailscaled",
   "source": "https://github.com/WayneShao/KernelSU-Tailscaled",
   "maxApi": 36,

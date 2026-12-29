@@ -252,6 +252,10 @@
     .table-wrap tbody tr:hover td:first-child { background: color-mix(in srgb, var(--accent) 9%, var(--panel-solid)); }
     td.module .name { color: var(--text); font-weight: 700; font-size: .9rem; display: block; white-space: normal; overflow-wrap: anywhere; }
     td.module .name:hover { color: var(--accent); }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; flex: none; }
+    .dot.ok { background: var(--accent2); }
+    .dot.amber { background: var(--amber); }
+    .dot.danger { background: var(--danger); }
     td.module .meta { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
     td.updated { color: var(--muted); font-size: .8rem; max-width: 104px; white-space: normal; overflow-wrap: anywhere; }
     td.keywords { color: var(--muted); max-width: 110px; white-space: normal; overflow-wrap: anywhere; }
@@ -797,6 +801,11 @@
 
       const now = Date.now() / 1000;
       const isStale = (m) => m.updatedTs > 0 && (now - m.updatedTs) > 180 * 86400;
+      const healthOf = (m) => {
+        if (m.vt && m.vt.status === 'flagged') return { c: 'danger', t: 'Flagged by VirusTotal' };
+        if (isStale(m)) return { c: 'amber', t: 'No update for more than 180 days' };
+        return { c: 'ok', t: 'Up to date' };
+      };
 
       if (!items.length) {
         rowsEl.innerHTML = '<tr><td colspan="12" class="empty">No modules match the current filter.</td></tr>';
@@ -816,9 +825,10 @@
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
           const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
+          const h = healthOf(m);
           const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${renderClog(m.release.changelog)}</td></tr>` : '';
           return `<tr data-id="${escape(m.id)}">
-            <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
+            <td class="module"><span class="dot ${h.c}" title="${escape(h.t)}"></span>${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
             <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}${stale}</td>
             <td>${escape(m.category)}</td>
             <td class="keywords">${escape(m.keywords)}</td>
@@ -840,8 +850,9 @@
           const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">Copy</button>` : '';
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const stale = isStale(m) ? '<a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
+          const h = healthOf(m);
           return `<div class="card">
-            <div class="card-top">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${m.author ? `<span class="meta">${authorLinks(m.author)}</span>` : ''}${stale}</div>
+            <div class="card-top"><span class="dot ${h.c}" title="${escape(h.t)}"></span>${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${m.author ? `<span class="meta">${authorLinks(m.author)}</span>` : ''}${stale}</div>
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
             <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(m.downloads.toLocaleString('de-DE'))}` : ''}</div>

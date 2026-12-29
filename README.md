@@ -88,12 +88,12 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 ## Features
 
-- **Live module index** — search, filter, and sort all 70 modules on the [live page](https://zelect0r.github.io/zamr/); filters are reflected in the URL and shareable
+- **Live module index** — search, filter, and sort all 93 modules on the [live page](https://zelect0r.github.io/zamr/); filters are reflected in the URL and shareable
 - **VirusTotal checks** — every latest release is scanned daily; results (`detections/total`) with scan date appear right on the page, `?sort=vt` shows flagged modules first
 - **Downloads leaderboard** — all modules ranked by GitHub release downloads, plus a stats overview (modules, modules with downloads, downloads, VirusTotal, views)
 - **Safety indicators** — health dot per module (up to date / stale / flagged) and a stale badge linked to open watchdog issues
 - **PWA** — installable, works offline, light/dark theme, mobile card layout
-- **Extras** — changelog toggles, copy buttons, CSV/JSON export, keyboard shortcuts, deep links, RSS feed, weekly digest
+- **Extras** — module comparison (up to 3), "Latest updates" chips, average update-age tile, changelog toggles, copy buttons, CSV/JSON export, keyboard shortcuts, deep links, RSS feed, weekly digest
 
 **Update schedule**
 - **Modules/index:** upstream GitHub/GitLab releases are checked automatically several times per hour; new versions usually appear within a few minutes after the index updates
@@ -103,11 +103,11 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 | Metric | Value |
 | --- | --- |
-| Modules published | 70 |
-| Modules with tracked downloads | 67 |
-| Total downloads (latest releases) | ~3.15M |
-| Total views (cumulative since 28 Dec 2026) | 88 |
-| VirusTotal clean / flagged | 69 / 1 |
+| Modules published | 93 |
+| Modules with tracked downloads | 90 |
+| Total downloads (latest releases) | 3,253,203 |
+| Total views (cumulative since 28 Dec 2026) | 103 |
+| VirusTotal clean / flagged | 90 / 1 (2 pending) |
 
 Download counts reflect GitHub-hosted modules only; GitLab-hosted modules (AlwaysStrong variants) do not expose public download counters. Live values are always in the badges above; this table is refreshed manually along with releases.
 
@@ -183,18 +183,17 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 ## Roadmap / Status
 
 **Done**
-- [x] Live landing page (search/filter/sort, stats, leaderboard, changelog, CSV/JSON export, light/dark, PWA, deep links)
+- [x] Live landing page (search/filter/sort, module comparison, "Latest updates", stats, leaderboard, changelog, CSV/JSON export, light/dark, PWA, deep links)
+- [x] Average update-age statistic tile
 - [x] Automatic index updates, VirusTotal scans, download & view statistics, RSS feed, weekly digest
+- [x] Idempotent self-healing workflow (repairs corrupt index, track objects, versionCodes, badges, signature)
 - [x] Badges for status, statistics and repository links; signed index verification
 - [x] CI quality checks (JS, Python, ShellCheck, licenses, links), Dependabot auto-merge, branch protection
 - [x] Documentation (CHANGELOG, CONTRIBUTING, issue/PR templates)
 
 **Planned / Ideas**
-- [ ] Module comparison view on the landing page
-- [ ] “Latest updates” highlight section on the landing page
 - [ ] New-release notifications as GitHub releases
 - [ ] VirusTotal history archive across scans
-- [ ] Average update-age statistic tile
 - [ ] Issue forms with dropdowns (category, compatibility)
 
 ## Links

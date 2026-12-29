@@ -14,6 +14,9 @@
   </svg>
   <g fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing=".5">
     <text x="30" y="18" text-anchor="start">TOP DOWNLOADS</text>
-    <text x="365" y="18" text-anchor="end">OPEN LIVE INDEX</text>
+    <text x="347" y="18" text-anchor="end">OPEN LIVE INDEX</text>
   </g>
+  <svg x="353" y="7" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+  </svg>
 </svg>

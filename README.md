@@ -49,7 +49,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=12" width="400" height="30" alt="Top downloads"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=13" width="400" height="30" alt="Top downloads"></a>
 </p>
 
 <p align="center">

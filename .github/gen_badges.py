@@ -136,13 +136,14 @@ def main():
         label_upper = label.upper()
         value_upper = value_text.upper()
 
-        # The module-overview badge links to the live landing page: add a
-        # small external-link arrow (↗) and shift the value text left of it.
+        # The module-overview and top-downloads badges link out to the live
+        # pages: add a small external-link arrow (↗) and shift the value text
+        # left of it.
         EXTL_W = 12
         EXTL_GAP = 6
         value_x = total_w - PADDING
         ext_icon = ""
-        if fname == "module-overview":
+        if fname in ("module-overview", "top-downloads"):
             value_x = total_w - PADDING - EXTL_W - EXTL_GAP
             ext_icon = f'''  <svg x="{total_w - PADDING - EXTL_W}" y="{logo_y}" width="{EXTL_W}" height="{EXTL_W}" viewBox="0 0 24 24" fill="none" stroke="{TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>

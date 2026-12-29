@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798567955.0386007
+    "timestamp": 1798579205.7951393
   },
   "modules": [
     {
@@ -12278,8 +12278,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10242",
-      "versionCode": 10242,
+      "version": "v0.7.0-10245",
+      "versionCode": 10245,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -12293,7 +12293,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 4908867,
+      "size": 5026012,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -12317,9 +12317,18 @@
       },
       "versions": [
         {
+          "timestamp": 1798577024,
+          "version": "v0.7.0-10245",
+          "versionCode": 10245,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10245`\n- Version code: `10245`\n- Ref: `main`\n- Commit: `79b1dec15bc0bc7b884ba42dfa83760210fdf525`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/52609247279\n",
+          "size": 5026012,
+          "prerelease": false
+        },
+        {
           "timestamp": 1798240881,
-          "version": "v0.7.0-10242",
-          "versionCode": 10242,
+          "version": "ci-51863043943",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10242`\n- Version code: `10242`\n- Ref: `main`\n- Commit: `f0e6b1fbf6c26010e35fc16bba12e1465c16818a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51863043943\n",
           "size": 4908867,
@@ -14851,10 +14860,19 @@
         "name": "ihateads"
       },
       "readme": "https://raw.githubusercontent.com/ash-iir/ihateads/main/README.md",
-      "version": "v1.0.179",
-      "versionCode": 279,
-      "size": 18409790,
+      "version": "v1.0.180",
+      "versionCode": 280,
+      "size": 18427799,
       "versions": [
+        {
+          "timestamp": 1798573400,
+          "version": "v1.0.180",
+          "versionCode": 280,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.180/ihateads-v1.0.180-universal.zip",
+          "changelog": "- **WireGuard split routing** (#33): apps that are kept out of the tunnel (No VPN list, or not on the \"Only these apps\" list) now also get their DNS lookups resolved outside the tunnel, so their IP and DNS exits match. Apps in the tunnel keep resolving through it. HTTPS that IHateAds filters for apps outside the tunnel now goes direct in \"Only these apps\" mode too.\n- **VPN switch** (#33): tapping the WireGuard switch quickly no longer leaves the page stuck on \"Starting…\". Only the last tap is applied, and the page waits for the tunnel and then shows its real state.\n",
+          "size": 18427799,
+          "prerelease": false
+        },
         {
           "timestamp": 1798503828,
           "version": "v1.0.179",
@@ -15746,15 +15764,6 @@
           "changelog": "Release v1.0.138-canary.1\n",
           "size": 12463739,
           "prerelease": true
-        },
-        {
-          "timestamp": 1798028169,
-          "version": "v1.0.137",
-          "versionCode": 10137,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137/ihateads-v1.0.137-universal.zip",
-          "changelog": "- **Install page for script links (`src/https.rs`)**: opening a `.user.js` link from GreasyFork, SleazyFork, OpenUserJS or ScriptCat directly now shows an install page with **Install** and **View code**, instead of the script's raw code.\n- **Works when started from a terminal app (`src/main.rs`, `module/scripts/*.sh`)**: when IHateAds was installed or restarted from a terminal app, it could inherit that app's tool paths, so its network rules were not set and ads and scripts stopped working. It now always uses the system tools.\n",
-          "size": 12419215,
-          "prerelease": false
         }
       ],
       "arch": [

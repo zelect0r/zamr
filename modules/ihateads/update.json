@@ -3,6 +3,15 @@
   "timestamp": 1798326276.0,
   "versions": [
     {
+      "timestamp": 1798573400,
+      "version": "v1.0.180",
+      "versionCode": 280,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.180/ihateads-v1.0.180-universal.zip",
+      "changelog": "- **WireGuard split routing** (#33): apps that are kept out of the tunnel (No VPN list, or not on the \"Only these apps\" list) now also get their DNS lookups resolved outside the tunnel, so their IP and DNS exits match. Apps in the tunnel keep resolving through it. HTTPS that IHateAds filters for apps outside the tunnel now goes direct in \"Only these apps\" mode too.\n- **VPN switch** (#33): tapping the WireGuard switch quickly no longer leaves the page stuck on \"Starting…\". Only the last tap is applied, and the page waits for the tunnel and then shows its real state.\n",
+      "size": 18427799,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798503828,
       "version": "v1.0.179",
       "versionCode": 279,
@@ -893,17 +902,8 @@
       "changelog": "Release v1.0.138-canary.1\n",
       "size": 12463739,
       "prerelease": true
-    },
-    {
-      "timestamp": 1798028169,
-      "version": "v1.0.137",
-      "versionCode": 10137,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.137/ihateads-v1.0.137-universal.zip",
-      "changelog": "- **Install page for script links (`src/https.rs`)**: opening a `.user.js` link from GreasyFork, SleazyFork, OpenUserJS or ScriptCat directly now shows an install page with **Install** and **View code**, instead of the script's raw code.\n- **Works when started from a terminal app (`src/main.rs`, `module/scripts/*.sh`)**: when IHateAds was installed or restarted from a terminal app, it could inherit that app's tool paths, so its network rules were not set and ads and scripts stopped working. It now always uses the system tools.\n",
-      "size": 12419215,
-      "prerelease": false
     }
   ],
-  "version": "v1.0.179",
-  "versionCode": 279
+  "version": "v1.0.180",
+  "versionCode": 280
 }

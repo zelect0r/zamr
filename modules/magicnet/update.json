@@ -1,7 +1,16 @@
 {
   "id": "magicnet",
-  "timestamp": 1798542384.0,
+  "timestamp": 1798563918.0,
   "versions": [
+    {
+      "timestamp": 1798563918,
+      "version": "v1.9.42",
+      "versionCode": 10660,
+      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/magicnet_installer.zip",
+      "changelog": "# MagicNet v1.9.42\n\nSource: [4c3833616ce61b7324d3add5c8697b0c594e5429](https://github.com/LIghtJUNction/magicnet-android/commit/4c3833616ce61b7324d3add5c8697b0c594e5429)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: ed60de23e0652e1f1aad0f45a3511eb6116e47b6\nSource commit: 4c3833616ce61b7324d3add5c8697b0c594e5429\n\n<!-- magicnet-release run=52565844582 artifact=18164564782 snapshot=ed60de23e0652e1f1aad0f45a3511eb6116e47b6 -->\n",
+      "size": 3488715,
+      "prerelease": false
+    },
     {
       "timestamp": 1798542384,
       "version": "v1.9.41",
@@ -820,17 +829,8 @@
       "changelog": "**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.11...v1.3.12",
       "size": 91033191,
       "prerelease": false
-    },
-    {
-      "timestamp": 1788741273,
-      "version": "v1.3.11",
-      "versionCode": 1311,
-      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.3.11/MagicNet.zip",
-      "changelog": "## What's Changed\n* feat(i18n): add English and Russian across MagicNet by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/165\n* fix(webui): 修复执行命令时前端卡死 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/164\n* fix(ebpf): stabilize UDP sessions and avoid hotspot probe restarts by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/166\n* chore(release): prepare v1.3.11 by @github-actions[bot] in https://github.com/LIghtJUNction/MagicNet/pull/167\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/LIghtJUNction/MagicNet/pull/167\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.10...v1.3.11",
-      "size": 91035031,
-      "prerelease": false
     }
   ],
-  "version": "v1.9.41",
-  "versionCode": 10659
+  "version": "v1.9.42",
+  "versionCode": 10660
 }

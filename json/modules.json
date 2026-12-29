@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798558424.9640965
+    "timestamp": 1798567955.0386007
   },
   "modules": [
     {
@@ -17629,8 +17629,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.41",
-      "versionCode": 10659,
+      "version": "v1.9.42",
+      "versionCode": 10660,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17643,6 +17643,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798563918,
+          "version": "v1.9.42",
+          "versionCode": 10660,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.42\n\nSource: [4c3833616ce61b7324d3add5c8697b0c594e5429](https://github.com/LIghtJUNction/magicnet-android/commit/4c3833616ce61b7324d3add5c8697b0c594e5429)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: ed60de23e0652e1f1aad0f45a3511eb6116e47b6\nSource commit: 4c3833616ce61b7324d3add5c8697b0c594e5429\n\n<!-- magicnet-release run=52565844582 artifact=18164564782 snapshot=ed60de23e0652e1f1aad0f45a3511eb6116e47b6 -->\n",
+          "size": 3488715,
+          "prerelease": false
+        },
         {
           "timestamp": 1798542384,
           "version": "v1.9.41",
@@ -18461,15 +18470,6 @@
           "changelog": "**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.11...v1.3.12",
           "size": 91033191,
           "prerelease": false
-        },
-        {
-          "timestamp": 1788741273,
-          "version": "v1.3.11",
-          "versionCode": 1311,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.3.11/MagicNet.zip",
-          "changelog": "## What's Changed\n* feat(i18n): add English and Russian across MagicNet by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/165\n* fix(webui): 修复执行命令时前端卡死 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/164\n* fix(ebpf): stabilize UDP sessions and avoid hotspot probe restarts by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/166\n* chore(release): prepare v1.3.11 by @github-actions[bot] in https://github.com/LIghtJUNction/MagicNet/pull/167\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/LIghtJUNction/MagicNet/pull/167\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.10...v1.3.11",
-          "size": 91035031,
-          "prerelease": false
         }
       ],
       "track": {
@@ -18478,7 +18478,7 @@
         "type": "GIT",
         "name": "magicnet"
       },
-      "size": 3488714,
+      "size": 3488715,
       "readme": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/README.md",
       "support": "https://github.com/LIghtJUNction/MagicNet/issues",
       "arch": [
@@ -22992,7 +22992,7 @@
       "id": "debug-tools",
       "name": "Debug Tools",
       "version": "v9.3.4.20",
-      "versionCode": 93420,
+      "versionCode": 3,
       "author": "bnsmb",
       "description": "Debug Tools Magisk module",
       "added": 1782357243,
@@ -23006,12 +23006,14 @@
       "verified": true,
       "versions": [
         {
+          "timestamp": 1797884584,
           "version": "v9.3.4.20",
-          "versionCode": 93420,
+          "versionCode": 3,
           "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip",
-          "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f",
-          "changelog": "",
-          "timestamp": 1797880984
+          "changelog": "  **21.12.2026 9.3.4.20 /bs**\r\n```\r\n   added omnidiff 0.7.0\r\n   added the script myfile (a wrapper script for file)\r\n   updated tmux to version 3.8a\r\n   added nmon version 16t\r\n   updated strace to version 7.3\r\n   updated dua to version 3.1.1\r\n   updated bat to version 0.27.0\r\n   updated dust to version 1.2.8\r\n   updated ripgrep to version 16.0.0\r\n   added repgrep 0.17.1\r\n   updated less to version 710 and removed lesskey (lesskey is not used with this version of less anymore)\r\n   removed gdb 17.2\r\n   added a dynamically linked gdb 18.1 binary\r\n   removed pipesz\r\n   added knife 1.8.3 \r\n   updated tcpdump to version 4.99.7\r\n   updated the script sudo\r\n```",
+          "size": 92737922,
+          "prerelease": false,
+          "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f"
         }
       ],
       "track": {
@@ -23020,13 +23022,16 @@
         "source": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools",
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/debug-tools/track.json"
-      }
+      },
+      "size": 92737922,
+      "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-Debug-tools/main/README.md",
+      "support": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/issues"
     },
     {
       "id": "compression-tools",
       "name": "Compression Tools",
       "version": "v2.0.0",
-      "versionCode": 200,
+      "versionCode": 3,
       "author": "bnsmb",
       "description": "Compression Tools Magisk module",
       "added": 1782357243,
@@ -23040,12 +23045,14 @@
       "verified": true,
       "versions": [
         {
+          "timestamp": 1798050131,
           "version": "v2.0.0",
-          "versionCode": 200,
+          "versionCode": 3,
           "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip",
-          "sha256": "a7a296186a0d53a1cc59d61c4aa4a677cbb3b4fd3e60725c1766493a37e83419",
           "changelog": "",
-          "timestamp": 1798046531
+          "size": 12242729,
+          "prerelease": false,
+          "sha256": "a7a296186a0d53a1cc59d61c4aa4a677cbb3b4fd3e60725c1766493a37e83419"
         }
       ],
       "track": {
@@ -23054,7 +23061,10 @@
         "source": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android",
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/compression-tools/track.json"
-      }
+      },
+      "size": 12242729,
+      "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/main/README.md",
+      "support": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/issues"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "compression-tools",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android",
+  "source": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1798046531.0,
+  "versions": 2
+}

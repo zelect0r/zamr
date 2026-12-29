@@ -1,18 +1,13 @@
 {
   "id": "network-tools",
-  "timestamp": 1798552255.3600752,
+  "timestamp": 1797865354,
   "versions": [
     {
-      "timestamp": 1797868954,
       "version": "v2.0.0",
-      "versionCode": 3,
+      "versionCode": 200,
       "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-network-tools/releases/download/v2.0.0/network_tools_2.0.0.zip",
-      "changelog": "```\r\n21.12.2026 v2.0.0\r\n  wget2 \r\n     is now compiled with hsts disabled -- use --hsts to enabled it\r\n     is now compiled with check-certificate disabled -- use  --check-certificate=1 to enabled it\r\n     searches the config files in /system/etc/\r\n  updated tcpdump to version 4.99.7\r\n  updated mtr to version 0.97\r\n  added gping 1.21.0 (https://github.com/orf/gping)\r\n  updated lynx to version 2.9.3\r\n  created a GitHub repository for this Magisk Module:\r\n    https://github.com/bnsmb/Magisk-Module-with-network-tools\r\n  updated curl to version 8.24.0\r\n  the tar file terminfo_files.tar nwo only contains symbolic links \r\n  added the definition files (nmap-*) for nmap\r\n  removed the statically linked binaries in /system/bin/static\r\n```\r\n",
-      "size": 82025050,
-      "prerelease": false,
-      "sha256": "32058b83e886d8ba71a31e81240e5ff00af7e16ae829fbe637bcfe1d832cca70"
+      "sha256": "32058b83e886d8ba71a31e81240e5ff00af7e16ae829fbe637bcfe1d832cca70",
+      "changelog": ""
     }
-  ],
-  "version": "v2.0.0",
-  "versionCode": 3
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "debug-tools",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools",
+  "source": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1797880984.0,
+  "versions": 2
+}

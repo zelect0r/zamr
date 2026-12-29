@@ -22987,6 +22987,60 @@
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/rvxa-youtube/track.json"
       }
+    },
+    {
+      "id": "debug-tools",
+      "name": "Debug Tools",
+      "version": "v9.3.4.20",
+      "versionCode": 93420,
+      "author": "bnsmb",
+      "description": "Debug Tools Magisk module",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v9.3.4.20",
+          "versionCode": 93420,
+          "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip",
+          "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f",
+          "changelog": "",
+          "timestamp": 1797880984
+        }
+      ]
+    },
+    {
+      "id": "compression-tools",
+      "name": "Compression Tools",
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "author": "bnsmb",
+      "description": "Compression Tools Magisk module",
+      "added": 1782357243,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v2.0.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip",
+          "sha256": "a7a296186a0d53a1cc59d61c4aa4a677cbb3b4fd3e60725c1766493a37e83419",
+          "changelog": "",
+          "timestamp": 1798046531
+        }
+      ]
     }
   ]
 }

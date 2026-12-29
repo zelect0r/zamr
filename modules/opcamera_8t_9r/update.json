@@ -3,6 +3,15 @@
   "timestamp": 1797256984.0,
   "versions": [
     {
+      "timestamp": 1798555853,
+      "version": "v1.2.4",
+      "versionCode": 132,
+      "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.4/OPCamera-v1.2.4-8T-9R.zip",
+      "changelog": "## Changelog\n\n- Fix front camera portrait blur by restoring stock SenseTime license. ([07ac6c3](https://github.com/juliazero/OPCamera-8t-9r/commit/07ac6c3ffc35f297740406aaa463a1639477d046))\n\n[Installation instructions](https://github.com/juliazero/OPCamera-8t-9r/blob/main/README.md#installation)\n",
+      "size": 348115001,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797804690,
       "version": "v1.2.3",
       "versionCode": 131,
@@ -175,6 +184,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.2.3",
-  "versionCode": 131
+  "version": "v1.2.4",
+  "versionCode": 132
 }

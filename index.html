@@ -140,6 +140,11 @@
       backdrop-filter: blur(var(--blur));
     }
     #about h2 { font-size: 1.2rem; }
+    .tophead { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+    .tophead h2 { margin: 0; }
+    .tophead select { height: 34px; min-height: 34px; padding: 0 10px; font-size: .85rem; }
+    .card-top .meta { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
+    .card-top .meta a { color: var(--muted); }
     #about p { margin: 10px 0 0; color: var(--muted); line-height: 1.65; }
     /* ---------- Top downloads ---------- */
     #top-section { margin: 0 0 44px; }
@@ -244,8 +249,8 @@
     td.module .name { color: var(--text); font-weight: 700; font-size: .9rem; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     td.module .name:hover { color: var(--accent); }
     td.module .meta { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
-    td.updated { white-space: nowrap; color: var(--muted); font-size: .8rem; max-width: 104px; overflow: hidden; text-overflow: ellipsis; }
-    td.keywords { color: var(--muted); max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    td.updated { color: var(--muted); font-size: .8rem; max-width: 104px; white-space: normal; overflow-wrap: anywhere; }
+    td.keywords { color: var(--muted); max-width: 110px; white-space: normal; overflow-wrap: anywhere; }
     .pill {
       display: inline-block; padding: 3px 10px; border-radius: 999px;
       background: color-mix(in srgb, var(--muted) 14%, transparent);
@@ -290,8 +295,8 @@
     .vt-clean { background: color-mix(in srgb, var(--accent2) 15%, transparent); color: var(--accent2) !important; border-color: color-mix(in srgb, var(--accent2) 40%, var(--line)) !important; }
     .vt-flagged { background: color-mix(in srgb, var(--danger) 15%, transparent); color: var(--danger) !important; border-color: color-mix(in srgb, var(--danger) 45%, var(--line)) !important; }
     .vt-pending { background: color-mix(in srgb, var(--muted) 12%, transparent); color: var(--muted) !important; }
-    .vt-result { color: var(--muted); font-size: .76rem; line-height: 1.25; white-space: nowrap; }
-    .vt-result small { color: var(--muted); display: block; max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .68rem; }
+    .vt-result { color: var(--muted); font-size: .76rem; line-height: 1.3; white-space: normal; }
+    .vt-result small { color: var(--muted); display: block; max-width: 220px; white-space: normal; overflow-wrap: anywhere; font-size: .68rem; }
     /* ---------- Empty / Error ---------- */
     .empty, .error { text-align: center; padding: 40px 20px; color: var(--muted); }
     .error a { color: var(--accent); }
@@ -365,7 +370,10 @@
     </section>
 
     <section aria-labelledby="top-heading" id="top-section" hidden>
-      <h2 id="top-heading">Downloads</h2>
+      <div class="tophead">
+        <h2 id="top-heading">Downloads</h2>
+        <select id="top-cat" aria-label="Filter leaderboard by category"></select>
+      </div>
       <p class="muted">All modules ranked by GitHub release downloads.</p>
       <ol id="top-list" class="top10"></ol>
     </section>
@@ -436,6 +444,7 @@
     const topSection = document.querySelector('#top-section');
     const topListEl = document.querySelector('#top-list');
     const toggleTopEl = document.querySelector('#toggle-top');
+    const topCatEl = document.querySelector('#top-cat');
     const refreshEl = document.querySelector('#refresh');
     const themeBtn = document.querySelector('#theme-toggle');
     const resetFiltersBtn = document.querySelector('#reset-filters');
@@ -503,6 +512,7 @@
       history.replaceState(null, '', s ? '?' + s : location.pathname);
     };
     let indexUpdatedText = '';
+    let dlPayloadGlobal = null;
     let signatureText = '';
     let vtUpdatedText = '';
     const asText = (v) => v == null ? '' : String(v);
@@ -612,7 +622,9 @@
     }
     function fillTop10(payload) {
       const dl = payload?.downloads || {};
-      const entries = Object.entries(dl).map(([id, c]) => ({ id, c: Number(c) || 0 }));
+      const filter = topCatEl ? topCatEl.value : '';
+      let entries = Object.entries(dl).map(([id, c]) => ({ id, c: Number(c) || 0 }));
+      if (filter) entries = entries.filter(e => all.find(x => x.id === e.id)?.category === filter);
       if (!entries.length) return;
       entries.sort((a,b) => b.c - a.c);
       topListEl.innerHTML = entries.map((e,i) => {
@@ -624,6 +636,32 @@
     }
 
     const escape = (s) => asText(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+    const authorLinks = (author) => {
+      if (!author) return '';
+      return asText(author).split(',').map(s => s.trim()).filter(Boolean).map(s => {
+        const q = encodeURIComponent(s);
+        return `<a href="https://github.com/search?q=${q}&type=users" target="_blank" rel="noopener noreferrer">${escape(s)}</a>`;
+      }).join(', ');
+    };
+
+    const renderClog = (text) => {
+      const escT = escape(text).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
+      const lines = escT.split('\n').map(l => l.trim());
+      const out = [];
+      let open = false;
+      for (const l of lines) {
+        if (l.startsWith('- ')) {
+          if (!open) { out.push('<ul>'); open = true; }
+          out.push(`<li>${l.slice(2)}</li>`);
+        } else {
+          if (open) { out.push('</ul>'); open = false; }
+          if (l) out.push(`<p>${l}</p>`);
+        }
+      }
+      if (open) out.push('</ul>');
+      return out.join('');
+    };
     const compatOf = (m) => {
       const cats = Array.isArray(m.categories) ? m.categories : [];
       const vals = ['Magisk','KernelSU','APatch'].filter(x => cats.includes(x));
@@ -717,7 +755,7 @@
         rowsEl.innerHTML = items.map(m => {
           const name = escape(m.name);
           const home = escape(m.homepage);
-          const meta = [m.author, m.version].filter(Boolean).map(escape).join(' · ');
+          const meta = [m.version ? escape(m.version) : '', m.author ? authorLinks(m.author) : ''].filter(Boolean).join(' · ');
           const compat = escape(m.compat);
           const webui = m.webui ? '<span class="pill yes">Yes</span>' : '<span class="pill">No</span>';
           const vt = m.vt.url
@@ -728,7 +766,7 @@
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
           const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
-          const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${escape(m.release.changelog).replace(/\n/g,'<br>')}</td></tr>` : '';
+          const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${renderClog(m.release.changelog)}</td></tr>` : '';
           return `<tr>
             <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
             <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}${stale}</td>
@@ -753,7 +791,7 @@
           const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
           const stale = isStale(m) ? '<a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
           return `<div class="card">
-            <div class="card-top">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${stale}</div>
+            <div class="card-top">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${m.author ? `<span class="meta">${authorLinks(m.author)}</span>` : ''}${stale}</div>
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
             <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(m.downloads.toLocaleString('de-DE'))}` : ''}</div>
@@ -805,7 +843,7 @@
       const tiles = [
         { value: index.modules.length, label: 'Modules' },
         { value: withDownloads, label: 'Modules with downloads' },
-        { value: dlPayload.total_downloads != null ? dlPayload.total_downloads : '', label: 'Downloads' },
+        { value: dlPayload.total_downloads != null ? dlPayload.total_downloads.toLocaleString('de-DE') + 'M' : '', label: 'Downloads' },
         { value: total ? `${clean}/${total}` : '', label: 'VT clean' },
         { value: views, label: 'Views', title: viewsTitle }
       ];
@@ -862,6 +900,7 @@
         });
         decorateWithVt(all, vtResults);
         fillStats(index, vtResults, dlPayload, viewsPayload);
+        dlPayloadGlobal = dlPayload;
         fillTop10(dlPayload);
 
         // Verify the signed index against the repository public key.
@@ -896,6 +935,11 @@
             const opt = document.createElement('option');
             opt.value = c; opt.textContent = c; catEl.append(opt);
           }
+          for (const c of categories) {
+            const opt = document.createElement('option');
+            opt.value = c; opt.textContent = c; topCatEl.append(opt);
+          }
+          topCatEl.addEventListener('change', () => { fillTop10(dlPayloadGlobal); });
           const params = new URLSearchParams(location.search);
           if (params.has('q')) qEl.value = params.get('q');
           if (params.has('category')) catEl.value = params.get('category');

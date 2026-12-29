@@ -1,0 +1,55 @@
+name: ShellCheck
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/*.yml"
+      - ".github/workflows/shellcheck.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shellcheck
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Install shellcheck
+        run: sudo apt-get update && sudo apt-get install -y shellcheck
+
+      - name: Extract and check all run blocks
+        run: |
+          python3 -m pip install --quiet --user pyyaml
+          python3 - <<'PY'
+          import glob
+          import os
+          import pathlib
+          import re
+          import sys
+
+          import yaml
+
+          bad = 0
+          for f in sorted(glob.glob('.github/workflows/*.yml')):
+              data = yaml.safe_load(open(f)) or {}
+              for jname, job in (data.get('jobs') or {}).items():
+                  for ix, step in enumerate(job.get('steps') or []):
+                      run = step.get('run')
+                      if not run:
+                          continue
+                      # Strip GitHub expression syntax before shellcheck.
+                      run = re.sub(r'\$\{\{[^}]*\}\}', '"GH_EXPR"', run)
+                      p = pathlib.Path('/tmp') / f"sh_{pathlib.Path(f).stem}_{jname}_{ix}.sh"
+                      p.write_text(run + "\n")
+                      rc = os.system(f'shellcheck -S warning -x {p}')
+                      if rc != 0:
+                          bad += 1
+          sys.exit(1 if bad else 0)
+          PY

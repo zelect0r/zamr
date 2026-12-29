@@ -42,6 +42,18 @@ Browse the full, current module list on the live page:
 - **Modules/index:** upstream GitHub/GitLab releases are checked automatically several times per hour; new versions usually appear within a few minutes after the index updates
 - **VirusTotal:** latest release URLs are scanned automatically once daily (`03:45 UTC`) and can also be triggered manually; results appear on the live page after `json/vt.json` is updated
 
+## Statistics
+
+| Metric | Value |
+| --- | --- |
+| Modules published | 70 |
+| Modules with tracked downloads | 67 |
+| Total downloads (latest releases) | ~3.15M |
+| Total views (cumulative since 28 Dec 2026) | 88 |
+| VirusTotal clean / flagged | 69 / 1 |
+
+Live values are always in the badges above; this table is refreshed manually along with releases.
+
 ## Add to MMRL
 
 > **MMRL:** Please use [MMRL](https://github.com/MMRLApp/MMRL) to manage your module with this repository.
@@ -130,6 +142,7 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 
 - [Module index (JSON)](json/modules.json)
 - [VirusTotal results (JSON)](json/vt.json)
+- [Changelog](CHANGELOG.md)
 - [RSS feed](feed.xml)
 - [Weekly digests](docs/weekly/)
 - [Contributors](https://github.com/zelect0r/zamr/graphs/contributors)

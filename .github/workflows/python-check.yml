@@ -27,3 +27,9 @@ jobs:
 
       - name: Compile all repository scripts
         run: python3 -m py_compile .github/*.py
+
+      - name: Smoke-run generators against checked out data
+        run: |
+          python3 .github/gen_rss.py --root .
+          python3 .github/gen_badges.py --root .
+          python3 .github/weekly_digest.py --root .

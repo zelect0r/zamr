@@ -10,7 +10,7 @@ from pathlib import Path
 LABEL_BG = "#444d56"
 VALUE_BG = "#4db80f"
 TEXT = "#ffffff"
-HEIGHT = 20
+HEIGHT = 28
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
 FONT_SIZE = 11
 PADDING = 10

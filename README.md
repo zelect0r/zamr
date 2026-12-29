@@ -9,35 +9,29 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 ## Status
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg" width="375" height="20" alt="Check upstream releases"></a>
-<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg" width="375" height="20" alt="Download stats"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg" width="375" height="28" alt="Check upstream releases"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg" width="375" height="28" alt="Download stats"></a>
 </p>
-
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg" width="375" height="20" alt="Update modules"></a>
-<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg" width="375" height="20" alt="VirusTotal viruschecker"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg" width="375" height="28" alt="Update modules"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg" width="375" height="28" alt="VirusTotal viruschecker"></a>
 </p>
-
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg" width="375" height="20" alt="Watchdog"></a>
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg" width="375" height="20" alt="Total Views"></a>
+<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg" width="375" height="28" alt="Watchdog"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg" width="375" height="28" alt="Total Views"></a>
 </p>
-
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg" width="375" height="20" alt="Total module downloads"></a>
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg" width="375" height="20" alt="Top downloads"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg" width="375" height="28" alt="Total module downloads"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg" width="375" height="28" alt="Top downloads"></a>
 </p>
-
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg" width="375" height="20" alt="Modules"></a>
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg" width="375" height="20" alt="Modules with downloads"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg" width="375" height="28" alt="Modules"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg" width="375" height="28" alt="Modules with downloads"></a>
 </p>
-
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg" width="375" height="20" alt="VirusTotal clean"></a>
-<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg" width="375" height="20" alt="VirusTotal flagged"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg" width="375" height="28" alt="VirusTotal clean"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg" width="375" height="28" alt="VirusTotal flagged"></a>
 </p>
-
 <p align="center">
 <a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=7" width="100%" alt="Module overview - open live index"></a>
 </p>

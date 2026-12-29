@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798520643.529079
+    "timestamp": 1798531917.320277
   },
   "modules": [
     {
@@ -11192,8 +11192,8 @@
     {
       "id": "ssmcp-magisk",
       "name": "SSMCP",
-      "version": "v0.30.75",
-      "versionCode": 3075,
+      "version": "v0.30.76",
+      "versionCode": 3076,
       "author": "LIghtJUNction",
       "description": "MCP gateway module for Magisk: exposes Model Context Protocol endpoints on-device",
       "added": 1797103924,
@@ -11207,7 +11207,7 @@
       "homepage": "https://github.com/LIghtJUNction/ssmcp",
       "license": "MIT",
       "verified": true,
-      "size": 7711708,
+      "size": 7715462,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION"
@@ -11224,6 +11224,15 @@
         "build_metadata": "https://zelect0r.github.io/zamr/modules/ssmcp-magisk/track.json"
       },
       "versions": [
+        {
+          "timestamp": 1798521090,
+          "version": "v0.30.76",
+          "versionCode": 3076,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.76/ssmcp-magisk-arm64.zip",
+          "changelog": "# SSMCP 0.30.76\n\n- **客户端健康空闲隧道快速重连**：当存活超过 `PEER_TIMEOUT`（60 秒）的非冲突空闲隧道断开时，首次重连退避由 2–4 秒降至 100–200 毫秒，缩短 Cloudflare Worker / 原生中继的瞬时可用通道空窗；若重连失败仍按原指数退避。\n- **服务端空闲隧道 `START` 帧确认重试**：`ssmcpd` 的 `serve_channel` 在确认 WebSocket `START` 帧真正发送成功后才将通道交给 `send_to_publisher` 与 `native_stream`，遇到已失效/半开空闲隧道时自动切换下一条可用通道，避免请求尚未发出即返回 502。\n",
+          "size": 7715462,
+          "prerelease": false
+        },
         {
           "timestamp": 1798501682,
           "version": "v0.30.75",
@@ -11925,15 +11934,6 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.48/ssmcp-magisk-arm64.zip",
           "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.48 --locked --bin ssmcp`.\r\n\r\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\r\n\r\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\r\n\r\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\r\n\r\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\r\n\r\n---\r\n\r\n# 手机控制与终端交互\r\n\r\n在 KernelSU 或 Magisk 的 SSMCP WebUI 中，轻点卡片可展开详情，单指上下滑动可滚动所在面板。要输入文字，点光标所在行或底部键盘按钮。窄屏保留了展开快捷键提示。\r\n\r\n终端保留 ANSI 调色板、RGB 真彩色、文字背景和常用样式，按实际列宽排列中文与组合字符。画面未变时复用上一帧，局部变更时只更新相关行。\r\n\r\n各标签按顺序发送输入。大段粘贴按 UTF-8 边界分块，上一块收到回执后再发送下一块。连接中断时，当前标签会分别保留回执未确认的内容与尚未发送的内容，可手动复制恢复。\r\n\r\n手机上运行 `zuse web` 后，从终端标签栏点「Zuse」即可打开本机工作台。手机浏览器通过 `/zuse` 内嵌工作台，KernelSU 管理器通过系统浏览器打开。工作台的本机地址为 `http://127.0.0.1:43497/`。\r\n\r\n在 Chromium 158 的模拟慢连接测试中，粘贴 1 MiB ASCII 并等待首笔回执期间，JavaScript 堆与后备存储合计从 21.46 MiB 降至 2.48 MiB。这个数字描述浏览器输入队列，占用会随设备、页面内容和连接状态而变化。\r\n\r\n当两个会话使用相同显示名时，收件人列表会同时显示各自的 ID 后缀、摘要和近期工具调用次数，方便在窄屏确认消息发往哪一个会话。\r\n\r\n使用账户中继时，请先确认服务端支持控制器准入握手。旧中继可在设备注册前关闭连接，客户端会等待后重试。更新共享中继前可保留原客户端在线，先用新版本做一次独立的真实账号连接检查。\r\n",
           "size": 9136285,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1795618804,
-          "version": "v0.10.41",
-          "versionCode": 1041,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.41/ssmcp-magisk-arm64.zip",
-          "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.41 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
-          "size": 9149310,
           "prerelease": false
         }
       ],

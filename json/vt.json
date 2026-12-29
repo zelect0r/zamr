@@ -1,5 +1,5 @@
 {
-  "updated": 1798544614,
+  "updated": 1798549920,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -435,48 +435,6 @@
       "scanned_at": 1798420429,
       "checked_at": 1798519888
     },
-    "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 62,
-        "undetected": 31,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjYuMS9BbHdheXNTdHJvbmctdjEuMC42LjEuemlw",
-      "scanned_at": 1794778681,
-      "checked_at": 1798519903
-    },
-    "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-inject.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjYuMS9BbHdheXNTdHJvbmctdjEuMC42LjEtaW5qZWN0LnppcA",
-      "scanned_at": 1797288111,
-      "checked_at": 1798519918
-    },
-    "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.6.1/AlwaysStrong-v1.0.6.1-nopif.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 58,
-        "undetected": 35,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjYuMS9BbHdheXNTdHJvbmctdjEuMC42LjEtbm9waWYuemlw",
-      "scanned_at": 1798420475,
-      "checked_at": 1798519934
-    },
     "https://github.com/RipperHybrid/AshLooper/releases/download/v10.1/AshReXcue_Bootloop_Protector_10.1_201.zip": {
       "status": "clean",
       "stats": {
@@ -743,20 +701,6 @@
       "scanned_at": 1798420817,
       "checked_at": 1798520225
     },
-    "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_620-7e28ed4-release.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9TdWkvcmVsZWFzZXMvZG93bmxvYWQvbmlnaHRseS9TdWktdjEzLjUuNC4zXzYyMC03ZTI4ZWQ0LXJlbGVhc2Uuemlw",
-      "scanned_at": 1798420848,
-      "checked_at": 1798520241
-    },
     "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.3.1/magic_mount_rs-4.3.1-1017-universal.zip": {
       "status": "clean",
       "stats": {
@@ -909,7 +853,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JleGFja2VybWFubi9hbmRyb2lkLWx1a3MtbW91bnRlci9yZWxlYXNlcy9kb3dubG9hZC92MS41LjkyL2FuZHJvaWQtbHVrcy1tb3VudGVyLXYxLjUuOTIuemlw",
       "scanned_at": 1798460838,
-      "checked_at": 1798461086
+      "checked_at": 1798549921
     },
     "https://github.com/mikropsoft/StevenBlock/releases/download/v5.0/StevenBlock.zip": {
       "status": "clean",
@@ -923,7 +867,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL21pa3JvcHNvZnQvU3RldmVuQmxvY2svcmVsZWFzZXMvZG93bmxvYWQvdjUuMC9TdGV2ZW5CbG9jay56aXA",
       "scanned_at": 1798460854,
-      "checked_at": 1798461101
+      "checked_at": 1798549983
     },
     "https://github.com/XiaoTong6666/FuseHide/releases/download/v250/FuseHide-1.250_250-ebe569a-release.zip": {
       "status": "clean",
@@ -980,6 +924,76 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vc3NtY3AvcmVsZWFzZXMvZG93bmxvYWQvdjAuMzAuNzYvc3NtY3AtbWFnaXNrLWFybTY0LnppcA",
       "scanned_at": 1798537590,
       "checked_at": 1798541161
+    },
+    "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjcvQWx3YXlzU3Ryb25nLXYxLjAuNy56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798549936
+    },
+    "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7-inject.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjcvQWx3YXlzU3Ryb25nLXYxLjAuNy1pbmplY3Quemlw",
+      "scanned_at": 0,
+      "checked_at": 1798549952
+    },
+    "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7-nopif.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjcvQWx3YXlzU3Ryb25nLXYxLjAuNy1ub3BpZi56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798549968
+    },
+    "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_621-e79cb0c-release.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9TdWkvcmVsZWFzZXMvZG93bmxvYWQvbmlnaHRseS9TdWktdjEzLjUuNC4zXzYyMS1lNzljYjBjLXJlbGVhc2Uuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798549999
+    },
+    "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS03OTk1L0xTUG9zZWQtdjIuMi4zLTc5OTUtcmVsZWFzZS56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798550015
     }
   }
 }

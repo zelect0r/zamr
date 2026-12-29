@@ -1,5 +1,5 @@
 {
-  "updated": 1798558456,
+  "updated": 1798559738,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1191,20 +1191,6 @@
       "scanned_at": 1798554463,
       "checked_at": 1798555273
     },
-    "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.6/NetProxy_v9.2.6_1350_android_arm64_lite.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi42L05ldFByb3h5X3Y5LjIuNl8xMzUwX2FuZHJvaWRfYXJtNjRfbGl0ZS56aXA",
-      "scanned_at": 1798554479,
-      "checked_at": 1798555288
-    },
     "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/magicnet_installer.zip": {
       "status": "clean",
       "stats": {
@@ -1274,6 +1260,48 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtbXVzaWMtcnZ4YS1tb2R1bGUtdjkuNDUuNTEtYXJtNjQtdjhhLnppcA",
       "scanned_at": 1798556831,
       "checked_at": 1798557541
+    },
+    "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.7/NetProxy_v9.2.7_1353_android_arm64.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi43L05ldFByb3h5X3Y5LjIuN18xMzUzX2FuZHJvaWRfYXJtNjQuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798559739
+    },
+    "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1EZWJ1Zy10b29scy9yZWxlYXNlcy9kb3dubG9hZC92OS4zLjQuMjAvRGVidWdUb29sc185LjMuNC4yMC56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798559754
+    },
+    "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1jb21wcmVzc2lvbi10b29scy1mb3ItQW5kcm9pZC9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjAvY29tcHJlc3Npb25fdG9vbHNfMi4wLjAuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798559771
     }
   }
 }

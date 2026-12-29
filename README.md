@@ -107,7 +107,7 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | Modules with tracked downloads | 90 |
 | Total downloads (latest releases) | 3,253,203 |
 | Total views (cumulative since 28 Dec 2026) | 103 |
-| VirusTotal clean / flagged | 90 / 1 (2 pending) |
+| VirusTotal clean / flagged | 92 / 1 |
 
 Download counts reflect GitHub-hosted modules only; GitLab-hosted modules (AlwaysStrong variants) do not expose public download counters. Live values are always in the badges above; this table is refreshed manually along with releases.
 

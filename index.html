@@ -218,12 +218,12 @@
     th:last-child, td:last-child { padding-right: 12px; }
     th:nth-child(1), td:nth-child(1) { width: 15%; }
     th:nth-child(2), td:nth-child(2) { width: 7%; }
-    th:nth-child(3), td:nth-child(3) { width: 8%; }
+    th:nth-child(3), td:nth-child(3) { width: 6%; }
     th:nth-child(4), td:nth-child(4) { width: 9%; }
     th:nth-child(5), td:nth-child(5) { width: 9%; }
     th:nth-child(6), td:nth-child(6) { width: 5%; }
     th:nth-child(7), td:nth-child(7) { width: 8%; }
-    th:nth-child(8), td:nth-child(8) { width: 5%; }
+    th:nth-child(8), td:nth-child(8) { width: 7%; }
     th:nth-child(9), td:nth-child(9) { width: 6%; }
     th:nth-child(10), td:nth-child(10) { width: 6%; white-space: nowrap; }
     th:nth-child(11), td:nth-child(11) { width: 12%; }
@@ -290,6 +290,14 @@
     }
     .clog-toggle:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
     .clog-row td { background: color-mix(in srgb, var(--panel-solid) 55%, transparent); font-size: .85rem; color: var(--muted); }
+    tr.highlight td { background: color-mix(in srgb, var(--accent) 14%, transparent) !important; }
+    .sw-toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: 20px; z-index: 50;
+      display: flex; gap: 12px; align-items: center;
+      background: var(--panel-solid); border: 1px solid var(--line); border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.3); padding: 10px 14px; font-size: .85rem; }
+    .sw-toast button { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); border-radius: 999px;
+      padding: 5px 14px; font: inherit; font-weight: 700; cursor: pointer; }
     .vt-cell { display: flex; flex-direction: column; gap: 6px; }
     .vt-btn {
       display: inline-flex; align-items: center; gap: 5px;
@@ -438,6 +446,10 @@
     </section>
 
     <footer>Release data is synchronized automatically from upstream releases. Root modules modify your system: create a backup first.</footer>
+    <div id="sw-update" class="sw-toast" hidden>
+      <span>New version available</span>
+      <button id="sw-refresh" type="button">Refresh</button>
+    </div>
   </main>
   <script>
     const rowsEl = document.querySelector('#rows');
@@ -514,11 +526,16 @@
       if (qEl.value) p.set('q', qEl.value);
       if (catEl.value) p.set('category', catEl.value);
       if (compatEl.value) p.set('compat', compatEl.value);
+      if (topCatEl && topCatEl.value) p.set('topcat', topCatEl.value);
+      if (sortKey !== 'updated' || sortDir !== -1) { p.set('sort', sortKey); p.set('dir', String(sortDir)); }
+      if (targetModule) p.set('m', targetModule);
       const s = p.toString();
       history.replaceState(null, '', s ? '?' + s : location.pathname);
     };
     let indexUpdatedText = '';
     let dlPayloadGlobal = null;
+    let targetModule = '';
+    let deepLinked = false;
     let signatureText = '';
     let vtUpdatedText = '';
     const asText = (v) => v == null ? '' : String(v);
@@ -626,6 +643,16 @@
       a.href = url; a.download = name; document.body.append(a); a.click(); a.remove();
       URL.revokeObjectURL(url);
     }
+    function applyDeepLink() {
+      if (!targetModule || deepLinked) return;
+      const row = document.querySelector(`tr[data-id="${CSS.escape(targetModule)}"]`);
+      if (!row) return;
+      deepLinked = true;
+      row.classList.add('highlight');
+      setTimeout(() => { row.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 250);
+      setTimeout(() => row.classList.remove('highlight'), 5000);
+    }
+
     function fillTop10(payload) {
       const dl = payload?.downloads || {};
       const filter = topCatEl ? topCatEl.value : '';
@@ -773,7 +800,7 @@
           const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
           const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
           const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${renderClog(m.release.changelog)}</td></tr>` : '';
-          return `<tr>
+          return `<tr data-id="${escape(m.id)}">
             <td class="module">${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}<span class="meta">${meta}</span></td>
             <td class="updated" title="${escape(m.updatedTs ? formatDate(m.updatedTs) : '')}">${escape(m.updated)}${stale}</td>
             <td>${escape(m.category)}</td>
@@ -945,22 +972,45 @@
             const opt = document.createElement('option');
             opt.value = c; opt.textContent = c; topCatEl.append(opt);
           }
-          topCatEl.addEventListener('change', () => { fillTop10(dlPayloadGlobal); });
+          topCatEl.addEventListener('change', () => { fillTop10(dlPayloadGlobal); syncState(); });
           const params = new URLSearchParams(location.search);
           if (params.has('q')) qEl.value = params.get('q');
           if (params.has('category')) catEl.value = params.get('category');
           if (params.has('compat')) compatEl.value = params.get('compat');
+          if (params.has('topcat') && topCatEl.querySelector(`option[value="${CSS.escape(params.get('topcat'))}"]`)) topCatEl.value = params.get('topcat');
+          if (params.has('sort') && ['name','updated','category','keywords','compat','webui','license','api','arch','downloads','vt'].includes(params.get('sort'))) {
+            sortKey = params.get('sort');
+            sortDir = params.get('dir') === '1' ? 1 : -1;
+          }
+          if (params.has('m')) targetModule = params.get('m');
+          fillTop10(dlPayloadGlobal);
           if (params.get('sort') === 'vt') { sortKey = 'vt'; sortDir = -1; }
           for (const btn of document.querySelectorAll('th button[data-sort]')) {
             btn.addEventListener('click', () => {
               const key = btn.dataset.sort;
               if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = (key === 'vt' || key === 'updated') ? -1 : 1; }
-              render();
+              render(); syncState();
             });
           }
           qEl.addEventListener('input', () => { render(); syncState(); });
           catEl.addEventListener('change', () => { render(); syncState(); });
           compatEl.addEventListener('change', () => { render(); syncState(); });
+          document.addEventListener('keydown', (e) => {
+            const tag = document.activeElement ? document.activeElement.tagName : '';
+            const typing = /INPUT|SELECT|TEXTAREA/.test(tag);
+            if (e.key === '/' && !typing) {
+              e.preventDefault(); qEl.focus();
+            } else if (e.key === 'Escape') {
+              qEl.value = ''; catEl.value = ''; compatEl.value = ''; topCatEl.value = '';
+              syncState(); render();
+            } else if ((e.key === 't' || e.key === 'T') && !typing && !e.ctrlKey && !e.metaKey) {
+              e.preventDefault();
+              const show = topSection.hidden;
+              topSection.hidden = !show;
+              toggleTopEl.setAttribute('aria-expanded', String(show));
+              toggleTopEl.textContent = show ? 'Hide Top downloads' : 'Top Downloads';
+            }
+          });
           rowsEl.addEventListener('click', (ev) => {
             const btn = ev.target.closest('.clog-toggle');
             if (!btn) return;
@@ -995,6 +1045,7 @@
           catEl.dataset.ready = '1';
         }
         render();
+        applyDeepLink();
       } catch (e) {
         rowsEl.innerHTML = '<tr><td colspan="12" class="error">The module index could not be loaded. Please try again later or open <a href="json/modules.json">json/modules.json</a>.</td></tr>';
         statusEl.textContent = 'Index unavailable';
@@ -1005,8 +1056,36 @@
     }
     refreshEl.addEventListener('click', load);
     setInterval(() => { if (!document.hidden) refreshVt(); }, 600000);
+    let swReg = null;
     if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').then(reg => {
+          swReg = reg;
+          reg.addEventListener('updatefound', () => {
+            const nw = reg.installing;
+            if (!nw) return;
+            nw.addEventListener('statechange', () => {
+              if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+                const toast = document.querySelector('#sw-update');
+                if (toast) toast.hidden = false;
+              }
+            });
+          });
+        }).catch(() => {});
+        let refreshing = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (refreshing) return;
+          refreshing = true;
+          location.reload();
+        });
+        const swRefreshBtn = document.querySelector('#sw-refresh');
+        if (swRefreshBtn) {
+          swRefreshBtn.addEventListener('click', () => {
+            if (swReg && swReg.waiting) swReg.waiting.postMessage({ type: 'SKIP_WAITING' });
+            else location.reload();
+          });
+        }
+      });
     }
     load();
 

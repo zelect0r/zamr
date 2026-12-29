@@ -33,3 +33,6 @@ jobs:
           python3 .github/gen_rss.py --root .
           python3 .github/gen_badges.py --root .
           python3 .github/weekly_digest.py --root .
+
+      - name: Run offline smoke tests for update_urls helpers
+        run: python3 .github/tests/test_update_urls_smoke.py

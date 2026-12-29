@@ -1,5 +1,5 @@
 {
-  "updated": 1798555946,
+  "updated": 1798556815,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -448,20 +448,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JpcHBlckh5YnJpZC9Bc2hMb29wZXIvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEvQXNoUmVYY3VlX0Jvb3Rsb29wX1Byb3RlY3Rvcl8xMC4xXzIwMS56aXA",
       "scanned_at": 1798420506,
       "checked_at": 1798519949
-    },
-    "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.3/OPCamera-v1.2.3-8T-9R.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2p1bGlhemVyby9PUENhbWVyYS04dC05ci9yZWxlYXNlcy9kb3dubG9hZC92MS4yLjMvT1BDYW1lcmEtdjEuMi4zLThULTlSLnppcA",
-      "scanned_at": 1798420521,
-      "checked_at": 1798519964
     },
     "https://github.com/zelect0r/ospl-fix/releases/download/v2.1/ospl-fix-v2.1.zip": {
       "status": "clean",
@@ -1163,20 +1149,6 @@
       "scanned_at": 1798552895,
       "checked_at": 1798554679
     },
-    "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-music-rvxa-module-v9.45.51-arm-v7a.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtbXVzaWMtcnZ4YS1tb2R1bGUtdjkuNDUuNTEtYXJtLXY3YS56aXA",
-      "scanned_at": 1798552911,
-      "checked_at": 1798554695
-    },
     "https://github.com/bnsmb/Magisk-Module-with-network-tools/releases/download/v2.0.0/network_tools_2.0.0.zip": {
       "status": "clean",
       "stats": {
@@ -1262,6 +1234,20 @@
       "checked_at": 1798555319
     },
     "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-rvxa-module-v21.45.90-all.zip": {
+      "status": "clean",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 59,
+        "undetected": 34,
+        "timeout": 0,
+        "total": 93
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtcnZ4YS1tb2R1bGUtdjIxLjQ1LjkwLWFsbC56aXA",
+      "scanned_at": 1798555946,
+      "checked_at": 1798556847
+    },
+    "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.2.4/OPCamera-v1.2.4-8T-9R.zip": {
       "status": "pending",
       "stats": {
         "malicious": 0,
@@ -1271,9 +1257,23 @@
         "timeout": 0,
         "total": 0
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtcnZ4YS1tb2R1bGUtdjIxLjQ1LjkwLWFsbC56aXA",
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2p1bGlhemVyby9PUENhbWVyYS04dC05ci9yZWxlYXNlcy9kb3dubG9hZC92MS4yLjQvT1BDYW1lcmEtdjEuMi40LThULTlSLnppcA",
       "scanned_at": 0,
-      "checked_at": 1798555946
+      "checked_at": 1798556816
+    },
+    "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-music-rvxa-module-v9.45.51-arm64-v8a.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Fza3RoZWthaWYvUlZYQS1tYWdpc2stbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkLzc4L3lvdXR1YmUtbXVzaWMtcnZ4YS1tb2R1bGUtdjkuNDUuNTEtYXJtNjQtdjhhLnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798556831
     }
   }
 }

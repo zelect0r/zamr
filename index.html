@@ -208,10 +208,21 @@
       background: var(--panel); backdrop-filter: blur(var(--blur));
       box-shadow: var(--shadow);
     }
-    table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 920px; }
+    table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; }
     th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
     th:last-child, td:last-child { padding-right: 12px; }
-    th:nth-child(10), td:nth-child(10) { min-width: 88px; white-space: nowrap; }
+    th:nth-child(1), td:nth-child(1) { width: 15%; }
+    th:nth-child(2), td:nth-child(2) { width: 7%; }
+    th:nth-child(3), td:nth-child(3) { width: 8%; }
+    th:nth-child(4), td:nth-child(4) { width: 9%; }
+    th:nth-child(5), td:nth-child(5) { width: 9%; }
+    th:nth-child(6), td:nth-child(6) { width: 5%; }
+    th:nth-child(7), td:nth-child(7) { width: 8%; }
+    th:nth-child(8), td:nth-child(8) { width: 5%; }
+    th:nth-child(9), td:nth-child(9) { width: 6%; }
+    th:nth-child(10), td:nth-child(10) { width: 6%; white-space: nowrap; }
+    th:nth-child(11), td:nth-child(11) { width: 12%; }
+    th:nth-child(12), td:nth-child(12) { width: 10%; }
     th {
       position: sticky; top: 0; z-index: 2;
       background: color-mix(in srgb, var(--panel-solid) 82%, transparent);
@@ -230,7 +241,7 @@
     .table-wrap th:first-child { z-index: 4; background: var(--panel-solid); }
     .table-wrap td:first-child { z-index: 3; background: var(--panel-solid); min-width: 150px; }
     .table-wrap tbody tr:hover td:first-child { background: color-mix(in srgb, var(--accent) 9%, var(--panel-solid)); }
-    td.module .name { color: var(--text); font-weight: 700; font-size: .9rem; }
+    td.module .name { color: var(--text); font-weight: 700; font-size: .9rem; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     td.module .name:hover { color: var(--accent); }
     td.module .meta { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
     td.updated { white-space: nowrap; color: var(--muted); font-size: .8rem; max-width: 104px; overflow: hidden; text-overflow: ellipsis; }

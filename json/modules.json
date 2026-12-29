@@ -16453,6 +16453,56 @@
           "timestamp": 1782979200
         }
       ]
+    },
+    {
+      "id": "lsposed",
+      "name": "LSPosed",
+      "version": "v2.2.3-7995",
+      "versionCode": 7995,
+      "author": "LSPosed",
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk",
+        "Magisk"
+      ],
+      "description": "Rooted Android hook framework (Zygisk).",
+      "homepage": "https://github.com/LSPosed/LSPosed",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v2.2.3-7995",
+          "versionCode": 7995,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release.zip",
+          "sha256": "c746e0076e27c62e64ffe25ca4debce9fafd76f651b2a7aedfe867eefa61ed55",
+          "timestamp": 1798537045
+        }
+      ]
+    },
+    {
+      "id": "shamiko",
+      "name": "Shamiko",
+      "version": "v1.2.5-414",
+      "versionCode": 414,
+      "author": "LSPosed",
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Magisk"
+      ],
+      "description": "Magisk module to hide root (Zygisk).",
+      "homepage": "https://github.com/LSPosed/LSPosed.github.io",
+      "license": "Unknown",
+      "verified": true,
+      "versions": [
+        {
+          "version": "v1.2.5-414",
+          "versionCode": 414,
+          "zipUrl": "https://github.com/LSPosed/LSPosed.github.io/releases/download/shamiko-414/Shamiko-v1.2.5-414-release.zip",
+          "sha256": "308d31b2f52a80e49eb58f46bc4c764a6588a79e4b8d101b44860832023f88b4",
+          "timestamp": 1750246630
+        }
+      ]
     }
   ]
 }

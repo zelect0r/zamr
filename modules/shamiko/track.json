@@ -1,0 +1,20 @@
+{
+  "id": "shamiko",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LSPosed/LSPosed.github.io.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LSPosed/LSPosed.github.io",
+  "source": "https://github.com/LSPosed/LSPosed.github.io",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798546645
+}

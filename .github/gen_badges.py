@@ -54,7 +54,7 @@ BADGES = [
     ("contributors", "Contributors", "Open"),
     ("open-issues", "Open Issues", "Open"),
     ("source-code", "Source Code", "Open"),
-    ("kofi", "Support on Ko-fi", "Ko-fi"),
+    ("kofi", "Support zelect0r/zamr", "Ko-fi"),
 ]
 
 
@@ -167,6 +167,17 @@ def main():
   </svg>
 '''
 
+        # On the Ko-fi badge, center the coffee cup together with the label text
+        # inside the label segment instead of pinning both to the left edge.
+        if fname == "kofi":
+            label_text_w = round(len(label_upper) * (CHAR_W + 0.5))
+            start_x = max(PADDING, round((label_w - (LOGO_W + LOGO_GAP + label_text_w)) / 2))
+            logo_x = start_x
+            label_x = start_x + LOGO_W + LOGO_GAP
+        else:
+            logo_x = PADDING
+            label_x = PADDING + LOGO_W + LOGO_GAP
+
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{HEIGHT}" viewBox="0 0 {total_w} {HEIGHT}" role="img" aria-label="{esc(label)}: {esc(value_text)}">
   <linearGradient id="s" x2="0" y2="1">
     <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
@@ -178,11 +189,11 @@ def main():
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
     <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
   </g>
-  <svg x="{PADDING}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="{vb}" aria-hidden="true">
+  <svg x="{logo_x}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="{vb}" aria-hidden="true">
     <path fill="{TEXT}" d="{logo_d}"/>
   </svg>
   <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
-    <text x="{PADDING + LOGO_W + LOGO_GAP}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>
+    <text x="{label_x}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>
     <text x="{value_x}" y="{text_y}" text-anchor="end">{esc(value_upper)}</text>
   </g>
 {ext_icon}</svg>

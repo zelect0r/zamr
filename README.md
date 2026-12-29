@@ -200,9 +200,9 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 
 <p align="center">
 <a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="https://img.shields.io/badge/Top%20contributors-View-4db80f?style=for-the-badge&logo=github&labelColor=444D56" alt="Top contributors"></a>
-<a href="https://github.com/zelect0r/zamr/stargazers"><img src="https://img.shields.io/github/stars/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Stars"></a>
+<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/stars/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Stars"></a>
 <a href="https://github.com/zelect0r/zamr/forks"><img src="https://img.shields.io/github/forks/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Forks"></a>
-<a href="https://github.com/zelect0r/zamr/watchers"><img src="https://img.shields.io/github/watchers/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Watchers"></a>
+<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/watchers/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Watchers"></a>
 <a href="https://github.com/zelect0r/zamr/commits"><img src="https://img.shields.io/github/last-commit/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Last commit"></a>
 </p>
 

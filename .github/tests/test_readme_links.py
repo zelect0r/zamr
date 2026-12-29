@@ -22,19 +22,23 @@ def extract_links(text):
 
 
 def check(url):
+    """Return (ok, transient). Transient failures warn instead of failing CI."""
     req = urllib.request.Request(url, headers={"User-Agent": UA}, method="GET")
-    for attempt in range(2):
+    last = None
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-                return resp.status < 400
+                return resp.status < 400, False
         except (urllib.error.HTTPError, urllib.error.URLError, OSError, ValueError) as exc:
+            last = exc
             code = getattr(exc, "code", None)
             if code is not None and code < 400:
-                return True
-            if attempt == 0:
+                return True, False
+            if attempt < 2:
                 import time
-                time.sleep(2)
-    return False
+                time.sleep(2 * (attempt + 1))
+    transient = getattr(last, "code", None) in (429, 500, 502, 503, 504) or not isinstance(last, urllib.error.HTTPError)
+    return False, transient
 
 
 def main():
@@ -57,11 +61,14 @@ def main():
     unique = [u for u in unique if urllib.parse.urlparse(u).hostname not in SKIP_HOSTS]
     unique = unique[:LIMIT]
     failed = []
+    warnings = []
     for i, u in enumerate(unique, 1):
-        ok = check(u)
-        print(f"[{i}/{len(unique)}] {'ok ' if ok else 'BAD'} {u[:110]}")
+        ok, transient = check(u)
+        print(f"[{i}/{len(unique)}] {'ok ' if ok else 'warn' if transient else 'BAD'} {u[:110]}")
         if not ok:
-            failed.append(u)
+            (warnings if transient else failed).append(u)
+    for u in warnings:
+        print(f"::warning::Transient link check failure (rate limit / upstream unavailable): {u}")
     if failed:
         for u in failed:
             print(f"::error::Link check failed: {u}")

@@ -5,14 +5,113 @@
     {
       "timestamp": 1797533569,
       "version": "23.0",
-      "versionCode": 230,
+      "versionCode": 0,
       "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/23.0/Stellar-V23.0-release-Ataraxia-181226.zip",
-      "sha256": "6368e111ea5e4752aa02eb386524df6ed1df701fbdd46ca034f1d608780cd3a5",
-      "changelog": "",
-      "size": 0,
+      "changelog": "### Stellar V23.0 - (Ataraxia) ###\r\n\r\n<img width=\"1920\" height=\"1080\" alt=\"New Project 26  F46E570\" src=\"https://github.com/user-attachments/assets/7c60d9c8-be32-4768-9a92-7a9b0ffc849c\" />\r\n\r\n**Changelog**: \r\n- Rework AI configuration into Adaptive Game Scheduler (AGS) with dedicated Game Scheduler UI\r\n- Add native detached daemon execution and soft-reboot self-healing protection\r\n- Improve game detection via GameManager AIDL with Samsung fallback\r\n- Add native Temproot and Jailbreak environment support\r\n- Migrate Do Not Disturb control to pure native Binder IPC\r\n- Add forced fast charging with thermal bypass, hysteresis, percentage-based scaling, and input-limit protection\r\n- Enhance account verification security and local data protection\r\n- Add automatic anti-bootloop failsafe protection in module\r\n- Decouple device spoofing into a standalone script\r\n- Remove legacy Virtual Memory (VM) and Database system tweaks\r\n- Redesign components and icons across the WebUI\r\n- Add ViewPager tab swiping, edge swipe-back, and hardware BackHandler support\r\n- Rework Log Information with default Verbose Log, Audit Report UI, and Export Diagnostics\r\n- Add governor and I/O scheduler state caching with ROM default fallback\r\n- Add step-by-step Featured Stellar guide and banner picker with module.prop sync\r\n- Add touch-driven Dynamic Refresh Rate mode via native evdev and SurfaceFlinger IPC\r\n- Simplify global refresh rate options and live module.prop status description\r\n- Improve App Profile pulldown expand/collapse animation\r\n- Complete and sync WebUI translations across 9 languages\r\n- Improve battery profile efficiency and clean up legacy daemon code\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- Use this recommended [WebUI](https://github.com/KOWX712/KsuWebUIStandalone) [FOR ROOT]\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 2879337,
+      "prerelease": false,
+      "sha256": "6368e111ea5e4752aa02eb386524df6ed1df701fbdd46ca034f1d608780cd3a5"
+    },
+    {
+      "timestamp": 1789833530,
+      "version": "22.0",
+      "versionCode": 220,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/22.0/Stellar-v22.0-release5.3-VoyagingAstralist-25926.zip",
+      "changelog": "### Stellar V22.0 - (Voyaging-Astralist) ###\r\n\r\n> *Hi, I'm Kanao. It has been quite a while since the last update. A lot has happened along the way—moments I can never return to, leaving no choice but to keep moving forward. This version is packed with ground-up fixes and core improvements; a substantial amount of work went into rebuilding everything, which is why it took so long to arrive. Thank you deeply to everyone who continues to stand by and place their trust in this project.*  \r\n>  \r\n> *— Warm regards, Kanao*\r\n\r\n<img width=\"2528\" height=\"1066\" alt=\"New Project 27 Copy  3408F9F ~3\" src=\"https://github.com/user-attachments/assets/a3379e49-c042-40ae-a5a7-20b5737144d8\" />\r\n\r\n> *\"The hardest part of a voyage isn’t charting unknown territory—it’s letting go of the shore. Standing at the hatch, watching the silhouettes of familiar places and people slowly fade behind, fear whispers to turn back. But as a voyager, you realize that stillness is just a slow surrender. We carry the lingering ache of goodbyes, steady our trembling hands at the helm, and step into the silent dark. An Astralist doesn’t wait for a cleared path; we learn to navigate by the very stars we dare to seek.\"*\r\n\r\n**Changelog**: \r\n- Modularized technical daemon architecture and decoupled the Web User Interface\r\n- Implemented native Fast Energy Aware Scheduling (FEAS) engine\r\n- Replaced shell commands with direct libc system calls and procfs scanning\r\n- Consolidated and integrated Trinity CPU scheduler algorithms\r\n- Added Custom GPU Governor configuration per profile in daemon and WebUI\r\n- Added system-level device spoofing to unlock high refresh rate and FPS in games\r\n- Added native system toast notification pipeline via Android Binder IPC\r\n- Added force refresh rate injection and automatic 60Hz power-saving switching\r\n- Redesigned uninstaller dialog with granular component removal and tweak rollback\r\n- Replaced shell polling with event-driven TaskStackListener and PackageManager game detection\r\n- Integrated universal Android AccountManager Binder query (2ms) for license verification\r\n- Optimized thread priority injection, cluster-based core pinning, and dynamic I/O schedulers\r\n- Implemented state cache structure to eliminate redundant sysfs hardware writes\r\n- Added automated first-boot configuration matched to hardware display capabilities\r\n\r\n**AfterRelease2**:\r\n- Fix license registry unknown at nonroot environment \r\n- Adding ADPF android property at nonroot devices\r\n\r\n**AfterRelease3:**\r\n- Fix undetected foreground on various pure AOSP such like lineage\r\n- Rework foreground logic is only reset profile when process is end at recent launcher \r\n- Change method system settings & system property application to native call\r\n- Rework logic HW_MAP only trigger for root environment \r\n- Fix license registry dump binder deadlock pipeline\r\n\r\n**AfterRelease4:**\r\n- Adding support binary 32bit (arm) architecture device \r\n- Fixed issue foreground detection by using multiple fallback method\r\n- Update spoofing device range to game inference & update database spoofing list\r\n\r\n**AfterRelease5:**\r\n- Fix Android 10-11 foreground detection cold start issue\r\n- Handle WebUI app list querying natively via daemon IPC\r\n- Improve WebUI performance by replacing shell commands with native Rust calls\r\n- Restore Heuristic Mode with refined dynamic variance logic\r\n- Fix device audio loss issue caused by device spoofing\r\n- Add framework overlay state caching and automatic profile reset\r\n- Replace external binary calls with direct native system calls\r\n- Other misc\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- Use this recommended [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx) [FOR ROOT]\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 2684589,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777183341,
+      "version": "21.0",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/21.0/Stellar-release-.Orbitals-Desk.-30426.zip",
+      "changelog": "### Stellar V21.0 - (Orbitals-Desk) ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V21.jpg)\r\n\r\n**Changelog**: \r\n- Update Logic Normal Mode: Revert behavior to default Android values\r\n- Fix Slow Charging Issue on some devices\r\n- Add Backup & Restore, encode raw data to Base64\r\n- Implement Stellar AI Memory Pleasure\r\n- Add Stellar AI Learning Caches: reduce calculation on startup\r\n- Remove Networking Tweak, remove SurfaceFlinger prop\r\n- Remove device_config constant junk to fix bootloop issue\r\n- Enhance Stellar AI Profile Case\r\n- Remove separate GMS Doze, Battery Saving; merged into Utility Tool\r\n- Improve Logic Backup Renderer & Switch Renderer \r\n- Improve Storage Lifespan identification\r\n- Improve Visual UI and fix visual bugs\r\n- Minor improvements and optimizations\r\n\r\n**Hotfix & Optimization:**\r\n- Remove SurfaceFlinger optimizations \r\n- Fix Activation Stellar logic \r\n- Fix undetected apps new process generate\r\n- Add some gamelist package\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- Use this recommended [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx) [FOR ROOT]\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 2598332,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774100430,
+      "version": "20.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/20.2/Stellar-20.2-release-21326.zip",
+      "changelog": "### Stellar V20.2 - (Bon-Voyage) ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- Hotfix and refined from 20.x\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- Use this recommended [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx) [FOR ROOT]\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 2555740,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774057214,
+      "version": "20.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/20.1/Stellar-20.1-release-21326.zip",
+      "changelog": "### Stellar V20.1 - (Bon-Voyage) ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- Refactored logic for Stellar AI personalization profile\r\n- Removed network disable during deep sleep state\r\n- Eliminated dumpsys usage within daemon processes\r\n- Added networking options for licensed users\r\n- Fixed issue where licensed status was undetectable\r\n- Enhanced and aligned translation strings\r\n- Introduced debugging options\r\n- Improved Game API verification logic\r\n- Fixed storage lifespan detection mechanism\r\n- Redesigned several UI components\r\n- Miscellaneous improvements and optimizations\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- Use this recommended [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx) [FOR ROOT]\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 2556823,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773601824,
+      "version": "20.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/20.0/Stellar-20.0-release-16326.zip",
+      "changelog": "### Stellar V20.0 - (Bon-Voyage) ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- App Profile system fully rewritten with new logic pipeline\r\n- Per-app Renderer config: HWUI mode & graphics backend\r\n- Per-app Refresh Rate Control via Game API (A13+)\r\n- Per-app Render Downscaling via Game API (A13+)\r\n- Per-app Thermal modification variative method\r\n- Full WebUI redesign and interaction logic overhaul\r\n- Global Hwui & backend Renderer configuration \r\n- Added New languages ar, hi, fr, de, it, ko, pl, vi, tr \r\n- Per-app DVFS policy configuration (variates GPU/CPU) \r\n- Scheduler Priority: granular thread/process priority targeting\r\n- Asset Preloader with 2 intensity levels (Standard / Maximum)\r\n- App Monkey Runner shortcut from profile view\r\n- Direct App Info Android Settings shortcut\r\n- Hot Reload for App List content without full restart\r\n- Refined Rust structure daemon to native parsing pipeline\r\n- Removed activity_manager entries from device_config\r\n- Added targeted device_config keys for Job Scheduler\r\n- Other optimization\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- WebUI issues? Use This [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx)\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 1864325,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769173549,
+      "version": "19.0",
+      "versionCode": 190,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/19.0/Stellar-19.0-release-hotfix2-24126.zip",
+      "changelog": "### Stellar V19.0 - (Reversing) ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- Performed core daemon code refactoring for optimization\r\n- Implemented complete Web UI redesign\r\n- Updated Stellar AI profiler with adaptive rule adjustments\r\n- Enhanced monitoring for context frame awareness\r\n- Improved scaling adjustment queue logic for predictions\r\n- Deprecated and removed GMS Doze and Clear RAM options\r\n- Refined new optimization nonroot using tid \r\n- Removed VM-based kernel tweaking module\r\n- Integrated additional kernel scheduler support\r\n- Resolved monitoring loop hang/stuck condition\r\n- Patched battery drain issue in rooted environment\r\n- Streamlined device_config structure and reduced bloat\r\n- Introduced Auto Lock Frequencies configuration option\r\n- Fixed hardcoded path in AxManager latest release check\r\n- Removed legacy Backup & Restore module\r\n- Conducted code cleanup across Web UI and binary\r\n- Finalized full Web UI translation updates\r\n- Removed outdated test device_config entries\r\n- Added SurfaceFlinger latency optimization parameters\r\n- Many other optimization\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- WebUI issues? Use This [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx)\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as soon possible on telegram group!_\r\n",
+      "size": 4458877,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766950436,
+      "version": "18.6",
+      "versionCode": 186,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/18.6/Stellar-18.5-release-291225.zip",
+      "changelog": "### Stellar V18.5 - Un-revealing ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- Fixed the Hardware Visibility option.\r\n- Enhanced error logging for better debugging.\r\n- Optimized and minimized the logging daemon's resource use.\r\n- Added new device-specific optimizations in device_config.\r\n- Updated kernel parameters per performance profile.\r\n- Improved overall environment stability for Root & Non-Root.\r\n- Fixed an issue with the Flow state license.\r\n- Removed the deprecated Backup & Restore feature.\r\n- Added Markdown formatting support to this changelog.\r\n- Various other minor optimizations and fixes.\r\n\r\n**Notes**:\r\n- Bugs? [Tell us](https://t.me/hosshi_chat)\r\n- WebUI issues? Use This [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx)\r\n- For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as possible on telegram group!_\r\n",
+      "size": 4427653,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766850219,
+      "version": "18.5",
+      "versionCode": 185,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/18.5/Stellar-18.0-release-.hotfix.-281225.zip",
+      "changelog": "### Stellar V18 - Un-revealing ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- Still same like previous with fixed version\r\n\r\n**Notes**:\r\n• Bugs? [Tell us](https://t.me/hosshi_chat)\r\n• WebUI issues? Use This [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx)\r\n• For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as possible on telegram group!_\r\n",
+      "size": 4430347,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766845614,
+      "version": "18.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/18.0/Stellar-18.0-release-281225.zip",
+      "changelog": "### Stellar V18 - Un-revealing ###\r\n\r\n![20250729_041542](https://raw.githubusercontent.com/kanaodnd/Shared-Banner/core/Stellar-V18.0.jpg)\r\n\r\n**Changelog**: \r\n- First impact release for hybrid Unrooted & Rooted environment\r\n- **Just a bit Redesign** to webui with supported multi color basic and support adapt environment to feature\r\n- Added Game Boost Priority Frame Aware Scheduled\r\n- introduce V18 Per-app profile focussed\r\n- Restructured daemon to adapt 2 environment \r\n- Refactor Game Optimization Root/NonRoot\r\n- New: Minimize kernel scheduled per-profile (default) \r\n- New Scaling Support: Advanced DVFS (calc closest range freq as available automated)\r\n- Update GPU source mediatek paths\r\n- Support efficient by add stellar_helper workaround replaced for profile.\r\n- Pro feature removed & Refined: Battery saver category, Stellar Engineer\r\n- Removed & Refined: Hibernate, Limit GPU DVFS, Set CPU max freq, Lite mode, kernel scheduler\r\n- Totally remove: Surfaceflinger, Remove traces, Mitsu/Zeta. Preference cat\r\n- Add New GMS Doze automated\r\n- Add New Clear Ram Background\r\n- Other Misc change\r\n\r\n**Notes**:\r\n• Bugs? [Tell us](https://t.me/hosshi_chat)\r\n• WebUI issues? Use This [WebUI](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl.wx)\r\n• For More Info, Join [Channel](https://t.me/hosshi_prjkt)\r\n\r\n_If found a issue report it as possible on telegram group!_\r\n",
+      "size": 4404689,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743354000,
+      "version": "6.7",
+      "versionCode": 67,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/6.7/Stellar-Tweaks-6.7.zip",
+      "changelog": "# Stellar 6.7\r\n![20250325_073125](https://github.com/user-attachments/assets/66ee90cd-a9ad-4618-b3d3-bafeaa571e07)\r\n\r\n- Banner by : @kanaochar\r\n\r\n## Changelog:\r\n- Adding Preload ( Preload Only Run Preloading if Game is Run )\r\n- Optimized Detection Apps ( less cpu usage 20-30% )\r\n- Fix Selfboot/Random Boot again ( on low end device when cpu usage getting 99% ) \r\n- Improved Focus Priority Handle ( to avoid child proccessing ) \r\n- Optimized Logic in Daemon \r\n- initial preload version\r\n\r\n*Reupload, Fix Installer",
+      "size": 1110423,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743202235,
+      "version": "6.5",
+      "versionCode": 65,
+      "zipUrl": "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/6.5/Stellar-Tweaks-6.5.Visoner.zip",
+      "changelog": "# Stellar 6.5\r\n![20250325_073125](https://github.com/user-attachments/assets/66ee90cd-a9ad-4618-b3d3-bafeaa571e07)\r\n\r\n- Banner by : @kanaochar\r\n\r\n## Changelog:\r\n- Repair logic service core from 6.2 ver.\r\n- Add option Dex2oat in Webui\r\n- Added 2 option for Surfaceflinger in webui.\r\n- Added game option in webui (only enabling option when game)\r\n- improving profiles game and normal\r\n- Deleting system.prop to prevent bootloop\r\n- Added Bypass Charge State (will work if supported)\r\n- Updated option Spoof in Webui.\r\n- Added GMS doze option in Webui \r\n- Fix detected Mobile Legends. run in backrounds.\r\n- Fix Random reboot cause the profiles unmatched\r\n- Full changelog in channel telegram \r\n\r\n",
+      "size": 1097832,
       "prerelease": false
     }
   ],
   "version": "23.0",
-  "versionCode": 230
+  "versionCode": 0
 }

@@ -1,18 +1,161 @@
 {
   "id": "susfs-guard-lkm",
-  "timestamp": 1798552255.3600752,
+  "timestamp": 1797762859.0,
   "versions": [
     {
       "timestamp": 1797762859,
       "version": "v2.4.0-r9",
-      "versionCode": 2409,
+      "versionCode": 1797762805,
       "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r9/susfs_guard_lkm-module-v2.4.0-r9-arm64.zip",
-      "sha256": "d9061b64b7f4e99e36bb1690d24b8252372fd14c40cc6dea8ed4ac223f12d126",
-      "changelog": "",
-      "size": 0,
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\r\n\r\n## Fixes\r\n\r\n- **`86a65c9`** — 6.18 cmdline spoof: on 6.18 `saved_command_line` and `saved_boot_config` live in `.data..ro_after_init`; write them through the `ksu_patch_text` fixmap path (with dcache flush) instead of a direct store, roll back on partial failure, and keep the live string if restore fails. Fixes the `Unable to handle kernel write to read-only memory` Oops on the first cmdline supercall.\r\n- **`d9cb5e1`** — hooks: clear the raw-probe `backend` / `installed` / `probe_mask` state on unregister, so a later enable actually registers the kprobe again instead of returning FALLBACK with no probe installed (`sus_mount` show / statx / fdinfo paths). `/proc/stub_debug` now accepts the documented `echo rm`; `stub_debug` and `stub_selftest` self-hide from apps.\r\n- **`75eed1c`** — kprobe skip: clear `PSTATE.BTYPE` before rewinding `pc` to `x30` (and in HooKern's skip/return helpers), fixing the `Oops - BTI` in `m_show` when `show_mountinfo` is skipped. `create_gate` no longer requires `done_path_create` on 6.18 when `create_commit` is off (only the opt-in mkdirat commit path needs it), restoring the 6.18 create gate.\r\n- **`f033154`** — create_gate: pass `LOOKUP_CREATE` without `LOOKUP_EXCL` to `lookup_one_qstr_excl`; on 6.18 `LOOKUP_EXCL` returns `-EEXIST` for an existing hidden target, which let an app `unlink` / `rename` succeed and made `mkdir` answer `EEXIST` instead of `EACCES`.\r\n- **`a27476e`** — sus_path: always install the name/meta LSM hooks (`unlink`, `rmdir`, `rename`, `link`, `statfs`, `setattr`, the four xattr hooks, `path_notify`, `readlink`) even when an inline lookup/open face is active. The inline faces do not cover those operations, so an app could otherwise unlink or rename a hidden path.\r\n- **`e006cc5`** — maps: probe the `show_map` and `show_smap` callbacks instead of `show_map_vma`; 6.18 full-LTO inlines `show_map_vma` into both, so the kretprobe registered but never fired. Fixes the `sus_kstat` maps dev:ino spoof and open_redirect's reverse maps dev:ino / smaps face.\r\n- **`417e3b1`** — selinux_query: when the kernel's module-visible BTF lacks `file_operations` (5.10), locate the `open` slot in `sel_handle_status_ops` by scanning for the unique `sel_open_handle_status` / CFI landing-pad pointer; the fake status page now arms on both 5.10 KMIs.\r\n- **#272** — `susfs_q_name_has()` / `lsm_hook`: size the buffer passed to `ksu_symbol_name_of()` → `kallsyms_lookup()` to `KSYM_SYMBOL_LEN`. On kernels with `KSYM_NAME_LEN=512` (6.1/6.6/6.12/6.18), `module_address_lookup()` zero-pads up to 511 bytes when a KernelSU module owns the selinuxfs slot; the old 128-byte buffer overwrote the stack canary and panicked in `susfs_q_slot_matches`. Fixes #271.\r\n- **#270** — `hk_inline`: clear the BTI guard bit with break-before-make; fixes the BTI panic / bootloop on uname spoofing.\r\n- **`599d7aa`** — stub: fix ENTRY allow-path LR handling and DENY_IMM ordering.\r\n- **`af87ccd`** — selftest: resolve both CFI thunk shapes and call the asm stub through C instead of through hk.\r\n\r\n## Supported kernels\r\n\r\n| File | Android / kernel |\r\n|---|---|\r\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\r\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\r\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\r\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\r\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\r\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\r\n",
+      "size": 21621709,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797321834,
+      "version": "v2.4.0-r8",
+      "versionCode": 2408,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r8/susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#269** — hidden paths now answer the way an absent path in the same parent does: `-ENOTDIR` is translated to `-ENOENT` for hidden non-directories (a trailing slash in `stat`/`open`/`access`, `unlinkat`, `renameat2`, `linkat`, the kstat family); the create gate answers `-EROFS` when the parent is read-only (`mkdir`, `touch`, `O_CREAT`), translates `-EEXIST`/`-ENOENT`/`-EISDIR` on `O_CREAT`, and `-ENOENT` for `linkat`'s old path; the umount gate now covers the Android app_zygote isolated UID range 90000–98999; `/proc/<pid>/fd/<N>` symlinks are hidden like `/proc/<pid>/map_files`, both through inline return hooks.\n- **#263** — `selinux_hide`: the write spoof is gated on KernelSU's allow predicate, and the setprocattr path runs the upstream checks before committing the sid.\n- **#261** — kallrecon: the kallsyms token table is bounds-checked before it is dereferenced.\n- **#258** — the last two inline targets (`avc`, `inode_permission`) are installed as entry stubs, the only inline form left.\n- **#256** — hooks: `generic_shutdown_super` is installed as an entry stub, held inodes are dropped before the VFS checks `s_inodes`, and hk_inline restores every live entry at exit.\n- **`f2642d4`** — kallrecon: a 2 MB-aligned last offsets word no longer ends discovery with `KALLRECON_NO_LAYOUT` (init_module errno 61, #257).\n- **`1ab8e2a`** — `selinux_hide`: setxattr/post_setxattr follow upstream 2.4.0 — the relabel and authorization checks run before the sid update, and the direct `isec->sid` write is gone (with the superblock flags read as u16 and `SBLABEL_MNT` 0x10, `e46341c`/`090688d`).\n- **`63f6e34`** — selinuxfs rule queries are spoofed for app UIDs: `context` and `access` answer from the hidden sid table, the `status` page is a fake page, and selinuxfs slots already owned by KernelSU are chained instead of displaced.\n- **`79e3ad8`** — SELinux inode/superblock/task security layouts are derived from the running kernel's code when BTF is missing (the 5.10 builds) instead of compile-time offsets.\n- **`a5d5d81`** — one inline-stub template expanded per hook from a save-set template.\n- **`162c634`** — RET stubs return the decision's value; **`8a9f288`** the RET save sets cover the slots their decides read; **`156ff35`** the save-set bitmaps are visible to the assembler.\n- **`71504a0`** — `selftest=1` module self-test that checks the RET stub contract on a module-local target.\n- **`ce10f63`** — `lsm_hook` takes every hook layout from the device's own BTF (with a code-scan fallback when BTF is absent) instead of this build's headers.\n- **`367286f`** — `susfs_insmod` binds the probe cache to the slot list (cache version 2, slot count): a cache written before `PROC_FD_LINK` existed is re-probed instead of leaving the new slot on the fallback.\n- **`58e95e2`** — the loader probe uses a private trace instance and never touches the system trace; the packer refuses empty artefacts.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 21525849,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796223145,
+      "version": "v2.4.0-r7",
+      "versionCode": 2407,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r7/susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#253** — the create gate now follows each kernel's real `filename_parentat()` ABI: pointer-returning and consuming the name on failure below 5.15, `int`-returning with call-site ownership from 5.15 on. Before this, 5.15+ kernels answered a 32-bit `-ENOENT` where a `struct filename *` was expected (`putname(0xFFFFFFFE)`, #238 / #239) or returned success without filling the parent (`mnt_want_write(NULL)`, #239).\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 19852393,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796131039,
+      "version": "v2.4.0-r6",
+      "versionCode": 2406,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r6/susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#241** — the create gate treated a `filename_parentat()` that answered success without filling the parent as usable, then dereferenced the NULL mount in `mnt_want_write()`; such an op now fails instead of panicking.\n- **#243** — `selinux_hide` declared the `inode_setxattr` hook with an extra id-map argument on kernels before 5.12, a kCFI type-hash mismatch that panicked on the first SELinux xattr write.\n- **#240** — `susfs_prio` now accepts its documented three arguments (it required five and printed the usage instead).\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 19807063,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795968066,
+      "version": "v2.4.0-r5",
+      "versionCode": 2405,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r5/susfs_guard_lkm-module-v2.4.0-r5-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#237** — `/proc/susfs_priority_uid` was created with a path instead of an entry name, so `proc_create()` refused it and the node never appeared.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 19806457,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795966298,
+      "version": "v2.4.0-r4",
+      "versionCode": 2404,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r4/susfs_guard_lkm-module-v2.4.0-r4-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#236** — `priority_uid_filter` has a rule surface: `/proc/susfs_priority_uid` reports the package list and the uids resolved from it, and takes `add` / `del` / `clear` / `cover-set`.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 19806156,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795965568,
+      "version": "v2.4.0-r3",
+      "versionCode": 2403,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r3/susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#233** — a name that `filename_parentat()` had already released was released again; `mknodat`/`mkdirat`/`symlinkat`/`linkat` could panic where the lookup fails.\n- **#234** — on 5.10 the hook table was walked with a build-time size, which read past it: a fault at a non-kernel address, or a hang on boot.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 19739212,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795945198,
+      "version": "v2.4.0-r2",
+      "versionCode": 2402,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r2/susfs_guard_lkm-module-v2.4.0-r2-arm64.zip",
+      "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\r\n\r\n## Supported kernels\r\n\r\n| File | Android / kernel |\r\n|---|---|\r\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\r\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\r\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\r\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\r\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\r\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\r\n",
+      "size": 19718874,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795799991,
+      "version": "ver2.3.0",
+      "versionCode": 230,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/ver2.3.0/susfs_guard_lkm-module-v2.3.0-arm64.zip",
+      "changelog": "## Fixes\r\n\r\n- **#219** — fix the LSM hook.\r\n- **#216** — hide kernel symbols: move `s_show` / `m_show` to the PAC-safe inline entry stubs.\r\n- **#211** — kstat: consume the Phase 5 view on every spoof face.\r\n- **#210** — kstat: carry rule flags through the Phase 5 view.\r\n- **#209** — kstat: add the Phase 5 lookup view.\r\n- **#208** — or_entry: wire the Phase 4 open view.\r\n- **#207** — sus_path: wire the Phase 3 view.\r\n- **#206** — hide_syms: keep the BTI landing pad under the kprobe.\r\n- **#205** — susfs_fp: require a landing pad only when the current table entry has one.\r\n- **#204** — sus_path: `no_extra` suppresses only the control node.\r\n- **#203** — open_redirect: rehash on 13-rule buckets, capped at 20.\r\n- **#202** — open_redirect: fixed hash indexes for 512 rules.\r\n- **#200** — susfs_hide_syms: fail closed for the `m_show` hook.\r\n- **#196** — susfs: add the create-gate value view.\r\n\r\n## Supported kernels\r\n\r\n| File | Android / kernel |\r\n|---|---|\r\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\r\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\r\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\r\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\r\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\r\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\r\n",
+      "size": 17861938,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794155267,
+      "version": "v2.3.0-r18.9-1",
+      "versionCode": 2301891,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.9-1/susfs_guard_lkm-module-v2.3.0-r18.9-1-arm64.zip",
+      "changelog": "## Fixes\n\n- **#167** — avoid using a bind mount device path as a source identity, which could hide the `/data` parent from app mountinfo.\n- **#184** — restore normal `mkdirat` handling when no hidden name is involved, fixing package installs under Termux.\n- **#192** — use the KallRecon symbol resolver instead of the old kprobe bootstrap.\n- **#197** — fail closed when the `/proc/modules` hook target cannot be validated, avoiding a kernel panic.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n",
+      "size": 12416813,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793592696,
+      "version": "v2.3.0-r18.8",
+      "versionCode": 230188,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.8/susfs_guard_lkm-module-v2.3.0-r18.8-arm64.zip",
+      "changelog": "## Recommended update\r\n\r\n## Fixes\r\n\r\n- **#169** — restore compat syscall entries on unload; fixes the 32-bit wrapper recursion, RCU stall and reboot seen after repeated module reloads.\r\n- **#170** — restore the create-family layer now that the compat entries are handled correctly.\r\n- **#141** — return `hide_syms` to the kprobe path; fixes the 6.18 BTI Oops from the sys_call_table path.\r\n\r\n## Supported kernels\r\n\r\n| File | Android / kernel |\r\n|---|---|\r\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\r\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\r\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\r\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\r\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\r\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\r\n",
+      "size": 10850267,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793347450,
+      "version": "v2.3.0-r18.6",
+      "versionCode": 230186,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.6/susfs_guard_lkm-module-v2.3.0-r18.6-arm64.zip",
+      "changelog": "## Recommended update\r\n\r\n## Fixes\r\n\r\n- **#159** — do not call `putname()` again after `filename_lookup()` on kernels older than 5.15; fixes the create_gate double free and the bootloop. apply the same ownership fix to `susfs_or_entry.c`, which had the same latent path.",
+      "size": 10752272,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793204045,
+      "version": "v2.3.0-r18.5",
+      "versionCode": 230185,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.5/susfs_guard_lkm-module-v2.3.0-r18.5-arm64.zip",
+      "changelog": "## Fixes\r\n\r\n- **#150** — susfs_insmod load-failure path dereferenced an unrelocated `.data.rel.ro` pointer table and crashed with SIGSEGV before it could read, patch and retry a vermagic mismatch (reported as `init_module failed: ENOEXEC` plus `Segmentation fault`). The needles are now relocation-free, so the vermagic fixup runs. \r\n- **#147** — replace kprobes on `sys_call_table` / `seq_operations.show` entries with function-pointer wrappers, and give `susfs_self_hide_nodes` a global BTI landing pad. Addresses the 6.18 BTI path; 8-variant CI and a OnePlus 16 / 6.18.21 device matrix pass. #141 remains open pending its reporter's exact `pc`/minidump.\r\n- **#145** — expose `sus_map` rules through `/proc/susfs_map` (`add <path>`, `del <path>`, `clear`); this is the command-line interface requested in #136.\r\n- **#142** — answer `readlink` with `ENOENT` through the inode's own `i_op`, so a hidden file agrees with `stat`/`open`.\r\n- **#139** — pass the fatal decision to the layer loader.\r\n- **#138** — keep the saved `i_op` when merging a pending rule.\r\n- **#134** — cover isolated UIDs on the second gate; stop `hide_syms` from claiming success when it did not arm.\r\n- **#126** — isolated-process handling and a warning that no longer cries wolf.\r\n- **#125 / #133** — size the `sus_mount` tables for more than a handful of mounts and bound the id-map walk.\r\n- **#124 / #123 / #121 / #120 / #119 / #118 / #116 / #114 / #112** — remaining `sus_path`/`sus_mount`/`susfs_main`/`susfs_kprobe` fixes, including the create-family EACCES path and re-applying the #116 follow-ups after the #121 revert.\r\n- **#148** — optional `kmi_override` in the module package. Empty (the packaged default) uses automatic detection; a valid KMI names the `.ko` to load; invalid/missing falls back. The installer only installs; `load.sh` performs selection and reports `custom load` / `auto-detected` / `KMI detection failed`.\r\n- **#137** — cancel superseded runs, bound runtimes, fail bad uploads.\r\n- **#135** — check each variant's own capability spelling.\r\n- **#132** — CodeQL covers 5.15 and 6.18.\r\n- **#131** — release packs from the tag's build run and pins the toolchain by digest.\r\n- **#127** — warn per capability, not per spelling.\r\n\r\n## Supported kernels\r\n\r\n| File | Android / kernel |\r\n|---|---|\r\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\r\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\r\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\r\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\r\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\r\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\r\n",
+      "size": 10737260,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792478722,
+      "version": "v2.3.0-r18.4",
+      "versionCode": 230184,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.4/susfs_guard_lkm-module-v2.3.0-r18.4-arm64.zip",
+      "changelog": "## Fixes\n\n- `sus_path`: answering `readlink` with an LSM hook never fired for a plain file - `do_readlinkat()` gates the hook on `d_is_symlink || inode->i_op->readlink`, so a hidden file's `readlink` still reached the file system and answered `EINVAL` where `stat` answered `ENOENT`. The face is now the inode's own `i_op` table, so `stat`, `open` and `readlink` agree on \"ENOENT\". (PR #101)\n- `sus_map`: `show_map_vma()` is inlined on some kernels, so the probe that hid a mapping's line never fired (`armed=5/6`, `walk_vma=0`, `hides=0` while `ops_hit` moved) and the hidden path stayed visible in `/proc/<pid>/maps`. `show_map()` itself is probed now, and the lines the probes drop are counted in `line_hides` so the next report says whether they ran. (PR #104)\n- `susfs`: closed two O_PATH/dirent leak races - on 5.10/5.15 a denied O_PATH open leaked a `struct file` (`close_fd_get_file()` takes a reference of its own before 6.1), and on 6.1/6.6 a hidden node's `open(O_PATH)` returned a dead descriptor number instead of `ENOENT` because the helper changed prototype while keeping its name. (PR #97)\n- `open_redirect`: a redirected `openat2` dropped `O_CLOEXEC`, and `openat(..., O_PATH|O_CREAT|O_EXCL)` could step around a redirect. (PR #97)\n- `open_redirect`: the fdinfo face hooked the first `seq_show` kallsyms listed, and above 5.15 four symbols carry that name - the rewrite could land on an unrelated function and silently do nothing. Every match is hooked now, and the return handler recognises fdinfo by the file it was given. (PR #95)\n- `susfs_guard_lkm`: the control nodes follow the su gate and carry KernelSU's `ku_file` label, and the gate widens beyond root only where that label is actually applied - a gate wider than the label turns `ENOENT` into `EACCES`, which says the node exists. (PR #106, PR #109)\n- `susfs_guard_lkm`: the module card reports the load result. (PR #105)\n- The reported variant is `GKI-LKM`.\n- `tools`: scan a directory for the placeholder record a post-hoc dirent filter leaves behind. (PR #96)\n\n### Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n\n`susfs_insmod` is the loader for the module (see the README).\n",
+      "size": 10200902,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792074715,
+      "version": "v2.3.0-r18.3",
+      "versionCode": 230183,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.3/susfs_guard_lkm-module-v2.3.0-r18.3-arm64.zip",
+      "changelog": "**Upgrade recommended**\n\n## Fixes\n\n- `sus_map`: resolving the symlink of a hidden mapping under `/proc/<pid>/map_files` leaked a dentry and a mount reference, so an app uid could pin mounts with a loop and their filesystems could never be unmounted. The reference is passed to task_work and released there, because a kretprobe return handler may not sleep. (PR #90)\n- `sus_path`: on 5.10/5.15 a denied O_PATH open leaked a `struct file`. `close_fd_get_file()` takes a reference of its own before 6.1, so the deny path owns three and released one fewer. (PR #89)\n- `sus_path`: on 6.1/6.6 a hidden node's `open(O_PATH)` returned a dead descriptor number instead of `ENOENT` - the helper changed prototype in 6.1 while keeping its name, so the returned file was read as a status. (PR #89)\n- `open_redirect`: a redirected `openat2` dropped `O_CLOEXEC`, and `openat(..., O_PATH|O_CREAT|O_EXCL)` could step around a redirect. (PR #89)\n- `sus_path`: a listing is now answered without writing a hidden name into the caller's buffer at all (a pre-emission filter, native getdents64), so neither the `d_ino == 0` placeholder record nor the \"hand the buffer back unfiltered\" path exists any more. The compat entries keep the previous post-hoc filter. (PR #92)\n- `open_redirect`: the fdinfo face hooked the first `seq_show` kallsyms lists, and above 5.15 four symbols carry that name - the rewrite could land on an unrelated function and silently do nothing. Every match is hooked now, and the return handler recognises fdinfo by the file it was given. (PR #95)\n- `open_redirect`: uid_scheme 4's uid boundary answers for the set KernelSU asks the umount question about, instead of handing a uid with no profile the \"no profile, therefore umount\" default. (PR #93)\n- Mount hiding: the keep table holds 64 entries, up from 8. (PR #84)\n\n### Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n\n`susfs_insmod` is the loader for the module (see the README).\n",
+      "size": 10045424,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792055393,
+      "version": "v2.3.0-r18.2",
+      "versionCode": 230182,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.2/susfs_guard_lkm-module-v2.3.0-r18.2-arm64.zip",
+      "changelog": "## Fixes\r\n\r\n- `open_redirect`: while a rule existed, `umount` of the filesystem holding its target failed with EBUSY. Rules no longer hold a reference. (PR #81)\r\n- `open_redirect`: the rule table ran out after 64 adds over the module's lifetime - deletes included - and every later add failed with `-ENOSPC`. A deleted or replaced rule hands its slot back now. (PR #82)\r\n- Some vendor kernels refused the module with `Unknown symbol dcache_clean_inval_poc` (issue #77). The cache-flush helper is resolved by name now, in either spelling. (PR #79)\r\n- On 6.11+ an O_PATH open of a hidden path could stay visible and leak a file reference: `file_close_fd` returns the file, where the older name returned a status. (PR #76)\r\n- `sus_path`: a filesystem teardown could be left waiting on inode references; they are released before the teardown. Loading from a KernelSU module before the boot scripts is supported. (PR #75)\r\n- `sus_path`: on kernels without BTF the module refused to load; it falls back to the previous inode holds and says so in the log. (PR #78)\r\n- `susfs_insmod`: a symbol address could be taken from another module's record of the same name. (PR #73)\r\n- The KMI selection could install a module built for a different GKI tag. (PR #71)\r\n- Below 5.11 the load failed with `Unknown symbol __stack_chk_guard`. (PR #70)\r\n- `open_redirect`: uid_scheme 4 is the umount answer alone, as upstream has it. (8bd4090)\r\n- `sus_kstat` / `sus_path`: the stat and dirent post-checks run from the syscall table entries. (103cf9e)\r\n\r\n### Supported kernels\r\n\r\n| File | Android / kernel |\r\n|---|---|\r\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\r\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\r\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\r\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\r\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\r\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\r\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\r\n\r\n`susfs_insmod` is the loader for the module (see the README).\r\n",
+      "size": 9644344,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791818276,
+      "version": "v2.3.0-r18.1",
+      "versionCode": 230181,
+      "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.3.0-r18.1/susfs_guard_lkm-module-v2.3.0-r18.1-arm64.zip",
+      "changelog": "### Upgrade recommended\n\nUpdating to r18.1 is recommended: this release fixes an issue that could make `sus_path` fail to hide under\nedge conditions.\n\n### Fixes\n\n* Fixed an edge case where `sus_path` could fail to hide (#61)\n\n### Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |\n\n`susfs_insmod` is the loader for the module (see the README).\n",
+      "size": 8929895,
       "prerelease": false
     }
   ],
   "version": "v2.4.0-r9",
-  "versionCode": 2409
+  "versionCode": 1797762805
 }

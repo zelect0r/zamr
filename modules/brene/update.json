@@ -7,9 +7,729 @@
       "version": "v0.0.79",
       "versionCode": 79,
       "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
-      "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc",
+      "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\r\n\r\n⚫ Revert \"drop: Spoof verified boot hash property\"\r\n⚫ improve: move Verified Boot Hash Property spoofing to post-fs-data stage\r\n⚫ add: BreZygisk Unmount toggle\r\n⚫ disable: Hide third party apps\r\n⚫ webui: fix: BreZygisk Unmount file not being created\r\n⚫ add: Hide ADB socket\r\n⚫ improve: Hide KernelSU directories: add com.resukisu.resukisu.dev package name\r\n⚫ webui: add BetterKnownInstalled (BKI) module (detectable module)\r\n⚫ webui: update the Integrity Box module id\r\n⚫ webui: minor changes\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.78...v0.0.79",
+      "size": 122813,
+      "prerelease": false,
+      "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc"
+    },
+    {
+      "timestamp": 1797218000,
+      "version": "v0.0.78",
+      "versionCode": 78,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.78/BRENE-v0.0.78.zip",
+      "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\r\n\r\n⚫ webui: drop dead modules\r\n⚫ add: post-boot.sh stage and move some features to it\r\n⚫ improve: add support for SUSFS 2.5.0\r\n⚫ webui: drop Re-Malwack module (outdated and detectable)\r\n⚫ improve: move more features to post-boot stage\r\n⚫ improve: new module description\r\n⚫ drop: Spoof verified boot hash property\r\n⚫ improve: wait 1s instead of 3s in post-boot stage\r\n⚫ refactor: Hide Vector Injection\r\n⚫ improve: add update_module_description wrapper\r\n⚫ webui: add detection vectors\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.77...v0.0.78",
+      "size": 122202,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795398021,
+      "version": "v0.0.77",
+      "versionCode": 77,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.77/BRENE-v0.0.77.zip",
+      "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\r\n\r\n⚫ add: exceptions to /data/local/tmp hiding (#72)\r\n⚫ webui: update PlayIntegrityFork module id\r\n⚫ webui: add zygisk-detach module to Incompatible/Untested modules\r\n⚫ add: Remove suspicious directories in /sdcard/Android/[data | media | obb]\r\n⚫ improve: Hide KernelSU directories: add support to the new SukiSU Nova package name\r\n⚫ fix: add executable permission to remove_sus_dir.sh file\r\n⚫ add: Hide Gapps\r\n⚫ add: exceptions to \"Hide non-standard /sdcard paths\"\r\n⚫ improve: run \"Remove Custom ROM and PIF properties\" after /storage/emulated/0/Android is accessible\r\n\r\n## What's Changed\r\n* add: exceptions to /data/local/tmp hiding by @tthorntone in https://github.com/rrr333nnn333/BRENE/pull/72\r\n\r\n## New Contributors\r\n* @tthorntone made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/72\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.76...v0.0.77",
+      "size": 123997,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794777233,
+      "version": "v0.0.76",
+      "versionCode": 76,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.76/BRENE-v0.0.76.zip",
+      "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\r\n\r\n⚫ add: webui: \"Zygisk Next, NeoZygisk, NyaZygisk, OnyxZygisk, YukiZygisk\" (Incompatible/Untested modules)\r\n⚫ drop: persist.logd.size prop\r\n⚫ add: webui: \"LSPosed, ReLSPosed, LSPosed-Irena\" (Incompatible/Untested modules)\r\n⚫ improve: update susfs binary to support the new feature \"sus_path_uid_filter\"\r\n⚫ improve: replace strings \"SuSFS\" with \"SUSFS\"\r\n⚫ add: webui: sus_path_uid_filter support\r\n⚫ add: new toggle \"Hide OEM unlocking toggle\"\r\n⚫ add: new toggle \"Hide Vector Injection (Xposed Framework)\"\r\n⚫ add: new toggle \"Hide all apps with uid >= 10000\"\r\n⚫ improve: spoof ro.build.fingerprint prop to remove detection vectors\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.75...v0.0.76",
+      "size": 122633,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793582584,
+      "version": "v0.0.75",
+      "versionCode": 75,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.75/BRENE-v0.0.75.zip",
+      "changelog": "Supports SuSFS 2.2.0, 2.3.0 and 2.3.0+\r\n\r\n- add: webui: \"Check Play Integrity API\" button.\r\n- add: new incompatible modules (Integrity Box, mountify).\r\n- add: new incompatible modules (fgetpriority, Tricky Store OSS, Oh My Keymint, Yurikey Manager, ZNNext).\r\n- add: SuSFS variant to module description.\r\n- improve: webui: move \"Check Play Integrity API\" button to HOME section.\r\n- add: webui: Material Files to Recommendations.\r\n- improve: update susfs_total_features value to 10 (CONFIG_KSU_SUSFS_PRIORITY_UID_FILTER).\r\n- improve: webui: Check PI API: use \"cmd activity\" instead of \"am\" and use force-stop ${PKG} before start ${PKG}/.MainActivity.\r\n- improve: webui: use \"cmd activity\" instead of \"am\" for all code.\r\n- improve: webui: add Advanced separator.\r\n- improve: remove Termux and BakaSU/ReSukiSU app external directory.\r\n- improve: remove SukiSU Ultra app external directory.\r\n- improve: move update_config_date function call atfer /storage/emulated/0/Android is accessible.\r\n- drop: Spoof UTC/date/fingerprint properties.\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.74...v0.0.75",
+      "size": 121461,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793474413,
+      "version": "v0.0.74",
+      "versionCode": 74,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.74/BRENE-v0.0.74.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- fix: Hide KernelSU directories: KernelSU manager crash.\r\n- add: webui: Re-Malwack module (Recommended).\r\n- improve: better use \"cmd package\" instead of \"pm\".\r\n- drop: Spoof /proc/[cmdline|bootconfig]: NON-GKI support.\r\n- drop: KernelSU kernel version check.\r\n- improve: only install on SuSFS 2.2.0, 2.3.0 and 2.4.0+.\r\n- improve: disable other SuSFS module.\r\n- add: webui: FuseHide module (Incompatible module).\r\n- add: webui: Tricky Store / TEESimulator-RS / AlwaysStrong (Incompatible modules).\r\n- improve: remove HMA OSS app external directory (temp).\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.73...v0.0.74",
+      "size": 121409,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793150908,
+      "version": "v0.0.73",
+      "versionCode": 73,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.73/BRENE-v0.0.73.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- add: new toggle \"Hide KernelSU directories\"\r\n- improve: update susfs binary to support \"set_priority_uid_filter\"\r\n- add: new toggle \"Hide third party apps\"\r\n- drop: webui: \"UID Filter\" module\r\n- improve: webui: more minimal changes\r\n- drop: \"SELinux Enforcing\" option\r\n- add: webui: new incompatible modules\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.72...v0.0.73",
+      "size": 121304,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792357608,
+      "version": "v0.0.72",
+      "versionCode": 72,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.72/BRENE-v0.0.72.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- improve: descriptions, text format and code logic in android options.\r\n- module: new description for BRENE.\r\n- improve: webui: replace \"Play Integrity Fix\" with \"Play Integrity Fork\" module.\r\n- improve: webui: add more useful links for recommended modules (telegram, nightly.link).\r\n- add: webui: Strong Keyboxes link.\r\n- improve: try to fix some issues on some devices by removing -p (--persistent) flag in resetprop.\r\n- drop: Spoof System Properties Every Minute if.\r\n- improve: backup/restore SuSFS binary if another module removes it.\r\n- improve: minimal WebUI changes.\r\n- add: support for KSU's Hot install; drop: own hot install implementation.\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.71...v0.0.72",
+      "size": 120224,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791756949,
+      "version": "v0.0.71",
+      "versionCode": 71,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.71/BRENE-v0.0.71.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- improve: Spoof /system/etc/hosts: use open_redirect to spoof it as a stock hosts file\r\n- improve: simplify \"Reset fake_files folder\" code\r\n- fix: set ro.crypto.state after boot completed to preserve vendor crypto transition triggers (#61)\r\n- add: webui: UID Filter module\r\n- improve: webui: add some useful links to Recommended Modules\r\n- change: webui: move \"Spoof /system/etc/hosts\" to Custom ROM section\r\n- change: disable some options by default\r\n- change: webui: move \"Custom Spoof Uname\" to SuSFS section\r\n- improve: webui: add example for OPEN_REDIRECT and replace \"/storage/emulated/0\" with \"/sdcard\"\r\n- add: \"Set logcat and logd buffer to 64K\" toggle\r\n\r\n## What's Changed\r\n* fix: set ro.crypto.state after boot completed to preserve vendor crypto transition triggers by @cawilliamson in https://github.com/rrr333nnn333/BRENE/pull/61\r\n\r\n## New Contributors\r\n* @cawilliamson made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/61\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.70...v0.0.71",
+      "size": 120098,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791412452,
+      "version": "v0.0.70",
+      "versionCode": 70,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.70/BRENE-v0.0.70.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- improve: simplify module status\r\n- improve: Spoof Uname: now it is more like a stock kernel release\r\n- improve: WebUI without reboot: reduce waiting time to 1s\r\n- fix: webui: only show default kernel release if spoofing is disabled\r\n- fix: Spoof OS/Vendor Security Patch Level Property: follow TEESimulator behavior\r\n- drop: webui: ROD-Manager module, it is dead\r\n- improve: add brene_open_redirect function\r\n- improve: move \"Hide LineageOS Strings\" and \"Spoof /system/lib64/libstagefright.so\" to boot-completed stage to hide detections consistently\r\n- improve: hide LineageOS strings in /system_ext/etc/permissions/Updater.xml\r\n- add: OPEN_REDIRECT support\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.69...v0.0.70",
+      "size": 119687,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790454431,
+      "version": "v0.0.69",
+      "versionCode": 69,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.69/BRENE-v0.0.69.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- refactor: \"Spoof OS/Vendor Security Patch Level Property\" and fix issues on some devices (1970 issue)\r\n- improve: add total SuSFS features to module description\r\n- change: enable \"Hide Non-standard /storage/emulated/0 Paths\" by default\r\n- improve: spoof ro.secureboot.devicelock prop\r\n- improve: webui: update descriptions, change order, and minor fixes and improvements\r\n- improve: spoof ro.oem_unlock_supported prop to 0 (hide OEM unlocking toggle)\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.68...v0.0.69",
+      "size": 119036,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790035520,
+      "version": "v0.0.68",
+      "versionCode": 68,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.68/BRENE-v0.0.68.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- drop: service.sh and post-mount.sh\r\n- improve: run spoof props after /storage/emulated/0/Android is accessible\r\n- drop: dead feature \"hide_modules_img\"\r\n- drop: Umount Suspicious Mounts, not needed with SUS_MOUNT\r\n- drop: Hide Suspicious Injections, better use NoMount metamodule\r\n- add: Kernel Version to module description\r\n- drop: webui: Example of detections\r\n- add: new toggle \"Spoof OS Patch Level Property\"\r\n- add: webui: new section to see Suspicious Mounts\r\n- add: new toggle \"Spoof Vendor Security Patch Level Property\"\r\n- add: webui: Incompatible Modules again\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.67...v0.0.68",
+      "size": 118865,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789607037,
+      "version": "v0.0.67",
+      "versionCode": 67,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.67/BRENE-v0.0.67.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- improve: simplify \"WebUI without reboot\" code\r\n- drop: ReSuSFS (it is dead) and Incompatible Modules, and drop \"deleting modules\" code (full control for users to install malware modules if they want)\r\n- add: webui: new section \"SuSFS\"\r\n- improve: webui: KSU Module Control\r\n- fix: SU Compat, Kernel Umount and Hide SELinux modification toggles can disable its feature now\r\n- fix: Kernel Umount toggle has full control over its feature\r\n- improve: update susfs binary\r\n- improve: webui: System Property Spoofing\r\n- add: new toggle \"Spoof Fingerprint Properties\"\r\n- add: new toggles \"Spoof UTC Properties\" and \"Spoof Date Properties\"\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.66...v0.0.67",
+      "size": 120482,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788490076,
+      "version": "v0.0.66",
+      "versionCode": 66,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.66/BRENE-v0.0.66.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- add: drop useless modules\r\n- improve: \"drop useless modules\" code\r\n- improve: webui: Verified Boot Hash text field UX\r\n- fix: Custom Spoof Uname: custom kernel release and version\r\n- improve: enable WebUI without reboot\r\n- add: webui: NoMount metamodule\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.65...v0.0.66",
+      "size": 120652,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788294557,
+      "version": "v0.0.65",
+      "versionCode": 65,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.65/BRENE-v0.0.65.zip",
+      "changelog": "Supports SuSFS 2.2.0 and 2.3.0+\r\n\r\n- improve: replace sus_path with sus_path_loop better hiding instead of performance\r\n- improve: module description\r\n- add: new banner\r\n- improve: drop redundant code\r\n- add: action.sh file\r\n- improve: Spoof Uname: NON-GKI support\r\n- add: OverlayFS MetaModule recommendation and drop mmrs\r\n- improve: Hide Suspicious Injections: add official OverlayFS MetaModule support\r\n- add: new incompatible module\r\n- bump: version to v0.0.65\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.64...v0.0.65",
+      "size": 120368,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787717222,
+      "version": "v0.0.64",
+      "versionCode": 64,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.64/BRENE-v0.0.64.zip",
+      "changelog": "Supports SuSFS 2.2.0+\r\n\r\n- add: new props to delete\r\n- improve: webui: swipe and its performance\r\n- improve: webui: reduce button scale\r\n- drop: Fix /debug_ramdisk Inconsistencies\r\n- Revert \"drop: \"Umount Suspicious Mounts\" feature\"\r\n- improve: \"Spoof Uname\" adding random \"g00000000\" string\r\n- improve: always set vbmeta props\r\n- fix: it is kernel umount not sus mount\r\n- add: new toggle \"Spoof /system/etc/hosts\"\r\n- refactor: Hide Suspicious Injections\r\n- improve: add more custom recovery paths\r\n- drop: /storage/emulated/0/Android/[data | media | obb]\r\n- bump: version to v0.0.64\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.63...v0.0.64",
+      "size": 119098,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787630602,
+      "version": "v0.0.63",
+      "versionCode": 63,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.63/BRENE-v0.0.63.zip",
+      "changelog": "Supports SuSFS 2.2.0+\r\n\r\n- improve: use \"/storage/emulated/0\" instead of \"/sdcard\"\r\n- add: new button \"Reset Settings\"\r\n- improve: use brene_sus_path instead of brene_sus_path_loop to improve general performance\r\n- change: disable \"Hide Suspicious PTYs\" by default\r\n- add: new toggle \"Disable Child Process Restrictions\"\r\n- move: webui: \"Enabled Features In Kernel\" to status section\r\n- change: disable \"Umount Suspicious Mounts\" by default\r\n- drop: \"Umount Suspicious Mounts\" feature\r\n- refactor: props spoofing\r\n- bump: version to v0.0.63\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.62...v0.0.63",
+      "size": 118988,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787249911,
+      "version": "v0.0.62",
+      "versionCode": 62,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.62/BRENE-v0.0.62.zip",
+      "changelog": "Supports SuSFS 2.2.0+\r\n\r\n- fix: use resetprop_n function not \"resetprop -n -p\"\r\n- add: new toggle \"Hide Custom ROM Paths (Extreme)\"\r\n- improve: \"Umount Suspicious Mounts\" feature\r\n- fix: webui: annoying line break\r\n- improve: add more paths with lineage strings\r\n- drop: specter recommendation\r\n- improve: module description\r\n- bump: version to v0.0.62\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.61...v0.0.62",
+      "size": 118559,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787111820,
+      "version": "v0.0.61",
+      "versionCode": 61,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.61/BRENE-v0.0.61.zip",
+      "changelog": "BRENE v0.0.61 - Supports SuSFS 2.2.0+\r\n\r\n- improve: avoids overheat in \"Hide Custom ROM Paths\" the paths are read-only, use sus path instead of sus path loop\r\n- add: re-implement \"Spoof Android Verified Boot Hash\"\r\n- drop: selinux props\r\n- drop: ro.kernel.qemu prop\r\n- improve: run \"Spoof Android System Properties\" in post-fs-data stage\r\n- improve: replace all brene_sus_path calls with brene_sus_path_loop calls\r\n- improve: SuSFS version checks\r\n- add: new toggle \"Fix /debug_ramdisk Inconsistencies\"\r\n- fix: use 4096 not 512 in the <blksize> field\r\n- refactor: clone_perm function\r\n- improve: brene_clone_perm function\r\n- improve: try to fix some issues in \"Fix /data/local/tmp Inconsistencies\" and \"Fix /debug_ramdisk Inconsistencies\"\r\n- improve: add more custom rom paths to \"Hide Custom ROM Paths\"\r\n- improve: spoof date props\r\n- bump: version to v0.0.61\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.60...v0.0.61",
+      "size": 118523,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786833128,
+      "version": "v0.0.60",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.60/BRENE-v0.0.60.zip",
+      "changelog": "BRENE v0.0.60 - Supports SuSFS 2.2.0+\r\n\r\n- fix: use the new module id of TEESimulator\r\n- fix: extract base kernel version by matching X.Y.Z pattern\r\n- fix: use ro.product.device instead of ro.build.product\r\n- fix: Device Model Status in other brands like Xiaomi\r\n- improve: move \"Hide Suspicious PTYs\" to post-fs-data stage\r\n- drop: Android Verified Boot Hash Spoofing\r\n- improve: run \"Spoof Android System Properties\" before and after the files are accessible in /sdcard\r\n- add: incompatible module \"ROD-Manager\"\r\n- add: new toggle \"Hide Custom Recovery Paths\"\r\n- improve: flatten conditional in \"Spoof Uname\"\r\n- change: disable \"Spoof /proc/cmdline or /proc/bootconfig\" by default\r\n- add: new toggle \"Show Refresh Rate\"\r\n- improve: remove some custom rom strings in fingerprint props\r\n- add: new toggle \"Fix /data/local/tmp Inconsistencies\"\r\n- improve: try to fix some issues with \"Spoof libstagefright.so\" and \"Hide LineageOS Strings\"\r\n- bump: version to v0.0.60\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.59...v0.0.60",
+      "size": 117928,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786571692,
+      "version": "v0.0.59",
+      "versionCode": 59,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.59/BRENE-v0.0.59.zip",
+      "changelog": "BRENE v0.0.59 - Supports SuSFS 2.2.0+\r\n\r\n- change: disable \"Max Saturation\" by default\r\n- change: disable \"Non-standard /sdcard Paths\" by default\r\n- add: new toggle \"Hide Custom ROM Paths\"\r\n- add: new toggle \"Spoof Android System Properties Every Minute\"\r\n- improve: move \"Spoof /system/lib64/libstagefright.so\" to post-fs-data stage\r\n- improve: move \"Hide /system/addon.d Path\" to post-fs-data stage\r\n- improve: move \"Hide Custom ROM Paths\" to post-fs-data stage\r\n- webui: improve warnings using yellow color\r\n- change: disable \"Spoof Android System Properties Every Minute\" by default\r\n- improve: spoof more props (utc props)\r\n- webui: improve \"Kernel Version\" indicator\r\n- webui: improve \"Android Version\" indicator\r\n- improve: Hide LineageOS Strings\r\n- improve: move \"Hide LineageOS Strings\" to post-fs-data stage\r\n- webui: improve \"Android Version\" indicator again\r\n- remove: \"-9-g690101101069\" string in \"Spoof Uname\"\r\n- bump: version to v0.0.59\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.58...v0.0.59",
+      "size": 117488,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786128386,
+      "version": "v0.0.58",
+      "versionCode": 58,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.58/BRENE-v0.0.58.zip",
+      "changelog": "BRENE v0.0.58 - Supports SuSFS 2.2.0+\r\n\r\n- add: new toggle \"/system/lib64/libstagefright.so Spoofing\"\r\n- webui: add \"Device Model\" indicator\r\n- improve: spoof more props\r\n- improve: delete more props\r\n- add: new toggle \"Hide LineageOS Strings\"\r\n- refactor: Custom Uname Spoofing\r\n- webui: improve \"Device Model\" indicator\r\n- add: new toggle \"Max Saturation\"\r\n- bump: version to v0.0.58\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.57...v0.0.58",
+      "size": 116968,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785728776,
+      "version": "v0.0.57",
+      "versionCode": 57,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.57/BRENE-v0.0.57.zip",
+      "changelog": "BRENE v0.0.57 - Supports SuSFS 2.2.0+\r\n\r\n- improve: refactor repo\r\n- improve: Uname Spoofing and fix bugs\r\n- improve: Uname Spoofing again and try to fix bootloops\r\n- improve: module status using KSU APIs\r\n- fix: brene_generate_spoofed_uname not found\r\n- fix: change the method to get kernel version to prevent bootloops in Uname Spoofing\r\n- improve: also remove persistent props in \"Remove PIF Properties\"\r\n- add: new toggle \"LineageOS Sepolicy Traces Hiding\"\r\n- fix: module description does not update when we install a new update\r\n- bump: version to v0.0.57\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.56...v0.0.57",
+      "size": 116553,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785296846,
+      "version": "v0.0.56",
+      "versionCode": 56,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.56/BRENE-v0.0.56.zip",
+      "changelog": "BRENE v0.0.56 - Supports SuSFS 2.2.0\r\n\r\n- add: new toggle \"Hide SELinux modification\"\r\n- add: new toggle \"LineageOS Paths Hiding\"\r\n- add: new toggle \"Hide /system/addon.d Path\"\r\n- improve: execute \"Android Verified Boot Hash Spoofing\" after \"Android System Properties Spoofing\"\r\n- bump: version to v0.0.56\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.55...v0.0.56",
+      "size": 129928,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784312603,
+      "version": "v0.0.55",
+      "versionCode": 55,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.55/BRENE-v0.0.55.zip",
+      "changelog": "- improve: hide sys.oem_unlock_allowed detection on Android 16+\r\n- webui: minor improvements\r\n- add: new feature \"sus mount\"\r\n- webui: add \"Android Version\" and \"SuSFS Variant\" indicators\r\n- improve: move \"Android System Properties Spoofing\" to boot-completed.sh\r\n- disable: SuSFS version checks\r\n- bump: version to v0.0.55\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.54...v0.0.55",
+      "size": 129682,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783566735,
+      "version": "v0.0.54",
+      "versionCode": 54,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.54/BRENE-v0.0.54.zip",
+      "changelog": "BRENE v0.0.54 - Supports SuSFS 2.2.0\r\n\r\n- webui: add Custom ROM indicator\r\n- drop: \"/data/media/0\" paths hiding\r\n- improve: update resetprop usage with new flags\r\n- drop: old SuSFS patches support\r\n- add: new toggle \"Hide framework-res.apk\"\r\n- bump: version to v0.0.54\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.53...v0.0.54",
+      "size": 130305,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782606262,
+      "version": "v0.0.53",
+      "versionCode": 53,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.53/BRENE-v0.0.53.zip",
+      "changelog": "BRENE v0.0.53 - Support for SuSFS 2.1.0 & 2.2.0\r\n\r\n- webui: add recommendation for Specter module\r\n- improve: sync with upstream (resetprop Magisk-compatible system property tool)\r\n- improve: simplify \"Injections Hiding\" code\r\n- improve: hide additional .so files in \"Injections Hiding\"\r\n- improve: \"Remove Custom ROM Properties\" and \"Remove Play Integrity Fix Properties\" options\r\n- improve: \"SELinux Enforcing\" option\r\n- webui: open links directly on the browser\r\n- webui: improve ..5.u.S Status\r\n- improve: add additional custom ROM props\r\n- webui: improve swipe\r\n- bump: version to v0.0.53\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.52...v0.0.53",
+      "size": 130444,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782020109,
+      "version": "v0.0.52",
+      "versionCode": 52,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.52/BRENE.zip",
+      "changelog": "BRENE - A SuSFS/KernelSU module for SuSFS patched kernels\r\n\r\nBRENE v0.0.52 - Supports SuSFS 2.1.0 & 2.2.0\r\n\r\n- webui: add BreWheel recommendation\r\n- webui: add description for ..5.u.S Status\r\n- improve: \"/sdcard/Android/[data | media | obb]\" option and remove the experimental tag\r\n- add: hiding support for Neo Backup\r\n- update: README.md\r\n- add: new toggle \"Hide Suspicious PTYs\"\r\n- webui: add TEESimulator-RS recommendation\r\n- bump: version to v0.0.52\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.51...v0.0.52",
+      "size": 130441,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780712227,
+      "version": "v0.0.51",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.51/BRENE.zip",
+      "changelog": "BRENE v0.0.51 - Supports SuSFS 2.1.0\r\n\r\n- improve: README.md\r\n- optimize: Enhanced script security (#23)\r\n- add: a new toggle \"Umount Suspicious Mounts\"\r\n- webui: update descriptions\r\n- fix: rename correctly the name of CHANGELOG.md file\r\n- update: .gitignore\r\n- add: .vscode folder, settings.json file and set LF as default line ending in VSCode\r\n- add: .gitattributes file and set LF as default line ending\r\n- improve: ignore binaries in .gitattributes\r\n- fix: ignore .jpg binaries in .gitattributes\r\n- improve: normalize all the line endings\r\n- fix: remove \"..5.u.S\" and improve performance\r\n- fix: remove existence check for custom sus paths to support dynamic directories (#28)\r\n- improve: \"Non-standard /sdcard\" option and follow to upstream\r\n- fix: keep MIUI folder on MIUI/HyperOS to avoid recording failures (#30)\r\n- improve: \"/sdcard/Android/[data | media | obb]\" option and follow to upstream\r\n- improve: reuse \"rm -rf\" command\r\n- add: new section \"STATUS\"; improve: WebUI\r\n- add: new toggle \"Umount Suspicious Mounts 2B\"\r\n- webui: add experimental tag to \"/sdcard/Android/[data | media | obb]\" toggle\r\n- bump: version to v0.0.51\r\n\r\n## What's Changed\r\n* optimize: Enhanced script security by @helloworld2540 in https://github.com/rrr333nnn333/BRENE/pull/23\r\n* fix: remove existence check for custom sus paths to support dynamic directories by @Guxin12 in https://github.com/rrr333nnn333/BRENE/pull/28\r\n* fix: keep MIUI folder on MIUI/HyperOS to avoid recording failures by @Guxin12 in https://github.com/rrr333nnn333/BRENE/pull/30\r\n\r\n## New Contributors\r\n* @helloworld2540 made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/23\r\n* @Guxin12 made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/28\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.50...v0.0.51",
+      "size": 130029,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778960671,
+      "version": "v0.0.50",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.50/BRENE.zip",
+      "changelog": "BRENE v0.0.50 - Supports SuSFS 2.1.0\r\n\r\n- improve: WebUI, thanks to telegram user @dnascorpionofficial (code reference)\r\n- webui: improve swipe\r\n- improve: new section \"Paths Hiding\"\r\n- improve: new section \"Other Hiding\"\r\n- improve: new section \"Custom SuSFS Entries\"\r\n- webui: some improvements\r\n- improve: BRENE logs\r\n- Also cover halcyon props with \"Hide Custom ROM props\"\r\n- Merge pull request #22 from bitThrived/main\r\n- add: a new toggle \"BRENE Logs\"\r\n- drop: old SuSFS patches support\r\n\r\n## What's Changed\r\n* Also cover halcyon props with \"Hide Custom ROM props\" by @bitThrived in https://github.com/rrr333nnn333/BRENE/pull/22\r\n\r\n## New Contributors\r\n* @bitThrived made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/22\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.49...v0.0.50",
+      "size": 127448,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777085113,
+      "version": "v0.0.49",
+      "versionCode": 49,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.49/BRENE-v0.0.49.zip",
+      "changelog": "Supports SuSFS 2.1.0\r\n\r\n- add: a new toggle \"SU Compat\"\r\n- improve: unify the Non-standard /sdcard Paths Hiding toggles\r\n- remove: old Chinese WebUI\r\n- improve: unify the Injections Hiding toggles\r\n- webui: add a warning to \"SU Compat\" toggle; and a few improvements\r\n- release: v0.0.49\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.48...v0.0.49",
+      "size": 124556,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776039523,
+      "version": "v0.0.48",
+      "versionCode": 48,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.48/BRENE-v0.0.48.zip",
+      "changelog": "- improve: simplify the code to remove \"/sdcard/..5.u.S\"\r\n- refactor: customize.sh\r\n- refactor: post-fs-data.sh\r\n- refactor: post-mount.sh\r\n- refactor: service.sh\r\n- refactor: boot-completed.sh\r\n- update: uninstall.sh, utils.sh and script.js\r\n- update: .gitignore\r\n- improve: add \"#!/system/bin/sh\" and format code\r\n- improve: code quality, bug fixes, logs, format code, use \"#!/bin/bash\"\r\n- improve: sync with upstream (ksu_module_susfs)\r\n- improve: my implementation to remove \"..5.u.S\"\r\n- release: v0.0.48\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.47...v0.0.48",
+      "size": 127257,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775791666,
+      "version": "v0.0.47",
+      "versionCode": 47,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.47/BRENE-v0.0.47.zip",
+      "changelog": "- improve: update susfs binary\r\n- improve: use inotifyd to improve performance (\"/sdcard/..5.u.S\")\r\n- improve: use \"[[ ]]\" instead of \"[ ]\"\r\n- release: v0.0.47\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.46...v0.0.47",
+      "size": 126024,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775520636,
+      "version": "v0.0.46",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.46/BRENE-v0.0.46.zip",
+      "changelog": "- add: a new toggle \"Android System Properties Spoofing\"\r\n- improve: \"Remove Play Integrity Fix Props\" toggle\r\n- improve: update susfs binary\r\n- improve: Uname Spoofing\r\n- improve: remove \"/sdcard/..5.u.S\" automatically (attack vector)\r\n- release: v0.0.46\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.45...v0.0.46",
+      "size": 125762,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775263597,
+      "version": "v0.0.45",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.45/BRENE-v0.0.45.zip",
+      "changelog": "- webui: a few improvements\r\n- add: BRENE logs\r\n- release: v0.0.45\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.44...v0.0.45",
+      "size": 125033,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775060873,
+      "version": "v0.0.44",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.44/BRENE-v0.0.44.zip",
+      "changelog": "- webui: improve smoothness using async functions\r\n- webui: improve Chinese WebUI, thanks to Su XiaoMing @Saturday777G (Telegram user)\r\n- update: config.sh\r\n- webui: a few improvements\r\n- improve: module status\r\n- add: a symlink (ksu_susfs) to the susfs binary for compatibility\r\n- release: v0.0.44\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.43...v0.0.44",
+      "size": 124608,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774732652,
+      "version": "v0.0.43",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.43/BRENE-v0.0.43.zip",
+      "changelog": "- improve: move resetprop [-c|--compact] to boot-completed.sh\r\n- remove: old code (Hexpatch)\r\n- improve: sync with upstream (ksu_module_susfs)\r\n- webui: add repository links for BRENE and SuSFS titles\r\n- improve: use [ -e ] instead of [ -d ] [ -f ] and use \"source\" instead of \".\"\r\n- release: v0.0.43\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.42...v0.0.43",
+      "size": 124580,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774327284,
+      "version": "v0.0.42",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.42/BRENE-v0.0.42.zip",
+      "changelog": "- improve: symlink creation\r\n- improve: support resetprop [-c|--compact] (Compact property area memory)\r\n- webui: improve descriptions\r\n- remove: \"Rooted Apps Folders Hiding\" and \"Custom Recovery Folders Hiding\" toggles\r\n- add: hot install support\r\n- improve: symlink creation again\r\n- improve: sync with upstream (ksu_module_susfs)\r\n- improve: update susfs binary\r\n- release: v0.0.42\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.41...v0.0.42",
+      "size": 125237,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774151645,
+      "version": "v0.0.41",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.41/BRENE-v0.0.41.zip",
+      "changelog": "- webui: improve some descriptions\r\n- improve: Uname Spoofing\r\n- improve: move SuSFS logs toggle logic to post-fs-data mode (post-fs-data.sh)\r\n- release: v0.0.41\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.40...v0.0.41",
+      "size": 125131,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774052587,
+      "version": "v0.0.40",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.40/BRENE-v0.0.40.zip",
+      "changelog": "- remove: duplicate code\r\n- add: a symlink to the susfs binary for development\r\n- add: a new toggle \"Non-standard /sdcard Paths Hiding\"\r\n- add: a new toggle \"Non-standard /sdcard/Android Paths Hiding\"\r\n- webui: a few improvements; disable Simplified Chinese WebUI (It is outdated)\r\n- release: v0.0.40\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.39...v0.0.40",
+      "size": 125053,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773801800,
+      "version": "v0.0.39",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.39/BRENE-v0.0.39.zip",
+      "changelog": "- improve: Uname Spoofing, use the build date to spoof better\r\n- improve: sync with upstream (ksu_module_susfs)\r\n- release: v0.0.39\r\n\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.38...v0.0.39",
+      "size": 124678,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773610380,
+      "version": "v0.0.38",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.38/BRENE-v0.0.38.zip",
+      "changelog": "- breaking: minimal supported kernel is 32336 (update customize.sh)\r\n- improve: update susfs binary\r\n- improve: remove old SuSFS code\r\n- release: v0.0.38\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.37...v0.0.38",
+      "size": 124964,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773460948,
+      "version": "v0.0.37",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.37/BRENE-v0.0.37.zip",
+      "changelog": "- update: disable \"Hide /sdcard/Android/data Items\" toggle by default in config.sh\r\n- webui: add a new section \"Custom ROM\"\r\n- webui: add a new section \"Heavy Hiding Features\"\r\n- improve: use add_sus_path for \"Hide /sdcard/Android/data Items\" toggle\r\n- Revert \"fix: always enable kernel umount feature at boot\"\r\n- revert: \"webui: disable kernel umount\" manually\r\n- disable: all toggles in config.sh by default\r\n- release: v0.0.37\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.36...v0.0.37",
+      "size": 125071,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773277723,
+      "version": "v0.0.36",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.36/BRENE-v0.0.36.zip",
+      "changelog": "- improve: move prop spoofing to late_start service mode (service.sh)\r\n- improve: \"Hide /sdcard/Android/data Items\" toggle\r\n- revert: \"improve: use /storage/emulated/0 instead of /sdcard\" manually\r\n- improve: remove the use of add_sus_path and replace it with add_sus_path_loop\r\n- webui: update simplified_chinese_webui.html, Thanks to Telegram user @TaoMuYun\r\n- webui: add a dialog for \"Simplified Chinese WebUI\" toggle\r\n- release: v0.0.36\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.35...v0.0.36",
+      "size": 125059,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773110423,
+      "version": "v0.0.35",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.35/BRENE-v0.0.35.zip",
+      "changelog": "- add: a new toogle to remove \"Custom ROM\" props\r\n- Merge pull request #5 from KyokoDT/main\r\n- improve: update susfs binary\r\n- improve: use /storage/emulated/0 instead of /sdcard\r\n- fix: always enable kernel umount feature at boot\r\n- webui: disable kernel umount\r\n- webui: fix data loading issues\r\n- update: simplified_chinese_webui.html by Telegram user @huguang1995\r\n- release: v0.0.35\r\n\r\n## What's Changed\r\n* add: a new toggle to remove \"Custom ROM\" props by @KyokoDT in https://github.com/rrr333nnn333/BRENE/pull/5\r\n\r\n## New Contributors\r\n* @KyokoDT made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/5\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.34...v0.0.35",
+      "size": 124822,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772986519,
+      "version": "v0.0.34",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.34/BRENE-v0.0.34.zip",
+      "changelog": "- Revert \"disable: Kernel Umount by default\"\r\n- improve: use add_sus_path_loop for all /sdcard and /data/local/tmp paths again\r\n- update: simplified_chinese_webui.html Thanks to 胡 广 (Telegram user @huguang1995)\r\n- add: KernelFlasher folder path\r\n- add: a new toggle to remove \"Play Integrity Fix\" props\r\n- release: v0.0.34\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.33...v0.0.34",
+      "size": 123371,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772928514,
+      "version": "v0.0.33",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.33/BRENE-v0.0.33.zip",
+      "changelog": "- rename: ksu_susfs binary to susfs\r\n- add: a button to change to the Simplified Chinese WebUI\r\n- release: v0.0.33\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.32...v0.0.33",
+      "size": 123052,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772921184,
+      "version": "v0.0.32",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.32/BRENE-v0.0.32-Simplified-Chinese.zip",
+      "changelog": "BRENE v0.0.32 was built using the latest SuSFS patches\r\n\r\nReference: \r\n**kernel: More bug fixes for SUS_PATH**: https://gitlab.com/simonpunk/susfs4ksu/-/commit/8134c51524664c3b8d998772d22ea933068b7fc8\r\n**kernel: More improvements for SUS_PATH**: https://gitlab.com/simonpunk/susfs4ksu/-/commit/e9629adbf274c3270bdfcf7970c129256a77f248\r\n\r\nThanks to 胡 广 (Telegram user @huguang1995) for Simplified Chinese translation\r\n\r\nwebui: improve Verified Boot Hash Spoofing UI\r\nwebui: few changes\r\nimprove: add checks for SELinux config logic\r\nimprove: uname spoofing\r\nremove: uname spoofing 2\r\nremove: the use of add_sus_path_loop, it is broken currently\r\nadd: xinhao folder path\r\nwebui: fix padding inconsistency and re-add icons for md-switch\r\ndisable: Kernel Umount by default\r\nadd: rlgg folder path\r\nwebui: update rooted app folders\r\nwebui: fix enable/disable ksu modules toggles and new UI\r\nrelease: v0.0.32\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.31...v0.0.32",
+      "size": 120626,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772396070,
+      "version": "v0.0.31",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.31/BRENE-v0.0.31.zip",
+      "changelog": "* improve: use add_sus_path_loop for /sdcard/Android/data paths\r\n* webui: improvements\r\n* add: spoofing for ro.build.fingerprint prop\r\n* add: spoofing for SELinux props\r\n* release: v0.0.31\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.30...v0.0.31",
+      "size": 120519,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772247927,
+      "version": "v0.0.30",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.30/BRENE-v0.0.30.zip",
+      "changelog": "* add: a new toggle, \"SELinux\"\r\n* add: a new toggle, \"Spoof /proc/cmdline or /proc/bootconfig\"\r\n* release: v0.0.30\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.29...v0.0.30",
+      "size": 120434,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772156065,
+      "version": "v0.0.29",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.29/BRENE-v0.0.29.zip",
+      "changelog": "* webui: improve titles and descriptions\r\n* add: a new toggle, \"Wireless Debugging\"\r\n* improve: module status\r\n* release: v0.0.29\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.28...v0.0.29",
+      "size": 120068,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771551772,
+      "version": "v0.0.28",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.28/BRENE-v0.0.28.zip",
+      "changelog": "* webui: update descriptions; add a new section \"Android Settings\"; and others improvements\r\n* improve: use add_sus_path_loop for some paths in /sdcard\r\n* release: v0.0.28\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.27...v0.0.28",
+      "size": 120014,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771292344,
+      "version": "v0.0.27",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.27/BRENE-v0.0.27.zip",
+      "changelog": "* add: new toggles, Developer options and USB debugging\r\n* improve: update README.md\r\n* release: v0.0.27\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.26...v0.0.27",
+      "size": 119919,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770946044,
+      "version": "v0.0.26",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.26/BRENE.zip",
+      "changelog": "* add: a new option to set Verified Boot Hash manually\r\n* webui: a few changes\r\n* release: v0.0.26\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.25...v0.0.26",
+      "size": 119709,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770585340,
+      "version": "v0.0.25",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.25/BRENE-v0.0.25.zip",
+      "changelog": "* improve: use /data/media/0 instead of /sdcard to check if files are accessible in /sdcard\r\n* add: a new toggle hide injections\r\n* remove: hide font module injections and apk injections toggles\r\n* webui: update the description of the hide injections toggle\r\n* release: v0.0.25\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.24...v0.0.25",
+      "size": 119443,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770507410,
+      "version": "v0.0.24",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.24/BRENE-v0.0.24.zip",
+      "changelog": "* add: PitchBlack Recovery Project folder to hide it\r\n* improve: custom recovery descriptions\r\n* improve: Android System Properties spoofing logic\r\n* add: DataBackup folder path to hide it\r\n* improve: also hide otf files\r\n* release: v0.0.24\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.23...v0.0.24",
+      "size": 119576,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769975826,
+      "version": "v0.0.23",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.23/BRENE-v0.0.23.zip",
+      "changelog": "* webui: improvements and fixes\r\n* add: a new toggle, hide apk injections\r\n* release: v0.0.23\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.22...v0.0.23",
+      "size": 119414,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769890296,
+      "version": "v0.0.22",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.22/BRENE-v0.0.22.zip",
+      "changelog": "* webui: improve ui\r\n* webui: add a description for hide_sus_mnts_for_non_su_procs toggle\r\n* webui: fix hide_sus_mnts_for_non_su_procs description and remove \"Enable\" keyword of the kernel umount toggle\r\n* improve: hide all font file injections without hardcoding paths\r\n* improve: use both /sdcard and /storage/emulated/0\r\n* improve: hide some zygisk injections without hardcoding paths\r\n* webui: add and change some descriptions\r\n* release: v0.0.22\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.21...v0.0.22",
+      "size": 119285,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769399181,
+      "version": "v0.0.21",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.21/BRENE-v0.0.21.zip",
+      "changelog": "* improve: new module description and its update logic\r\n* webui: improvements\r\n* webui: add custom sus map/path/path loop\r\n* release: v0.0.21\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.20...v0.0.21",
+      "size": 118387,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769234542,
+      "version": "v0.0.20",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.20/BRENE-v0.0.20.zip",
+      "changelog": "* update: enable some configs by default in config.sh\r\n* improve: add descriptions for some toggles, and add fas-rs detections\r\n* release: v0.0.20\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.19...v0.0.20",
+      "size": 118194,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768958936,
+      "version": "v0.0.19",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.19/BRENE-v0.0.19.zip",
+      "changelog": "BREAKING UPDATE\r\n\r\nThis version of BRENE needs the following commit of the SuSFS patches to work perfectly.\r\n\r\nReference: [Refined and renamed hide_sus_mnts_for_all_procs to hide_sus_mnts_for_non_su_procs](https://gitlab.com/simonpunk/susfs4ksu/-/commit/4abb488c0aea9fb1f2b6db23ef0bce37a0be3ddd).\r\n\r\n[ReZygisk latest CI](https://t.me/rezygisk_ci) is the Zygisk recommended by me.\r\n\r\nSpecial Thanks to [KOWX712 (KOW)](https://github.com/KOWX712/)\r\nSpecial Thanks to [sidex15 (Sidex)](https://github.com/sidex15/)\r\nSpecial Thanks to [simonpunk (Simon)](https://gitlab.com/simonpunk/susfs4ksu/)\r\nSpecial Thanks to [ThePedroo (Pedro)](https://github.com/ThePedroo/)\r\nand Special Thanks to the entire root community.\r\n\r\n* add: hide_sus_mnts_for_non_su_procs and remove hide_sus_mnts_for_all_procs\r\n* release: v0.0.19\r\n\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.18...v0.0.19",
+      "size": 117956,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768738420,
+      "version": "v0.0.18",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.18/BRENE-v0.0.18.zip",
+      "changelog": "* remove: invalid paths\r\n* improve: hide_sus_mnts_for_all_procs to follow latest SUSFS patches\r\n* release: v0.0.18\r\n\r\nYou need to rebuild your kernel with latest SUSFS patches for better hiding results, thanks to [Simon](https://gitlab.com/simonpunk/susfs4ksu/) for the update the SUSFS patches.\r\n\r\nAnd you can use the latest [ReZygisk CI 452+](https://t.me/rezygisk_ci) for better hiding results.\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.17...v0.0.18",
+      "size": 118092,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768626460,
+      "version": "v0.0.17",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.17/BRENE-v0.0.17.zip",
+      "changelog": "* fix: custom uname\r\n* add: uname2 spoofing toggle\r\n* webui: improve custom uname text fields\r\n* webui: add message for custom sus map/path/path_loop\r\n* update: config.sh to disable some options by default to avoid bootloops and issues on new installations\r\n* release: v0.0.17\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.16...v0.0.17",
+      "size": 117818,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768524367,
+      "version": "v0.0.16",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.16/BRENE-v0.0.16.zip",
+      "changelog": "* improve: while loop logic\r\n* webui: some UI changes\r\n* add: ro.bootimage.build.tags prop\r\n* webui: fix enable/disable ksu modules buttons\r\n* release: v0.0.16\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.15...v0.0.16",
+      "size": 117628,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768362965,
+      "version": "v0.0.15",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.15/BRENE-v0.0.15.zip",
+      "changelog": "* improve: scripts performance and reliability\r\n* release: v0.0.15\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.14...v0.0.15",
+      "size": 117563,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768176418,
+      "version": "v0.0.14",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.14/BRENE-v0.0.14.zip",
+      "changelog": "* webui: add small corner to list item\r\n* webui: improve tablet ui\r\n* change: \"/sdcard\" to \"/storage/emulated/0\"\r\n* improve: scripts performance\r\n* update: config.sh\r\n* release: v0.0.14\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.13...v0.0.14",
+      "size": 117526,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767946881,
+      "version": "v0.0.13",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.13/BRENE-v0.0.13.zip",
+      "changelog": "* disable: outdated modules checks\r\n* webui: expressive\r\n* webui: simplify js, reduce use of eventlistener\r\n* Merge pull request #3 from KOWX712/expressive\r\n* optimize: simplify code\r\n* Merge pull request #4 from KOWX712/opt\r\n* add: KOWX712 as a co-author\r\n* webui: change \"Settings\" to \"KernelSU Settings\"\r\n* webui: move AVC Log toggle to Spoofing section\r\n* webui: remove switch icons\r\n* add: custom sus map/path/path_loop, WebUI soon\r\n* release: v0.0.13\r\n* Special thanks to KOWX712 for the new WebUI\r\n\r\n\r\n## What's Changed\r\n* webui: expressive by @KOWX712 in https://github.com/rrr333nnn333/BRENE/pull/3\r\n* optimize: simplify code by @KOWX712 in https://github.com/rrr333nnn333/BRENE/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.12...v0.0.13",
+      "size": 117382,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767817305,
+      "version": "v0.0.12",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.12/BRENE-v0.0.12.zip",
+      "changelog": "* improve: WebUI\r\n* add: custom uname spoofing and WebUI changes\r\n* release: v0.0.12\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.11...v0.0.12",
+      "size": 115243,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767660544,
+      "version": "v0.0.11",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.11/BRENE-v0.0.11.zip",
+      "changelog": "## What's Changed\r\n* webui: tidy up by @KOWX712 in https://github.com/rrr333nnn333/BRENE/pull/1\r\n* webui: assets kernelsu,js\r\n* webui: assets mwc.js\r\n* webui: tidy up\r\n* Merge pull request #1 from KOWX712/webui\r\n* improve: customize.sh for new configs in config.sh\r\n* improve: add a new installation message\r\n* add: kernel umount toggle and some WebUI changes\r\n* release: v0.0.11\r\n\r\n## New Contributors\r\n* @KOWX712 made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/1\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.10...v0.0.11",
+      "size": 114629,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767487770,
+      "version": "v0.0.10",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.10/BRENE-v0.0.10.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.9...v0.0.10",
+      "size": 178457,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767396535,
+      "version": "v0.0.9",
+      "versionCode": 9,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.9/BRENE-v0.0.9.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.7.1...v0.0.9",
+      "size": 177661,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767232157,
+      "version": "v0.0.8",
+      "versionCode": 8,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.8/BRENE-v0.0.8.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.7...v0.0.8",
+      "size": 177163,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766953065,
+      "version": "v0.0.7.1",
+      "versionCode": 71,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.7.1/BRENE-v0.0.7.1.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.7...v0.0.7.1",
+      "size": 27802,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766901792,
+      "version": "v0.0.7",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.7/BRENE-v0.0.7.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.6...v0.0.7",
+      "size": 27780,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766825971,
+      "version": "v0.0.6",
+      "versionCode": 6,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.6/BRENE-v0.0.6.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.5.1...v0.0.6",
+      "size": 27723,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766702508,
+      "version": "v0.0.5.1",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.5.1/BRENE-v0.0.5.1.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.5...v0.0.5.1",
+      "size": 27786,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766698693,
+      "version": "v0.0.5",
+      "versionCode": 5,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.5/BRENE-v0.0.5.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.4...v0.0.5",
+      "size": 27765,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766511972,
+      "version": "v0.0.4",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.4/BRENE.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.3...v0.0.4",
+      "size": 27443,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766445278,
+      "version": "v0.0.3",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.3/BRENE.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.2...v0.0.3",
+      "size": 27386,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766272566,
+      "version": "v0.0.2",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.2/BRENE.zip",
+      "changelog": "**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.1...v0.0.2",
+      "size": 27237,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766200304,
+      "version": "v0.0.1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.1/BRENE.zip",
       "changelog": "",
-      "size": 0,
+      "size": 27202,
       "prerelease": false
     }
   ],

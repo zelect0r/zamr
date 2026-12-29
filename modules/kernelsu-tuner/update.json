@@ -1,18 +1,206 @@
 {
   "id": "kernelsu-tuner",
-  "timestamp": 1798552255.3600752,
+  "timestamp": 1797137165.0,
   "versions": [
     {
       "timestamp": 1797137165,
       "version": "v3.6.2",
-      "versionCode": 362,
+      "versionCode": 30062,
       "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.2/KernelSU-Tuner-30062-v3.6.2.zip",
-      "sha256": "ab1418d3deb03a2000ed832d5ea17bdb85360510c7bca22b44ad4cc98ee3bdc7",
-      "changelog": "",
-      "size": 0,
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe `tr` you saw comes from `wipeshield.sh`. It converts the NUL separators in `/proc/<pid>/cmdline` to spaces so the command line can be matched. PPID 5779 is the shield loop.\n\nThe problem: if the target process is exiting while we read its `cmdline`, the read can end without returning EOF. `tr` then sits there waiting forever, and it is never reaped.\n\nFixed by putting the call behind `timeout 2`. If the read does not finish in two seconds it is killed, so nothing accumulates. On kernels without `timeout` it falls back to the previous behaviour.\n\nAlso worth knowing: `wipeshield` only reads a process command line after matching its name against the list of shells and destructive tools. It does not walk every process.\n\nversionCode 30062.",
+      "size": 108380,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796734529,
+      "version": "v3.6.1",
+      "versionCode": 361,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.1/KernelSU-Tuner-30061-v3.6.1.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nReading kernel nodes no longer spawns processes.\n\n`read1()`, `bk_save()`, `restore_pattern()` and the two spots in `display.sh` all used `head -n 1 | tr -d`. Each call forked two processes. They now use the shell builtin `read`, which forks nothing.\n\nWhy it matters: if a node blocks on read, `head` hangs and the `tr` on the other end of the pipe becomes an orphan, sitting in the background. With a profile apply touching dozens of nodes, and `restore_pattern` walking the whole backup list on every apply, those add up.\n\n`wipeshield` also got cheaper. It reads `/proc/<pid>/comm` first with the builtin and only looks at the full command line for shells and the commands it actually cares about. Measured at 816 processes, the number of command lines read per pass dropped from 816 to 7. Its interval is 30 seconds now.\n\nIf you already have orphaned processes, a reboot is needed to clear them.\n\nversionCode 30061.",
+      "size": 108142,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794271059,
+      "version": "v3.6.0",
+      "versionCode": 360,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.0/KernelSU-Tuner-30060-v3.6.0.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe white flash on opening the WebUI. It was two things stacked.\n\nThe `html` element had no background colour, only `body` did. Until `body` renders, the WebView paints the root element, which defaults to white. That is the flash you see. `html` now uses the same dark colour as `body`, and `color-scheme: dark` is set so form controls and scrollbars follow.\n\n`theme-color` is set too, which the WebView uses for its own loading surface.\n\nThe language redirect was worse. It lived in the script at the end of `body`, so if you had picked English before, opening the WebUI would fully load the Chinese page first, then jump to the English one. Two loads, two flashes. It is in `head` now and uses `location.replace`, so only one page loads and no extra history entry is created.\n\nAlso the first `load()` call now runs in `setTimeout(..., 0)`, so the browser paints the interface before doing any of the shell round-trips.\n\nExpect it to still take a moment to open. That is the manager creating the WebView and injecting the bridge, which the module cannot shorten. What is gone is the white part.\n\nversionCode 30060.",
+      "size": 107758,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794200713,
+      "version": "v3.5.9",
+      "versionCode": 359,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.9/KernelSU-Tuner-30059-v3.5.9.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe log showed the profile being applied three times on every boot:\n\n```\n13:45:23 已应用预设: balanced\n13:45:23 initrc 服务已应用预设 balanced\n13:45:24 已应用预设: balanced\n13:45:36 已应用预设: balanced\n```\n\n`initrc` applies once, `service.sh` applies again, and `appwatch` applies a third time on its first poll because it started with an empty `last` and saw a change.\n\nEach apply walks a few dozen nodes. Three of them back to back is a noticeable chunk of the startup lag, and the third one lands half a minute after boot, which is exactly when things feel worst.\n\nChanges:\n- a marker keyed by `/proc/sys/kernel/random/boot_id`, so only the first caller applies and the rest skip. Whatever starts first wins; order does not matter.\n- `appwatch` seeds `last` with the current base profile instead of an empty string, so startup no longer triggers a redundant apply.\n- `post-fs-data` removes the previous boot's marker.\n\nVerified: same boot id applies once then skips, a new boot id applies again.\n\nversionCode 30059.",
+      "size": 107307,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794200242,
+      "version": "v3.5.8",
+      "versionCode": 358,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.8/KernelSU-Tuner-30058-v3.5.8.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThis is the actual cause of the lag. The IO scheduler I changed last release was a real problem, but not the main one.\n\n`initrc` starts `KernelSU-Tuner_watch` with `appwatch.sh run` directly, which skips the switch check that lives in the `start` branch. So with `APPWATCH=0` the foreground polling kept running anyway. You can see it in the log you sent:\n\n```\n13:45:31 启动\n13:45:36 默认 -> balanced\n13:51:11 默认 -> performance\n```\n\nThat is the appwatch loop, while the switch was off.\n\nWhat it does every 3 seconds is `dumpsys activity activities`. That is one of the heaviest commands in Android and it holds the ActivityManager lock while it builds its output. The back gesture, launching WeChat, opening the WebUI all need that same lock, so everything waits a beat and then continues, over and over.\n\nFixes:\n- `run_loop` checks the switch itself now and exits immediately when it is off, so it cannot be started around the check any more.\n- the poll interval went from 3 seconds to 10.\n- `fg_pkg` tries `dumpsys window` first, which is far smaller. It only falls back to `dumpsys activity activities` if that returns nothing.\n\nAfter installing, reboot. The old polling process belongs to the previous version and only goes away on restart.\n\nversionCode 30058.",
+      "size": 106875,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794191879,
+      "version": "v3.5.7",
+      "versionCode": 357,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.7/KernelSU-Tuner-30057-v3.5.7.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThe IO scheduler was the main cause. Samsung ships `ssg` as the default scheduler on this device, and the module replaced it with `none`. Every block IO goes through that scheduler, so changing it makes everything feel one beat slower: back gesture, opening a chat, even loading the WebUI.\n\nThe scheduler is only replaced now if the current one is `cfq` or `deadline`, both old and long past their best. Vendor schedulers (`ssg`, `none`, `mq-deadline`, `bfq`, `kyber`) are left alone.\n\nEach apply also restores the recorded original first, then decides whether to change anything. That means simply installing this and applying once puts `ssg` back for you; no manual revert needed.\n\nAlso in this build:\n- `read_ahead_kb` dropped a lot: 128 power save, 256 balanced, 512 performance, 1024 gaming. It used to write 2048 on performance, against a stock value of 128. Over-reading hurts random IO more than it helps.\n- performance and gaming keep `walt` if the kernel has it, instead of forcing `performance`. Samsung defaults to `walt`; forcing `performance` just builds heat and gets throttled later.\n- turning a switch off now actually restores the node. `CPU_GOV`, `CPU_FREQ`, `IO_SCHED` and `READ_AHEAD` restore their recorded originals when disabled. Before, disabling only stopped future writes, so anything already changed stayed changed, which is why flipping switches did nothing.\n\nversionCode 30057.",
+      "size": 106441,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794116354,
+      "version": "v3.5.6",
+      "versionCode": 356,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.6/KernelSU-Tuner-30056-v3.5.6.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nTwo things were making the S25 Ultra slow.\n\nFirst, the balanced profile replaced the CPU governor. Samsung ships `performance` as the governor, and the balanced candidate list started with `schedutil`, so applying the balanced profile quietly downgraded the whole device. Balanced no longer touches the governor at all. Powersave still switches it, and performance/gaming still set `performance`.\n\nSecond, the IO tuning walked every entry under `/sys/block`. On this device that is 160 `loop` devices plus a couple of dozen `dm-*` mappings, so every apply wrote close to four hundred nodes. It now skips `loop`, `dm`, `ram`, `zram` and `sr`, and only touches real storage.\n\nVerified against a mock of the S25 Ultra layout: after applying balanced, both clusters keep `performance` and their original frequency range.\n\nIf you already have it installed, either uninstall and reinstall cleanly, or run `tuner.sh revert` first so the old governor value goes back.\n\nversionCode 30056.",
+      "size": 105733,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794047342,
+      "version": "v3.5.5",
+      "versionCode": 355,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.5/KernelSU-Tuner-30055-v3.5.5.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThree switches were writing to the system even when turned off.\n\nThe thermal unlock switch, while off, forced every `thermal_zone` to `enabled`. That means each apply re-armed all the throttling limits even though you never asked for the unlock. It leaves them alone now.\n\nSame pattern for the IPv6 switch: while off, it set `disable_ipv6=0` on every interface. On a network where IPv6 does not actually work, the system tries it first and waits for the timeout before falling back, which makes things slower. It does nothing now, and the uninstall script behaves the same way.\n\nThe DNS preset pointed the system private DNS at `dns.google` on the performance profile. That does not resolve in China. It uses `opportunistic` now: encrypted when the network offers it, otherwise the carrier DNS, and it cannot break connectivity. Balanced and powersave stop touching that setting entirely; before they would turn off a private DNS you configured yourself.\n\nversionCode 30055.",
+      "size": 105451,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794046617,
+      "version": "v3.5.4",
+      "versionCode": 354,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.4/KernelSU-Tuner-30054-v3.5.4.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThis fixes the slowdown reported on the Galaxy S25 Ultra, and it was my bug.\n\nThe frequency floor and ceiling were taken from the first and last entry of the kernel's frequency table. That assumes the table is sorted ascending. On kernels that list frequencies from high to low, max and min came out reversed, and every core ended up pinned to the lowest step. Reading the list is now order-independent: the real minimum and maximum are compared directly.\n\nRunning the same code against a descending table now gives min 800 MHz / max 1.8 GHz instead of 300 MHz for both.\n\nAlso in this build:\n- `walt` and `sugov_ext` added to the governor candidates. Qualcomm and Samsung kernels expose those, so the CPU governor switch was silently doing nothing there.\n- `watermark_scale_factor` lowered from 150 to 100. 150 makes the kernel start reclaiming with plenty of memory still free.\n- boot TRIM is off by default now. On large flash fstrim saturates IO for a minute or two after boot.\n- balanced no longer caps the GPU performance level at half.\n- removed three functions that were defined twice in `tuner.sh`, plus a duplicated frequency block.\n\nIf you are on 3.5.3 or older and your device feels slow, uninstall and reboot, then install this. Do not overwrite while the old config is still applying.\n\nversionCode 30054.",
+      "size": 105059,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794039853,
+      "version": "v3.5.3",
+      "versionCode": 353,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.3/KernelSU-Tuner-30053-v3.5.3.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nSecurity work this release.\n\nCustom parameters could write to a handful of nodes that either kill the device or run arbitrary code: `/proc/sysrq-trigger`, `/proc/sys/kernel/core_pattern`, `/proc/sys/kernel/modprobe`, `/proc/sys/kernel/hotplug`, `/sys/kernel/uevent_helper`, and the raw memory devices. Those are refused now.\n\nThe wipe guard missed several ways to erase a device: `blkdiscard`, `sgdisk --zap`, `mke2fs`, `fdisk`, `parted`, and `dd` aimed at `/dev/mmcblk` or `/dev/nvme`. A path containing `..` could also slip past the allowlist. All covered now.\n\nBackup import copied config values straight in, newlines included, so a crafted file could append extra keys to `config.conf`. Newlines are flattened to spaces now.\n\n`appwatch.sh set` did not validate its arguments, so a package name containing `|` corrupted the rules file. It checks both the package name and the preset name now.\n\nTwo places in the WebUI read a value back out of a DOM attribute and pasted it into a shell command without quoting. Both are escaped now.\n\nversionCode 30053.",
+      "size": 104741,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794038512,
+      "version": "v3.5.2",
+      "versionCode": 352,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.2/KernelSU-Tuner-30052-v3.5.2.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nConfig writes are atomic now. Four scripts still used `sed -i` followed by an append, which leaves a half-written `config.conf` if the write is interrupted. They all go through a temp file and a rename now.\n\nUser input reaching the shell is escaped. The custom parameter, backup import, preset name and per-app fields used to be wrapped in bare single quotes, so a value containing a quote broke the command. Input is escaped properly now.\n\n`tuner.sh` and `cfg.sh` shared the same lock directory, so running both could stall one for up to 150 seconds. `cfg.sh` uses its own lock now.\n\nversionCode 30052.",
+      "size": 104021,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794032147,
+      "version": "v3.5.1",
+      "versionCode": 351,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.1/KernelSU-Tuner-30051-v3.5.1.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nFour of the daemons could not actually be turned off. `autopilot`, `guard`, `appwatch` and `wipeshield` all started unconditionally when asked, and the watchdog asks every five minutes. So turning one off in the WebUI lasted until the next watchdog pass. Each one now checks its own switch first and refuses to start when it is disabled.\n\nThe watchdog also looked for `wipeshield.pid` while the script writes `shield.pid`, so it never saw the wipe guard as running. That is mapped now.\n\nThe language button stored your choice but nothing ever read it back. Both interfaces now check it on load, so picking English actually sticks.\n\nThe released zip was missing `module.yaml`, the icons, both READMEs, the license and the changelog. That was true of every release since 3.1.0. It now contains the full tree, which also means the GPL text ships with the binary.\n\nversionCode 30051.",
+      "size": 103259,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794030223,
+      "version": "v3.5.0",
+      "versionCode": 350,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.0/KernelSU-Tuner-30050-v3.5.0.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\n**The WebUI is bilingual now.** There is a switch button in the top right corner of both interfaces, next to the title. It swaps between Chinese and English and remembers your choice.\n\nThe English interface is `webroot/index.en.html`. It came from PR #4 by FlukyLizard and is used exactly as submitted, no edits. The Chinese one stays at `webroot/index.html`, which is still what the manager opens by default.\n\nBoth are fully self-contained. Switching reloads the page, so nothing is left half-translated.\n\n**Not covered yet:** the shell scripts in `bin/` still write Chinese into logs and command output, so those lines show Chinese in the English interface too. Same for the one-line description in `module.prop` that the manager displays. PR #4 already pointed this out.\n\n**Also in this release**\n- removed the duplicated LMK and ZRAM rows from the performance tab\n- fixed the missing indentation on the last tab entry\n\nversionCode 30050.",
+      "size": 68732,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792972975,
+      "version": "v3.4.2",
+      "versionCode": 342,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.4.2/KernelSU-Tuner-30042-v3.4.2.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\r\n\r\nversionCode 30042.",
+      "size": 53029,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791888728,
+      "version": "v3.4.1",
+      "versionCode": 341,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.4.1/KernelSU-Tuner-30041-v3.4.1.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\n**This fixes the WebUI not loading.** In 3.4.0 the string assigned to the wipe-protection command display was split across three lines. That is not valid JavaScript, so the entire script failed to parse and the interface never appeared. The newline is escaped now.\n\n**Also corrected.** The duplicate cleanup in 3.4.0 went too far: it removed the only copy of the kernel-extension and watchdog script block, which left those nine switches unrendered and six buttons dead. It also took out the live-monitor pane opening tag and the dry-run card. The script block is back, the live monitor is its own pane again, and the dry-run card with its button is restored.\n\n**Still removed:** the two genuinely duplicated rows (`CPU_FREQ`, `zoneRow`) and one copy each of the kernel-extension and watchdog cards.\n\n**Verified with** `node --check` on the extracted script, a headless run of the whole script against a DOM stub with no runtime errors, and a pass confirming all 124 ids the script references exist and all 43 buttons have listeners.\n\nEverything else is unchanged from 3.4.0.",
+      "size": 53024,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791732989,
+      "version": "v3.4.0",
+      "versionCode": 340,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.4.0/KernelSU-Tuner-30040-v3.4.0.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\n**Kernel extensions.** A new `kernel.sh` covers the areas this module had not touched: devfreq bus and memory-controller clocks, KSM deduplication, transparent hugepages, `schedtune` boost, the full three-value TCP buffers, touch boost, and the filesystem ceilings (inotify, file-max, nr_open). Each section has its own switch and all of them are off by default.\n\n**Config versioning.** Config writes now go through a temp file and an atomic rename rather than `sed -i`, so an interrupted write can no longer leave a half-written file. There is a `SCHEMA` field and a migration path that fills in new keys on existing installs without disturbing what is already set.\n\n**SELinux.** The module now ships `sepolicy.rule` with 184 rules covering the nodes it writes. Previously some writes could be silently blocked on enforcing devices.\n\n**Watchdog.** `watchdog.sh` checks autopilot, guard, appwatch and wipeshield every five minutes and restarts anything that died. They used to fail silently.\n\n**Also**\n- periodic TRIM, interval in days\n- switch to powersave automatically below a battery level you choose\n- dry run now reports what the kernel extensions would change\n- WebUI: kernel extension switches, watchdog controls, devfreq listing\n\n**Fixed**\n- safe mode appended `SAFEGUARD=0` to the config, creating a duplicate key. It rewrites in place now\n- the boot-failure counter was left as an empty file when cleared\n\nEverything from earlier versions is unchanged.",
+      "size": 53132,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791723539,
+      "version": "v3.3.0",
+      "versionCode": 330,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.3.0/KernelSU-Tuner-30030-v3.3.0.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\n**License** - the repo now carries the GPL-3.0 text that module.yaml was already claiming.\n\n**Custom presets** - save your own named profile on top of one of the four built-ins. Names are validated, and you cannot shadow a built-in.\n\n**Per-app parameters** - a node and value can be bound to a package and written only while that package is in the foreground. Range checking applies. Useful for capping one game's clocks without slowing everything else.\n\n**Dry-run preview** - before applying anything, ask what would change. It prints every node with its current and target value and writes nothing at all.\n\n**Also in this build**\n- CHANGELOG.md covering every release so far\n- English readme, linked from the Chinese one\n- a tools tab in the WebUI for backup, presets, per-app parameters and the preview, 9 tabs total\n\n**Fixed**\n- app-revert silently restored nothing: it looked up backups by the unprefixed path while the writer stored them with the KSU_SYS prefix\n- the per-app code was initially inserted inside another function and broke the script; custom.sh was rewritten with all functions at top level\n\nEverything from earlier versions is unchanged: four profiles, adaptive switching, charge limiting, app standby management, custom parameters, display tuning, boot-failure rollback, wipe protection and config export/import.",
+      "size": 44390,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791722413,
+      "version": "v3.2.0",
+      "versionCode": 320,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.2.0/KernelSU-Tuner-30020-v3.2.0.zip",
+      "changelog": "Install through the KernelSU manager under Modules - Install from storage, then reboot.\n\nThis build is mostly about the things that were missing rather than new switches on top of old ones.\n\n**Config export and import** - everything you have configured (options, per-app rules, custom parameters, whitelist) goes into one JSON file on your storage. Import merges rather than replaces, so keys the backup does not contain are left alone. Useful when moving to a new device or sharing a setup.\n\n**CPU frequency limits** - the profiles used to change the governor and nothing else. They now set scaling_max_freq and scaling_min_freq too, snapped to frequencies your kernel actually advertises. Ranges are 10-45 percent for powersave up to 60-100 for gaming.\n\n**Range checking for custom parameters** - if a node has min and max files next to it, a value outside that range is refused before it is ever written. There is a force option if you know what you are doing.\n\n**LMK and memory pressure** - min_free_kbytes scaled by installed RAM, lowmemorykiller minfree per profile, watermark tuning. This is usually the real reason background apps get killed, and it was not covered before.\n\n**ZRAM sizing** - if zram0 has no size yet it gets 75 percent of RAM, with mkswap and swapon. Existing sizes are left alone.\n\n**Thermal zone selection** - unlocking thermal no longer disables every zone blindly. You choose which ones, cpu and gpu by default. A new zones command lists every zone with its type, mode and temperature.\n\n**Autopilot** - follows the system battery saver and can force a profile during a time window, including windows that cross midnight.\n\nEverything from earlier versions is still there: four profiles, adaptive switching, charge limiting, app standby management, per-app policies, display tuning, boot-failure rollback, wipe protection and the WebUI, now with 8 tabs.",
+      "size": 41138,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791718961,
+      "version": "v3.1.0",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.1.0/KernelSU-Tuner-30010-v3.1.0.zip",
+      "changelog": "Drop the zip into the KernelSU manager under Modules - Install from storage, then reboot.\n\nNew in this build:\n\n**CPU frequency limits** - profiles now set scaling_max_freq and scaling_min_freq, not just the governor. The range is picked from the frequencies your kernel actually exposes, so nothing is hardcoded. Toggle with the CPU 频率上下限 switch.\n\n**Boot-failure rollback** - the module counts boots. If the system does not come up three times in a row, it rolls back every kernel and custom parameter it changed, writes the disable flag and turns itself off. This is what protects you when a custom parameter turns out to be wrong.\n\n**Wipe protection** - a new guard with three modes:\n- 增强模式: kills the process the moment a wipe command is seen\n- 普通模式: pauses and asks you first, through the WebUI\n- 不防护: logs only\n\nIt watches running processes and boot scripts for rm -rf on system paths, mkfs, dd to block devices, fastboot wipe/erase/format and shred. Temporary paths such as /tmp, /cache and /data/local/tmp are deliberately left alone.\n\nAlso: updateJson is now set, so the manager can tell you about new versions.\n\nEverything from before is unchanged: four profiles, adaptive switching, charge limiting, app standby management, per-app policies, custom parameters, display tuning, initrc services and the WebUI.",
+      "size": 36076,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791708335,
+      "version": "v3.0.3",
+      "versionCode": 303,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.0.3/KernelSU-Tuner-30003-v3.0.3.zip",
+      "changelog": "Drop the zip into the KernelSU manager under Modules - Install from storage, then reboot.\n\n**If you had v3.0.2 installed, uninstall it first.** The module id changed from `ksu_tuner` to\n`KernelSU-Tuner` to match the registered id, so the manager treats them as two different modules.\n\nWhat changed in this build:\n\n- `module.prop` and `module.yaml` now use `id=KernelSU-Tuner`, matching the registered id\n- module paths follow the id, so the module now lives at `/data/adb/modules/KernelSU-Tuner`\n- the initrc file and its service names were renamed to match\n- the runtime data directory intentionally stays at `/data/adb/ksu_tuner` so existing configuration survives\n\nEverything else is unchanged from v3.0.2:\n\n- Four profiles (powersave / balanced / performance / gaming) driving CPU governor, GPU levels, IO scheduler and readahead, VM tunables, network stack, DNS and ZRAM compression\n- Adaptive switching based on temperature, screen state and charging, with hysteresis\n- Charge limiting with automatic resume\n- App Standby Bucket management with a per-app whitelist\n- Per-app profiles driven by whichever app is in the foreground\n- Custom sysfs and proc parameter editor, every change backed up first\n- Refresh rate and touch sampling tuning\n- initrc services\n- WebUI console, no external dependencies",
+      "size": 31324,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791707134,
+      "version": "v3.0.2",
+      "versionCode": 302,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.0.2/KernelSU-Tuner-30002-v3.0.2.zip",
+      "changelog": "Drop the zip into the KernelSU manager under Modules - Install from storage, then reboot.\n\nImmutable build. Release immutability is enabled on this repository, so this release and its asset cannot be modified or replaced afterwards.\n\nSame contents as v3.0.0, with versionCode bumped to 30002 so this build is picked up as the current one.\n\nWhat is in it:\n\n- Four profiles (powersave / balanced / performance / gaming) driving CPU governor, GPU levels, IO scheduler and readahead, VM tunables, network stack, DNS and ZRAM compression\n- Adaptive switching based on temperature, screen state and charging, with hysteresis so it does not flap around the threshold\n- Charge limiting with automatic resume\n- App Standby Bucket management with a per-app whitelist\n- Per-app profiles driven by whichever app is in the foreground\n- Custom sysfs and proc parameter editor, every change backed up first\n- Refresh rate and touch sampling tuning\n- initrc services so tuning is applied before service.sh would run\n- WebUI console, no external dependencies\n\nTested on a Snapdragon 8 Gen 2 device running a 5.10 GKI kernel.",
+      "size": 31264,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791706133,
+      "version": "v3.0.0",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.0.0/KernelSU-Tuner-v3.0.0.zip",
+      "changelog": "First public build.\n\nDrop the zip into the KernelSU manager under Modules - Install from storage, then reboot.\n\nWhat is in it:\n\n- Four profiles (powersave / balanced / performance / gaming) driving CPU governor, GPU levels, IO scheduler and readahead, VM tunables, network stack, DNS and ZRAM compression\n- Adaptive switching based on temperature, screen state and charging, with hysteresis so it does not flap around the threshold\n- Charge limiting with automatic resume\n- App Standby Bucket management with a per-app whitelist\n- Per-app profiles driven by whichever app is in the foreground\n- Custom sysfs and proc parameter editor, every change backed up first\n- Refresh rate and touch sampling tuning\n- initrc services so tuning is applied before service.sh would run\n- WebUI console, no external dependencies\n\nTested on a Snapdragon 8 Gen 2 device running a 5.10 GKI kernel.",
+      "size": 31264,
       "prerelease": false
     }
   ],
   "version": "v3.6.2",
-  "versionCode": 362
+  "versionCode": 30062
 }

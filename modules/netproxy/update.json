@@ -1,18 +1,665 @@
 {
   "id": "netproxy",
-  "timestamp": 1798552255.3600752,
+  "timestamp": 1798526760.0,
   "versions": [
     {
       "timestamp": 1798526760,
       "version": "v9.2.6",
-      "versionCode": 926,
-      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.6/NetProxy_v9.2.6_1350_android_arm64.zip",
-      "sha256": "9cd0925f34c8f88f83a9f31e2bc4f31946b0f5a7adb6b8a017d456d119daa4a8",
-      "changelog": "",
-      "size": 0,
+      "versionCode": 1350,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.6/NetProxy_v9.2.6_1350_android_arm64_lite.zip",
+      "changelog": "## 版本 9.2.6\n\n### 管理器\n\n- Android、Windows、Linux 和 Web 面板统一升级至 Miuix `0.9.5-rc07`。更新导航栏和设置页图标，为「内核配置」各分区配上独立图标，修正策略组展开、收起和 JSON 编辑器查找的方向箭头。\n- 在「设置 → 外观」中，可通过带色块的下拉菜单选择强调色，直接拖动滑块调整界面缩放比例。\n- 统一请求详情、流量统计详情和 Tailscale 设备详情等面板的玻璃卡片样式。「关于」页保留彩色背景，移除链接卡片的额外模糊处理。\n- 修正「设置」等主页面滚到底时，最后一张卡片与悬浮导航栏之间留白过大的问题。为订阅详情的操作按钮、编辑订阅和策略组时的保存状态添加过渡动画。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 21390184,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798429605,
+      "version": "v9.2.5",
+      "versionCode": 925,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.5/NetProxy_v9.2.5_1346_android_arm64.zip",
+      "changelog": "## 版本 9.2.5\n\n### 节点与入站\n\n- 更新 sing-box 至 `v1.15.0-beta.6-reF1nd.1`。导入 Clash 格式的 AnyTLS 节点时，现可保留 `client-metadata`，并按秒读取空闲会话检查间隔和超时时间。已受影响的节点请在升级后刷新订阅或重新导入原文件。\n- **全新安装或重置入站设置时，TUN 和 eBPF 默认接管 IPv6。覆盖升级保留已有设置。** eBPF 的本机和共享网络均采用此默认值，共享网络仍需手动启用。DNS 解析策略默认仍为「仅 IPv4」。\n\n### 仪表盘与请求\n\n- CPU 占用率随仪表盘首批数据一起显示。实时网速、服务运行时长和订阅是否过期均由被管理设备计算，避免客户端时钟差异影响显示。\n- 修复 Android 和桌面端切换页面后「请求」可能一直加载，以及新请求卡片遮挡顶栏的问题。切回前台等待重连时，详情和「断开连接」按钮保持原样；确认连接关闭后只隐藏按钮。\n- 修复列表变短或跳回顶部后，标题已展开但顶栏按钮仍显示玻璃背景的问题。\n\n### 升级提示\n\n- **使用在线面板或远程管理时，请先将被管理设备升级到 9.2.5。** 服务状态和流量事件改用 `cpu_percent`，移除 `process_cpu_ticks`、`system_cpu_ticks` 和 `cpu_count`。第三方客户端请按[实时事件文档](https://www.netproxy.store/api/events#合并快照)更新。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 24282389,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798395970,
+      "version": "v9.2.4",
+      "versionCode": 924,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.4/NetProxy_v9.2.4_1336_android_arm64_lite.zip",
+      "changelog": "## 版本 9.2.4\n\n### 节点与策略组\n\n- 修复 Hysteria 和 Hysteria2 节点仅填写端口跳跃范围（`server_ports`）时无法导入或保存的问题。无需再额外填写固定端口，节点列表和分享链接也不再显示端口 `0`。\n- 编辑策略组时，一次读取出站、端点和资源配置，减少重复请求。**使用在线面板或远程管理旧版设备时，请先将被管理设备上的 NetProxy 升级到 9.2.4**，旧版后台不支持该读取接口。\n\n### 管理器\n\n- 统一 Android、Windows、Linux 和 Web 面板的错误提示与重试操作。刷新失败时保留已加载的节点和资源，配置冲突时明确提示重新加载是否会丢弃草稿。\n- JSON 编辑器按行列位置列出校验问题，点击可跳转。语法错误提示不再附带原始配置片段。\n\n### 性能与安装\n\n- 减少后台状态查询、实时同步和流量统计的重复计算，降低管理器处理大量连接和编辑大配置时的开销。策略组、资源或请求列表过大时，管理器会自动重新读取完整列表。\n- 优化 Android 模块、Windows 和 Linux 安装包的压缩，精简桌面管理器依赖。修复 Linux 完整版可能额外打入 Lite 安装包的问题。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 21369612,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798373401,
+      "version": "v9.2.3",
+      "versionCode": 923,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.3/NetProxy_v9.2.3_1327_android_arm64.zip",
+      "changelog": "## 版本 9.2.3\n\n### 策略组测速\n\n- 手动测速和自动测速共用内核的最新结果，同一节点在不同策略组中同步显示。测速时，加载指示器替代旧延迟；收到结果后显示新延迟，无有效结果时显示「失败」。\n- 代理页移除下拉刷新。手动测速请在右上角菜单选择「测试本组延迟」。\n- **全新安装或重置主配置时默认开启[统一延迟](https://www.netproxy.store/guide/nodes-subscriptions#测速)，覆盖升级不修改已有配置。** 内核优先测量同一连接上的第二次请求，减少建连和握手对读数的影响，整组测速可能稍久。\n\n### 资源与节点\n\n- 修复内置和在线 Web 面板无法打开节点编辑页的问题。编辑节点时，预设列表以外的协议显示原名称，不再误显示为 VLESS。\n- Windows、Linux 和 Web 面板支持右键打开卡片的长按菜单，例如在资源详情中右键点击节点即可编辑、导出或删除。触屏仍可长按。\n- 更新内置广告、AI、Google、境外域名及中国域名和 IP 规则集。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 25533171,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798358771,
+      "version": "v9.2.2",
+      "versionCode": 922,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.2/NetProxy_v9.2.2_1322_android_arm64_lite.zip",
+      "changelog": "## 版本 9.2.2\n\n### Tailscale 组网\n\n- 支持使用 Headscale 等[自建控制服务器](https://www.netproxy.store/guide/tailscale#自建控制服务器)。在「设置 → 高级配置 → Tailscale → 登录 → 控制服务器」填写 HTTPS 地址后，可通过浏览器或认证密钥登录。已登录的设备需先退出登录再切换服务器。\n\n### 日志与管理器\n\n- 在「设置 → 日志」右上角菜单中，可按级别筛选运行日志和内核日志。筛选只影响当前显示，不改变日志记录级别和诊断包内容。\n- 在「设置 → 关于 → 内核信息」查看所连设备的 sing-box 版本、架构和编译标签。\n- 修复管理器断线重连后仪表盘服务状态可能不更新的问题。「请求」页搜索框固定在顶栏下方，滚动列表时也能直接搜索。\n- 新增葡萄牙语（葡萄牙），保留葡萄牙语（巴西）。\n\n### 入站与升级\n\n- **Android 和 Linux 全新安装或重置入站设置时，TUN 默认关闭「自动重定向」，保留「自动路由」。覆盖升级不改变已有设置。**\n- Linux 的 systemd 服务新增 `CAP_SYS_ADMIN` 权限，修复 eBPF 使用 `socket_assign` 时可能因无法创建网络命名空间而回退到 TUN 的问题。TUN 模式下也保留此权限。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 22619408,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798340010,
+      "version": "v9.2.1",
+      "versionCode": 921,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.1/NetProxy_v9.2.1_1312_android_arm64_lite.zip",
+      "changelog": "## 版本 9.2.1\n\n### Lite 版与本机 Web 面板\n\n- Android、Windows 和 Linux 新增 [Lite 版](https://www.netproxy.store/guide/installation)，不附带原生管理器，后台服务和 sing-box 内核与完整版相同。两个版本都可通过本机浏览器管理，无需访问在线面板。\n- 从 9.2.0 可直接覆盖升级，保留配置、节点和订阅。Android 切换至 Lite 版时，不会卸载已安装的管理器。\n\n### 设置与 DNS\n\n- 「入站设置」移回「设置」页，位于「代理配置」首项。应用名单仍在「入站设置 → 应用代理」中管理。\n- 在「设置 → 高级配置 → [DNS 解析策略](https://www.netproxy.store/config/singbox#dns-解析策略)」中，可选择仅使用 IPv4 或 IPv6、优先使用其中一种，或使用内核默认策略。此设置不改变入站接管范围。\n- **全新安装或重置主配置时，DNS 解析策略由「IPv4 优先」改为「仅 IPv4」。覆盖升级保留原有策略。**\n\n### 诊断\n\n- 诊断包新增 `manifest.json`，记录平台、架构、版本、构建号、导出时间和省略条目数。导出的配置中，Tailscale 设备名称已脱敏。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 22585969,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798266764,
+      "version": "v9.2.0",
+      "versionCode": 920,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.0/NetProxy_v9.2.0_1308_android_arm64.zip",
+      "changelog": "## 版本 9.2.0\n\n### Tailscale 组网\n\n- 在「设置 → 高级配置 → [Tailscale](https://www.netproxy.store/guide/tailscale)」中，可通过浏览器或认证密钥登录，设置设备名称，查看同一网络中的设备并复制 IP 或 MagicDNS 名称。关闭组网会保留登录状态。\n- 开启「接收子网路由」后，可通过其他设备访问已获批准的子网。此选项默认关闭，不会修改手动设置的 TUN 绕过规则。\n\n### 流量统计与设置\n\n- 点击[流量统计](https://www.netproxy.store/guide/activity)排行中的应用、域名或节点，可查看所选时段的上传、下载、代理和直连流量，以及另外两个维度的关联排行。例如，点开节点就能看到哪些应用在使用它、访问了哪些域名。\n- 「入站设置」和「内核配置」移至「设置 → 高级配置」。应用名单在「高级配置 → 入站设置 → 应用代理」中管理。\n\n### 桌面端\n\n- Windows 和 Linux 可复用当前内核的策略组测速结果。应用代理列表显示实际匹配的可执行文件名，修复部分 Linux 应用缺少图标的问题。\n- Linux 的「网络匹配」支持搜索 NetworkManager 保存的 Wi-Fi 名称。无法读取时仍可手动输入。\n\n### 安装与升级\n\n- Android 先校验配置，再安装管理器，避免校验失败时只更新了管理器。缩短模块热更新等待时间。\n- Windows 减少覆盖安装时的文件占用冲突。Windows 和 Linux 仅在确认升级前代理正在运行时自动恢复，避免误启代理。\n- **从 9.1.x 可直接覆盖升级，保留配置、节点和订阅。** 桌面端旧版未记录代理开关状态，升级后如需使用代理，请在仪表盘手动开启。开机自启设置不变。\n",
+      "size": 25453661,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798218336,
+      "version": "v9.1.2",
+      "versionCode": 912,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.1.2/NetProxy_v9.1.2_1297_android_arm64.zip",
+      "changelog": "## 版本 9.1.2\n\n### Windows 安装\n\n- 修复首次安装 NetProxy 时，MSI 安装程序可能报错 `2613` 并提前退出的问题。此前遇到此错误的用户可直接运行 9.1.2 安装包重试。\n\n### Android 联网\n\n- 修复部分 ColorOS 16 设备将系统默认限制误判为手动设置，导致 Google Play 无法联网的问题。支持 Google Play 服务与 Google 服务框架共享 UID 的设备，以及主用户的应用分身。\n- ColorOS 16 和 17 在 KernelSU 软重启或系统重新施加联网限制后，后台会自动复查并解除已识别的 Google 联网限制，保留用户手动设置。\n",
+      "size": 25387789,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798213660,
+      "version": "v9.1.1",
+      "versionCode": 911,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.1.1/NetProxy_v9.1.1_1294_android_arm64.zip",
+      "changelog": "## 版本 9.1.1\n\n### 安装与更新\n\n- Windows 修复应用内更新下载完成后无法打开安装器、权限不足导致安装回滚的问题。修复覆盖升级后缺少运行库文件、首次打开触发系统修复的问题。\n- Android 在独立任务中打开模块安装器，避免更新管理器时安装页面一并关闭。\n- 简化 Android 和 Windows 安装提示。KernelSU 模块分发失败不再影响 GitHub 正式版发布。\n\n### 管理器与设备统计\n\n- 「请求」页的空状态在搜索框下方的内容区居中，统一并收紧各页面列表底部的留白。\n- [设备统计](https://www.netproxy.store/statistics)统一展示 Android、Windows 和 Linux 数据。新增应用代理开关状态，细分核心启动失败原因，不上传应用名单或错误原文。详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n从 9.1.0 升级时，若应用内更新失败，请从[发布页](https://github.com/NetProxy-Project/NetProxy/releases/tag/v9.1.1)下载对应安装包直接覆盖安装，**无需卸载或清除数据**。Windows 运行 MSI 并确认管理员授权；Android 在 KernelSU、APatch 或 Magisk 中安装模块 ZIP。\n",
+      "size": 25386829,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798204794,
+      "version": "v9.1.0",
+      "versionCode": 910,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.1.0/NetProxy_v9.1.0_1286_android_arm64.zip",
+      "changelog": "## 版本 9.1.0\n\n### 请求与流量统计\n\n- Android、Windows、Linux 和 Web 面板新增「设置 → 网络活动」。在「请求」中搜索活动或已关闭的连接，查看匹配规则、出站和代理链，支持断开单条或全部活动连接。\n- 「流量统计」支持按日、周、月查看用量，按应用、域名或节点查看排行。默认开启，记录仅保存在运行后台的设备上，保留当月及前两个月。可在右上角菜单关闭统计或清空记录。\n\n### 平台与入站\n\n- Windows 和 Linux 新增应用代理黑白名单、进程分流和 Wi-Fi 网络匹配。支持显示应用图标，Windows 可搜索已保存的 Wi-Fi。\n- Linux 新增 RPM 安装包和实验性 eBPF 入站，默认仍为 TUN。Android 和 Linux 可在入站设置中开启或关闭 TUN 自动重定向。\n- Windows 安装器支持中文，修复覆盖更新时误报需要重启的问题。窗口标题栏和边框跟随主题，Linux 支持拖动顶栏空白区域。\n- 移除系统托盘。关闭窗口即退出管理器，后台和代理继续运行。\n\n### 安装与更新\n\n- 三个平台更新时自动保留数据。修复 Android 保留数据升级时卡在配置校验的问题，模块包文件名新增 `_android_arm64.zip` 后缀。\n- 「设置 → 服务与更新」集中管理开机自启、客户端连接和服务端 API，支持单独恢复配置或清除全部数据。**清除全部数据会删除节点和订阅，重置管理地址和密钥，并断开远程连接。**\n- 支持选择正式版或测试版通道。原生管理器下载并校验安装包后交给系统安装；Android 尝试调用 KernelSU、APatch 或 Magisk，跳转失败时可手动安装下载目录中的 ZIP。Web 面板提供发布页入口。\n\n### 日常体验\n\n- 代理页优先显示内核已有延迟，嵌套策略组共享测速结果，跳过拦截出站。\n- 加快 Web 首屏加载，减少仪表盘流量图的动画开销。修复部分设备不显示内网 IP、快速双击资源卡片闪退的问题。\n- 优化 JSON 编辑器补全提示，长按全选和 Ctrl+A 均保留当前阅读位置。\n\n### 升级说明\n\n- 从 9.0.0 可直接升级，建议先[备份配置和资源](https://www.netproxy.store/guide/maintenance)。三端统一使用 sing-box `v1.15.0-beta.6-reF1nd`，支持 Tailscale，不包含独立 WireGuard 端点。使用该端点的自定义配置请先调整。\n- 自动迁移路由解析字段 `match_only` → `route_only` 和 eBPF 共享入站字段 `default_interface` → `allow_default_upstream_interface`。已有 `route` 缺少 `find_process` 时补为 `true`，保留显式设置的 `false`。\n- 全新安装或重置主配置时，三端的 Service API 和 Clash API 默认密钥统一为 `NETPROXY`。保留配置升级不会替换已有密钥。\n- 请同步更新管理器与后台。第三方客户端将 `/android/apps` 和 `/android/icons/{key}` 改为 `/apps` 和 `/apps/icons/{key}`，使用 `identifier` 匹配应用。详见 [API 文档](https://www.netproxy.store/api/)。\n",
+      "size": 25390495,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797946824,
+      "version": "v9.0.0",
+      "versionCode": 900,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.0.0/NetProxy_v9.0.0_1234.zip",
+      "changelog": "## 版本 9.0.0\n\n### 桌面端\n\n- 新增 Windows 11 x64 和 Linux x64 支持，分别提供 MSI 与 Debian / Ubuntu DEB 安装包。后台由 Windows 服务或 systemd 管理，桌面端使用 TUN；支持开机自启、系统托盘驻留，关闭管理器不会停止代理。\n- Windows 与 Linux 安装时可选择保留数据、重置配置并保留节点订阅，或全新安装清除数据。\n\n### 管理器与 Web\n\n- 管理器从 Android 扩展至 Windows 和 Linux；四端共用页面与主要业务逻辑，并按平台提供对应能力。桌面端不提供 eBPF、分应用代理和 Wi-Fi 策略。\n- 新增在线 Web 面板，并支持 KernelSU 模块内置 WebUI。面板直接连接设备 API；首次连接填写 API 地址和密钥，验证后保存。\n- 共享界面适配宽屏布局，统一资源详情和 JSON 编辑体验。\n\n### 模块与 API\n\n- 使用 `netproxyd` 统一管理三端后台、内核生命周期、配置和数据目录。Android 模块安装支持保留数据、仅保留节点与订阅、全新安装，并可选择是否安装管理器。\n- 管理 API 支持三端和 Web 客户端，提供 REST、SSE 与 OpenAPI 文档。API 设置统一保存在 `config/netproxy.json`；默认监听 `127.0.0.1:9090`，默认密钥为 `NETPROXY`，默认允许任意网页来源。\n- 默认入站关闭 IPv6 流量接管；这不影响 sing-box 本身使用 IPv6。设备统计扩展到桌面端，官方构建默认开启，详见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n- 从 V8 或 V9 预发布版升级需要[全新安装](https://www.netproxy.store/guide/installation)。请先备份节点和订阅，再按对应平台说明移除旧版并安装 V9；V9 不迁移旧版本配置。\n",
+      "size": 24250772,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797826881,
+      "version": "v8.9.4",
+      "versionCode": 894,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.9.4/NetProxy_v8.9.4_1214.zip",
+      "changelog": "## 版本 8.9.4\n\n- 修复真我（realme）设备在 ColorOS 16 和 17 上跳过 Google 联网兼容处理的问题（#333）。\n",
+      "size": 18584573,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797778171,
+      "version": "v8.9.3",
+      "versionCode": 893,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.9.3/NetProxy_v8.9.3_1212.zip",
+      "changelog": "## 版本 8.9.3（2026-12-20）\r\n\r\n### Android 管理器\r\n\r\n- 订阅详情和本地分组详情统一长按节点打开编辑、导出和删除菜单，单击不再弹出。\r\n- 对齐外观预览与仪表盘的文字布局。\r\n\r\n### 模块与内核\r\n\r\n- 修复后台受限时快捷磁贴变灰的问题，保留上次状态并回读启停结果。\r\n- 更新 sing-box 内核、五项规则资源和 Android 依赖。\r\n\r\n### 升级说明\r\n\r\n- 从 8.9.2 升级可保留现有节点、订阅与配置。\r\n",
+      "size": 18585477,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797553590,
+      "version": "v8.9.2",
+      "versionCode": 892,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.9.2/NetProxy_v8.9.2_1205.zip",
+      "changelog": "## 版本 8.9.2（2026-12-18）\n\n### Android 管理器\n\n- 「路由规则」更名为「代理规则」。编辑已有规则时可切换代理、直连、拦截或指定策略组，不改变规则顺序；已配对的跟随路由 DNS 规则会同步更新，独立 DNS 规则不受影响。\n- 管理器直接通过 HTTP API 连接模块，不再依赖模块自动交付凭据。默认配置无需手动填写；更改地址或密钥后，可在「重新连接」中修改，验证成功后保存。\n\n### 模块与发布\n\n- 恢复 Root 管理器内的模块操作按钮：后台未运行时启动后台和核心；后台已运行时只切换核心，不再打开 Android 管理器。\n- 测试版原地更新发布附件，不再移动 `nightly` 标签，避免重复的 GitHub 推送通知；测试版和正式版 Telegram 通知的下载链接更清晰。\n\n### 升级说明\n\n- 从 8.9.1 升级可选择「保留现有数据」，无需迁移节点、订阅或配置。请同步更新随包提供的 Android 管理器。若曾更改管理 API 地址或密钥且无法连接，请在仪表盘点「重新连接」填写现有值。\n",
+      "size": 18428833,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797526632,
+      "version": "v8.9.1",
+      "versionCode": 891,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.9.1/NetProxy_v8.9.1_1199.zip",
+      "changelog": "## 版本 8.9.1（2026-12-18）\n\n### Android 管理器\n\n- 路由规则支持独立设置域名的 DNS 处理：跟随路由、代理解析、直连解析、拒绝查询或不修改 DNS。只有支持的条件才显示 DNS；存在冲突时保留现有规则。\n- 修复编辑匹配值时光标跳到输入内容之前、反复打开规则时持续加载的问题。\n- 对齐设置、入站设置、网络匹配、路由规则及内核配置页的首个分组间距，调整应用代理页首张卡片与标题的距离。\n\n### 升级说明\n\n- 从 8.9.0 升级可选择「保留现有数据」，无需迁移配置。请同步更新随包提供的 Android 管理器。\n",
+      "size": 18431465,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797488386,
+      "version": "v8.9.0",
+      "versionCode": 890,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.9.0/NetProxy_v8.9.0_1192.zip",
+      "changelog": "## 版本 8.9.0（2026-12-17）\n\n### 升级前必读\n\n- **请同步升级 Android 管理器。** 从 8.8.0 升级可选择「保留现有数据」，无需重置节点和订阅。保留配置时沿用原有 API 地址和密钥，内置规则仅覆盖同名文件，保留旧配置可能引用的其他离线规则。\n- 全新安装或恢复默认配置后，NetProxy 管理 API、sing-box Service API 和 Clash API 分别监听本机 `9090`、`9091`、`9092`，默认密钥均为 `NETPROXY`。不要只替换其中一个配置文件而造成端口冲突。\n- **安全提醒：** 管理 API 的 `allow_origins` 省略或为空数组时，现改为允许任意网页来源，已有配置同样生效。公开默认密钥不能防止其他应用或可访问接口的网页控制模块。建议在 `config/api.json` 设置独立强密钥并限定可信来源。显式设置空密钥将关闭鉴权。\n- **第三方客户端需适配：** `POST /api/v1/nodes` 和 `POST /api/v1/nodes/import` 必须提供目标本地分组的 `group_id`。移除 `GET /api/v1/catalog/groups/{id}/history` 及订阅更新历史，保留最近更新状态、失败原因和运行日志。\n\n### 管理器与资源\n\n- 支持创建多个本地分组，预置分组名称随语言显示并可删除。添加节点或导入文件时选择目标分组，订阅名称留空时自动识别。\n- Selector 默认成员支持按策略组浏览和选取节点，修复成员列表偶尔加载不完整的问题。本地节点操作改为长按触发。\n- 应用代理菜单整合启停、名单模式、排序、智能选择和剪贴板导入导出。关闭代理时也可管理名单。TUN 和 eBPF 高级设置直接展示。\n\n### 核心与默认配置\n\n- 从实际运行配置读取 Service API 地址与密钥，新核心就绪后切换连接。临时文件统一使用模块私有目录，配置事务与运行产物分离。\n- 默认远程规则集由 15 个精简至 9 个，保留规则、代理、直连模式。DNS 广告拒绝不再因高频查询转为静默丢包。内核按需查询进程信息，默认日志级别改为 `warn`。\n",
+      "size": 18427369,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797488255,
+      "version": "nightly",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.2.6_1351_android_arm64.zip",
+      "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.2.6` (build 1351)\n构建时间: 2026-12-29 21:21:09\n构建源码: [e391cca](https://github.com/NetProxy-Project/NetProxy/tree/e391cca187970812e814e7b13e22a383b921f5d6)\n\n## 提交记录\n\n- fix: 修复启用 Tailscale 后无法切换直连模式的问题 ([e391cca](https://github.com/NetProxy-Project/NetProxy/commit/e391cca187970812e814e7b13e22a383b921f5d6))\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.2.6...e391cca187970812e814e7b13e22a383b921f5d6)\n",
+      "size": 24298193,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797420853,
+      "version": "v8.8.0",
+      "versionCode": 880,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.8.0/NetProxy_v8.8.0_1175.zip",
+      "changelog": "## 版本 8.8.0（2026-12-16）\n\n### 升级前必读\n\n- **从 8.7.7 升级，请先备份自定义配置和规则，再选择「仅保留节点与订阅（配置恢复默认）」。** 入站配置已移至 `config/singbox/inbound.json`，安装器不迁移旧路径。等待超时会默认选择「保留现有数据」，缺少新文件时安装会中止。\n- 请同步更新随包提供的 Android 管理器。从 8.7.7 升级时，旧模块使用 `netproxyctl`，安装器无法热切换到 `netproxyd`，需重启设备一次。已使用 `netproxyd` 的版本可按安装提示热更新。升级后按需重新设置入站和分流规则。\n- 内置内核面向 Android 11（API 30）及以上的 arm64 设备构建，已移除 Tailscale 支持。恢复自定义配置前，请移除相关配置及引用。\n\n### 分流与内核\n\n- 管理器直接读写主配置中的原生 `dns.rules` 和 `route.rules`，取消专用的 proxy、direct、block 本地规则集，保留 sing-box 原生规则集支持。\n- 默认配置对齐 DNS 与路由的匹配顺序。国内域名、Apple 中国服务和哔哩哔哩等直接使用国内 DNS，减少代理 DNS 预查询。移除「规则允许广告」出站模式。\n- 使用 Go 1.27.5 和 NDK r30 重编 sing-box，启用 CGO，内核体积减少约 29%。\n\n### 模块与开发者接口\n\n- 由 `netproxyd` 统一负责开机初始化、后台任务与服务管理，移除旧版 `netproxyctl` 业务命令。\n- 管理器使用统一的 REST API 和 SSE。新增 OpenAPI 3.1 说明，覆盖 43 个公开操作和 4 类实时事件。\n- 管理接口改用 HTTP 和 Bearer Token，默认仅监听 `127.0.0.1:9091`。旧 HTTPS 凭据不再使用，第三方客户端需更新接口和密钥。可配置局域网访问和 CORS，HTTP 明文传输密钥和数据，请仅在可信网络中开放。\n\n* * *\n",
+      "size": 18554531,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797317978,
+      "version": "v8.7.7",
+      "versionCode": 877,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.7/NetProxy_v8.7.7_1166.zip",
+      "changelog": "## 版本 8.7.7（2026-12-15）\n\n### 管理器\n\n- 修复 JSON 编辑器双指放大时，正文已滑入顶栏下方但顶栏和按钮未切换为玻璃效果的问题。开启自动换行时，缩放松手后首行不再突然吸附到屏幕顶部。底部工具栏按钮间距调整为 8 dp。\n- 代理页显示操作提示或切换忙碌状态时，不再重复生成节点列表。打开策略组编辑器时并行读取候选项，减少等待。\n- 修复订阅更新历史读取失败时，已加载的订阅详情和节点无法显示的问题。历史读取失败仍会提示。\n\n### 模块\n\n- 停服切换节点时复用本次读取的主配置，减少重复文件读取。统一节点增删改的校验与保存流程，保留订阅编辑和更新各自的冲突检查。\n- 更新内置 `geosite/geolocation-!cn` 规则和 sing-box Dashboard。\n\n### 升级说明\n\n- 从 8.7.6 升级可选「保留现有数据」，请一并更新模块内附的管理器。本版无需额外迁移配置。\n- 仍沿用旧版默认远程规则的用户，请参照 [8.7.6 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.6) 检查 `initial_path`。从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 28829121,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797290788,
+      "version": "v8.7.6",
+      "versionCode": 876,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.6/NetProxy_v8.7.6_1158.zip",
+      "changelog": "## 版本 8.7.6（2026-12-15）\n\n### 规则与启动\n\n- 默认配置改用 `initial_path` 加载内置远程规则，在线更新独立保存在 `cache.db`。升级替换内置文件时，不再因文件与旧缓存不一致而被迫联网下载，避免下载失败导致服务无法启动。\n- 热更新切换模块前，再次校验最新复制的配置，校验失败时保留原模块。\n- 适配一加和 OPPO 的 ColorOS 17，处理系统自动限制导致 Google Play 商店及服务无法联网的问题，保留用户手动设置的限制。\n\n### 管理器与终端\n\n- 修复仪表盘启停时服务状态短暂回退、出站模式闪为「未知」的问题。内网 IP 随网络变化更新，快捷磁贴仅在确认服务状态后执行启停。\n- JSON 编辑器适配 MIUIX Glass，统一查找替换、补全与文本选择菜单，修复补全后残留旧值及横屏键盘挤占编辑区的问题。\n- 仅在确认停服后允许离线切换节点。保存资源前检查 TUN 规则冲突，批量更新订阅时保留已成功的结果。\n- 终端 WebUI 清屏时同步清除命令历史，避免将含凭据的命令写入历史。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」，请一并更新模块内附的管理器。**保留现有数据不会自动修改旧配置。**\n- 沿用旧版默认规则的用户，请先备份配置，再将 `route.rule_set` 中指向 `./rules/remote/Ads_AWAvenue.json` 和 `./rules/remote/{tag}.srs` 的两处 `path` 改名为 `initial_path`，路径值不变。保留 `experimental.cache_file.enabled: true`，不要改动本地规则的 `path`，无需删除缓存。使用新版默认配置的用户无需操作。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 28835399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797206830,
+      "version": "v8.7.5",
+      "versionCode": 875,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.5/NetProxy_v8.7.5_1144.zip",
+      "changelog": "## 版本 8.7.5（2026-12-14）\n\n### 路由规则\n\n- 自定义路由选择「指定策略组」时，可按当前规则顺序选择插入位置，不必因规则顺序无法自动判断而退回原生 JSON。不会重排已有规则；若保存时规则已变化，保留已填写内容并重新确认位置。\n- 匹配方式中的「应用」改为「安卓应用」，移至列表底部。\n\n### 安装与依赖\n\n- 修复部分 KernelSU 环境安装模块时提示解压失败的问题。模块包的 XZ 字典限制在 64 MiB，避免内核体积增长后生成安装器无法解压的包。\n- 内核更新至 sing-box `v1.15.0-beta.1-reF1nd`，同步管理器配置编辑器的字段定义，以及内置广告拦截、AI、中国 IP、非中国地域和 Google 规则资源。\n- 管理器更新至 Miuix `0.9.5-rc06`，继续使用 OS4 Glass，并更新 Kotlin、Compose Multiplatform 与 Gradle 构建工具链。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」，建议一并更新模块内附的管理器。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 28815930,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795738532,
+      "version": "v8.7.4",
+      "versionCode": 874,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.4/NetProxy_v8.7.4_1134.zip",
+      "changelog": "## 版本 8.7.4（2026-11-27）\n\n### 路由规则\n\n- 路由规则按「应用」「域名、IP 与端口」「高级规则」分组显示，每条规则直接展示匹配对象和流量去向。分组只影响列表展示，不改变内核的匹配顺序。\n- 新增或编辑规则改用底部 Glass 弹窗。可搜索并多选已安装应用，也可手动填写包名；删除入口移到编辑弹窗右上角，需二次确认。复杂原生规则仍可用 JSON 编辑。\n\n### 日志与稳定性\n\n- 服务启动失败时，日志会尽可能指出内核配置错误、进程退出或最后一次就绪检查的具体原因，不再一律显示「等待服务就绪失败」。\n- 统一服务日志与内核日志的卡片样式；清空日志后仍可滚动收起标题栏。\n- 修复三键导航模式下，资源页面的底部弹窗可能被系统导航栏遮挡的问题。\n- 更新内置广告拦截、AI、中国 IP 和非中国地域规则集，以及 AndroidX 依赖。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」。建议一并更新模块内附的管理器，已有节点、策略组和路由无需重新配置。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 28085826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795591853,
+      "version": "v8.7.3",
+      "versionCode": 873,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.3/NetProxy_v8.7.3_1128.zip",
+      "changelog": "## 版本 8.7.3（2026-11-25）\n\n### 代理与策略组\n\n- 服务停止时，代理页会标出 Selector 的默认节点，也可以直接换一个节点供下次启动使用。运行时切换节点会同步保存默认值，不重载服务。URLTest 仍由核心自动选择。\n- 内核更新到 sing-box reF1nd 的 `reF1nd-testing-next` 快照（`77c0dbbe`），修复 Selector 将订阅节点设为默认值后冷启动失败的问题。若订阅更新后默认节点已不存在，但资源仍有效，核心会回退到可用成员。\n\n### 入站与系统兼容\n\n- 全新安装或选择「仅保留节点与订阅」时，默认使用 TUN 接管本机流量，不默认接管热点或 USB 网络共享。保留现有数据升级时，继续使用原有接管后端和设置。\n- 新增 Google 联网兼容，适用于受支持的 ColorOS 16、红魔、努比亚和中兴固件。开机或模块热激活后自动检查，不依赖管理器或代理启动，不清空共享防火墙规则。\n\n### 稳定性\n\n- 修复配置事务恢复可能重新启动已明确停止的服务的问题；服务状态文件损坏时不再误报为正常停服。\n- 完善诊断包的 TLS 私钥脱敏，并限制诊断归档大小。\n- 同步 MIUIX Glass 0.9.5-beta04，优化模糊和弹层表现；减少策略组刷新与订阅更新中的重复工作。\n\n### 升级说明\n\n- 从 8.7.x 升级可选「保留现有数据」。建议使用模块包内附的管理器一并更新，本版不会用默认配置覆盖已保存的节点、策略组或路由。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 28062712,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795322436,
+      "version": "v8.7.2",
+      "versionCode": 872,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.2/NetProxy_v8.7.2_1115.zip",
+      "changelog": "## 版本 8.7.2（2026-11-22）\n\n### 代理与策略组\n\n- 默认配置只保留 `Proxy` 和 `Auto` 两个策略组。`Proxy` 默认选择 `Auto`，导入节点后可自动选择；没有节点时，需代理的流量仍会被拦截。原有内置分流的默认出口不变。\n- 可在「代理 → 管理策略组 → 按订阅创建」为已有节点的订阅创建独立策略组。新增组不复制节点，也不会自动改动路由。\n- 代理页直接显示原生标签；少量策略组均分标签栏，较多时仍可横向滚动。停服时直接显示已配置的成员，不再插入提示行。\n\n### Android 管理器\n\n- 修复冷启动或从其他页面切回仪表盘时误跳到代理页的问题。\n- 手动测速结果会在退出并重进管理器后恢复显示；sing-box 重启后不会沿用旧结果。\n- 同步 MIUIX Glass 0.9.5-beta03，适配顶栏折叠和搜索浮层行为。\n\n### 升级说明\n\n- 从 8.7.0 或 8.7.1 升级可选「保留现有数据」。已有策略组、默认成员和路由不会被新版默认配置替换；不必为使用新版而重置配置。\n- 从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 27804816,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795069289,
+      "version": "v8.7.1",
+      "versionCode": 871,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.1/NetProxy_v8.7.1_1107.zip",
+      "changelog": "## 版本 8.7.1（2026-11-19）\n\n### Android 管理器\n\n- 管理器统一采用 MIUIX OS4 Glass，更新导航栏、菜单、弹层和应用图标。不支持实时折射的设备会在同一个安装包内回退。外观跟随系统明暗，仍可调整配色与界面缩放。\n- 代理页的策略组标签可左右滚动，滑动仅浏览，点击才切换。新增、编辑、删除入口集中到右上角的「管理策略组」菜单；编辑时可调整兼容的组类型。\n- 修复前后台切换时仪表盘服务卡片反复收起、代理节点选中标记闪烁的问题。回到前台重新确认核心状态前，不会发送可能作用于旧核心的节点切换。\n- 应用代理改用右上角搜索入口。JSON 快捷工具栏可横向滚动，悬浮在代码上方并随键盘避让；日志页将常用操作收纳到菜单，清空前需确认。\n\n### 路由与规则集\n\n- 新建路由规则时可选择「指定策略组」，按域名、IP 或应用包名等条件选择出口。仍被路由引用的策略组不能直接删除；复杂规则继续用原生 JSON 编辑。\n- 更新内置广告拦截规则、中国 IP 规则集和非中国地域规则集。\n\n### 升级说明\n\n- 从 8.7.0 升级可选「保留现有数据」。从 8.6.2 或更早版本直升，请先备份并遵循 [8.7.0 的升级说明](https://github.com/Fanju6/NetProxy-Magisk/releases/tag/v8.7.0)。\n\n* * *\n",
+      "size": 27751684,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794472839,
+      "version": "v8.7.0",
+      "versionCode": 870,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.7.0/NetProxy_v8.7.0_1100.zip",
+      "changelog": "## 版本 8.7.0（2026-11-12）\n\n### 升级前必读\n\n- **从 8.6.2 或更早的旧活动分组版本升级，请先备份，再选择「仅保留节点与订阅（配置恢复默认）」。** 新版不读取旧 `module.json` 的 `selection`，也不会补回旧版自动生成的出站。不要直接沿用整套旧配置。\n- 此安装选项保留本地节点、订阅和模块日志，重置配置、本地规则及核心持久状态。升级后，请按需重新设置入站、应用代理和 Wi-Fi 策略；自定义 DNS、路由和出站请按新版结构逐项合回，不要直接覆盖新版主配置。\n- 自定义策略组的 `providers` 现在引用资源名称，而非内部 ID。使用过旧 `np/<ID>` 引用的用户需要手动更新；已有重名或不符合命名规则的资源也需先改名。旧节点选择不会自动转到新策略组，启动后请重新选择节点或「自动选择」。\n\n### 原生策略组\n\n- 「代理」页现在展示 sing-box 原生策略组，支持展开列表和标签页布局、选择节点、测速，以及图形化创建或编辑 Selector 和 URLTest。\n- 默认配置内置「自动选择」，并提供 AI、GitHub、YouTube、Google 等常用业务组。策略组和路由仍由同一份 sing-box 主配置管理。\n- 服务停止时仍可浏览已保存的策略组成员；运行后以核心实际选择为准。仪表盘不再重复展示节点卡片。\n\n### 资源管理\n\n- 原「订阅」页改为「资源」，统一管理本地节点和 URL 订阅，保留节点图形化编辑、文本导入及订阅更新。\n- 资源名称同时作为 Provider 标签，界面和原生配置使用同一名称。新建或改名遇到重名时自动追加序号，例如 `机场 (2)`。\n- 精简资源详情摘要，修复离开代理页时选中标记提前消失的问题。\n\n* * *\n",
+      "size": 27525137,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792989578,
+      "version": "v8.6.2",
+      "versionCode": 862,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.6.2/NetProxy_v8.6.2_1090.zip",
+      "changelog": "## 版本 8.6.2（2026-10-26）\n\n### 内核与入站设置\n\n- 内核更新至 `sing-box 1.15.0-alpha.13-reF1nd`，同步 Go 依赖及 JSON 编辑器补全与校验。\n- 新安装的 eBPF 本机与共享网络数据平面默认使用 `socket_assign`；共享网络仍默认关闭。\n- 入站设置新增独立的数据平面选择：本机支持 `socket_assign` 与兼容模式 `cgroup`，共享网络支持 `socket_assign` 与兼容模式 `packet_rewrite`，两者可以不同。\n- 高级设置新增“允许共享接口作为默认上游”，默认关闭，用于按需配置单接口网关。\n- eBPF 能力预检同步所选数据平面、cgroup 路径与 FakeIP ICMP 设置；非默认 UDP 会话超时不得短于 5 秒。\n\n### 升级说明\n\n- 保留现有数据升级不会强制改写已有的 `cgroup` 或 `packet_rewrite` 选择；省略数据平面时使用模块默认的 `socket_assign`。\n- 旧本机 `local.data_plane: \"tc\"` 已移除，使用自定义入站 JSON 的用户需手动改为 `socket_assign`，不提供自动转换。\n- `socket_assign` 需要相应的 BPF、网络命名空间、veth 和系统权限支持；不支持时会明确报错，不自动回退，可手动选择对应兼容模式。\n\n* * *\n",
+      "size": 27549353,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792071778,
+      "version": "v8.6.1",
+      "versionCode": 861,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.6.1/NetProxy_v8.6.1_1088.zip",
+      "changelog": "## 版本 8.6.1（2026-10-15）\n\n- 修复部分设备因应用图标或字体初始化异常，导致应用代理列表无法加载、提示“无法读取 Android 平台信息”的问题。\n- 默认配置启用 Root 进程接管；保留现有数据升级时沿用已有设置。\n\n* * *\n",
+      "size": 27469893,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792055402,
+      "version": "v8.6.0",
+      "versionCode": 860,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.6.0/NetProxy_v8.6.0_1085.zip",
+      "changelog": "## 版本 8.6.0（2026-10-15）\n\n### 管理器连接\n\n- Android 管理器全面改用模块 HTTPS 管理接口，不再申请 Root 权限或通过 Root Shell 执行命令；模块仍需 Root 环境。\n- 管理器自动获取可信连接资料，无需手动复制密钥；使用独立的安装证书和随机凭据保护本机管理接口。\n- 服务状态、流量、节点与订阅通过共享事件连接更新，切换页面时复用连接。\n\n### 模块管理接口\n\n- 新增独立于 sing-box 的 HTTPS API，支持节点、订阅、配置、日志与服务管理；核心停止时仍可访问。\n- HTTP API 与 CLI 共用业务校验和配置事务；已接受的写入不因客户端断开而中断，保存失败与运行时同步失败分别反馈。\n- 接口监听失败后自动退避恢复，无需重启代理核心。\n\n### 应用与节点\n\n- 应用标签、图标与多用户信息由模块统一提供，图标按需读取并复用缓存，刷新时保留已显示的图标。\n- 没有节点的分组不再显示 Auto-Fastest 卡片。\n\n* * *\n",
+      "size": 27469621,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791856461,
+      "version": "v8.5.3",
+      "versionCode": 853,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.5.3/NetProxy_v8.5.3_1082.zip",
+      "changelog": "## 版本 8.5.3（2026-10-13）\n\n### 应用代理\n\n- 搜索页面不再显示重复的“代理模式”设置，仅保留搜索框和应用结果。\n- 修复退出搜索时“代理模式”随搜索框移动的问题，保持普通页面的设置位置稳定。\n\n* * *\n",
+      "size": 26919219,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791728865,
+      "version": "v8.5.2",
+      "versionCode": 852,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.5.2/NetProxy_v8.5.2_1080.zip",
+      "changelog": "## 版本 8.5.2（2026-10-11）\n\n### 应用代理\n\n- 代理模式关闭时保留搜索框；切换模式不再清空关键词或退出搜索，重新启用后可继续筛选应用。\n\n### 模块分发\n\n- 适配新版 KernelSU Modules 仓库，正式模块包通过独立仓库的不可变 Release 分发；主仓库继续提供 nightly 开发包。\n\n* * *\n",
+      "size": 26919219,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791712938,
+      "version": "v8.5.1",
+      "versionCode": 851,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.5.1/NetProxy_v8.5.1_1076.zip",
+      "changelog": "## 版本 8.5.1（2026-10-11）\n\n8.5.1 完善本地路由规则编辑，修复 IP 规则保存时的核心重载问题，并优化应用代理与终端显示。\n\n### 路由规则\n\n- 代理、直连和拦截规则合并展示，添加时选择规则类型，规则卡片直接显示所属类型。\n- 新增“Android 包名”匹配方式，可按应用包名添加路由规则。\n- 修复保存 IP 地址或网段规则时可能导致 sing-box 重载退出的问题；保存错误只在当前编辑弹窗显示，避免重复提示。\n\n### 管理器体验\n\n- 应用代理的搜索框与代理模式固定在顶部，统一列表间距，滚动应用列表时仍可搜索与切换模式。\n- 刷新时保留已显示的应用图标，减少头像闪烁；重新进入页面时优先显示缓存图标。\n- 新安装默认关闭应用代理，已有设置保持不变。\n- 设置页新增“代理配置”“通用设置”“帮助与关于”分组标题。\n- 启停服务时，仪表盘的出站模式保持可选，不再变灰。\n\n### 终端 WebUI\n\n- 输出保留原始换行与表格排版，长内容仅在当前命令正文内横向滚动，不带动页面、命令标题或输入区。\n\n### DNS 配置提示\n\n- 默认 DNS 规则改用内核原生响应匹配；规则模式下，部分直连域名可能多一次代理 DNS 查询。\n- 保留现有数据升级不会替换主配置。需要这次 DNS 修复的用户，请同步新版默认配置的 `dns.rules`；也可先备份自定义配置，再选择“仅保留节点与订阅”恢复默认配置。\n\n* * *\n",
+      "size": 26919219,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791571738,
+      "version": "v8.5.0",
+      "versionCode": 850,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.5.0/NetProxy_v8.5.0_1069.zip",
+      "changelog": "## 版本 8.5.0（2026-10-10）\n\n8.5.0 重构 Wi-Fi 网络匹配，新增独立的 Root 进程接管选项，并优化管理器连续编辑、搜索与保存体验。\n\n### 网络匹配\n\n- 黑名单与白名单分别保存，切换模式或关闭自动切换时保留两份名单；支持手动添加、编辑 Wi-Fi 名称，也可从系统已保存的 Wi-Fi 中勾选。\n- 新增 Wi-Fi 连接事件监听，按实际联网出口读取名称；网络未知时保持当前策略，避免误判为非 Wi-Fi 网络。\n- 修复 Wi-Fi 绕过直连时仍劫持 DNS 的问题。Direct 模式保留 DNS 请求原目标，恢复其他模式时使用原有 DNS 接管设置。\n- 仅在有效 DNS 接管参数变化时重载核心，其他模式切换通过 API 生效；相同策略的网络切换不重复重载。\n\n### Root 进程与应用代理\n\n- 入站设置新增“Root 进程”，支持默认、接管和绕过，可独立控制 UID 0，不必手动编辑 JSON，也不受应用黑白名单模式限制。\n- “分应用代理”统一更名为“应用代理”，模式简化为关闭、黑名单和白名单；关闭时隐藏应用列表和右上角操作。\n- 修复搜索结果勾选后反复刷新的问题，恢复默认与搜索列表共用的选中优先排序，方便连续选择应用。\n- 优化搜索展开与收起，仅搜索框参与位移动画，保持应用列表滚动位置和背景模糊效果稳定。\n\n### 管理器操作体验\n\n- 应用名单、入站参数和网络匹配支持连续编辑，返回上一页或进入后台时合并保存，减少反复重载；返回页面不再等待保存完成。\n- 保存失败仍会提示，未保存的草稿不会被刷新覆盖；并发修改冲突需重新加载，避免覆盖其他操作。\n- 未取得 Root 或模块不可用时，仅保留仪表盘与设置导航；区分读取失败与真实空内容，统一在页面内容区显示状态。\n- 完整入站 JSON 编辑移至入站设置右上角；路由规则页面仅保留添加按钮，修正空列表提示的居中位置。\n- 精简订阅编辑文案，更新网络选项统一为“代理”和“直连”。\n\n### 配置与内核\n\n- 模块设置统一使用 `config/module.json`，开机自启、节点选择和 Wi-Fi 策略采用原生 JSON 配置，支持分别编辑而不覆盖其他设置。\n- 出站模式“全局”更名为“代理”，“允许广告”更名为“规则（允许广告）”；主配置使用 `Proxy`、`RuleAllowAds`，管理器、CTL 与 WebUI 统一命名。\n- 内核更新至 `sing-box 1.15.0-alpha.11-reF1nd`，同步 `udp_gso` 字段的编辑器补全与校验，并更新内置规则资源。\n\n### 升级说明\n\n- **从 8.4.2 或更早版本升级，请选择“仅保留节点与订阅”或“全新安装”。** `module.conf` 已替换为 `config/module.json`，入站配置新增 `root_policy`，不自动转换旧配置；“保留现有数据”无法用于这些旧版配置。\n- “仅保留节点与订阅”保留节点、订阅及模块日志，其余配置恢复默认。请先备份自定义配置，升级后重新设置入站、应用名单、Wi-Fi 策略及自定义 DNS / 路由。\n\n* * *\n",
+      "size": 26915043,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791525759,
+      "version": "v8.4.2",
+      "versionCode": 842,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.4.2/NetProxy_v8.4.2_1054.zip",
+      "changelog": "## 版本 8.4.2（2026-10-09）\n\n8.4.2 改进核心日志的采集与保留，取消分应用白名单隐式接管 UID 0 的行为。\n\n### 核心日志\n\n- 统一接收 sing-box 的标准输出与错误输出，启动错误和正常运行日志写入同一份核心日志。\n- 重启服务不再清空核心日志；下次启动前按大小轮转，保留两份备份，诊断包同时包含历史核心日志。\n- 清空日志后核心继续正常写入，同时删除备份；关闭日志颜色，便于查看与解析。\n\n### 分应用代理\n\n- eBPF 与 TUN 白名单不再强制加入 UID 0，Root 进程是否接管由用户配置决定。\n- 支持分应用名单与原生 UID、UID 范围组合使用，排除项优先，允许手动排除 UID 0。\n- 白名单为空或所选应用均已卸载、且未配置原生 UID 白名单时，不再意外接管全部本机应用；DNS 和共享网络仍按各自配置生效。\n\n### 升级注意\n\n- 核心日志的 `log.output` 只支持 `stderr` 或省略。保留现有数据升级前，请在“设置 → 内核配置 → 主配置 → 日志”中将 `output` 改为 `stderr`；也可安装时选择“仅保留节点与订阅（配置恢复默认）”。旧日志文件路径不会自动转换。\n\n* * *\n",
+      "size": 27680956,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791460751,
+      "version": "v8.4.1",
+      "versionCode": 841,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.4.1/NetProxy_v8.4.1_1049.zip",
+      "changelog": "## 版本 8.4.1（2026-10-08）\n\n8.4.1 完善分应用代理的即时生效，修复管理器节点编辑与状态显示，并优化配置编辑器、日志和长操作体验。\n\n### 设置与分应用代理\n\n- 修改“开机自启”不再重载核心，保存和刷新期间标题与描述保持正常显示。\n- 分应用代理名单及模式保存后自动生效；连续调整合并应用，减少重复重载，服务停止时仅保存配置。\n- 修正分应用列表刷新与名单切换的状态同步，避免旧加载结果覆盖最新勾选。\n\n### 节点与订阅\n\n- 编辑节点时保留未修改的原生字段，包括 TLS、ECH、uTLS 和时长参数；修复屏幕旋转后编辑草稿丢失的问题。\n- 修复 Auto 卡片在节点选择过程中短暂丢失实际节点名称、闪回默认文案的问题。\n- 订阅保存后遇到运行时同步失败，正确显示已持久化的内容并保留错误提示；自定义自动更新周期显示实际值。\n\n### 配置编辑器与日志\n\n- 优化大配置文件的解析、格式化、校验与补全定位，减少主线程处理，避免旧处理结果覆盖当前编辑内容。\n- 原始日志按行加载，改善滚动和跳转到底部的体验；日志徽标跟随管理器的浅色、深色主题。\n- 完善诊断包导出与分享的文件处理，拒绝空文件，避免分享文件过早清理。\n\n### 操作可靠性\n\n- 订阅下载等长操作不再阻塞状态读取和停服；已开始的配置写入完成后才清理输入文件。\n- 修复异步刷新覆盖节点、仪表盘及日志最新状态的问题，页面离开造成的取消不再显示为服务故障。\n\n* * *\n",
+      "size": 27678164,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791449216,
+      "version": "v8.4.0",
+      "versionCode": 840,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.4.0/NetProxy_v8.4.0_1038.zip",
+      "changelog": "## 版本 8.4.0（2026-10-08）\n\n8.4.0 新增本地路由规则图形化编辑，支持自定义出站模式，并优化节点选择、订阅更新和管理器显示。\n\n### Android 管理器\n\n- 新增“路由规则”页面，分别管理代理、直连和拦截规则，支持添加、编辑和删除。\n- 支持域名后缀、完整域名、关键词、正则表达式、IP / CIDR、端口和端口范围；复杂规则保留原样，可继续通过 JSON 编辑器修改。\n- 规则保存前由 sing-box 校验，服务停止时也可编辑；并发修改时提示重新加载，避免覆盖其他操作。\n- 统一 Auto-Fastest 与普通节点卡片的高度，修复中文、Emoji 等节点名称造成的尺寸差异。\n- 对齐仪表盘出站模式、当前节点与其他条目的起始位置，改善长标题布局。\n\n### 出站模式与节点选择\n\n- 默认出站模式统一保存到 sing-box 主配置，管理器与 WebUI 根据路由、DNS 规则及默认模式显示可选列表，支持自定义模式名称。\n- 切换模式同时保存启动默认值，运行中通过 API 应用；Wi-Fi 自动策略只改变当前模式，不覆盖默认值。\n- 改进节点切换与订阅更新后的选择同步，已保存选择与运行时同步结果分别反馈；订阅移除当前手动节点时回到同组 Auto。\n- 按目标分组读取节点，减少加载其他分组 Provider 的开销。\n\n### 订阅与可靠性\n\n- 自动更新失败按订阅分别退避，避免单个失败订阅拖延其他订阅；关闭自动更新或删除订阅后停止重试。\n- 修正条件下载状态，下载或转换失败不接受新的 ETag / Last-Modified，避免后续收到 304 而继续使用旧节点。\n- 加强订阅重定向保护，跨域后不再携带初始敏感请求头，并限制跳转次数。\n- 完善取消操作后的已提交状态整理和事务恢复，保留已保存的节点与配置。\n\n### 文档站\n\n- 新增公开设备统计页面与“奶屁股东名册”，整理导航和中英文 README。\n\n### 升级说明\n\n- **从 8.3.0 或更早版本升级，请选择“仅保留节点与订阅”或“全新安装”。** `module.conf` 的出站模式与节点选择字段已调整，不转换旧配置；保留旧配置会导致配置检查失败。\n- “仅保留节点与订阅”保留节点、订阅及模块日志，其余配置恢复默认。请先备份自定义配置，升级后重新设置入站、应用名单、Wi-Fi 策略及自定义 DNS / 路由。\n\n* * *\n",
+      "size": 27671408,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791378664,
+      "version": "v8.3.0",
+      "versionCode": 830,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.3.0/NetProxy_v8.3.0_1018.zip",
+      "changelog": "## 版本 8.3.0（2026-10-07）\n\n8.3.0 新增 Root TUN + auto_redirect，支持在 eBPF 与 TUN 之间选择，统一入站配置与分应用策略，并改进管理器设置和安装交互。\n\n### 透明代理入站\n\n- 新增 Root TUN + auto_redirect，支持本机和热点等共享网络的 TCP / UDP、IPv4 / IPv6 接管；仍需要 Root 权限，不是免 Root VPN。\n- 可在管理器中切换 eBPF 或 TUN，每次只运行一个受管入站；两套参数分别保存，切换不会清空另一套配置，也不会在启动失败后自动换后端。\n- 入站参数统一保存到 `config/inbound/inbound.json`，采用 sing-box 原生字段，支持完整 JSON 编辑及对应的补全、校验。\n- 两种入站共用分应用代理名单，沿用按 Android 用户独立配置的方式，无需分别维护应用名单。\n\n### Android 管理器\n\n- 设置页面调整为“入站设置”“网络匹配”“内核配置”；分应用代理移入入站设置，Wi-Fi 自动策略移入独立的网络匹配页面。\n- 入站设置根据所选后端展示原生参数。TUN 可配置 DNS 接管、IPv6、接口范围、目标 IP / 规则集、MAC 筛选、严格路由等，完整参数可通过 JSON 编辑。\n- 优化入站设置的加载与保存反馈；列表编辑固定筛选方式和输入区，候选项独立滚动，支持直接输入或勾选接口、规则集等候选。\n- eBPF 诊断展示可读的中文结论、检查范围、问题原因和建议，并调整长报告字号；选择 TUN 时也可检查保存的 eBPF 配置能力。\n\n### 安装与更新\n\n- 安装方式与管理器安装统一为音量键加循环选择、音量键减确认；未操作时采用默认选择，操作后超时取消安装，全新安装仍需二次确认。\n- 统一各安装阶段标题与正文的间距。\n\n### 升级说明\n\n- **从 8.2.x 升级，请选择“仅保留节点与订阅”或“全新安装”。** 原 `ebpf.conf` 已移除，不转换旧入站配置或应用名单；缺少新版入站文件时，“保留现有数据”会中止安装。\n- “仅保留节点与订阅”保留节点、订阅及模块日志，其余模块配置恢复默认。请先备份自定义配置，升级后重新设置入站、分应用名单、Wi-Fi 策略及自定义 DNS / 路由。\n\n* * *\n",
+      "size": 27234732,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791358993,
+      "version": "v8.2.4",
+      "versionCode": 824,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.2.4/NetProxy_v8.2.4_1013.zip",
+      "changelog": "## 版本 8.2.4（2026-10-07）\n\n8.2.4 优化管理器设置与内核配置编辑体验，完善编辑器本地化和奶屁龙状态展示。\n\n### Android 管理器\n\n- 设置入口统一为“入站设置”“分应用设置”“内核配置”，方便按用途查找配置。\n- 内核配置页面按“主配置”“本地规则集”“运行时配置”组织，不再区分常用与高级配置；完整配置置顶，各分区按上游配置顺序展示。\n- 主配置展示当前内核支持的全部顶层分区，尚未配置的分区也可直接进入编辑，不需要预先添加空字段。\n- 系统语言切换后，配置编辑器的补全与校验提示同步刷新，保留正在编辑的内容。\n- 调整仪表盘当前节点图标，与内网 IP 和节点导航图标区分。\n\n### 模块 WebUI\n\n- 修正奶屁龙停止状态的睡眠符号变形问题。\n- 补充服务状态的屏幕阅读器播报，仅在状态提示变化时通知。\n\n* * *\n",
+      "size": 27150226,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791324784,
+      "version": "v8.2.3",
+      "versionCode": 823,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.2.3/NetProxy_v8.2.3_1000.zip",
+      "changelog": "## 版本 8.2.3（2026-10-07）\n\n8.2.3 完善管理器本地化与诊断导出，优化终端式 WebUI 的显示体验，并补充匿名兼容性统计。\n\n### Android 管理器\n\n- 恢复中文、英语、俄语的系统语言自动匹配；其他语言默认使用英语，不增加应用内语言设置。\n- 修复导出诊断包可能生成 0 KB 空文件的问题。\n\n### 模块 WebUI\n\n- 适配 KernelSU 沉浸式安全区，改善刘海屏、横屏与底部手势区域的终端输入体验。\n- 新增奶屁龙服务状态伙伴：服务运行、停止、启动中和失败时显示对应像素状态，不改变终端命令接口。\n\n### 设备统计\n\n- 在既有匿名活跃设备与核心启动结果统计中，补充 Root 方案、Android API、内核主次版本及厂商归类，用于兼容性分布分析。\n\n* * *\n",
+      "size": 27146150,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791264946,
+      "version": "v8.2.2",
+      "versionCode": 822,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.2.2/NetProxy_v8.2.2_989.zip",
+      "changelog": "## 版本 8.2.2（2026-10-06）\n\n8.2.2 统一模块包与管理器更新方式，修复管理器覆盖安装失败，调整默认配色，并更新内核与设备统计。\n\n### 安装与更新\n\n- 统一提供包含管理器的模块包，不再区分标准包和 `_with-manager` 包，继续使用原标准包命名。\n- 安装时通过音量键选择安装或更新管理器，也可跳过；10 秒未操作时默认安装。不再因检测到已安装管理器而跳过更新。\n- 管理器改用固定签名，后续同签名版本可直接覆盖升级；移除非 Google Play 版本警告和安装来源限制。\n- 修复部分设备安装管理器时出现 `Failed transaction (2147483646)` 的问题。安装失败仍不影响模块安装，不卸载或清除已有管理器数据。\n\n### Android 管理器\n\n- 默认启用青色莫奈配色，采用 `TonalSpot` 调色风格与 `Spec2025` 配色规格，随系统切换浅色和深色；已保存的主题设置保持不变。\n- 配置编辑器适配新版内核 Schema 的条件与数组匹配约束，完善合法配置的校验。\n\n### 内核与资源\n\n- 内置 sing-box 更新至 `v1.15.0-alpha.10-reF1nd`，同步 Native 依赖与管理器配置 Schema。\n- 移除 KernelSU 软重启前的模块停服钩子，改由新版内核处理相关 eBPF 生命周期。\n- 内核构建移除 `with_gvisor` 标签，保留 Tailscale 支持；更新内置非中国域名规则资源。\n\n### 设备统计\n\n- Go Worker 接入 PostHog，仅统计每日模块活跃及核心启动结果，用于了解活跃设备、版本分布与启动成功率；Android 管理器和 WebUI 不接入统计 SDK。\n- 使用系统 Android ID 的命名空间哈希关联同一设备，不上传原始标识、节点、订阅、配置或日志；离线时暂存有界队列，上传不阻塞模块操作。详细说明见[隐私政策](https://www.netproxy.store/privacy)。\n\n### 升级说明\n\n- 从 8.2.1 升级可选择“保留现有数据”。\n- 固定签名不能覆盖不同签名的旧管理器，包括此前使用临时签名的 CI APK。出现签名冲突时可跳过管理器安装；如需卸载旧管理器，请先记录其本地设置，卸载会清除管理器数据。\n\n* * *\n",
+      "size": 27267945,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791197481,
+      "version": "v8.2.1",
+      "versionCode": 821,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.2.1/NetProxy_v8.2.1_977.zip",
+      "changelog": "## 版本 8.2.1（2026-10-05）\n\n8.2.1 完善自动模式的实际节点显示，重构安装与热更新流程，调整终端式 WebUI，并更新内核、规则资源和模块打包方式。\n\n### 安装与升级\n\n- 安装方式扩展为“保留现有数据”“仅保留节点与订阅”“全新安装”。仅保留节点与订阅时，同时保留模块日志，其余配置恢复默认。\n- 保留现有数据时保存整个用户配置目录，包括 eBPF 设置、本地规则、自定义文件和核心持久状态，不再重置 `ebpf.conf`；内置远程规则仍随安装包更新。\n- 音量键加循环选择，音量键减确认。未操作时默认保留现有数据；开始选择后超时会取消安装，全新安装需再次确认，避免误清数据。\n- 安装前台准备阶段不停止代理服务。后台热切换前重新同步最新数据，并与配置、Catalog 写入共用文件锁；切换后保留原来的服务启停状态，失败时尝试恢复运行状态。\n- 检测到已安装管理器时，跳过随附 APK，避免不同签名导致覆盖安装失败。\n\n### Android 管理器\n\n- 自动模式下，仪表盘和节点页显示核心实际选中的节点，不再只显示 `Auto-Fastest`；服务未运行或尚未选中节点时，继续显示自动模式名称。\n- Auto 卡片移除独立图标，并与普通节点卡片统一布局，减少标题与节点名称显示不完整的问题。\n\n### 模块 WebUI\n\n- 重整终端界面，精简顶部栏，以状态圆点表示服务状态，并调整移动端输入区与安全区域间距。\n- 新增最近一次结果复制、输出清空和返回最新输出；浏览历史输出时不再被自动滚动打断，命令记录与输出限制为最近 100 条。\n- 补全候选可直接选择，正确处理分组名中的空格、引号与反斜杠；完善键盘导航、输入法组合输入和执行状态提示。\n\n### 内核、资源与构建\n\n- 内置 sing-box 更新至 `v1.15.0-alpha.9-reF1nd`，同步 Native 依赖与管理器配置 Schema。\n- 更新内置远程规则与 sing-box Dashboard。\n- 模块仍使用 `.zip` 容器，内部改为 XZ 9 压缩；含管理器包复用标准包的压缩内容，仅以不再压缩的方式追加 APK。\n- 标准模块与管理器并行构建，发布阶段直接汇合本次构建产物，减少重复环境准备和中间产物传输。\n\n### 升级说明\n\n- 从 8.2.0 升级可选择“保留现有数据”，已有 eBPF 设置将一并保留；希望重置配置但保留节点时，选择“仅保留节点与订阅”。\n- 随附管理器仍为临时签名的 CI 版，不能覆盖已有 Play 版或其他 CI 版；卸载旧管理器会清除其本地数据，建议通过 Google Play 更新。\n\n* * *\n",
+      "size": 25127620,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790493448,
+      "version": "v8.2.0",
+      "versionCode": 820,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.2.0/NetProxy_v8.2.0_964.zip",
+      "changelog": "## 版本 8.2.0（2026-09-27）\n\n8.2.0 更新 sing-box 内核与 eBPF 配置，统一静态配置文件，并改进管理器、网络处理和软重启稳定性。\n\n### sing-box 与 eBPF\n\n- 内置 sing-box 更新至 `v1.15.0-alpha.8-reF1nd`，eBPF 本机与共享网络的绕过规则集改为分别配置，Android 设置、默认值和诊断同步适配新格式。\n- 默认 sing-box 配置和远程规则资源同步上游布局；移除不再兼容的 Zashboard，保留 sing-box Dashboard 与第三方 Clash API。\n\n### 配置与升级\n\n- sing-box 静态配置统一保存为 `config/singbox/config.json`。管理器仍支持按 DNS、入站、路由等分区编辑，也可编辑完整配置；并发修改会提示冲突，不会静默覆盖。\n- **使用旧 `config/singbox/confdir/` 分片布局的用户需要注意：安装器不会迁移旧配置。**请先导出节点、记录订阅地址及个人设置，安装时选择“全新安装”；该操作会重置模块内现有数据。保留数据安装要求已有 `config/singbox/config.json`。\n- 保留数据安装会使用新版默认 `ebpf.conf`，不会保留旧 eBPF 配置。请先记录自定义的本机、共享网络及绕过设置，安装后重新配置。\n\n### Android 管理器\n\n- 最低 Android 版本从 API 31 下调至 API 26（Android 8.0），并升级 Miuix 导航组件；主界面统一使用单一底部导航。\n- 优化应用列表的图标缓存、排序和刷新状态，降低列表内存占用；页面处于后台时暂停不必要的仪表盘轮询。\n- 修复节点编辑器处理单值 ALPN 等合法配置时闪退的问题。\n- 随模块包提供的管理器 APK 为 CI 测试构建，会持续显示非 Google Play 版本提示；建议从 Google Play 安装正式管理器。临时签名的 CI APK 不能覆盖 Play 版或其他签名版本。\n\n### 稳定性与文档\n\n- KernelSU 软重启前主动停止 sing-box 与 Worker，释放 eBPF cgroup 挂载，降低网络服务启动受阻的风险。\n- 修复诊断包导出可能生成空文件的问题；订阅下载结束后及时释放连接，减少长期运行的连接占用。\n- WebUI 根据命令退出状态显示结果，并避免状态轮询重叠；新增策略分组配置教程并重整文档站内容。\n\n* * *\n",
+      "size": 32800397,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787786450,
+      "version": "v8.1.1",
+      "versionCode": 811,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.1.1/NetProxy_v8.1.1_924.zip",
+      "changelog": "## 版本 8.1.1（2026-08-27）\n\n8.1.1 更新默认 DNS 与分流规则，统一内置规则标签和自动维护来源。\n\n### 默认分流与 DNS\n\n- 远程规则源调整为 AWAvenue 与 MetaCubeX，新增 `category-ads-all`、Apple 中国大陆、Google、国内外域名、国内 IP 与 Telegram IP 规则集。\n- Google、Telegram IP 与非中国域名默认经代理；Apple 中国大陆、国内域名与国内 IP 默认直连，并继续优先处理用户自定义的 `block`、`direct` 和 `proxy` 规则。\n- 广告拦截同时使用 AWAvenue 与 `category-ads-all`，`AllowAds` 模式仍可临时允许广告流量。\n- DNS 分流与路由规则保持一致，最终 DNS 请求默认经代理解析，减少未匹配请求从直连 DNS 出口发出的情况。\n\n### eBPF 与资源维护\n\n- eBPF 默认提前绕过规则集由 `direct,ChinaIP` 调整为 `direct,cn-ip`，与新版国内 IP 规则标签保持一致。\n- 资源更新工作流改为跟踪新规则仓库的文件提交与 SHA-256，后续可继续自动发现和更新内置规则。\n\n### 升级说明\n\n- “保留现有数据”安装模式会继续保留用户当前的 sing-box 静态配置；新默认规则用于新安装或选择“全新安装”的场景。\n- `rules/local/` 下的用户自定义规则不受本次远程规则源调整影响。\n\n* * *\n",
+      "size": 34801340,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787744161,
+      "version": "v8.1.0",
+      "versionCode": 810,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.1.0/NetProxy_v8.1.0_921.zip",
+      "changelog": "## 版本 8.1.0（2026-08-26）\n\n8.1 继续完善 8.0 建立的 Go + Catalog 架构，重点升级透明代理数据面、网络感知与节点测速，并进一步收敛 Native、WebUI 和模块运行入口。\n\n### Cilium eBPF 入站升级\n\n- 内置 sing-box 更新至 `v1.14.0-rc.1-reF1nd`，适配基于 Cilium 重构的新版 eBPF 入站；运行时不再依赖模块内置 `bpftool`。\n- 数据路径统一为 `local`、`shared` 和 `hybrid`：可分别接管本机网络、热点/共享网络，或同时启用两者。\n- 本机与共享网络可独立设置 DNS 模式、IPv6 接管和私网绕过；DNS 支持优先劫持、遵循完整策略和关闭三种模式。\n- 共享网络继续支持下游接口、来源 CIDR 和 MAC 地址过滤，并新增数据面、策略路由、状态容量和 TC 优先级等高级参数；完整配置均可在 `ebpf.conf` 中调整，管理器只展示常用选项。\n- eBPF 诊断改为调用 sing-box 内置的结构化能力探测，直接验证设备实际支持的 cgroup、TC、TCP、UDP 与 IPv6 能力，避免只按内核版本或解析命令文本判断。\n\n### 分应用代理与多用户\n\n- 同一应用在主用户、工作资料和应用分身中改为独立显示和选择，不再把不同 Android 用户下的同一包名合并为一个条目。\n- 分应用策略使用 `<用户 ID>:<包名>` 保存，由 Native 通过 Android package service 在生成运行时配置时解析 UID；应用重装或 UID 变化后无需维护额外缓存。\n- 白名单自动包含 UID 0，避免系统级网络请求被意外遗漏；已卸载应用会被跳过并记录警告，不再阻止其他有效应用生成配置。\n\n### DNS 默认配置\n\n- 完整移除默认 FakeIP DNS 服务器、地址池和对应路由规则，A/AAAA 查询直接返回真实地址。\n- 默认 DNS 兜底改为经代理解析，减少操作系统或检测网站观察到直连 DNS 出口的情况；域名分流规则仍可让指定请求使用直连 DNS。\n\n### Wi-Fi 与网络状态感知\n\n- Wi-Fi 自动切换改为直接订阅 Android 路由、地址和接口事件，不再轮询文件或定时执行外部命令。\n- 根据 Android 策略路由解析实际出口接口，同时结合 SSID、热点和接口状态判断网络；Wi-Fi 保持连接但流量已切到移动数据时不再误用 Wi-Fi 策略。\n- 连续网络事件统一防抖，新状态会取消过期评估，避免快速切网时旧结果覆盖当前模式。\n\n### 节点测速与运行状态\n\n- 服务停止时也可以直接测试节点延迟：Native 会启动不包含 eBPF 入站和 Clash API 的隔离 sing-box 会话，测速完成、超时或取消后自动清理，不改变正式服务和节点选择状态。\n- 默认启用 sing-box observability，为 Service API、Clash API 和 Dashboard 提供运行指标与近期连接数据。\n- sing-box 启动后会脱离可能被冻结的应用 cgroup，避免 KernelSU 或系统后台限制导致核心仍显示监听、实际却无法处理流量。\n\n### Android 管理器\n\n- 仪表盘网速曲线改用真实时间序列计算，补充平滑过渡、网格和稳定基线，处理服务重启、累计流量回退和长时间采样间隔时不再产生异常尖峰。\n- 代理设置页对齐新版 eBPF 的本机、共享网络和混合模式，分别提供 DNS、IPv6、私网绕过、接口、CIDR 与 MAC 地址等常用设置。\n- 优化 JSON 编辑器路径提示布局，长按选择和滚动时不再因提示栏出现或消失造成页面抖动。\n- 统一“重启核心”等操作文案与菜单顺序，精简过时的设置说明和无实际用途的日志刷新按钮。\n\n### Native 与模块架构\n\n- Native 升级至 Go 1.27，并迁移到标准库 JSON v2；持久配置和 `schema=1` 输出使用更严格的解析与确定性编码，拒绝重复键和无效 UTF-8，降低结构漂移风险。\n- 将原 `netproxy-native` 内部程序并入 `netproxyctl`，模块生命周期、Worker 与公共管理命令统一由一个 Go 二进制承载，删除二次进程转发和重复命令层。\n- 正式构建启用真实 Android 工作负载生成的 PGO；Catalog 摘要改为流式读取，服务状态并行获取运行时信息，减少高频查询中的解析和进程开销。\n- Provider、运行时出站和 TLS 选项进一步改用 reF1nd 类型定义生成，Service API 增加轻量版本握手，减少配置结构与内核版本不一致造成的静默错误。\n\n### 模块 WebUI 与发布维护\n\n- 终端式模块 WebUI 从 React 重写为原生 TypeScript，保持现有样式、命令历史、补全、状态轮询与 Root Shell 能力；生产 JavaScript 由约 204 KB 降至约 14 KB。\n- WebUI 的帮助、补全和实际执行共用同一份命令定义，避免命令新增或改名后出现界面提示与真实 CLI 不一致。\n- 更新内置规则、sing-box Dashboard、zashboard、Android 构建工具及相关依赖。\n- Release 现在从完整 `changelog.md` 中自动提取当前版本章节；nightly 同时收录 PR 与普通提交，模块自更新清单在发布时动态生成。\n\n### 升级说明\n\n- 新版 Cilium eBPF 配置结构与 8.0 不兼容。升级时会使用新的默认 `ebpf.conf`，请在升级后重新确认代理范围、分应用名单、共享网络接口及其他 eBPF 设置。\n- 默认配置不再提供 FakeIP；依赖 FakeIP 地址池或旧 eBPF 字段的自定义配置需要按新版格式重新调整。\n\n* * *\n",
+      "size": 34346748,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786719655,
+      "version": "v8.0.0",
+      "versionCode": 800,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v8.0.0/NetProxy_v8.0.0_882.zip",
+      "changelog": "## 版本 8.0.0（2026-08-14）\n\n8.0 是一次完整的架构重构：保留 sing-box 核心能力，将透明代理切换为 eBPF 入站，并把原先分散在 Shell 脚本中的运行时业务收拢至 Go。节点导入等已有能力继续保留，但节点、订阅、网络策略和管理入口都换成了新的实现。\n\n### eBPF 与 Go 运行时重构\n\n- 透明代理由 TPROXY / REDIRECT、iptables、IPSET 和策略路由切换为 sing-box eBPF 入站。\n- 移除旧版运行时 Shell 业务脚本；服务生命周期、运行时配置生成、节点切换、订阅事务、日志和网络策略统一由 Go Native 处理。\n- Shell 只保留模块启动阶段的系统桥接，`netproxyctl` 成为终端、Android 管理器和模块 WebUI 的统一入口。\n- 新增唯一后台 Worker，订阅自动更新不再依赖服务是否运行或 `crond`。\n\n### Catalog 节点库与 Local Provider\n\n- 节点和订阅由 `data/catalog/` 统一保存；每个分组使用 `meta.json` 保存名称、来源、更新与运行时同步状态，使用 `provider.json` 保存节点内容；当前分组和选择状态保存在 `module.conf`。\n- 本地配置和每个 URL 订阅都有稳定的分组 ID，分组 ID 与显示名称分离；名称保存于 `meta.json`，首次更新时可由订阅响应自动补全。重启、更新和跨分组切换后仍能准确恢复当前选择。\n- Catalog 取代旧版“每节点一个 JSON + 订阅目录 + `CURRENT_CONFIG`”的状态模型，节点列表不必扫描全部节点文件才能识别分组和订阅状态。\n- 每个非空分组都会投影为 sing-box Local Provider，并生成对应的 `Auto/<分组>` 与 `Select/<分组>` 出站；同组节点切换直接更新 selector，不需要重启核心。\n- 自动模式不再会静默回退到 `direct`。手动选择的节点在订阅更新后消失时，只回退到当前分组的 Auto。\n- 节点和订阅在服务停止时仍可从 Catalog 浏览和管理；核心运行后再合并测速、流量与实际选中节点。\n\n### 节点导入扩展\n\n- 保留原有链接、节点文本、本地文件和 Clash YAML 导入；新增 sing-box JSON 导入。\n\n### 独立订阅页面与完整订阅配置\n\n- 应用一级导航新增“订阅”页面，订阅管理从节点/应用页面中独立出来；分应用代理移入设置页。\n- 订阅详情、编辑和更新历史成为独立页面，支持查看节点、启用订阅、单个更新、全部更新、取消更新和删除。\n- 每个订阅可单独配置名称、自动更新、更新周期、通过代理更新、User-Agent、HWID、自定义请求头、下载超时、TLS 校验和节点包含/排除筛选。\n- 首次更新会根据 `Profile-Title`、`Content-Disposition` 文件名和订阅主机名自动补全订阅名称。\n- 支持读取并展示流量用量、剩余流量、总流量、到期时间和剩余天数；同时保存上次成功、下次更新和失败原因。\n- 支持 `ETag`、`Last-Modified`、304 和服务端 `profile-update-interval`，避免无变化订阅重复转换。\n- 下载、转换、Provider 校验、原子提交和运行时同步分阶段执行；更新失败保留旧节点，运行时同步失败会明确保留待同步状态供后续重试。\n\n### Wi‑Fi 自动切换完善\n\n- Wi‑Fi 自动策略由 Go Worker 统一监听和评估，不再依赖旧 Shell 网络监控脚本。\n- 同时检查 Wi‑Fi 连接状态与实际默认路由，避免 Wi‑Fi 显示已连接但流量实际走移动数据时误判。\n- 增加网络状态确认、去抖和重复评估抑制，减少网络切换时的错误提示和重复操作。\n- 自动切换只改变当前生效模式，不覆盖用户保存的基础出站模式。\n\n### eBPF 透明代理\n\n- 支持本机 TCP/UDP 透明代理和 DNS 53 端口接管。\n- 支持 IPv6 接管、规则集绕过、私网绕过和防循环代理。\n- 分应用代理直接使用 Android 包名，支持黑名单、白名单、多用户和应用分身。\n- 支持热点/共享网络代理、接口过滤、来源 CIDR 和 MAC 地址过滤。\n- 支持本机 cgroup、TC 和共享网络 eBPF 能力诊断。\n- eBPF 是 sing-box 的入站模式，不是独立代理核心；服务启停和节点切换仍由 sing-box 服务统一管理。\n\n### 管理器与模块 WebUI 重做\n\n- Android 管理器调整为“仪表盘 / 节点 / 订阅 / 设置”四个一级入口；订阅成为独立页面，分应用代理移入设置页。\n- 仪表盘、节点、订阅、应用代理、日志和配置统一通过 `netproxyctl` 获取结构化状态，不再分别读取模块文件、PID 和 Shell 文本推断结果。\n- 内核设置删除旧的图形化内核参数管理，改为 sing-box JSON 编辑器；内置 reF1nd Schema，支持补全、校验、查找、撤销、重做和运行时配置查看。\n- 日志导出改为生成脱敏诊断包，并附带模块和管理器版本信息。\n- 原模块图形 WebUI 已删除，替换为直接调用 `netproxyctl` 的终端式 WebUI；支持命令补全、历史记录和结构化结果的易读显示。\n- 新增 sing-box Service API Dashboard；Clash API 与 zashboard 继续保留给第三方客户端使用。\n\n### 稳定性与安装体验\n\n- Catalog 使用跨进程锁、journal、staging、校验和原子替换，避免订阅更新产生半提交数据。\n- 订阅持久化状态和运行时应用状态分离，明确区分已保存、服务未运行、同步失败和已应用。\n- 服务启动状态统一为 `stopped`、`preparing`、`starting`、`ready`、`stopping` 和 `failed`，只有核心与 eBPF 入站就绪后才显示完整运行时间。\n- 配置保存使用检查、候选文件、原子替换和受控 reload，失败时恢复编辑器和磁盘状态。\n- 安装流程支持保留现有数据或全新安装，超时默认保留现有数据。\n- 支持检测内置管理器 APK 是否已安装及版本，并支持已开机安装时后台应用模块更新，无需强制重启设备。\n- 标准模块包不含管理器 APK；含管理器包提供无 Google Play 环境下的可选安装方式。\n\n### 使用要求\n\n- 需要 Root、Android 12+、`arm64-v8a`，以及支持 BPF、cgroup v2 和 cgroup socket attach 的内核。\n- shared-network 代理还需要 TC eBPF 能力。\n- 8.0 不提供 TPROXY/REDIRECT 回退；设备内核不支持 eBPF 时透明代理无法启动。\n- 8.0 使用新的 Catalog 和配置布局，7.2 的 `CURRENT_CONFIG`、旧 outbounds 和 TPROXY 配置不属于 8.0 的配置事实源。\n\n* * *",
+      "size": 33094378,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782533485,
+      "version": "v7.2.0",
+      "versionCode": 720,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.2.0/NetProxy_v7.2.0_668.zip",
+      "changelog": "## 版本 7.2.0（2026-06-27）\n\n### 新增功能\n\n1. WiFi SSID 自动切换代理：\n   * 可按当前连接的 WiFi 名称（SSID）以黑/白名单方式自动开启或关闭代理，切换通过 iptables 热切换瞬时生效、无需重启核心；并可单独设置非 WiFi 网络（移动数据）是否走代理。\n\n2. 订阅定时自动更新：\n   * 支持按设定的间隔小时数自动更新全部订阅，随服务启停，避免订阅过期。\n\n### 错误修复\n\n1. 控制接口偶发未就绪时不再导致启动失败：核心已启动即继续加载透明代理，模式/节点同步失败仅告警降级，可稍后重新下发。\n2. 节点解析修正多处字段映射：\n   * 修复 VMess JSON 格式 ws path 中 `?ed=` 未拆分导致连不通；\n   * Shadowsocks obfs 插件键名转换（obfs→obfs-local、mode/host 映射）；\n   * 增加 `skip-cert-verify`、`peer`(sni) 等别名兼容；\n   * 修正 Hysteria2 端口跳跃的分隔符解析。\n\n### 优化\n\n1. 开启 DNS 乐观缓存并使用 DNS 并发，提高 DNS 稳定性。\n2. 更新内置 sing-box 内核及广告规则、GeoIP / GeoSite 规则集、zashboard 面板等上游资源。\n3. 优化模块升级备份同步机制：仅增量备份个人配置与本地规则（direct.json 等），升级时强制更新 cn.zone 和 singbox/source/ 内置上游规则。\n\n* * *",
+      "size": 48650727,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781087190,
+      "version": "v7.1.0",
+      "versionCode": 710,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.1.0/NetProxy_v7.1.0_638.zip",
+      "changelog": "## 版本 7.1.0（2026-06-10）\n\n### 新增功能\n\n1. 全新图形化管理界面（WebUI）：\n   * 新增基于 Vue 的模块管理界面，涵盖仪表盘、节点、订阅、分应用代理、运行日志与常用配置编辑，可直接在 KernelSU / APatch / Magisk 管理器中打开。\n\n2. 内置中国 IP 列表与静态 ipset 优化：\n   * 透明代理内置中国大陆 IP 列表用于 CN-IP 绕过；默认绕过网段改用静态 ipset 加速匹配，并在不支持的内核上自动回退为逐条规则。\n\n3. CLI 支持清空运行日志。\n\n### 错误修复\n\n1. 修复开机自启 / 启动 sing-box 时进程残留在管理器冻结 cgroup，导致切后台后断网的问题。\n2. 订阅更新改为先下载到临时目录、成功后再替换旧节点，更新失败不再破坏现有节点；批量更新订阅时单个失败也会容错继续。\n3. 优化跨订阅切换节点的流程，并修复 Clash API 控制接口状态检测的漏洞。\n4. 节点转换：支持解析 Clash 的 `ws-opts.v2ray-http-upgrade`，并修正 sing-box HTTPUpgrade 的 host 字段。\n5. 修复处理含空格文件名时权限设置（set_perm）报错的问题。\n6. 中国 IP 列表下载失败时，自动回退使用已有旧文件。\n7. 操作结果按服务真实退出码反馈，停止失败时如实上报。\n\n### 优化\n\n1. 节点扫描改为单次 awk 处理，消除循环内 fork，加快加载速度。\n2. API 请求缓存 busybox 路径，避免每次请求重复探测。\n3. 运行日志增加分级与组件标签，降低噪声、便于排查。\n4. 更新内置广告规则、GeoIP / GeoSite 规则集与 zashboard 面板等上游资源。\n\n* * *",
+      "size": 47650826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780735970,
+      "version": "v7.0.5",
+      "versionCode": 705,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.0.5/NetProxy_v7.0.5_604.zip",
+      "changelog": "## 版本 7.0.5（2026-06-06）\r\n\r\n### 主要变更\r\n\r\n1. API 请求方式重构：\r\n   * 使用 busybox nc 替代 curl 发送 API 请求，移除对 curl 的依赖，兼容所有 Root 环境。\r\n\r\n2. 安装流程优化：\r\n   * 新增安装来源选择：支持模块内安装配套应用，安装时默认选择安装\r\n\r\n3. 错误修复：\r\n   * 修复 runtime.sh 脚本重定向语法错误。\r\n   * 增加 API 可用性检查超时时间。\r\n\r\n* * *",
+      "size": 47821673,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780624213,
+      "version": "v7.0.4",
+      "versionCode": 704,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.0.4/NetProxy_v7.0.4_599_lite.zip",
+      "changelog": "## 版本 7.0.4（2026-06-05）\n\n### 主要变更\n\n1. 服务启动与同步流程优化：\n   * 启动服务时强制同步出站模式与节点并进行严格校验：取消原有的警告容错设计。若控制接口就绪超时，或同步出站模式失败，直接中止启动服务。\n   * 手动选择模式下，若同步出站节点失败，同样直接中止启动服务，杜绝配置与运行状态不一致。\n\n2. 订阅与链接解析优化：\n   * 导入 vless/vmess 分享链接时，支持解析 WebSocket path 中的 `?ed=N` 参数为独立的 `max_early_data` / `early_data_header_name` 字段，并在生成 sing-box 或 Xray 配置时进行双向适配与转换。\n   * 回滚空指纹（`fp`）参数时默认使用 `chrome` 指纹的行为。\n   * 优化节点加载扫描逻辑，改用 `awk` 批量提取节点 tag，提升大规模节点下的扫描性能。\n\n3. 脚本兼容性与错误修复：\n   * 修复节点文件名中含空格、Emoji（如国旗字符）及特殊符号时导出链接失败的问题：重构位置参数处理，以 POSIX 兼容方式安全保留文件名参数，避免 Word Splitting（分词）造成解析错误。\n\n4. 出站模式与文档页面新增：\n   * 新增 `AllowAds` 允许广告出站模式。\n   * 文档系统新增莫奈配色编辑器和祈愿模拟器页面。\n\n* * *",
+      "size": 22049662,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780484234,
+      "version": "v7.0.3",
+      "versionCode": 703,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.0.3/NetProxy_v7.0.3_586.zip",
+      "changelog": "## 版本 7.0.3（2026-06-03）\n\n### 主要变更\n\n1. 内核与组件升级：\n   * `sing-box` 升级至 **1.14.0-alpha.28-reF1nd-android**。\n   * `zashboard` 控制面板升级至 **v3.7.1**。\n\n2. 透明代理路由优化：\n   * 优化了 `tproxy.sh` 脚本，减少子进程 fork 调用，提升模块启动速度。\n\n3. 订阅与节点管理优化：\n   * 订阅管理脚本 `subscription.sh` 新增 `stdin` 命令，支持从标准输入直接读取并导入节点。\n   * 订阅解析与添加新增 `-ua` (自定义 User-Agent) 及 `-hwid` (自定义 X-HWID 设备标识) 选项，并支持持久化保存与更新。\n   * 优化订阅添加逻辑，当订阅链接请求失败时，会自动回滚并清理新创建的空订阅文件夹，避免生成无元数据的残留空目录。\n\n4. WebUI 检测及跳转体验提升：\n   * 优化模块默认主页，增加 9999 端口服务连通性检测，成功则秒开跳转。\n   * 若服务未运行，将显示的诊断面板，打印排查日志并提示用户先启动服务。\n\n5. 模块安装及卸载逻辑修复：\n   * 新增模块卸载脚本 `uninstall.sh`，在卸载模块时自动清理 `/data/adb/netfilter` 内核驱动目录以及 `/data/adb/ksu(ap)/bin/ipset` 软链接。\n   * 为魅族设备增加检测，跳过 IPSET LKM 驱动部署，防止安装导致兼容性故障。\n\n* * *\n",
+      "size": 44151965,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779954765,
+      "version": "v7.0.2",
+      "versionCode": 702,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.0.2/NetProxy_v7.0.2_573.zip",
+      "changelog": "## 版本 7.0.2（2026-05-28）\n\n### 主要变更\n\n1. 性能模式与网络路由优化：\n   * 默认开启性能模式（`tproxy.conf` 中 `PERFORMANCE_MODE=1`）。\n   * 修复了部分设备在 Wi-Fi 环境下开启性能模式后代理问题\n\n2. 节点解析与转换优化 (Proxylink 内核升级)：\n   * 新增 Shadowsocks 插件 (`plugin`) 及参数 (`plugin-opts`) 的解析与转换支持\n   * 修复节点 `tag` 标签中类似 `>` 等特殊符号在生成 JSON 时被 HTML 转义为 `\\u003e` 导致引用不一致的问题。\n   * 空 `fp` (fingerprint) 参数时，节点转换将默认回退并应用 `chrome` 客户端指纹。\n\n3. 配置及清理：\n   * 移除内置的 `default.json` 节点，并且默认将 `CURRENT_CONFIG` 置空。\n   * 不再将 `default` 词条列为保留出站标签，防止命名冲突导致的过滤问题。\n\n4. 组件更新：\n   * `sing-box` 更新至 **1.14.0-alpha.26-reF1nd**\n   * `zashboard` 更新至 **v3.6.0**\n   * `AndroidTProxyShell` 更新至 **v26.05.28**\n\n\n* * *\n",
+      "size": 44020727,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778040145,
+      "version": "v7.0.1",
+      "versionCode": 701,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.0.1/NetProxy-Module.zip",
+      "changelog": "## 版本 7.0.1（2026-05-06）\r\n\r\n### 核心更新\r\n\r\n* 本次更新主要围绕 **sing-box 节点转换兼容性修复**、**zashboard 控制面板体验优化** 展开，进一步提升 7.x 版本的可用性与一致性。\r\n\r\n### 主要变更\r\n\r\n1. 节点转换与 sing-box 兼容性修复：\r\n   * 修正 VLESS 的 **ECH 参数** 到 sing-box 的映射逻辑。\r\n   * 补全 **Shadowsocks plugin** 到 sing-box 的转换支持。\r\n   * 提升由 Proxylink 生成 sing-box 配置时的兼容性与完整性。\r\n\r\n2. zashboard 与控制面板体验优化：\r\n   * 添加 **zashboard** 设到webui\r\n\r\n3. 组件更新：\r\n   * `sing-box` 更新至 **1.14.0-alpha.21-reF1nd**\r\n   * `zashboard` 更新至 **v3.5.1**\r\n\r\n* * *",
+      "size": 46933765,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777792429,
+      "version": "v7.0.0",
+      "versionCode": 700,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v7.0.0/NetProxy-Module.zip",
+      "changelog": "## 版本 7.0.0（2026-05-03）\r\n\r\n### 核心更新\r\n\r\n* NetProxy 正式完成从 **Xray** 到 **sing-box** 的整体迁移，核心架构、配置结构、运行时生成逻辑、节点与订阅管理均已围绕 sing-box 重构。\r\n* 本次为 **6.0.1 -> 7.0.0** 的大版本升级，包含核心切换、脚本体系重构、CLI 重写、透明代理优化以及设备兼容性改进。\r\n\r\n### 主要变更\r\n\r\n\r\n1. 核心全面迁移至 sing-box：\r\n   * 移除 Xray 相关核心、配置目录与旧更新逻辑，模块运行核心统一切换为 sing-box。\r\n   * 配置主目录从 `config/xray` 迁移为 `config/singbox`。\r\n   * 新增 Clash API 支持，并内置 zashboard 控制面板。\r\n\r\n2. 节点、订阅与配置生成能力重构：\r\n   * 订阅管理迁移至 `core/subscription.sh`，统一单链接、节点文件、订阅链接三种输入方式。\r\n   * 全面适配 sing-box 配置生成，增强多协议与多传输方式支持。\r\n   * 支持将 sing-box 节点配置重新导出为节点分享链接。\r\n\r\n3. CLI 与脚本架构重构：\r\n   * CLI 按 sing-box 架构全面重写，统一服务管理、节点切换、订阅更新、模式切换、Clash API、应用分流与透明代理控制入口。\r\n   * 新增 `common / config / api / nodes` 公共工具层，减少重复实现。\r\n   * `service / switch / runtime / subscription` 编排层重构，整体结构更清晰，后续维护成本更低。\r\n   * 移除旧的 `switch-config.sh`、`switch-mode.sh` 等分散逻辑，统一收敛为新的切换流程。\r\n\r\n4. 运行时与出站逻辑优化：\r\n   * 删除静态 `05_outbounds.json`，改为由运行时动态生成 `runtime/outbounds.json`。\r\n   * 支持手动选择与动态测速两种节点选择模式。\r\n\r\n5. 透明代理与底层性能优化：\r\n   * 优化 shell 执行性能，尽量减少不必要的进程 fork。\r\n   * 改进 POSIX 兼容性与脚本结构一致性。\r\n\r\n6. IPSET 与内核兼容增强：\r\n   * 集成 IPSET LKM 驱动，覆盖 `5.10 / 5.15 / 6.1 / 6.6 / 6.12` 多个内核版本。\r\n\r\n* * *\r\n",
+      "size": 51259556,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775874684,
+      "version": "v6.0.1",
+      "versionCode": 601,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v6.0.1/NetProxy-Module.zip",
+      "changelog": "## 版本 6.0.1（2026-04-11）\r\n\r\n### 核心更新\r\n修复了一些已知问题\r\n\r\n---",
+      "size": 25670008,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772174155,
+      "version": "v6.0.0",
+      "versionCode": 600,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v6.0.0/NetProxy-Module.zip",
+      "changelog": "## 版本 6.0.0（2026-02-27）\r\n\r\n### 核心更新\r\n* **全新原生管理界面**: 采用 **Miuix** 设计语言重构，带来更精致的视觉体验、更流畅的操作反馈以及显著的性能提升。详见 [Telegram 公告](https://t.me/NetProxy_Magisk/9971)。\r\n\r\n### 主要变更\r\n> [!IMPORTANT]\r\n> 由于涉及大量文件结构变更，建议先完全卸载旧版本模块后再进行重新安装。\r\n\r\n1. **模式切换逻辑重构**:\r\n   - 废弃 WebUI 实时生成路由的逻辑，改为使用预设的静态配置文件（`rule.json`, `global.json`, `direct.json`）。\r\n   - 彻底解决重启后无法自动恢复“全局/直连”模式的历史遗留问题。\r\n2. **直连模式配置保护**:\r\n   - 将直连模式依赖的 freedom 出站配置从 `outbounds/` 移至内部受保护路径 `confdir/routing/internal/proxy_freedom.json`。\r\n   - 优化 `switch-mode.sh`，确保即使出站节点被清空，直连模式依然稳固可用。\r\n3. **配置目录结构优化**:\r\n   - **路由规则统一化**: 新增 `confdir/routing/` 文件夹，集中管理所有路由 JSON 及 `routing_rules.json` 规则库。\r\n   - **TProxy 配置独立**: `tproxy.conf` 移入 `config/tproxy/` 文件夹，结构更清晰。\r\n   - **文件排序优化**: 重新排列 `confdir` 下的文件前缀，提升系统加载逻辑的可读性。\r\n4. **默认分组重构**:\r\n   - 将原 `outbounds/` 根目录下的节点配置迁移至 `outbounds/default/` 子目录。\r\n   - 自动同步更新 `module.conf` 中的 `CURRENT_CONFIG` 路径。\r\n\r\n---\r\n",
+      "size": 22620754,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771595062,
+      "version": "v5.0.1",
+      "versionCode": 501,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v5.0.1/NetProxy-Module.zip",
+      "changelog": "## 版本 5.0.1（2026-02-20）\r\n\r\n### 新功能与优化\r\n\r\n* **兼容模式**：新增 `兼容模式`（兼容旧版设备环境），修复在部分设备上的代理转发异常\r\n* **环境兼容增强**：\r\n  * 透明代理 (`tproxy.sh`) 移除对 `curl` 的硬依赖，新增基于 `busybox wget` 的自动下载回退机制\r\n  * 模块内置 `ipset` 二进制文件，移除系统环境依赖，原生适配 Magisk/KernelSU 安装运行环境\r\n* **模块控制面板**：Action.sh新增详细的界面状态输出与日志回显\r\n* **ProxyLink 升级**：更新 ProxyLink 的编译环境依赖至最新的 Go 1.26.0 \r\n\r\n### 问题修复与精简\r\n\r\n* 修复部分场景下启动 WebUI 代理服务异常的问题 \r\n* 移除遗留的“延迟刷新”等无用冗余代码\r\n\r\n---\r\n",
+      "size": 24044065,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771470945,
+      "version": "v5.0.0",
+      "versionCode": 500,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v5.0.0/NetProxy-Module.zip",
+      "changelog": "## 版本 5.0.0（2026-02-19）\r\n\r\n### 新功能\r\n\r\n* 支持 Hysteria2 协议（`hysteria2://` 链接导入与配置转换）\r\n* 状态页面添加国旗 emoji 显示 IP 所属地区\r\n* KernelSU 快捷方式\r\n\r\n### 网络与代理\r\n\r\n* tproxy.sh 升级至 v26.02.18\r\n* 秋风广告规则改为使用 geo 文件\r\n* WebUI 支持配置更多 tproxy 参数\r\n\r\n### 其他\r\n\r\n* 更新 Xray 内核至 v26.2.4\r\n* 不再默认安装 netproxy.apk\r\n* 删除单独的 TProxy 日志页面\r\n* 依赖更新：Vite 8.0.0-beta.14、KernelSU 3.0.2、Gradle 9.3.1 等\r\n\r\n---",
+      "size": 23836231,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768126575,
+      "version": "v4.0.6",
+      "versionCode": 406,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.6/NetProxy-Module.zip",
+      "changelog": "## 版本 4.0.6（2026-01-11）\r\n\r\n### 配置页与延迟检测\r\n\r\n* 新增延迟结果缓存机制，统一管理延迟数据\r\n* 优化延迟显示逻辑，排序与清理性能提升\r\n\r\n### 网络与代理\r\n\r\n* 阻止本地访问 TProxy 端口，防止流量回环\r\n* 优化外网 IP 获取\r\n\r\n### 订阅与规则\r\n\r\n* 订阅 User-Agent 调整为 **Clash**\r\n* 更新内置规则\r\n\r\n### 其他\r\n\r\n* 优化并清理部分代码实现\r\n\r\n---",
+      "size": 23159240,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767684511,
+      "version": "v4.0.5",
+      "versionCode": 405,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.5/NetProxy-Module.zip",
+      "changelog": "### 此版本有较多配置文件调整，建议卸载重装，或者手动处理module,routing_rules,01_inbounds,02_dns,03_routing\r\n\r\n## 版本4.0.5（2026-01-06）\r\n\r\n### WebUI 与前端结构调整\r\n* 全新的状态页设计（参考 flclash）\r\n* 重构 WebUI 服务层，按领域拆分为模块化结构\r\n* 移除新年特效相关代码\r\n* 调整顶部标题显示位置，移除顶部主题切换功能\r\n* 原“配置页”更名为“节点”，并更换图标\r\n* `uid-page.js` 重命名为 `app-page.js`\r\n* `i18n-service.js` 移入 `src/i18n/`\r\n* `monet.css` 移入 `styles/` 目录，移除 `style.css`\r\n* 删除 `status-card.css`\r\n\r\n---\r\n\r\n### 核心脚本与服务体系\r\n\r\n* 使用统一的 `service.sh` 替代旧的 `start.sh / stop.sh`\r\n* 合并启动与停止逻辑，支持：\r\n\r\n  * `start / stop / restart / status`\r\n  * `status` 显示 PID 与运行时间\r\n* `ksu-service.js` 统一调用新 `service.sh`\r\n* 服务日志同时输出到文件与 `stderr`\r\n* 修复 `log()` 输出到 stdout 导致命令替换捕获日志的问题\r\n\r\n---\r\n\r\n### 网络、代理与规则能力\r\n\r\n* 实现 **出站模式切换**\r\n* 优化 TProxy 脚本性能，减少外部进程调用\r\n* 内置 **秋风广告规则 v1.6.9**\r\n* 修改部分配置文件，尝试修复 DNS / 订阅相关问题\r\n\r\n---\r\n\r\n### 安装与设备兼容性\r\n\r\n* 全新的安装脚本\r\n* 优化 OnePlus A16 修复脚本与服务启动逻辑\r\n\r\n---\r\n",
+      "size": 22955904,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767530723,
+      "version": "v4.0.4",
+      "versionCode": 404,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.4/NetProxy-Module.zip",
+      "changelog": "\r\n## 版本 4.0.4（2026-01-04）\r\n\r\n### 核心与服务层改进\r\n\r\n* 修复热切换配置时误删 `direct / block` 出站的问题\r\n  *热切换现在仅清理 `proxy` 出站，规则更安全*\r\n* `service.sh` 增强日志能力\r\n\r\n  * 新增详细运行日志输出\r\n  * 自动识别并记录运行环境（KernelSU / APatch / Magisk）\r\n  * 输出 Module Info 信息\r\n* 将 `update-xray.sh` 的日志统一并入 `service.log`\r\n\r\n---\r\n\r\n### 节点与规则能力增强\r\n\r\n* 优化节点列表显示体验\r\n* 移除节点延迟测试并发限制\r\n* 支持导入 **Clash payload 规则列表**\r\n* 规则列表支持 **长按拖动调整顺序**\r\n\r\n---\r\n\r\n### WebUI 修复与优化\r\n\r\n* 修复代理模式切换时事件取值错误\r\n\r\n  * 使用 `modeGroup.value` 获取当前模式\r\n  * 切换后强制刷新界面，确保状态同步\r\n* 修复主题切换逻辑异常\r\n\r\n  * 新增 `currentIndex` 保存当前主题索引\r\n  * 确保主题循环切换正确\r\n* 修复当前标签页文字颜色问题\r\n\r\n  * 提升高亮标签可读性\r\n* 移除不再使用的依赖\r\n\r\n  * 移除 `webuix`、`TypeScript` 相关依赖\r\n\r\n---\r\n\r\n### 国际化与界面更新\r\n\r\n* 新增语言设置功能\r\n* 当前支持语言：\r\n\r\n  * 中文\r\n  * English\r\n  * URPK\r\n* 新增全新的日志页面，结构更清晰\r\n\r\n---",
+      "size": 22918256,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767410167,
+      "version": "v4.0.3",
+      "versionCode": 403,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.3/NetProxy-Module.zip",
+      "changelog": "## 版本 4.0.3（2025-12-30）\r\n\r\n### 稳定性与修复\r\n\r\n* 修复 WebUI 下拉菜单文字对齐与选中状态显示问题\r\n* 修复应用列表添加 / 删除后不刷新的问题\r\n* 修复节点导入、删除后列表状态不同步的问题\r\n* 修复运行中修改 TProxy 配置后停止服务清理不完整的问题（如 IPv6 规则残留）\r\n\r\n---\r\n\r\n###  WebUI 性能与交互优化\r\n\r\n* 服务启停改为**非阻塞执行**\r\n\r\n  * 启停操作立即响应，UI 不再卡顿\r\n  * 增加状态轮询与超时提示\r\n* 延迟检测改用 **spawn API**\r\n\r\n  * 测速过程不阻塞 UI\r\n  * 增加超时保护，提升稳定性\r\n* 优化 Toast 显示位置，不再遮挡底部导航栏\r\n\r\n---\r\n\r\n### 主题系统与视觉优化\r\n\r\n* 重构主题颜色管理逻辑\r\n* 新增 **Material 3 风格**主题支持\r\n* 支持浅色 / 深色模式下的手动主题色\r\n* 优化自动模式与莫奈取色的颜色应用逻辑\r\n* 调整主题切换按钮布局，统一视觉风格\r\n\r\n---\r\n\r\n### 节点与订阅系统升级\r\n\r\n* 引入 **Proxylink** 作为统一节点解析与订阅转换引擎\r\n* 节点解析与订阅处理更加稳定、规范\r\n* CLI、WebUI、订阅脚本统一解析逻辑\r\n* 移除旧版 URL2JSON 与 WebUI X 相关代码\r\n\r\n---\r\n\r\n### 其他优化\r\n\r\n* 统一应用信息获取逻辑，提升首次加载成功率\r\n* 优化内核更新提示行为\r\n* 精简冗余代码，提升整体可维护性\r\n\r\n---",
+      "size": 22903940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767256508,
+      "version": "v4.0.2",
+      "versionCode": 402,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.2/NetProxy-Module.zip",
+      "changelog": "---\r\n\r\n## 🎉 4.0.2 元旦特别版（2025-12-30）\r\n\r\n> **feat(webui)：2026 元旦特效 🎊**\r\n> 1 月 1–3 日生效：灯笼、飘雪、烟花；点击首个灯笼可关闭，关闭后本年度不再显示。\r\n\r\n---\r\n\r\n### DNS 与路由系统\r\n\r\n* 新增 DNS 配置能力\r\n\r\n  * 支持自定义 DNS 服务器\r\n  * 支持静态 Hosts 配置\r\n* 修复 DNS 规则不生效的问题\r\n* 新增 DNS 劫持路由\r\n* 调整路由与策略参数\r\n\r\n  * `policy.levels` 默认值改为 **0**\r\n  * 优化部分路由与代理相关参数\r\n* 出站结构调整\r\n\r\n  * `confdir` 新增出站文件：`Direct` / `Block` / `DNS-Out`\r\n  * 删除默认配置中的 `Direct`、`Block` 出站\r\n  * URL2JSON 节点转换中移除 `Direct`、`Block` 相关内容\r\n\r\n---\r\n\r\n### 核心性能与状态检测\r\n\r\n* 优化 Xray 运行状态与运行时统计\r\n\r\n  * 使用 `/proc` 获取 Xray 运行时间\r\n  * 替代 `ps / grep` 实现，提升 Android 兼容性\r\n  * 显著减少 `fork` 次数，降低 CPU 与 IO 开销\r\n* 内存使用统计优化\r\n\r\n  * 改为读取 `/proc/<pid>/status` 中的 `VmRSS`\r\n* 网络速率统计优化\r\n\r\n  * 移除 1 秒阻塞延迟\r\n  * 使用服务端差值计算\r\n  * 首页加载时间提升约 **1 秒**\r\n\r\n---\r\n\r\n### 配置页性能与结构重构\r\n\r\n* 配置页加载性能大幅提升\r\n\r\n  * Shell 层一次性获取配置目录结构\r\n  * 批量读取配置信息，减少重复调用\r\n  * 数据缓存避免重复加载\r\n* 渐进式与懒加载\r\n\r\n  * 分组展开才加载数据\r\n  * 节点列表支持滚动懒加载（IntersectionObserver）\r\n  * 按块加载，避免重复请求\r\n* 配置页布局重构\r\n\r\n  * 改为横向标签页（`mdui-tabs`）\r\n  * 标签栏支持横向滚动\r\n  * 订阅分组操作按钮移入标签页面板\r\n  * Tabs 适配 Monet 取色方案\r\n\r\n---\r\n\r\n### WebUI 交互与体验优化\r\n\r\n* 页面切换体验优化\r\n\r\n  * 所有页面统一延迟 200ms 切换\r\n  * 等待导航动画完成后再更新页面内容\r\n* 应用代理页面重构\r\n\r\n  * 支持多用户\r\n  * 支持显示系统应用\r\n  * 支持关闭分应用代理设置\r\n* 节点管理能力增强\r\n\r\n  * 新增节点批量操作工具栏\r\n  * 支持全部测试 / 按延迟排序 / 清理无效节点\r\n  * 支持并行延迟测试并缓存结果\r\n* 清理调试输出\r\n\r\n  * 删除 62 处 `console.log`\r\n\r\n---\r\n\r\n### 应用与系统信息获取优化\r\n\r\n* 移除 WebUI X 相关兼容代码\r\n\r\n  * 统一使用 KernelSU API 获取应用信息\r\n  * 应用图标统一使用 `ksu://icon/<packageName>`\r\n* 应用信息获取稳定性增强\r\n\r\n  * 内置重试机制（最多 10 次）\r\n  * 修复首次加载应用信息失败的问题\r\n* 用户空间显示优化\r\n\r\n  * 显示格式调整为：`应用名 [用户 999]`\r\n  * 描述栏仅显示包名\r\n\r\n---\r\n\r\n### 订阅与节点解析修复\r\n\r\n* 修复订阅解析失败问题\r\n\r\n  * 添加浏览器 User-Agent，绕过 Cloudflare 简单检测\r\n  * 新增订阅调试日志 `logs/subscription.log`\r\n* 节点解析能力增强\r\n\r\n  * `xhttp` 传输类型支持 TLS\r\n  * 支持自定义 headers 与 `xmux` 参数\r\n* 修复订阅更新与删除参数错误的问题\r\n\r\n---\r\n\r\n### 样式与文案优化\r\n\r\n* 导航与文案调整\r\n\r\n  * 配置 → **节点**\r\n  * 代理 → **应用**\r\n  * 更新节点页标题与空状态提示\r\n* 节点列表布局优化\r\n\r\n  * 移除多余左侧 padding\r\n  * 优化节点名称对齐方式，符合 Material Design\r\n* 选择器样式优化\r\n\r\n  * 使用 Monet 终极配色方案\r\n  * 统一主色 / 自定义色 / 表面容器色\r\n  * 修复 CSS 注释格式问题\r\n\r\n---",
+      "size": 21166938,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767166588,
+      "version": "v4.0.1",
+      "versionCode": 401,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.1/NetProxy-Module.zip",
+      "changelog": "## 版本 4.0.1（2025-12-30）\r\n\r\n## ⚠️ 重要提示（4.0.1）\r\n\r\n本版本 **已移除 `status.conf`**，并在 `module.conf` 中 **新增 `CURRENT_CONFIG` 字段**，用于记录当前生效的配置文件。\r\n\r\n由于当前安装脚本 **不会覆盖安装 `config` 目录下的文件**，如果你是从旧版本升级：\r\n\r\n* 现有配置文件 **不会被覆盖**\r\n* 但 `module.conf` 中 **可能缺少 `CURRENT_CONFIG` 字段**\r\n* 从而导致部分功能异常（如状态显示、配置切换异常）\r\n\r\n**解决方式：**\r\n\r\n* **推荐方式**：卸载旧版本后重新安装 4.0.1，以确保配置文件完整\r\n* **手动方式**：从发布的压缩包中，将最新的 `module.conf` 复制到模块目录下的 `config` 目录中\r\n\r\n---\r\n\r\n### 核心状态管理与服务控制\r\n\r\n* 重构 Xray 运行状态检测机制\r\n\r\n  * 使用 `pidof -s /data/adb/modules/netproxy/bin/xray` 判断真实运行状态\r\n  * 状态由「文件记录」改为「进程真实状态」，避免状态不同步问题\r\n* 配置状态管理重构\r\n\r\n  * 移除 `status.conf`\r\n  * 在 `module.conf` 中新增 `CURRENT_CONFIG` 字段，用于记录当前生效配置\r\n* 启停与配置切换逻辑调整\r\n\r\n  * `start.sh`：启动时从 `module.conf` 读取并同步当前配置\r\n  * `switch-config.sh`：切换配置时更新 `CURRENT_CONFIG`\r\n  * `stop.sh`：移除所有 `status.conf` 相关逻辑，统一使用 `pidof` 获取进程 ID\r\n  * WebUI / KSU Service：服务状态统一基于进程检测判断\r\n\r\n---\r\n\r\n### 协议与代理修复\r\n\r\n* 修复 WebSocket（ws）配置缺少 `tlsSettings` 的问题\r\n* OnePlus A16 兼容性修复\r\n\r\n  * 修复修复开关启用后未立即生效的问题\r\n\r\n---\r\n\r\n### 脚本与系统兼容性优化\r\n\r\n* 适配 APatch 的 busybox 路径\r\n* 简化 `start.sh`\r\n\r\n  * 移除无意义的配置写入操作\r\n* `stop.sh` 改为使用 `pidof` 获取进程 ID\r\n\r\n---\r\n\r\n### WebUI 与主题系统\r\n\r\n* 主题系统增强\r\n\r\n  * 新增莫奈取色功能开关\r\n  * 自动模式下支持系统动态取色\r\n  * 优化主题颜色标记与应用逻辑\r\n* 应用代理页面重构\r\n\r\n  * 支持多用户显示\r\n  * 支持显示系统应用\r\n  * 支持关闭分应用代理设置\r\n* 新增统一的外部链接打开方法\r\n* 同步优化相关 UI 组件样式\r\n\r\n---\r\n\r\n### 依赖升级\r\n\r\n* KernelSU：`^2.1.1` → `^3.0.0`\r\n* MDUI：`^2.0.0` → `^2.1.4`\r\n* Parcel：`^2.14.0` → `^2.16.3`",
+      "size": 21159992,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767094532,
+      "version": "v4.0.0",
+      "versionCode": 400,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v4.0.0/NetProxy-Module.zip",
+      "changelog": "## 版本 4.0.0（2025-12-30）\r\n\r\n---\r\n\r\n## ⚠️ 重要提示\r\n\r\n本版本 **对 `config` 目录结构进行了调整**，在 `config` 目录下 **新增了 4 个配置文件**。\r\n由于当前安装脚本 **不会自动安装这 4 个新增文件**，如果你是从旧版本升级：\r\n\r\n* 现有配置不会被覆盖\r\n* 但会 **缺少新增的配置文件**，可能导致部分功能异常\r\n\r\n**解决方式：**\r\n\r\n* **推荐方式**：卸载旧版本后重新安装 4.0.0，以确保配置文件完整\r\n* **手动方式**：从发布的压缩包中，将新增的配置文件复制到模块目录下的 `config` 目录中\r\n\r\n---\r\n\r\n### NetProxy 核心功能与架构（by @Fanju6）\r\n\r\n* 入站端口逻辑调整\r\n\r\n  * 不再从 `nbounds` 配置文件获取\r\n  * 统一使用默认端口 **12345**\r\n* NetProxy 专属 WebUI 管理器\r\n\r\n  * 可直接打开模块 WebUI\r\n  * 磁贴支持开启 / 关闭 / 重启，并显示运行状态\r\n* 全新透明代理实现\r\n\r\n  * 提升整体性能与稳定性\r\n* 应用代理模式重构\r\n\r\n  * 黑名单与白名单彻底拆分\r\n  * 不再共用同一应用列表\r\n* 代理能力增强\r\n\r\n  * 支持移动数据、WiFi 热点、USB 网络共享\r\n  * 支持 TCP / UDP / IPv6 代理开关\r\n* 路由与规则能力增强\r\n\r\n  * 新增路由规则设置功能\r\n* 主题与外观配置\r\n\r\n  * 新增主题与颜色设置\r\n  * 支持 12 种主题色\r\n* 配置与日志系统改进\r\n\r\n  * 统一 `config/` 目录下配置文件格式为 `.conf`\r\n  * 日志页新增 `tproxy.log`、`update.log` 显示\r\n  * 日志页支持保存日志与配置文件\r\n* Xray 运行方式调整\r\n\r\n  * 使用 `root:net_admin` 用户启动\r\n* 脚本体系重构\r\n\r\n  ```\r\n  scripts/\r\n  ├── cli                      # 命令行工具（主入口）\r\n  ├── core/                    # 核心服务脚本\r\n  │   ├── start.sh\r\n  │   ├── stop.sh\r\n  │   └── switch-config.sh\r\n  ├── network/                 # 网络 / 代理相关\r\n  │   └── tproxy.sh\r\n  │   \r\n  ├── config/                  # 配置解析\r\n  │   ├── url2json.sh\r\n  │   └── subscription.sh\r\n  └── utils/                   # 工具脚本\r\n      ├── update-xray.sh\r\n      └── clean_reject.sh\r\n  ```\r\n* 设备与启动相关改进\r\n\r\n  * 重命名 `oneplus_a16` 修复脚本\r\n  * 将修复脚本改为开关控制\r\n  * 支持模块开机自启动\r\n* 配置与节点 UI 优化\r\n\r\n  * 节点信息左边距缩小\r\n  * 延迟检测结果显示在节点信息内\r\n  * 支持显示当前正在使用的节点\r\n  * 优化配置页整体布局\r\n* 协议解析修复\r\n\r\n  * 修复 Trojan 节点解析问题\r\n\r\n---\r\n\r\n### WebUI（by @seyud）\r\n\r\n* WebUI 样式体系重构\r\n\r\n  * `mdui.css` 由本地文件改为通过 npm 引入\r\n  * 移除本地 `assets/mdui.css`\r\n  * 调整 `index.html` 中 CSS 加载顺序并添加说明\r\n* 下拉菜单交互修复\r\n\r\n  * 增加 `OpenDropdown` 状态管理\r\n  * 确保同一时间仅打开一个下拉菜单\r\n* UI 交互与可用性优化\r\n\r\n  * 重构确认对话框结构，宽度限制为 400px\r\n  * 扩大配置项“更多”按钮点击区域\r\n* 应用列表显示优化\r\n\r\n  * 包名支持自动换行，避免长包名溢出\r\n  * 优化列表布局与图标间距\r\n* 应用选择器修复与样式优化\r\n\r\n  * 修复复选框点击触发两次状态切换的问题\r\n  * 列表标题与描述支持换行\r\n  * 复选框样式适配 Monet 主题颜色\r\n\r\n---\r\n\r\n### CLI 命令行工具（by @hexl）\r\n\r\n* 新增 NetProxy CLI 管理脚本 `scripts/cli`\r\n* 支持通过 `adb shell` 管理 NetProxy：\r\n\r\n  * 服务控制：`status / start / stop / restart`\r\n  * 配置管理：`list / switch / current / add / remove / show`\r\n  * 订阅管理：`list / add / update / update-all / remove`\r\n  * 代理设置：`mode / apps / add / remove / reload`\r\n\r\n",
+      "size": 21159797,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766881613,
+      "version": "v3.0.1",
+      "versionCode": 301,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v3.0.1/NetProxy-Module.zip",
+      "changelog": "## 版本 3.0.1 (2025-12-28)\r\n\r\n### 更新 / 修复\r\n\r\n#### WebUI（by @Seyud）\r\n\r\n* **命令执行修复**：修复文件路径包含空格时命令执行失败的问题，读取和保存配置文件时为路径添加单引号处理。\r\n\r\n* **样式系统重构**：在不改变原有功能的前提下，将样式重构为模块化架构。\r\n\r\n  * 新增 `styles/` 目录统一管理样式\r\n  * 拆分为 `base.css`、`components/*.css`、`utilities.css`\r\n  * 使用 `style.css` 作为统一入口文件\r\n\r\n* **样式问题修复与优化**：\r\n\r\n  * 修复菜单项文字截断问题\r\n  * 为分段按钮组添加样式覆盖，优化选中态、悬停效果和图标颜色，适配 Monet 取色体系\r\n\r\n* **UI 交互与性能优化**：\r\n\r\n  * 重构应用图标懒加载逻辑，统一 KSU API 与 WebUI X 的图标加载方式\r\n  * 修复配置列表选中状态与交互异常，禁用不必要的 ripple 和 state-layer 效果\r\n  * 优化骨架屏逻辑，支持无图标配置列表样式\r\n  * 使用文档片段优化配置列表渲染性能\r\n  * 移除配置页面骨架屏，简化加载流程\r\n\r\n#### 其他\r\n\r\n* **路由修复与优化**：修复路由失效问题，并简化 Xray API 配置。\r\n",
+      "size": 19808249,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766822220,
+      "version": "v3.0.0",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v3.0.0/NetProxy-Module.zip",
+      "changelog": "## 版本 3.0.0 (2025-12-27)\r\n\r\n### 新增 / 改进\r\n\r\n#### WebUI 优化（by @Seyud）\r\n\r\n* 优化导航栏动画\r\n* 自动模式适配莫奈取色\r\n* 白名单应用删除即时生效，支持系统应用白名单\r\n* 调整延迟分类阈值，改善状态页面显示\r\n\r\n#### 代理与网络\r\n\r\n* 使用 TPROXY，支持 UDP 与 IPv6\r\n\r\n#### 配置与管理\r\n\r\n* 分离配置文件，实现模块化管理（入站 / 出站 / DNS 等分开）\r\n* 新的代理模式界面，支持黑名单 / 白名单模式\r\n* 新配置页面：显示协议、地址、端口，支持编辑配置文件及延迟测试\r\n* 支持热切换配置文件\r\n\r\n#### 订阅功能\r\n\r\n* 新增订阅功能，支持节点在线更新与管理\r\n\r\n### 修复\r\n\r\n* 修复 VLESS 配置中 `users` 数组缺少 `flow` 字段的问题\r\n\r\n### ⚠️ 重要提示\r\n\r\n本版本对配置文件结构进行了调整，模块化分离了配置文件。\r\n模块目录下的 `/config/xray/` 中新增了两个文件夹：\r\n\r\n* **confdir**：存放默认规则配置\r\n* **outbounds**：存放节点的出站配置\r\n\r\n如果你是从旧版本升级，可能会缺少新增的文件。\r\n建议操作方式：\r\n\r\n1. **推荐方式**：卸载旧版后重新安装，以确保配置完整。\r\n2. **备用方式**：手动从压缩包中将缺失文件复制到模块目录。",
+      "size": 19536141,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766493450,
+      "version": "v2.0.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v2.0.2/NetProxy-Module.zip",
+      "changelog": "## 版本 2.0.2 (2025-12-23)\r\n\r\n### WebUI 改进（by @Seyud）\r\n\r\n* **资源本地化构建**：样式与字体改为本地构建，优化初始化加载速度，修复部分样式异常。\r\n* **构建优化**：关闭 source maps，减少体积并提升加载效率。\r\n* **主题体验**：修复主题切换闪屏问题。\r\n* **架构重构**：单体 `app.js` 重构为模块化架构，提升可维护性。\r\n* **清理冗余**：移除未使用的 `app-selector.html` 文件。\r\n* **边到边布局适配**：支持动态系统 insets，优化悬浮按钮位置。\r\n* **应用列表优化**：引入 webuix，支持应用图标懒加载与缓存，优化骨架屏显示，增强列表兼容性，支持滚动懒加载。\r\n\r\n### 修复\r\n\r\n* 修复 SS 节点导入\r\n* 修复 VLESS + Reality 节点导入\r\n* 修复节点导入中文解析问题\r\n",
+      "size": 19455093,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765800036,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v2.0.1/NetProxy-Magisk.zip",
+      "changelog": "## 版本 2.0.1 (2025-12-15)\r\n\r\n### 新增\r\n\r\n* **配置文件**：支持导入节点链接。\r\n* **内核更新**：新增在线更新 Xray 内核功能。\r\n* **状态展示**：首页新增核心内存占用显示。\r\n\r\n### 修复\r\n\r\n* 修复延迟检测导致的 UI 卡顿问题。\r\n* 修复启动、关闭服务时的 UI 卡顿。\r\n* 修复延迟检测中 Google 无法检测的问题。\r\n* 修复 OnePlus 设备（ColorOS 16）Google 无法连接的问题。\r\n\r\n### 优化\r\n\r\n* **白名单规则**：新增/删除后即时生效，无需重启。\r\n* **配置切换**：切换配置文件后自动重启服务并应用新配置。",
+      "size": 19898894,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765367818,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v2.0.0/NetProxy-Magisk.zip",
+      "changelog": "## 版本 2.0.0 (2025-12-10)\r\n\r\n### 新增功能\r\n\r\n* **全新 WebUI**：采用 Material Design 3 全新界面设计，整体视觉更现代、交互更顺畅。\r\n\r\n  * 新增 *白名单* 页面\r\n  * 新增 *日志查看* 页面\r\n  * 原有的 *状态*、*配置* 页面全面升级\r\n\r\n### 优化\r\n\r\n* **目录结构重构**：项目结构更清晰、扩展更方便。\r\n\r\n  * `scripts/`：所有 Shell 脚本集中管理\r\n  * `bin/`：核心二进制文件 + GeoIP / GeoSite 数据\r\n  * `config/`：所有配置文件统一存放\r\n  * `logs/`：运行日志独立目录\r\n  * `webroot/`：前端页面资源\r\n\r\n* **Shell 脚本重构**\r\n\r\n  * 重写全部 5 个脚本文件\r\n  * 添加严格错误处理机制（`set -e`、`set -u`）\r\n  * 统一日志格式（INFO / WARN / ERROR 三级输出）\r\n  * 优化进程管理逻辑：增加进程验证、优雅终止与超时机制\r\n  * 完善函数文档、代码注释，提升可维护性\r\n  * 增强 iptables 规则管理，提高稳定性与兼容性",
+      "size": 19954996,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765264241,
+      "version": "1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/1.0.3/NetProxy-Magisk.zip",
+      "changelog": "## 版本 1.0.3 (2025-12-09)\r\n\r\n### 新增功能\r\n\r\n* **自动端口解析机制**：新增自动从代理配置文件 (`inbounds`) 中提取代理端口的功能。\r\n* **UID 白名单支持**：新增应用白名单机制，可通过 `uid_list.conf` 指定不走代理的应用，实现更精准的分应用代理控制。\r\n\r\n### 内核更新\r\n\r\n* **核心升级**：内核已更新至 `Xray-core v25.12.8`，带来协议支持增强、性能优化以及更高的兼容性。",
+      "size": 18904781,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748853018,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v1.0.2/NetProxy-Magisk.zip",
+      "changelog": "## 版本 1.0.2 (2025-06-02)\r\n\r\n### 新增功能\r\n\r\n* **启动等待机制**：增加了设备启动完成的判断逻辑，确保系统启动 (`sys.boot_completed=1`) 后再继续执行相关操作。\r\n* **存储挂载检测**：新增对 `/sdcard/Android` 目录的等待判断，确保存储卡挂载完成，提高系统稳定性。\r\n\r\n### 更新\r\n\r\n* **内核升级**：更新内核至 `Xray-core v25.5.16`，带来性能与兼容性的进一步提升。",
+      "size": 17175500,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747056441,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v1.0.1/NetProxy-Magisk.zip",
+      "changelog": "# 更新日志\r\n\r\n## 版本 1.0.1 (2025-05-12)\r\n\r\n### 新增功能\r\n- **WebUI 管理**：现在可以通过 Web 界面进行管理，提升操作便捷性。\r\n- **在线更新**：新增在线更新功能，用户可通过Magisk/KernelSU内进行升级。\r\n- **保留配置文件更新**：在更新过程中，配置文件将被保留，避免用户数据丢失。\r\n\r\n### 优化\r\n- **设计优化**：对一些设计进行了优化，提升了用户体验。",
+      "size": 16144983,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746936196,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v1.0.0/NetProxy-Magisk.zip",
+      "changelog": "**Full Changelog**: https://github.com/Fanju6/NetProxy-Magisk/commits/v1.0.0",
+      "size": 16134732,
       "prerelease": false
     }
   ],
   "version": "v9.2.6",
-  "versionCode": 926
+  "versionCode": 1350
 }

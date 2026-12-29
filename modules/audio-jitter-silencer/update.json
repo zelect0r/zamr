@@ -7,9 +7,117 @@
       "version": "v1.0.13",
       "versionCode": 1013,
       "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.13/magisk-module-audio-jitter-silencer-v1.0.13.zip",
-      "sha256": "47e11d5b5f85aa9ec85dbeef4c1be3969dcdcaceb714b02423b55536c43028eb",
-      "changelog": "",
-      "size": 0,
+      "changelog": "* Added com.google.android.verifier (Android Developer Verifier) into the whitelist\r\n* Added com.google.android.contactkeys into the whitelist\r\n* Disabled the WIFI scan throttling feature for reducing significant jitter\r\n* Added com.android.healthconnect.controller into the whitelist\r\n\r\nThe WIFI scan throttling feature generates very large jitter, so you could hear the difference.",
+      "size": 20654,
+      "prerelease": false,
+      "sha256": "47e11d5b5f85aa9ec85dbeef4c1be3969dcdcaceb714b02423b55536c43028eb"
+    },
+    {
+      "timestamp": 1782026825,
+      "version": "v1.0.11",
+      "versionCode": 1011,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.11/magisk-module-audio-jitter-silencer-v1.0.11.zip",
+      "changelog": "* Added com.google.android.safetycore into the whitelist\r\n",
+      "size": 20466,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749307551,
+      "version": "v1.0.10",
+      "versionCode": 1010,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.10/magisk-module-audio-jitter-silencer-v1.0.10-1.zip",
+      "changelog": "* Added com.qti.phone into the whitelist\r\n* Added the \"KernelSU-Next\" app into the whitelist\r\n\r\nEdit:\r\n* Reverted \"com.android.bluetooth\" deleted by my mistake",
+      "size": 20427,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746443176,
+      "version": "v1.0.9",
+      "versionCode": 109,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.9/magisk-module-audio-jitter-silencer-v1.0.9.zip",
+      "changelog": "* Added print spoolers into the whitelist\r\n",
+      "size": 20354,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1713162430,
+      "version": "v1.0.8",
+      "versionCode": 108,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.8/magisk-module-audio-jitter-silencer-v1.0.8.zip",
+      "changelog": "* Removed unnecessary files under $MODPATH\r\n",
+      "size": 20317,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1708946224,
+      "version": "v1.0.7",
+      "versionCode": 107,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.7/magisk-module-audio-jitter-silencer-v1.0.7-2.zip",
+      "changelog": "* Added other remaining all cutout app's to the doze white-list\r\n\r\nI think this reduces jitter extremely even for superficially unused cutouts)\r\n\r\nEdit: Added a forgotten cutout app to the doze white-list\r\n\r\nEdit2: Added KernekSU, Magisk alpha and Kitsune Magisk to the doze white-list",
+      "size": 20070,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1706599213,
+      "version": "v1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.6/magisk-module-audio-jitter-silencer-v1.0.6.zip",
+      "changelog": "* Added Punch hole cutout (system app) to the doze white-list (affecting devices even without Punch hole cutout)\r\n",
+      "size": 19823,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1693302203,
+      "version": "v1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.5/magisk-module-audio-jitter-silencer-v1.0.5.zip",
+      "changelog": "* Tuned the doze whitelist for audio\r\n",
+      "size": 19799,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687682323,
+      "version": "v1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.4/magisk-module-audio-jitter-silencer-v1.0.4.zip",
+      "changelog": "* Changed to set battery optimizations to be disabled without fail\r\n",
+      "size": 19717,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687235556,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.0.3/magisk-module-audio-jitter-silencer-v1.0.3.zip",
+      "changelog": "* Disabled the adaptive battery charging feature (esp. on Tensor devices)\r\n* Added some apps into the doze white-list\r\n",
+      "size": 19714,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1681206733,
+      "version": "v1.02",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/v1.02/magisk-module-audio-jitter-silencer-v1.0.2.zip",
+      "changelog": "* Separated changelog.md from README.md.",
+      "size": 19451,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1656347405,
+      "version": "V1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/V1.0.1/magisk-module-audio-jitter-silencer-V1-0-1-1.zip",
+      "changelog": "Added some checks for files",
+      "size": 19174,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1655982658,
+      "version": "V1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer/releases/download/V1.0.0/magisk-module-audio-jitter-silencer-V1-0-0.zip",
+      "changelog": "Initial release",
+      "size": 18647,
       "prerelease": false
     }
   ],

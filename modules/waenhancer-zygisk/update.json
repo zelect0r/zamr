@@ -7,9 +7,18 @@
       "version": "v1.7.2",
       "versionCode": 172,
       "zipUrl": "https://github.com/BhargavPalan/WaEnhancerZygisk/releases/download/v1.7.2/WaEnhancer-1.7.2-zygisk.zip",
-      "sha256": "ec5296db3352b979048263c03535309a309ab90853ab89966c4910a1027f0361",
-      "changelog": "",
-      "size": 0,
+      "changelog": "[NEW]\n* Bootloop protection: WaEnhancer counts incomplete boots and automatically disables itself after 3 failed boot attempts, or after repeated system_server restarts during the same boot\n* Module Action button in the root manager shows bootloop guard state, recent guard events and recent module logs\n* Added report.sh to create a shareable diagnostic report with device, module, Zygisk and logcat details\n* Module logs are streamed to a persistent wae.log file (rotated to wae.old.log) so they survive small logcat buffers on HyperOS/MIUI and similar ROMs\n\n[IMPROVED]\n* Restarting WhatsApp from the Home screen now shows a proper \"Restarting WhatsApp…\" status instead of a temporary error card, and gives the relaunch request time to settle before the old process exits\n* Informational WaEnhancer logs are now kept in release builds under the WaEnhancer logcat tag\n* Zygisk startup now logs the module version and process, and stays inert when safe mode is active\n* report.sh includes the persistent module log and current logcat in the generated report\n\n[FIXED]\n* Fixed release builds silently dropping informational module logs\n* Fixed the Home screen showing a misleading red error while WhatsApp was restarting\n",
+      "size": 9239849,
+      "prerelease": false,
+      "sha256": "ec5296db3352b979048263c03535309a309ab90853ab89966c4910a1027f0361"
+    },
+    {
+      "timestamp": 1798129182,
+      "version": "v1.7.1",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/BhargavPalan/WaEnhancerZygisk/releases/download/v1.7.1/WaEnhancer-WhatsApp-1.7.1-zygisk.zip",
+      "changelog": "[NEW]\n* Standalone Zygisk module: no LSPosed, Xposed or YukiHook required\n* Zygisk ZIP variants for WhatsApp, WhatsApp Business and both apps, with automatic APK installation\n* Added support for WhatsApp 2.26.49.93\n\n[IMPROVED]\n* The Chats and Groups tab badges now count the same unread chats WhatsApp counts, so channels, status and hidden chats no longer raise them and chats marked as unread are counted\n* WhatsApp uses less memory over time: closed chats and screens are no longer kept in memory, and caches that grew for the whole session are now cleared\n* WhatsApp starts faster after an update, since several hook lookups now need a single search\n\n[FIXED]\n* Fixed the Home tabs failing to load with \"Separate groups\" on WhatsApp 2.26.49.93\n* Fixed WaEnhancer crashing when the screen was closed or rotated while backing up or restoring stickers\n",
+      "size": 9230965,
       "prerelease": false
     }
   ],

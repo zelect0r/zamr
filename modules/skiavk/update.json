@@ -7,9 +7,117 @@
       "version": "v4.0.1",
       "versionCode": 401,
       "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/v4.0.1/SkiaVK-v4.0.1.zip",
-      "sha256": "3be87d68bc5c3b1b04c4db63830f199abe55b5b8dcebd9cfa91880ceedaa03b6",
-      "changelog": "",
-      "size": 0,
+      "changelog": "\n### Changed\n- Cut `skiavk-ctl.sh` status latency by ~6x on Android `mksh` by eliminating redundant `tr`/`sed`/`/system/bin/printf` forks, caching `resetprop` resolution, and emitting status JSON in a single `printf` call.\n- Switched `set-config` to return a lightweight acknowledgment instead of re-querying static hardware properties, and deferred WebUI config saves (`340ms`) until after the toggle pill animation settles.\n- Replaced the layout-shifting top banner on WebUI config saves with native toast feedback (reboot status remains on the Home card), avoided redundant `fetchLogs()` calls on toggle, and cached unchanged DOM icons.\n- Added diff-only caching (`last_desc`) to `update_card_description` and skipped fallback `module.prop` rewrites when `ksud module config` succeeds.\n- Read module version dynamically from `module.prop` in `customize.sh` and `hotinstall.sh`.\n\n### Fixed\n- Fixed `monet` palette seed parsing in `skiavk-ctl.sh` when Android stores color values with a leading `#` prefix.\n\n",
+      "size": 66475,
+      "prerelease": false,
+      "sha256": "3be87d68bc5c3b1b04c4db63830f199abe55b5b8dcebd9cfa91880ceedaa03b6"
+    },
+    {
+      "timestamp": 1796440642,
+      "version": "v4.0.0",
+      "versionCode": 400,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/v4.0.0/SkiaVK-v4.0.0.zip",
+      "changelog": "\n### Added\n- Material You 3 WebUI (`webroot/`) featuring wallpaper Monet palette generation, safe-area status bar insets, horizontal touch-swipe navigation, live graphics telemetry, HWUI and RenderEngine controls, on-demand shader cache purge, bootloop guard recovery, and a bounded runtime log viewer.\n- Unified POSIX Ash controller (`scripts/skiavk-ctl.sh`) serving single-line JSON telemetry and atomic configuration updates for both the WebUI and root shell scripts.\n- Per-boot property tracking via `/proc/sys/kernel/random/boot_id` (`applied.env`) so reboot prompts reflect exact early-boot injection state across stock and custom ROMs.\n- KernelSU 4.x rebootless hot-install support (`hotinstall.sh`) and native `ksud module config set override.description` module card updates.\n- Native `boot-completed.sh` hook serialized via `audit.lock` alongside `service.sh` for late-boot vendor override checks.\n- GitHub Actions CI (`ci.yml`) and tag-driven release automation (`release.yml`) publishing flashable archives and `update.json` directly to GitHub Releases.\n\n### Changed\n- Moved persistent runtime state and configuration to `/data/adb/skia_vulkan/` (`0700`/`0600` permissions) with automatic migration from v3.0.0 `/data/adb/modules_config/skia_vulkan/`.\n- Replaced instant-exiting `action.sh` with a standalone WebUI launcher (`KsuWebUIStandalone` and `WebUI-X`) and a 4-second interactive terminal status fallback.\n- Moved shader and pipeline cache purging out of early `post-fs-data.sh` into post-unlock install and WebUI actions to avoid FBE lock stalls and KernelSU's 10-second `post-fs-data` timeout.\n- Changed late-boot `logcat -b crash` scanning to passive telemetry reporting instead of disabling the module when third-party apps log `VK_ERROR_DEVICE_LOST`.\n- Added `skip_mount` during installation so root managers skip unnecessary overlay mounts.\n\n### Removed\n- Removed tracked `SkiaVK.zip`, `module/update.json`, `module/changelog.md`, and `module/util.sh` from the repository tree.\n- Removed invalid `debug.hwui.renderer=skiagraphite` check; native RenderEngine `graphite` is preserved when RenderEngine override is set to `off`.\n\n",
+      "size": 65545,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793423308,
+      "version": "3.0.0",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/3.0.0/SkiaVK.zip",
+      "changelog": "### What's Changed\n\n* Standardized Config Storage: Standardized runtime storage under `/data/adb/modules_config/skia_vulkan/` with atomic POSIX directory locking (`state.lock`) in `util.sh` to eliminate write races during early boot.\n* Threaded RenderEngine Guards: Automatically enforces GPU backpressure controls (`debug.sf.enable_gl_backpressure=1`, `debug.sf.latch_unsignaled=0`, `debug.sf.disable_backpressure=0`) when RenderEngine is active to eliminate fence race conditions and display flicker.\n* Scoped Shader Cache Purge: Hardened cache sanitization strictly to `cache/` and `code_cache/` trees, guarding against Qualcomm Adreno `vkCreatePipelineCache` deserialization crashes without touching application binaries.\n* Modern Pipeline Preservation: Automatically detects active Skia Graphite pipelines on Android 15/16, preventing regressions to legacy Ganesh.\n* Resilient Action Diagnostics: Replaced Unicode box glyphs with clean UNIX key-values and staged verbose forensics to disk (`diagnostics.txt`) to protect 64KB kernel pipe buffers from webview deadlocks.\n* Monotonic Uptime Dual-Logging: Switched from `date` to `/proc/uptime` dual-logging to `/dev/kmsg` and disk, preventing 1970-01-01 RTC time distortion during early init and preserving boot traces in `dmesg`.\n* Crash Buffer Watchdog: Scans `logcat -b crash` for `VK_ERROR_DEVICE_LOST` and Qualcomm compiler faults, triggering an immediate fail-safe rollback to `skiagl` upon driver initialization failures.\n* Script Hygiene: Ensured 100% POSIX Ash compliance across all lifecycle scripts with zero ShellCheck warnings, and pruned driver detection to Treble-compliant `/vendor` and `/odm` HALs.\n\n### Installation\n\n1. Download and flash SkiaVK.zip via Magisk (v20.4+), KernelSU, or APatch.\n2. Reboot device to activate the Vulkan pipeline.\n",
+      "size": 13773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790034975,
+      "version": "2.4.0",
+      "versionCode": 240,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.4.0/SkiaVK.zip",
+      "changelog": "### What's Changed\r\n\r\n- Standardized Config Storage: Moved persistent state from /data/adb/skia_vulkan/ to /data/adb/modules_config/skia_vulkan/ following modern root standards. Existing settings are migrated automatically during installation.\r\n- Threaded RenderEngine: Upgraded default RenderEngine opt-in from single-threaded skiavk to skiavkthreaded (debug.renderengine.backend=skiavkthreaded) to eliminate SurfaceFlinger composition stutters. Supports custom backend strings via config.\r\n- Live Diagnostics Action: Tapping the Action button in your root manager now displays real-time graphics status (HWUI renderer, RenderEngine backend, detected Vulkan HAL library, SoC platform, Android build) and safely recovers the module if the bootloop guard tripped.\r\n- Expanded Hardware Detection: Added probing for /odm/lib*/hw/, /vendor/odm/lib*/hw/, /vendor/lib*/egl/, and permission XML features, with case-insensitive software emulator filtering.\r\n- Boot Timeout Reliability: Cleanly disarms the bootloop guard on 480-second boot completion timeout to prevent false-positive disables on slow-booting devices.\r\n- Script Hygiene: Resolved ShellCheck SC2155 and SC2046 warnings, implemented PID-isolated atomic file writes, and refreshed technical documentation.\r\n\r\n### Installation\r\n\r\n1. Download and flash SkiaVK.zip via Magisk (v20.4+), KernelSU, or APatch.\r\n2. Reboot device to activate the Vulkan pipeline.\r\n",
+      "size": 10132,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782891249,
+      "version": "2.3.3",
+      "versionCode": 233,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.3.3/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.3.2...2.3.3",
+      "size": 7922,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782033633,
+      "version": "2.3.2",
+      "versionCode": 232,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.3.2/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.3.1...2.3.2",
+      "size": 10736,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781584876,
+      "version": "2.3.1",
+      "versionCode": 231,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.3.1/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.3...2.3.1",
+      "size": 11390,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780898189,
+      "version": "2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.3/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.2...2.3",
+      "size": 10892,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780798871,
+      "version": "2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.2/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.1...2.2",
+      "size": 10084,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780671100,
+      "version": "2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.1/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.0.1...2.1",
+      "size": 9540,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780670046,
+      "version": "2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.0.1/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/2.0...2.0.1",
+      "size": 9736,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780667438,
+      "version": "2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/2.0/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/1.5...2.0",
+      "size": 9579,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780623792,
+      "version": "1.5",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/dyokism/SkiaVK/releases/download/1.5/SkiaVK.zip",
+      "changelog": "**Full Changelog**: https://github.com/dyokism/SkiaVK/compare/1.4...1.5",
+      "size": 7308,
       "prerelease": false
     }
   ],

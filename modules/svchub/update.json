@@ -5,14 +5,158 @@
     {
       "timestamp": 1798186695,
       "version": "v1.6.1",
-      "versionCode": 161,
+      "versionCode": 17,
       "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip",
-      "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315",
-      "changelog": "",
-      "size": 0,
+      "changelog": "## [1.6.1] - 2026-12-25\n\n### Added\n\n- 新增搜索，可按名称、端口\n- 服务配置支持备注，展开服务时展示备注与命令内容\n- 新增页面显示设置，可隐藏 Termux 服务、命令与启停功能入口和显示服务数统计等\n\n### Changed\n\n- 配置格式优化，旧配置格式自动迁移\n- 优化页面数据读取逻辑，优化加载速度\n- 资源下载弹窗与首页优先显示本地缓存列表，静默获取资源清单有差异则更新缓存\n\n### Fixed\n\n- 修复服务配置命令无法存储管道符问题，优化命令存储\n- 修复资源下载页面卡顿，优化缓存列表的加载逻辑\n\n",
+      "size": 200013,
+      "prerelease": false,
+      "sha256": "3d66f7ed9546670ff0b1dc2ba429fc68730041a2efdaf932513d6a65d3609315"
+    },
+    {
+      "timestamp": 1797944317,
+      "version": "v1.6.0",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.0/SvcHub-16-1.6.0.zip",
+      "changelog": "## [1.6.0] - 2026-12-22\n\n### Added\n\n- 新增资源下载市场\n  - 服务配置页二进制服务区新增资源下载入口，分为服务下载和运行环境下载\n  - 读取仓库资源清单，将二进制、运行环境下载到服务目录，提供下载、仓库查看、与复制导入命令等操作\n\n### Changed\n\n- 二进制更新的解包方式精简为解压与不解压两种，旧配置非单文件自动按解压方式处理\n- 二进制更新支持通配符匹配资产文件名，下载失败日志显示具体原因，解压完成后显示落点路径\n\n### Fixed\n\n- 修复二进制更新与资源下载在代理加速失效时自动回退原始链接重试\n\n",
+      "size": 192362,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797331293,
+      "version": "v1.5.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.2/SvcHub-15-1.5.2.zip",
+      "changelog": "## [1.5.2] - 2026-12-15\n### Added\n\n- 服务项支持关联并编辑配置文件：\n  - 编辑服务时从 Termux files（默认进入 home，可访问 usr 等目录）或服务目录选择文本文件\n  - 配置页与状态页（服务未启动时）均可修改保存配置文件。编辑器带行号、不换行横向滚动、搜索替换和跳转到行\n- 二进制更新配置支持排序：点击排序按钮后上下调整条目顺序\n\n### Changed\n\n- 界面优化\n  - 导航栏改为底部悬浮，图标与文字并排，下滑隐藏上滑回显，保留左右滑动切换界面\n  - 界面文字按钮改为线性图标按钮\n- 二进制更新配置导入合并为「识别并导入」单按钮：仅追加未配置的新条目，已有条目保持不动\n- 管理器 Action 执行时立即巡检一轮， Action 状态摘要信息优化输出：运行中的服务按 PID | RAM | CPU | UPTIME 输出具体值\n\n",
+      "size": 175529,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794211300,
+      "version": "v1.5.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.1/SvcHub-14-1.5.1.zip",
+      "changelog": "## [1.5.1] - 2026-11-09\n\n### Added\n\n- 服务状态页新增「占用」按钮，弹窗汇聚展示运行中服务的 CPU 与 RAM 内存占用信息\n  - 弹窗内含服务数汇总信息\n  - 占用弹窗支持自动刷新，可随时暂停或恢复刷新\n- 服务配置弹窗新增「复制」「导入」按钮：复制导出当前表单 JSON，导入解析后填入表单，确认后自行保存\n- 服务状态页点击服务展开区中显示服务已运行时长\n\n\n",
+      "size": 155681,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793586125,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.0/SvcHub-13-1.5.0.zip",
+      "changelog": "## [1.5.0] - 2026-11-02\n\n### Added\n- 新增二进制服务在线更新功能、支持 GitHub 仓库来源的二进制文件更新，设立每小时/天/周检查文件版本，可开启自动更新\n\n### Changed\n- 外部访问默认值按安装环境区分：Magisk 首次安装默认开启，其他管理器默认关闭\n- 外部访问首次登录强制修改默认密码，改密前业务接口全部拒绝；设新密码时禁止回设 admin\n\n### Fixed\n- 修复 Wi-Fi 名称含 emoji 等特殊字符时匹配失败的问题\n- 修复英文界面下安装提示偶发回退中文的问题\n- 修复个别情况下开机命令保存后被截断的问题\n\n",
+      "size": 147461,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792768036,
+      "version": "v1.4.2",
+      "versionCode": 142,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.4.2/SvcHub-12-1.4.2.zip",
+      "changelog": "## [1.4.2] - 2026-10-23\n\n### Changed\n- 外部访问相关\n  - 优化外部访问响应速度\n  - 删除服务后确认弹窗立即关闭，保存转入后台执行，不再阻塞界面，失败回落\n\n### Fixed\n- 修复停止服务时等待时间过长的问题\n- 修复穿透后通过网页操作后掉登录的问题\n- 修复查看日志时刷新逻辑减少空转的问题\n\n",
+      "size": 112770,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792579547,
+      "version": "v1.4.1",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.4.1/SvcHub-11-1.4.1.zip",
+      "changelog": "## [1.4.1] - 2026-10-21\n\n### Added\n- 基本设置新增「唤醒锁」开关\n - 开启后持有唤醒锁保持 CPU 唤醒，减少锁屏后服务被系统休眠导致的巡检和启停响应延后问题\n- 长期 Token 按钮显示当前会话剩余天数（Token (Nd)）\n\n### Fixed\n- 修复httpd端口检测失败导致重复启动\n- 修复日志展示异常问题\n- 修复服务命令以 & 结尾时无法启动\n\n",
+      "size": 109366,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792333695,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.4.0/SvcHub-10-1.4.0.zip",
+      "changelog": "## [1.4.0] - 2026-10-18\n\n### Added\n\n- 新增服务「收尾命令」：编辑服务弹窗左下角点「收尾命令」展开输入框，服务停止后执行一次\n- 外部访问页新增网页图标与 PWA 支持：浏览器可「添加到主屏幕/安装为应用」发送到手机桌面上\n- 新增深色主题、可选跟随系统、深色、浅色\n- 新增英文界面语言切换支持\n\n\n",
+      "size": 105244,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791976605,
+      "version": "v1.3.6",
+      "versionCode": 136,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.6/SvcHub-9-1.3.6.zip",
+      "changelog": "## [1.3.6] - 2026-10-14\n\n### Added\n\n- 新增 Termux 服务「root 运行」开关：默认以 Termux 用户运行\n  - 开启后以 root 运行，工作目录与环境变量不变。\n\n### Changed\n\n- Termux 服务改为完整降权至 Termux 用户身份运行（用户与组）。\n  - 若启动时因文件属组问题无法启动使用`chown -R $(stat -c %u /data/data/com.termux):$(stat -c %g /data/data/com.termux) <服务目录>` 命令后启动，或以 root 身份运行\n- 移除服务「附加参数」设置项及界面展示；已填写的参数将失效且不保留，如有依赖请改用启动命令处理。\n- 服务状态页移除 start/stop 标签，配置页保留，保持首页简洁。\n\n### Fixed\n\n- 修复关闭「巡检保活」后重启手机不自动启动服务的问题：\n\n",
+      "size": 71204,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791709999,
+      "version": "v1.3.5",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.5/SvcHub-8-1.3.5.zip",
+      "changelog": "## [1.3.5] - 2026-10-11\n\n### Fixed \n\n- 本版本无实质性更新，仅作 KernelSU 模块发版要求 \n- 功能详见仓库 README.md\n\n",
+      "size": 70128,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790686938,
+      "version": "v1.3.2",
+      "versionCode": 132,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.2/SvcHub-1.3.2.zip",
+      "changelog": "## [1.3.2] - 2026-09-29\n\n### Added\n\n- 巡检保活开关：关闭后仅停止周期巡检的自动拉起，出定时停止窗、亮屏解锁、Wi-Fi 条件满足时的服务恢复照常执行\n- 亮屏白名单：亮屏解锁后只启动白名单内的服务（留空则恢复 start 标签的服务）；锁屏仍停止全部（锁屏白名单除外）\n\n### Changed\n\n- Wi-Fi 分组与屏幕状态白名单的选择弹窗改为左右两栏，同功能互斥组中已选服务置灰不可再选，互斥关系一目了然\n- 定时窗、巡检、Wi-Fi、亮屏日志改为仅在状态变化时记录，并注明服务被拦截启动的真实原因，减少无效日志\n\n### Fixed\n\n- 修复选择弹窗中两组互斥服务可被同时选中、重复配置后反复启停的问题\n- 修复页面输入框自动保存后不能正确回显、开关按钮无保存提示的问题\n\n",
+      "size": 69734,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790600733,
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.1/SvcHub-1.3.1.zip",
+      "changelog": "### Changed\n\n- 移除旧版配置的兼容代码，不再自动迁移配置（1.2.0及以前） ！！！\n\n### Fixed\n\n- 外部访问（网页端）安全加固：\n  - 外部访问（网页端）安全加固：限制登录与改密请求大小、拒绝空请求，禁用接口缓存与类型嗅探，增加同源校验，自动清理登录失败记录。\n  - 修复启停服务操作日志可被特殊参数伪造记录的问题。\n  - 修复服务名不合法、配置值含回车键等场景下，页面或接口返回异常的问题。\n\n",
+      "size": 67210,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790550452,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.0/SvcHub-1.3.0.zip",
+      "changelog": "### Added\n- 亮屏启停服务：亮屏解锁后恢复正常巡检，熄屏停止全部（可设锁屏白名单服务）\n  - 检测按10秒分片执行，以便亮屏解锁快速响应，锁屏判断依据按分片休眠间隔\n- **优先级**：定时启停> 亮屏启停> Wi-Fi 启停>普通巡检\n- 网页端全操作留痕，记录操作与来源\n\n### Changed\n- 优化页面布局方便服务配置和功能优先级展示\n- 三项导航栏，页面可直接左右滑动\n\n### Fixed\n- 修复二进制服务目录保存写入成功，但报错“未知配置键”问题\n- 修复网页端（外部访问）执行测试命令只写日志头、命令不执行的问题\n- 外部访问添加SameSite+自定义头防CSRF，命令区高危命令拦截执行安全加固\n\n",
+      "size": 69097,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790153139,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.2.0/SvcHub-1.2.0.zip",
+      "changelog": "### Added\n- 外部访问功能：同一局域网内用浏览器打开即可服务管理页，支持密码登录（默认admin）与长期 Token 登录（默认 30 天）\n  - 默认开启可关闭，本机访问http://127.0.0.1:5555 访问，配置文件在 config/web.conf 下\n  - 请自行按需设置强密码登录，密码连续输错自动锁定，稍后重试\n- 服务状态页新增筛选：全显示 / 已运行 / 已停止 / 自启动 / 非自启动\n- Wi-Fi 分组选择弹窗新增\"清空选择\"按钮\n\n### Changed\n- 配置存储拆分为设置与服务两个文件，防止服务项较多时，影响整体存取速度。（旧配置自动迁移）\n- 服务命令支持保留缩进与空行，多行脚本格式原样存取和展示，不再以`;`结尾拼接成一行\n- 默认收纳不常用的附加参数输入项，按钮切换显示\n- 优化部分日志输出描述\n\n### Fixed\n- 修复命令含特殊符号导致服务项解析失败问题\n- 修复含管道的命令在状态页显示不全问题\n\n",
+      "size": 222313,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789632175,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.1.0/SvcHub-1.1.0.zip",
+      "changelog": "### Added\n- 定时启停服务，按每日时间窗口服务全停跳过巡检，过时间窗后再恢复start标签的服务执行巡检\n  - 停止时间 / 启动时间：选好自动保存。这段时间内即为停止窗口，支持跨夜窗口\n- Wi-Fi 启停服务：打开开关后按所选分组启停，关闭开关则恢复普通保活逻辑，两组的选择的服务互斥，防止冲突\n  - 连接组：连上名单 Wi-Fi 时运行，离开即停止\n  - 断开组：离开名单 Wi-Fi 时运行，连上即停止\n- **优先级**：定时停止窗 > Wi-Fi 策略 > 普通巡检\n\n\n### Changed\n- 保活间隔下限由 5 秒调整为 10 秒,防止短时间内高频调用\n- 端口标签：仅 1-65535 显示 `port:` 前缀和`打开` 按钮，其他文本直显可做为描述标签\n- 日志弹窗可自动刷新到底部加载新内容，添加清空操作按钮\n\n### Fixed\n- 优化多服务项时的页面加载速度，\n- 优化删除服务项逻辑，若运行中退出后再删除，防止进程残留\n\n",
+      "size": 143430,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789229790,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.0.1/SvcHub_v1.0.1.zip",
+      "changelog": "### Fix\r\n1. 优化服务停止逻辑，服务自行执行退出优雅终止，若还存在执行强杀，防止进程残留\r\n2. 修复日志轮转失效问题，统一大小上限管理，默认为1MB，超过大小执行轮转保留最近的 1/4上下文\r\n3. 更新首次检启动逻辑和 `su` 路径的判断，以此兼容更多设备和 root 管理器，防止因为启动检查失效导致无法执行首次巡检。\r\n\r\n### 文件 SHA256 值\r\n`275ddd9649c1da1f4adcd19d3e851ca514c96656e33a1693f8e92a2b0b263078`",
+      "size": 29228,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788359821,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.0.0/SvcHub.zip",
+      "changelog": "KernelSU / Magisk 服务管理模块，开机自启 + 保活 Termux 服务与二进制服务，内置 WebUI 聚合管理。\r\n\r\n## 功能\r\n - 双类型服务：支持 Termux 服务（Termux 用户环境）与二进制服务（root 环境）\r\n - 开机自启 + 保活服务：可配置巡检间隔（5~86400 秒，默认 60 秒），服务被杀自动拉起\r\n - WebUI 管理：\r\n   - 状态页：实时显示运行状态，支持启动 / 停止 / 重启 / 查看日志，带端口有服务页的则可跳转浏览器打开\r\n   - 配置页：添加 / 编辑 / 删除 / 拖拽排序服务，开机命令支持测试模式运行\r\n   - 调试日志：可查看对应服务运行日志与模块调试记录\r\n   - 配置持久化：config.json 存储，首次安装自动创建，升级模块时自动保留。\r\n\r\n## 安装\r\n- 下载 ZIP → Root 管理器 → 模块 → 安装\r\n- 重启设备生效\r\n\r\n## 说明\r\n- Termux 服务需已安装 Termux 并下载对应软件包\r\n\r\n## ZIP校验（SHA256）\r\n`CE09DFE37B03552E256E23503D835B4EDE95A61B19358E5EE8041338A13C68AE`",
+      "size": 28591,
       "prerelease": false
     }
   ],
   "version": "v1.6.1",
-  "versionCode": 161
+  "versionCode": 17
 }

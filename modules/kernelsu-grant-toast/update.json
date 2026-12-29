@@ -5,14 +5,167 @@
     {
       "timestamp": 1797003337,
       "version": "2.6",
-      "versionCode": 26,
+      "versionCode": 17,
       "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip",
-      "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87",
-      "changelog": "",
-      "size": 0,
+      "changelog": "修复设备启动后 模块初始化尚未完成时收到提权事件导致崩溃\r\n修复模块崩溃后可能无法再次启动\r\n在模块崩溃时写入`/data/adb/ksu/log/grant_toast_crash.log`日志文件以便反馈\r\nFix a crash caused by privilege escalation events being received before module initialization completes after device boot.\r\nFix an issue where the module may fail to restart after crashing.\r\nWrite crash logs to `/data/adb/ksu/log/grant_toast_crash.log` when the module crashes to facilitate bug reports.",
+      "size": 642906,
+      "prerelease": false,
+      "sha256": "1a229ea64ae03832621a5fbf288f902c7918cfc2177e69b9afea047222f49c87"
+    },
+    {
+      "timestamp": 1795264668,
+      "version": "2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.5/KernelSUGrantToast.zip",
+      "changelog": "新增\"审计\"功能 当弹出提权提醒时写入日志 可在WebUI中查看(相比原始SuLog日志更简单 普通人可以很轻松的阅读 代价是丢失大量信息)\r\n新增俄语翻译by [LegacyFreeman](https://github.com/LegacyFreeman)\r\n尝试优化WebUI启动速度\r\n修复软重启后低概率触发模块描述异常\r\n微调WebUI部分页面的布局\r\n\r\nAdded an \"Audit\" feature that records an audit log whenever a privilege grant toast is shown; the\r\nlog can be viewed in the WebUI (it is simpler than the original SuLog logs and easy for ordinary\r\nusers to read, at the cost of losing a lot of information).\r\nAdded Russian translation by [LegacyFreeman](https://github.com/LegacyFreeman).\r\nAttempted to optimize WebUI startup speed.\r\nFixed a module description anomaly that could rarely occur after a soft reboot.\r\nFine-tuned the layout of some WebUI pages.",
+      "size": 642554,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792829886,
+      "version": "2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.4/KernelSUGrantToast.zip",
+      "changelog": "重写初始化时加载配置的方式\r\n支持设置是否启用WebUI振动反馈\r\n支持在提示提权时使用振动进行提醒 并支持设置振动时长 该功能默认关闭\r\n修复部分配置项在保存时可能出现异常\r\n修复WebUI在初始化时无论是否处于深色模式均会出现短暂白屏\r\n更新依赖项\r\n\r\nRewrote the way the configuration is loaded during initialization.\r\nAdded an option to enable or disable vibration feedback in the WebUI.\r\nAdded support for using vibration as a reminder when a privilege grant toast is shown, with a configurable vibration duration; this feature is disabled by default.\r\nFixed an issue where some configuration items could be saved incorrectly.\r\nFixed a brief white screen in the WebUI during initialization regardless of whether dark mode was enabled.\r\nUpdated dependencies.",
+      "size": 291063,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791903764,
+      "version": "2.3-resp",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.3-resp/KernelSUGrantToast.zip",
+      "changelog": "该版本文件内容和上版本完全一致 只是为了上新的KernelSU模块仓库\r\n如果管理器内没有更新提示则无需更新\r\n功能更新...下次一定",
+      "size": 284505,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790586242,
+      "version": "2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.3/KernelSUGrantToast.zip",
+      "changelog": "优化模块初始化速度\r\n移除\"设置实时生效(实验性)\"开关 功能改为常驻启用\r\n大幅优化模块文件体积\r\n支持设置Toast显示时长和相同软件的提醒冷却时间\r\n尝试优化翻译\r\n修复进程崩溃后WebUI仍会尝试执行热更新(可能导致意外情况)\r\n\r\nOptimized module initialization speed.\r\nRemoved the \"Apply Settings in Real Time (Experimental)\" toggle; the feature is now permanently enabled.\r\nSignificantly reduced the module file size.\r\nAdded settings for Toast display duration and the notification cooldown time for the same app.\r\nAttempted to improve translations.\r\nFixed an issue where the WebUI would still attempt to perform a hot update after the process crashed (which could lead to unexpected behavior).",
+      "size": 284505,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789230649,
+      "version": "2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.2/KernelSUGrantToast.zip",
+      "changelog": "修复在ReSukiSU上无法工作 close #13 \r\n在WebUI中添加了一些调试用功能\r\n阻止非arm64架构的设备进行安装(不必惊慌 因为在此之前该模块就只支持arm64的设备)\r\n如果模块未正常运行 会在打开WebUI时进行提示\r\nFixed an issue that prevented the module from working on ReSukiSU. Close #13 \r\nAdded several debugging features to the WebUI.\r\nPrevented installation on devices with architectures other than arm64 (there is no need to worry, as the module has only ever supported arm64 devices).\r\nDisplays a notification when opening the WebUI if the module is not running properly.",
+      "size": 459410,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788024872,
+      "version": "2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.1/KernelSUGrantToast.zip",
+      "changelog": "修复在最新KernelSU Release(32601)上无法工作 close #12 \r\n修复设备软重启后模块进程崩溃 close #11 \r\n长按添加应用按钮时支持通过手动输入包名添加应用(适用于将普通应用转系统应用后)\r\n卸载后清理残留的部分内容\r\n使用KernelSU的特性注册接管Su日志 后续使用时不再需要保持SU日志功能打开\r\nFixed an issue that prevented the module from working on the latest KernelSU Release (32601).Close #12 \r\nFixed a crash of the module process after a soft reboot. Close #11 \r\nWhen the Add App button is long-pressed, apps can be added by manually entering their package names (useful after converting a regular app into a system app).\r\nResidual files and data are cleaned up after uninstallation.\r\nUses KernelSU's built-in feature to register and take over Su logs; the Su logging feature no longer needs to remain enabled.",
+      "size": 453861,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782818683,
+      "version": "2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.0/KernelSUGrantToast.zip",
+      "changelog": "由于工作方式优化 不再支持设置是否检查SuCompat事件\r\n尝试支持对部分设置项热更新 需要在WebUI中开启'设置实时生效(实验性)'开关并重启\r\n修复新的判定方式未使用缓存的应用名 提高性能\r\n其他优化",
+      "size": 453060,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782405624,
+      "version": "1.9",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.9/KernelSUGrantToast.zip",
+      "changelog": "修复在最新版本KernelSU(32525)上无法工作\r\n改为基于应用UID获取提权数据 感谢[@hgcjd666666](https://github.com/NativeStar/KernelSUGrantToast/pull/8)",
+      "size": 450969,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782047290,
+      "version": "1.8",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.8/KernelSUGrantToast.zip",
+      "changelog": "WebUI:\r\n修复应用列表项长按时误触发振动\r\n修复打开添加应用对话框时自动弹出输入法\r\n其他:\r\n支持设置是否在启动后删除启动时生成的SuLog日志文件\r\n开启r8",
+      "size": 450162,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781265821,
+      "version": "1.7",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.7/KernelSUGrantToast.zip",
+      "changelog": "改用基于Shadcn的全新WebUI界面 支持多语言、深色模式等\r\n新增预置繁体中文和英语默认提示消息 将在模块启动时根据系统语言自动选择\r\n增加应用名缓存列表大小",
+      "size": 452961,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779203616,
+      "version": "1.6",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.6/KernelSUGrantToast.zip",
+      "changelog": "支持设置对提权应用的搜索深度 避免一些极端情况无法被检测(默认值1 过高会影响性能 酌情调整)\r\n支持设置对兼容提权的检测 避免少数情况下的提权事件被忽略(如果发现模块失效或严重漏提醒可尝试开启 但会带来性能影响)\r\n修复崩溃后可能无法修改模块描述提醒\r\n优化异常处理",
+      "size": 98438,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778859257,
+      "version": "1.5",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.5/KernelSUGrantToast.zip",
+      "changelog": "在初始化完成后删除启动时生成的SuLog文件 避免堆积\r\n优化安装方式 一定程度上降低安装后模块体积\r\n修改安装时文案",
+      "size": 96948,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777815378,
+      "version": "1.4",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.4/KernelSUGrantToast.zip",
+      "changelog": "修复自定义文本只能接受长度为63的字符(实际应为64)\r\n修复自定义提示文本含有某些符号时可能出现异常\r\n优化性能 移除了兼容模式提权的判定(根本用不到这个路径)",
+      "size": 96322,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776513785,
+      "version": "1.3",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.3/KernelSUGrantToast_1.3.zip",
+      "changelog": "修复忽略提示应用列表只有一个应用时功能失效\r\n新增在发生异常时修改模块描述提醒\r\n优化Android应用提权判断方式(不再会对管理器发出提醒 但进入SuLog页面除外)\r\n优化性能\r\n更改部分文案\r\n\r\n**Full Changelog**: https://github.com/NativeStar/KernelSUGrantToast/compare/1.2...1.3",
+      "size": 96199,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776174605,
+      "version": "1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.2/KernelSUGrantToast.zip",
+      "changelog": "支持忽略指定应用的授权提醒\r\n性能优化\r\n使用KernelSU功能实现临时覆盖模块描述\r\n\r\n**Full Changelog**: https://github.com/NativeStar/KernelSUGrantToast/compare/1.1...1.2",
+      "size": 96611,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775828839,
+      "version": "1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.1/KernelSUGrantToast_1.1.zip",
+      "changelog": "添加WebUI\r\n支持自定义提示文本\r\n\r\n**Full Changelog**: https://github.com/NativeStar/KernelSUGrantToast/compare/1.0...1.1",
+      "size": 96035,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775747202,
+      "version": "1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/1.0/KernelSUGrantToast_1.0.zip",
+      "changelog": "首次发布",
+      "size": 94824,
       "prerelease": false
     }
   ],
   "version": "2.6",
-  "versionCode": 26
+  "versionCode": 17
 }

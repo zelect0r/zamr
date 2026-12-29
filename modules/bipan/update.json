@@ -1,18 +1,215 @@
 {
   "id": "bipan",
-  "timestamp": 1798552255.3600752,
+  "timestamp": 1798097116.0,
   "versions": [
     {
       "timestamp": 1798097116,
       "version": "6.10.1",
-      "versionCode": 6101,
+      "versionCode": 61010,
       "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.1/bipan-6.10.1.zip",
-      "sha256": "4a5cf71983cdf779fde723aca14da4811c2a9652809d4747efc5e79630e02101",
       "changelog": "",
-      "size": 0,
+      "size": 852976,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1791489064,
+      "version": "6.10.0-5",
+      "versionCode": 61005,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.0-5/bipan-6.10.0-5.zip",
+      "changelog": "# Bipan\r\n- fix: :bug: wrap `BroadcastReceiverHook` proxy in try catch to unwrap non-reflection exceptions\r\n\r\n# Bipan Manager\r\n- build: update LeakCanary variant\r\n- refactor: :recycle: use an `Application` reference in `InstalledAppsRepo` instead of a PM one",
+      "size": 851150,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791474717,
+      "version": "6.10.0-4",
+      "versionCode": 61004,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.0-4/bipan-6.10.0-4.zip",
+      "changelog": "# Bipan Manager\r\n- feat: :sparkles: created a screen that displays active Broker processes and their information\r\n- fixed various bugs and improved performance where applicable\r\n- build: created `release`-based LeakCanary flavour\r\n- refactor: :recycle: created `AppContainer` for easier DI\r\n- refactor: :recycle: added `MATCH_UNINSTALLED_PACKAGES` to Package Manager query\r\n\r\n# BipanJava\r\n- perf: :fire: remove GSF ID hook as modern GMS versions already block such read\r\n\r\n# Bipan\r\n- feat: :sparkles: spoof `/proc/self/mountinfo` reads as Magisk may fail to hide mountpoints in different partitions",
+      "size": 850270,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790804845,
+      "version": "6.10.0-3",
+      "versionCode": 61003,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.0-3/bipan-6.10.0-3.zip",
+      "changelog": "## Bipan Manager (requires root access)\r\n- created!\r\n- you can sandbox and unsandbox apps using a GUI now\r\n\r\n## BipanBroker\r\n- fix: :bug: UAF\r\n- perf: :zap: reduce amount of comparisions in policies module\r\n\r\n## BipanJava\r\n- feat: :sparkles: stop `LauncherApps` enumeration\r\n- feat: :sparkles: block dynamic registration of Broadcast Receivers whose Intents are related to package alterations\r\n- refactor: :recycle: simplify GSF ID protection module\r\n- refactor: :recycle: reduce power of Telephony-allowlisted apps, granting access only to essentials (basically Carrier ID retrieval on SIM)",
+      "size": 859486,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789420947,
+      "version": "6.10.0-fd1",
+      "versionCode": 61001,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.10.0-fd1/bipan-6.10.0-fd1.zip",
+      "changelog": "## Grunfeld 1.8.0\r\nGrunfeld is now a *test-taking* app. It \"simply\" runs unit tests for each and every scope Bipan protects/spoofs. \r\nPassed tests show up as green in the UI, whilst failing ones as red. Sorry colorblind people :(\r\nGotta make it more accessible.\r\n\r\n## BipanJava\r\n- Intercept two \"new\" `MediaRouter(2)` methods:\r\n  - `getSystemSessionInfo`\r\n  - `setDeviceSuggestionsWithRouter2`\r\n\r\n\r\n- In `NetworkSpoofing`, gate SSID and BSSID spoofing behind a permission check. Only apps with precise location permission can access these fields in modern Android.\r\n\r\n- Diminish the power `Telephony`-allowlisted apps had: they can now access your carrier and SIM IDs, but not miscellaneous things like APN/MMS URLs and Cell Towers\r\n\r\n\r\n## Bipan\r\n- stop trapping `faccessat` as Zygisk got us covered\r\n- stop manually handling fingerprintable VFS nodes like `/proc/version` as SELinux is already hammering these requests in Android 16\r\n- hook `__system_property_find` to add desired props on-the-fly instead of just modifying the ones already in your phone",
+      "size": 852715,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788729001,
+      "version": "6.9.0",
+      "versionCode": 690,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.9.0/bipan-6.9.0-release.zip",
+      "changelog": "## Bipan\r\n- feat: :sparkles: add support for 32-bit executables (`armeabi-v7a`) + use our self-compiled `libdobby*.a` instead of a prebuilt one\r\n- feat: :sparkles: protect (spoof) very sensitive DRM `PROPERTY_DEVICE_UNIQUE_ID` (established at device provisioning) which is commonly accessed using the system function `getPropertyByteArray` at Java and native layer\r\n- feat: :sparkles: retort `statfs` queries to hosts file with \"not implemented\"\r\n- fix: :bug: don't [`BIPAN_PANIC`](https://en.wikipedia.org/wiki/Phrases_from_The_Hitchhiker's_Guide_to_the_Galaxy#Don't_Panic) on failed `getsockname`, instead pass the answer to app\r\n- perf :zap: stop trapping `socket` as my main worry - `AF_NETLINK` sockets for getting local IPs and ifaces - is already blocked in newer Android versions + it's a relatively hot syscall\r\n- perf :zap: handle `rt_sigaction` at injected side instead of doing IPC roundtrip to Broker\r\n- refactor: :recycle: setup an alternative `[stack]` for the SIGSYS handler so more apocalyptic crashes are handled :)\r\n- build: add TSan for debug builds `-fsanitize=thread`\r\n\r\n## BipanJava\r\n- feat: :sparkles: protect (spoof) GSF (Google Services Framework) ID accessed directly and without user prompting via `ContentResolver`\r\n- refactor: :recycle: unwrap reflection exceptions in `InvocationHandler`s `invoke()`s in `try/catch` to get true cause of error -> returns `null` in some Proxies, in others throws an Exception with a \"clean\" stacktrace (without BipanJava mentions)\r\n\r\n\r\n## Broker\r\n- perf :zap: clarify cleanup sites and stop reopening already open FDs in forked processes\r\n- refactor: :sparkles: handle `SIGBUS` and `SIGILL` in BrokerAssitant\r\n- fix: :bug: make the fixup of hosts file stat right\r\n- fix: :bug: strip Program Counter's arm64 PAC bits as well (was just doing it on `lr`)\r\n- fix: :bug: incorrect/bad `maps` PC-matching and prefetching logic",
+      "size": 846613,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787772681,
+      "version": "6.8.1",
+      "versionCode": 681,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.8.1/bipan-6.8.1-release.zip",
+      "changelog": "# Bipan\r\n- perf: :zap: reduce seccomp filter: don't trap some syscalls:\r\n   - `syslog`\r\n   - `userfaultd`\r\n   - `mq_notify`\r\n   - `statfs`\r\n   - `fstatfs`\r\n\r\n# Broker\r\n- refactor: :recycle: rename Broker processes to `BB-packageName` for easier grepping\r\n- perf: :zap: LAN violations optimizations:\r\n    - log `sendto` LAN addresses only once as the PC can be reused for legitimate WAN connections and will spam logcat\r\n    - don't log `connect`s to unspecified IPv4 and IPv6 addresses and reject them in userspace to avoid context switches\r\n- feat: :sparkles: ship BrokerAssitant on prod builds so we have logs in case something goes wrong :-)\r\n\r\n\r\n## BipanJava\r\n- feat: :sparkles: prevent trapped apps from enabling a common boot-aware component (`RescheduleReceiver`) so that they aren't autostarted at boot\r\n- fix: :bug: unwrap `InvocationTargetException`s, log and swallow the true cause to avoid bubbling exception to jailed app\r\n- refactor: :recycle: add `com.android.settings` to `TRUSTED_PACKAGES`\r\n- build: :sparkles: create debug `.pro` file",
+      "size": 518843,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786504112,
+      "version": "6.7.1",
+      "versionCode": 671,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.7.1/bipan-6.7.1-release.zip",
+      "changelog": "## Bipan\r\n- perf: :zap: ditch `mount`-like paths scrubbing. Instead of the heavy I/O broker-side and sending the `fd` across the boundary, use built-in Zygisk's `FORCE_DENYLIST_UNMOUNT`\r\n- refactor: :recycle: zero-initialize some `char` bufs in `spoofer.cpp`\r\n\r\n## Grunfeld 1.5.0 :sparkles:\r\n- refactor: :fire: removed some useless checks\r\n- build: 🏗️ disabled Gradle daemon to avoid millions of `java` processes on my pc",
+      "size": 517083,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785990198,
+      "version": "6.7.0",
+      "versionCode": 670,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.7.0/bipan-6.7.0-release.zip",
+      "changelog": "## fix: :bug: VoIP apps\r\n- hook `getifaddrs` and sanitize the linked list to maintain privacy\r\n- explicitly allow our local LAN IP so that these apps `bind` correctly\r\n\r\n## refactor: :recycle:  networking stuff\r\n- block both IPv4 and IPv6 unspecified addresses\r\n- block IPv6 localhost to force IPv4 (personal preference)\r\n\r\n## refactor: :fire: reduce amount of logs in release builds\r\n\r\n## fix: :lock: remove `safe_maps` trusting logic\r\n- system libs in early mappings will inevitably have malicious ancestors once app code loads and executes\r\n\r\n\r\n## perf: :zap:\r\n- stop trapping `getdents64` as it was merely for logging\r\n- stop spoofing `/proc/self/status` as it (probably) isn't a huge Bipan FP vector\r\n",
+      "size": 518699,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785373807,
+      "version": "6.6.0",
+      "versionCode": 660,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.6.0/bipan-6.6.0-release.zip",
+      "changelog": "## perf: :zap:  spin up independent Broker processes reparented to `init`\r\n- avoids blocking Zygisk's daemon threads\r\n- kernel eventually reaps the dead Brokers (which remain app-lifecycle aware), cleaning up used resources\r\n- Can be queried with : `ps aux | grep BBroker`\r\n\r\n## fix: :bug: logger issue where `destroyLogger` didn't unset the socket fd\r\n\r\n## fix: :bug: various memory related problems Broker-side like UAF and leaks\r\n\r\n## Misc\r\n- Cleaned up compiler and linker flags",
+      "size": 521203,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785209681,
+      "version": "6.5.0",
+      "versionCode": 650,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.5.0/bipan-6.5.0-release.zip",
+      "changelog": "Relative PR: https://github.com/OmarMesqq/Bipan/pull/37\r\n\r\n\r\nMajor changes: \r\n- Fix user bug report regarding `pidfd_open` failures not allowing Bipan to work. Just monitor Broker's `sockfd` in such cases\r\n- Implemented humble frame record stack unwinder Broker side to determine trust of syscalls\r\n- Fix numerous string/buffer overflows and memory leaks (C++ is fun!)",
+      "size": 330419,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784523517,
+      "version": "6.4.1",
+      "versionCode": 641,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.4.1/bipan-6.4.1.zip",
+      "changelog": "Fixed string related buffer overflows in Broker which caused some apps to crash",
+      "size": 328387,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784439139,
+      "version": "6.4.0",
+      "versionCode": 640,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.4.0/bipan-6.4.0.zip",
+      "changelog": "Please refer to [PR 35](https://github.com/OmarMesqq/Bipan/pull/35) to see what has changed (a lot)",
+      "size": 331795,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783122746,
+      "version": "6.2.0",
+      "versionCode": 620,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/6.2.0/bipan-6.2.0.zip",
+      "changelog": "",
+      "size": 347611,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1781916052,
+      "version": "5.9",
+      "versionCode": 59,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/5.9/bipan-5.9.zip",
+      "changelog": "",
+      "size": 320571,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781389004,
+      "version": "5.7",
+      "versionCode": 57,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/5.7/bipan-5.7.zip",
+      "changelog": "",
+      "size": 292603,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780859647,
+      "version": "5.4",
+      "versionCode": 54,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/5.4/bipan-5.4.zip",
+      "changelog": "",
+      "size": 277773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776943703,
+      "version": "5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/5.0/bipan-5.0.zip",
+      "changelog": "# Bipan 5.0\r\n\r\n## BipanJava\r\n- create `SettingsHook.java` which will compiled into `.dex` and injected in target process via C++ to spoof `Settings.Global` and `Settings.Secure` fields\r\n\r\n\r\n## Bipan\r\n### Build\r\n- :sparkles: link to [Dobby]() for inline hooking the Linker's (`liker64`) \r\n`dlopen`-like methods so we catch the very first shared libraries loaded by target app\r\n\r\n- improve compiler and linker flags for code quality and performance\r\n\r\n- link to `c++_static` as we aren't using topjohnwu's `libcxx` anymore\r\n\r\n### Improvements\r\n- drop magic number bypass in Seccomp and adopt a PC-relative approach for allowing syscalls originating from Bipan's memory, generating the filter on-the-fly using the lib's bounds\r\n\r\n- this allows us to trap syscalls that use more than 5 args!\r\n\r\n\r\n### Bug fixes\r\n- properly hook and block both Java- and native-layer Sensors related functions\r\n\r\n### New trapped syscalls\r\n- `readlinkat`\r\n- `getsockname`\r\n- `sendmsg`\r\n- `socket`\r\n- `mmap`\r\n- `mprotect`\r\n\r\n\r\n### Features\r\n- perform in-memory patches on call sites that trigger network related violations\r\n- explicitly allow loopback bind/listen calls, but trap those on unspecified addresses (`0.0.0.0` for IPv4 and `::` for IPv6). Also, for IPv4, block APIPA IP ranges\r\n\r\n- *TODO*: created a **non**-AS safe unwinder (`dlarr` wrapper) to get offending program counter so we can log it and patch its caller\r\n\r\n- The patcher is a mini assembler that generates machine code for properly neutering a call site (-4 bytes of trapped IP) with appropriate instructions\r\nto fool the app and prevent log spam on those that keep on retrying the violations\r\n\r\n- this allowed the creation of the function `is_trusted_system_caller` that bypasses syscalls coming from `/apex`, `/system`, etc while keeping app code restrained\r\n\r\n- trapping `readlinkat` introduced a fun problem (or is it?) to solve. We need a pool of spoofed FDs to fix the symlink as to point `memfd`'d memory to the actual location e.g. `/proc/self/maps`. Thus, the `storeSpoofedFD` was created.\r\n\r\n- *TODO*: although the pool of spoofed FDs is a `std::map<int, std::string>` guarded by a `std::mutex`, locking and unlocking the mutex inside the signal handler is a bad idea as, once again, it isn't AS-safe. We need a better solution, perhaps with atomics!\r\n\r\n",
+      "size": 253407,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773067649,
+      "version": "4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/4.2/bipan-4.2.zip",
+      "changelog": "\r\n## Features\r\n\r\n### Stealth:\r\n\r\n- `/proc/self/smaps` and `/proc/<PID>/smaps` are now spoofed\r\n\r\n\r\n### New syscalls are trapped:\r\n- `bind`\r\n- `listen`\r\n- `sendto`\r\n\r\n\r\n\r\nThis version attempts to prevent LAN device fingerprinting done by apps. Actions taken:\r\n\r\n- `listen()` on arbitrary ports is spoofed to success \r\n- `bind()` on arbitrary ports is spoofed to success\r\n- `sendto` IPv4 and IPv6 LAN (Class Private, Multicast and Broadcast) addresses are spoofed to success\r\n\r\n## Bug fixes:\r\n\r\n- Unknown syscalls are replied with `-ENOSYS` akin to the kernel's behavior\r\n- `/proc/meminfo` and `/proc/meminfo_extra` are not blocked anymore, rather they're spoofed. This stops some apps from breaking.\r\n\r\n## Refactor (improvements):\r\n- better concealing when app requests `/proc/self/maps`/`/proc/<PID>/maps`\r\n- spoof all `mounts` pseudofiles: `/proc/mounts`, `/proc/self/mounts`, `/proc/<PID>/mounts`",
+      "size": 40926,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772823935,
+      "version": "4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/4.1/bipan-4.1.zip",
+      "changelog": "This release fixes the issue of Bipan 4.0 where apps which load Breakpad-like libs which attempt to handle signals would not work. Bipan 4.1 simply allows registration of handlers of signals that are not `SIGSYS`, and installs itself using a syscall, instead of relying on `sigaction` and the userspace handled `libsigchain`. To attain this, we had to trap `sigaction` in the BPF.\r\n\r\n### Extras:\r\n- spoof even more sensitive `dev/__properties__/` props\r\n- spoof `perf_event_paranoid`",
+      "size": 36030,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772312350,
+      "version": "4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/4.0/bipan-4.0.zip",
+      "changelog": "## WARNING\r\n\r\nHardened apps that use Breakpad-like logic by implementing their own `SIGSYS` handler are currently broken in this release.\r\n---\r\n\r\nThis release introduces a major privacy gain compared to other Bipan versions. In addition to previous syscalls, it also traps the following:\r\n\r\n- `openat`\r\n- `faccessat`\r\n- `newfstatat`\r\n\r\nFor this release, I pivoted to JNI hooking as `postAppSpecialize` was causing headaches by trapping legitmate system threads.\r\nNow Bipan just populates the app's PID in a variable `safe_proc_pid_path` used for spoofing `/proc/<PID>/maps` on `preAppSpecialize`, whereas it just register the `SIGSYS` handler and hooks the JNI functions `clampGrowthLimit` and `clearGrowthLimit`. The rationale for these JNI functions is in `bipan.cpp`.\r\n\r\nWhen either of these functions is called, seccomp is applied and the original function is called.\r\n\r\nThe code also introduces a magic number in `shared.hpp` for bypassing seccomp traps (`SECCOMP_BYPASS`).  When the process gets a `SIGSYS`, system threads are directly bypassed and executed using this symbolic constant. The signal handler also scrubs `/proc/self/maps`/`/proc/<PID>/maps` to remove traces from itself or Zygisk whenever the app requests it. `execve`/`execveat` syscall aren't answered by fake success (`0`), rather by `-EACCESS`. \r\n\r\nFinally, the signal handler delegates blocking/spoofing logic to external modules (`blocker.cpp` and `spoofer.cpp`) which block senstive files and/or leverage `memfd_create` to create fake files to feed the app.\r\n\r\n\r\n### `service.sh`\r\nSpoof the additional fields:\r\n- `ro.boot.verifiedbootstate`\r\n- `ro.bootimage.build.fingerprint`",
+      "size": 35174,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1771946139,
+      "version": "3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/3.0/bipan-3.0.zip",
+      "changelog": "## `Bipan`\r\n### Fixes:\r\n- spoof the `RADIO` field as not to cause mismatches/detections by cross referencing with `RADIO_VERSION`\r\n\r\n\r\nThis release introduces `seccomp` to the target app. Due to differences in architectures, from now on, Bipan targets\r\nARM 64 bits only (`aarch64`/`arm64-v8a`).  Here's how it works:\r\n1. A function called `applySeccompFilter` has been created which is called on `preAppSpecialize` (**maybe this is too early as Zygote hasn't finished specialization of the app, and thus we intercept legit Android syscalls**)\r\n2. Internally, it registers a `SIGSYS` handler that stays on memory for the lifetime of the app\r\n3. The seccomp filter is applied: the syscalls `execve`, `execveat`, and `uname` are `SIGTRAP`ed\r\n4. This activates our listener, which logs the violation, the program counter and link register, and, when available, the library that triggered/called it\r\n\r\n## `BipanTest`\r\nCreated a companion test APK that can be installed to test Bipan features. Minimal SDK: 33\r\n\r\n- scans the typical `android.os.Build*` Java fields already spoofed by Bipan 2.0\r\n- loads a native library wchich runs the following system calls:\r\n   - `uname` using raw assembly\r\n   - uses fork/exec pattern to run `execve` on the child to run `/system/bin/echo` \r\n \r\n### Expected results:\r\n - Bipan should return a fake success value (0) for `uname` with spoofed values\r\n - Bipan should block `execve` in the child\r\n \r\n## `service.sh`\r\n- spoof `ro.com.google.clientidbase`\r\n- reinforce spoof of `*.manufacturer` already done by C++\r\n- reinforce spoof of `*.brand` already done by C++\r\n\r\n",
+      "size": 27558,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771698427,
+      "version": "2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/OmarMesqq/Bipan/releases/download/2.0/bipan-2.0.zip",
+      "changelog": "This releases supports for both `armeabi-v7a` and `arm64-v8a` (ARM 32 and 64 bits)\r\n\r\n## `service.sh`\r\nSpoofs the following fields:\r\n- `gsm.version.baseband`\r\n- `ril.sw_ver*`\r\n- `ro.build.description`\r\n- `ro.build.flavor`\r\n- `*build.fingerprint`\r\n- `*product.name`\r\n- `*product.model`\r\n\r\n## C++\r\nSpoofs only Java fields of `android.os.Build`* class and its `VERSION` subclass",
+      "size": 40516,
       "prerelease": false
     }
   ],
   "version": "6.10.1",
-  "versionCode": 6101
+  "versionCode": 61010
 }

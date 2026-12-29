@@ -1,18 +1,90 @@
 {
   "id": "device-faker",
-  "timestamp": 1798552255.3600752,
+  "timestamp": 1794218023.0,
   "versions": [
     {
       "timestamp": 1794218023,
       "version": "v1.7.0",
-      "versionCode": 170,
+      "versionCode": 20261109,
       "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.7.0/device_faker_v1.7.0.zip",
-      "sha256": "28ebf8d4791d63eff9d9a3a99831a438d84fde1f2c7ea2e9abaa2bb2e760c043",
-      "changelog": "",
-      "size": 0,
+      "changelog": "<details>\r\n<summary><strong>📝 English Changelog</strong></summary>\r\n\r\n### 🆕 New Features\r\n- 🩺 Property areas unreadable from the app domain can now be spoofed\r\n- 🚀 WebUI now uses KernelSU pm/io interfaces — package enumeration and file I/O without shell forks\r\n- 🔄 Template conversion runs fully in the frontend: import legacy module ZIP / system.prop directly, no CLI or temp files\r\n- 🎯 Online template library now searches by description and fetches one aggregated file instead of per-file requests\r\n- 🧩 Completed custom_props explicit directives and __DELETE__ (soc_model / android_version families, sdk_int deletable)\r\n- 🪟 Foreground detection now uses the TOP set, so split-screen / floating windows are no longer misjudged\r\n- 🏷️ Log now carries a version banner (version + git hash + build time)\r\n\r\n### 🐛 Bug Fixes\r\n- 🛡️ Fixed config being unreadable after Zygisk Next 1.5.3's extensive sepolicy.rule changes, which silently disabled all spoofing (config is now read by companion)\r\n- 🎲 Fixed random device model when several templates declare the same package (deterministic by config order, with a WebUI warning)\r\n- 🇨🇳 Fixed installer text falling back to English on Chinese devices\r\n- 🔍 Fixed WebUI clone config resolution; editing a clone no longer wipes the main app entry\r\n- 🧹 Fixed duplicate rows and false \"configured\" badges for one app instance, with explicit config scope labels\r\n- 🕵️ Property area copies now use anonymous-mapping camouflage\r\n- 🧪 Fixed properties not applying during the cold-start window in hybrid mode (in-process COW now also runs with companion_resetprop)\r\n\r\n### ⚡ Improvements\r\n- 🏎️ Zero-fork property reads in companion — existence checks and backups query the property areas directly\r\n- 👻 Never write properties absent on this ROM — no more enumerable ghost properties\r\n- 📦 Module no longer bundles device_faker_cli, shrinking the package\r\n- 🧱 cow_props split into 11 modules for clearer responsibilities\r\n- ⬆️ Dependency upgrades: rsbinder 0.11, 20+ WebUI dependencies, CI now on NDK r30\r\n</details>\r\n\r\n### 🆕 新功能\r\n- 🩺 app 域不可读的属性区也能伪装\r\n- 🚀 WebUI 接入 KernelSU pm/io 接口，包枚举与文件读写全程零 shell fork\r\n- 🔄 模板转换改纯前端，直接导入旧模块 ZIP / system.prop，无需 CLI 与临时文件\r\n- 🎯 在线模板库支持按模板描述搜索，一次拉取聚合文件替代逐文件请求\r\n- 🧩 补齐 custom_props 显式指令与 __DELETE__（soc_model / android_version 删族、sdk_int 可删除）\r\n- 🪟 前台应用检测改用 TOP 集合，多窗口 / 小窗下不再误识别\r\n- 🏷️ 日志新增版本 banner（版本号 + git hash + 构建时间）\r\n\r\n### 🐛 修复\r\n- 🛡️ 修复因 Zygisk Next 1.5.3 的 sepolicy.rule 大改导致读不到配置伪装全部失效（配置改由 companion 读取）\r\n- 🎲 修复多模板声明同一包名时机型随机（命中改为 config 书写顺序，WebUI 提示争用）\r\n- 🇨🇳 修复中文设备安装文案显示英文\r\n- 🔍 修复 WebUI 分身配置解析错位、编辑分身会误删主应用条目\r\n- 🧹 修复同一应用实例重复显示与「已配置」误判，并标注配置作用范围\r\n- 🕵️ 属性区副本改为匿名映射伪装\r\n- 🧪 修复 hybrid 模式冷启动窗口内属性未生效（companion_resetprop 也跑进程内 COW）\r\n\r\n### ⚡ 改进\r\n- 🏎️ companion 读取属性零 fork —— 存在性判定与备份直接查属性区\r\n- 👻 属性写入「本机不存在就不写」，不再留下可枚举的幽灵属性\r\n- 📦 模块不再打包 device_faker_cli，安装包体积减小\r\n- 🧱 cow_props 拆分为 11 个模块，职责分层便于维护\r\n- ⬆️ 依赖全量升级：rsbinder 0.11、WebUI 依赖 20+ 项、CI 升 NDK r30",
+      "size": 928204,
+      "prerelease": false,
+      "sha256": "28ebf8d4791d63eff9d9a3a99831a438d84fde1f2c7ea2e9abaa2bb2e760c043"
+    },
+    {
+      "timestamp": 1790417950,
+      "version": "v1.6.0",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.6.0/device_faker_v1.6.0.zip",
+      "changelog": "### 🆕 新功能\r\n- 🏷️ Build层新增 Build.BOARD / Build.SOC_MODEL 伪装\r\n- 📅 新增 security_patch 安全补丁日期伪装字段\r\n- 🆔 新增 display_id / incremental 专用伪装字段\r\n- 📐 新增按应用 DPI 伪装支持\r\n- ✏️ WebUI 自定义属性伪装开放编辑\r\n- 📦 安装脚本 Zygisk 检测兼容独特 Zygisk 实现\r\n- 🔗 关注模块弹窗新增官网入口\r\n\r\n### 🐛 修复\r\n- 🔄 修复前台门控两类失效 — 应用首启竞态与 packages.list 快照过期\r\n- 🌐 修复在线模板库大量加载失败\r\n- 🧹 修复开关改回默认后键值残留问题\r\n- 🎯 修复多开包名「已配置」状态误判\r\n- 🔒 属性区改用进程私有副本，消除 maps 中的 rw-p 指纹\r\n- ⏱️ 切后台恢复提速至 0.5 秒\r\n\r\n### ⚡ 改进\r\n- 🏎️ 长属性值支持原地更新，无需删除重建\r\n- 🤖 rsbinder 升级至 0.10，适配 Android 10~17\r\n- 🗑️ 移除 CPU 伪装功能\r\n- 🔇 非 debug 模式下模块与 companion 完全静默\r\n- 🚀 WebUI 首屏路径瘦身与应用列表性能优化\r\n- 💾 安装脚本默认保留已有配置\r\n\r\n<details>\r\n<summary><strong>📝 English Changelog</strong></summary>\r\n\r\n### 🆕 New Features\r\n- 🏷️ Added Build.BOARD / Build.SOC_MODEL camouflage at Build layer\r\n- 📅 Added security_patch security patch date spoofing field\r\n- 🆔 Added dedicated display_id / incremental spoofing fields\r\n- 📐 Added per-app DPI spoofing support\r\n- ✏️ WebUI custom property spoofing is now editable\r\n- 📦 Installer script Zygisk detection compatible with unique Zygisk implementations\r\n- 🔗 Follow dialog added official website entry\r\n\r\n### 🐛 Bug Fixes\r\n- 🔄 Fixed two foreground gating failures — cold-start race and stale packages.list snapshot\r\n- 🌐 Fixed massive online template library load failures\r\n- 🧹 Fixed residual key values when switches are set back to default\r\n- 🎯 Fixed multi-open package \"configured\" status misdetection\r\n- 🔒 Property areas now use process-private copies, eliminating rw-p fingerprint in maps\r\n- ⏱️ Background restore sped up to 0.5s\r\n\r\n### ⚡ Improvements\r\n- 🏎️ Long property values support in-place update without delete+recreate\r\n- 🤖 rsbinder upgraded to 0.10, compatible with Android 10~17\r\n- 🗑️ Removed CPU spoofing feature\r\n- 🔇 Module and companion fully silent when debug is off\r\n- 🚀 WebUI critical path slimmed and app list performance optimized\r\n- 💾 Installer script keeps existing config by default\r\n</details>",
+      "size": 969705,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785562581,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.5.0/device_faker_v1.5.0.zip",
+      "changelog": "## ⬆️[v1.4.0 → v1.5.0] - 2026-08-01\r\n\r\n### 🆕 新功能\r\n- 🌍 新增土耳其语翻译（by @mamiiblt）\r\n- 🧬 新增CPU伪装能力\r\n- 👥 WebUI应用页支持显示多用户应用\r\n- 📦 安装脚本新增Zygisk检测与中英双语自动切换\r\n- 🔒 新增COW属性伪造引擎 — 替代full模式，per-process隔离零驻留\r\n- 🔄 companion_resetprop 开关替代 resetprop 模式\r\n- 🏷️ Build层新增 Build.HARDWARE 伪装\r\n\r\n### ⚡ 改进\r\n- ⚡ 优化模块底层性能（by @Tools-cx-app）\r\n- 👆 WebUI支持侧滑返回逐级导航\r\n- 🎬 优化WebUI页面衔接动画\r\n- 🏗️ 日志系统重构\r\n- 🎨 优化WebUI样式\r\n- 📦 更新WebUI构建依赖\r\n- 🏗️ 移除WebUI-X API，采用纯KernelSU WebUI API\r\n- 🏎️ resetprop 启用 skip_svc 直写 + 属性区压缩\r\n- 🏗️ 移除模式区分 — 统一为COW + companion唯一执行流\r\n- 🔄 companion resetprop 恢复机制重构优化\r\n\r\n<details>\r\n<summary><strong>📝 English Changelog</strong></summary>\r\n\r\n## ⬆️[v1.4.0 → v1.5.0] - 2026-08-01\r\n\r\n### 🆕 New Features\r\n- 🌍 Added Turkish language translations（by @mamiiblt）\r\n- 🧬 Added CPU camouflage\r\n- 👥 WebUI apps page supports multi-user apps display\r\n- 📦 Installer script added Zygisk detection and automatic Chinese/English language switching\r\n- 🔒 New COW property spoofing engine — replaces full mode, per-process isolation with zero residency\r\n- 🔄 companion_resetprop switch replaces resetprop mode\r\n- 🏷️ Added Build.HARDWARE camouflage at Build layer\r\n\r\n### ⚡ Improvements\r\n- ⚡ Optimized module underlying performance (by @Tools-cx-app)\r\n- 👆 WebUI supports step-by-step swipe-back navigation\r\n- 🎬 Optimized WebUI page transition animations\r\n- 🏗️ Refactored logging system\r\n- 🎨 Optimized WebUI styles\r\n- 📦 Updated WebUI build dependencies\r\n- 🏗️ Removed WebUI-X API, adopted pure KernelSU WebUI API\r\n- 🏎️ resetprop enabled skip_svc direct write + property area compaction\r\n- 🏗️ Removed mode distinction — unified into single COW + companion execution flow\r\n- 🔄 Refactored and optimized companion resetprop restore mechanism\r\n\r\n</details>",
+      "size": 999741,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777711413,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.4.0/device_faker_v1.4.0.zip",
+      "changelog": "## ⬆️[v1.3.5 → v1.4.0] - 2026-05-02\r\n\r\n### 🆕 新功能\r\n- 🖥️ WebUI应用页支持系统应用显示切换\r\n- 🌐 WebUI加入在线模板GitHub源\r\n- 🏷️ 为三种模式补充 build_id 与 Build.ID 伪装支持\r\n- 📥 WebUI模板页新增导入/导出工具与本机模板导出功能\r\n- 📤 WebUI模板页模板卡片添加导出按钮\r\n- 👆 WebUI支持左右滑动切换页面\r\n- ✏️ WebUI模板页支持编辑已存在模板名称\r\n\r\n### 🐛 修复\r\n- 🧹 修复WebUI模板编辑页清空部分字段后旧值残留问题\r\n- 🔄 修复resetprop模式自定义属性伪装会话在前后台切换时的状态同步问题\r\n\r\n### ⚡ 改进\r\n- 🔗 更新适配jni 0.22 API\r\n- ⚡ 大幅优化WebUI页面切换性能\r\n- ⚡ 优化WebUI应用列表加载性能\r\n- 🏗️ 重构WebUI在线模板库全链路\r\n- 📏 使用最前沿Web技术 pretext 优化WebUI在线模板虚拟列表文本高度测量\r\n- 🚀 优化WebUI首屏切页响应\r\n- 🎬 添加WebUI页面切换动画\r\n- 🦀 将外部调用resetprop二进制重构为内置Rust库（by @Tools-cx-app）\r\n- 💾 改进配置文件备份格式\r\n\r\n<details>\r\n<summary><strong>📝 English Changelog</strong></summary>\r\n\r\n## ⬆️[v1.3.5 → v1.4.0] - 2026-05-02\r\n\r\n### 🆕 New Features\r\n- 🖥️ WebUI apps page supports system app display toggle\r\n- 🌐 WebUI online template library added GitHub source\r\n- 🏷️ Added build_id and Build.ID camouflage support for all three modes\r\n- 📥 WebUI template page added import/export tools and local template export\r\n- 📤 WebUI template card added export button\r\n- 👆 WebUI supports swipe gesture to switch between pages\r\n- ✏️ WebUI template page supports editing existing template names\r\n\r\n### 🐛 Bug Fixes\r\n- 🧹 Fixed residual old values when clearing partial fields in WebUI template editor\r\n- 🔄 Fixed state sync issue of custom property camouflage session when switching between foreground and background in resetprop mode\r\n\r\n### ⚡ Improvements\r\n- 🔗 Updated to adapt jni 0.22 API\r\n- ⚡ Significantly optimized WebUI page switching performance\r\n- ⚡ Optimized WebUI app list loading performance\r\n- 🏗️ Refactored the entire WebUI online template library pipeline\r\n- 📏 Used cutting-edge Web technology pretext to optimize text height measurement in online template virtual list\r\n- 🚀 Optimized WebUI first screen page switch responsiveness\r\n- 🎬 Added WebUI page switching animation\r\n- 🦀 Refactored external resetprop binary call into built-in Rust library (by @Tools-cx-app)\r\n- 💾 Improved configuration file backup format\r\n\r\n</details>",
+      "size": 959440,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773982264,
+      "version": "v1.3.5",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.3.5/device_faker_v1.3.5.zip",
+      "changelog": "## ⬆️[v1.3.0 → v1.3.5] - 2026-03-20\r\n\r\n### 🆕 新功能\r\n- 👁️ WebUI主页添加关注模块\r\n\r\n### 🐛 修复\r\n- 🔧 修复新版本Android System WebView渲染逻辑改变导致的WebUI无法滑动\r\n- 🔧 修复旧版本Android System WebView不支持ES2022标准无法解析配置\r\n\r\n### ⚡ 改进\r\n- 🏗️ 使用xtask替换python脚本进行核心编译（by @Tools-cx-app）\r\n- 🌐 WebUI优化在线模板库加载，增加wget加载方式并实现重试机制\r\n- 🎨 优化WebUI应用配置编辑界面交互\r\n- ⚡ 优化WebUI应用列表加载显示\r\n- 📋 完善WebUI配置读取解析与编辑保存",
+      "size": 833906,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769038659,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.3.0/device_faker_v1.3.0.zip",
+      "changelog": "## ⬆️[v1.2.0 → v1.3.0] - 2026-01-22\r\n\r\n### 🆕 新功能\r\n- 📦 WebUI支持显示未安装但已配置的包名\r\n- 🏷️ WebUI在线模板库新增品牌分类\r\n- 🤖 新增Android版本伪装和自定义属性功能\r\n- 🔍 添加模板搜索功能\r\n- 👥 WebUI支持显示区分多用户包名\r\n\r\n### ⚡ 改进\r\n- 🎨 优化WebUI样式及布局\r\n- ⚡ 优化WebUI应用列表加载\r\n- 🔧 characteristics 字段支持full模式\r\n- 🔒 优化full模式__system_property_get 函数拦截\r\n- 🔄 重构WebUI配置转换，支持直接选择",
+      "size": 1287029,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765979182,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.2.0/device_faker_v1.2.0.zip",
+      "changelog": "# 📝更新日志\r\n\r\n## ⬆️[v1.1.0 → v1.2.0] - 2025-12-17\r\n\r\n### 🆕 新功能\r\n- 🌐 WebUI添加在线模板库功能\r\n- 🛠️ 添加CLI工具用于配置转换和在线模板加载\r\n- 🔧 添加resetprop模式支持及characteristics属性\r\n- 🌍 WebUI新增多语言支持\r\n- 📋 添加FORCE_DENYLIST_UNMOUNT支持\r\n- 👥 添加对多用户环境的配置支持\r\n\r\n### ⚡ 改进\r\n- 💾 安装脚本更改备份文件后缀为.bak以便于恢复\r\n- 📱 WebUI适配KernelSU API 2.1.1以支持KernelSU 2.1.2及以上版本应用名称和图标显示\r\n- 🎨 适配KernelSU WebUI沉浸标准\r\n- 🌐 WebUI使用fetch API替代curl命令进行网络请求，提升兼容性\r\n- 🏗️ 模块化架构重构Zygisk模块核心\r\n- 🎨 优化WebUI显示和布局\r\n- 🏗️ 重构WebUI模板页面为组件化结构\r\n- 🔄 将C++ atexit实现迁移为Rust实现\r\n- 📋 WebUI添加配置元数据支持\r\n\r\n![IMG_20251217_202436](https://github.com/user-attachments/assets/2da1a143-58bb-450d-845f-3ef8ca80b7f2)\r\n![IMG_20251217_202512](https://github.com/user-attachments/assets/49ead71b-9655-4b15-b548-32391e433f0d)\r\n\r\n",
+      "size": 1227157,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762690947,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.1.0/device_faker_v1.1.0.zip",
+      "changelog": "# 📝更新日志\r\n\r\n## ⬆️[v1.1.0] - 2025-11-09\r\n\r\n### 🆕 新功能\r\n- 🌐 新增WebUI界面，提供更友好的配置管理体验\r\n- ⚙️ 安装脚本添加配置选择功能，支持个性化安装选项\r\n\r\n### ⚡ 改进\r\n- 🗺️ 优化配置字段属性映射逻辑，提升配置处理效率\r\n- 📦 迁移到新的zygisk-api-rs库并更新依赖，兼容更多Zygisk实现\r\n- 🔧 更新Rust edition至2024版本，利用最新语言特性\r\n- 📚 优化配置文档结构，提升可读性和易用性\r\n\r\n![IMG_20251109_200816](https://github.com/user-attachments/assets/776a7c2e-015c-4e19-85aa-652f99178420)\r\n![IMG_20251109_200752](https://github.com/user-attachments/assets/4707a31a-fad0-4f23-a584-1b28c330a4ca)",
+      "size": 468306,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762246183,
+      "version": "v1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/Seyud/device_faker/releases/download/v1.0.5/device_faker_v1.0.5.zip",
+      "changelog": "# 📝更新日志\r\n\r\n## ⬆️[v1.0.5] - 2025-11-04\r\n\r\n### 🆕 新功能\r\n- 📱 新增机型模板配置，便捷应用到多包名\r\n- 🔄 新增lite和full双模式配置，满足不同使用场景\r\n- 💾 新增模块安装备份配置机制，提升稳定性\r\n\r\n### ⚡ 改进\r\n- 🚀 优化核心性能和体积，运行更流畅\r\n- 🧩 优化模块卸载逻辑，减少内存驻留时间\r\n- 🎯 使用local_cxa_atexit_finalize_impl增强隐蔽性",
+      "size": 298405,
       "prerelease": false
     }
   ],
   "version": "v1.7.0",
-  "versionCode": 170
+  "versionCode": 20261109
 }

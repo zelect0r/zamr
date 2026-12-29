@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798555907.492895
+    "timestamp": 1798556043
   },
   "modules": [
     {
@@ -21906,7 +21906,8 @@
       "support": "https://github.com/askthekaif/RVXA-magisk-module/issues",
       "arch": [
         "arm64-v8a"
-      ]
+      ],
+      "last_update": 1797964441.0
     },
     {
       "id": "network-tools",
@@ -22272,9 +22273,9 @@
       "author": "askthekaif",
       "description": "YouTube module from RVXA multi-repo",
       "added": 1782357243,
-      "category": "YouTube",
+      "category": "Apps",
       "categories": [
-        "YouTube",
+        "Apps",
         "Magisk"
       ],
       "homepage": "https://github.com/askthekaif/RVXA-magisk-module",
@@ -22968,7 +22969,8 @@
       ],
       "size": 260529883,
       "readme": "https://raw.githubusercontent.com/askthekaif/RVXA-magisk-module/main/README.md",
-      "support": "https://github.com/askthekaif/RVXA-magisk-module/issues"
+      "support": "https://github.com/askthekaif/RVXA-magisk-module/issues",
+      "last_update": 1797964441.0
     }
   ]
 }

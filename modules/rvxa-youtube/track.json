@@ -6,9 +6,9 @@
   "license": "Unknown",
   "homepage": "https://github.com/askthekaif/RVXA-magisk-module",
   "source": "https://github.com/askthekaif/RVXA-magisk-module",
-  "category": "YouTube",
+  "category": "Apps",
   "categories": [
-    "YouTube",
+    "Apps",
     "Magisk"
   ],
   "options": {

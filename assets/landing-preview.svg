@@ -1,61 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="zamr live landing page preview">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="zamr live landing page preview">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a1122"/>
-      <stop offset="1" stop-color="#0d1a33"/>
+      <stop offset="0" stop-color="#060a16"/>
+      <stop offset="1" stop-color="#0c1426"/>
     </linearGradient>
-    <linearGradient id="aur1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14345e" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#0a1122" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="aur2" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0d5c44" stop-opacity=".5"/>
-      <stop offset="1" stop-color="#0a1122" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="stat" x1="0" y1="0" x2="1" y2="1">
+    <radialGradient id="gl1" cx=".2" cy=".1" r=".8">
+      <stop offset="0" stop-color="#3b6fd0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#060a16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl2" cx=".85" cy=".85" r=".8">
+      <stop offset="0" stop-color="#0e9f6e" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#060a16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2f6fe0"/>
       <stop offset="1" stop-color="#0e9f6e"/>
     </linearGradient>
+    <linearGradient id="htxt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eef2fa"/>
+      <stop offset=".5" stop-color="#2f6fe0"/>
+      <stop offset="1" stop-color="#0e9f6e"/>
+    </linearGradient>
   </defs>
-  <rect width="1000" height="330" fill="url(#bg)" rx="18"/>
-  <circle cx="160" cy="60" r="190" fill="url(#aur1)"/>
-  <circle cx="900" cy="280" r="200" fill="url(#aur2)"/>
+  <rect width="1000" height="520" fill="url(#bg)" rx="18"/>
+  <rect width="1000" height="520" fill="url(#gl1)" rx="18"/>
+  <rect width="1000" height="520" fill="url(#gl2)" rx="18"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="40" y="34" width="120" height="26" rx="13" fill="#e6f7ef" opacity=".12"/>
-    <circle cx="54" cy="47" r="4" fill="#8cf0c5"/>
-    <text x="66" y="51" font-size="13" font-weight="700" letter-spacing="1" fill="#8cf0c5">ZAMR</text>
-    <text x="40" y="92" font-size="30" font-weight="800" fill="#ffffff">zelect0r's Android Modules Repository</text>
-    <text x="40" y="116" font-size="14" fill="#9fb0c8">Live module index for Magisk, KernelSU, APatch and MMRL.</text>
-    <rect x="40" y="134" width="132" height="32" rx="16" fill="url(#stat)"/>
-    <text x="106" y="155" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">MMRL repository</text>
-    <rect x="180" y="134" width="120" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
-    <text x="240" y="155" font-size="13" font-weight="700" text-anchor="middle" fill="#dfe7f2">Source code</text>
-    <rect x="308" y="134" width="120" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
-    <text x="368" y="155" font-size="13" font-weight="700" text-anchor="middle" fill="#dfe7f2">RSS feed</text>
-    <g>
-      <rect x="40" y="182" width="130" height="52" rx="12" fill="#101a30" stroke="#223356"/>
-      <text x="105" y="204" font-size="18" font-weight="800" text-anchor="middle" fill="#8cf0c5">70</text>
-      <text x="105" y="224" font-size="10" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">MODULES</text>
-      <rect x="178" y="182" width="130" height="52" rx="12" fill="#101a30" stroke="#223356"/>
-      <text x="243" y="204" font-size="18" font-weight="800" text-anchor="middle" fill="#8cf0c5">67</text>
-      <text x="243" y="224" font-size="10" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">WITH DOWNLOADS</text>
-      <rect x="316" y="182" width="130" height="52" rx="12" fill="#101a30" stroke="#223356"/>
-      <text x="381" y="204" font-size="18" font-weight="800" text-anchor="middle" fill="#8cf0c5">3.1M</text>
-      <text x="381" y="224" font-size="10" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">DOWNLOADS</text>
-      <rect x="454" y="182" width="130" height="52" rx="12" fill="#101a30" stroke="#223356"/>
-      <text x="519" y="204" font-size="18" font-weight="800" text-anchor="middle" fill="#8cf0c5">69/70</text>
-      <text x="519" y="224" font-size="10" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">VT CLEAN</text>
-      <rect x="592" y="182" width="130" height="52" rx="12" fill="#101a30" stroke="#223356"/>
-      <text x="657" y="204" font-size="18" font-weight="800" text-anchor="middle" fill="#8cf0c5">88</text>
-      <text x="657" y="224" font-size="10" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">VIEWS</text>
+    <!-- Hero -->
+    <rect x="452" y="30" width="96" height="24" rx="12" fill="#e6f7ef" opacity=".12"/>
+    <circle cx="464" cy="42" r="4" fill="#8cf0c5"/>
+    <text x="476" y="46" font-size="11" font-weight="700" letter-spacing="2" fill="#8cf0c5">ZAMR</text>
+    <text x="500" y="86" font-size="28" font-weight="800" text-anchor="middle" fill="url(#htxt)">zelect0r's Android Modules Repository</text>
+    <text x="500" y="108" font-size="13" text-anchor="middle" fill="#9fb0c8">Live module index for Magisk, KernelSU, APatch and MMRL.</text>
+
+    <!-- 6 Buttons -->
+    <g font-size="12" font-weight="700">
+      <rect x="128" y="128" width="112" height="32" rx="16" fill="url(#btn)"/>
+      <text x="184" y="149" text-anchor="middle" fill="#ffffff">MMRL repository</text>
+      <rect x="248" y="128" width="112" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
+      <text x="304" y="149" text-anchor="middle" fill="#dfe7f2">Source code</text>
+      <rect x="368" y="128" width="100" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
+      <text x="418" y="149" text-anchor="middle" fill="#dfe7f2">Index JSON</text>
+      <rect x="476" y="128" width="88" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
+      <text x="520" y="149" text-anchor="middle" fill="#dfe7f2">About</text>
+      <rect x="572" y="128" width="100" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
+      <text x="622" y="149" text-anchor="middle" fill="#dfe7f2">RSS feed</text>
+      <rect x="680" y="128" width="100" height="32" rx="16" fill="#17233d" stroke="#2a3b5c"/>
+      <text x="730" y="149" text-anchor="middle" fill="#dfe7f2">Ko-fi</text>
     </g>
-    <rect x="40" y="252" width="920" height="46" rx="12" fill="#101a30" stroke="#223356"/>
-    <text x="70" y="280" font-size="12" font-weight="700" fill="#dfe7f2">Search modules…</text>
-    <rect x="300" y="258" width="120" height="34" rx="10" fill="#17233d" stroke="#2a3b5c"/>
-    <text x="360" y="279" font-size="11" text-anchor="middle" fill="#9fb0c8">Category ▾</text>
-    <rect x="428" y="258" width="130" height="34" rx="10" fill="#17233d" stroke="#2a3b5c"/>
-    <text x="493" y="279" font-size="11" text-anchor="middle" fill="#9fb0c8">Compatibility ▾</text>
-    <rect x="790" y="258" width="140" height="34" rx="10" fill="#17233d" stroke="#2a3b5c"/>
-    <text x="860" y="279" font-size="11" text-anchor="middle" fill="#9fb0c8">Top Downloads</text>
+
+    <!-- 6 Stat-Kacheln -->
+    <g>
+      <rect x="40" y="178" width="146" height="60" rx="14" fill="#0d1628" stroke="#223356"/>
+      <text x="113" y="202" font-size="20" font-weight="800" text-anchor="middle" fill="#8cf0c5">70</text>
+      <text x="113" y="224" font-size="9" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">MODULES</text>
+      <rect x="194" y="178" width="146" height="60" rx="14" fill="#0d1628" stroke="#223356"/>
+      <text x="267" y="202" font-size="20" font-weight="800" text-anchor="middle" fill="#8cf0c5">67</text>
+      <text x="267" y="224" font-size="9" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">WITH DOWNLOADS</text>
+      <rect x="348" y="178" width="146" height="60" rx="14" fill="#0d1628" stroke="#223356"/>
+      <text x="421" y="202" font-size="20" font-weight="800" text-anchor="middle" fill="#8cf0c5">3.2M</text>
+      <text x="421" y="224" font-size="9" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">DOWNLOADS</text>
+      <rect x="502" y="178" width="146" height="60" rx="14" fill="#0d1628" stroke="#223356"/>
+      <text x="575" y="202" font-size="20" font-weight="800" text-anchor="middle" fill="#8cf0c5">69/70</text>
+      <text x="575" y="224" font-size="9" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">VT CLEAN</text>
+      <rect x="656" y="178" width="146" height="60" rx="14" fill="#0d1628" stroke="#223356"/>
+      <text x="729" y="202" font-size="20" font-weight="800" text-anchor="middle" fill="#8cf0c5">88</text>
+      <text x="729" y="224" font-size="9" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">VIEWS</text>
+      <rect x="810" y="178" width="146" height="60" rx="14" fill="#0d1628" stroke="#223356"/>
+      <text x="883" y="202" font-size="20" font-weight="800" text-anchor="middle" fill="#8cf0c5">13d</text>
+      <text x="883" y="224" font-size="9" letter-spacing="1" text-anchor="middle" fill="#9fb0c8">Ø UPDATE AGE</text>
+    </g>
+
+    <!-- Toolbar -->
+    <rect x="40" y="256" width="920" height="48" rx="14" fill="#0d1628" stroke="#223356"/>
+    <rect x="56" y="268" width="300" height="26" rx="13" fill="#101a30" stroke="#2a3b5c"/>
+    <text x="72" y="284" font-size="12" fill="#9fb0c8">Search modules…</text>
+    <rect x="372" y="268" width="130" height="26" rx="13" fill="#101a30" stroke="#2a3b5c"/>
+    <text x="437" y="284" font-size="11" text-anchor="middle" fill="#9fb0c8">Category ▾</text>
+    <rect x="514" y="268" width="140" height="26" rx="13" fill="#101a30" stroke="#2a3b5c"/>
+    <text x="584" y="284" font-size="11" text-anchor="middle" fill="#9fb0c8">Compatibility ▾</text>
+    <rect x="780" y="268" width="140" height="26" rx="13" fill="#101a30" stroke="#2a3b5c"/>
+    <text x="850" y="284" font-size="11" text-anchor="middle" fill="#9fb0c8">Top Downloads</text>
+
+    <!-- Mini-Tabelle -->
+    <rect x="40" y="320" width="920" height="180" rx="14" fill="#0d1628" stroke="#223356"/>
+    <g font-size="10">
+      <text x="60" y="344" font-weight="800" letter-spacing="1" fill="#9fb0c8">MODULE</text>
+      <text x="340" y="344" font-weight="800" letter-spacing="1" fill="#9fb0c8">CATEGORY</text>
+      <text x="520" y="344" font-weight="800" letter-spacing="1" fill="#9fb0c8">COMPAT</text>
+      <text x="660" y="344" font-weight="800" letter-spacing="1" fill="#9fb0c8">DOWNLOADS</text>
+      <text x="800" y="344" font-weight="800" letter-spacing="1" fill="#9fb0c8">VIRUSTOTAL</text>
+    </g>
+    <g font-size="11" fill="#dfe7f2">
+      <circle cx="66" cy="374" r="4" fill="#8cf0c5"/>
+      <text x="80" y="378" font-weight="700">bindhosts</text>
+      <text x="340" y="378" fill="#9fb0c8">Utility</text>
+      <text x="520" y="378" fill="#9fb0c8">Magisk · KernelSU</text>
+      <text x="660" y="378">41.4k</text>
+      <text x="800" y="378" fill="#8cf0c5">✓ 0/93</text>
+      <circle cx="66" cy="404" r="4" fill="#8cf0c5"/>
+      <text x="80" y="408" font-weight="700">TrickyStore</text>
+      <text x="340" y="408" fill="#9fb0c8">Integrity</text>
+      <text x="520" y="408" fill="#9fb0c8">Magisk · KernelSU</text>
+      <text x="660" y="408">1.1M</text>
+      <text x="800" y="408" fill="#ff8a8a">⚠ 1/97</text>
+      <circle cx="66" cy="434" r="4" fill="#e0a95c"/>
+      <text x="80" y="438" font-weight="700">AlwaysStrong</text>
+      <text x="340" y="438" fill="#9fb0c8">Integrity</text>
+      <text x="520" y="438" fill="#9fb0c8">Magisk · KernelSU · APatch</text>
+      <text x="660" y="438">—</text>
+      <text x="800" y="438" fill="#9fb0c8">Scan pending</text>
+      <circle cx="66" cy="464" r="4" fill="#8cf0c5"/>
+      <text x="80" y="468" font-weight="700">Zygisk Next</text>
+      <text x="340" y="468" fill="#9fb0c8">Zygisk</text>
+      <text x="520" y="468" fill="#9fb0c8">Magisk · KernelSU · APatch</text>
+      <text x="660" y="468">107.5k</text>
+      <text x="800" y="468" fill="#8cf0c5">✓ 0/92</text>
+    </g>
+    <line x1="56" y1="482" x2="944" y2="482" stroke="#223356"/>
+    <text x="500" y="496" font-size="10" text-anchor="middle" fill="#5b6b84">4 / 70 modules shown · index updated Dec 29, 2026 · signature verified</text>
   </g>
 </svg>

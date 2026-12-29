@@ -113,7 +113,7 @@ def main():
     total_w = label_w + VALUE_MIN_W
     value_w = total_w - label_w
     logo_y = (HEIGHT - LOGO_W) // 2
-    text_y = HEIGHT - 6
+    text_y = (HEIGHT + FONT_SIZE) // 2
 
     out_dir = root / "assets/badges"
     out_dir.mkdir(parents=True, exist_ok=True)

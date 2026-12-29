@@ -3,7 +3,7 @@
   "uniques": 57,
   "total_views": 88,
   "total_uniques": 60,
-  "updated": 1798472803,
+  "updated": 1798515795,
   "daily": {
     "2026-12-13T00:00:00Z": {
       "count": 4,
@@ -65,5 +65,8 @@
       "count": 15,
       "uniques": 10
     }
+  },
+  "history": {
+    "2026-12-29": 88
   }
 }

@@ -1,0 +1,22 @@
+{
+  "id": "noogle-magisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/SelfRef/noogle-magisk.git",
+  "homepage": "https://github.com/SelfRef/noogle-magisk",
+  "source": "https://github.com/SelfRef/noogle-magisk",
+  "license": "Unknown",
+  "category": "Apps",
+  "categories": [
+    "Apps",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1762981664.0,
+  "versions": 3
+}

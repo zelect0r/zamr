@@ -1,0 +1,13 @@
+{
+  "id": "box_for_magisk",
+  "timestamp": 1761047789,
+  "versions": [
+    {
+      "version": "v1.10.2",
+      "versionCode": 1102,
+      "zipUrl": "https://github.com/taamarin/box_for_magisk/releases/download/pre-v1.10.2(4cec20f)/box_for_root-v1.10.2.4cec20f.zip",
+      "sha256": "69f0ecb38cf75800f504630a824691a777088fd5376518aa65a4dad163f3cbd4",
+      "changelog": ""
+    }
+  ]
+}

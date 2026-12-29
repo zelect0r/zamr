@@ -1,0 +1,13 @@
+{
+  "id": "simple-flag-secure",
+  "timestamp": 1760946680,
+  "versions": [
+    {
+      "version": "v10.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v10.1/Simple_Flag_Secure_v10.1.zip",
+      "sha256": "6abadde6c167583b3ed012497e95ad56176c865a3f840d0ddf2ed44d1436c7ea",
+      "changelog": ""
+    }
+  ]
+}

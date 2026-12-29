@@ -1,5 +1,5 @@
 {
-  "updated": 1798550559,
+  "updated": 1798551684,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -982,18 +982,18 @@
       "checked_at": 1798550605
     },
     "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release-log.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS03OTk1L0xTUG9zZWQtdjIuMi4zLTc5OTUtcmVsZWFzZS1sb2cuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798550621
+      "scanned_at": 1798550621,
+      "checked_at": 1798551685
     }
   }
 }

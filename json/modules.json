@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798559704.1520367
+    "timestamp": 1798558424.9640965
   },
   "modules": [
     {
@@ -22992,7 +22992,7 @@
       "id": "debug-tools",
       "name": "Debug Tools",
       "version": "v9.3.4.20",
-      "versionCode": 3,
+      "versionCode": 93420,
       "author": "bnsmb",
       "description": "Debug Tools Magisk module",
       "added": 1782357243,
@@ -23006,19 +23006,14 @@
       "verified": true,
       "versions": [
         {
-          "timestamp": 1797884584,
           "version": "v9.3.4.20",
-          "versionCode": 3,
+          "versionCode": 93420,
           "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip",
-          "changelog": "  **21.12.2026 9.3.4.20 /bs**\r\n```\r\n   added omnidiff 0.7.0\r\n   added the script myfile (a wrapper script for file)\r\n   updated tmux to version 3.8a\r\n   added nmon version 16t\r\n   updated strace to version 7.3\r\n   updated dua to version 3.1.1\r\n   updated bat to version 0.27.0\r\n   updated dust to version 1.2.8\r\n   updated ripgrep to version 16.0.0\r\n   added repgrep 0.17.1\r\n   updated less to version 710 and removed lesskey (lesskey is not used with this version of less anymore)\r\n   removed gdb 17.2\r\n   added a dynamically linked gdb 18.1 binary\r\n   removed pipesz\r\n   added knife 1.8.3 \r\n   updated tcpdump to version 4.99.7\r\n   updated the script sudo\r\n```",
-          "size": 92737922,
-          "prerelease": false,
-          "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f"
+          "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f",
+          "changelog": "",
+          "timestamp": 1797880984
         }
       ],
-      "size": 92737922,
-      "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-Debug-tools/main/README.md",
-      "support": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/issues"
       "track": {
         "type": "GIT",
         "added": 1782357243,
@@ -23031,7 +23026,7 @@
       "id": "compression-tools",
       "name": "Compression Tools",
       "version": "v2.0.0",
-      "versionCode": 3,
+      "versionCode": 200,
       "author": "bnsmb",
       "description": "Compression Tools Magisk module",
       "added": 1782357243,
@@ -23045,19 +23040,14 @@
       "verified": true,
       "versions": [
         {
-          "timestamp": 1798050131,
           "version": "v2.0.0",
-          "versionCode": 3,
+          "versionCode": 200,
           "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip",
+          "sha256": "a7a296186a0d53a1cc59d61c4aa4a677cbb3b4fd3e60725c1766493a37e83419",
           "changelog": "",
-          "size": 12242729,
-          "prerelease": false,
-          "sha256": "a7a296186a0d53a1cc59d61c4aa4a677cbb3b4fd3e60725c1766493a37e83419"
+          "timestamp": 1798046531
         }
       ],
-      "size": 12242729,
-      "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/main/README.md",
-      "support": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/issues"
       "track": {
         "type": "GIT",
         "added": 1782357243,

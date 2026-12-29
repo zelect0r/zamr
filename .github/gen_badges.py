@@ -54,7 +54,7 @@ BADGES = [
     ("contributors", "Contributors", "Open"),
     ("open-issues", "Open Issues", "Open"),
     ("source-code", "Source Code", "Open"),
-    ("kofi-support", "Support zelect0r/zamr", "Ko-fi"),
+    ("support-kofi", "Support zelect0r/zamr", "Ko-fi"),
 ]
 
 
@@ -148,8 +148,8 @@ def main():
                 pass
         else:
             value_text = str(value)
-        logo_d = COFFEE_LOGO if fname.startswith("kofi") else GH_LOGO
-        vb = "0 0 24 24" if fname.startswith("kofi") else "0 0 16 16"
+        logo_d = COFFEE_LOGO if "kofi" in fname else GH_LOGO
+        vb = "0 0 24 24" if "kofi" in fname else "0 0 16 16"
         label_upper = label.upper()
         value_upper = value_text.upper()
 
@@ -167,17 +167,12 @@ def main():
   </svg>
 '''
 
-        # On the Ko-fi badge, center the coffee cup together with the label text
-        # inside the label segment instead of pinning both to the left edge.
-        # Measured width of "SUPPORT ZELECT0R/ZAMR" in the badge font (11px bold, .5 letter-spacing).
-        if fname.startswith("kofi"):
-            label_text_w = 159
-            start_x = max(PADDING, round((label_w - (LOGO_W + LOGO_GAP + label_text_w)) / 2))
-            logo_x = start_x
-            label_x = start_x + LOGO_W + LOGO_GAP
-        else:
-            logo_x = PADDING
-            label_x = PADDING + LOGO_W + LOGO_GAP
+        # Same left padding as every other badge; on the Ko-fi badge shift the
+        # cup's vertical position so its ink center (y=13.71 at y=7) matches the
+        # visual center of the label text (y=14) exactly.
+        logo_x = PADDING
+        label_x = PADDING + LOGO_W + LOGO_GAP
+        icon_y = 7.3 if "kofi" in fname else logo_y
 
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{HEIGHT}" viewBox="0 0 {total_w} {HEIGHT}" role="img" aria-label="{esc(label)}: {esc(value_text)}">
   <linearGradient id="s" x2="0" y2="1">
@@ -190,7 +185,7 @@ def main():
     <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
     <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
   </g>
-  <svg x="{logo_x}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="{vb}" aria-hidden="true">
+  <svg x="{logo_x}" y="{icon_y}" width="{LOGO_W}" height="{LOGO_W}" viewBox="{vb}" aria-hidden="true">
     <path fill="{TEXT}" d="{logo_d}"/>
   </svg>
   <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">

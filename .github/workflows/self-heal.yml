@@ -1,0 +1,127 @@
+name: Self-heal repository
+
+on:
+  schedule:
+    # Daily safety net, offset from the hourly update-modules run.
+    - cron: "43 4 * * *"
+  workflow_dispatch:
+  workflow_run:
+    # The index writer is the only workflow whose failure can leave a broken
+    # published state; other workflows self-heal via their next schedule.
+    workflows: ["Update module repository"]
+    types: [completed]
+
+permissions:
+  contents: write
+  actions: write
+  issues: write
+
+concurrency:
+  group: self-heal
+  cancel-in-progress: false
+
+jobs:
+  heal:
+    # On workflow_run only act on failures; on schedule/dispatch always run.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
+      - name: Detect and repair repository inconsistencies
+        id: repair
+        run: |
+          python3 .github/self_heal.py --root "$GITHUB_WORKSPACE" | tee /tmp/heal.json
+          echo "index_changed=$(jq -r .index_changed /tmp/heal.json)" >> "$GITHUB_OUTPUT"
+          echo "signature_ok=$(jq -r .signature_ok /tmp/heal.json)" >> "$GITHUB_OUTPUT"
+          echo "unresolved=$(jq -r '.unresolved | length' /tmp/heal.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Re-sign module index if signature is stale
+        if: steps.repair.outputs.signature_ok == 'false'
+        env:
+          FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
+          FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
+          FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
+        run: |
+          printf '%s' "$FEED_KEYSTORE_B64" | base64 -d > /tmp/feed.jks
+          openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
+            -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
+          openssl pkey -in /tmp/feed-key.pem -pubout -out /tmp/feed-public.pem
+          mkdir -p keys
+          if [ ! -f keys/feed-public.pem ] || ! cmp -s /tmp/feed-public.pem keys/feed-public.pem; then
+            cp /tmp/feed-public.pem keys/feed-public.pem
+          fi
+          openssl dgst -sha256 -sign /tmp/feed-key.pem -out /tmp/modules.sig json/modules.json
+          base64 -w0 /tmp/modules.sig > json/modules.sig
+          base64 -d json/modules.sig > /tmp/verify.sig
+          openssl dgst -sha256 -verify keys/feed-public.pem \
+            -signature /tmp/verify.sig json/modules.json
+          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/feed-public.pem /tmp/modules.sig /tmp/verify.sig
+
+      - name: Commit repairs
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- json/modules.json json/modules.sig keys assets/badges feed.xml)" ]; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add json/modules.json json/modules.sig keys assets/badges feed.xml
+          git commit -m "Self-heal: repair index, signature or derived artifacts"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); rebasing onto latest main."
+            git fetch origin main
+            git reset --hard origin/main
+            python3 .github/self_heal.py --root "$GITHUB_WORKSPACE" >/tmp/heal_retry.json || true
+            if [ -z "$(git status --porcelain -- json/modules.json json/modules.sig keys assets/badges feed.xml)" ]; then
+              echo "pushed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git add json/modules.json json/modules.sig keys assets/badges feed.xml
+            git commit -m "Self-heal: repair index, signature or derived artifacts"
+          done
+          echo "pushed=false" >> "$GITHUB_OUTPUT"
+
+      - name: Re-run upstream sync after index repairs
+        # GITHUB_TOKEN commits do not trigger other workflows, so dispatch explicitly.
+        if: steps.repair.outputs.index_changed == 'true' || steps.repair.outputs.signature_ok == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run update-modules.yml
+          echo "Dispatched update-modules.yml after self-heal repairs."
+
+      - name: Report self-heal status
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UNSOLVED: ${{ steps.repair.outputs.unresolved }}
+          PUSHED: ${{ steps.commit.outputs.pushed }}
+        run: |
+          marker="[self-heal]"
+          existing=$(gh api "repos/zelect0r/zamr/issues?state=open&per_page=100" \
+            --jq ".[] | select(.title | startswith(\"$marker\")) | .number" | head -n 1 || true)
+          fixes=$(jq -r '.fixes | if length == 0 then "No issues detected." else (.[] | "- " + .) end' /tmp/heal.json)
+          body="$marker status: $(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+          $fixes
+
+          Repairs committed: $PUSHED | Unresolved: $UNSOLVED
+          "
+          if [ "$UNSOLVED" != "0" ]; then
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body "$body"
+            else
+              gh issue create --title "$marker Needs attention" --body "$body"
+            fi
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "All self-heal checks pass now."
+          fi

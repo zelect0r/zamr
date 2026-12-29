@@ -22,6 +22,12 @@
     "https://gitlab.com/Evokerr/AlwaysStrong/-/raw/main/screenshots/languages.jpg"
   ],
   "readme": "https://gitlab.com/Evokerr/AlwaysStrong/-/raw/main/README.md",
+  "arch": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
   "options": {
     "gitlab": {
       "source": "releases",
@@ -32,12 +38,6 @@
     }
   },
   "added": 1790014583,
-  "last_update": 1794442660.0,
-  "versions": 1,
-  "arch": [
-    "arm64-v8a",
-    "armeabi-v7a",
-    "x86",
-    "x86_64"
-  ]
+  "last_update": 1798543701.0,
+  "versions": 1
 }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798556772.9043553
+    "timestamp": 1798558126.4173832
   },
   "modules": [
     {
@@ -22978,114 +22978,6 @@
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/rvxa-youtube/track.json"
       }
-    },
-    {
-      "id": "box4magisk",
-      "name": "box4magisk",
-      "version": "v5.2pre",
-      "versionCode": 520,
-      "author": "CHIZI-0618",
-      "description": "Utility module",
-      "added": 1782357243,
-      "category": "Utility",
-      "categories": [
-        "Utility",
-        "Magisk"
-      ],
-      "homepage": "https://github.com/CHIZI-0618/box4magisk",
-      "license": "Unknown",
-      "verified": true,
-      "versions": [
-        {
-          "version": "v5.2pre",
-          "versionCode": 520,
-          "zipUrl": "https://github.com/CHIZI-0618/box4magisk/releases/download/Prerelease/box4_v5.2pre.zip",
-          "sha256": "0e891598b8af4d60530fd3b1a21f2b12cedb9e5eef9e0a48d4e1008250f39342",
-          "changelog": "",
-          "timestamp": 1736013069
-        }
-      ]
-    },
-    {
-      "id": "box_for_magisk",
-      "name": "Box for Magisk",
-      "version": "v1.10.2",
-      "versionCode": 1102,
-      "author": "taamarin",
-      "description": "Utility module",
-      "added": 1782357243,
-      "category": "Utility",
-      "categories": [
-        "Utility",
-        "Magisk"
-      ],
-      "homepage": "https://github.com/taamarin/box_for_magisk",
-      "license": "Unknown",
-      "verified": true,
-      "versions": [
-        {
-          "version": "v1.10.2",
-          "versionCode": 1102,
-          "zipUrl": "https://github.com/taamarin/box_for_magisk/releases/download/pre-v1.10.2(4cec20f)/box_for_root-v1.10.2.4cec20f.zip",
-          "sha256": "69f0ecb38cf75800f504630a824691a777088fd5376518aa65a4dad163f3cbd4",
-          "changelog": "",
-          "timestamp": 1761047789
-        }
-      ]
-    },
-    {
-      "id": "noogle-magisk",
-      "name": "Noogle",
-      "version": "v2026.11.13",
-      "versionCode": 20261113,
-      "author": "SelfRef",
-      "description": "Apps module",
-      "added": 1782357243,
-      "category": "Apps",
-      "categories": [
-        "Apps",
-        "Magisk"
-      ],
-      "homepage": "https://github.com/SelfRef/noogle-magisk",
-      "license": "Unknown",
-      "verified": true,
-      "versions": [
-        {
-          "version": "v2026.11.13",
-          "versionCode": 20261113,
-          "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.11.13/noogle-microg-v2026.11.13.zip",
-          "sha256": "1216257be9b1ebb41f914dcb8d45f8994adbaf322b9e57c4e5185a640e419c5b",
-          "changelog": "",
-          "timestamp": 1762981664
-        }
-      ]
-    },
-    {
-      "id": "simple-flag-secure",
-      "name": "Simple Flag Secure",
-      "version": "v10.1",
-      "versionCode": 101,
-      "author": "ShivamXD6",
-      "description": "Security module",
-      "added": 1782357243,
-      "category": "Security",
-      "categories": [
-        "Security",
-        "Magisk"
-      ],
-      "homepage": "https://github.com/ShivamXD6/Simple-Flag-Secure",
-      "license": "Unknown",
-      "verified": true,
-      "versions": [
-        {
-          "version": "v10.1",
-          "versionCode": 101,
-          "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v10.1/Simple_Flag_Secure_v10.1.zip",
-          "sha256": "6abadde6c167583b3ed012497e95ad56176c865a3f840d0ddf2ed44d1436c7ea",
-          "changelog": "",
-          "timestamp": 1760946680
-        }
-      ]
     }
   ]
 }

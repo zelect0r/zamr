@@ -9,55 +9,55 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 ## Status
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg?v=9" width="320" height="24" alt="Check upstream releases"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg?v=9" width="400" height="30" alt="Check upstream releases"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg?v=9" width="320" height="24" alt="Download stats"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg?v=9" width="400" height="30" alt="Download stats"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg?v=9" width="320" height="24" alt="Update modules"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg?v=9" width="400" height="30" alt="Update modules"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg?v=9" width="320" height="24" alt="VirusTotal viruschecker"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg?v=9" width="400" height="30" alt="VirusTotal viruschecker"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg?v=9" width="320" height="24" alt="Watchdog"></a>
+<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg?v=9" width="400" height="30" alt="Watchdog"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg?v=9" width="320" height="24" alt="Total Views"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg?v=9" width="400" height="30" alt="Total Views"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg?v=9" width="320" height="24" alt="Total module downloads"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg?v=9" width="400" height="30" alt="Total module downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=9" width="320" height="24" alt="Top downloads"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=9" width="400" height="30" alt="Top downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg?v=9" width="320" height="24" alt="Modules"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg?v=9" width="400" height="30" alt="Modules"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg?v=9" width="320" height="24" alt="Modules with downloads"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg?v=9" width="400" height="30" alt="Modules with downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg?v=9" width="320" height="24" alt="VirusTotal clean"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg?v=9" width="400" height="30" alt="VirusTotal clean"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg?v=9" width="320" height="24" alt="VirusTotal flagged"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg?v=9" width="400" height="30" alt="VirusTotal flagged"></a>
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=12" width="320" height="24" alt="Module Overview - Open Live Index"></a>
+<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=12" width="400" height="30" alt="Module Overview - Open Live Index"></a>
 </p>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>

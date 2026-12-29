@@ -22970,7 +22970,14 @@
       "size": 260529883,
       "readme": "https://raw.githubusercontent.com/askthekaif/RVXA-magisk-module/main/README.md",
       "support": "https://github.com/askthekaif/RVXA-magisk-module/issues",
-      "last_update": 1797964441.0
+      "last_update": 1797964441.0,
+      "track": {
+        "type": "GIT",
+        "added": 1782357243,
+        "source": "https://github.com/askthekaif/RVXA-magisk-module",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/rvxa-youtube/track.json"
+      }
     }
   ]
 }

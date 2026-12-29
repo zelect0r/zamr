@@ -6,8 +6,9 @@
   "license": "Unknown",
   "homepage": "https://github.com/LSPosed/LSPosed",
   "source": "https://github.com/LSPosed/LSPosed",
-  "category": "Zygisk",
+  "category": "Xposed",
   "categories": [
+    "Xposed",
     "Zygisk",
     "Magisk"
   ],

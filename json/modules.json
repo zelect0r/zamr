@@ -16457,8 +16457,9 @@
       "version": "v2.2.3-log (7995)",
       "versionCode": 7995,
       "author": "LSPosed",
-      "category": "Zygisk",
+      "category": "Xposed",
       "categories": [
+        "Xposed",
         "Zygisk",
         "Magisk"
       ],

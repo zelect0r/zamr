@@ -1,7 +1,16 @@
 {
   "id": "hypercool",
-  "timestamp": 1797596302.0,
+  "timestamp": 1798582204.0,
   "versions": [
+    {
+      "timestamp": 1798582204,
+      "version": "v2.6.2",
+      "versionCode": 262,
+      "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip",
+      "changelog": "\n- Fixed: Adaptive refresh rate now listens only to the built-in touchscreen and buttons. A Bluetooth, USB or virtual HID device (smart band, remote, gamepad) could keep the CPU spinning after it disconnected or slept.\n- Fixed: Android's own optimizer (Optimize apps) now starts only under 47 °C and stops after two readings at 48 °C, shows the real battery temperature in its status, and refuses to start when the temperature cannot be read. Clean old files is logged in Recent activity again, with the freed size or failure.\n\n",
+      "size": 956098,
+      "prerelease": false
+    },
     {
       "timestamp": 1797596302,
       "version": "v2.6.1",
@@ -310,6 +319,6 @@
       "prerelease": false
     }
   ],
-  "version": "v2.6.1",
-  "versionCode": 261
+  "version": "v2.6.2",
+  "versionCode": 262
 }

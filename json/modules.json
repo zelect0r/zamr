@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798580245.3589814
+    "timestamp": 1798584361.6703303
   },
   "modules": [
     {
@@ -9495,8 +9495,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.6.1",
-      "versionCode": 261,
+      "version": "v2.6.2",
+      "versionCode": 262,
       "author": "Yudharn",
       "description": "Heat and battery fix: keeps the device cool and improves battery life, with an interactive WebUI",
       "added": 1797103924,
@@ -9512,7 +9512,7 @@
       "homepage": "https://github.com/yudharn/HyperCool",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 950499,
+      "size": 956098,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -9534,6 +9534,15 @@
         "name": "hypercool"
       },
       "versions": [
+        {
+          "timestamp": 1798582204,
+          "version": "v2.6.2",
+          "versionCode": 262,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip",
+          "changelog": "\n- Fixed: Adaptive refresh rate now listens only to the built-in touchscreen and buttons. A Bluetooth, USB or virtual HID device (smart band, remote, gamepad) could keep the CPU spinning after it disconnected or slept.\n- Fixed: Android's own optimizer (Optimize apps) now starts only under 47 °C and stops after two readings at 48 °C, shows the real battery temperature in its status, and refuses to start when the temperature cannot be read. Clean old files is logged in Recent activity again, with the freed size or failure.\n\n",
+          "size": 956098,
+          "prerelease": false
+        },
         {
           "timestamp": 1797596302,
           "version": "v2.6.1",

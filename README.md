@@ -3,23 +3,35 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL**.
 
-<div align="left"><a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg" width="375" height="20" alt="Check upstream releases"></a></div>
-<div align="right"><a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg" width="375" height="20" alt="Download stats"></a></div>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/check-updates.yml"><img src="assets/badges/check-updates.svg" width="375" height="20" alt="Check upstream releases" align="left"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/download-stats.yml"><img src="assets/badges/download-stats.svg" width="375" height="20" alt="Download stats" align="right"></a>
+<br clear="all">
 
-<div align="left"><a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg" width="375" height="20" alt="Update modules"></a></div>
-<div align="right"><a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg" width="375" height="20" alt="VirusTotal viruschecker"></a></div>
 
-<div align="left"><a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg" width="375" height="20" alt="Watchdog"></a></div>
-<div align="right"><a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg" width="375" height="20" alt="Total Views"></a></div>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/update-modules.yml"><img src="assets/badges/update-modules.svg" width="375" height="20" alt="Update modules" align="left"></a>
+<a href="https://github.com/zelect0r/zamr/actions/workflows/vt-scan.yml"><img src="assets/badges/vt-scan.svg" width="375" height="20" alt="VirusTotal viruschecker" align="right"></a>
+<br clear="all">
 
-<div align="left"><a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg" width="375" height="20" alt="Total module downloads"></a></div>
-<div align="right"><a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg" width="375" height="20" alt="Top downloads"></a></div>
 
-<div align="left"><a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg" width="375" height="20" alt="Modules"></a></div>
-<div align="right"><a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg" width="375" height="20" alt="Modules with downloads"></a></div>
+<a href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog"><img src="assets/badges/watchdog.svg" width="375" height="20" alt="Watchdog" align="left"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg" width="375" height="20" alt="Total Views" align="right"></a>
+<br clear="all">
 
-<div align="left"><a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg" width="375" height="20" alt="VirusTotal clean"></a></div>
-<div align="right"><a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg" width="375" height="20" alt="VirusTotal flagged"></a></div>
+
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg" width="375" height="20" alt="Total module downloads" align="left"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg" width="375" height="20" alt="Top downloads" align="right"></a>
+<br clear="all">
+
+
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg" width="375" height="20" alt="Modules" align="left"></a>
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg" width="375" height="20" alt="Modules with downloads" align="right"></a>
+<br clear="all">
+
+
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg" width="375" height="20" alt="VirusTotal clean" align="left"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-flagged.svg" width="375" height="20" alt="VirusTotal flagged" align="right"></a>
+<br clear="all">
+
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
 <sub>Download counts aggregate the latest release of each published module (GitHub release assets).</sub>

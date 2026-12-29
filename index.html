@@ -1066,6 +1066,8 @@
             if (!nw) return;
             nw.addEventListener('statechange', () => {
               if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+                if (sessionStorage.getItem('zamr-sw-nag')) return;
+                sessionStorage.setItem('zamr-sw-nag', '1');
                 const toast = document.querySelector('#sw-update');
                 if (toast) toast.hidden = false;
               }

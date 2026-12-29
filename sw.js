@@ -1,13 +1,12 @@
 // Minimum PWA service worker for the zamr live index.
 // Strategy: network-first with a cache fallback so the page stays usable
 // offline once it has been visited.
-const CACHE = 'zamr-v1';
+const CACHE = 'zamr-v2';
 const CORE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './assets/icon.svg',
-  './json/modules.json'
+  './assets/icon.svg'
 ];
 
 self.addEventListener('install', (event) => {

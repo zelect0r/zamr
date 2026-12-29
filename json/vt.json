@@ -1,5 +1,5 @@
 {
-  "updated": 1798579240,
+  "updated": 1798580287,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -673,20 +673,6 @@
       "scanned_at": 1798420801,
       "checked_at": 1798520210
     },
-    "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvWXVraVp5Z2lzay9yZWxlYXNlcy9kb3dubG9hZC9jaS01MTg2MzA0Mzk0My9ZdWtpWnlnaXNrLXYwLjcuMC0xMDI0Mi1hbGwta21pLWFybTY0LXY4YS56aXA",
-      "scanned_at": 1798420817,
-      "checked_at": 1798520225
-    },
     "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.3.1/magic_mount_rs-4.3.1-1017-universal.zip": {
       "status": "clean",
       "stats": {
@@ -882,20 +868,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2xpaGVuZ2d1aS9iaWdicm90aGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjguMC9iaWdfYnJvdGhlci12MC44LjAuYXBrLnppcA",
       "scanned_at": 1798498921,
       "checked_at": 1798499347
-    },
-    "https://github.com/ash-iir/ihateads/releases/download/v1.0.179/ihateads-v1.0.179-universal.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xNzkvaWhhdGVhZHMtdjEuMC4xNzktdW5pdmVyc2FsLnppcA",
-      "scanned_at": 1798520686,
-      "checked_at": 1798531972
     },
     "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7.zip": {
       "status": "clean",
@@ -1290,6 +1262,20 @@
       "checked_at": 1798561401
     },
     "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/magicnet_installer.zip": {
+      "status": "clean",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 60,
+        "undetected": 33,
+        "timeout": 0,
+        "total": 93
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40Mi9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
+      "scanned_at": 1798579256,
+      "checked_at": 1798580319
+    },
+    "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip": {
       "status": "pending",
       "stats": {
         "malicious": 0,
@@ -1299,9 +1285,23 @@
         "timeout": 0,
         "total": 0
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40Mi9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvWXVraVp5Z2lzay9yZWxlYXNlcy9kb3dubG9hZC9jaS01MjYwOTI0NzI3OS9ZdWtpWnlnaXNrLXYwLjcuMC0xMDI0NS1hbGwta21pLWFybTY0LXY4YS56aXA",
       "scanned_at": 0,
-      "checked_at": 1798579257
+      "checked_at": 1798580288
+    },
+    "https://github.com/ash-iir/ihateads/releases/download/v1.0.180/ihateads-v1.0.180-universal.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xODAvaWhhdGVhZHMtdjEuMC4xODAtdW5pdmVyc2FsLnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798580303
     }
   }
 }

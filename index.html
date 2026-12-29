@@ -207,8 +207,9 @@
       background: var(--panel); backdrop-filter: blur(var(--blur));
       box-shadow: var(--shadow);
     }
-    table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 1260px; }
+    table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 1300px; }
     th, td { padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    th:nth-child(10), td:nth-child(10) { min-width: 108px; white-space: nowrap; }
     th {
       position: sticky; top: 0; z-index: 2;
       background: color-mix(in srgb, var(--panel-solid) 82%, transparent);

@@ -53,7 +53,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=14" width="400" height="30" alt="Module Overview - Open Live Index"></a>
+<a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=15" width="400" height="30" alt="Module Overview - Open Live Index"></a>
 </p>
 
 <p align="center">

@@ -45,7 +45,7 @@ BADGES = [
     ("modules-with-downloads", "Modules with downloads", "modules_with_downloads"),
     ("vt-clean", "VirusTotal clean", "vt_clean"),
     ("vt-flagged", "VirusTotal flagged", "vt_flagged"),
-    ("module-overview", "Module Overview", "Open Live Index"),
+    ("module-overview", "Module Overview", "Open Live Page"),
 ]
 
 
@@ -136,6 +136,19 @@ def main():
         label_upper = label.upper()
         value_upper = value_text.upper()
 
+        # The module-overview badge links to the live landing page: add a
+        # small external-link arrow (↗) and shift the value text left of it.
+        EXTL_W = 12
+        EXTL_GAP = 6
+        value_x = total_w - PADDING
+        ext_icon = ""
+        if fname == "module-overview":
+            value_x = total_w - PADDING - EXTL_W - EXTL_GAP
+            ext_icon = f'''  <svg x="{total_w - PADDING - EXTL_W}" y="{logo_y}" width="{EXTL_W}" height="{EXTL_W}" viewBox="0 0 24 24" fill="none" stroke="{TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+  </svg>
+'''
+
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{HEIGHT}" viewBox="0 0 {total_w} {HEIGHT}" role="img" aria-label="{esc(label)}: {esc(value_text)}">
   <linearGradient id="s" x2="0" y2="1">
     <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
@@ -152,9 +165,9 @@ def main():
   </svg>
   <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
     <text x="{PADDING + LOGO_W + LOGO_GAP}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>
-    <text x="{total_w - PADDING}" y="{text_y}" text-anchor="end">{esc(value_upper)}</text>
+    <text x="{value_x}" y="{text_y}" text-anchor="end">{esc(value_upper)}</text>
   </g>
-</svg>
+{ext_icon}</svg>
 '''
         target = out_dir / f"{fname}.svg"
         target.write_text(svg)

@@ -1,0 +1,377 @@
+{
+  "id": "lsposed",
+  "timestamp": 1797601997.0,
+  "versions": [
+    {
+      "timestamp": 1798537045,
+      "version": "v2.2.3-log (7995)",
+      "versionCode": 7995,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release-log.zip",
+      "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7995` |\n| **Published (UTC)** | 2026-12-29 09:37 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7995-release.zip` | 5.91 MiB | `c746e0076e27c62e64ffe25ca4debce9fafd76f651b2a7aedfe867eefa61ed55` |\n| `LSPosed-v2.2.3-7995-release-log.zip` | 6.17 MiB | `d4a85c9ab4545b5c04d820218e4a07cad7fe680e53d8d7d52ccd7692afb97605` |\n",
+      "size": 6466915,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797601997,
+      "version": "v2.2.3",
+      "versionCode": 223,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.3/LSPosed-v2.2.3-7982-release.zip",
+      "changelog": "**新增**\r\n+ 支持 Android 18 Beta 2\r\n+ 新增导航栏角标显示开关\r\n+ 新增大屏侧边导航栏，支持展开与收起\r\n\r\n**改进**\r\n+ 一系列视觉与交互改进\r\n+ Miuix 主题切换至 HyperOS 4 风格\r\n+ 降低系统界面触发安全模式的连续崩溃阈值\r\n+ 优化 Hook 性能及运行稳定性\r\n\r\n**修复**\r\n+ 修复从最近任务恢复寄生管理器时可能无法正常打开的问题\r\n+ 修复管理器失去焦点时寄生管理器被系统回收并意外退出的问题\r\n+ 修复模块热重载时可能导致应用崩溃的问题\r\n+ 修复两种主题下模块描述无法正常展开的问题\r\n+ 修复 Miuix 主题下首次长按时弹出菜单内容为空的问题\r\n\r\n---\r\n\r\n**Added**\r\n+ Support for Android 18 Beta 2\r\n+ Added a toggle for displaying badge icons on the navigation bar\r\n+ Added a side navigation bar for large screens, with expand and collapse functionality\r\n\r\n**Improved**\r\n+ A series of visual and interactive improvements\r\n+ MIUI theme switched to HyperOS 4 style\r\n+ Lowered the threshold for consecutive crashes that trigger safe mode in the system interface\r\n+ Optimised Hook performance and operational stability\r\n\r\n**Fixed**\r\n+ Fixed an issue where the Parasite Manager might not open correctly when restored from recent tasks\r\n+ Fixed an issue where the Parasite Manager could be reclaimed by the system and exit unexpectedly when the Manager loses focus\r\n+ Fixed an issue where hot-reloading modules might cause the app to crash\r\n+ Fixed an issue where module descriptions could not be expanded correctly under two themes\r\n+ Fixed an issue where the context menu was empty upon the first long press under the MIUI theme",
+      "size": 6155062,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797442412,
+      "version": "v2.2.2",
+      "versionCode": 222,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.2/LSPosed-v2.2.2-7954-release.zip",
+      "changelog": "**新增**\r\n- 支持在 Android 10 及以上版本通过注入处理 `dex2oat` 包装器\r\n\r\n**改进**\r\n- 加快钩子批量注册速度\r\n- 重写 ELF 符号解析器，符号查找速度约为原来的 1.62 倍\r\n\r\n**修复**\r\n- 修复 Android 17 QPR3 上的若干兼容性问题\r\n- 修复管理器在部分三星 One UI 设备上启动时可能崩溃的问题\r\n- 修复部分 vivo 设备无法记录日志的问题\r\n- 修复框架在软重启后可能无法正常工作的问题\r\n\r\n---\r\n\r\n**Added**\r\n- Added support for managing the `dex2oat` wrapper through injection on Android 10 and later\r\n\r\n**Improved**\r\n- Sped up batch hook registration\r\n- Rewrote the ELF symbol parser, making symbol lookups about 1.62× as fast as before\r\n\r\n**Fixed**\r\n- Fixed several compatibility issues on Android 17 QPR3\r\n- Fixed a crash that could occur when opening the manager on some Samsung devices running One UI\r\n- Fixed an issue that prevented LSPosed from recording logs on some vivo devices\r\n- Fixed an issue that could prevent the framework from working after a soft reboot",
+      "size": 5942906,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1697037073,
+      "version": "v1.9.2",
+      "versionCode": 192,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.9.2/LSPosed-v1.9.2-7024-riru-release.zip",
+      "changelog": "### Changelog\r\n- Fix `IContentProvider` for Android P and below\r\n- Properly handle invalid `Parcel`\r\n- Fix invalid `setOverrideTable` address on some devices\r\n- Move manager APK to the module path\r\n- Fix remote preferences listener not working on system_server\r\n- Fix hook crash on Android 14\r\n- Fix static method hook on some Android 14 devices\r\n- Fix some `LoadedApk`s not calling `onPackageLoad`\r\n- Fix the wrong path of the new `XSharedPreferences`\r\n- Add tips about deploying optimizations in Android Studio\r\n\r\n### 更新日志\r\n- 修复 Android P 及以下版本的 `IContentProvider`\r\n- 正确处理无效的 `Parcel`\r\n- 修复某些设备上无效的 `setOverrideTable` 地址\r\n- 将管理器 APK 移动到模块路径\r\n- 修复系统框架上 remote preference 监听器无效的问题\r\n- 修复 Android 14 上的 hook 错误\r\n- 修复某些设备上 Android 14 的静态方法 hook 问题\r\n- 修复一些 `LoadedApk` 没有回调 `onPackageLoad`\r\n- 修复新 `XSharedPreferences` 的路径错误\r\n- 增加 Android Studio 部署优化提示\r\n\r\n### Contributors\r\n@rawer886 @Howard20181 @yujincheng08 @Dr-TSNG @naicfeng @vvb2060 \r\n\r\n**Full Changelog**: https://github.com/LSPosed/LSPosed/compare/v1.9.1...v1.9.2\r\n",
+      "size": 2456753,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1693380526,
+      "version": "v1.9.1",
+      "versionCode": 191,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.9.1/LSPosed-v1.9.1-6990-riru-release.zip",
+      "changelog": "### API Changes\r\n* Implementation of [Modern Xposed API](https://github.com/LSPosed/LSPosed/wiki/Develop-Xposed-Modules-Using-Modern-Xposed-API):\r\nCurrently, most part of the new API has been roughly stable (except `helper`). We hope developers can test the new API to provide feedback on possible issues. The modern API will be published to Maven Central with the release of LSPosed 2.0.0, so before this, you can make suggestions to help make it better.\r\n* Allow hooking processes of the `android` package besides `system_server` ([See this commit](https://github.com/LSPosed/LSPosed/commit/6f6c4b67d736e96a61f89b5db22c2e9bbde19461)): For historical reasons, the package name of `system_server` was changed to `android` (See [this commit from rovo89](https://github.com/rovo89/XposedBridge/commit/6b49688c929a7768f3113b4c65b429c7a7032afa)). To correct this behavior, for legacy modules, no code adjustment is needed, but the system framework is displayed as `system` instead of `android` in manager, with a new package `android` which is responsible for system dialogs, etc. For modern modules, the meaning of `system` and `android` in the declared scope have the same meaning as they display in manager.\r\n<details>\r\n\r\n```\r\nsystem_server: uid=1000 pkg=system  proc=system\r\nChooserActivity,ResolverActivity: uid=1000 pkg=android proc=android:ui,system:ui\r\n```\r\n</details>\r\n\r\n### Changelog\r\n* Fix manager failed to launch when typing secret code in dialer\r\n* Fix notification on Samsung\r\n* Add Vercel/Cloudflare fallback for module repository\r\n* Magisk version requires 24.0+, and for Riru favor, requires Riru  26.1.7+\r\n* Make dex2oat wrapper more compatible, e.g. on KernelSU\r\n* Fix some hooks on Android 8.1\r\n* Add more hints for creating the shortcut and notification\r\n* Fix backup race, fix 'JNI DETECTED ERROR IN APPLICATION: java_object == null'\r\n* Fix `processName` for `handleLoadedPackage`'s `lpparam`\r\n* Fix `isFirstPackage` for `afterHookedMethod`\r\n* Fix notification intent for Android 14\r\n* Fix manager dark theme\r\n* Unconditional allow create shortcut except default desktop is not supported\r\n* Fix NPE due to null `getModule()` return value\r\n* Fix the typo in `AfterHooker` class name\r\n* A11y: Add label for search buttons\r\n* Set EUID to 1000 to fix notification and get modules list for Flyme\r\n* Fix a race by lock-free backup implementation\r\n* Predefine some SQLite modes for better performance\r\n* Set db sync mode for Android P+, fix some Oplus devices not working\r\n* Skip secondary classloaders that do not include code\r\n* Avoid NPE when rendering empty markdown, fix a manager crash\r\n* Add Installed hint for repo modules\r\n* [translation] Update translation from Crowdin\r\n* Upgrade target SDK to 34\r\n* Only clear module's `LoadedApks` rather than all\r\n* Upgrade Dobby, fix native hook on arm32\r\n* Show manager package name instead of version\r\n* Always allow pinning shortcuts, regardless of whether they are pinned or not\r\n* Fix ANR when the boot is completed for Android 14\r\n* Fix `IActivityManager.bindService` for Android 14\r\n* Don't shrink non-AdaptiveIcons\r\n* Fix the task icon for the manager\r\n* Enable Xposed API call protection by default\r\n* Fix notification setting bottom status\r\n\r\n\r\n### API 变更\r\n* 实现了 [Modern Xposed API](https://github.com/LSPosed/LSPosed/wiki/Develop-Xposed-Modules-Using-Modern-Xposed-API)：\r\n目前，新 API 的大部分已经相对稳定（除了 `helper`）。我们希望开发者能够测试新 API，并提供反馈以解决可能存在的问题。现代 API 将在 LSPosed 2.0.0 发布时发布到 Maven Central，因此在此之前，您可以提出建议以帮助改进它。\r\n* 允许钩住 `system_server` 外的 `android` 进程（[查看此提交](https://github.com/LSPosed/LSPosed/commit/6f6c4b67d736e96a61f89b5db22c2e9bbde19461)）：\r\n由于历史原因，`system_server` 的包名被更改为 `android`，`ChooserActivity`等系统UI的包名被更改为 `system`（请参阅 [rovo89 的此提交](https://github.com/rovo89/XposedBridge/commit/6b49688c929a7768f3113b4c65b429c7a7032afa)）。为纠正此行为，管理器作用域界面中的 `system` 和 `android` 的含义现与它们的实际含义相同。我们保留传统模块代码层面的相反含义，但现代模块已得到更正。\r\n\r\n<details>\r\n\r\n```\r\nsystem_server: uid=1000 pkg=system  proc=system\r\nChooserActivity,ResolverActivity: uid=1000 pkg=android proc=android:ui,system:ui\r\n```\r\n</details>\r\n\r\n### 更新日志\r\n* 修复在拨号器中输入暗码启动管理器无效的问题\r\n* 修复三星设备上的通知问题\r\n* 添加 Vercel/Cloudflare 作为模块仓库的后备方案\r\n* Magisk 版本要求 24.0+，对于 Riru，要求 Riru 26.1.7+\r\n* 使 dex2oat 包装器更兼容，例如在 KernelSU 上\r\n* 修复 Android 8.1 上的一些钩子问题\r\n* 为创建快捷方式和通知添加更多提示\r\n* 修复备份冲突，修复 'JNI DETECTED ERROR IN APPLICATION: java_object == null'\r\n* 修复 `handleLoadedPackage` 的 `lpparam` 中的 `processName`\r\n* 修复 `afterHookedMethod` 的 `isFirstPackage`\r\n* 修复 Android 14 的通知意图\r\n* 修复管理器的暗色主题\r\n* 无条件允许创建快捷方式，除非默认桌面不支持\r\n* 修复由于空的 `getModule()` 返回值引起的 NPE\r\n* 修复 `AfterHooker` 类名中的拼写错误\r\n* 辅助功能：为搜索按钮添加标签\r\n* 将 EUID 设置为 1000 以修复 Flyme 上的通知和模块列表\r\n* 通过无锁备份实现修复竞争问题\r\n* 预定义一些 SQLite 模式以提高性能\r\n* 为 Android P+ 设置 db 同步模式，修复一些 Oplus 设备无法工作的问题\r\n* 跳过不包含代码的次级类加载器\r\n* 在渲染空的 Markdown 时避免 NPE，修复管理器崩溃问题\r\n* 为仓库模块添加已安装提示\r\n* [翻译] 从 Crowdin 更新翻译\r\n* 将目标 SDK 升级到 34\r\n* 只清除模块的 `LoadedApks` 而不是全部清除\r\n* 升级 Dobby，修复在 arm32 上的native hook问题\r\n* 显示管理器的包名而不是版本号\r\n* 始终允许固定快捷方式，无论它们是否已固定\r\n* 修复 Android 14 启动完成后的 ANR 问题\r\n* 修复 Android 14 的 `IActivityManager.bindService`\r\n* 不为非自适应图标应用系统图标形状\r\n* 修复管理器的任务图标\r\n* 默认启用 Xposed API 调用保护功能\r\n* 修复通知开关状态\r\n\r\n### Contributors\r\n\r\n@libxzr @yujincheng08 @Howard20181 @vvb2060 @Dr-TSNG @naicfeng @aviraxp @StefMa @delvinru @5ec1cff @anonymix007 @JasonKhew96\r\n\r\n**Full Changelog**: https://github.com/LSPosed/LSPosed/compare/v1.8.6...v1.9.1",
+      "size": 2461422,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1673883373,
+      "version": "v1.8.6",
+      "versionCode": 186,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.6/LSPosed-v1.8.6-6712-zygisk-release.zip",
+      "changelog": "### New Xposed API proposal\r\nAs Android version iterates, the original Xposed API by rovo89 reaches its limits. Now we are working on the new modern Xposed API with features of application scope management, remote preferences, dex parser interface and so on.\r\nThe new API will be implemented in the next releasing of LSPosed, and it is welcome to post your suggestions on https://github.com/libxposed.\r\n\r\n### New way to open parasitic manager\r\nSome devices cannot create shortcuts due to kernel issues, now LSPosed switches to opening parasitic manager from notification. This notification is always present and can be disable in manager settings after created a shortcut.\r\n\r\n### Changelog\r\n- Some manager UI fixes\r\n- Update DoH\r\n- Set the dex2oat wrapper owner and group to root:shell\r\n- Guard backup during hook\r\n- Add notification to open parasitic manager\r\n- Fix hook 32bit process\r\n- Fix dex2oat fallback\r\n- Fix webview permission\r\n\r\n\r\n### 新的 Xposed API 提案\r\n随着 Android 版本的迭代，原有的 rovo89 Xposed API 已经达到了极限。 我们正在开发新的现代 Xposed API，它具有模块作用域管理、远程配置文件、dex 解析器接口等功能。\r\n新的 API 将在 LSPosed 的下一个版本中实现，欢迎在 https://github.com/libxposed 上发表您的建议。\r\n\r\n### 新的管理器打开方式\r\n有部分设备因内核问题无法创建快捷方式，现在 LSPosed 切换到从通知打开管理器。此通知一直存在，也可以在创建了快捷方式之后在管理器设置中关闭通知。\r\n\r\n### 更新日志\r\n- 一些管理器界面修复\r\n- 更新安全 DNS 实现\r\n- 将 dex2oat 包装器权限设置为 root:shell\r\n- hook 期间保护备份\r\n- 添加从通知打开寄生管理器的方式\r\n- 修复 hook 32 位进程\r\n- 修复 dex2oat 回退\r\n- 修复 webview 文件权限\r\n\r\n### Contributors\r\n@yujincheng08 @vvb2060 @Howard20181 @Dr-TSNG",
+      "size": 2362560,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1668172717,
+      "version": "v1.8.5",
+      "versionCode": 185,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.5/LSPosed-v1.8.5-6649-riru-release.zip",
+      "changelog": "### Changelog\r\n- Update translation to fix crashes in some languages\r\n- Some UI fixes\r\n- Avoid calling `finishReceiver` for unordered broadcasts\r\n- Clear application profile data before performing dexOpt\r\n- Distinguish update channels when checking updates\r\n- Fix hooking/deoptimizing static methods fails on some Android 13 devices\r\n- Repository shows assets size and download counts\r\n- Fix hooking proxy method\r\n- Init resources hook when calling `hookSystemWideLayout`\r\n\r\n### 更新日志\r\n- 更新翻译以修复部分语言下的崩溃\r\n- 一些用户界面的修复\r\n- 避免为无序广播调用 `finishReceiver`\r\n- 执行 dexOpt 之前清空应用 profile 数据\r\n- 检查更新时候区分更新通道\r\n- 修复某些 Android 13 设备上静态方法挂钩/反优化失败\r\n- 仓库显示附件大小和下载次数\r\n- 修复代理方法挂钩\r\n- 调用 `hookSystemWideLayout` 时候初始化资源钩子\r\n\r\n### Contributors\r\n@yujincheng08 @vvb2060 @Howard20181 @green1052 @5ec1cff \r\n",
+      "size": 2375349,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1663138297,
+      "version": "v1.8.4",
+      "versionCode": 184,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.4/LSPosed-v1.8.4-6609-zygisk-release.zip",
+      "changelog": "### Changelog\r\n- Tested support for Android 13\r\n- Fix module preference on non-primary users\r\n- Fix log saving\r\n- Apply the SELinux label of the entire WebView cache directory\r\n- Refactor core\r\n- Fix `cancelNotificationWithTag` for Android 11-\r\n- Fix `broadcastIntentWithFeature` on Android 12+\r\n- Manager targets SDK 33\r\n- Replace the corruption handler of DB to avoid crashing\r\n- Use abseil to improve performance\r\n- Display module/releases last publish time\r\n- Fix deoptimize static methods\r\n- Preliminary support for Android 14\r\n\r\n### 更新日志\r\n- 通过 Android 13 兼容性测试\r\n- 修复非主用户的模块配置\r\n- 修复日志保存\r\n- 调整管理器 WebView 缓存目录的 SELinux 标签\r\n- 重构核心\r\n- 修复 Android 11- 的 `cancelNotificationWithTag`\r\n- 修复 Android 12+ 的 `broadcastIntentWithFeature`\r\n- 管理器目标 SDK 33\r\n- 替换数据库的损坏句柄以避免崩溃\r\n- 使用 abseil 提升性能\r\n- 显示模块/发行版的发布时间\r\n- 修复静态方法的去优化\r\n- 初步 Android 14 支持\r\n\r\n### Contributors\r\n\r\n@vvb2060 @canyie @yujincheng08 @Dr-TSNG @chenxiaolong @1552980358 @TigerBeanst @dependabot @keta1 @1552980358 @fankes @Howard20181",
+      "size": 2369463,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1651928985,
+      "version": "v1.8.3",
+      "versionCode": 183,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.3/LSPosed-v1.8.3-6552-zygisk-release.zip",
+      "changelog": "### Changelog\r\n- Fix module not working normally on Android 10\r\n- Refine notification on module installation (thanks @fankes)\r\n- Fix hook may not work on debuggable apps/modules\r\n- Fix XSharedPreference after a soft reboot\r\n- Support Android 13 beta 1\r\n- Fix zygisk installation on x86 only devices\r\n- Fix manager state restoration\r\n\r\n### 更新日志\r\n- 修复 Android 10 下模块工作异常\r\n- 完善模块安装通知（感谢 @fankes）\r\n- 修复调试模式下模块或应用钩子可能失效\r\n- 修复软重启后的 XSharedPreference\r\n- 支持 Android 13 beta 1\r\n- 修复仅 x86 设备下 zygisk 版本的安装\r\n- 修复管理器状态恢复",
+      "size": 2357751,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1650181396,
+      "version": "v1.8.2",
+      "versionCode": 182,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.2/LSPosed-v1.8.2-6519-riru-release.zip",
+      "changelog": "### Changelog\r\n- Fix rare inactivation after reboot\r\n- Prevent infinite recursion when modules hooked critical methods\r\n- Fix resource hook on ZUI devices\r\n- Fix resource hook for layout\r\n- Skip duplicate scopes for module process\r\n- Avoid creating the LoadedApk from ourselves\r\n- App UI improvements\r\n\r\n### 更新日志\r\n- 修复一个低概率的未激活\r\n- 阻止因模块 hook 部分关键方法引发的无限递归\r\n- 修复 ZUI 设备上的资源钩子\r\n- 修复对布局的资源钩子\r\n- 修复模块重复加载\r\n- 避免自行创建 LoadedApk 引发的问题\r\n- App UI 更新与修复",
+      "size": 2330672,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1649502925,
+      "version": "v1.8.1",
+      "versionCode": 181,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.1/LSPosed-v1.8.1-6499-zygisk-release.zip",
+      "changelog": "### Changelog\r\n- Fix preference of newly installed modules\r\n- Use a new way to prevent methods from being inlined for Android 10+\r\n- Fix crash when debugger attached to hooked process (hook may invalidate though)\r\n- Automatically delete old logs\r\n\r\n### 更新日志\r\n- 修复新安装模块的配置\r\n- 在 Andrdoid 10+ 上使用新手段避免方法内联\r\n- 修复被 hook 进程挂载调试器后崩溃（hook 可能会失效）\r\n- 自动删除旧日志",
+      "size": 2262812,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1648035175,
+      "version": "v1.8.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.8.0/LSPosed-v1.8.0-6482-riru-release.zip",
+      "changelog": "### Changelog\r\n- Add a new feature to only allow module classloaders to access Xposed API\r\n- Fix language switch\r\n- Support Android 13 DP1 and DP2\r\n- Fix icon creation and resource hooks on ZUI devices\r\n- Improve cache performance in `XposedHelpers` (Thanks @RinOrz)\r\n- Fix parasitic manager in Android 8.1\r\n- Fix module deactivation after reboot in rare cases\r\n- Fix resource cache since Android 11\r\n- Fix the first invoke invalid of hooked static methods since Android 12\r\n- Refactor to use [LSPlant](https://github.com/LSPosed/LSPlant) as ART hook framework\r\n\r\n### 更新日志\r\n- 添加只允许模块类加载器使用 Xposed API 的新特性\r\n- 修复语言切换\r\n- 支持 安卓 13 DP1 和 DP2\r\n- 修复 ZUI 设备上的图标创建和资源挂钩\r\n- 提升 `XposedHelpers` 的缓存性能 (感谢 @RinOrz)\r\n- 修复安卓 8.1 的寄生管理器\r\n- 修复罕见情况下重启后模块取消激活\r\n- 修复自 Android 11 以来的资源缓存\r\n- 修复自 Android 12 以来的被 hook 静态方法第一次调用失效的问题\r\n- 重构以使用 [LSPlant](https://github.com/LSPosed/LSPlant) 作为 ART hook 框架",
+      "size": 2238156,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1644333137,
+      "version": "v1.7.2",
+      "versionCode": 172,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.7.2/LSPosed-v1.7.2-6379-riru-release.zip",
+      "changelog": "### Changelog\r\n- Fix black theme when using customized color\r\n- Show `pm hide`-ed modules in the module list\r\n- Suppress notification of `pm unhide`-ing modules\r\n- Fix updating in-app may update to an older version\r\n- Fix daemon crash if any overlay Magisk module is used\r\n- Dynamic color shortcut for Android 12+\r\n- Machine translation for incomplete translation\r\n\r\n### 更新日志\r\n- 修复自定义主题色下的纯黑主题\r\n- 模块列表显示被 `pm hide` 的模块\r\n- 不显示 `pm unhide` 模块时的通知\r\n- 修复应用内更新可能更新到旧版本的问题\r\n- 修复使用了 overlay 的 Magisk 模块时候守护进程的崩溃\r\n- Android 12+ 的快捷方式使用动态颜色\r\n- 未完成翻译使用机器翻译补全",
+      "size": 2090163,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1643813274,
+      "version": "v1.7.1",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.7.1/LSPosed-v1.7.1-6358-zygisk-release.zip",
+      "changelog": "### Changelog\r\n- Update translations\r\n- Fix log export\r\n- Fix inactivation in some cases\r\n\r\n### 更新日志\r\n- 更新翻译\r\n- 修复日志导出\r\n- 修复部分情况下的未激活",
+      "size": 2157848,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1643731218,
+      "version": "v1.7.0",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.7.0/LSPosed-v1.7.0-6353-zygisk-release.zip",
+      "changelog": "## 1.7.0 Anniversary version!\r\n### Changelog\r\n\r\n  - Lock screen unconditionally after manager switched user (security issue for MIUI)\r\n  - Fix repo empty when cache hint\r\n  - Optimize hook speed\r\n  - Upgradable first on the repo page\r\n  - Support adding icon after launcher changed\r\n  - Split daemon into a single package\r\n  - More MD3 design\r\n  - Tell user to properly reinstall Magisk if version mismatch \r\n  - Enhance resources hook (support `getFloat` since Android 10 and raw `getValue`; thanks @PeanutMelonSeedBigAlmond)\r\n  - Add watchdog to ensure log configuration\r\n  - Support Magisk's new update channel\r\n  - Refine color theme\r\n  - Fix toolbar layout expand saved state\r\n  - Generate language list compile time\r\n  - Refine settings icons\r\n  - Proper support RTL\r\n  - Don't show on denylist when enforcement is off\r\n  - Add crash telemetry for debug build (release build won't contain)\r\n  - Fix shortcut disappear in some cases\r\n  - Add an option to manually create the shortcut\r\n  - Zygisk version supports Huawei devices\r\n  - Zygisk version supports ZTE devices\r\n  - Retry if system injection fails\r\n  - Support Huawei Harmony OS\r\n\r\n## 1.7.0 周年版！\r\n### 更新日志\r\n- 管理器切换用户后无条件锁屏（MIUI 的安全问题）\r\n- 修复缓存命中时仓库页面空白\r\n- 优化 hook 速度\r\n- 仓库页面优先显示可更新优先显示\r\n- 支持切换启动器后添加图标\r\n- 守护进程拆分为独立包\r\n- 更多 MD3 设计\r\n- 告诉用户如果提示 Magisk 版本过低时在管理器重装 Magisk \r\n- 增强资源钩子 (支持 Android 10 以来的 `getFloat` 以及 `getValue`; 感谢 @PeanutMelonSeedBigAlmond)\r\n- 增加日志配置看门狗\r\n- 支持 Magisk 的新模块更新方式\r\n- 优化色彩主题\r\n- 保持管理器标题栏的展开状态\r\n- 编译期生成语言列表\r\n- 优化设置图标\r\n- 正确支持 RTL 语言\r\n- 强制拒绝列表关闭时不显示提示\r\n- 调试版增加崩溃遥测（发行版不会带）\r\n- 修复某些情况下图标消失\r\n- 设置增加手动创建图标选项\r\n- Zygisk 版兼容华为设备\r\n- Zygisk 版兼容中兴设备\r\n- 尝试在系统注入失败时重新注入\r\n- 兼容华为鸿蒙系统",
+      "size": 2154796,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1638701850,
+      "version": "v1.6.5",
+      "versionCode": 165,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.6.5/LSPosed-v1.6.5-6272-riru-release.zip",
+      "changelog": "### Changelog\r\n- Fix bootloop on some OPPO devices\r\n- Enable the resources hook when calling `SystemWideReplace`\r\n- Retain parasitic manager in recent tasks \r\n- More MD3 style design\r\n- Fix denylist warning\r\n- Fix module update broadcast in Android 12\r\n- Support Lenovo (Motorola) app clones\r\n- Fix system properties export on some devices\r\n- Fix modules not working on some weird devices (Lenovo pad)\r\n\r\n### 更新日志\r\n- 修复部分 OPPO 设备上的 bootloop\r\n- 调用 `SystemWideReplace` 时候自动开启资源钩子\r\n- 在最近任务中显示寄生管理器\r\n- 更多 MD3 风格设计\r\n- 修复拒绝列表警告\r\n- 修复 Android 12 下模块更新广播\r\n- 支持联想（摩托罗拉）应用多开\r\n- 修复部分设备下系统属性导出\r\n- 修复在奇怪设备下（联想平板）模块不生效的问题\r\n- 更新 QQ 频道链接",
+      "size": 2073642,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1636447644,
+      "version": "v1.6.3",
+      "versionCode": 163,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.6.3/LSPosed-v1.6.3-6212-riru-release.zip",
+      "changelog": "### Changelog\r\n\r\n- Support Zygisk¹\r\n- Repositories support update channel\r\n- Repositories show the number of upgradable modules on the front page\r\n- Log supports word wrap\r\n- Fix rare crash of parasitic manager\r\n- Automatically enable Resources Hook if needed\r\n- Filter sensitive information when sharing log from the parasitic manager\r\n- Fix potential inactivation on some weird devices\r\n- Tested Android 12.1 support\r\n\r\n### 更新日志\r\n- 支持 Zygisk¹\r\n- 仓库支持更新通道\r\n- 仓库支持在主页显示可更新模块数量\r\n- 日志支持自动换行\r\n- 修复寄生管理器罕见的崩溃\r\n- 在需要的时候自动开启资源挂钩，管理器删除控制开关。\r\n- 在寄生管理器中分享日志时过滤敏感信息\r\n- 修复奇怪设备上可能发生的未激活\r\n- 测试支持 Android 12.1\r\n- 在关于页面加入 QQ 频道入口²\r\n\r\n¹ About Zygisk\r\n1. LSPosed will not release the Zygisk version until Magisk releases its first stable version with Zygisk support, but you can test with CI build.\r\n2. Zygisk and Riru are doing the same thing: inject into Zygote. \r\n3. Zygisk and Riru are not complete alternatives to each other.\r\n4. Once Zygisk is enabled from Magisk, Riru and its modules will **NOT** load anymore. You have to choose one but not both.\r\n5. Magisk will remove Magisk Hide and Magisk Repo from the next release.\r\n6. Zygisk has a denylist that revokes almost all changes made by Magisk (Note it's not doing the same thing as Magisk Hide, and it CANNOT view as an alternative to Magisk Hide).\r\n7. Revocation includes Zygisk modules. That means apps in the denylist will NOT load Zygisk modules, including the Zygisk version of LSPosed, so those apps cannot load Xposed modules.\r\n8. Riru has a Riru Hide that avoids apps to detect it. However, Zygisk does not have the same stuff. Apps can thus discover Zygisk even they are in the denylist.\r\n\r\n¹ 关于 Zygisk\r\n1. LSPosed 在 Magisk 发布其第一个支持 Zygisk 的稳定版本之前不会发布基于 Zygisk 的版本，阁下仍可使用 CI 构建进行测试。\r\n2. Zygisk 和 Riru 在做同一件事：注入 Zygote。\r\n3. Zygisk 和 Riru 并不完全是彼此的替代品。\r\n4. 一旦在 Magisk 中 启用 Zygisk，Riru及其模块就**不会**再加载。你必须二者选其一，不能同时选择。\r\n5. Magisk 将在下一个版本中删除 Magisk Hide 和 Magisk Repo.\r\n6. Zygisk 有一个排除列表，可以撤销 Magisk 所做的几乎所有修改（注意它和 Magisk Hide 做的不是同样的事，因此它不能作为 Magisk Hide 的替代品）。\r\n7. 撤销的修改包括 Zygisk 模块。这意味着排除列表中的应用程序不会加载 Zygisk 模块，包括 Zygisk 版本的 LSPosed，因而这些应用程序将无法加载 Xposed 模块。\r\n8. Riru 有一个 Riru Hide，可以避免应用程序检测到它。然而，Zygisk 没有同样的东西。因此，即使应用程序在排除列表中，它们依然可以发现 Zygisk。\r\n\r\n² QQ 频道需要实名才可加入，请自行斟酌。该频道仅用于方便中国大陆用户获取更新，并不提供完整技术支持。",
+      "size": 2067864,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1634375669,
+      "version": "v1.6.2",
+      "versionCode": 162,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.6.2/LSPosed-v1.6.2-6152-release.zip",
+      "changelog": "### Changelog\r\n- Fix resource hook in Android 12 release\r\n- Fix modules not working in the early period after reboot\r\n- Show updates and shortcut request only when activated\r\n- Fix crash of parasitic manager on some devices\r\n- Fold long module descriptions\r\n\r\n### 更新日志\r\n- 修复安卓 12 正式版的资源挂钩\r\n- 修复模块刚开机时不能激活\r\n- 只在激活情况下显示更新和快捷方式请求\r\n- 修复寄生管理器在某些设备下闪退\r\n- 折叠过长的模块描述",
+      "size": 1968023,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1634133295,
+      "version": "v1.6.1",
+      "versionCode": 161,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.6.1/LSPosed-v1.6.1-6132-release.zip",
+      "changelog": "### Changelog\r\n- Fix the module status in the running manager after reinstalling modules\r\n- Fix recommendation scope activation of newly installed modules\r\n- Fix manager crashes in some cases\r\n- Fix parasitic manager crash on Android 9\r\n- Fix compatibility of some devices (such as Meizu and 360 phones)\r\n- Support updating Core within the manager since Magisk Repo is out of maintenance\r\n- Screen configuration changing (e.g. screen orientation changes) will no longer trigger shortcut request\r\n- Embraces Material You style\r\n- Allow turning off shortcut request (visible only on non-parasitic manager)\r\n- Support launching manager by secret code `*#*#5776733#*#*` (digits correspond to LSPosed)\r\n- Allow recompiling modules\r\n- Perform recompiling on the backend for compatibility with Android 12\r\n- Prepare for Zygisk support\r\n\r\n## 更新日志：\r\n- 修复模块重装导致的管理器状态混乱\r\n- 修复首次安装模块时模块激活推荐作用域失败\r\n- 修复管理器在某下情况下的崩溃\r\n- 修复寄生管理器在 Android 9 上的崩溃\r\n- 改进寄生管理器在某些设备（如魅族、360）的兼容性\r\n- 改进应用内更新，现在可以直接在管理器内安装核心\r\n- 现在系统设置变更（如屏幕方向改变）不会再请求新增快捷方式，仅会更新已存在的图标\r\n- 使用 Material You 风格\r\n- 新增自动添加快捷方式的开关\r\n- 新增通过暗码 `*#*#5776733#*#*` 唤起管理器（数字对应 LSPosed）\r\n- 新增允许对模块重新优化\r\n- 在后端进行重新优化操作以兼容 Android 12\r\n- 准备兼容 Zygisk",
+      "size": 1963179,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1633017952,
+      "version": "v1.6.0",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.6.0/LSPosed-v1.6.0-6089-release.zip",
+      "changelog": "Happy Chinese National Day!\r\n### Changelog\r\n- Parasitize manager into Shell as it is a system app to avoid detecting manager package name as the manager is not installed on the system!  \r\n- Fix crashes caused by some JIT info are recycled by JIT GC, thanks @2Y2s1mple\r\n- Add a new API that allows deoptimizing some methods to fix some hooks not working caused by inlining, thanks @kdrag0n\r\n- Fix modules may be loaded twice in Android 12 \r\n- Fix rare inactivation after \"soft reboot\"\r\n- Prevent crash when no browser is available\r\n- Switching language is now available\r\n- Optimize manager response\r\n\r\nNote: Magisk modules repo is no longer maintained, we will stop publishing to it since the next release. Follow us on our [GitHub](https://github.com/LSPosed/LSPosed) or [Telegram](https://t.me/LSPosed) to get the latest news at the first time! \r\n\r\n国庆节快乐！\r\n### 更新日志\r\n- 寄生管理器到 Shell，防止检测管理器包名\r\n- 修复 JIT 信息被垃圾回收导致的崩溃\r\n- 添加新的 API 用于取消优化部分方法以避免 hook 在内联后失效\r\n- 修复安卓 12 下模块可能加载两次的问题\r\n- 修复软重启后低概率发生的未激活问题\r\n- 阻止没有浏览器可用时的管理器崩溃\r\n- 支持切换语言\r\n- 优化管理器响应\r\n\r\n注： 由于 Magisk 模块仓库已不再维护，从下个版本开始我们将停止向其推送更新。在我们的 [GitHub](https://github.com/LSPosed/LSPosed) 或者 [Telegram](https://t.me/LSPosed) 上关注我们以获取最新消息！",
+      "size": 1943905,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1630684817,
+      "version": "v1.5.3",
+      "versionCode": 153,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.5.3/LSPosed-v1.5.3-5984-release.zip",
+      "changelog": "### Changelog\r\n- Optimize logcat\r\n- Fix manager crash when scrolling to the bottom of an empty log\r\n- Fix crash of randomized Magisk manager\r\n### 更新日志\r\n- 优化日志\r\n- 修复管理器在滚动到空日志的底部时候崩溃\r\n- 修复随机包名的 Magisk 崩溃",
+      "size": 1739477,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1629982936,
+      "version": "v1.5.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.5.2/LSPosed-v1.5.2-5964-release.zip",
+      "changelog": "### Changelog\r\n- Fix in some cases modules are not updated\r\n- Fix manager crash on some Samsung devices\r\n- New logger\r\n- Auto compress logs to .zip file\r\n- Move all configs to database\r\n- Module updates are also prompted on the repo page\r\n\r\n### 更新日志\r\n- 修复某些情况下模块不会更新\r\n- 修复在某些三星设备上崩溃\r\n- 新的日志记录器\r\n- 自动将日志文件压缩为.zip\r\n- 迁移所有设置项到数据库\r\n- 模块更新同样提示在仓库页",
+      "size": 1738856,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1629206033,
+      "version": "v1.5.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.5.1/LSPosed-v1.5.1-5898-release.zip",
+      "changelog": "### Changelog\r\n- Fix the issue that Magisk mounted apps are not displayed\r\n- Update some strings\r\n- Remove workaround for modules who get module's apk path from classloader's `DexFile`'s name.\r\n\r\n### 更新日志\r\n- 修复 Magisk 挂载的应用不被显示的问题\r\n- 更新一些字符串\r\n- 移除从类加载器的 `DexFile` 名字获取模块 apk 路径的兼容。（旧版QQ复读机可能无法使用）",
+      "size": 1841104,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1628959050,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.5.0/LSPosed-v1.5.0-5880-release.zip",
+      "changelog": "### Changelog\r\n- Fix manager white screen\r\n- Support split-apk modules (LSPosed will choose only one apk with `xposed_init` to load)\r\n- Fix manager crash when launching an uninstalled module from notification\r\n- Load modules with `SharedMemory` (it can speedup app cold launch) <sup>2</sup>\r\n- New manager icon\r\n- Fix incorrect update notification in the first installation\r\n- Fix some apps not showing in the scope list in some rare cases\r\n- Show notification of module uninstallation\r\n- Prevent modules from hooking inner methods (methods from `XposedBridge`'s classloader)\r\n\r\n### 更新日志\r\n- 修复管理器白屏\r\n- 支持 split apk 形式的模块（LSPosed 会加载第一个带 `xposed_init` 的 apk）\r\n- 修复从通知打开已卸载模块时候的崩溃\r\n- 使用 `SharedMemory` 加载模块（这可以加快 app 冷启动速度）<sup>2</sup>\r\n- 新的管理器图标\r\n- 修复第一次安装错误的更新提示\r\n- 修复在极其罕见情况下某些应用不显示在作用域列表\r\n- 卸载模块时显示通知\r\n- 防止模块 hook 内部方法（与 `XposedBridge` 同一个类加载器的方法）\r\n\r\n---\r\n\r\n<sup>1</sup> For some weird devices that prevent installing apps from the root user, please install the manager from `/data/adb/lspd/manager.apk` or `manager.apk` from the zip file manually.\r\n<sup>2</sup> Some modules get modules' apk path using reflection of its classloader, it's not recommended and unstable since the apk path from classloader no longer exists when using `SharedMemory` to load modules. Please use the documented way (from `IXposedHookZygoteInit.StartupParam.modulePath`) instead. See #856 as well.\r\n\r\n<sup>1</sup> 对于阻止从根用户安装应用的设备，请手动从 `/data/adb/lspd/manager.apk` 或 zip 文件中的 `manager.apk` 安装管理器。\r\n<sup>2</sup> 一些模块使用反射从类加载器获取模块路径，这是不稳定的，在使用 `SharedMemory` 加载模块后这里已经不存在模块路径。请使用文档中的方法（从 `IXposedHookZygoteInit.StartupParam.modulePath` 获取）。详见 #856。",
+      "size": 1847799,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1625115404,
+      "version": "v1.4.7",
+      "versionCode": 147,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.7/LSPosed-v1.4.7-5803-release.zip",
+      "changelog": "### Changelog\r\n- Fix system injection failure on some devices\r\n\r\n### 更新日志\r\n- 修复某些设备上的系统框架注入失败",
+      "size": 1844207,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1625020273,
+      "version": "v1.4.6",
+      "versionCode": 146,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.6/LSPosed-v1.4.6-5800-release.zip",
+      "changelog": "### Changelog\r\n- Fix completely broken native hook since v1.4.5\r\n- Rework module repository implementation which brings better markdown support, fancier README rendering, and module update detection \r\n- Fix a few crash issues\r\n\r\n### 更新日志\r\n- 修复上个版本完全坏掉的 native hook\r\n- 重构模块仓库实现，带来了更好的 markdown 支持和自述文件渲染，并支持模块更新检测\r\n- 修复一些崩溃问题",
+      "size": 1841310,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1623435986,
+      "version": "v1.4.5",
+      "versionCode": 145,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.5/LSPosed-v1.4.5-5767-release.zip",
+      "changelog": "### Changelog\r\n- Fix crash when failed to load a dex\r\n- Fix updating of pm-hidden modules\r\n- Fix updating modules after soft-rebooting\r\n- Fix manager crash on tablet devices\r\n\r\n### 更新日志\r\n- 修复加载 dex 失败后的崩溃\r\n- 修复被 pm hide 的模块的更新\r\n- 修复软重启后模块不更新\r\n- 修复平板下管理器崩溃",
+      "size": 1923532,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1622443124,
+      "version": "v1.4.4",
+      "versionCode": 144,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.4/LSPosed-v1.4.4-5737-release.zip",
+      "changelog": "### Changelog\r\n- Fix app crash or bootloop when the module returns a mismatched value\r\n- Fix the issue that duplicated modules are displayed when installing modules\r\n- Refactor the manager to use AndroidX Navigation\r\n- Log when the hooked app crashes, helping module developer better debug their modules\r\n\r\n### 更新日志\r\n- 修复当模块返回不匹配值时应用崩溃或无法开机\r\n- 修复安装时显示重复模块的问题\r\n- 使用 AndroidX Navigation 重构管理器\r\n- 在被 hook 应用崩溃时输出日志，帮助模块作者更好调试模块",
+      "size": 1868940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1622310067,
+      "version": "v1.4.3",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.3/LSPosed-v1.4.3-5728-release.zip",
+      "changelog": "### Changelog\r\n- Remove multiple internal native hooks, which brings better performance\r\n- Fix manager installation on Pixel devices with Android 12\r\n- Fix compatibility of Android 8.1\r\n- Show the user name in manager instead of the user id<sup>1</sup>\r\n\r\n\r\n\r\n### 更新日志\r\n- 移除多个内部的 native hook，带来了更好的性能\r\n- 修复 Pixel 设备在 Android 12 下的管理器安装问题\r\n- 修复 Android 8.1 的兼容\r\n- 在管理器不再显示用户 id 而是显示用户名<sup>1</sup>\r\n\r\n1. If surprised by the user name, you can change it from `Settings`-`System`-`Advanced`-`Multiple users`. The route may vary from ROM to ROM.\r\n如果对用户名感到意外，可以在设备的设置-系统-高级-多用户界面修改用户名，不同系统的位置可能不一样。",
+      "size": 1839194,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1621776455,
+      "version": "v1.4.2",
+      "versionCode": 142,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.2/LSPosed-v1.4.2-5711-release.zip",
+      "changelog": "### Changelog\r\n- Fix module scope can only be set on one user\r\n- Fix in some devices users are not fully listed\r\n\r\n### 更新日志\r\n- 修复模块只用于只能在一个用户上设置\r\n- 修复某些设备上不能列出所有用户",
+      "size": 1843766,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1621682677,
+      "version": "v1.4.1",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.1/LSPosed-v1.4.1-5698-release.zip",
+      "changelog": "### Changelog\r\n\r\n- Fix in MIUI dual modules added by manager will be deleted by reboot\r\n- Automatically switch user when launching apps or modules of secondary users.\r\n- Support launching modules with `android:showForAllUsers=\"true\"` without switching user\r\n- Fix Riru installation check\r\n- Fix activation of modules from non-primary users\r\n\r\n\r\n\r\n### 更新日志\r\n- 修复 MIUI 下管理器添加的双开模块重启被自动移除\r\n- 启动次用户模块或者应用时自动切换用户\r\n- 支持不切换用户下启动带 `android:showForAllUsers=\"true\"` 的模块\r\n- 修复检查 Riru 安装\r\n- 修复非主用户下模块的激活",
+      "size": 1844105,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1621406567,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.4.0/LSPosed-v1.4.0-5666-release.zip",
+      "changelog": "### Changelog\r\n- Fix in a rare case system modules not working\r\n- Workaround for that some low-quality modules stick `post-fs-data.sh`\r\n- Update native hook API\r\n- Follow some changes on Android S (support S Beta 1 now)\r\n- Restrict hidden API bypass to modules' classloader only\r\n- Add an option to help modules to hide their icons on Android Q+\r\n- New way to better support dual apps/multi-users<sup>1</sup>\r\n\r\n### 更新日志\r\n- 修复极小概率的系统模块无法生效\r\n- 解决某些低质模块卡死 `post-fs-data.sh` 的情况\r\n- 更新 native hook 的 API\r\n- 跟进一些 Android S 上的修改（兼容 Android S Beta 1）\r\n- 限制仅模块类加载器允许绕过隐藏 API\r\n- 添加选项帮助模块在 Android Q+ 上隐藏图标\r\n- 支持双开、多开应用的新策略<sup>1</sup>\r\n\r\n1. Previously LSPosed only recognize modules from the primary user. However, this strategy is not good and leads to some problems: some modules require getting installed app lists for configuration but they cannot do so across users; some require reading themselves from the hooked apps but they cannot do so from non-primary users; some users want to configure modules differently on different users which is not feasible previously. Thus LSPosed now requires every module to be installed to the user on which the apps they want to hook are installed. Some devices restrict modules from installing onto some users. In such a case, you can install them from the manager (but it's not recommended). Notice that the module won't take extra space if you install it on different users: there will only be *one* apk.\r\n之前 LSPosed 仅识别安装在主用户的模块，该策略并非完美且导致诸多问题：一些模块需要获取安装应用列表以进行配置，但是该列表无法跨用户获取；一些模块需要从被注入应用获取本身，这样会在非主用户无法正常工作；一些用户希望分用户对模块进行配置，这也无法实现。于是，LSPosed 现在要求模块必须安装到对应用户上以注入到该用户上的应用。某些设备不允许模块安装到某些用户上，此时可以利用管理器安装（非万不得已时不推荐）。注意，安装在其他用户的模块不会占用额外空间：永远只有*一个* apk。",
+      "size": 1834698,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1618158338,
+      "version": "v1.3.5",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.3.5/LSPosed-v1.3.5-5551-release.zip",
+      "changelog": "### Changelog\r\n- Reduce size by using self-build libcxx\r\n- Fix crash when a repo does not have any release\r\n- Support hooking default methods of interfaces (a feature of Java 8)\r\n- Replace DobbySymbolResolver with AndroidELF\r\n- Fix in some rare case, LSPosed cannot be activated\r\n- Higher optimization level of compiling\r\n- Refine installation scripts\r\n- Minimum Magisk requirement updated to 21+ (even so, 22.1+ is strongly recommended)\r\n\r\n### 更新日志\r\n- 通过自编译 libcxx 优化大小\r\n- 修复当仓库有模块没有发行版本时候管理器会崩溃\r\n- 支持 hook 接口的默认方法（这是个 Java 8 的新特性）\r\n- 使用 AndroidELF 代替 DobbySymbolResolver\r\n- 修复一个罕见的 LSPosed 不能激活的问题\r\n- 更高的编译优化等级\r\n- 优化安装脚本\r\n- 要求 Magisk 版本至少为 21+（请尽量使用 22.1 或以上版本）",
+      "size": 1863749,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1616410083,
+      "version": "v1.3.4",
+      "versionCode": 134,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.3.4/LSPosed-v1.3.4-5501-release.zip",
+      "changelog": "### Changelog\r\n- Enforce Riru v25 which provides better hide support, [ref][0]\r\n- Show warnings in the manager when SEPolicy isn't properly loaded (Please try updating Magisk to the latest canary and reinstalling LSPosed if you see the warnings)\r\n- Change package name to `org.lsposed.manager`\r\n- Improve hook compatibility for Android R and S\r\n- Continue reducing binary size\r\n- Misc bug fixes\r\n- Deprecate SandHook (4/4): Completely remove SandHook together with multi-variant support codes from the backend\r\n\r\n### 更新日志\r\n- 强制要求 Riru v25 以上版本以增强隐藏能力，[参考][0]\r\n- 在 SEPolicy 未被正确加载时显示警告（如果看到此警告，请尝试将 Magisk 升级至最新 canary 版本并重新安装 LSPosed）\r\n- 将包名改为`org.lsposed.manager`\r\n- 增强与 Android R 和 S 的兼容性\r\n- 继续减小体积\r\n- 其他问题修复\r\n- 弃用 SandHook (4/4)：完全从后端移除 SandHook 与多变体支持代码\r\n\r\n[0]: https://github.com/LSPosed/RiruDetector",
+      "size": 2189720,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1615183079,
+      "version": "v1.2.2",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.2.2/LSPosed-v1.2.2-5420-release.zip",
+      "changelog": "### Changelog\r\n- Magisk zip now contains a manager\r\n- Properly handle hidden apps\r\n- Optimize core size\r\n- Make hook functions' names more reasonable for debugging\r\n- Fix DoH\r\n- Swipe to refresh the app list\r\n- Fix hooks on non-ASCII named methods\r\n- Optimize logging on the release build\r\n- Fix pending hook on Android S\r\n- Deprecate SandHook (2/4): You cannot switch to SandHook in regular ways\r\n\r\n### 更新日志\r\n- Magisk 模块 zip 现在自带一个管理器了\r\n- 正确处理隐藏应用\r\n- 优化 core 大小\r\n- 使 hook 函数的名字在 debug 时候更加合理\r\n- 修复 DoH\r\n- 添加下拉刷新应用列表\r\n- 修复非 ASCII 名字的函数的 hook\r\n- 优化日志\r\n- 修复 Android S 上的延迟 hook\r\n- 弃用 SandHook (2/4)：已经无法以通常方法切换到 SandHook\r\n\r\n*Notes: manager will automatically upgrade after the first reboot. Please wait patiently until the new manager is installed.\r\n*注意：管理器会在第一次重启后自动更新，请耐心等待。",
+      "size": 2434628,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1614497945,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.1.0/LSPosed-v1.1.0-5368-release.zip",
+      "changelog": "### Changelog\r\n- Drop support for API 26 (Android 8) (please at least use 8.1 because Android 8 is buggy)\r\n- Fix YAHFA may fail on some system modules (like GravityBox and XPrivacyLua)\r\n- Replace dexmaker in Java with dexbuilder in C++ to optimize speed with much faster hook speed (in the meantime YAHFA no longer uses caches)\r\n- Add blur effect to the manager (depends on system support)\r\n- Optimize modules and installed apps loading\r\n- Optimize configuration toggle\r\n- Fix app list cannot load on some devices\r\n- Fix logic to wait for zygote when booting\r\n- Deprecate SandHook (1/4): mark SandHook as deprecated when installing and in manager\r\n\r\n### 更新日志\r\n- 移除对 API 26 (Android 8.0) 的支持 （请至少使用 8.1，8 太多 bug 了）\r\n- 修复 YAHFA 有时无法作用于系统组件的问题 （如重力工具箱和 XPrivacyLua 等模块）\r\n- 用 C++ 的 dexbuilder 替换掉 Java 的 dexmaker，带了来更快的 hook 速度（同时 YAHFA 无需再使用缓存）\r\n- 在管理器中加入模糊效果（依赖于系统支持）\r\n- 优化模块列表和作用域列表加载速度\r\n- 优化配置修改速度\r\n- 修复某些设备下加载应用列表失败\r\n- 修复启动时等待 zygote 的逻辑\r\n- 弃用 SandHook (1/4)：在安装时与管理器中标明 SandHook 已被弃用",
+      "size": 2337318,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1614332712,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v1.0.2/LSPosed-v1.0.2-5367-release.zip",
+      "changelog": "## Milestone update!!1\r\n- Completely new backend core via binder\r\n- Full dual app (multi-user) support\r\n- Migrated configurations to `/data/adb/lspd/config` with a database\r\n- Support for shared process\r\n- **Android S support (YAHFA)** (SandHook is deprecating)\r\n- Truncate modules log automatically (limit log file size)\r\n- Refined YAHFA cache strategy\r\n\r\n## 里程碑更新！！1\r\n- 船新的基于 binder 的后端\r\n- 完整的双开（多开，多用户）兼容\r\n- 迁移配置到 `/data/adb/lspd/config` 和数据库上\r\n- 支持共享进程\r\n- **Android S 支持 (YAHFA)** （SandHook 即将被弃用）\r\n- 自动裁剪模块日志 (限制日志大小)\r\n- 优化 YAHFA 缓存逻辑\r\n\r\n\r\n#### Notes\r\n- Only modules  and manager on the main userspace will be recognized now  \r\n- A few modules might need to be added to Dual App (for example, modules that will be awakened for showing dialogs)\r\n- SandHook is deprecating now. If you encounter any situation that only works on SandHook please fire an issue with detailed debug logs\r\n\r\n#### 备注\r\n- 只有主用户的管理器与模块才会被识别，现已无须多开管理器\r\n- 少量模块依然需要多开才能正常工作，比如有的模块需要唤醒自己显示对话框，这时候不能跨用户使用\r\n- SandHook 即将被弃用，如果你遇到只有 SandHook 才能使用的情况，请带上详细 debug 日志开 issue\r\n\r\n\r\n\r\n#### Prospect\r\n- Replace `dexmaker` in Java with `dexbuilder` in C++\r\n- Completely remove SandHook\r\n- Integrate manager into zip\r\n- Randomize manager package name\r\n- API that allows modules to add apps to scope actively (and more functions)\r\n- Drop supports for API 26\r\n- Use `SharedMemory` to speedup modules loading\r\n- Enable optimization and obfuscation for backend\r\n\r\n#### 未来展望\r\n- 用 C++ 的 `dexbuilder` 替换掉 Java 的 `dexmaker`\r\n- 完全移除 SandHook\r\n- zip 内置管理器\r\n- 支持管理器随机包名\r\n- 让模块主动添加作用域（以及更多功能）的 API\r\n- 移除 API 26 的兼容\r\n- 使用 `SharedMemory` 加快模块加载速度\r\n- 后端启用优化和混淆",
+      "size": 2337297,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1613320880,
+      "version": "v0.5.4.1",
+      "versionCode": 541,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v0.5.4.1/LSPosed-v0.5.4.1-5175-release.zip",
+      "changelog": "### Changelog\r\n- Remove xhook\r\n- Real-time variant switch without reboot\r\n- Add native hook (see [Demo](https://github.com/LSPosed/XposedUnitTest))\r\n- Optimize steps of installation\r\n- New module repository\r\n- Fix rare crash or ANR in R\r\n\r\n### 更新日志\r\n- 移除 xhook\r\n- 无需重启实时切换变体\r\n- 添加 native hook （详见 [Demo](https://github.com/LSPosed/XposedUnitTest)）\r\n- 优化安装流程\r\n- 添加新模块仓库\r\n- 修复 R 上小概率发生的闪退或无响应",
+      "size": 2301151,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1612609440,
+      "version": "v0.5.4.0",
+      "versionCode": 540,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v0.5.4.0/LSPosed-v0.5.4.0-5135-release.zip",
+      "changelog": "### Changelog\r\n- Fix conflict of dexmaker of YAHFA\r\n- Add configuration backup & restore \r\n- Fix resource hook in Android R\r\n- Optimize log for better performance\r\n- Preparation for native hook interface\r\n\r\n### 更新日志\r\n- 修复 YAHFA 下 dexmaker 的冲突\r\n- 添加配置备份和恢复\r\n- 修复 Android R 上的资源钩子\r\n- 优化日志以提升性能，默认关闭详细日志\r\n- 为 native hook 作准备",
+      "size": 2305259,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1612291697,
+      "version": "v0.5.3.0",
+      "versionCode": 530,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v0.5.3.0/LSPosed-v0.5.3.0-5109-release.zip",
+      "changelog": "- Fix a crash caused by race condition in method hook checks\r\n- Add check if Manager version differs from Core",
+      "size": 2292343,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1612254653,
+      "version": "v0.5.2.0",
+      "versionCode": 520,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v0.5.2.0/LSPosed-v0.5.2.0-5105-release.zip",
+      "changelog": "Initial release",
+      "size": 2287006,
+      "prerelease": false
+    }
+  ],
+  "version": "v2.2.3-log (7995)",
+  "versionCode": 7995
+}

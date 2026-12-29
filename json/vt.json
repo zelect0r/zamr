@@ -1,5 +1,5 @@
 {
-  "updated": 1798537590,
+  "updated": 1798541161,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -968,18 +968,18 @@
       "checked_at": 1798531972
     },
     "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.76/ssmcp-magisk-arm64.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 58,
+        "undetected": 35,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vc3NtY3AvcmVsZWFzZXMvZG93bmxvYWQvdjAuMzAuNzYvc3NtY3AtbWFnaXNrLWFybTY0LnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798537590
+      "scanned_at": 1798537590,
+      "checked_at": 1798541161
     }
   }
 }

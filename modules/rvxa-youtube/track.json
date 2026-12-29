@@ -1,0 +1,22 @@
+{
+  "id": "rvxa-youtube",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/askthekaif/RVXA-magisk-module.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/askthekaif/RVXA-magisk-module",
+  "source": "https://github.com/askthekaif/RVXA-magisk-module",
+  "category": "YouTube",
+  "categories": [
+    "YouTube",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1782357243,
+  "last_update": 1734827641.0,
+  "versions": 3
+}

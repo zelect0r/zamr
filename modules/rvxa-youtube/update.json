@@ -1,0 +1,13 @@
+{
+  "id": "rvxa-youtube",
+  "timestamp": 1734827641,
+  "versions": [
+    {
+      "version": "v21.45.90",
+      "versionCode": 214590,
+      "zipUrl": "https://github.com/askthekaif/RVXA-magisk-module/releases/download/78/youtube-rvxa-module-v21.45.90-all.zip",
+      "sha256": "cd3568bac724f9ecdc4c5059ae61838cfd8bc9b2d643f40108d54ea68067c369",
+      "changelog": ""
+    }
+  ]
+}

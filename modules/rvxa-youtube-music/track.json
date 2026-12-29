@@ -6,13 +6,10 @@
   "license": "Unknown",
   "homepage": "https://github.com/askthekaif/RVXA-magisk-module",
   "source": "https://github.com/askthekaif/RVXA-magisk-module",
-  "category": "Apps",
+  "category": "YouTube Music",
   "categories": [
-    "Apps",
+    "YouTube Music",
     "Magisk"
-  ],
-  "arch": [
-    "arm64-v8a"
   ],
   "options": {
     "github": {
@@ -20,6 +17,6 @@
     }
   },
   "added": 1782357243,
-  "last_update": 1797964441.0,
-  "versions": 1
+  "last_update": 1734827641.0,
+  "versions": 3
 }

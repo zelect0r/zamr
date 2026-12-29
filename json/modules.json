@@ -23019,6 +23019,13 @@
       "size": 92737922,
       "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-Debug-tools/main/README.md",
       "support": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/issues"
+      "track": {
+        "type": "GIT",
+        "added": 1782357243,
+        "source": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/debug-tools/track.json"
+      }
     },
     {
       "id": "compression-tools",
@@ -23051,6 +23058,13 @@
       "size": 12242729,
       "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/main/README.md",
       "support": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/issues"
+      "track": {
+        "type": "GIT",
+        "added": 1782357243,
+        "source": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/compression-tools/track.json"
+      }
     }
   ]
 }

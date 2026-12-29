@@ -4,7 +4,7 @@
 
 A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, and **MMRL** — kept up to date automatically, verified with VirusTotal, and browsable on a live page.
 
-<p align="center"><img src="assets/landing-preview-dark.png" width="100%" alt="Landing page preview (dark mode)"></p>
+<p align="center"><a href="https://zelect0r.github.io/zamr/"><img src="assets/landing-preview-dark.png" width="100%" alt="Landing page preview (dark mode)"></a></p>
 
 
 ---
@@ -32,15 +32,15 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg?v=12" width="400" height="30" alt="Modules"></a>
+<a href="https://github.com/zelect0r/zamr/tree/main/modules"><img src="assets/badges/modules.svg?v=12" width="400" height="30" alt="Modules"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules-with-downloads.svg?v=12" width="400" height="30" alt="Modules with downloads"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=downloads&amp;dir=-1"><img src="assets/badges/modules-with-downloads.svg?v=12" width="400" height="30" alt="Modules with downloads"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/vt-clean.svg?v=12" width="400" height="30" alt="VirusTotal clean"></a>
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/vt-clean.svg?v=12" width="400" height="30" alt="VirusTotal clean"></a>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg?v=12" width="400" height="30" alt="Total module downloads"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/total-downloads.svg?v=12" width="400" height="30" alt="Total module downloads"></a>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg?v=12" width="400" height="30" alt="Total Views"></a>
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/total-views.svg?v=12" width="400" height="30" alt="Total Views"></a>
 </p>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>
@@ -200,9 +200,9 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 
 <p align="center">
 <a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="https://img.shields.io/badge/Top%20contributors-View-4db80f?style=for-the-badge&logo=github&labelColor=444D56" alt="Top contributors"></a>
-<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/stars/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Stars"></a>
-<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/forks/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Forks"></a>
-<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/watchers/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Watchers"></a>
+<a href="https://github.com/zelect0r/zamr/stargazers"><img src="https://img.shields.io/github/stars/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Stars"></a>
+<a href="https://github.com/zelect0r/zamr/forks"><img src="https://img.shields.io/github/forks/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Forks"></a>
+<a href="https://github.com/zelect0r/zamr/watchers"><img src="https://img.shields.io/github/watchers/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Watchers"></a>
 <a href="https://github.com/zelect0r/zamr/commits"><img src="https://img.shields.io/github/last-commit/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Last commit"></a>
 </p>
 
@@ -228,7 +228,7 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 <a href="https://github.com/zelect0r/zamr/issues"><img src="assets/badges/open-issues.svg?v=16" width="400" height="30" alt="Open issues"></a>
 </p>
 <p align="center">
-<a href="https://github.com/zelect0r/zamr"><img src="assets/badges/source-code.svg?v=16" width="400" height="30" alt="Source code"></a>
+<a href="https://github.com/zelect0r/zamr/tree/main"><img src="assets/badges/source-code.svg?v=16" width="400" height="30" alt="Source code"></a>
 </p>
 <p align="center">
 <a href="https://ko-fi.com/zelect0r"><img src="assets/badges/kofi.svg?v=18" width="400" height="30" alt="Support on Ko-fi"></a>

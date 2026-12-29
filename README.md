@@ -29,18 +29,6 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg?v=11" width="400" height="30" alt="Total Views"></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg?v=11" width="400" height="30" alt="Total module downloads"></a>
-</p>
-
-<p align="center">
-<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=11" width="400" height="30" alt="Top downloads"></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/modules.svg?v=11" width="400" height="30" alt="Modules"></a>
 </p>
 
@@ -57,7 +45,19 @@ A curated collection of root modules for **Magisk**, **KernelSU**, **APatch**, a
 </p>
 
 <p align="center">
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-downloads.svg?v=11" width="400" height="30" alt="Total module downloads"></a>
+</p>
+
+<p align="center">
+<a href="https://zelect0r.github.io/zamr/#top-section"><img src="assets/badges/top-downloads.svg?v=11" width="400" height="30" alt="Top downloads"></a>
+</p>
+
+<p align="center">
 <a href="https://zelect0r.github.io/zamr/"><img src="assets/badges/module-overview.svg?v=14" width="400" height="30" alt="Module Overview - Open Live Index"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/zelect0r/zamr/"><img src="assets/badges/total-views.svg?v=11" width="400" height="30" alt="Total Views"></a>
 </p>
 
 <sub>Views are counted cumulatively from 28 Dec 2026 onward (GitHub only provides the last 14 days).</sub>

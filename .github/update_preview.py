@@ -59,6 +59,46 @@ def capture(root: Path, output: Path, width: int = VIEWPORT_W) -> None:
                 raise RuntimeError("Could not measure #about bounding box")
             clip_h = min(math.ceil(box["y"] + box["height"] + BOTTOM_PAD), VIEWPORT_H)
 
+            # Inject a clickable-hint pill overlay ONLY for the README preview
+            # (GitHub README strips CSS positioning, so baking it into the PNG
+            # keeps it reliable while leaving index.html untouched).
+            page.evaluate(
+                """() => {
+                  const el = document.createElement('div');
+                  el.setAttribute('aria-hidden', 'true');
+                  el.style.cssText = [
+                    'position:fixed',
+                    'top:22px',
+                    'right:24px',
+                    'z-index:9999',
+                    'display:inline-flex',
+                    'align-items:center',
+                    'gap:7px',
+                    'padding:8px 16px',
+                    'border-radius:999px',
+                    'background:linear-gradient(135deg,#6ea8ff 0%,#7df0c0 100%)',
+                    'color:#04121c',
+                    'font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif',
+                    'font-size:13px',
+                    'font-weight:800',
+                    'letter-spacing:0.01em',
+                    'box-shadow:0 8px 26px rgba(125,240,192,0.32),0 2px 10px rgba(0,0,0,0.35)',
+                    'pointer-events:none'
+                  ].join(';');
+                  el.innerHTML =
+                    'Click to open live page' +
+                    '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" ' +
+                    'stroke="currentColor" stroke-width="2.4" stroke-linecap="round" ' +
+                    'stroke-linejoin="round" style="flex:none">' +
+                    '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>' +
+                    '<path d="M15 3h6v6"/>' +
+                    '<path d="M10 14L21 3"/>' +
+                    '</svg>';
+                  document.body.appendChild(el);
+                }"""
+            )
+            page.wait_for_timeout(100)
+
             page.screenshot(
                 path=str(output),
                 clip={"x": 0, "y": 0, "width": width, "height": clip_h},

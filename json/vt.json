@@ -1,5 +1,5 @@
 {
-  "updated": 1798644644,
+  "updated": 1798653412,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -911,20 +911,6 @@
       "scanned_at": 1798549999,
       "checked_at": 1798644736
     },
-    "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release-log.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS03OTk1L0xTUG9zZWQtdjIuMi4zLTc5OTUtcmVsZWFzZS1sb2cuemlw",
-      "scanned_at": 1798550621,
-      "checked_at": 1798644752
-    },
     "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip": {
       "status": "clean",
       "stats": {
@@ -1203,7 +1189,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi43L05ldFByb3h5X3Y5LjIuN18xMzUzX2FuZHJvaWRfYXJtNjQuemlw",
       "scanned_at": 1798559739,
-      "checked_at": 1798561371
+      "checked_at": 1798653428
     },
     "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip": {
       "status": "clean",
@@ -1217,7 +1203,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1EZWJ1Zy10b29scy9yZWxlYXNlcy9kb3dubG9hZC92OS4zLjQuMjAvRGVidWdUb29sc185LjMuNC4yMC56aXA",
       "scanned_at": 1798559754,
-      "checked_at": 1798561386
+      "checked_at": 1798653444
     },
     "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip": {
       "status": "clean",
@@ -1231,7 +1217,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1jb21wcmVzc2lvbi10b29scy1mb3ItQW5kcm9pZC9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjAvY29tcHJlc3Npb25fdG9vbHNfMi4wLjAuemlw",
       "scanned_at": 1798559770,
-      "checked_at": 1798561401
+      "checked_at": 1798653459
     },
     "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip": {
       "status": "clean",
@@ -1666,20 +1652,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3N1cGVybWFyc3gvbWFnaXNrLXNhbXN1bmctZGV4LXN0YW5kYWxvbmUtbW9kZS9yZWxlYXNlcy9kb3dubG9hZC8yMDI2LjMvbWFnaXNrLXNhbXN1bmctZGV4LXN0YW5kYWxvbmUtbW9kZS56aXA",
       "scanned_at": 1798628828,
       "checked_at": 1798629370
-    },
-    "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0FsaXJlemFQYXJzaS9OZXh0Qm9hcmQvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC43L05leHRCb2FyZC0xLjAuNy56aXA",
-      "scanned_at": 1798628844,
-      "checked_at": 1798629385
     },
     "https://github.com/Unnidentified/oplus-brightness-ksu/releases/download/v1.9/oplus-brightness-unlock-v1.9.zip": {
       "status": "clean",
@@ -2856,6 +2828,34 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2NoaXNld2FndXJpL3N5c3RlbWFwcF9udWtlci9yZWxlYXNlcy9kb3dubG9hZC92MS4xLXJlbGVhc2UvU0FOX3YxLjEtcmVsZWFzZS56aXA",
       "scanned_at": 1798635672,
       "checked_at": 1798645149
+    },
+    "https://github.com/LSPosed/LSPosed/releases/download/ci-7997/LSPosed-v2.2.3-7997-release-log.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS03OTk3L0xTUG9zZWQtdjIuMi4zLTc5OTctcmVsZWFzZS1sb2cuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798653413
+    },
+    "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0FsaXJlemFQYXJzaS9OZXh0Qm9hcmQvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC44L05leHRCb2FyZC0xLjAuOC56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798653475
     }
   }
 }

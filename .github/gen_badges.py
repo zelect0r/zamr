@@ -8,13 +8,19 @@ import os
 import urllib.request
 from pathlib import Path
 
-LABEL_BG = "#444d56"
-VALUE_BG = "#4db80f"
-TEXT = "#ffffff"
+# Palette matching the landing page (index.html dark theme)
+LABEL_BG = "#0d1730"
+VALUE_GRAD_START = "#6ea8ff"
+VALUE_GRAD_END = "#7df0c0"
+DANGER_BG = "#ff8fa3"
+BORDER = "#243456"
+LABEL_TEXT = "#eef3ff"
+VALUE_TEXT = "#04121c"
 HEIGHT = 28
+RADIUS = 13.5
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
 FONT_SIZE = 11
-PADDING = 10
+PADDING = 14
 CHAR_W = 8.5
 LOGO_W = 14
 LOGO_GAP = 6
@@ -216,7 +222,7 @@ def main():
         ext_icon = ""
         if fname in ("module-overview", "top-downloads"):
             value_x = total_w - PADDING - EXTL_W - EXTL_GAP
-            ext_icon = f'''  <svg x="{total_w - PADDING - EXTL_W}" y="{logo_y}" width="{EXTL_W}" height="{EXTL_W}" viewBox="0 0 24 24" fill="none" stroke="{TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            ext_icon = f'''  <svg x="{total_w - PADDING - EXTL_W}" y="{logo_y + 1}" width="{EXTL_W}" height="{EXTL_W}" viewBox="0 0 24 24" fill="none" stroke="{VALUE_TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
   </svg>
 '''
@@ -236,33 +242,46 @@ def main():
         elif fname in CUSTOM_ICONS:
             logo_markup = (
                 f'  <svg x="{logo_x}" y="{icon_y}" width="{LOGO_W}" height="{LOGO_W}" '
-                f'viewBox="0 0 16 16" fill="none" stroke="{TEXT}" stroke-width="1.5" '
+                f'viewBox="0 0 16 16" fill="none" stroke="{LABEL_TEXT}" stroke-width="1.5" '
                 f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">\n'
                 f'    <path d="{CUSTOM_ICONS[fname]}"/>\n'
+                f'  </svg>\n'
+            )
+        elif "kofi" in fname:
+            logo_markup = (
+                f'  <svg x="{logo_x}" y="{logo_y}" width="{LOGO_W}" height="{LOGO_W}" '
+                f'viewBox="{vb}" fill="none" stroke="{LABEL_TEXT}" stroke-width="2.1" '
+                f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">\n'
+                f'    <path d="{logo_d}"/>\n'
                 f'  </svg>\n'
             )
         else:
             logo_markup = (
                 f'  <svg x="{logo_x}" y="{icon_y}" width="{LOGO_W}" height="{LOGO_W}" '
                 f'viewBox="{vb}" aria-hidden="true">\n'
-                f'    <path fill="{TEXT}" d="{logo_d}"/>\n'
+                f'    <path fill="{LABEL_TEXT}" d="{logo_d}"/>\n'
                 f'  </svg>\n'
             )
 
+        is_flagged = key == "vt_flagged" and isinstance(value, (int, float)) and value > 0
+        value_fill = DANGER_BG if is_flagged else "url(#val)"
+
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{HEIGHT}" viewBox="0 0 {total_w} {HEIGHT}" role="img" aria-label="{esc(label)}: {esc(value_text)}">
-  <linearGradient id="s" x2="0" y2="1">
-    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
-    <stop offset="1" stop-opacity=".1"/>
-  </linearGradient>
-  <clipPath id="r"><rect width="{total_w}" height="{HEIGHT}" rx="1" fill="#fff"/></clipPath>
+  <defs>
+    <linearGradient id="val" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="{VALUE_GRAD_START}"/>
+      <stop offset="1" stop-color="{VALUE_GRAD_END}"/>
+    </linearGradient>
+    <clipPath id="r"><rect x="0.5" y="0.5" width="{total_w - 1}" height="{HEIGHT - 1}" rx="{RADIUS}"/></clipPath>
+  </defs>
   <g clip-path="url(#r)">
     <rect width="{label_w}" height="{HEIGHT}" fill="{LABEL_BG}"/>
-    <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{VALUE_BG}"/>
-    <rect width="{total_w}" height="{HEIGHT}" fill="url(#s)"/>
+    <rect x="{label_w}" width="{value_w}" height="{HEIGHT}" fill="{value_fill}"/>
   </g>
-{logo_markup}  <g fill="{TEXT}" font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
-    <text x="{label_x}" y="{text_y}" text-anchor="start">{esc(label_upper)}</text>
-    <text x="{value_x}" y="{text_y}" text-anchor="end">{esc(value_upper)}</text>
+  <rect x="0.5" y="0.5" width="{total_w - 1}" height="{HEIGHT - 1}" rx="{RADIUS}" fill="none" stroke="{BORDER}" stroke-width="1"/>
+{logo_markup}  <g font-family="{FONT}" font-size="{FONT_SIZE}" font-weight="bold" letter-spacing=".5">
+    <text x="{label_x}" y="{text_y}" fill="{LABEL_TEXT}" text-anchor="start">{esc(label_upper)}</text>
+    <text x="{value_x}" y="{text_y}" fill="{VALUE_TEXT}" text-anchor="end">{esc(value_upper)}</text>
   </g>
 {ext_icon}</svg>
 '''

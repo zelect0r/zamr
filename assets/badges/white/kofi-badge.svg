@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="375" height="28" viewBox="0 0 375 28" role="img" aria-label="Support zelect0r/zamr: Ko-fi">
-  <linearGradient id="s" x2="0" y2="1">
-    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
-    <stop offset="1" stop-opacity=".1"/>
-  </linearGradient>
-  <clipPath id="r"><rect width="375" height="28" rx="1" fill="#fff"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="383" height="28" viewBox="0 0 383 28" role="img" aria-label="Support zelect0r/zamr: Ko-fi">
+  <defs>
+    <linearGradient id="val" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#7df0c0"/>
+    </linearGradient>
+    <clipPath id="r"><rect x="0.5" y="0.5" width="382" height="27" rx="13.5"/></clipPath>
+  </defs>
   <g clip-path="url(#r)">
-    <rect width="235" height="28" fill="#444d56"/>
-    <rect x="235" width="140" height="28" fill="#4db80f"/>
-    <rect width="375" height="28" fill="url(#s)"/>
+    <rect width="243" height="28" fill="#0d1730"/>
+    <rect x="243" width="140" height="28" fill="url(#val)"/>
   </g>
-  <svg x="10" y="5.6" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-    <path fill="#ffffff" d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8zM6 2v2M10 2v2M14 2v2"/>
+  <rect x="0.5" y="0.5" width="382" height="27" rx="13.5" fill="none" stroke="#243456" stroke-width="1"/>
+  <svg x="14" y="7" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#eef3ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8zM6 2v2M10 2v2M14 2v2"/>
   </svg>
-  <g fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing=".5">
-    <text x="30" y="18" text-anchor="start">SUPPORT ZELECT0R/ZAMR</text>
-    <text x="365" y="18" text-anchor="end">KO-FI</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing=".5">
+    <text x="34" y="18" fill="#eef3ff" text-anchor="start">SUPPORT ZELECT0R/ZAMR</text>
+    <text x="369" y="18" fill="#04121c" text-anchor="end">KO-FI</text>
   </g>
 </svg>

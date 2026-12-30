@@ -193,11 +193,11 @@ Licenses may differ between modules and are listed in their `track.json` and mod
 ## Links
 
 <p align="center">
-<a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="https://img.shields.io/badge/Top%20contributors-View-4db80f?style=for-the-badge&logo=github&labelColor=444D56" alt="Top contributors"></a>
-<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/stars/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Stars"></a>
-<a href="https://github.com/zelect0r/zamr/forks"><img src="https://img.shields.io/github/forks/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Forks"></a>
-<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/watchers/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Watchers"></a>
-<a href="https://github.com/zelect0r/zamr/commits"><img src="https://img.shields.io/github/last-commit/zelect0r/zamr?style=for-the-badge&logo=github&labelColor=444D56&color=4db80f" alt="Last commit"></a>
+<a href="https://github.com/zelect0r/zamr/graphs/contributors"><img src="https://img.shields.io/badge/Top%20contributors-View-7df0c0?style=flat&logo=github&logoColor=eef3ff&labelColor=0d1730" alt="Top contributors"></a>
+<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/stars/zelect0r/zamr?style=flat&logo=github&logoColor=eef3ff&labelColor=0d1730&color=6ea8ff" alt="Stars"></a>
+<a href="https://github.com/zelect0r/zamr/forks"><img src="https://img.shields.io/github/forks/zelect0r/zamr?style=flat&logo=github&logoColor=eef3ff&labelColor=0d1730&color=6ea8ff" alt="Forks"></a>
+<a href="https://github.com/zelect0r/zamr"><img src="https://img.shields.io/github/watchers/zelect0r/zamr?style=flat&logo=github&logoColor=eef3ff&labelColor=0d1730&color=6ea8ff" alt="Watchers"></a>
+<a href="https://github.com/zelect0r/zamr/commits"><img src="https://img.shields.io/github/last-commit/zelect0r/zamr?style=flat&logo=github&logoColor=eef3ff&labelColor=0d1730&color=7df0c0" alt="Last commit"></a>
 </p>
 
 <p align="center">

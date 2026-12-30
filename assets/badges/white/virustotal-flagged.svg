@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="375" height="28" viewBox="0 0 375 28" role="img" aria-label="VirusTotal flagged: 1">
-  <linearGradient id="s" x2="0" y2="1">
-    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
-    <stop offset="1" stop-opacity=".1"/>
-  </linearGradient>
-  <clipPath id="r"><rect width="375" height="28" rx="1" fill="#fff"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="383" height="28" viewBox="0 0 383 28" role="img" aria-label="VirusTotal flagged: 1">
+  <defs>
+    <linearGradient id="val" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#7df0c0"/>
+    </linearGradient>
+    <clipPath id="r"><rect x="0.5" y="0.5" width="382" height="27" rx="13.5"/></clipPath>
+  </defs>
   <g clip-path="url(#r)">
-    <rect width="235" height="28" fill="#444d56"/>
-    <rect x="235" width="140" height="28" fill="#4db80f"/>
-    <rect width="375" height="28" fill="url(#s)"/>
+    <rect width="243" height="28" fill="#0d1730"/>
+    <rect x="243" width="140" height="28" fill="#ff8fa3"/>
   </g>
-  <image x="10" y="7" width="14" height="14" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR42u3by4rUQBQG4L+SHi+4c+dC9wPi9RUUXKmojOIVr6go+gAigoLgQhBmobgYGBBpGVFcCILgC4iNbnwGtdXdLJye/l1YZyyLtAndSdVJpwua0EMP5P9yUkkqVYZkiklrbjMkdwFIACwDME0DaAHYAGC+sRUAACT3AHhpQWgrojGnwJQxZonkXgDPAaRNQpAKEIR9ABYKIvTtpy4tzerjVv7gIOy3CEkTKuEfEQfhAIBnAxBo/+8dgI8A1tkriPY2A2C9s//ZjeSU3R4kuWw/ff5t8v0zyY11OdIkO87+rzQzCMFWwiEAbadajHP+JwB+ANhtjPlAcg2AnmKDDoDNzr7nikklzNgj7ldCz26/kNxqf9tSXAGfsiqgKMLhuiMMBeAhHPH6AB/hq2aEoQE8hKN1RRgJwEM4VkeEkQE8hOMFELZpQigFwEM4WSeE0gA8hFNO6CyEbyS3a0AoFcANRPJ0HRBKB/AQzmhHqATAQzirGaEyAK9POF8AYUcMhEoBPIQLGhEqB/AQLuYgdEMjBAHwEC5pQggG4CFcLoCwMwRCUAAP4YoGhOAAHsLV2AhRALz7hGs5CN8dhHRsADyE6zkPUF3nZikZG4CMS2TP3xEHYZHkFpKmTIRBAJpeesjReA+ga0egiXFoBU6BJbt9S3Kt/a1pSico4d/YdwuoojK1XgYl/GuSq6sKr/VG6JfdviK5qsrwGm+FJfwLkq2ye3ztD0MSfoFkGiK8psdhCd8mmYQKr2VARMI/keAh70NiD4lJbz8vnV3Z13nNg6ISfi5W+JjD4hL+cczwsV6MyDn/MHb4GK/GJPysPN/HDB/65aiU/QMt4UO+Hpfw9zWFDzVBQsLf0xa+6ikyfSf8XY3hq5wk5Ya/LVcHbeGrmibnhr+lOfxQADkTJd3wN7SH/x9Aq8BU2afOBGMJaPBnccVNY8wdZ5psGnKkGSNMDB92srRUwiLJczUbmO3kVoA3Xb7tDE27egmAnwCmST5CfRZNbMqqhMmCiSGXzBD1WCSB3CUzk0VTk2VzPIEmL5xs+tJZTBZPN3z5/G/u8APPMzwyNAAAAABJRU5ErkJggg==" aria-hidden="true"/>
-  <g fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing=".5">
-    <text x="30" y="18" text-anchor="start">VIRUSTOTAL FLAGGED</text>
-    <text x="365" y="18" text-anchor="end">1</text>
+  <rect x="0.5" y="0.5" width="382" height="27" rx="13.5" fill="none" stroke="#243456" stroke-width="1"/>
+  <image x="14" y="7" width="14" height="14" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR42u3by4rUQBQG4L+SHi+4c+dC9wPi9RUUXKmojOIVr6go+gAigoLgQhBmobgYGBBpGVFcCILgC4iNbnwGtdXdLJye/l1YZyyLtAndSdVJpwua0EMP5P9yUkkqVYZkiklrbjMkdwFIACwDME0DaAHYAGC+sRUAACT3AHhpQWgrojGnwJQxZonkXgDPAaRNQpAKEIR9ABYKIvTtpy4tzerjVv7gIOy3CEkTKuEfEQfhAIBnAxBo/+8dgI8A1tkriPY2A2C9s//ZjeSU3R4kuWw/ff5t8v0zyY11OdIkO87+rzQzCMFWwiEAbadajHP+JwB+ANhtjPlAcg2AnmKDDoDNzr7nikklzNgj7ldCz26/kNxqf9tSXAGfsiqgKMLhuiMMBeAhHPH6AB/hq2aEoQE8hKN1RRgJwEM4VkeEkQE8hOMFELZpQigFwEM4WSeE0gA8hFNO6CyEbyS3a0AoFcANRPJ0HRBKB/AQzmhHqATAQzirGaEyAK9POF8AYUcMhEoBPIQLGhEqB/AQLuYgdEMjBAHwEC5pQggG4CFcLoCwMwRCUAAP4YoGhOAAHsLV2AhRALz7hGs5CN8dhHRsADyE6zkPUF3nZikZG4CMS2TP3xEHYZHkFpKmTIRBAJpeesjReA+ga0egiXFoBU6BJbt9S3Kt/a1pSico4d/YdwuoojK1XgYl/GuSq6sKr/VG6JfdviK5qsrwGm+FJfwLkq2ye3ztD0MSfoFkGiK8psdhCd8mmYQKr2VARMI/keAh70NiD4lJbz8vnV3Z13nNg6ISfi5W+JjD4hL+cczwsV6MyDn/MHb4GK/GJPysPN/HDB/65aiU/QMt4UO+Hpfw9zWFDzVBQsLf0xa+6ikyfSf8XY3hq5wk5Ya/LVcHbeGrmibnhr+lOfxQADkTJd3wN7SH/x9Aq8BU2afOBGMJaPBnccVNY8wdZ5psGnKkGSNMDB92srRUwiLJczUbmO3kVoA3Xb7tDE27egmAnwCmST5CfRZNbMqqhMmCiSGXzBD1WCSB3CUzk0VTk2VzPIEmL5xs+tJZTBZPN3z5/G/u8APPMzwyNAAAAABJRU5ErkJggg==" aria-hidden="true"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing=".5">
+    <text x="34" y="18" fill="#eef3ff" text-anchor="start">VIRUSTOTAL FLAGGED</text>
+    <text x="369" y="18" fill="#04121c" text-anchor="end">1</text>
   </g>
 </svg>

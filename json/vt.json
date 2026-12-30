@@ -1,5 +1,5 @@
 {
-  "updated": 1798584407,
+  "updated": 1798597101,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -547,20 +547,6 @@
       "scanned_at": 1798420630,
       "checked_at": 1798520072
     },
-    "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3l1ZGhhcm4vSHlwZXJDb29sL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjYuMS9IeXBlckNvb2xfdjIuNi4xLnppcA",
-      "scanned_at": 1798420661,
-      "checked_at": 1798520087
-    },
     "https://github.com/cyanmint/lkm4ctr/releases/download/4.0.5/lkm4ctr-kernelsu-module.zip": {
       "status": "clean",
       "stats": {
@@ -867,7 +853,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2xpaGVuZ2d1aS9iaWdicm90aGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjguMC9iaWdfYnJvdGhlci12MC44LjAuYXBrLnppcA",
       "scanned_at": 1798498921,
-      "checked_at": 1798499347
+      "checked_at": 1798597101
     },
     "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7.zip": {
       "status": "clean",
@@ -1302,6 +1288,20 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xODAvaWhhdGVhZHMtdjEuMC4xODAtdW5pdmVyc2FsLnppcA",
       "scanned_at": 1798580303,
       "checked_at": 1798584423
+    },
+    "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3l1ZGhhcm4vSHlwZXJDb29sL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjYuMi9IeXBlckNvb2xfdjIuNi4yLnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798597117
     }
   }
 }

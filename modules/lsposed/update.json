@@ -3,12 +3,12 @@
   "timestamp": 1797601997.0,
   "versions": [
     {
-      "timestamp": 1798537045,
-      "version": "v2.2.3-log (7995)",
-      "versionCode": 7995,
-      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release-log.zip",
-      "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7995` |\n| **Published (UTC)** | 2026-12-29 09:37 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7995-release.zip` | 5.91 MiB | `c746e0076e27c62e64ffe25ca4debce9fafd76f651b2a7aedfe867eefa61ed55` |\n| `LSPosed-v2.2.3-7995-release-log.zip` | 6.17 MiB | `d4a85c9ab4545b5c04d820218e4a07cad7fe680e53d8d7d52ccd7692afb97605` |\n",
-      "size": 6466915,
+      "timestamp": 1798635299,
+      "version": "v2.2.3-log (7997)",
+      "versionCode": 7997,
+      "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7997/LSPosed-v2.2.3-7997-release-log.zip",
+      "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7997` |\n| **Published (UTC)** | 2026-12-30 12:54 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7997-release.zip` | 5.91 MiB | `7cfe034ed247e20e0c1b7d6b729b4428a50719aa0514bb9af5e5a1dd4dcb68a2` |\n| `LSPosed-v2.2.3-7997-release-log.zip` | 6.16 MiB | `5ab40163612c93452e86704024713ad2b87cd09648b34c304fb67851509fba62` |\n",
+      "size": 6460898,
       "prerelease": true
     },
     {
@@ -372,6 +372,6 @@
       "prerelease": false
     }
   ],
-  "version": "v2.2.3-log (7995)",
-  "versionCode": 7995
+  "version": "v2.2.3-log (7997)",
+  "versionCode": 7997
 }

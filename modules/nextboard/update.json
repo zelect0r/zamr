@@ -3,6 +3,15 @@
   "timestamp": 1798550992,
   "versions": [
     {
+      "timestamp": 1798642265,
+      "version": "v1.0.8",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip",
+      "changelog": "### New page: Fix it\n* **Tidy** repairs copied commands with broken lines\n* **Fix** corrects your mistakes and adds nothing\n* **Cleaner** makes your text ready to send\n* Works in every app. In Termux, turn on suggestions first\n\nTidy needs no AI. Fix and Cleaner send your text to the AI you choose, only when you tap them. You need your own key, a free one works.\n\n### Also new\n* **Dates:** type a date and tap it in your other language\n* **Scan:** copy any code, link or number it finds\n* **Clipboard:** doubles can go by themselves\n* **Short words:** their clips stay when you clean up\n\n### Fixed\n* Undo always brings back the newest clip\n\n",
+      "size": 507984,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798554592,
       "version": "v1.0.7",
       "versionCode": 87,
@@ -75,6 +84,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.0.7",
-  "versionCode": 87
+  "version": "v1.0.8",
+  "versionCode": 103
 }

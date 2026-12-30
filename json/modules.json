@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798632851.6557426
+    "timestamp": 1798644550.1975517
   },
   "modules": [
     {
@@ -16551,8 +16551,8 @@
     {
       "id": "lsposed",
       "name": "LSPosed",
-      "version": "v2.2.3-log (7995)",
-      "versionCode": 7995,
+      "version": "v2.2.3-log (7997)",
+      "versionCode": 7997,
       "author": "LSPosed",
       "category": "Xposed",
       "categories": [
@@ -16566,12 +16566,12 @@
       "verified": true,
       "versions": [
         {
-          "timestamp": 1798537045,
-          "version": "v2.2.3-log (7995)",
-          "versionCode": 7995,
-          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7995/LSPosed-v2.2.3-7995-release-log.zip",
-          "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7995` |\n| **Published (UTC)** | 2026-12-29 09:37 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7995-release.zip` | 5.91 MiB | `c746e0076e27c62e64ffe25ca4debce9fafd76f651b2a7aedfe867eefa61ed55` |\n| `LSPosed-v2.2.3-7995-release-log.zip` | 6.17 MiB | `d4a85c9ab4545b5c04d820218e4a07cad7fe680e53d8d7d52ccd7692afb97605` |\n",
-          "size": 6466915,
+          "timestamp": 1798635299,
+          "version": "v2.2.3-log (7997)",
+          "versionCode": 7997,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7997/LSPosed-v2.2.3-7997-release-log.zip",
+          "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7997` |\n| **Published (UTC)** | 2026-12-30 12:54 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7997-release.zip` | 5.91 MiB | `7cfe034ed247e20e0c1b7d6b729b4428a50719aa0514bb9af5e5a1dd4dcb68a2` |\n| `LSPosed-v2.2.3-7997-release-log.zip` | 6.16 MiB | `5ab40163612c93452e86704024713ad2b87cd09648b34c304fb67851509fba62` |\n",
+          "size": 6460898,
           "prerelease": true
         },
         {
@@ -16937,7 +16937,7 @@
       ],
       "readme": "https://raw.githubusercontent.com/LSPosed/LSPosed/main/README.md",
       "support": "https://github.com/LSPosed/LSPosed/issues",
-      "size": 6466915,
+      "size": 6460898,
       "track": {
         "type": "GIT",
         "added": 1782357243,
@@ -26603,8 +26603,8 @@
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "v1.0.7",
-      "versionCode": 87,
+      "version": "v1.0.8",
+      "versionCode": 103,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "added": 1798626854,
@@ -26625,6 +26625,15 @@
         "name": "nextboard"
       },
       "versions": [
+        {
+          "timestamp": 1798642265,
+          "version": "v1.0.8",
+          "versionCode": 103,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip",
+          "changelog": "### New page: Fix it\n* **Tidy** repairs copied commands with broken lines\n* **Fix** corrects your mistakes and adds nothing\n* **Cleaner** makes your text ready to send\n* Works in every app. In Termux, turn on suggestions first\n\nTidy needs no AI. Fix and Cleaner send your text to the AI you choose, only when you tap them. You need your own key, a free one works.\n\n### Also new\n* **Dates:** type a date and tap it in your other language\n* **Scan:** copy any code, link or number it finds\n* **Clipboard:** doubles can go by themselves\n* **Short words:** their clips stay when you clean up\n\n### Fixed\n* Undo always brings back the newest clip\n\n",
+          "size": 507984,
+          "prerelease": false
+        },
         {
           "timestamp": 1798554592,
           "version": "v1.0.7",
@@ -26698,7 +26707,7 @@
           "prerelease": false
         }
       ],
-      "size": 460995,
+      "size": 507984,
       "readme": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/README.md",
       "support": "https://github.com/AlirezaParsi/NextBoard/issues"
     },

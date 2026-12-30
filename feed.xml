@@ -5,7 +5,7 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 16:15:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:52:33 +0000</lastBuildDate>
     <item>
       <title>bindhosts v2.1.5</title>
       <link>https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip</link>
@@ -329,11 +329,11 @@
       <pubDate>Mon, 28 Dec 2026 22:31:38 +0000</pubDate>
     </item>
     <item>
-      <title>HyperCool - Heat &amp; Battery Fix v2.6.1</title>
-      <link>https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip</link>
+      <title>HyperCool - Heat &amp; Battery Fix v2.6.2</title>
+      <link>https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip</link>
       <description>Heat and battery fix: keeps the device cool and improves battery life, with an interactive WebUI</description>
-      <guid isPermaLink="false">hypercool-v2.6.1</guid>
-      <pubDate>Fri, 18 Dec 2026 12:18:22 +0000</pubDate>
+      <guid isPermaLink="false">hypercool-v2.6.2</guid>
+      <pubDate>Tue, 29 Dec 2026 22:10:04 +0000</pubDate>
     </item>
     <item>
       <title>lkm4ctr Kernel Module 4.0.5</title>
@@ -399,11 +399,11 @@
       <pubDate>Thu, 05 Nov 2026 09:15:09 +0000</pubDate>
     </item>
     <item>
-      <title>YukiZygisk v0.7.0-10242</title>
-      <link>https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip</link>
+      <title>YukiZygisk v0.7.0-10245</title>
+      <link>https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip</link>
       <description>Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)</description>
-      <guid isPermaLink="false">yukizygisk-v0.7.0-10242</guid>
-      <pubDate>Fri, 25 Dec 2026 23:21:21 +0000</pubDate>
+      <guid isPermaLink="false">yukizygisk-v0.7.0-10245</guid>
+      <pubDate>Tue, 29 Dec 2026 20:43:44 +0000</pubDate>
     </item>
     <item>
       <title>Zygisk - FuseHide 1.250 (250-ebe569a-release)</title>
@@ -476,11 +476,11 @@
       <pubDate>Sat, 26 Dec 2026 12:32:29 +0000</pubDate>
     </item>
     <item>
-      <title>IHateAds v1.0.179</title>
-      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.179/ihateads-v1.0.179-universal.zip</link>
+      <title>IHateAds v1.0.180</title>
+      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.180/ihateads-v1.0.180-universal.zip</link>
       <description>Zero-reboot Rust ad blocker (DNS/HTTPS filtering, per-app firewall, DPI bypass, WireGuard) for rooted Android; keeps VPN slot free.</description>
-      <guid isPermaLink="false">ihateads-v1.0.179</guid>
-      <pubDate>Tue, 29 Dec 2026 00:23:48 +0000</pubDate>
+      <guid isPermaLink="false">ihateads-v1.0.180</guid>
+      <pubDate>Tue, 29 Dec 2026 19:43:20 +0000</pubDate>
     </item>
     <item>
       <title>COPG v7.9.7</title>
@@ -511,11 +511,11 @@
       <pubDate>Tue, 29 Dec 2026 15:11:55 +0000</pubDate>
     </item>
     <item>
-      <title>MagicNet v1.9.41</title>
-      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/magicnet_installer.zip</link>
+      <title>MagicNet v1.9.44</title>
+      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.44/magicnet_installer.zip</link>
       <description>Performance/Tweaks</description>
-      <guid isPermaLink="false">magicnet-v1.9.41</guid>
-      <pubDate>Tue, 29 Dec 2026 11:06:24 +0000</pubDate>
+      <guid isPermaLink="false">magicnet-v1.9.44</guid>
+      <pubDate>Wed, 30 Dec 2026 05:05:30 +0000</pubDate>
     </item>
     <item>
       <title>BRENE v0.0.79</title>
@@ -648,14 +648,14 @@
       <link>https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip</link>
       <description>Debug Tools Magisk module</description>
       <guid isPermaLink="false">debug-tools-v9.3.4.20</guid>
-      <pubDate>Mon, 21 Dec 2026 19:23:04 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:23:04 +0000</pubDate>
     </item>
     <item>
       <title>Compression Tools v2.0.0</title>
       <link>https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip</link>
       <description>Compression Tools Magisk module</description>
       <guid isPermaLink="false">compression-tools-v2.0.0</guid>
-      <pubDate>Wed, 23 Dec 2026 17:22:11 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:22:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

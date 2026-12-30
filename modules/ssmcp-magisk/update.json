@@ -3,6 +3,15 @@
   "timestamp": 1798521090.0,
   "versions": [
     {
+      "timestamp": 1798624525,
+      "version": "v0.30.78",
+      "versionCode": 3078,
+      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.78/ssmcp-magisk-arm64.zip",
+      "changelog": "# SSMCP 0.30.78\n\n- **修复 OAuth token 刷新导致 MCP Session 意外断开（404）**：`ssmcpd` 新增 `AuthClient::{Workload, OAuth}` 与 `x-ssmcp-oauth-client` 响应头解析，将普通人类 OAuth MCP 会话绑定到 `meter` 按 grant 签发的稳定 64 位 hex 客户端 ID，不再绑死在每次刷新都会变化的 `Bearer` 原文哈希上；刷新 token 后 `Mcp-Session-Id`、`resume` 目录上下文与后台传输任务均保持有效，不同 OAuth grant 之间仍严格隔离。\n- **测试**：新增 `parses_workload_and_oauth_client_headers` 单元测试；优雅停机排空测试超时放宽至 15s。\n",
+      "size": 7688780,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798552458,
       "version": "v0.30.77",
       "versionCode": 3077,
@@ -704,17 +713,8 @@
       "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.60 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n\n---\n\n# 首次连接与控制者授权\n\n首次连接中继时，浏览器会用中英文引导你核对设备验证码、确认账号属于你或你明确许可的朋友，并确认该账号能控制会话、运行命令和访问会话可读的文件。首次使用时，可填一个可用的中继用户名，再登录 GitHub 完成注册。\n\n在同一台设备上连接其他控制者，需要在本机显式批准。终端会给出包含实际账号的命令。也可从 `ssmcp controllers list` 核对待批准的账号，在本机运行 `ssmcp controllers approve user@server`，或运行 `ssmcp controllers revoke user@server` 撤销批准。请把 `user@server` 换成你核对过的中继账号。\n\nWeb 工作台和 Magisk 模块的首次连接也要求分别确认账号和控制权限。Magisk 页面明确提示远程会话可使用 Android root 权限。\n\n使用 `ssmcp user@server --control-only` 可以启动一个系统 Shell，直接看 Agent 执行的命令、输出和退出状态。加上 `--daemon --name control` 可在后台运行，并用 `ssmcp sessions logs control --pretty` 查看日志。\n",
       "size": 10099938,
       "prerelease": false
-    },
-    {
-      "timestamp": 1795687836,
-      "version": "v0.10.54",
-      "versionCode": 1054,
-      "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.54/ssmcp-magisk-arm64.zip",
-      "changelog": "Download an archive or use the attached installers. The separate `publish_crates` job verifies its upload. After it succeeds, install with `cargo install ssmcp --version 0.10.54 --locked --bin ssmcp`.\n\nLinux / macOS: `curl -fsSL https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.sh | sh`\n\nWindows PowerShell: `irm https://github.com/LIghtJUNction/ssmcp/releases/latest/download/install.ps1 | iex`\n\nLinux archives include `ssmcp` and `ssmcpd`. macOS and Windows archives include the `ssmcp` client; the gateway daemon runs on Linux. Both x86_64 and ARM64 are available for each platform.\n\nVerify downloads against `SHA256SUMS`. `release-manifest.json` records the source commit, pinned submodule commits/trees and SHA-256 digest of every archive.\n",
-      "size": 9336404,
-      "prerelease": false
     }
   ],
-  "version": "v0.30.77",
-  "versionCode": 3077
+  "version": "v0.30.78",
+  "versionCode": 3078
 }

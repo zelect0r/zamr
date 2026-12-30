@@ -3,14 +3,15 @@
   "timestamp": 1797628705,
   "versions": [
     {
-      "timestamp": 1797628705,
-      "version": "1.9",
+      "timestamp": 1797632305,
+      "version": "v1.9",
       "versionCode": 10,
       "zipUrl": "https://github.com/Unnidentified/oplus-brightness-ksu/releases/download/v1.9/oplus-brightness-unlock-v1.9.zip",
       "changelog": "Pre-release testing fix for auto-mode max brightness capped by `OplusFeatureDynamicBrightnessRange` (`dynamic_brightness_range_config.xml`).\r\n\r\n- Raises `<lux-max>` entries below panel top nit up to panel top nit while leaving `<lux>` and `<lux-min>` untouched\r\n- Keeps all previously patched files on in-place upgrades\r\n- Shortens README and moves full reference docs to `docs/`\r\n- Updates the repo icon\r\n\r\nInstalled and confirmed booting on a base OnePlus 15 (CPH2747, Android 17). No bootloops.",
       "size": 11890,
-      "prerelease": false,
-      "sha256": "71dab52d5d08f5d6be89d3e6cd841ad63c03d71d28c1f7410caa544db5847aa4"
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.9",
+  "versionCode": 10
 }

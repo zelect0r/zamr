@@ -3,14 +3,78 @@
   "timestamp": 1798550992,
   "versions": [
     {
-      "timestamp": 1798550992,
-      "version": "1.0.7",
+      "timestamp": 1798554592,
+      "version": "v1.0.7",
       "versionCode": 87,
       "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip",
       "changelog": "### Clipboard\n* **Only the link:** links, numbers and emails have a button on their clip. One tap pastes just that\n* **Filters:** icons above the clips show only links, numbers, emails or pictures\n* **Short words:** name a clip addr, type addr in any app, and it is one tap away\n* **Locked clips:** hidden until you use your fingerprint or PIN. They are not encrypted\n* **Undo:** a deleted clip can come back for a few seconds\n\n### Typing\n* **Wrong language?** Change it and tap once, your last words are typed again with the right letters\n* **5/6** shows its result while you type, like other sums\n\n### Look\n* **First page:** your last clips and all tools in one place. Hold the button beside the microphone\n* **Your own button:** a tap on it opens the PC keys as before. Want the clipboard or the first page there? Tap the pencil on the first page and choose\n* **Your theme:** the pages have the background and key colors of your Gboard\n* **Icons** for cut, copy, paste and undo on the Edit page\n\n### More\n* **About:** the sign at the top of the settings page has the version, the Telegram channel and the chat\n* **10 new languages:** Arabic, Russian, Turkish, Spanish, Portuguese, Indonesian, Hindi, German, French and Chinese\n* **Report a problem:** the settings page writes a file you can send. Your clips and what you type are not in it\n\n",
       "size": 460995,
-      "prerelease": false,
-      "sha256": "b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798523331,
+      "version": "v1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.6/NextBoard-1.0.6.zip",
+      "changelog": "### New\n* Calculator: type 12*8 in any app and two buttons stand above the letters, 96 and 12*8=96. Tap the one you want to write. It knows √ π × ÷ ^ ² ! % and brackets, sin, cos, tan, log and ln, and Persian and Arabic digits. You can turn it off\n* A page with a calculator, with keys for all of these\n* NextBoard is in the menu of Gboard now, with all its pages by name\n* Clips can go by themselves after a day, a week or a month\n* The Edit page has upper and lower case, start and end of the text, and Del. Copy with nothing selected copies everything\n* Backup: your clips, pictures, pins, settings and fonts in one file, with a password if you want one. Bring it back on this phone or on a new one, what is already there stays\n* The settings page is new, with a part for the clipboard, typing, symbols, the look and backups\n* The clip editor has pointers to pull: one below the cursor, two when you hold a word to select it. Or slide your finger along a line and the cursor goes with it\n* Cut, copy, paste and select all are in the clip editor too, between Cancel and Save\n### Fixed\n* Moving the cursor, selecting and deleting in the clip editor made the keyboard hang for a moment each time\n\n",
+      "size": 394066,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798439396,
+      "version": "v1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.5/NextBoard-1.0.5.zip",
+      "changelog": "### Fixed\n* On some phones NextBoard was gone from Gboard after the update to 1.0.4. It is back, with everything you saved\n\n",
+      "size": 363586,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798414944,
+      "version": "v1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.4/NextBoard-1.0.4.zip",
+      "changelog": "### New\n* Select all, Cut and Copy on the Edit page work in Termux too. After Select all the next key, clip or paste replaces the whole line, and a backspace empties it, also with several lines in Claude Code. Cut and Copy know what you typed since the last Enter, with suggestions in Termux turned on\n* Ctrl+A can do the same in Termux. It is off, and the settings page tells you what changes before you turn it on\n* Select on the Edit page can be Enter in Termux, for games and menus there. It is off too, turn it on in the settings page\n### Fixed\n* With suggestions in Termux turned on, the bar above the keyboard jumped up and down once whenever Termux opened\n\n",
+      "size": 363273,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798386357,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.3/NextBoard-1.0.3.zip",
+      "changelog": "### Fixed\n* In Termux nothing came when you tapped the text you just copied, above the letters. The Paste key on the Edit page and clips that Android pastes had the same problem\n* In KernelSU and WebUI X the settings page could say that you should open it from your root manager, and saved nothing\n\n",
+      "size": 360095,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798376053,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.2/NextBoard-1.0.2.zip",
+      "changelog": "### New look\n* The menu is one switch with icons now, in the look of Gboard, and all of it is there without moving it. Hold an icon to see its name\n* ABC, the way back to the letters, can be on the left too, for the left hand. It is on the settings page\n* Icons for all, copy, paste and delete too when several clips are selected\n\n### Fixed\n* NextBoard was gone after switching to another keyboard and back, until Gboard or the phone started again\n\n",
+      "size": 359762,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798320421,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.1/NextBoard-1.0.1.zip",
+      "changelog": "### Fixed\n* The Clipboard button sometimes opened Gboard's own clipboard. It happened when the keyboard was in another language than the phone, and Text editing, Scan and the emoji button had the same problem\n* Suggestions and corrections in Termux sometimes left wrong letters in the word\n* Ctrl, Alt and Win work with the letters of more layouts: Arabic, Russian, Ukrainian, Belarusian, Hebrew, Greek, Georgian, Thai and Korean. Before it was only Latin and Persian\n* The emoji button in fields that refuse emoji works with the Russian layout too\n\n",
+      "size": 357563,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798308434,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.0/NextBoard-1.0.0.zip",
+      "changelog": "The first public version. NextBoard puts into your Gboard what it is missing, and Gboard keeps its look, languages and updates.\n\n### Clipboard\n* Keeps every text and picture you copy, without a limit or with the one you choose. New screenshots too, if you like\n* Search in all the texts, pin the ones you need, edit them right there\n* Hold a clip to select several, then copy, paste or delete them together\n* A tapped clip is typed, so it works in apps that do not allow pasting. Android's own paste is a switch away\n\n### Keys and editing\n* A button beside the microphone opens Esc, Tab, Ctrl, Alt, Shift, Win, Home, End, PgUp, PgDn, arrows and F1 to F12\n* Ctrl, Alt and the others work together with Gboard's own letters\n* Word suggestions in Termux, with or without correction. Switch them on in the settings\n* A page to select, cut, copy, paste, undo and move by word or by line\n\n### Scan\n* Finds QR codes, barcodes and text, and types the one you tap\n* Reads from the camera, a picture, the screen in front of you, or the app you were in before\n* Small and dense codes in a picture are read too\n\n### Symbols, fonts and emoji\n* Every symbol your phone can draw, coding and math first, with a search by name\n* 58 text fonts that everyone can see, with own styles for Persian and Arabic\n* Emoji also in the fields where Gboard refuses them\n* Any font and any emoji set of yours for the whole keyboard\n",
+      "size": 356067,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.0.7",
+  "versionCode": 87
 }

@@ -3,14 +3,24 @@
   "timestamp": 1790005576,
   "versions": [
     {
-      "timestamp": 1790005576,
-      "version": "v0.0.11",
+      "timestamp": 1790012776,
+      "version": "0.0.11",
       "versionCode": 11,
       "zipUrl": "https://github.com/PerformanC/Treat-Wheel-Zygisk/releases/download/0.0.11/TreatWheel.zip",
       "changelog": "### Removed\r\n\r\n- f48fd388ff74859b2deeb5ec82d8792b446076b7 unused module states from WebUI\r\n\r\n### Fixed\r\n\r\n- bac9dc238f0e6845caee0cc0885f9023c60ce657 `tw_icon_state` not defined\r\n- 7b601c9c1b337bb75d9b5d076db1419744080cab `zh_CN.json` file syntax\r\n- 0ba665e931f5b513d31dae13a8d8565eed3cc4c8 errors while compiling\r\n- 80e87fea8dbfe04ba3d93ace088ac7141d29c18d file descriptor gap\r\n- d3291e8b97bcf77fc1c0670c55098f8dafc38a06 uninitialized memory access\r\n- c868c7b1c985ba2b50bee468ce35255a4fc8c931 `DIR` resource leak\r\n- 698f8948d89185bbd91b1c33b5a2d4c64d01b26d infinite loop in Font Loading feature\r\n- 749bc11550cd15674ac92c95e776195a73d2072e `process_name` memory leak in RVU\r\n- 077c3779aa714bffe866c20176b9b22f32ad3f99 `performed_hiding` with garbage memory\r\n- 05d30233241576a36958bda2a0c1eacc010fba27 integer underflow in state tracking\r\n- 3445f355bca61cbe014dfc68d16ce478440f3c3a `FILE` resource leak\r\n- af059ad1c3d92960cde11b5076731f950db00418 symtab size inconsistency returned by 2 functions\r\n- 23cd2bb6bd8f995921e6d59614e27e7610003a66 handling NULL/malformed node list\r\n- f1f55259b1a1d47a0e0aef6800f673d773655e01 Maps Hiding never taking effect\r\n- d3885ec6341074c3b6af3aa747c95d73478758a3 treat `array_` as raw bytes\r\n- 26d5f4d2bdb672b1715ab1d891908113effb86ea Zygote Mountinfo Leak Hiding not properly resetting\r\n\r\n### Updated\r\n\r\n- bcb8f29491b1d64116174c28f606c937afadb374 version to `0.0.11`\r\n\r\n### Added\r\n\r\n- 055cee1fcf9c7f8e519e8e156dbaf50163d5432d Contributor Assistant\r\n- a73a094260329704ea22fb813a99042149396826 bug and feature request templates\r\n- 5ed9dc59781fc7e21c747ff095418999c99b1035 Russian translation\r\n- 15a80129c3b1d3f491bb51be694f59ae8e440519 German translation\r\n- 036cb08309320e17932acac4953aba9e263caf35 Ukrainian translation\r\n- d60002fd4a807f76351353444b6f93b3143e6cef `analyze` target\r\n- 2e24b0f965b687c811f87d293360934cd834aaa1 `g_atexit_lock` handling\r\n\r\n### Improved\r\n\r\n- c2591e3dfaf49fc84b89d527d74dc732f05b333a Zygote Mountinfo Leak Hiding performance\r\n- f2a8bd4cc79a224ac5e4fe0c3403e8653ad0d312 `symtabs_` memory allocation efficiency\r\n- d239bba7db19b8f2e638ae3eea0918170bcc84d5 `Makefile` compatibility\r\n- 5438368d6563fae221bf7083fd5d0be128416f5d unlock mutex before `read`\r\n- 533d555291ffbfc6116e226221eafec2523b9e82 support `D1` and `C1` symbol\r\n\r\n## Full Changelog\r\n\r\nThe [full changelog of this release can be seen here](https://github.com/PerformanC/Treat-Wheel-Zygisk/compare/0.0.10...0.0.11)\r\n",
       "size": 233358,
-      "prerelease": false,
-      "sha256": "f2f26bc3af8ae0c8bd208070b1042716aba95c65b279c683dd68813ee51cc0a7"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778454745,
+      "version": "0.0.10",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/PerformanC/Treat-Wheel-Zygisk/releases/download/0.0.10/TreatWheel.zip",
+      "changelog": "Initial release of Treat Wheel as FOSS. No changelog provided.",
+      "size": 225174,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "0.0.11",
+  "versionCode": 11
 }

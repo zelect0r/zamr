@@ -3,14 +3,15 @@
   "timestamp": 1794601886,
   "versions": [
     {
-      "timestamp": 1794601886,
+      "timestamp": 1794605486,
       "version": "3.1",
       "versionCode": 31,
       "zipUrl": "https://github.com/LeanxModulostk/VanadiumWebviewManager/releases/download/v31/Vanadium_Webview_Manager_v3.1.zip",
       "changelog": "<img width=\"1200\" height=\"600\" alt=\"banner\" src=\"https://github.com/user-attachments/assets/3f25e548-0246-48f4-a93a-b4832ce3ea75\" />\r\n\r\nVanadium is the privacy and security focused browser and Android System WebView from GrapheneOS, based on Chromium. It includes hardening against exploits, reduced attack surface and privacy improvements, and it receives frequent updates to stay in sync with upstream Chromium security fixes.\r\n\r\nThis module installs and updates Vanadium WebView, Browser and Config, and sets Vanadium as the active system WebView.\r\n\r\nChangelog:\r\nAdd button to access webview settings \r\n\r\n[Channels Telegram](https://t.me/modulostk)",
       "size": 4060477,
-      "prerelease": false,
-      "sha256": "534a84938d3d5cd7bf8c8b80e3b8591a070aab04742569d6afedc6275ea8c67b"
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "3.1",
+  "versionCode": 31
 }

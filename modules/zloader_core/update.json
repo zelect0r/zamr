@@ -3,7 +3,7 @@
   "timestamp": 1798479140,
   "versions": [
     {
-      "timestamp": 1798479140,
+      "timestamp": 1798482740,
       "version": "v0.6.4-129-d53c7-release",
       "versionCode": 604,
       "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.4-129-d53c7-release/ZLoader-Vega-v0.6.4-129-d53c7-release.zip",
@@ -11,6 +11,35 @@
       "size": 2212431,
       "prerelease": false,
       "sha256": "748d72bfd0c6d377b2d046970911ecb75aeea751abfb08c3fdd388a02e42a4bb"
+    },
+    {
+      "timestamp": 1798196548,
+      "version": "v0.6.3-119-e7a9f-release",
+      "versionCode": 6311979,
+      "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.3-119-e7a9f-release/ZLoader-Vega-v0.6.3-119-e7a9f-release.zip",
+      "changelog": "## ZLoader-Vega v0.6.3-119-e7a9f-release\n\n**versionCode**: `603` | **License**: `MITNC (MIT + Not Claude)`\n\n### 核心更新\n- **非标 `debugfs` 传播组自动隔离与自检**：启动及每 15 秒周期自动巡检 `init` 与 `zygote` 挂载命名空间，对 `/dev/**` 下的非标 `debugfs` 执行纯 libc `MS_PRIVATE` 隔离，消除 `NativeTest peer group gap (Missing master ID)` 告警；同步在 `--self-audit` 与 WebUI 诊断卡提供 `peer_group_mid` 定位与建议。\n- **Zygisk API 洁净室深度补齐**：\n  - 完整实现 `exemptFd` 生命周期管理，specialize 窗口结束后自动清空登记表，杜绝跨进程 fd 复用误放行。\n  - 加固 `hookJniNativeMethods` 签名与指针边界校验，修复 release 下潜在引用 UB，失败时结构化记录事件不崩宿主。\n- **PLT/GOT 单页最小权限改写**：仅对命中 GOT 槽位所在单页临时提权，写入并刷新 AArch64 缓存后严格还原原始页权限（RELRO 保持 `r--p`），模块回滚/卸载时自动复原调用链。\n- **`linker64` 三级自适应降级**：按 `Feature → PathFallback → SafeDegrade` 自动适配跨版本及国产 ROM，异常降级写入结构化诊断事件。\n- **WebUI 与日志收敛**：单文件离线玻璃拟态 WebUI，新增四语言协议展示与 `peer_group_mid` 诊断提示；全量日志统一按 `≤256KB` / `≤120 行` 轮转。\n- **协议切换**：自研核心正式切换为单一 **`MITNC (MIT + Not Claude)`** 协议；`third_party/aya` 保持独立第三方隔离。\n\n### 底层红线与实机验收\n- `PT_TLS=0` | `16 KB` 页对齐（`0x4000`） | AArch64 `BTI` | `0 libc++` | `0` 活跃 `sepolicy.rule`\n- RMX5060 / Android 16 / FinaSU 实机验证：蜜罐检测 `v2.4.8` 全域 `0/100`，Duck Detector `0 危险 / 0 警告 / 22 就绪`，LSPosed + Scene 调度共存稳定。\n\n### 校验信息（SHA-256）\n- `ZLoader-Vega-v0.6.3-119-e7a9f-release.zip`: `09943f298076a49a03d5cdd6a6100ae532e534f6c48b3f9f5e46eb64c36253f2`\n- `ZLoader-Vega-source-v0.6.3-119-e7a9f-release.zip`: `80c2730f79353eb214960a43020e7f07dfdd10d9abd61f96ae86a49887b3c46e`\n",
+      "size": 2164674,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798028128,
+      "version": "v0.6.2-114-fe513-release",
+      "versionCode": 62114513,
+      "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.2-114-fe513-release/ZLoader-Vega-v0.6.2-114-fe513-release.zip",
+      "changelog": "## ZLoader-Vega v0.6.2-114-fe513-release\n\n### 主要更新\n\n- 修复远端注入调用与主伴随通道无超时导致的进程卡死/黑屏死锁：`handlers.rs` 的 `zlb_tp_specialize` 与 `companion/broker.rs` 的 `REQ_PRIMARY_COMPANION` 增加超时；异常路径恢复寄存器、`detach_once` 并补发 `SIGCONT`。\n- 软重启升级：`soft_reboot_prep.sh` 修正 `lspd` 与 `zloader` 的启动时序竞态，优先探测并委派 `/data/adb/ksud soft-reboot`。\n- 作用域监听：`on_scope_change.sh` 忽略 SQLite 临时文件事件（`-shm`/`-journal`），防抖收敛到 1 秒。\n- 覆盖安装保留历史配置：`customize.sh` 升级迁移对齐 12 项旧配置与默认种子。\n- WebUI 大版本重构：单文件 116.1 KB，四语言 183 键，按压/震动反馈、防连点锁、三态 Toast、窄屏适配。\n- 注入引擎 / 私有 ELF 加载 / umount 链路强化；新增 `scope_guard`、`ksu_bridge`、`self_audit`、`ns_cache`、`elf_ext` 模块与 3000 ms 硬超时原语。\n- 新增冷启动 `zygote64` 低位 PID 只读快照与 WebUI 软重启引擎实时探测。\n- 打包审计断言 672 条、Release 单测 416、宿主测试 97、升级保留测试 42 通过；`cargo check --workspace` 零警告。\n\n### Highlights\n\n- Fixed hangs/deadlocks from unbounded waits in remote injection and the primary companion channel; added timeouts with register restore, `detach_once` and `SIGCONT` on error paths.\n- Soft-reboot ordering/race fixes and delegation to native `/data/adb/ksud soft-reboot`.\n- Scope watcher now ignores SQLite temp files (`-shm`/`-journal`) and debounces to 1 s.\n- Overwrite install preserves historical config (12 legacy config keys + default seeds).\n- WebUI rebuilt: single-file 116.1 KB, 4 languages x 183 keys, press/haptic feedback, anti-double-tap lock, tri-state Toast, narrow-screen support.\n- Hardened injection, private ELF loading and umount paths; new `scope_guard`/`ksu_bridge`/`self_audit`/`ns_cache`/`elf_ext` modules and 3000 ms hard-timeout primitives.\n- New cold-boot low-PID zygote64 snapshot and live soft-reboot engine detection in WebUI.\n\n### 协议\n\n- 沿用原 LICENSE（GPL-3.0），本次未更改协议。\n",
+      "size": 2130509,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797908506,
+      "version": "v0.6.1-100-4d910-release",
+      "versionCode": 611004910,
+      "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.1-100-4d910-release/ZLoader-Vega-v0.6.1-100-4d910-release.zip",
+      "changelog": "## ZLoader-Vega v0.6.1-100-4d910-release\n\n### 主要更新\n\n- 修复部分 Root 管理器在安装后移除 customize.sh 时，运行期完整性检查误报并触发保护退出的问题。\n- 将校验清单分为 20 项运行期常驻文件与 3 项安装期文件；成功安装后清理旧的完整性与启动保护残留标记。\n- 源码相对 v0.6.0 还包含 Zygisk 兼容层拆分、WebUI 和构建工具调整，详情以源码及变更记录为准。\n\n安装包包含 ARM64 主程序和 ARM64/ARM32 库，不含 x86_64 主程序。\n\n构建回执报告 498 项单测、629 项打包断言及 42 项安装器测试通过；本次版本尚未完成真机回归。源码快照无原始 Git 提交号，二进制与源码的对应关系依据构建回执，无法仅凭压缩包独立证明。\n\n### Highlights\n\n- Fix a runtime integrity false positive when a root manager removes customize.sh after installation.\n- Separate checks into 20 persistent runtime files and 3 installer files, and clear stale integrity and boot-protection flags after a successful installation.\n- The source snapshot also contains compatibility-layer, WebUI, and build-tool changes relative to v0.6.0; consult the source and changelog for details.\n\nThis package contains an ARM64 executable and ARM64/ARM32 libraries; it does not contain an x86_64 executable.\n\nThe supplied build receipt reports 498 passing unit tests, 629 packaging assertions, and 42 installer test cases. Device regression has not been performed for this build. The source snapshot has no original Git commit ID; its relationship to the binary is based on the supplied build receipt and cannot be independently established from the archives alone.\n\n### 协议\n\n- 沿用原 LICENSE（GPL-3.0），本次未更改协议。\n",
+      "size": 2065892,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v0.6.4-129-d53c7-release",
+  "versionCode": 604
 }

@@ -3,7 +3,7 @@
   "timestamp": 1795253835,
   "versions": [
     {
-      "timestamp": 1795253835,
+      "timestamp": 1795257435,
       "version": "1.0.6",
       "versionCode": 106,
       "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip",
@@ -11,6 +11,62 @@
       "size": 23726,
       "prerelease": false,
       "sha256": "6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1"
+    },
+    {
+      "timestamp": 1784512147,
+      "version": "1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.5/hyperos-accessibility-fix.zip",
+      "changelog": "##  Changelog:\r\n- Changed my username in the module files, and updated old links\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)\r\n* Flash it in magisk app, or using command line\r\n\r\n## Download hint:\r\n✅ `hyperos-accessibility-fix.zip` ✅\r\n❌ `xx source code.zip` ❌\r\n\r\n---\r\n\r\n[![Donate](https://img.shields.io/badge/Donate-006400?logo=ko-fi&logoColor=white)](https://ko-fi.com/chkndrp) [![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n",
+      "size": 23459,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781714038,
+      "version": "1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.4/hyperos-accessibility-fix.zip",
+      "changelog": "# Release 1.0.4\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip)\r\n* Flash it in magisk app, or using command line\r\n\r\n##  Changelog:\r\n- Optimized && reworked the background script yet again to reduce the \"debouncing\" delay\r\n- Started using \"am stack\" instead of resource hungry \"dumpsys\"\r\n",
+      "size": 24000,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781624991,
+      "version": "1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.3/hyperos-accessibility-fix.zip",
+      "changelog": "# Release 1.0.3\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chickendrop89/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chickendrop89/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip)\r\n* Flash it in magisk app, or using command line\r\n\r\n##  Changelog:\r\n- Reworked the background script to listen for accessibility state updates instead of force-stop to make it work in all cases\r\n- Fixed typos in the module\r\n",
+      "size": 24000,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781328403,
+      "version": "1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.2/hyperos-accessibility-fix.zip",
+      "changelog": "# Release 1.0.2\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chickendrop89/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chickendrop89/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip)\r\n* Flash it in magisk app, or using command line\r\n\r\n##  Changelog:\r\n- Fixed derp from previous release that broke everything\r\n- Bumped minimal magisk/ksu version to the first one to support action.sh\r\n",
+      "size": 23983,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781267701,
+      "version": "1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.1/hyperos-accessibility-fix.zip",
+      "changelog": "# Release 1.0.1\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chickendrop89/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chickendrop89/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip)\r\n* Flash it in magisk app, or using command line\r\n\r\n##  Changelog:\r\n- Fixed the module not working with multiple accessibility services enabled\r\n- Added more elements to MMRL's repo.json",
+      "size": 23913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780857292,
+      "version": "1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.0/hyperos-accessibility-fix.zip",
+      "changelog": "# Release 1.0.0\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chickendrop89/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chickendrop89/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip)\r\n* Flash it in magisk app, or using command line\r\n\r\n##  Changelog:\r\n- Initial release\r\n ",
+      "size": 23117,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "1.0.6",
+  "versionCode": 106
 }

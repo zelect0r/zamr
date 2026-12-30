@@ -3,7 +3,7 @@
   "timestamp": 1780184128,
   "versions": [
     {
-      "timestamp": 1780184128,
+      "timestamp": 1780191328,
       "version": "v3.0.0",
       "versionCode": 30000,
       "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass.zip",
@@ -11,6 +11,26 @@
       "size": 11133,
       "prerelease": false,
       "sha256": "0b026e67178c5202dedbf9ee23d3aa039471e131ed1c7cf6d7b2a8b3faa19ca1"
+    },
+    {
+      "timestamp": 1778701359,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v2.0/dirtysepbypass.zip",
+      "changelog": "Bypaas DirtySepolicy 2.0\r\n\r\nCheck README for details",
+      "size": 9576,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778465559,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v1.0.0/dirtysepbypass.zip",
+      "changelog": "First release",
+      "size": 8063,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v3.0.0",
+  "versionCode": 30000
 }

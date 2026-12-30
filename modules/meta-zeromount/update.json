@@ -3,7 +3,7 @@
   "timestamp": 1776213894,
   "versions": [
     {
-      "timestamp": 1776213894,
+      "timestamp": 1776221094,
       "version": "v2.0.216-dev",
       "versionCode": 20216,
       "zipUrl": "https://github.com/Enginex0/zeromount/releases/download/v2.0.216-dev/zeromount-v2.0.216-dev.zip",
@@ -12,5 +12,7 @@
       "prerelease": false,
       "sha256": "12f9fde9edde5317b86e3672b4b20981eaa16581d8e736ef781b7a628b1bd30f"
     }
-  ]
+  ],
+  "version": "v2.0.216-dev",
+  "versionCode": 20216
 }

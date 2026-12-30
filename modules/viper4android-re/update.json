@@ -3,14 +3,124 @@
   "timestamp": 1794755833,
   "versions": [
     {
-      "timestamp": 1794755833,
+      "timestamp": 1794759433,
       "version": "v2.1.2",
       "versionCode": 20261116,
-      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.2/ViPER4Android-RE-v2.1.2.zip",
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.2/ViPER4Android-RE-AIDL-v2.1.2.zip",
       "changelog": "## 2.1.2\r\n\r\n### Fixed\r\n\r\n- Pure bass+ issue (likelikeslike/ViPERDSP/pull/7)\r\n- **AIDL**: ODM config mount issue (#36)\r\n- **AIDL**: MediaTek devices SELinux rules(#38)\r\n\r\n### App Requirements:\r\n\r\n2.1.1+",
-      "size": 618428,
+      "size": 938331,
       "prerelease": false,
       "sha256": "16155702c772c4ba68b2dd0bd8c0b3cc5c0d2811b8e9bf4fca99ebd1343342f3"
+    },
+    {
+      "timestamp": 1791560361,
+      "version": "v2.1.1",
+      "versionCode": 211,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.1/ViPER4Android-RE-v2.1.1.zip",
+      "changelog": "## Changes\r\n\r\n> [!IMPORTANT]\r\n> Since this version, the module will handle the file mounting and does not require a metamodule anymore for KSU.\r\n\r\n### Improved\r\n\r\n- Quadric tube simulator\r\n- Handle file mounting for KSU\r\n\r\n### Fixed\r\n\r\n- Send correct dynamic system strength value to DSP\r\n- **AIDL**: Pin AIDL lib against vendor factory `dlclose` (#32)\r\n\r\n## App Requirements\r\n\r\n2.1.1+",
+      "size": 618433,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789314364,
+      "version": "v2.1.0",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.0/ViPER4Android-RE-AIDL-v2.1.0.zip",
+      "changelog": "## Changes\r\n\r\n### Added\r\n\r\n- HAL type detection\r\n- Add update.json for update checking (#21)\r\n\r\n### Changed\r\n\r\n- **AIDL**: Replace shared memory with control service for AIDL driver\r\n- Dispatch raw semantic values via typed param value\r\n\r\n## App Requirements\r\n\r\n2.1.0+",
+      "size": 934562,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786459114,
+      "version": "v2.0.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.0.2/ViPER4Android-RE-v2.0.2.zip",
+      "changelog": "## Changes\r\n\r\n### DSP (both modules)\r\n\r\n- Reduce `Convolver` latency\r\n- Add soft clip to `ViPERBass`\r\n- Improve `TubeSimulator`\r\n\r\n## App requirements\r\n\r\n2.0.4+",
+      "size": 614876,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785074913,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.0.1/ViPER4Android-RE-AIDL-v2.0.1.zip",
+      "changelog": "## Changes\r\n\r\n### DSP (both modules)\r\n\r\n- Extend the DynamicEq parameter interface to support up to 10 bands\r\n\r\n### Non-AIDL module\r\n\r\n- Optimize build flags\r\n\r\n## App requirements\r\n\r\n2.0.2+",
+      "size": 914595,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784382687,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.0.0/ViPER4Android-RE-v2.0.0.zip",
+      "changelog": "## Changes\r\n\r\n### DSP (both modules)\r\n\r\n- **Merged headphone / speaker parameters**: The DSP no longer keeps separate HP and SPK parameter namespaces\r\n- **New parameter interface**: A typed `ViPERParams` struct with `ApplyParams` which applies a full parameter snapshot\r\n- Rebuild `SoftwareLimiter` with the correct look-ahead invariant\r\n- Smooth the bass factor to remove crackle\r\n- Shorten the PlaybackGain warm-up\r\n- Support dispatch single DynamicSystem coefficient\r\n- Support dispatch EQ values in a single `setParam`\r\n\r\n### AIDL module\r\n\r\n- **New shared-memory IPC protocol**: Double-buffered shm for effect params and double-slot shm for DDC and Convolver kernel\r\n- **More efficient params dispatching**: Use the new `ApplyParams` provided by DSP\r\n- More robust `audio_effects_config.xml` patching, falls back to the bundled template when a device has no `audio_effects_config.xml`\r\n\r\n## App requirements\r\n\r\n2.0.0+",
+      "size": 2528895,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779113363,
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.3.1/ViPER4Android-RE-v1.3.1.zip",
+      "changelog": "## Changes\r\n\r\n### Fixed\r\n\r\n- Audio crackling when adjusting some effects\r\n\r\n## App requirements\r\n\r\n1.5.0+",
+      "size": 2421719,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778249500,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.3.0/ViPER4Android-RE-AIDL-v1.3.0.zip",
+      "changelog": "## Changes\r\n\r\n### Added\r\n\r\n- **New effect**: Multi-band compressor\r\n- **New effect**: Stereo imager\r\n- **New effect**: Dynamic EQ\r\n- **New effect**: LUFS targeting\r\n- **New effect**: Psychoacoustic bass\r\n- Enhance DiffSurround with wet/dry mix and LP filter\r\n\r\n### Improved\r\n\r\n- **AIDL**: Strip debug sections to reduce driver size\r\n\r\n### Fixed\r\n\r\n- Reduce Software Limiter release time\r\n- **AIDL**: Potential crackling issue\r\n\r\n## App requirements\r\n\r\n1.5.0+",
+      "size": 923661,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775918262,
+      "version": "v1.2.2",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.2.2/ViPER4Android-RE-AIDL-v1.2.2.zip",
+      "changelog": "## Changes\r\n\r\n### Driver\r\n- [feat] Reverse option to DiffSurround\r\n- [feat] Fade-in control in ViPERBass\r\n\r\n## App requirements\r\n\r\n1.4.0+",
+      "size": 14065079,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774188977,
+      "version": "v1.2.1",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.2.1/ViPER4Android-RE-AIDL-v1.2.1.zip",
+      "changelog": "## Changes\r\n\r\n### Driver\r\n- [feat] [AIDL] Update AIDL interface to Android 16\r\n- [fix] [AIDL] No sound on VLC or other player that creates DynamicProcessing audio effect \r\n- [fix] Streaming status detection\r\n\r\n## App requirements\r\n\r\n1.3.1+",
+      "size": 14064855,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773416883,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.2.0/ViPER4Android-RE-AIDL-v1.2.0.zip",
+      "changelog": "## Changes\r\n\r\n### Driver\r\n- [feat] Add v0.5.0 ViPERBass effect (ViPERBass Mono), special thanks to **Berkan**\r\n- [fix] Try to reduce audio crackling\r\n\r\n### Module - AIDL\r\n- [feat] Add logging to module installation\r\n- [feat] Add config on-the-fly patch in `service.sh` in case mount failed\r\n\r\n## App requirements\r\n\r\n1.3.0\r\n\r\n**Full Changelog**: https://github.com/likelikeslike/ViPERFX_RE/compare/v1.1.0...v1.2.0",
+      "size": 12497320,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772951665,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.1.0/ViPER4Android-RE-AIDL-v1.1.0.zip",
+      "changelog": "# Changes\r\n\r\n## Driver\r\n\r\n- [refactor] Rearrange PARAMS\r\n- [feat] Add support of AIDL (experimental)\r\n\r\n## Module\r\n\r\n- [fix] Patch `audio_effect_confid.xml` during installation\r\n- [fix] Mount libs to `/apex/*/lib64/soundfx` and `/apex/*/lib/soundfx` if exists\r\n\r\n## App requirements\r\n\r\n1.2.0+",
+      "size": 12476472,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772727160,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v1.0.0/ViPER4Android-RE-v1.0.0.zip",
+      "changelog": "# Changes\r\n- [x] Implement Convolver\r\n- [x] Implement FETCompressor\r\n- [x] Implement PlaybackGain\r\n- [x] Split Speaker and Headphone params\r\n- [x] New Material Design 3 App",
+      "size": 2250240,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v2.1.2",
+  "versionCode": 20261116
 }

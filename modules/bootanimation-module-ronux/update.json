@@ -3,7 +3,7 @@
   "timestamp": 1792245522,
   "versions": [
     {
-      "timestamp": 1792245522,
+      "timestamp": 1792252722,
       "version": "v1.3-stable",
       "versionCode": 12,
       "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.3-stable/bootanimation-module-v1.3-stable.zip",
@@ -11,6 +11,89 @@
       "size": 13974,
       "prerelease": false,
       "sha256": "b46a83365d53a2a483c072d5b280398b8eb9d2dce0461c4d5a9fed0acd5f4600"
+    },
+    {
+      "timestamp": 1789501298,
+      "version": "v1.2.2-stable",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.2.2-stable/bootanimation-module-v1.2.2-stable.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- WebUI UI/UX improvements\n\n---\n",
+      "size": 13952,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788085451,
+      "version": "v1.2.1-stable",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.2.1-stable/bootanimation-module-v1.2.1-stable.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- Fixed an issue where commands would fail on APatch (sh: bootanim: inaccessible or not found) by migrating to absolute paths for shell execution (#17 #18)\n\n---\n",
+      "size": 14040,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787401380,
+      "version": "v1.2-stable",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.2-stable/bootanimation-module-v1.2-stable.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- Migrated from plain-text commands syntax to standard POSIX flag for better usability, consistency, and shell integration\n- Added a specialized debug mode for testing environments (disabled by default in release versions)\n- Secured the WebUI command execution flow\n\n---\n",
+      "size": 14404,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786825922,
+      "version": "v1.1.2-stable",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.1.2-stable/bootanimation-module-v1.1.2-stable.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- Fixed a security issue in the WebUI affecting file and directory path handling.\n- Improved some text and wording.\n- Added support for update checks.\n\n---\n",
+      "size": 13698,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784972825,
+      "version": "v1.1.1-stable",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.1.1-stable/bootanimation-module-v1.1.1-stable.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- Fix remove unnecessary MAGISK condition preventing\n- Fix bootanim set relies on static context instead of dynamic context resolution #13\n\n---\n",
+      "size": 13031,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784368749,
+      "version": "v1.1-stable",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.1-stable/bootanimation-module-v1.1-stable.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- Fix bootanimation path file is not regenerated #10\n- WebUI Improvements (Experimental)\n  - Add status controls and status info\n\n---\n",
+      "size": 12545,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783417556,
+      "version": "v1.0-stable.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.0-stable.1/bootanimation-module-v1.0-stable.1.zip",
+      "changelog": "\n---\n\n# 📃 • CHANGELOG\n\n- Inital Stable\n- Fix bootanim state is \"enabled\" when the bootanimation file does not exist #6\n- Add output to bootanim reset #5\n- WebUI (Experimental)\n\n---\n",
+      "size": 11259,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783275901,
+      "version": "v1.0-alpha",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.0-alpha/bootanimation-module-v1.0-alpha.zip",
+      "changelog": "# 🌌 • Bootanimation Module without OverlayFS\r\n\r\n>[!IMPORTANT]\r\n>The module has been renamed. Delete the old version and install this version.\r\n\r\n---\r\n\r\n# 📃 • CHANGELOG\r\n\r\n- General grammar improvements #3 \r\n- WebUI #4 (experimental)\r\n- Add log message for disabling bootanimation (bootanim.sh) #3 \r\n\r\n---\r\n",
+      "size": 9678,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1781715180,
+      "version": "v0.3-alpha",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v0.3-alpha/bootanimation-module-v0.3-alpha.zip",
+      "changelog": "\n# 🌌 • Bootanimation Changer without OverlayFS\n\n---\n\n# 📃 CHANGELOG\n\n- Added enable/disable bootanimation\n- Improvements\n\n---\n",
+      "size": 5904,
+      "prerelease": true
     }
-  ]
+  ],
+  "version": "v1.3-stable",
+  "versionCode": 12
 }

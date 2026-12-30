@@ -3,7 +3,7 @@
   "timestamp": 1797756429,
   "versions": [
     {
-      "timestamp": 1797756429,
+      "timestamp": 1797760029,
       "version": "v3.2.0",
       "versionCode": 32,
       "zipUrl": "https://github.com/ymceric1/zygisk_iohide/releases/download/v3.2.0/zygisk_iohide-v3.2.0.zip",
@@ -11,6 +11,26 @@
       "size": 368991,
       "prerelease": false,
       "sha256": "374fc347b8af762d6ef944c227352ada68c8672b9714124fd52d5556cc1cde67"
+    },
+    {
+      "timestamp": 1797742770,
+      "version": "v3.1.0",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/ymceric1/zygisk_iohide/releases/download/v3.1.0/zygisk_iohide-v3.1.0-source.zip",
+      "changelog": "## zygisk_iohide v3.1.0 — no-mount\n\nMountless layout: all files live under `/data/adb/modules/zygisk_iohide/`; no `system/` overlay mount is used.\n\n- `bin/iohide_daemon` (0755) and `etc/iohide.bpf.o` (0644) run directly from the module directory\n- `service.sh` starts the daemon with explicit module-relative paths and `-p` pidfile\n- No Zygisk injection, seccomp, SIGSYS, memfd, or userspace hooks\n- Same eBPF kprobe `/proc/self/io` hiding and side-channel hardening as v3.0.0\n- GPL-3.0; thanks to original author MONTAGEM JeTeeZnTmax\n\n### Assets\n- `zygisk_iohide-v3.1.0.zip` — mountless module package\n- `zygisk_iohide-v3.1.0-source.zip` — source package\n\n### Requirements\narm64 root device (Magisk / KernelSU / APatch); kernel BPF syscall, kprobe PMU, perf events, BTF; SELinux allow `bpf`/`perf_event` if needed.",
+      "size": 763973,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797737888,
+      "version": "v3.0.0",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/ymceric1/zygisk_iohide/releases/download/v3.0.0/zygisk_iohide-v3.0.0-source.zip",
+      "changelog": "## zygisk_iohide v3.0.0\n\neBPF kprobe-based `/proc/self/io` hiding module for Android.\n\n- Rewrites `/proc/self/io` reads via `kprobe/kretprobe(seq_read)`.\n- No Zygisk injection, seccomp filter, SIGSYS handler, memfd, or userspace hooks.\n- Static aarch64 daemon, configuration hot reload, KernelSU/APatch WebUI.\n- GPL-3.0. Thanks to the original `zygisk_iohide` author MONTAGEM JeTeeZnTmax.\n\n### Assets\n- `zygisk_iohide-v3.0.0.zip` — simplified module package for Magisk / KernelSU / APatch\n- `zygisk_iohide-v3.0.0-source.zip` — source package\n\n### Requirements\narm64 root device; kernel support for BPF syscalls, kprobe PMU, perf events, and BTF. SELinux must allow `bpf` and `perf_event` where applicable.",
+      "size": 763474,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v3.2.0",
+  "versionCode": 32
 }

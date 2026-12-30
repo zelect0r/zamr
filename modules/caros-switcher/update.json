@@ -3,14 +3,42 @@
   "timestamp": 1796066362,
   "versions": [
     {
-      "timestamp": 1796066362,
-      "version": "0.2.7",
+      "timestamp": 1796069962,
+      "version": "v0.2.7",
       "versionCode": 8,
       "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.7/CarOS_Profile_Switcher-v0.2.7.zip",
       "changelog": "## CarOS Profile Switcher v0.2.7\n\n\n### Changed\n- Author metadata (`module.prop`, README, LICENSE) now uses the Doezer handle\n\n\n### Installation\n1. Télécharger le ZIP ci-dessous\n2. Magisk → Modules → Installer depuis le stockage\n3. Choisir le ZIP puis redémarrer\n\nConfiguration : `/data/adb/caros/config.env` (voir [EXAMPLES.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/EXAMPLES.md)).\n\n**Prérequis** : Magisk v20.4+, Android Auto, accès root.\n",
       "size": 16716,
-      "prerelease": false,
-      "sha256": "26e9799ac713cac362dfddbf2f1b0d2f732b5794ba7efcca72a05324d1dc3898"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796069256,
+      "version": "v0.2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.6/CarOS_Profile_Switcher-v0.2.6.zip",
+      "changelog": "## CarOS Profile Switcher v0.2.6\n\n\n### Added\n- README banner (`assets/banner.svg`) and a placeholder for a screenshot/GIF\n- GitHub Pages site: Jekyll config (`_config.yml`, Cayman theme) using the README as home page\n- `RESUME_MEDIA_PKG` / `RESUME_MEDIA_DELAY`: relaunch a media app (e.g. Plezy) and send play when the WIRED profile starts; the app is also exempted from Doze\n\n### Fixed\n- Notification-listener grants never matched any service (Android indents the `query-services` output)\n- Car detection matched any \"audio\" line as \"Audi\"; on recent Android it now reads the per-device link state, which also makes `AUDI_BT_MAC` match the masked addresses\n\n\n### Installation\n1. Télécharger le ZIP ci-dessous\n2. Magisk → Modules → Installer depuis le stockage\n3. Choisir le ZIP puis redémarrer\n\nConfiguration : `/data/adb/caros/config.env` (voir [EXAMPLES.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/EXAMPLES.md)).\n\n**Prérequis** : Magisk v20.4+, Android Auto, accès root.\n",
+      "size": 16752,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795180307,
+      "version": "v0.2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.4/CarOS_Profile_Switcher-v0.2.4.zip",
+      "changelog": "## CarOS Profile Switcher v0.2.4\n\n\n### Added\n- Carbox options: `ENABLE_WIRELESS_PROFILE` (0 for wired-only), `PARKING_MODE` (cut scans/location, force Doze while idle), `AUTO_SHUTDOWN_PCT` (shut down when idle, unplugged and low), `DISABLE_LOCKSCREEN`, `KEEP_BT_IN_IDLE`\n- `grant_permissions.sh` exempts Android Auto, Maps and Waze from Doze/background limits\n- The current profile is re-applied every 5 minutes, and the config is re-read live\n\n### Changed\n- Config moved to `/data/adb/caros/config.env` (root only); `/sdcard/CarOS/config.env` is still read as an optional override. Config files are parsed (whitelisted keys, never sourced), so an app can no longer run commands as root through the config\n- Logs and state moved to `/data/adb/caros/`\n- `post-fs-data.sh` is minimal; everything runs in `service.sh` after `sys.boot_completed`\n- Wired detection uses USB accessory mode; Bluetooth detection no longer matches \"disconnected\"\n- Charge limit only reduces current (never suspends charging) and restores original values\n- Bluetooth/Wi-Fi/data use `svc` and `cmd wifi`; battery saver uses `cmd power set-mode`\n- CPU limit is per cpufreq policy; screen off uses KEYCODE_SLEEP; Nova set through the HOME role\n- Polling every 10 s (instead of 3 s) while idle\n- The hotspot password is generated randomly when the config is created\n\n### Fixed\n- Idle profile ignored `DATA_OFF_OUTSIDE`\n- Nova fallback overwrote the default keyboard\n- Notification-listener list grew with invalid entries at every permission run\n- Wi-Fi hotspot used an invalid security type\n- Removed non-functional A2DP-sink system properties (feature is experimental and needs ROM support)\n\n\n### Added\n- **🎵 Audio Streaming Feature**: Stream audio from another device to car speakers via two methods:\n  - **Bluetooth A2DP Sink** (`ENABLE_BT_AUDIO_SINK`): Receive audio via Bluetooth\n    - May not work if Bluetooth is used for car audio even in wired mode\n    - Device becomes discoverable for pairing\n    - Automatic A2DP sink mode configuration\n  - **WiFi Hotspot** (`ENABLE_WIFI_AUDIO_HOTSPOT`): Create WiFi hotspot for audio streaming\n    - Recommended alternative when Bluetooth is occupied by car\n    - Works in WIRED mode when WiFi is not used by car\n    - Configurable SSID and password\n    - Requires audio streaming app on emitting device (SoundWire, AudioRelay, etc.)\n  - Both methods only work in WIRED mode (USB connection)\n  - Automatically disable in IDLE mode to save battery\n  - Comprehensive documentation in README.md, EXAMPLES.md, and FAQ.md\n\n### Planned\n- Improved error handling in service.sh\n\n\n### Installation\n1. Télécharger le ZIP ci-dessous\n2. Magisk → Modules → Installer depuis le stockage\n3. Choisir le ZIP puis redémarrer\n\nConfiguration : `/data/adb/caros/config.env` (voir [EXAMPLES.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/EXAMPLES.md)).\n\n**Prérequis** : Magisk v20.4+, Android Auto, accès root.\n",
+      "size": 12587,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762331475,
+      "version": "v0.2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.3/CarOS_Profile_Switcher-v0.2.3.zip",
+      "changelog": "## CarOS Profile Switcher v0.2.3\n\n### Installation\n1. Download the ZIP file below\n2. Open Magisk Manager\n3. Go to Modules → Install from storage\n4. Select the downloaded ZIP\n5. Reboot\n\n### Configuration\nEdit `/sdcard/CarOS/config.env` after installation.\n\nSee [EXAMPLES.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/EXAMPLES.md) for car-specific configurations.\n\n### Changelog\nSee [CHANGELOG.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/CHANGELOG.md) for details.\n\n---\n**Requirements**: Magisk v20.4+, Android Auto, Root access\n",
+      "size": 8054,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v0.2.7",
+  "versionCode": 8
 }

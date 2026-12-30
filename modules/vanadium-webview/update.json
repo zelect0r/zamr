@@ -3,14 +3,15 @@
   "timestamp": 1797584927,
   "versions": [
     {
-      "timestamp": 1797584927,
-      "version": "159.0.8154.112.0",
-      "versionCode": 1797588493,
+      "timestamp": 1797588527,
+      "version": "v159.0.8154.112.0-0bf5c966efc7",
+      "versionCode": 2147483647,
       "zipUrl": "https://github.com/hddq/magisk-vanadium-webview/releases/download/v159.0.8154.112.0-0bf5c966efc7/VanadiumSystemWebView-v159.0.8154.112.0-0bf5c966efc7.zip",
       "changelog": "## Vanadium System WebView — Magisk Module\n\nAutomated build from [GrapheneOS Vanadium](https://gitlab.com/grapheneos/platform_external_vanadium/-/commit/0bf5c966efc7aed7fc37137ecf68f520ae8d640b) (branch `17-qpr2`), APK version 159.0.8154.112.0.\n\nInstall the attached ZIP through Magisk Manager and reboot.\n",
       "size": 142465458,
-      "prerelease": false,
-      "sha256": "15a7f3a52142be7007a093d9caecf9bc0d9d0da36fd5bd548ebb4ba300fccaab"
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v159.0.8154.112.0-0bf5c966efc7",
+  "versionCode": 2147483647
 }

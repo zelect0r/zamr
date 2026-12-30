@@ -3,7 +3,7 @@
   "timestamp": 1776284537,
   "versions": [
     {
-      "timestamp": 1776284537,
+      "timestamp": 1776291737,
       "version": "2026.3",
       "versionCode": 7,
       "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.3/magisk-samsung-dex-standalone-mode.zip",
@@ -11,6 +11,53 @@
       "size": 8169,
       "prerelease": false,
       "sha256": "a62c430af97cd389a93ae13878ee072a344ef323edfb45bcbbf93e9e33058de6"
+    },
+    {
+      "timestamp": 1775738370,
+      "version": "2026.2",
+      "versionCode": 20262,
+      "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.2/magisk-samsung-dex-standalone-mode.zip",
+      "changelog": "",
+      "size": 8779,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770161779,
+      "version": "2026.1",
+      "versionCode": 20261,
+      "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.1/magisk-samsung-dex-standalone-mode.zip",
+      "changelog": "",
+      "size": 7955,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751316355,
+      "version": "2025.1",
+      "versionCode": 20251,
+      "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2025.1/magisk-samsung-dex-standalone-mode.zip",
+      "changelog": "2025.1",
+      "size": 6943,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1727974029,
+      "version": "2024.2",
+      "versionCode": 20242,
+      "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2024.2/magisk-samsung-dex-standalone-mode.zip",
+      "changelog": "",
+      "size": 6631,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1716677858,
+      "version": "2024.1",
+      "versionCode": 20241,
+      "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2024.1/magisk-samsung-dex-standalone-mode.zip",
+      "changelog": "2024.1\r\n\r\n",
+      "size": 6446,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "2026.3",
+  "versionCode": 7
 }

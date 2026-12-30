@@ -3,7 +3,7 @@
   "timestamp": 1789991106,
   "versions": [
     {
-      "timestamp": 1789991106,
+      "timestamp": 1789998306,
       "version": "v1.09",
       "versionCode": 399,
       "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.09/OnyxZygisk-v1.09-399-820b68b-release.zip",
@@ -11,6 +11,197 @@
       "size": 4070203,
       "prerelease": false,
       "sha256": "76fc0ed44186a628d3816a2830320e234ed62e1aa962be99bc1bf224f5505de7"
+    },
+    {
+      "timestamp": 1788249216,
+      "version": "v1.08",
+      "versionCode": 108,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.08/OnyxZygisk-v1.08-4-ebae065-release.zip",
+      "changelog": "## OnyxZygisk v1.08\n\n### Changes\n\n- Added ReZygisk-compatible SIGPIPE protection for daemon and companion processes.\n- Added best-effort FileDescriptorInfo::ReopenOrDetach handling for stale root-overlay file descriptors.\n- Improved KernelSU Next detection, Waydroid fallback handling, Private Space manager UID matching, and ksud path compatibility.\n- Added Samsung Android B Zygote JNI signature support.\n- Added standard Magisk-installed FN modules using fn.prop discovery and native entry loading.\n- Added a Magisk FN example package.\n\n### Verification\n\n- Android release package built successfully for arm64-v8a, armeabi-v7a, x86, and x86_64.\n- Zig core tests: 15 passed.\n- Rust daemon tests: 27 passed.\n- WebUI tests: 53 passed.\n- TypeScript typecheck and ESLint passed.",
+      "size": 3989918,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787981598,
+      "version": "v1.07-zigcore",
+      "versionCode": 107,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.07-zigcore/OnyxZygisk-v1.07-373-512a666-release.zip",
+      "changelog": "Validated Zig loader core, IPC/control decoding, owned FD model, monitor state machine, CI verification workflow, and rebuilt four-ABI module package.",
+      "size": 3980803,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786497495,
+      "version": "v1.07-373",
+      "versionCode": 107373,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.07-373/OnyxZygisk-v1.07-373-512a666-release.zip",
+      "changelog": "## What's changed\n\n- Fixed hot-plug modules becoming inactive after a reboot and stale `.state` markers preventing reactivation.\n- Added kernel boot UUID tracking so the 32-bit and 64-bit daemons no longer misinterpret the same boot as another reboot.\n- Fixed rapid test reboots being falsely counted as boot loops. The failure counter is now cleared as soon as Android reports boot completion, and each kernel boot is counted only once.\n- Module updates now clear stale `injection_disabled` and hot-plug restart-guard state while preserving user hot-plug preferences.\n- Fixed modules appearing hot-plugged while a stale `disable` marker prevented them from loading.\n- Improved cleanup and recovery after Zygote injection failures to reduce the risk of restart loops caused by leftover hooks.\n\n## Verification\n\n- Android release build completed successfully.\n- All 53 WebUI tests passed.\n\nSHA-256: `0787CF5BDB1CCF8C46471075B060AE42A8DC730074AFE2727C35CD0E1411D31C`",
+      "size": 3918923,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786461211,
+      "version": "v1.0.6-369",
+      "versionCode": 106369,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.6-369/OnyxZygisk-v1.0.6-369-d42d9fe-release.zip",
+      "changelog": "OnyxZygisk v1.0.6\r\n\r\nFilename: OnyxZygisk-v1.0.6-369-d42d9fe-release.zip\r\n\r\nSHA-256:\r\n1C37A26E76F00C2D70CEA5979325A192DDFD3A2425D71E8AE27FAAC60E52FE29\r\n\r\nHighlights\r\n\r\nHot-plug activation switched to cold reboot. Previous versions activated framework modules by soft-restarting system_server (SIGKILL + init re-fork). On some devices/kernels this caused zygote/netd to restart repeatedly and fall into a boot loop. v1.0.6 now performs a full cold reboot on every hot-plug (sys.powerctl=reboot, falling back to the reboot command), so the module loads at a clean system_server fork.\r\n\r\nCross-boot fail-safe state machine. The daemon now tracks a rebooting → confirming → observing sequence to correctly recognize an intentional cold reboot and avoid misjudging it as a crash.\r\n\r\nBoot-loop circuit breaker. After boot_fail_count >= 3 consecutive failed boots, the daemon automatically sets injection_disabled (Magisk-style safe mode), unplugs the offending module, and stops injection so the device can boot.\r\n\r\nRemote CSO loader. Added loader/src/ptracer/remote_csoloader.cpp/.hpp. It maps libzygisk.so into the tracee via raw remote syscalls, bypassing the bionic linker namespace allowlist and fixing KernelSU LKM late-load failures.\r\n\r\nWebUI strings synced. The hot-plug notice changed from \"soft-restarting system_server\" to \"the device will now reboot to finish activation\" (zh/en/ja).\r\n",
+      "size": 3912952,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786431233,
+      "version": "v1.0.5-368",
+      "versionCode": 105368,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-368/OnyxZygisk-v1.0.5-368-d42d9fe-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-368 — Critical regression fix\n\n### Fixed\n- **Zygote crash on every app launch (v1.0.5-362–364)**: the memfd-based library loading left a `/memfd:libzygisk.so` file descriptor open inside zygote. Android's fd allowlist check (`FileDescriptorTable::Create` in `ForkCommon`) rejected it on every `fork()`, triggering a `JNI FatalError` abort. This affected **all devices** — APatch, KernelSU, and Magisk alike. (#45)\n- **KernelSU late-load injection failure**: opening `/proc/<tracer>/fd/<n>` from inside zygote requires `ptrace_may_access()` and SELinux approval, which fails on some device/policy combinations. (#41)\n- **Crash-on-injection-failure** (retained from v1.0.5-362): if `dlopen` failed during injection, the target process was left at an invalid instruction pointer (the hijack trap address) instead of its real entry point. The injector now restores the entry point immediately after register backup, so any failure path safely resumes the target.\n- **Misleading errno in trace logs** (retained from v1.0.5-362): `trace_zygote()` reported stale errno values when distinguishing PTRACE_SEIZE failure from post-seize injection failure. Now uses an explicit out-parameter.\n\n### Added\n- **Diagnostic probe on dlopen failure**: on injection failure, the injector now runs a remote `access(R_OK)` check to distinguish \"library file not visible to the target process\" from \"linker namespace rejection\". This will help diagnose remaining late-load issues on certain KernelSU configurations.\n\n### Technical details\nThe memfd injection approach (introduced in v1.0.5-362) has been fully reverted. Path-based `dlopen` is restored. The three sub-fixes from v1.0.5-362 that did not cause regressions (entry-point restoration, `abort_injection` handler, `seize_syscall_failed` out-param) are retained.\n\nAlso includes: module description no longer false-flags root detectors as Magisk, shell script cleanup, and a fully overhauled README (all languages) with a link to the [Telegram channel](https://t.me/OnyxZygisk).\n\n### Install\nFlash via KernelSU / APatch / Magisk manager.\n\nCloses #45",
+      "size": 3842808,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786342439,
+      "version": "v1.0.5-364",
+      "versionCode": 105364,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-364/OnyxZygisk-v1.0.5-364-5b1abb3-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-364\n\nFixes a false positive where root-detection apps reported \"Magisk found\" on devices running OnyxZygisk with only KernelSU or APatch — no Magisk installed at all.\n\n### Root cause\n`module.prop` is the standard module manifest format that essentially every root-checker/detector app parses. Our own `description` field listed \"APatch / KernelSU / Magisk\" as supported root backends, so a naive substring match against \"Magisk\" flagged our own compatibility statement as evidence of an actual Magisk install.\n\n### Fix\nReworded the description to \"Root-agnostic\" instead of naming any of the three backends explicitly. No functional change — the module still supports all three the same as before.\n\n### Install\nFlash via KernelSU / APatch / Magisk manager.",
+      "size": 3845100,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786341504,
+      "version": "v1.0.5-363",
+      "versionCode": 105363,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-363/OnyxZygisk-v1.0.5-363-d20dfe4-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-363\n\nContinues #39/#41: v1.0.5-362 fixed a real `dlopen` failure, but a follow-up full-device bugreport (Full Reboot scenario) showed a deeper issue underneath it — injection wasn't even being attempted.\n\n### Root cause\nZygote injection only fires reactively, off a *fresh* fork+exec of zygote caught via `PTRACE_O_TRACEFORK` on init. In the bugreport, zygote started once at real cold boot and was never killed or restarted again — so by the time KernelSU's late-load activation ran our module minutes later, there was simply no fresh zygote event for the monitor to catch. A comparison bugreport (ZygiskNext, same device, same late-load session) confirmed the same fundamental constraint: its injection only succeeded after the user manually triggered a \"Soft Restart\" from the root manager, which respawns zygote. Neither project's injection can work without a fresh zygote to catch.\n\n### Fix\nWhen the monitor starts tracing init, it now scans for a zygote process that's already running and kills it once, so init respawns a fresh one it can catch. This is the same one-time bootstrap a user would otherwise have to trigger by hand via the root manager's \"soft restart\" — now automatic.\n\n- **Normal boot**: unaffected — this scan never finds anything, since post-fs-data.sh (and the monitor) always start before zygote does in the first place.\n- **Late-load only**: this is the only case where the scan can find an already-running zygote. All running apps will restart once, right when late-load activates — the same effect as a manual \"soft restart,\" just automatic.\n\n### Install\nFlash via KernelSU / APatch / Magisk manager.",
+      "size": 3845106,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786337891,
+      "version": "v1.0.5-362",
+      "versionCode": 105362,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-362/OnyxZygisk-v1.0.5-362-3b17b81-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-362\n\nFixes #39 / #41: OnyxZygisk not working on KernelSU LKM \"late-load\" root (root granted after boot via a kernel exploit, e.g. locked-bootloader Samsung devices rooted through CVE-2026-43499-style tools), where a real device bugreport showed injection failing every time with `dlopen ... library not found` despite the target file existing on disk with correct permissions and SELinux label, and no matching SELinux denials anywhere in dmesg.\n\n### Root cause\nThe bionic dynamic linker's namespace path allowlist was rejecting the injected library's path from inside the freshly-restarted zygote process, before ever reaching the filesystem or SELinux.\n\n### Fix\n- The injector now loads `libzygisk.so` from an anonymous memfd via `android_dlopen_ext(ANDROID_DLEXT_USE_LIBRARY_FD)` instead of a path-based `dlopen()`, which bypasses linker namespace path resolution entirely. This is the same mechanism the daemon already uses (proven, working) for loading third-party module libraries — now applied to the injector's remote call as well.\n- Fixed a real crash bug found while diagnosing this: a failed injection attempt used to leave the target's instruction pointer parked on a deliberately-invalid address before detaching, guaranteeing a real crash. Failed injections now restore the target cleanly, so zygote keeps running normally (just without OnyxZygisk that boot) instead of crash-looping.\n- Fixed a misleading `PTRACE_SEIZE failed` log line that was reporting a stale, unrelated error code after a seize that had actually already succeeded.\n\n### Also included\n- KernelSU LKM late-load: added a `late-load.sh` module entry point per upstream KernelSU's documented convention, for KernelSU builds that use it (some forks replay `post-fs-data.sh` directly instead, which is unaffected either way).\n- Hot-plug state and mount-mode selection now persist correctly across reboots (previously reset every boot).\n\n### Note\nStarting with this release, release notes are published in English so the project is easier to follow for non-Chinese-speaking users. Chinese-language notes for older releases are unaffected.\n\n### Install\nFlash via KernelSU / APatch / Magisk manager. If you're on late-load root, make sure late-load has actually completed before flashing.",
+      "size": 3843182,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786327366,
+      "version": "v1.0.5-361",
+      "versionCode": 105361,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-361/OnyxZygisk-v1.0.5-361-92829bc-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-361\n\n修复 #39:通过内核漏洞注入方式安装的 KernelSU(LKM late-load / “jailbreak” 模式，例如锁 bootloader 的三星设备用 CVE-2026-43499 那类一键 root 工具）下，模块完全不生效。\n\n### 根因\n\nlate-load 模式下内核模块是开机之后才被注入的，`post-fs-data.sh` 对应的开机阶段早就跑过去了，**根本不会执行**。KernelSU 改为执行模块自带的 `late-load.sh`（如果有）作为替代。OnyxZygisk 之前只有 `post-fs-data.sh`，所以守护进程和 ptrace monitor 在这类设备上从未启动过。\n\n### 修复\n\n新增 `late-load.sh`，与 `post-fs-data.sh` 共用同一份启动逻辑（新提取到 `zygisk-init.sh`）。ptrace monitor 本身早已支持挂到一个已经在运行的 zygote 上，所以不需要改动注入机制本身，只是补上了这条“迟启动”的入口。\n\n### 安装\n\n用 KernelSU / APatch / Magisk 管理器刷入。late-load 场景下建议先按你的 root 方案文档确认已进入 late-load 模式，再刷本模块。",
+      "size": 3840102,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786277402,
+      "version": "v1.0.5-360",
+      "versionCode": 105360,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-360/OnyxZygisk-v1.0.5-360-f2f07dc-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-360\n\n自 v1.0.5-339 以来的主要更新(热插拔功能线 + 挂载模式)。\n\n### 热插拔(Zygisk Host)\n- 经典 Zygisk 模块改为按需重扫,装/启用/禁用**下次 fork 即生效,无需重启**(#21)\n- 读取 KernelSU/APatch 的暂存目录,新装模块在其\"安装完成\"信号后即可热插(#22)\n- WebUI 每个模块提供热插拔开关(需先勾选,带总开关)(#23、#24)\n- 框架模块(LSPosed 等)通过**一次干净的 system_server 重启**激活(约 15 秒,不是整机重启),不再靠崩溃触发(#25–#36)\n- 修复:热插拔状态与挂载模式**跨重启保留**(此前每次开机被清空)(#38)\n\n### 挂载模式(新增,WebUI 设置页)\n- **仅还原挂载**(默认):直接从 zygote 卸载模块/root 痕迹\n- **命名空间切换**:denylist 应用切进纯净命名空间\n- **全局挂载**:所有应用都挂模块,仅隐藏 su/root\n\n### 说明\n- hook App 的普通模块:真·零重启,下次开 App 生效\n- hook system_server 的框架模块(LSPosed):热插后一次约 15 秒的 system_server 软重启激活\n\n### 安装\n用 KernelSU / APatch / Magisk 管理器刷入。zygote 级改动,首次刷入建议备好恢复手段。",
+      "size": 3839201,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786181158,
+      "version": "v1.0.5-339",
+      "versionCode": 105339,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-339/OnyxZygisk-v1.0.5-339-f57746d-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-339\n\n### 相对上一版(v1.0.5-338)的重要修复\n\n上一版把 CSOLoader 自定义加载器设为默认后,发现一个真实 bug:`tryUnload()` 对自定义加载的模块也无条件调用 `dlclose()`,但自定义加载的句柄不是 `dlopen()` 句柄——**任何调用标准 `DLCLOSE_MODULE_LIBRARY` 选项的模块都会命中未定义行为**。\n\n本版修复:\n- 卸载改为按加载路径分发:系统 linker 走 `dlclose()`,自定义加载走 `csoloader_unload()`\n- 新增 `csoloader_deinit()` 全局清理,且做了保护——只有本进程内所有模块(不论走哪条路径)都真正卸载完才会触发,避免破坏仍然常驻模块的 TLS 状态\n- `USE_CUSTOM_LOADER=1`(默认)与 `=0` 两种构建配置均已验证编译链接通过,四个 ABI\n\n若已安装 v1.0.5-338,建议更新到本版。\n\n### ⚠️ 仍需真机验证\n自定义 linker 是否与你的设备 / Android 版本完全兼容,仍需你在真机确认。建议先在备用机或有恢复手段的环境测试。\n\n### 安装\n用 KernelSU / APatch / Magisk 管理器刷入。",
+      "size": 3782082,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786174787,
+      "version": "v1.0.5-338",
+      "versionCode": 105338,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-338/OnyxZygisk-v1.0.5-338-e1e7dbf-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-338\n\n### 重要变更\n- **CSOLoader 自定义加载器现为默认路径**(`USE_CUSTOM_LOADER=1`):每个模块都由进程内自定义 linker 映射加载,不进系统 linker 的 solist —— 主动隐藏正式启用\n- 保留系统 linker 回退:`csoloader_load` 失败或缺少入口符号时退回 `DlopenMem`\n\n### ⚠️ 首次真机测试请注意\n自定义 linker 若与某设备 / Android 版本不兼容,可能导致 **zygote 崩溃 / 开机卡死(bootloop)**。回退只能兜住\"加载失败\",兜不住\"加载成功但模块损坏\"。\n\n**建议：**\n- 先在**备用机**或有恢复手段的环境刷入(fastboot / recovery / `magisk --remove-modules`)\n- 若开机异常,用管理器移除模块或救援模式删除 `/data/adb/modules/onyxzygisk`\n- 四个 ABI 均已编译链接通过;是否能正常启动需你在真机确认\n\n### 安装\n用 KernelSU / APatch / Magisk 管理器刷入。",
+      "size": 3781633,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786166423,
+      "version": "v1.0.5-337",
+      "versionCode": 105337,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-337/OnyxZygisk-v1.0.5-337-bc12bac-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5-337\n\n### 本次变更\n- 集成 **CSOLoader** 进程内自定义 ELF 加载器(github.com/ThePedroo/CSOLoader),模块可不进系统 linker 的 solist —— 主动隐藏\n- 默认仍走系统 linker(`USE_CUSTOM_LOADER=0`),自定义路径带自动回退,**当前运行行为不变、无 bootloop 风险**\n- 组合作品按 GPL-3.0 §13 转为 **AGPL-3.0**,保留 NeoZygisk 的 GPL-3.0 署名(见 NOTICE.md)\n- 删除冗余状态卡片、顶栏卡顿修复、刷新入口收敛为角落小字\n\n### 说明\n自定义加载器默认关闭,需真机按 docs/CUSTOM_LINKER.md 的 Stage 4 清单验证后才会翻为默认。\n\n### 安装\n用 KernelSU / APatch / Magisk 管理器刷入。",
+      "size": 3739651,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786153343,
+      "version": "v1.0.5-333",
+      "versionCode": 105333,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-333/OnyxZygisk-v1.0.5-333-637ab0f-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5 (333)\n\n基于 ptrace 的 Zygisk 兼容注入方案，无 Riru、无 sepolicy 全局注入。\n\n### 自 v1.0.5 (329) 更新\n- 修复粘性顶栏滚动卡顿：保留丝滑折叠动画，移除 compact 状态的 backdrop-filter 模糊（Android WebView 滚动中启用模糊会每帧重算、严重掉帧），滚动事件 rAF 节流\n- 监控器输出规整：不再写入模块描述（消除 =Zygote... 残留行），行按从短到长排序\n- module.prop 每行规整为 key=value（version 去掉构建尾巴、description 无多余空格）\n- 修复顶栏 Root 方案识别：只信任运行中的守护进程（pidof apd/fpd/magiskd），残留文件不再误判\n\n### 特性\n- Zygote 进程 ptrace 跟踪与注入，兼容 Zygisk API v4 模块\n- FN (Functional Node) 模块系统：fn.prop 描述、触发/作用域过滤、优先级排序\n- 内置 WebUI（webroot 静态文件 + JS bridge，无需网络/端口）\n- 根方案适配：APatch (apd) / FolkPatch / KernelSU / Magisk\n- 守护进程 64/32 位自动选择，模块状态写入 module.prop\n\n### 安装\n- APatch: 管理器内安装 zip 或 `apd module install <zip>`\n- KernelSU: 管理器内安装或 `ksud module install <zip>`\n- Magisk: 管理器内安装\n\n### 使用\n- WebUI 在 KernelSU / APatch Manager / MMRL 的模块页中打开\n- 模块 action 可查看 Monitor 状态（monitor/zygote/daemon）\n",
+      "size": 3739431,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786151549,
+      "version": "v1.0.5-329",
+      "versionCode": 105329,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-329/OnyxZygisk-v1.0.5-329-f7e226e-release.zip",
+      "changelog": "## OnyxZygisk v1.0.5 (329)\n\n基于 ptrace 的 Zygisk 兼容注入方案，无 Riru、无 sepolicy 全局注入。\n\n### 自 v1.0 (310) 更新\n- 修复顶栏 Root 方案识别错误：只信任运行中的守护进程（pidof apd/fpd/magiskd + KernelSU 标记目录），残留文件 / PATH 兼容二进制不再误判\n- module.prop 规整：version 行去掉构建尾巴，description 去掉多余空格和分隔符，每行都是规整的 key=value\n- 粘性状态 Hero 头部：整体状态徽章（运行中/已停止/错误 + spinner）、Root 方案与版本 chips，滚动自动折叠\n- 日文语言包 + 自动跟随设备语言（navigator.language）\n- 模块列表只显示 Zygisk 兼容模块\n- 模块 banner 与作者署名（Sai, Matsuzaka Yuki）\n- 二进制资源 CRLF 打包损坏修复\n- 测试 46 个（Vitest）全过\n\n### 特性\n- Zygote 进程 ptrace 跟踪与注入，兼容 Zygisk API v4 模块\n- FN (Functional Node) 模块系统：fn.prop 描述、触发/作用域过滤、优先级排序\n- 内置 WebUI（webroot 静态文件 + JS bridge，无需网络/端口）\n- 根方案适配：APatch (apd) / FolkPatch / KernelSU / Magisk\n- 守护进程 64/32 位自动选择，模块状态写入 module.prop\n\n### 安装\n- APatch: 管理器内安装 zip 或 apd module install <zip>\n- KernelSU: 管理器内安装或 ksud module install <zip>\n- Magisk: 管理器内安装\n\n### 使用\n- WebUI 在 KernelSU / APatch Manager / MMRL 的模块页中打开\n- 模块 action 可查看 Monitor 状态（monitor/zygote/daemon）\n",
+      "size": 3739707,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786121200,
+      "version": "v1.0.5-328",
+      "versionCode": 105328,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0.5-328/OnyxZygisk-v1.0.5-328-0af1b90-release.zip",
+      "changelog": "\r\nA ptrace-based Zygisk-compatible injection solution — no Riru, no global sepolicy injection.\r\n\r\n## Changes since v1.0 (310)\r\n\r\n### WebUI overhaul (Vue 3 rewrite)\r\n\r\n- WebUI rebuilt with Vue 3 + TypeScript + Vite; dependency management switched to pnpm\r\n- Frontend visual redesign: modules / FN / status sections unified into card layouts with soft borders and rounded corners\r\n- Status hero merged into a collapsible sticky header — collapses into a compact toolbar while scrolling\r\n- Tux image replaced with a theme-aware syringe icon that adapts to light / dark themes\r\n- Log viewer upgraded: log-level coloring, keyword filter, copy / refresh icon actions\r\n- Section titles moved into cards; refresh unified as icon buttons in section headers\r\n- Modules section now shows only Zygisk-capable modules, hiding irrelevant regular modules\r\n\r\n### Localization\r\n\r\n- Added Japanese (ja_JP) locale\r\n- Language preference now defaults to \"Auto\": adapts to the device language (Chinese / Japanese / other → English) and reacts to system language changes in real time\r\n- Completed i18n coverage; dev preview (mock) data localized per UI language\r\n\r\n### Module & toolchain\r\n\r\n- Added OnyxZygisk module banner\r\n- Added Matsuzaka Yuki to module.prop author credits\r\n- Fixed binary assets (banner, etc.) being corrupted by the CRLF filter during packaging\r\n- action.sh / customize.sh content and comments fully anglicized\r\n- Version bumped to v1.0.5\r\n\r\n## Features\r\n\r\n- Zygote process ptrace tracking and injection, compatible with Zygisk API v4 modules\r\n- FN (Functional Node) module system: fn.prop descriptor, trigger / scope filtering, priority ordering\r\n- Built-in WebUI (webroot static files + JS bridge, no network / port required)\r\n- Root solution support: APatch (apd) / FolkPatch / KernelSU / Magisk\r\n- Daemon auto-selects 64/32-bit, writes module status into module.prop\r\n\r\n## Install\r\n\r\n- APatch: install the zip in the manager, or `apd module install <zip>`\r\n- KernelSU: install the zip in the manager, or `ksud module install <zip>`\r\n- Magisk: install the zip in the manager\r\n\r\n## Usage\r\n\r\n- Open the WebUI from the module page in KernelSU / APatch Manager / MMRL\r\n- Use the module action to view Monitor status (monitor / zygote / daemon)\r\n",
+      "size": 3736682,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786114555,
+      "version": "v1.0-310",
+      "versionCode": 10310,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0-310/OnyxZygisk-v1.0-310-400c367-release.zip",
+      "changelog": "## OnyxZygisk v1.0 (310)\n\n基于 ptrace 的 Zygisk 兼容注入方案，无 Riru、无 sepolicy 全局注入。\n\n### 自 v1.0 (306) 更新\n- WebUI 全面简化：模块/FN 列表改为文本行卡片，柔和描边 + 圆角，无阴影\n- Root 方案标签移至顶栏右上角（KernelSU / APatch / FolkPatch / Magisk）\n- 刷新操作改为卡片底部淡色文字链接\n- 测试与工具链：Vitest 38 个测试、ESLint 10、Prettier、pnpm 11（matsuzaka-yuki）\n- 项目迁移至 OnyxZygisk 组织：github.com/OnyxZygisk/OnyxZygisk\n\n### 特性\n- Zygote 进程 ptrace 跟踪与注入，兼容 Zygisk API v4 模块\n- FN (Functional Node) 模块系统：fn.prop 描述、触发/作用域过滤、优先级排序\n- 内置 WebUI（webroot 静态文件 + JS bridge，无需网络/端口）\n- 根方案适配：APatch (apd) / FolkPatch / KernelSU / Magisk\n- 守护进程 64/32 位自动选择，模块状态写入 module.prop\n\n### 安装\n- APatch: 管理器内安装 zip 或 `apd module install <zip>`\n- KernelSU: 管理器内安装或 `ksud module install <zip>`\n- Magisk: 管理器内安装\n\n### 使用\n- WebUI 在 KernelSU / APatch Manager / MMRL 的模块页中打开\n- 模块 action 可查看 Monitor 状态（monitor/zygote/daemon）\n",
+      "size": 2512713,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786110822,
+      "version": "v1.0-308",
+      "versionCode": 10308,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0-308/OnyxZygisk-v1.0-308-5d1b588-release.zip",
+      "changelog": "## OnyxZygisk v1.0-308\n\n- Flat WebUI: no shadows, soft 1px borders, rounded corners\n- Simplified module & FN lists (single-card text rows)\n- Pill-shaped toggle switches\n- Root implementation label below monitor card\n- Subtle refresh links (bottom-left, no buttons)\n- Hidden About section\n\nFlash via KernelSU / APatch / Magisk manager.",
+      "size": 2512615,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786110212,
+      "version": "v1.0-307",
+      "versionCode": 10307,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0-307/OnyxZygisk-v1.0-307-000d2b0-release.zip",
+      "changelog": "Flat WebUI, simplified lists, root label, soft borders",
+      "size": 2512603,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786080550,
+      "version": "v1.0-306",
+      "versionCode": 10306,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0-306/OnyxZygisk-v1.0-306-da0f5d1-release.zip",
+      "changelog": "## OnyxZygisk v1.0 (306)\n\n基于 ptrace 的 Zygisk 兼容注入方案，无 Riru、无 sepolicy 全局注入。\n\n### 自 v1.0 (300) 更新\n- WebUI 重建为 **Vue 3 + Vite + TypeScript**（模块 zip 构建需 Node >= 18）\n- 界面改为方正扁平风格：全直角、2px 实色描边、无阴影\n- 移除顶栏 host 徽章，只保留状态页 Root 方案检测\n- 监控器结构化状态展示（monitor / zygote / daemon 着色行 + 详情）\n- 加入 Dependabot 依赖更新机器人（npm + gradle）\n\n### 特性\n- Zygote 进程 ptrace 跟踪与注入，兼容 Zygisk API v4 模块\n- FN (Functional Node) 模块系统：fn.prop 描述、触发/作用域过滤、优先级排序\n- 内置 WebUI（webroot 静态文件 + JS bridge，无需网络/端口）\n- 根方案适配：APatch (apd) / FolkPatch / KernelSU / Magisk\n- 守护进程 64/32 位自动选择，模块状态写入 module.prop\n\n### 安装\n- APatch: 管理器内安装 zip 或 `apd module install <zip>`\n- KernelSU: 管理器内安装或 `ksud module install <zip>`\n- Magisk: 管理器内安装\n\n### 使用\n- WebUI 在 KernelSU / APatch Manager / MMRL 的模块页中打开\n- 模块 action 可查看 Monitor 状态（monitor/zygote/daemon）\n",
+      "size": 2513185,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786070127,
+      "version": "v1.0-300",
+      "versionCode": 10300,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.0-300/OnyxZygisk-v1.0-300-3c07865-release.zip",
+      "changelog": "## OnyxZygisk v1.0 (300)\n\n基于 ptrace 的 Zygisk 兼容注入方案，无 Riru、无 sepolicy 全局注入。\n\n### 特性\n- Zygote 进程 ptrace 跟踪与注入，兼容 Zygisk API v4 模块\n- FN (Functional Node) 模块系统：fn.prop 描述、触发/作用域过滤、优先级排序\n- 内置 WebUI（webroot 静态文件 + JS bridge，无需网络/端口）\n- 根方案适配：APatch (apd) / FolkPatch / KernelSU / Magisk\n- 守护进程 64/32 位自动选择，模块状态写入 module.prop\n\n### 安装\n- APatch: 管理器内安装 zip 或 `apd module install <zip>`\n- KernelSU: 管理器内安装或 `ksud module install <zip>`\n- Magisk: 管理器内安装\n\n### 使用\n- WebUI 在 KernelSU / APatch Manager / MMRL 的模块页中打开\n- 模块 action 可查看 Monitor 状态（monitor/zygote/daemon）\n",
+      "size": 2502237,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.09",
+  "versionCode": 399
 }

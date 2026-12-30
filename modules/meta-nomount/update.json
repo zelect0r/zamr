@@ -3,7 +3,7 @@
   "timestamp": 1798584723,
   "versions": [
     {
-      "timestamp": 1798584723,
+      "timestamp": 1798588323,
       "version": "v1.4.2",
       "versionCode": 104002,
       "zipUrl": "https://github.com/Bouteillepleine/NoMount-Suite/releases/download/v1.4.2/00_NoMount-Module-v1.4.2.zip",
@@ -12,5 +12,7 @@
       "prerelease": false,
       "sha256": "a67b62c900b848e1e454d12e8e62990c562d2ccba3807c52941dde09c7ed7cd3"
     }
-  ]
+  ],
+  "version": "v1.4.2",
+  "versionCode": 104002
 }

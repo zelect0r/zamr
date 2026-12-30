@@ -3,7 +3,7 @@
   "timestamp": 1795824666,
   "versions": [
     {
-      "timestamp": 1795824666,
+      "timestamp": 1795828266,
       "version": "ver2.3.0",
       "versionCode": 13,
       "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/ver2.3.0/susfs-lkm-module-ver2.3.0-arm64-multi-kmi.zip",
@@ -11,6 +11,98 @@
       "size": 18369195,
       "prerelease": false,
       "sha256": "521bf74e51469f415cc8b6b2022b62fe41005bde21a01507552220ea33f8f843"
+    },
+    {
+      "timestamp": 1794174298,
+      "version": "v2.3.0-r18.9-1",
+      "versionCode": 2301891,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.9-1/susfs-lkm-module-v2.3.0-r18.9-1-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.9-1](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.9-1). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 12807300,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793594617,
+      "version": "v2.3.0-r18.8",
+      "versionCode": 230188,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.8/susfs-lkm-module-v2.3.0-r18.8-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.8](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.8). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 11193125,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793362515,
+      "version": "v2.3.0-r18.6",
+      "versionCode": 230186,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.6/susfs-lkm-module-v2.3.0-r18.6-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.6](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.6). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 11095058,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793189653,
+      "version": "v2.3.0-r18.5",
+      "versionCode": 230185,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.5/susfs-lkm-module-v2.3.0-r18.5-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.5](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.5). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 11077410,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792494012,
+      "version": "v2.3.0-r18.4",
+      "versionCode": 230184,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.4/susfs-lkm-module-v2.3.0-r18.4-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.4](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.4). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 10525132,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792081543,
+      "version": "v2.3.0-r18.3",
+      "versionCode": 230183,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.3/susfs-lkm-module-v2.3.0-r18.3-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.3](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.3). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 10359617,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792061839,
+      "version": "v2.3.0-r18.2",
+      "versionCode": 230182,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.2/susfs-lkm-module-v2.3.0-r18.2-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.2](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.2). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 9942838,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791904336,
+      "version": "v2.3.0-r18.1-fix-6442ebe",
+      "versionCode": 2147483647,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.1-fix-6442ebe/susfs-lkm-module-v2.3.0-r18.1-fix-6442ebe-arm64-multi-kmi.zip",
+      "changelog": "Loader rebuild on the same `v2.3.0-r18.1` pin: the upstream LKM assets are byte-identical, only the kernel-selection logic changed. The tag carries a loader-side fix, so the sync workflow does not rebuild it on its own.\n\n**A tag-less custom kernel now resolves.** A release that keeps the GKI version but carries no Android tag in osrelease (for example `6.1.176-Radioactive-V1.3-+`) is selected by version alone — but only when that version maps to exactly one packaged KMI.\n\n- A release that *does* carry an Android tag must still match the canonical shape. Overriding a present-but-mismatching tag (for example `6.6.118-android14-1-test` on a 6.6 kernel, whose only packaged KMI is `android15-6.6`) would load a binary the release explicitly disowns, so it stays refused.\n- Versions shared by two KMIs (5.10, 5.15) stay refused rather than guessed.\n- The tag gate is case-insensitive: a tag that only differs in case is still a tag.\n- Known tradeoff: version-only matching cannot tell a GKI 6.6 from a mainline 6.6, so a tag-less `6.6.50-mainline` maps to `android15-6.6`.\n\nThanks to @VictorGabriel7Dev for the tag-less fallback (#5).\n\n**Asset**: `susfs-lkm-module-v2.3.0-r18.1-fix-6442ebe-arm64-multi-kmi.zip` (8 arm64 KMIs, 5.10–6.18, probe + provenance included).\n",
+      "size": 9216904,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791895157,
+      "version": "v2.3.0-r18.1",
+      "versionCode": 230181,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v2.3.0-r18.1/susfs-lkm-module-v2.3.0-r18.1-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [v2.3.0-r18.1](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/v2.3.0-r18.1). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 9194880,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791648906,
+      "version": "v0.2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/v0.2.0/susfs-lkm-module-0.2.0-arm64-multi-kmi.zip",
+      "changelog": "## SUSFS LKM Loader v0.2.0\n\n独立 KernelSU 兼容加载模块，不是 FolkSU 管理器 APK，也不是 boot 镜像。规则由 FolkSU 或用户选择的其他配置工具管理。\n\n### 更新\n\n- 一个 arm64 ZIP 包含上游提供的全部六个 KMI：android12-5.10、android13-5.10、android13-5.15、android14-5.15、android14-6.1、android15-6.6。\n- 安装和每次开机均按 `/proc/sys/kernel/osrelease` 的真实内核版本选择 `.ko`，不是按 Android 系统版本或可能被伪装的 uname。\n- 无匹配目标、缺失二进制或 SUSFS 探测不明确时拒绝加载；不做最近版本回退。\n- 已检测到 SUSFS 时不重复加载，不卸载运行中的实现，不修改规则、不执行全局清空。\n- 固定上游版本 `v2.3.0-r17-fix-51c2169`，逐个核对发布二进制 SHA-256；ZIP 包含对应上游完整源码、探测器源码、许可证和 provenance。\n\n### 安装与安全边界\n\n- 使用 KernelSU 兼容管理器安装附件 ZIP，然后手动重启。仅支持 arm64；不支持 Magisk 安装。\n- 更新沿用模块 ID `susfs_lkm_loader`。禁用、卸载和更新需要重启生效，不进行实时 rmmod。\n- **并非全内核兼容**：6.12、6.18、非 GKI/无法识别的版本等不支持；列入 KMI 也不代表所有厂商 ABI 都已验证。加载前请备份并准备模块禁用恢复方案。\n- 仅 android15-6.6 有此前真机手动加载依据；其他五个 KMI 的实际加载与开机，以及本包装的开机自动加载，尚未完成真机验证。\n- 标准模块 post-fs-data 加载晚于 FolkSU 动态 kstat 挂载前采样点，不能完成该动态 kstat 开机流程；本模块不会自动执行 `ksud susfs apply`。\n- 开机日志：`/data/adb/modules/susfs_lkm_loader/load.log`。不要依赖 lsmod 判断 SUSFS 是否加载。\n\n### 检查\n\n6 项主机模拟测试、Shell 语法检查、ZIP 完整性和上游二进制哈希校验通过。主机测试不会执行真实加载或 reboot syscall。\n\n附件 SHA-256：\n```\nc36eb9997f282698b84b85ce95c48dc971f2aa69c2b87cc163ace51efdfb9df2  susfs-lkm-module-0.2.0-arm64-multi-kmi.zip\n```\n",
+      "size": 5967929,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "ver2.3.0",
+  "versionCode": 13
 }

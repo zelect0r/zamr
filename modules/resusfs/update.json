@@ -150,7 +150,7 @@
     {
       "timestamp": 1788532993,
       "version": "v2.3.0-5556867",
-      "versionCode": 2305556867,
+      "versionCode": 2147483647,
       "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v2.3.0-5556867/ReSuSFS.zip",
       "changelog": "## ReSuSFS v2.3.0-5556867 Changelog\r\n\r\n> [!Important]\r\n> **Hot fix** for the previous version issues\r\n>\r\n> **Breaking changes**\r\n>\r\n> Please backup your settings first, and while flashing input reset.\r\n\r\n### 🧩 Module\r\n\r\n- **fix:** correct ksud command in uname spoofing script (@ahmed-alnassif)\r\n- **fix:** set ksu features correctly (@ahmed-alnassif)\r\n- **fix:** use full KMI tag and correct hash length in uname spoofing (@ahmed-alnassif)\r\n\r\n### 🧹 Chores\r\n\r\n- bump version to v2.3.0-5556867 (@ahmed-alnassif)\r\n",
       "size": 215838,

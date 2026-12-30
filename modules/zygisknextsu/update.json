@@ -3,14 +3,726 @@
   "timestamp": 1798551220,
   "versions": [
     {
-      "timestamp": 1798551220,
-      "version": "v3.3.2 (576-f39886f-release)",
+      "timestamp": 1798554820,
+      "version": "v3.3.2",
       "versionCode": 576,
       "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip",
       "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.1...v3.3.2\n",
       "size": 9064945,
-      "prerelease": false,
-      "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798476734,
+      "version": "v3.3.1",
+      "versionCode": 331,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.0...v3.3.1\n",
+      "size": 9040739,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798295399,
+      "version": "v3.2.0",
+      "versionCode": 320,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.2.0/ZNNext-v3.2.0-568-ee9abb9-release.zip",
+      "changelog": "## What's Changed\n* feat: znmod by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/312\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.2...v3.2.0\n",
+      "size": 8502705,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798271131,
+      "version": "v3.1.2",
+      "versionCode": 312,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.2/ZNNext-v3.1.2-566-e7b0e67-release.zip",
+      "changelog": "## What's Changed\n* fix(daemon): retry loader injection in a shared linker namespace by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/311\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.1.1...v3.1.2\n",
+      "size": 8357428,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798127929,
+      "version": "v3.1.1.1",
+      "versionCode": 3111,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1.1/ZNNext-v3.1.1.1-564-c6d4fcf-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump motion-v from 2.14.0 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/293\n* chore(deps): bump @material-symbols/font-400 from 0.50.0 to 0.51.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/288\n* chore(deps): bump loader/src/external/yukilinker from `7ec855b` to `9573815` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/291\n* chore(deps): bump loader/src/external/yukilinker from `9573815` to `d811c03` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/307\n* chore(deps): bump libc from 0.2.191 to 0.2.192 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/306\n* chore(deps): bump loader/src/external/libarchive from `aeee79d` to `2d3a853` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/304\n* chore(deps): bump @m3e/icons from 2.14.1 to 2.15.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/303\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.1.1 to 6.1.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/300\n* chore(deps-dev): bump vite from 8.4.3 to 8.4.4 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/299\n* chore(deps): bump vue from 3.5.47 to 3.5.48 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/297\n* chore(deps-dev): bump vue-tsc from 3.4.1 to 3.4.4 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/298\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.1...v3.1.1.1\n",
+      "size": 8358162,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797672391,
+      "version": "v3.1.1",
+      "versionCode": 311,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1/ZNNext-v3.1.1-552-df7ef76-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump the crates group in /daemon with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/286\n* chore(deps-dev): bump vue-tsc from 3.3.14 to 3.4.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/285\n* chore(deps-dev): bump @types/node from 26.6.11 to 26.6.12 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/284\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.0.11 to 6.1.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/283\n* chore(deps): bump @m3e/icons from 2.13.9 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/282\n* chore(deps): bump motion-v from 2.13.0 to 2.14.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/281\n* refactor: support linux 3.4 or above by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/279\n* chore(deps-dev): bump vite from 8.4.2 to 8.4.3 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/295\n* chore(deps): bump loader/src/external/libarchive from `f647bd6` to `aeee79d` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/294\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.0...v3.1.1\n",
+      "size": 7985606,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797162056,
+      "version": "v3.1.0",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.0/ZNNext-v3.1.0-540-3f420d5-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump the crates group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/273\n* chore(deps): bump loader/src/external/libarchive from `0e45d68` to `f647bd6` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/271\n* chore(deps): bump @m3e/icons from 1.0.24 to 2.13.9 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/265\n* chore(deps): bump vue from 3.5.46 to 3.5.47 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/264\n* chore(deps): bump @material-symbols/font-400 from 0.49.0 to 0.50.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/263\n* chore(deps): bump actions/download-artifact from 7 to 8 by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/257\n* chore(deps): bump @m3e/web from 2.13.9 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/262\n* chore(deps-dev): bump vite from 8.4.0 to 8.4.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/261\n* feat: custom linker with CSOLoader and YukiLinker by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/278\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.0.0...v3.1.0\n",
+      "size": 7966612,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797073377,
+      "version": "v3.0.0",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip",
+      "changelog": "## What's Changed\n* feat(hook)!: plugin-based hook engines by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/277\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.23.0...v3.0.0\n",
+      "size": 5190573,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796464645,
+      "version": "v2.23.0",
+      "versionCode": 2230,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4.1...v2.23.0\n",
+      "size": 13393684,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796463311,
+      "version": "v2.22.4.1",
+      "versionCode": 22241,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip",
+      "changelog": "## What's Changed\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\n\n\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1\n",
+      "size": 13302902,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796405601,
+      "version": "v2.22.4",
+      "versionCode": 2224,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.3.33...v2.22.4\n",
+      "size": 13296599,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796393613,
+      "version": "v2.22.3.33",
+      "versionCode": 222333,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.3.33/ZNNext-v2.22.3.33-511-d386f5e-release.zip",
+      "changelog": "## What's Changed\n* refactor: isolate hook backends into standalone plugins and harden runtime by @Anatdx in https://github.com/VeryBaaad/ZNNext/pull/249\n* chore(deps): bump loader/src/external/frida-gum/src from `45e176d` to `ae59e46` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/255\n* chore(deps): bump loader/src/external/libarchive from `dd64c2f` to `0e45d68` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/253\n* chore(deps): bump loader/src/external/yukiplt/src from `a811e6c` to `192e931` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/252\n* chore(deps): bump @m3e/web from 2.13.7 to 2.13.8 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/251\n* chore(deps): bump clap from 4.6.9 to 4.6.10 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/242\n* chore(deps): bump konsta from 5.5.0 to 5.6.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/246\n* chore(deps-dev): bump vite from 8.3.8 to 8.4.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/241\n* chore(deps): bump loader/src/external/xz-embedded/src from `33fde91` to `52f2742` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/221\n* chore(deps-dev): bump @types/node from 26.6.6 to 26.6.11 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/240\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.2.2...v2.22.3.33\n",
+      "size": 13232138,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795872592,
+      "version": "v2.22.2.2",
+      "versionCode": 22222,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.2.2/ZNNext-v2.22.2.2-500-68d8953-release.symbols.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.0.1...v2.22.2.2\n",
+      "size": 19236640,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795790155,
+      "version": "v2.22.0.1",
+      "versionCode": 22201,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.0.1/ZNNext-v2.22.0.1-458-952f9de-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump @vueuse/core from 15.0.0 to 15.1.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/236\n* chore(deps): bump @m3e/web from 2.13.6 to 2.13.7 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/235\n* feat(riscv64): enable yukiplt for hooking by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/231\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.0...v2.22.0.1\n",
+      "size": 6336729,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795711297,
+      "version": "v2.22.0",
+      "versionCode": 2220,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.0/ZNNext-v2.22.0-454-95e2d0a-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump @m3e/web from 2.13.5 to 2.13.6 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/230\n* Add Russian (ru) locale to WebUI by @LegacyFreeman in https://github.com/VeryBaaad/ZNNext/pull/227\n\n## New Contributors\n* @LegacyFreeman made their first contribution in https://github.com/VeryBaaad/ZNNext/pull/227\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.21.0...v2.22.0\n",
+      "size": 6334215,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795616972,
+      "version": "v2.21.0",
+      "versionCode": 2210,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.21.0/ZNNext-v2.21.0-451-eed9487-release.zip",
+      "changelog": "## What's Changed\n* feat(inline): add srx_inline_hook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/226\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.20.2...v2.21.0\n",
+      "size": 6330406,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795611747,
+      "version": "v2.20.2",
+      "versionCode": 2202,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.20.2/ZNNext-v2.20.2-449-74cadee-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.20.1...v2.20.2\n",
+      "size": 6234635,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795605807,
+      "version": "v2.20.1",
+      "versionCode": 2201,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.20.1/ZNNext-v2.20.1-445-e86fc56-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump vue from 3.5.45 to 3.5.46 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/223\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.20.0...v2.20.1\n",
+      "size": 6227679,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795525760,
+      "version": "v2.20.0",
+      "versionCode": 2200,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.20.0/ZNNext-v2.20.0-442-c15b67b-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.19.0...v2.20.0\n",
+      "size": 6214032,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795522331,
+      "version": "v2.19.0",
+      "versionCode": 2190,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.19.0/ZNNext-v2.19.0-440-3d5c8e9-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump motion-v from 2.12.0 to 2.13.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/218\n* chore(deps): bump clap from 4.6.8 to 4.6.9 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/219\n* chore(deps): bump @m3e/web from 2.13.0 to 2.13.5 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/217\n* chore(deps): bump loader/src/external/libarchive from `b143381` to `dd64c2f` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/216\n* chore(deps): bump loader/src/external/frida-gum/src from `9d5505c` to `45e176d` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/215\n* chore(deps): bump loader/src/external/xz-embedded/src from `ae63ae3` to `33fde91` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/214\n* feat(webui): add monet color tool by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/220\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.18.0.3...v2.19.0\n",
+      "size": 6170795,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795345100,
+      "version": "v2.18.0.3",
+      "versionCode": 21803,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0.3/ZNNext-v2.18.0.3-432-ffcf6b8-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump loader/src/external/libarchive from `2d39738` to `b143381` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/205\n* chore(deps): bump nix from 0.31.3 to 0.32.0 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/206\n* chore(deps): bump @m3e/web from 2.12.1 to 2.13.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/213\n* chore(deps): bump loader/src/external/frida-gum/src from `79d5c73` to `9d5505c` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/210\n* chore(deps): bump clap from 4.6.7 to 4.6.8 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/211\n* chore(deps): bump @m3e/icons from 1.0.23 to 1.0.24 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/212\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.18.0.2...v2.18.0.3\n",
+      "size": 6144330,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794932172,
+      "version": "v2.18.0.2",
+      "versionCode": 21802,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0.2/ZNNext-v2.18.0.2-424-770efca-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump loader/src/external/srx_hook/srx_hook from `99e27c0` to `481c45a` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/198\n* chore(deps): bump @m3e/web from 2.12.0 to 2.12.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/203\n* chore(deps): bump loader/src/external/frida-gum/src from `00a0528` to `79d5c73` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/204\n* chore(deps): bump loader/src/external/plti from `ffbffaa` to `ba339e9` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/197\n* chore(deps): bump loader/src/external/libarchive from `d0bf2da` to `2d39738` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/199\n* chore(deps): bump motion-v from 2.11.1 to 2.12.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/201\n* chore(deps): bump @material-symbols/font-400 from 0.48.3 to 0.49.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/202\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.0.10 to 6.0.11 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/200\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.18.0.1...v2.18.0.2\n",
+      "size": 6146217,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794747577,
+      "version": "v2.18.0.1",
+      "versionCode": 21801,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0.1/ZNNext-v2.18.0.1-409-14c2bdd-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.18.0...v2.18.0.1\n",
+      "size": 6148462,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794738738,
+      "version": "v2.18.0",
+      "versionCode": 2180,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0/ZNNext-v2.18.0-406-a5d3ce6-release.zip",
+      "changelog": "## What's Changed\n* feat(inlinehook): add SandHook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/196\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.17.0...v2.18.0\n",
+      "size": 11368756,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794722596,
+      "version": "v2.17.0",
+      "versionCode": 2170,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.17.0/ZNNext-v2.17.0-402-fdd9111-release.zip",
+      "changelog": "## What's Changed\n* feat: add hot update by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/194\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.16.0.1...v2.17.0\n",
+      "size": 9969352,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794676384,
+      "version": "v2.16.0.1",
+      "versionCode": 21601,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.16.0.1/ZNNext-v2.16.0.1-399-1392163-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump loader/src/external/frida-gum/src from `c73c1bb` to `4bceed2` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/165\n* chore(deps): bump loader/src/external/yukizygisk/src from `509417c` to `5f54cad` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/166\n* chore(deps): bump vue from 3.5.44 to 3.5.45 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/172\n* chore(deps): bump @material-symbols/font-400 from 0.48.2 to 0.48.3 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/171\n* chore(deps): bump motion-v from 2.10.0 to 2.11.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/170\n* chore(deps-dev): bump vite from 8.3.5 to 8.3.6 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/168\n* chore(deps): bump @m3e/web from 2.11.1 to 2.11.3 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/169\n* chore(deps): bump loader/src/external/yukizygisk/src from `5f54cad` to `508b84b` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/176\n* chore(deps): bump loader/src/external/srx_hook/srx_hook from `cb5b425` to `13eb5f6` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/175\n* chore(deps): bump loader/src/external/frida-gum/src from `4bceed2` to `00a0528` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/173\n* chore(deps): bump @m3e/icons from 1.0.22 to 1.0.23 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/183\n* chore(deps): bump @m3e/web from 2.11.3 to 2.12.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/187\n* docs: no LSPosed, just ZNN by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/177\n* chore(deps): bump loader/src/external/srx_hook/srx_hook from `13eb5f6` to `99e27c0` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/184\n* license: use GPLv3 and DCLPLv2 by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/193\n* chore(deps): bump loader/src/external/shadowhook/src from `9b8b440` to `5a37217` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/192\n* chore(deps-dev): bump vite from 8.3.6 to 8.3.8 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/191\n* chore(deps): bump loader/src/external/libarchive from `eb57ffe` to `d0bf2da` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/188\n* chore(deps): bump loader/src/external/yukiplt/src from `f8988f3` to `1190ca4` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/186\n* chore(deps): bump loader/src/external/lzma/src from `b88c6bc` to `d3296e3` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/178\n* chore(deps): bump object from 0.40.0 to 0.41.0 in /daemon in the crates group across 1 directory by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/190\n* chore(deps): bump loader/src/external/yukizygisk/src from `508b84b` to `1117995` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/189\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.16.0...v2.16.0.1\n",
+      "size": 9948152,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794126769,
+      "version": "v2.16.0",
+      "versionCode": 2160,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.16.0/ZNNext-v2.16.0-371-52b358c-release.zip",
+      "changelog": "## What's Changed\n* feat: add armeabi, mips, mips64 support by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/164\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.15.0...v2.16.0\n",
+      "size": 9881610,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794070600,
+      "version": "v2.15.0",
+      "versionCode": 2150,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.15.0/ZNNext-v2.15.0-369-7cee6dd-release.zip",
+      "changelog": "## What's Changed\n* feat(debugdata): add libarchive by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/163\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.14.1...v2.15.0\n",
+      "size": 7426684,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794068800,
+      "version": "v2.14.1",
+      "versionCode": 2141,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.14.1/ZNNext-v2.14.1-367-0b8d6da-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.14.0...v2.14.1\n",
+      "size": 7314563,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794057892,
+      "version": "v2.14.0",
+      "versionCode": 2140,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.14.0/ZNNext-v2.14.0-306-1aa66b8-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.13.0...v2.14.0\n",
+      "size": 7273471,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794040405,
+      "version": "v2.13.0",
+      "versionCode": 2130,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.13.0/ZNNext-v2.13.0-304-d2ebd23-release.zip",
+      "changelog": "## What's Changed\n* feat(plthook): add srxhook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/162\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.12.0...v2.13.0\n",
+      "size": 7276254,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794031542,
+      "version": "v2.12.0",
+      "versionCode": 2120,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.12.0/ZNNext-v2.12.0-302-355c206-release.zip",
+      "changelog": "## What's Changed\n* refactor: improve directory structure by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/160\n* feat(plthook): add profilo by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/161\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.11.1...v2.12.0\n",
+      "size": 6884437,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793983879,
+      "version": "v2.11.1",
+      "versionCode": 2111,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.11.1/ZNNext-v2.11.1-299-fa1da0d-release.zip",
+      "changelog": "## What's Changed\n* ci(pr): automatically generate mazoku by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/139\n* chore(deps): bump tslib from 2.8.1 to 2.9.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/145\n* chore(deps-dev): bump vue-tsc from 3.3.13 to 3.3.14 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/144\n* chore(deps): bump the crates group in /daemon with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/141\n* chore(deps): bump kernelsu from 3.0.2 to 3.3.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/142\n* chore(deps-dev): bump @types/node from 26.6.5 to 26.6.6 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/143\n* chore(deps): bump motion-v from 2.8.0 to 2.9.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/140\n* build: use python for buildscript, remove gradle by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/147\n* chore(deps): bump loader/src/external/yukiplt from `7617b35` to `a10bb6a` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/149\n* chore(deps): bump actions/setup-python from 6 to 7 by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/148\n* chore(deps): bump motion-v from 2.9.0 to 2.10.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/150\n* chore(deps): bump loader/src/external/yukiplt from `a10bb6a` to `f8988f3` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/151\n* build: no setup ndk by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/152\n* chore(deps): bump loader/src/external/frida-gum from `4917b74` to `2de865c` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/153\n* chore(deps): bump loader/src/external/yukizygisk from `baa6628` to `7d676de` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/154\n* chore(deps): bump loader/src/external/yukizygisk from `7d676de` to `509417c` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/155\n* chore(deps): bump loader/src/external/plti from `3e7cc55` to `ffbffaa` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/156\n* chore(deps): bump @m3e/web from 2.10.3 to 2.11.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/159\n* chore(deps): bump loader/src/external/frida-gum from `2de865c` to `c73c1bb` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/157\n* chore(deps): bump @m3e/icons from 1.0.21 to 1.0.22 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/158\n* fix(daemon): reconcile kernel mode events too by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/146\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.11.0...v2.11.1\n",
+      "size": 6874301,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793504982,
+      "version": "v2.11.0",
+      "versionCode": 2110,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.11.0/ZNNext-v2.11.0-273-3134a2f-release.zip",
+      "changelog": "## What's Changed\n* feat(inlinehook): add yuki::ihook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/138\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.10.1...v2.11.0\n",
+      "size": 6818501,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793498195,
+      "version": "v2.10.1",
+      "versionCode": 2101,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.10.1/ZNNext-v2.10.1-271-97484e1-release.zip",
+      "changelog": "## What's Changed\n* fix(plthook): avoid use-after-free during hook restoration by @Anatdx in https://github.com/VeryBaaad/ZNNext/pull/137\n\n## New Contributors\n* @Anatdx made their first contribution in https://github.com/VeryBaaad/ZNNext/pull/137\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.10.0...v2.10.1\n",
+      "size": 6799396,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793465422,
+      "version": "v2.10.0",
+      "versionCode": 2100,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.10.0/ZNNext-v2.10.0-269-97c893f-release.zip",
+      "changelog": "## What's Changed\n* build: make lzma sdk as a submodule by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/135\n* feat(plthook): add YukiPLT by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/136\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.9.0...v2.10.0\n",
+      "size": 6803940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793433899,
+      "version": "v2.9.0",
+      "versionCode": 290,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.9.0/ZNNext-v2.9.0-262-33d6a1e-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.8.1...v2.9.0\n",
+      "size": 6646811,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793431551,
+      "version": "v2.8.1",
+      "versionCode": 281,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.8.1/ZNNext-v2.8.1-260-891c32a-release.zip",
+      "changelog": "## What's Changed\n* fix(daemon): reconcile missed exec events in late mode by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/134\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.8.0...v2.8.1\n",
+      "size": 6650102,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793417881,
+      "version": "v2.8.0",
+      "versionCode": 280,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.8.0/ZNNext-v2.8.0-258-301e92b-release.zip",
+      "changelog": "## What's Changed\n* feat(hooks): add BaaadHook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/132\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.7.1...v2.8.0\n",
+      "size": 6647064,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793371344,
+      "version": "v2.7.1",
+      "versionCode": 271,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.7.1/ZNNext-v2.7.1-256-950ea9f-release.zip",
+      "changelog": "## What's Changed\n* fix: support 16kb page size by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/131\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.7.0...v2.7.1\n",
+      "size": 6620767,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793363893,
+      "version": "v2.7.0",
+      "versionCode": 270,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.7.0/ZNNext-v2.7.0-253-9fb7a80-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump loader/src/external/shadowhook from `593f491` to `9b8b440` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/121\n* chore(deps-dev): bump vite from 8.3.4 to 8.3.5 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/123\n* chore(deps): bump @material-symbols/font-400 from 0.48.0 to 0.48.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/124\n* refactor: rename library name by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/125\n* chore(deps): bump @m3e/icons from 1.0.20 to 1.0.21 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/127\n* chore(deps): bump com.android.library from 9.4.1 to 9.5.0 by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/126\n* chore(deps): bump @material-symbols/font-400 from 0.48.1 to 0.48.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/129\n* chore(deps): bump @m3e/web from 2.10.2 to 2.10.3 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/128\n* fix(hooks): support switching hook engines on Tango by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/130\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.6.0...v2.7.0\n",
+      "size": 6604813,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792926104,
+      "version": "v2.6.0",
+      "versionCode": 260,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.6.0/ZNNext-v2.6.0-235-d2c08c7-release.zip",
+      "changelog": "## What's Changed\n* feat(inlinehook): add Whale by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/120\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.5.0...v2.6.0\n",
+      "size": 6592617,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792912470,
+      "version": "v2.5.0",
+      "versionCode": 250,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.5.0/ZNNext-v2.5.0-231-8e48bf1-release.zip",
+      "changelog": "## What's Changed\n* feat(hooks): add UrHook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/119\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.4.0...v2.5.0\n",
+      "size": 6496628,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792911338,
+      "version": "v2.4.0",
+      "versionCode": 240,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.4.0/ZNNext-v2.4.0-229-aa1f893-release.zip",
+      "changelog": "## What's Changed\n* feat(plthook): add PLTHook by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/118\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.3.0...v2.4.0\n",
+      "size": 6472697,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792898283,
+      "version": "v2.3.0",
+      "versionCode": 230,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.3.0/ZNNext-v2.3.0-227-7d37a67-release.zip",
+      "changelog": "## What's Changed\n* feat(inlinehook): add HookZz by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/117\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.2.0...v2.3.0\n",
+      "size": 6463764,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792852456,
+      "version": "v2.2.0",
+      "versionCode": 220,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.2.0/ZNNext-v2.2.0-224-28c0eb5-release.zip",
+      "changelog": "## What's Changed\n* feat(inlinehook): add frida-gum by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/116\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.1.0...v2.2.0\n",
+      "size": 6506676,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792769531,
+      "version": "v2.1.0",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.1.0/ZNNext-v2.1.0-222-29823c3-release.zip",
+      "changelog": "## What's Changed\n* feat(module): sync minsdk from gradle script by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/115\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.0.1...v2.1.0\n",
+      "size": 3253298,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792766721,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.0.1/ZNNext-v2.0.1-220-f941574-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump motion-v from 2.7.0 to 2.8.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/109\n* chore(deps): bump @m3e/web from 2.10.0 to 2.10.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/107\n* chore(deps): bump vue from 3.5.43 to 3.5.44 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/106\n* chore(deps): bump object from 0.39.1 to 0.40.0 in /injector in the crates group across 1 directory by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/108\n* chore(deps): bump @m3e/web from 2.10.1 to 2.10.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/113\n* chore(deps): bump gradle-wrapper from 9.8.1 to 9.8.2 by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/114\n* fix(hyos): keep HyperOS Runtime companion reachable by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/112\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.0.0...v2.0.1\n",
+      "size": 3253269,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792412368,
+      "version": "v2.0.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.0.0/ZNNext-v2.0.0-212-57b46bb-release.zip",
+      "changelog": "## What's Changed\n* refactor: rename znn to ZNNext by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/110\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v1.14.1...v2.0.0\n",
+      "size": 3225097,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792330336,
+      "version": "v1.14.1",
+      "versionCode": 1141,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.14.1/Zygisk-Next-Next-v1.14.1-210-614eb8e-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.14.0...v1.14.1\n",
+      "size": 3225904,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792314225,
+      "version": "v1.13.0",
+      "versionCode": 1130,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.13.0/Zygisk-Next-Next-v1.13.0-204-22a8959-release.zip",
+      "changelog": "## What's Changed\n* feat(hook): allow disable inline or plt hook by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/105\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.12.0...v1.13.0\n",
+      "size": 3225459,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792230291,
+      "version": "v1.12.0",
+      "versionCode": 1120,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.12.0/Zygisk-Next-Next-v1.12.0-202-ca4d4b7-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.11.0...v1.12.0\n",
+      "size": 3223602,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792214162,
+      "version": "v1.11.0",
+      "versionCode": 1110,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.11.0/Zygisk-Next-Next-v1.11.0-199-17a19d4-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.10.1...v1.11.0\n",
+      "size": 3159867,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792210648,
+      "version": "v1.10.1",
+      "versionCode": 1101,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.10.1/Zygisk-Next-Next-v1.10.1-197-5f01c24-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.10.0...v1.10.1\n",
+      "size": 3159643,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792210021,
+      "version": "v1.10.0",
+      "versionCode": 1100,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.10.0/Zygisk-Next-Next-v1.10.0-195-8431fbc-release.zip",
+      "changelog": "## What's Changed\n* feat: add tracefs and fanotify sources for late mode and an optional KPM by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/104\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.9.0...v1.10.0\n",
+      "size": 3160161,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792159244,
+      "version": "v1.9.0",
+      "versionCode": 190,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.9.0/Zygisk-Next-Next-v1.9.0-192-b8d9af2-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump @m3e/icons from 1.0.19 to 1.0.20 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/98\n* chore(deps): bump serde_json from 1.0.152 to 1.0.154 in /injector in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/101\n* chore(deps-dev): bump vue-tsc from 3.3.12 to 3.3.13 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/100\n* chore(deps): bump @m3e/web from 2.9.1 to 2.10.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/99\n* chore(deps): bump motion-v from 2.6.0 to 2.7.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/102\n* feat(inlinehook): support And64InlineHook by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/103\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.8.3...v1.9.0\n",
+      "size": 2990089,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791985472,
+      "version": "v1.8.3",
+      "versionCode": 183,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.8.3/Zygisk-Next-Next-v1.8.3-184-e4da082-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.8.2...v1.8.3\n",
+      "size": 2988450,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791910064,
+      "version": "v1.8.2",
+      "versionCode": 182,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.8.2/Zygisk-Next-Next-v1.8.2-172-15ebf86-release.zip",
+      "changelog": "## What's Changed\n* chore(deps-dev): bump @types/node from 26.6.4 to 26.6.5 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/96\n* chore(deps): bump @material-symbols/font-400 from 0.47.6 to 0.48.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/95\n* chore(deps): bump motion-v from 2.5.2 to 2.6.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/94\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.0.9 to 6.0.10 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/93\n* chore(deps): bump gradle-wrapper from 9.8.0 to 9.8.1 by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/92\n* chore(deps-dev): bump vite from 8.3.2 to 8.3.4 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/97\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.8.1...v1.8.2\n",
+      "size": 2964661,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791897665,
+      "version": "v1.8.1",
+      "versionCode": 181,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.8.1/Zygisk-Next-Next-v1.8.1-129-946c8c3-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.8.0...v1.8.1\n",
+      "size": 3641540,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791711651,
+      "version": "v1.8.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.8.0/Zygisk-Next-Next-v1.8.0-99-da2570a-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.7.2...v1.8.0\n",
+      "size": 3449038,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791705690,
+      "version": "v1.7.2",
+      "versionCode": 172,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.7.2/Zygisk-Next-Next-v1.7.2-96-9940daf-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.7.1...v1.7.2\n",
+      "size": 3449034,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791347855,
+      "version": "v1.6.0",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.6.0/Zygisk-Next-Next-v1.6.0-89-4ce560c-release.zip",
+      "changelog": "## What's Changed\n* perf: compress build artifacts by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/83\n* chore(deps): bump @vueuse/core from 13.9.0 to 15.0.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/88\n* chore(deps-dev): bump @types/node from 26.4.0 to 26.6.4 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/87\n* chore(deps): bump motion-v from 2.4.4 to 2.5.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/86\n* chore(deps-dev): bump vite from 7.3.6 to 8.3.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/84\n* chore(deps-dev): bump typescript from 5.9.3 to 7.0.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/85\n* feat(track): add a kernel event tracking mode by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/89\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.5.0...v1.6.0\n",
+      "size": 3449357,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791110503,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.5.0/Zygisk-Next-Next-v1.5.0-79-de40e83-release.zip",
+      "changelog": "## What's Changed\n* feat: support updateUrl by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/82\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.4.0...v1.5.0\n",
+      "size": 3857229,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790910602,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.4.0/Zygisk-Next-Next-v1.4.0-74-8602d4e-release.zip",
+      "changelog": "## What's Changed\n* chore(deps): bump gradle-wrapper from 9.7.1 to 9.8.0 by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/19\n* feat(debugdata): support lzma and xz-embedded by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/20\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.3.0...v1.4.0",
+      "size": 3857290,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790432449,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.3.0/Zygisk-Next-Next-v1.3.0-69-a0ca46c-release.zip",
+      "changelog": "## What's Changed\n* feat(plthook): support PLTI by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/18\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.2.0...v1.3.0",
+      "size": 3809296,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790258201,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.2.0/Zygisk-Next-Next-v1.2.0-63-47a0a2f-release.zip",
+      "changelog": "## What's Changed\n* feat(webui): support miuix by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/16\n* feat(webui): add ZN-like design by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/17\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.1.0...v1.2.0",
+      "size": 4325541,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790175186,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.1.0/Zygisk-Next-Next-v1.1.0-60-04a193f-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.0.1...v1.1.0",
+      "size": 4186267,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790006801,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.0.1/Zygisk-Next-Next-v1.0.1-58-8386d9a-release.zip",
+      "changelog": "## What's Changed\n* refactor(webui): rebuild the UI on material 3 expressive by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/13\n* chore(deps): bump com.android.library from 9.4.0 to 9.4.1 by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/14\n* refactor: minimize sepolicy.rule by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/15\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v1.0.0...v1.0.1",
+      "size": 3163549,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789789828,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v1.0.0/Zygisk-Next-Next-v1.0.0-52-5696995-release.zip",
+      "changelog": "## What's Changed\n* refactor(injector): rewrite in Rust by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/11\n* refactor: refactor injector and loader by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/12\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.8.0...v1.0.0",
+      "size": 3106372,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789270441,
+      "version": "v0.8.0",
+      "versionCode": 80,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.8.0/Zygisk-Next-Next-v0.8.0-36-ff97ac6-release.zip",
+      "changelog": "## What's Changed\n* feat: support KernelSU's emulated-soft-reboot by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/10\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.7.0...v0.8.0",
+      "size": 1835302,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788884043,
+      "version": "v0.7.0",
+      "versionCode": 70,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.7.0/Zygisk-Next-Next-v0.7.0-33-360512b-release.zip",
+      "changelog": "## What's Changed\n* feat(plthook): support xHook by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/9\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.6.1...v0.7.0",
+      "size": 1835006,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788878564,
+      "version": "v0.6.1",
+      "versionCode": 61,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.6.1/Zygisk-Next-Next-v0.6.1-31-bb80f30-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.6.0...v0.6.1",
+      "size": 1801787,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788874672,
+      "version": "v0.6.0",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.6.0/Zygisk-Next-Next-v0.6.0-29-6e2a21b-release.zip",
+      "changelog": "## What's Changed\n* feat: rename Zygisk Compat as Tracking Mode and add the switcher by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/8\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.5.1...v0.6.0",
+      "size": 1799058,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788705845,
+      "version": "v0.5.1",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.5.1/Zygisk-Next-Next-v0.5.1-25-5739780-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.5.0...v0.5.1",
+      "size": 1789828,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788688897,
+      "version": "v0.5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.5.0/Zygisk-Next-Next-v0.5.0-23-38dc8fd-release.zip",
+      "changelog": "## What's Changed\n* feat(hook): support switching between inline and PLT hook implementations; implement ShadowHook and ByteHook by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/7\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.4.0...v0.5.0",
+      "size": 1792503,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788658787,
+      "version": "v0.4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.4.0/Zygisk-Next-Next-v0.4.0-18-72d9c19-release.zip",
+      "changelog": "## What's Changed\r\n* feat: reflect injector status in module description by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/6\r\n\r\n\r\n**Full Changelog**: https://github.com/VeryBaaad/ZygiskNextNext/compare/v0.3.1...v0.4.0",
+      "size": 1682077,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788658397,
+      "version": "v0.3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.3.1/Zygisk-Next-Next-v0.3.1-16-3340b73-release.zip",
+      "changelog": "chore(deps): bump com.android.library from 9.3.2 to 9.4.0 by @dependabot[bot] in https://github.com/VeryBaaad/ZygiskNextNext/pull/4\r\nfix(hyos): hook the real hyos_spawner specialization path by @VeryBaaad in https://github.com/VeryBaaad/ZygiskNextNext/pull/5\r\n",
+      "size": 1665400,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788159270,
+      "version": "v0.3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.3.0/Zygisk-Next-Next-v0.3.0-9-ef4b025-release.zip",
+      "changelog": "Support RISC-V 64",
+      "size": 1664954,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788073993,
+      "version": "v0.2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.2.0/Zygisk-Next-Next-v0.2.0-7-e7e4fd8-release.zip",
+      "changelog": "# New Features\r\n\r\nSupport WebUI\r\n\r\n# Bugs Fixes\r\n\r\nA LOT OF BUGS",
+      "size": 868171,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787984318,
+      "version": "v0.1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v0.1.0/Zygisk-Next-Next-v0.1.0-4-dd2842f-release.zip",
+      "changelog": "Initial release",
+      "size": 281505,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v3.3.2",
+  "versionCode": 576
 }

@@ -3,14 +3,321 @@
   "timestamp": 1797570225,
   "versions": [
     {
-      "timestamp": 1797570225,
-      "version": "2026-12-05",
+      "timestamp": 1797573825,
+      "version": "v26.1218",
       "versionCode": 261205,
       "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1218/Komodo_beta_DP21.261204.009.zip",
       "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP21.261204.009.zip`\n- Build Description: `komodo_beta-user DEV DP21.261204.009 17239458 release-keys`\n- File hash (SHA256): `10ef0e23d578d97329d35df2a82442c52515d9ab35d8d4868c41d10378c72204`\n\n",
       "size": 71508,
-      "prerelease": false,
-      "sha256": "10ef0e23d578d97329d35df2a82442c52515d9ab35d8d4868c41d10378c72204"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796475493,
+      "version": "v26.1205",
+      "versionCode": 261205,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1205/Komodo_beta_DP21.261120.006.zip",
+      "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP21.261120.006.zip`\n- Build Description: `generic_system_google-user DEV DP21.261120.006 17058340 release-keys`\n- File hash (SHA256): `fc064868cef842c92f6389f34666ccea2fc8f8fda48fb200d139bc5a24215ed7`\n\n",
+      "size": 70966,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796286620,
+      "version": "v26.1203",
+      "versionCode": 261203,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1203/Komodo_beta_DP11.261109.008.zip",
+      "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP11.261109.008.zip`\n- Build Description: `generic_system_google-user 17 DP11.261109.008 17035420 release-keys`\n- File hash (SHA256): `8b61eb62ef6134a62e8d0e0be9c00ddb756a1124161c6caabe7b0bd825cc4eb7`\n\n",
+      "size": 70960,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794536410,
+      "version": "v26.1113",
+      "versionCode": 261113,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1113/Komodo_beta_DP11.261030.003.zip",
+      "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP11.261030.003.zip`\n- Build Description: `generic_system_google-user 17 DP11.261030.003 16847878 release-keys`\n- File hash (SHA256): `1e0ff8add69c45736bf921f9c271774dbf4f7f8eee6ee06be3e6dc7a8f9a26e6`\n\n",
+      "size": 70966,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793329709,
+      "version": "v26.1030",
+      "versionCode": 261030,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1030/Komodo_beta_DP11.261016.003.zip",
+      "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP11.261016.003.zip`\n- Build Description: `generic_system_google-user 17 DP11.261016.003 16708287 release-keys`\n- File hash (SHA256): `2da1f38c1af12b81583c345844526e284757b58335d27ae1b34335042957d6d0`\n\n",
+      "size": 70924,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792583060,
+      "version": "20261021",
+      "versionCode": 20261021,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20261021/Komodo_beta_DP11.261002.005.zip",
+      "changelog": "## Google Pixel 9 Pro XL (Komodo)\n- File: `Komodo_beta_DP11.261002.005.zip`\n- SHA256: `278ee04866fe40ff7068f6af5f0bcbb5ff179f3542b178bea2d22ad3967002fa`\n",
+      "size": 70922,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790992270,
+      "version": "20261003",
+      "versionCode": 20261003,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20261003/Komodo_beta_DP11.260918.006.zip",
+      "changelog": "## Google Pixel 9 Pro XL (Komodo)\n- File: `Komodo_beta_DP11.260918.006.zip`\n- SHA256: `4ae2c6df2c084b22acffbd4d990e30efcbe9c8eb29172037a54b12aaf6e5d049`\n",
+      "size": 70913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790738590,
+      "version": "20260930",
+      "versionCode": 20260930,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260930/Komodo_beta_CP41.260831.007.A3.zip",
+      "changelog": "## Google Pixel 9 Pro XL (Komodo)\n- File: `Komodo_beta_CP41.260831.007.A3.zip`\n- SHA256: `d9dd42e1211da3c37cc45d0d473b50c2eb38c453fdcf8c4c46024dea3172feee`\n",
+      "size": 70882,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790301780,
+      "version": "20260925",
+      "versionCode": 20260925,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260925/Komodo_beta_CP41.260831.007.zip",
+      "changelog": "## Google Pixel 9 Pro XL (Komodo)\n- File: `Komodo_beta_CP41.260831.007.zip`\n- SHA256: `3b851a6bb55365628bedf6a61b38350ae5b7fbb191570b495c1e14085af4dcc0`\n",
+      "size": 70880,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789737785,
+      "version": "20260918",
+      "versionCode": 20260918,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260918/Komodo_beta_CP41.260828.004.A8.zip",
+      "changelog": "Automated build with 1 new module(s).\r\n\r\n## Pixel 9 Pro XL (Komodo)\r\n- File name: `Komodo_beta_CP41.260828.004.A8.zip`\r\n- Build Description: `komodo_beta-user 17 CP41.260828.004.A8 16319058 release-keys`\r\n- File hash (SHA256): `69acd6baea9c27c0eabdb03f0d65d87fe8247db1cdd992773217ffc0e3a52163`\r\n\r\n",
+      "size": 65399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788228250,
+      "version": "20260901",
+      "versionCode": 20260901,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260901/Komodo_beta_CP41.260814.003.B1.zip",
+      "changelog": "## Pixel 9 Pro XL\r\n\r\nFile: `Komodo_CP2A.260805.005.zip`\r\nSHA256: `c88db4754109fa46b7f108cbbf926e225718a1b337fb98ced38ca9153adf1948`\r\nDescription: Spoof your device props to KOMODO [CP2A.260805.005] (Aug 2026)\r\n\r\nFile: `Komodo_beta_CP41.260814.003.B1.zip`\r\nSHA256: `271982c1e7daade7e197d90c9a42b7a523e6b476c57f9dc31ab140ed114a125d`\r\nDescription: Spoof your device props to KOMODO_BETA [CP41.260814.003.B1] (Aug 2026)",
+      "size": 64953,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786935172,
+      "version": "20260817",
+      "versionCode": 20260817,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260817/Komodo_beta_CP41.260731.005.B1.zip",
+      "changelog": "Automated release for 2026-08-17\n\n## Pixel 9 Pro XL (Komodo_beta)\n#### Module\n- File name: `Komodo_beta_CP41.260731.005.B1.zip`\n- File hash (SHA256): `0f81ddb34b862f49090c3d649144f16a207649649bc7336be46ab59d1af98925`\n#### Firmware\n- Build Description: `komodo_beta-user DEV CP41.260731.005.B1 16056512 release-keys`",
+      "size": 64884,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786796150,
+      "version": "20260815",
+      "versionCode": 20260815,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260815/Komodo_beta_CP41.260717.006.zip",
+      "changelog": "Automated release for 2026-08-15\n\n## Pixel 9 Pro XL (Komodo_beta)\n#### Module\n- File name: `Komodo_beta_CP41.260717.006.zip`\n- File hash (SHA256): `924b46f3ee19d9d90a6c258ca2342d372f522604f62f2c91f31a535f18b4a892`\n#### Firmware\n- Build Description: `komodo_beta-user DEV CP41.260717.006 15938186 release-keys`",
+      "size": 64860,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785916705,
+      "version": "20260805",
+      "versionCode": 20260805,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/20260805/Komodo_beta_CP41.260717.006.zip",
+      "changelog": "Automated release for 2026-08-05\n\n## Pixel 9 Pro XL (Komodo_beta)\n#### Module\n- File name: `Komodo_beta_CP41.260717.006.zip`\n- File hash (SHA256): `0972cb3cd0b87971ca984a31810e40bfe13314aaf70b52e34974b4721c16db5d`\n#### Firmware\n- Build Description: `generic_system_google-user DEV CP41.260717.006 15938186 release-keys`",
+      "size": 64911,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785855234,
+      "version": "v260804",
+      "versionCode": 260804,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260804/Komodo_beta_CP41.260717.006.zip",
+      "changelog": "Pixel 9 Pro XL - generic_system_google-user DEV CP41.260717.006 15938186 release-keys",
+      "size": 64898,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784946161,
+      "version": "v260725",
+      "versionCode": 260725,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260725/Komodo_beta_CP41.260701.005.zip",
+      "changelog": "Pixel 9 Pro XL - generic_system_google-user CinnamonBun CP41.260701.005 15834971 release-keys",
+      "size": 64902,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784204305,
+      "version": "v260716",
+      "versionCode": 260716,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260716/Komodo_beta_CP31.260623.005.zip",
+      "changelog": "Pixel 9 Pro XL - generic_system_google-user 17 CP31.260623.005 15817740 release-keys",
+      "size": 64894,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782979049,
+      "version": "v260702",
+      "versionCode": 260702,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260702/Komodo_beta_CP31.260618.005.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user 17 CP31.260618.005 15731206 release-keys",
+      "size": 64892,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782351888,
+      "version": "v260625",
+      "versionCode": 260625,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260625/Komodo_beta_CP31.260608.007.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user CinnamonBun CP31.260608.007 15653239 release-keys",
+      "size": 64900,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780842717,
+      "version": "v260607",
+      "versionCode": 260607,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260607/Komodo_beta_CP31.260508.005.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user CinnamonBun CP31.260508.005 15421345 release-keys",
+      "size": 38959,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778914951,
+      "version": "v260516",
+      "versionCode": 260516,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260516/Komodo_beta_CP31.260423.012.A1.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user CinnamonBun CP31.260423.012.A1 15327290 release-keys",
+      "size": 41329,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776736983,
+      "version": "V260421",
+      "versionCode": 260421,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/V260421/Komodo_beta_CP21.260330.008.zip",
+      "changelog": "Pixel 9 Pro XL - generic_system_google-user 17 CP21.260330.008 15199860 release-keys\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/V260421/Komodo_beta_CP21.260330.008.zip/download)",
+      "size": 41281,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775093484,
+      "version": "v260402",
+      "versionCode": 260402,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260402/Komodo_beta_CP21.260306.017.zip",
+      "changelog": "Pixel 9 Pro XL - generic_system_google-user 17 CP21.260306.017 15063635 release-keys\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v260402/Komodo_beta_CP21.260306.017.zip/download)",
+      "size": 40985,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772891975,
+      "version": "v260307",
+      "versionCode": 260307,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260307/Komodo_beta_CP21.260206.011.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user CinnamonBun CP21.260206.011 14911669\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v260307/Komodo_beta_CP21.260206.011.zip/download)",
+      "size": 41472,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771775528,
+      "version": "v260222",
+      "versionCode": 260222,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260222/Komodo_beta_CP21.260116.011.B1.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user CinnamonBun CP21.260116.011.B1 14876373\r\n\r\nNote: \r\nInitial Release Android 17 Beta\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v260222/Komodo_beta_CP21.260116.011.B1.zip/download)",
+      "size": 40693,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770771766,
+      "version": "v260211",
+      "versionCode": 260211,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260211/Komodo_beta_CP11.251209.009.A1.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user 16 CP11.251209.009.A1 14840729\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v260211/Komodo_beta_CP11.251209.009.A1.zip/download)",
+      "size": 40555,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769997427,
+      "version": "v260202",
+      "versionCode": 260202,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260202/Komodo_beta_CP11.251209.007.A1.zip",
+      "changelog": "Pixel 9 Pro XL - komodo_beta-user 16 CP11.251209.007.A1 14691868\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v260202/Komodo_beta_CP11.251209.007.A1.zip/download)",
+      "size": 40554,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768035174,
+      "version": "v260110",
+      "versionCode": 260110,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v260110/Komodo_beta_BP41.250916.015.A1.zip",
+      "changelog": "Pixel 9 Pro XL - QPR2 16 BP41.250916.015.A1 14394230\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v260110/Komodo_beta_BP41.250916.015.A1.zip/download)",
+      "size": 40278,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1755582214,
+      "version": "v250819",
+      "versionCode": 250819,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250819/Komodo_beta_BP31.250610.009.zip",
+      "changelog": "BP31.250610.009 (Aug 14, 2025)\n\n[![Download Pixel Build Prop](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/pixel-build-prop/files/v250819/Komodo_beta_BP31.250610.009.zip/download)",
+      "size": 40086,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752852129,
+      "version": "v250718",
+      "versionCode": 250718,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250718/Komodo_beta_BP31.250610.004.zip",
+      "changelog": "SHA-256: e7e86ede8d2b481dfe10ffe3a86c5d0ac66cc6c1ee0522af3ed5c63a6c2b9216",
+      "size": 40080,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751942079,
+      "version": "v250708",
+      "versionCode": 250708,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250708/Komodo_beta_BP31.250523.010.zip",
+      "changelog": "SHA-256: aee6d58b5ff97194deff58d8c704d640443bc54c32e18252904963626aec6232",
+      "size": 39200,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749535162,
+      "version": "v250610",
+      "versionCode": 250610,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250610/Komodo_beta_BP11.241210.004.zip",
+      "changelog": "SHA-256: 85e00bbe771064c085dc53b1da70d7f61b76f1bd38eb40bcc04ffd05ce487778",
+      "size": 38482,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741231744,
+      "version": "v250306",
+      "versionCode": 250306,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250306/Komodo_BP1A.250305.020-beta-test.zip",
+      "changelog": "SHA-256: 1db42157a89de855299b7e7f91c2dbed38eac5ce32ff16462adb7b0e60ed869e",
+      "size": 19614710,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741143059,
+      "version": "v250305",
+      "versionCode": 250305,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250305/Komodo_beta_BP11.241210.004.zip",
+      "changelog": "SHA-256: a5f8e87620b3976902a8e8b67e57dc3cf3737e93e54b398f1fc897bf21062ff2",
+      "size": 38482,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1740732495,
+      "version": "v250228",
+      "versionCode": 250228,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v250228/Komodo_beta_BP11.241210.004.zip",
+      "changelog": "SHA-256: 279fce8fb5ccb392ffaa05f21e5496877d8f262ade0a3e1220eed8d27ff3db29",
+      "size": 22557,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v26.1218",
+  "versionCode": 261205
 }

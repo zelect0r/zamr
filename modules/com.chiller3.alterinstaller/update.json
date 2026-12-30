@@ -3,7 +3,7 @@
   "timestamp": 1782509228,
   "versions": [
     {
-      "timestamp": 1782509228,
+      "timestamp": 1782516428,
       "version": "v2.4",
       "versionCode": 132096,
       "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.4/AlterInstaller-2.4-release.zip",
@@ -11,6 +11,62 @@
       "size": 167413,
       "prerelease": false,
       "sha256": "46faa0f04d4ec6a7ef378994f3d3f6bdb3a1c244489d576f1bbbe6a43645de5d"
+    },
+    {
+      "timestamp": 1761622036,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.3/AlterInstaller-2.3-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+      "size": 146857,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757734274,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.2/AlterInstaller-2.2-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+      "size": 146891,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750298040,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.1/AlterInstaller-2.1-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+      "size": 144728,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722816044,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.0/AlterInstaller-2.0-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+      "size": 133380,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1719114671,
+      "version": "v1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v1.1/AlterInstaller-1.1-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+      "size": 126909,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1707799277,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v1.0/AlterInstaller-1.0-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+      "size": 126808,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v2.4",
+  "versionCode": 132096
 }

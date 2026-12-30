@@ -68,27 +68,28 @@ def capture(root: Path, output: Path, width: int = VIEWPORT_W) -> None:
                   el.setAttribute('aria-hidden', 'true');
                   el.style.cssText = [
                     'position:fixed',
-                    'top:22px',
+                    'top:18px',
                     'right:24px',
                     'z-index:9999',
                     'display:inline-flex',
                     'align-items:center',
-                    'gap:7px',
-                    'padding:8px 16px',
+                    'gap:14px',
+                    'padding:18px 34px',
                     'border-radius:999px',
                     'background:linear-gradient(135deg,#6ea8ff 0%,#7df0c0 100%)',
                     'color:#04121c',
                     'font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif',
-                    'font-size:13px',
+                    'font-size:27px',
                     'font-weight:800',
                     'letter-spacing:0.01em',
-                    'box-shadow:0 8px 26px rgba(125,240,192,0.32),0 2px 10px rgba(0,0,0,0.35)',
+                    'line-height:1',
+                    'box-shadow:0 14px 44px rgba(125,240,192,0.38),0 4px 16px rgba(0,0,0,0.42)',
                     'pointer-events:none'
                   ].join(';');
                   el.innerHTML =
                     'Click to open live page' +
-                    '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" ' +
-                    'stroke="currentColor" stroke-width="2.4" stroke-linecap="round" ' +
+                    '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" ' +
+                    'stroke="currentColor" stroke-width="2.5" stroke-linecap="round" ' +
                     'stroke-linejoin="round" style="flex:none">' +
                     '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>' +
                     '<path d="M15 3h6v6"/>' +

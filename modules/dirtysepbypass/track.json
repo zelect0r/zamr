@@ -1,0 +1,22 @@
+{
+  "id": "dirtysepbypass",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/flipphoneguy/DirtySepolicy_Bypass.git",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
+  "source": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1780184128.0,
+  "versions": 2
+}

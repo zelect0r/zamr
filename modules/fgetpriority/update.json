@@ -1,0 +1,16 @@
+{
+  "id": "fgetpriority",
+  "timestamp": 1793860256,
+  "versions": [
+    {
+      "timestamp": 1793860256,
+      "version": "v0.0.4",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/aerath-stuff/fgetpriority/releases/download/v0.0.4/fgetpriority_v0.0.4.zip",
+      "changelog": "Bump module version\n\nThis update aims to fix the init issues",
+      "size": 55209,
+      "prerelease": false,
+      "sha256": "a91bf33c9c2d149d72442473957530939cc6100bc20142f574574bbe0c2f01bb"
+    }
+  ]
+}

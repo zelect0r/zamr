@@ -1,0 +1,16 @@
+{
+  "id": "nextboard",
+  "timestamp": 1798550992,
+  "versions": [
+    {
+      "timestamp": 1798550992,
+      "version": "1.0.7",
+      "versionCode": 87,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip",
+      "changelog": "### Clipboard\n* **Only the link:** links, numbers and emails have a button on their clip. One tap pastes just that\n* **Filters:** icons above the clips show only links, numbers, emails or pictures\n* **Short words:** name a clip addr, type addr in any app, and it is one tap away\n* **Locked clips:** hidden until you use your fingerprint or PIN. They are not encrypted\n* **Undo:** a deleted clip can come back for a few seconds\n\n### Typing\n* **Wrong language?** Change it and tap once, your last words are typed again with the right letters\n* **5/6** shows its result while you type, like other sums\n\n### Look\n* **First page:** your last clips and all tools in one place. Hold the button beside the microphone\n* **Your own button:** a tap on it opens the PC keys as before. Want the clipboard or the first page there? Tap the pencil on the first page and choose\n* **Your theme:** the pages have the background and key colors of your Gboard\n* **Icons** for cut, copy, paste and undo on the Edit page\n\n### More\n* **About:** the sign at the top of the settings page has the version, the Telegram channel and the chat\n* **10 new languages:** Arabic, Russian, Turkish, Spanish, Portuguese, Indonesian, Hindi, German, French and Chinese\n* **Report a problem:** the settings page writes a file you can send. Your clips and what you type are not in it\n\n",
+      "size": 460995,
+      "prerelease": false,
+      "sha256": "b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae"
+    }
+  ]
+}

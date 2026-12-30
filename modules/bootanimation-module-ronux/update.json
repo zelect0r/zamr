@@ -1,0 +1,16 @@
+{
+  "id": "bootanimation-module-ronux",
+  "timestamp": 1792245522,
+  "versions": [
+    {
+      "timestamp": 1792245522,
+      "version": "v1.3-stable",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.3-stable/bootanimation-module-v1.3-stable.zip",
+      "changelog": "\n# 📃 • CHANGELOG\n\n- WebUI is now stable\n- Applying a bootanimation is now atomic: the file is copied to a temporary file first and only replaces the current one once the copy succeeds, so a failed copy an no longer leave a corrupted bootanimation behind\n- Minor fixes and general logic improvements\n\n---\n\n## What's Changed\n* [refactor: general improvements #21](https://github.com/readonlynux/bootanimation-module/pull/21)\n\n**Full Changelog**: https://github.com/readonlynux/bootanimation-module/compare/v1.2.2-stable...v1.3-stable\n\n---\n",
+      "size": 13974,
+      "prerelease": false,
+      "sha256": "b46a83365d53a2a483c072d5b280398b8eb9d2dce0461c4d5a9fed0acd5f4600"
+    }
+  ]
+}

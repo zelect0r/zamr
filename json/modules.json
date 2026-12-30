@@ -23083,6 +23083,1153 @@
       "size": 12242729,
       "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/main/README.md",
       "support": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/issues"
+    },
+    {
+      "id": "meta-nomount",
+      "name": "NoMount Suite",
+      "version": "v1.4.2",
+      "versionCode": 104002,
+      "author": "Bouteillepleine",
+      "description": "Mountless module loading - hookless VFS + RRO, no overlayfs or tmpfs. 🫥",
+      "added": 1798626854,
+      "category": "Integrity",
+      "categories": [
+        "Integrity",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Bouteillepleine/NoMount-Suite",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Bouteillepleine/NoMount-Suite",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/meta-nomount/track.json",
+        "name": "meta-nomount"
+      },
+      "versions": [
+        {
+          "timestamp": 1798584723,
+          "version": "v1.4.2",
+          "versionCode": 104002,
+          "zipUrl": "https://github.com/Bouteillepleine/NoMount-Suite/releases/download/v1.4.2/00_NoMount-Module-v1.4.2.zip",
+          "changelog": "**v1.4.2 · engine v36 · 1.36.19 ([engine]: rebuilt kernel or the zip's engine module)**\n\n- [engine] updating or removing an app whose file a module replaces no longer damages the data partition\n- [engine] folders a module adds are numbered like their neighbours, and mounts inside them stay\n- [Suite] fewer false warnings, one finding per module\n- [Suite] new: `nomount why <package>` says what an app still sees; `nomount accept <id>` marks a warning as fine for you\n- [Suite] apps you hide with HMA are now concealed in the kernel too, without listing them in `uidconceal`\n- [Suite] files a module mounts over its own stay served after Reload\n- [Suite] clearer install log; no pause after the manager's safe mode\n- [WebUI] \"This is fine for me\" on warnings, \"Still finds root?\" under hidden apps, hide several apps at once\n- [WebUI] Reload and Take over say what they did; Status keeps showing what waits for a reboot\n- [WebUI] swipe between tabs, with an arrow at the edge you swipe from; the title bar stays; Back goes to Status first; findings in Chinese\n\n> One zip: it uses NoMount built into the kernel, or loads it as a module on GKI 5.10 to 6.18.\n\n```\na67b62c900b848e1e454d12e8e62990c562d2ccba3807c52941dde09c7ed7cd3  00_NoMount-Module-v1.4.2.zip\n```\n\nBuilt by https://github.com/Bouteillepleine/NoMount-Suite/actions/runs/52637365855 at 46cdd28884f0db433a3549a87aae53aec3ea83b0\n",
+          "size": 2766205,
+          "prerelease": false,
+          "sha256": "a67b62c900b848e1e454d12e8e62990c562d2ccba3807c52941dde09c7ed7cd3"
+        }
+      ]
+    },
+    {
+      "id": "meta-overlayfsx",
+      "name": "OverlayFS Enhanced",
+      "version": "1.4.0",
+      "versionCode": 14000,
+      "author": "RipperHybrid",
+      "description": "Next-Gen OverlayFS engine with real-time kernel inspection & native WebUI.",
+      "added": 1798626854,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/RipperHybrid/meta-overlayfsx",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/RipperHybrid/meta-overlayfsx",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/meta-overlayfsx/track.json",
+        "name": "meta-overlayfsx"
+      },
+      "versions": [
+        {
+          "timestamp": 1798088721,
+          "version": "1.4.0",
+          "versionCode": 14000,
+          "zipUrl": "https://github.com/RipperHybrid/Meta-Overlayfsx/releases/download/v1.4.0/Meta-Overlayfsx_v1.4.0_14000.zip",
+          "changelog": "Update Info\nReleased on: 24-12-2026 11:35 AM\n\nChangelog\n## v1.4.0 - Policy Engine, APatch Support & Friendly Deck WebUI\n\n### Breaking Changes\n\n- **State & Log Directory:** Logs and runtime state moved from `/data/adb/metamodule/overlayfsx.log` to `/data/adb/overlayfsx/`. Boot logs rotate under `/data/adb/overlayfsx/logs/` (newest 5 kept) and are tracked by `log=` in `module.prop`.\n- **Removed `post-fs-data.sh`:** Logs are no longer wiped on boot and rotate once per boot.\n- **Local Bundled Fonts:** The WebUI now uses bundled local Fredoka fonts instead of Google Fonts CDN.\n\n### New Features\n\n- **APatch Support:** Works on both KernelSU and APatch with automatic image SELinux context selection (`system_file` / `ksu_file`) and `post-mount.sh` double-run protection.\n- **Mount Policy Engine (`overlayfsx policy`):** Skip modules and control mount order (`auto` by name or `manual` priorities `1..9999`) from the WebUI or CLI.\n- **Mount Isolation & Verification:** Test-mounts modules individually when a combined mount fails, captures `dmesg` overlay lines on failure, tracks child-mount degradation, verifies mounts against `/proc/self/mountinfo`, and writes `/data/adb/overlayfsx/mount-result.json`.\n- **Journaled Boot Compaction & Swap Recovery:** Handles `/data/adb/overlayfsx/optimize` before mounting with read-only verification and rollback (`compact-image.journal`), plus swap recovery journals (`swap-*.journal`) for staged updates.\n- **On-Disk Size & Pending Status:** Settings displays allocated sparse disk size (`On-disk size`) and disables **Compact storage** once scheduled. Dashboard shows pending core updates and scheduled compaction (`Reboot needed`).\n\n### WebUI Redesign (Friendly Deck)\n\n- Replaced the glassmorphism theme and donut chart with the Friendly Deck layout, local Fredoka typography, large status tiles, and swipe navigation.\n- **Dashboard:** Status banner with pending update/compaction states, active/partial/failed/stored counts, storage progress bar, and partition bars.\n- **Modules:** Live per-file verification, overridden counts, planned vs live conflicts, child-mount fallbacks, mount errors, skip-mount warnings, and policy/priority details.\n- **Settings:** Policy editor with manual priority reordering and JSON copy, multi-boot log picker/viewer with raw copy, `On-disk size` reporting, locked compaction button, and core uninstall/restore.\n\n### Improvements\n\n- **Improved `inspect`:** Kept existing `/proc/mounts` inspection and conflict reporting, and added parallel `jwalk` scanning, live target file verification (size, mode, file type, mtime), `active`/`partial`/`failed`/`no_overlay` states, `mount_status`, `partition_states`, and `serde_json` output.\n- **Improved boot `module.prop` status:** Replaced shell JSON grepping with `overlayfsx inspect --desc` (`0`/`1` exit codes), added `Partial`/`Failed`/`Mount`/`Update` segments, and added an `EXIT` trap for early failures (`| Reboot to retry` only on non-zero exit).\n- **Improved staged module updates:** Replaced direct `rm -rf`/`mv` swaps with stale staging cleanup (from @rayrzy in #1) and atomic `_update.tmp`/`.old` staging (also worked on independently by @zwz211123 in #3), plus free-space checks, copy verification, SELinux mirroring, and `.replace` handling.\n- **Improved mount reliability:** Unified 3-attempt image mount and read-only verification retries with real `losetup`/`mount` error reporting across installer, boot, and uninstall scripts.\n- **Improved `post-mount.sh` and uninstall:** Resolved `ksud` and fixed the canonical `/data/adb/modules/meta-overlayfsx/mnt` path in `post-mount.sh`; added ID validation, staged suffix cleanup, fallback scanning, trace logging, and `/data/adb/overlayfsx` cleanup to uninstall.\n- **Improved WebUI logging:** Logs module, core, compaction, and policy actions alongside parsed boot logs, and preserves valid `log=` pointers on updates.\n\n### Contributors\n\n- @rayrzy - stale staging cleanup, temp-dir handling, and fixes referenced from #1.\n- @zwz211123 - issue report (#2) and parallel safe-staging, rollback, and optimization work in #3.\n",
+          "size": 902668,
+          "prerelease": false,
+          "sha256": "f344ed8d325edd8b5fc0d592054d77c67953e95a483f94ec4988764c9e85f862"
+        }
+      ]
+    },
+    {
+      "id": "meta-zeromount",
+      "name": "ZeroMount",
+      "version": "v2.0.216-dev",
+      "versionCode": 20216,
+      "author": "Enginex0",
+      "description": "Mountless module loading via VFS redirection with SUSFS integration. Supports OverlayFS and magic mount fallback. GHOST👻",
+      "added": 1798626854,
+      "category": "Integrity",
+      "categories": [
+        "Integrity",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Enginex0/zeromount",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Enginex0/zeromount",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/meta-zeromount/track.json",
+        "name": "meta-zeromount"
+      },
+      "versions": [
+        {
+          "timestamp": 1776213894,
+          "version": "v2.0.216-dev",
+          "versionCode": 20216,
+          "zipUrl": "https://github.com/Enginex0/zeromount/releases/download/v2.0.216-dev/zeromount-v2.0.216-dev.zip",
+          "changelog": "\n### Features\n\n**Mount Engine**\n- Replace BFS planner with SAR-aware partition-root resolver — one overlay per resolved partition, aligns mount IDs with partition boundaries to defeat stat-based detection\n- Handle >50 overlay layers via staging pyramid — intermediate read-only overlays on `/dev` prevent kernel layer limit failures (64 on older kernels, 128 on 5.10+)\n- Narrow-dir overlay deferral — dirs like `lib`, `lib64`, `fonts` force BFS descent; shallow files fall back to individual bind mounts, preventing overlay from masking GPU drivers and shared libs\n- Add `mount.exclude_hosts_modules` to skip modules containing `/system/etc/hosts` (prevents global DNS breakage, default: true)\n- Add `mount.module_blacklist` — CSV list of module IDs to exclude from scanning\n- Add `mount.ext4_image_size_mb` — override auto-calculated sparse image size (0 = auto, min 64MB)\n- Add `mount.restart_framework` — stop/start Android framework after mounting for modules that need it\n- Pre-mount script execution — run other modules' `post-fs-data.sh` before mount pipeline in metamodule mode so dynamically created files are visible to the scanner\n- Per-module overlay fallback to MagicMount — one bad overlay no longer takes all mounts down\n- VFS executor pre-injects directory rules for missing ancestor paths before leaf file rules\n- Reflink (FICLONE) copy for f2fs CoW acceleration during overlay staging\n\n**Stealth & Anti-Detection**\n- Migrate prop spoofing from persistent daemon to short-lived CLI calls via `resetprop-rs` — no persistent mmap handle visible to detection apps\n- Stealth property writes — no serial counter bump, no futex wake, no global serial broadcast\n- Count-preserving nuke operations for PIF-leaking and custom ROM properties with arena compaction\n- Defer all BRENE path hiding to boot-completed, matching real BRENE timing — paths and mounts aren't stable at post-fs-data\n- Bridge susfs4ksu multi-value fields: `hide_sus_mnts` 0/1/2 (off-after-boot), `emulate_vold_app_data` 0/1/2 (sus_path_loop), `skip_legit_mounts`, `hide_cusrom` levels 0-5, `sus_open_redirect.txt`, kstat JSON\n- Remove verified boot hash (`ro.boot.vbmeta.digest`) spoofing — conflicts with other root modules handling the same property\n\n**Module Management**\n- Auto-skip modules that perform their own mounts — heuristic scan of `post-fs-data.sh` and `service.sh` for mount/bind commands prevents double-mount conflicts\n- Hot install support for script-only modules via `MODULE_HOT_INSTALL_REQUEST=\"true\"` — activates without reboot\n- Module exclusions UI — checkbox list on Status tab with optimistic update and rollback\n- Stop calling other modules' post-fs-data scripts from metamount — trust KSU to handle script orchestration, preventing double-execution of non-idempotent modules\n\n**Safety & Recovery**\n- Unify boot guard into single bootcount with self-disable — one failed boot disables zeromount only, replacing the dual competing shell+Rust system\n- Disable SystemUI monitor by default — prevents false-positive recovery lockouts\n- Volume-key config preservation on reinstall — stash config on uninstall, 60s prompt to preserve or reset on upgrade\n- Atomic `module.prop` writes via tmp+rename to prevent corruption on OOM kill or watchdog timeout\n- Panic hook and mount-error handler surface crash context in KSU/APatch manager description field\n\n**WebUI**\n- Migrate shell execution layer from `kernelsu` to `kernelsu-alt` with proper stderr preservation\n- Browser locale detection with device-hint fallback via `__ZM_LOCALE_CODE__` injected at boot\n- Guard module whitelist — protect specific modules from bootloop recovery disabling\n- Complete internationalization across 36 locales (391 keys each) — activity log, capabilities, engine options, scenario descriptions all translated\n- Mode-positive status display — all 3 mount modes shown as equally functional; no false \"Degraded\" warnings for non-VFS users\n- Warn when MagicMount selected without SUSFS — contextual hint nudging toward OverlayFS\n- Module exclusions section — checkbox list to blacklist modules, `meta-zeromount` locked to prevent self-exclusion\n- Collapse Performance and Emoji toggles into collapsible \"More\" subgroup\n- Bootstrap ADB toggles from live Android state on every init, not stale cache\n- Drop Orange and Lime from accent color palette\n- Polish UI component styles across all tabs\n\n**Build & Deploy**\n- `--deploy` and `--reboot` flags for `package.sh` — push ZIP to device, install via ksud/apd, and reboot in one command\n- `--release`/`--debug` deploy profile selection\n\n### Bug Fixes\n\n- Fix vol-key timeout during install — `choose_config 0` blocked indefinitely over ADB since `getevent` has no stdin; now 60s timeout\n- Fix metamount.sh using hardcoded filename instead of iterated `$_pfd` variable for post-fs-data script paths\n- Harden input validation, error propagation, and boot script safety — 19 findings fixed across Rust core, WebUI, and shell scripts (path traversal rejection, shell interpolation sanitization, timeout restoration, stale artifact cleanup)\n- Wire overlay executor to partition-root resolver — SAR alias paths (`system/vendor/*`) now correctly map to the vendor partition overlay\n- Fix deploy script calling `su -c` which doesn't exist on KSU — call ksud/apd binaries directly\n- Stage `resetprop-rs` binary and `prop_table.sh` in ZIP packaging pipeline\n- Add missing `install_i18n.sh` and `install_func.sh` to SCRIPTS array — install was failing on device\n- Fix SELinux context in overlay mode — copies context from real system path instead of module source on `/data`\n- Clean up `skip_mount` flags from previous boots — prevents permanent module orphaning on Magisk\n- Hijack sweep no longer treats KSU bind mounts as rogue when they fall under ZeroMount-managed paths\n\n### Performance\n\n- Eliminate all root shell I/O from WebUI init — `service.sh` pre-generates `zm-init.js` at boot containing the `webui-init` JSON blob, system accent color, and all 36 locale bundles; WebUI loads data synchronously at parse time, cutting 5+ shell round-trips (200-500ms each) on every open\n\n### Refactors\n\n- Remove unused `notify_module_mounted` trait method and all impls — notification handled entirely from shell\n- Switch WebUI packaging from npm to pnpm to match lockfile\n\n### CI/CD\n\n- Full release pipeline — build all 4 ABIs (debug+release), build WebUI and axon from source, package ZIPs, extract changelog, publish GitHub release with both ZIPs attached\n- Switch build triggers to manual dispatch only — no unnecessary CI on every push\n\n### Documentation\n\n- Rewrite README body — concise grouped features, orchestration pipeline overview, mount strategy comparison table, dual Telegram links (group + channel)\n\n### Dependencies\n\n- Bump resetprop-rs to v0.2.1 — corrupt data hardening, futex wake, per-process prop isolation, persistent property support, protobuf bounds checks\n- Upgrade resetprop-rs to v0.4.0 — stealth writes, nuke operations, arena compaction\n- Switch resetprop to remote git dependency (no local submodule checkout required)\n\n",
+          "size": 44400088,
+          "prerelease": false,
+          "sha256": "12f9fde9edde5317b86e3672b4b20981eaa16581d8e736ef781b7a628b1bd30f"
+        }
+      ]
+    },
+    {
+      "id": "skyward_helper",
+      "name": "Skyward Recovery 助手",
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "author": "fenta4333",
+      "description": "通过 KernelSU / SukiSU / APatch / Magisk WebUI 管理与安装 Skyward Recovery（支持在线套件本机修补、直链/本地刷入、管理器列表 updateJson 云端更新检测、BCB 指令与主题管理）。警告：涉及 vendor_boot/recovery 分区刷写，使用前请务必阅读风险与救砖说明。",
+      "added": 1798626854,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/fenta4333/skyward_helper",
+      "license": "AGPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/fenta4333/skyward_helper",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/skyward_helper/track.json",
+        "name": "skyward_helper"
+      },
+      "versions": [
+        {
+          "timestamp": 1797938700,
+          "version": "v1.3.1",
+          "versionCode": 131,
+          "zipUrl": "https://github.com/fenta4333/skyward_helper/releases/download/v1.3.1/skyward-ksu-helper.zip",
+          "changelog": "# 更新日志 (Changelog)\n\n## v1.3.1\n- **备份目录与修补镜像目录分离**：原始分区备份保留在 `/sdcard/Download/SkywardBackups`，本机修补后导出与系统分享默认存入独立目录 `/sdcard/Download/SkywardPatched`，避免原厂备份与修补镜像混杂。\n\n## v1.3.0\n- **修补镜像保存与系统分享**：本机在线修补完成后，支持用户自由选择内部存储目录（或自定义路径）导出保存修补后的 `.img` 镜像，并支持一键调用 Android 系统分享面板将镜像分享至微信、QQ 等应用。\n\n## v1.2.9\n- **WebUI 快速重启新增「进 BROM」**：替换/替代面向高通 EDL 的入口，在 WebUI「快速重启」面板与 `skyward-helper.sh` 中新增 `reboot brom` 支持，适配联发科 BROM 深刷场景。\n\n## v1.2.8\n- **兼容 KernelSU / SukiSU Nova 不可变 Release 规范**：基于开启 Release immutability 后的仓库重新发布 `v1.2.8`，并同步明确实机验证机型为 **一加 6 尊享版 (`PMB110` / `OP64D7L1`)**。\n\n## v1.2.7\n- **新增管理器列表云端更新 (`updateJson`)**：接入 GitHub `updateJson` 与 `module.json` 元数据，支持在 KernelSU / SukiSU Nova / KernelSU Next / APatch / Magisk 模块列表中直接检测云端新版本并更新。\n- **完善风险声明、机型适配列表与救砖指南**：在 `README.md` 与 `module.prop` 中补充严格的分区刷写风险提示、已适配机型明细及 Fastboot / `mtkclient` / 9008 救砖步骤。\n\n## v1.2.6\n- **WebUI 更新控制交还用户**：新增「手动检测并更新模块」按钮，自动更新开关默认关闭，仅在用户主动开启后才自动执行更新。\n- **OP64D7L1 低亮度发紫修复（v1.2.3 套件）**：修正 OLED 低亮度伽马与最小背光映射，解决低亮度发紫问题；兼容 `OP64D7L1` ColorOS `17.2.200` 与 `17.2.300`。\n",
+          "size": 1972032,
+          "prerelease": false,
+          "sha256": "dbb5d8487ca5c787533c8a5fb2b5a79e8eff6535c1d99f1623e86e4417be42c3"
+        }
+      ]
+    },
+    {
+      "id": "auditpatch",
+      "name": "Audit Patch",
+      "version": "v1.2.0 (18-014691d-release)",
+      "versionCode": 18,
+      "author": "silvzr",
+      "description": "Replace sensitive context in audit log.",
+      "added": 1798626854,
+      "category": "Integrity",
+      "categories": [
+        "Integrity",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/silvzr/AuditPatch",
+      "license": "Unknown",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/silvzr/AuditPatch",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/auditpatch/track.json",
+        "name": "auditpatch"
+      },
+      "versions": [
+        {
+          "timestamp": 1777557961,
+          "version": "v1.2.0 (18-014691d-release)",
+          "versionCode": 18,
+          "zipUrl": "https://github.com/silvzr/AuditPatch/releases/download/v1.2.0/Audit-Patch-v1.2.0-18-014691d-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/silvzr/AuditPatch/compare/v1.1.3...v1.2.0",
+          "size": 400827,
+          "prerelease": false,
+          "sha256": "5938422de775472b34492c379bbbba763199d9b909e85a48e1c746304771851b"
+        }
+      ]
+    },
+    {
+      "id": "dirtysepbypass",
+      "name": "DirtySepolicy Bypass",
+      "version": "v3.0.0",
+      "versionCode": 30000,
+      "author": "flipphoneguy",
+      "description": "Defeats all versions of DirtySepolicy up to v2.2. Intercepts /sys/fs/selinux/access, /status, /context and /proc/*/attr/* to hide framework types, mask allow rules, and fix seqno/policyload counters.",
+      "added": 1798626854,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
+      "license": "Apache-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/dirtysepbypass/track.json",
+        "name": "dirtysepbypass"
+      },
+      "versions": [
+        {
+          "timestamp": 1780184128,
+          "version": "v3.0.0",
+          "versionCode": 30000,
+          "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass.zip",
+          "changelog": "## What's New\r\n\r\nFully defeats DirtySepolicy v2.2, which rewrote its detection to bypass libselinux entirely and query the kernel's SELinux filesystem directly.\r\n\r\n### New interception layer\r\n\r\n- **`/sys/fs/selinux/access`** — intercepts write+read to mask framework allow rules from kernel access vector decisions, and rewrites `seqno` to 1 to defeat the new `avdSeqNo` policy-reload detection\r\n- **`/sys/fs/selinux/status`** — patches `sequence` and `policyload` fields to clean-boot values (kernel-version-aware: < 6.10 vs >= 6.10)\r\n- **`read` + `pread64` hooks** — new hooks to intercept and modify kernel responses in-flight\r\n- **Numeric resolution via sysfs** — resolves class/perm IDs by reading `/sys/fs/selinux/class/` directly, no longer depends on libselinux symbols\r\n\r\n### Robustness\r\n\r\n- Handles fd reuse when `close()` bypasses PLT hooks (common on some Android versions)\r\n- Covers additional selinuxfs query files (`create`, `member`, `relabel`, `user`, `validatetrans`) that could be used for future context-existence probing\r\n- Matches `/proc/*/attr/*` broadly (covers `thread-self`, explicit PIDs, all attr files)\r\n- Supports both `/sys/fs/selinux/` and legacy `/selinux/` mount points\r\n- Libselinux API hooks retained as defense-in-depth for older detectors\r\n\r\n### Install\r\n\r\nFlash `dirtysepbypass.zip` via Magisk app or:\r\n```sh\r\nsu -c \"magisk --install-module /sdcard/dirtysepbypass.zip\"\r\nsu -c reboot\r\n```\r\n",
+          "size": 11133,
+          "prerelease": false,
+          "sha256": "0b026e67178c5202dedbf9ee23d3aa039471e131ed1c7cf6d7b2a8b3faa19ca1"
+        }
+      ]
+    },
+    {
+      "id": "fgetpriority",
+      "name": "fgetpriority",
+      "version": "v0.0.4",
+      "versionCode": 4,
+      "author": "aerath-stuff",
+      "description": "A kernel module to hide some syscall results.",
+      "added": 1798626854,
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/aerath-stuff/fgetpriority",
+      "license": "GPL-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/aerath-stuff/fgetpriority",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/fgetpriority/track.json",
+        "name": "fgetpriority"
+      },
+      "versions": [
+        {
+          "timestamp": 1793860256,
+          "version": "v0.0.4",
+          "versionCode": 4,
+          "zipUrl": "https://github.com/aerath-stuff/fgetpriority/releases/download/v0.0.4/fgetpriority_v0.0.4.zip",
+          "changelog": "Bump module version\n\nThis update aims to fix the init issues",
+          "size": 55209,
+          "prerelease": false,
+          "sha256": "a91bf33c9c2d149d72442473957530939cc6100bc20142f574574bbe0c2f01bb"
+        }
+      ]
+    },
+    {
+      "id": "zygisk_iohide",
+      "name": "I/O Hide (kprobe, no-mount)",
+      "version": "v3.2.0",
+      "versionCode": 32,
+      "author": "ymceric1",
+      "description": "无挂载 eBPF kprobe 版 /proc/self/io 隐藏：优先 BTF 主路径（task_struct 偏移）；无 /sys/kernel/btf/vmlinux 时自动回退 seq_printf 捕获。不挂载 system，不使用 Zygisk/seccomp/SIGSYS/memfd；需 root 与 kprobe PMU。感谢原版 zygisk_iohide 作者 JeTeeZnTmax。License: GPL-3.0.",
+      "added": 1798626854,
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/ymceric1/zygisk_iohide",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/ymceric1/zygisk_iohide",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/zygisk_iohide/track.json",
+        "name": "zygisk_iohide"
+      },
+      "versions": [
+        {
+          "timestamp": 1797756429,
+          "version": "v3.2.0",
+          "versionCode": 32,
+          "zipUrl": "https://github.com/ymceric1/zygisk_iohide/releases/download/v3.2.0/zygisk_iohide-v3.2.0.zip",
+          "changelog": "## zygisk_iohide v3.2.0\n\nKeeps version v3.2.0 and the no-mount layout.\n\n- **Primary path (BTF available):** reads real I/O accounting through `task_struct` offsets resolved from `/sys/kernel/btf/vmlinux`\n- **Fallback path (BTF unavailable):** captures the seven `/proc/self/io` counters via `kprobe/seq_printf`; the fallback probe is not attached when BTF primary mode is active\n- `kretprobe/seq_read` rewrites the returned text in place\n- No system mount, Zygisk injection, seccomp, SIGSYS, memfd, or userspace hooks\n- GPL-3.0; thanks to original author MONTAGEM JeTeeZnTmax\n\n### Assets\n- `zygisk_iohide-v3.2.0.zip` — module package\n- `zygisk_iohide-v3.2.0-source.zip` — source package\n\n### Requirements\narm64 root device (Magisk / KernelSU / APatch); kernel BPF syscall, kprobes/kprobe perf events, and SELinux permission for `bpf`/`perf_event` where applicable. BTF is optional; the fallback additionally requires an out-of-line `seq_printf` symbol.",
+          "size": 368991,
+          "prerelease": false,
+          "sha256": "374fc347b8af762d6ef944c227352ada68c8672b9714124fd52d5556cc1cde67"
+        }
+      ]
+    },
+    {
+      "id": "tosya",
+      "name": "Tosya",
+      "version": "v0.8.0-10225",
+      "versionCode": 10225,
+      "author": "Rouyashiki",
+      "description": "Kernel-level app hiding companion for Hide My Applist (HMA / HMA-OSS)",
+      "added": 1798626854,
+      "category": "Root Hide",
+      "categories": [
+        "Root Hide",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Rouyashiki/Tosya",
+      "license": "GPL-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Rouyashiki/Tosya",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/tosya/track.json",
+        "name": "tosya"
+      },
+      "versions": [
+        {
+          "timestamp": 1798364171,
+          "version": "v0.8.0-10225",
+          "versionCode": 10225,
+          "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52095424884/Tosya-v0.8.0-10225-all-kmi-arm64.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10225`\n- Version code: `10225`\n- Ref: `main`\n- Commit: `7e965ce3d737433b1a63b55e566d3a3597459524`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52095424884\n",
+          "size": 2024022,
+          "prerelease": false,
+          "sha256": "4ca75ffab2d0f55155f3eacd8735cd82439e7ab65d745b976ccf586887a7d3de"
+        }
+      ]
+    },
+    {
+      "id": "treat_wheel",
+      "name": "Treat Wheel",
+      "version": "v0.0.11",
+      "versionCode": 11,
+      "author": "PerformanC",
+      "description": "The wheel to reinvent the new light.",
+      "added": 1798626854,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
+      "license": "AGPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/treat_wheel/track.json",
+        "name": "treat_wheel"
+      },
+      "versions": [
+        {
+          "timestamp": 1790005576,
+          "version": "v0.0.11",
+          "versionCode": 11,
+          "zipUrl": "https://github.com/PerformanC/Treat-Wheel-Zygisk/releases/download/0.0.11/TreatWheel.zip",
+          "changelog": "### Removed\r\n\r\n- f48fd388ff74859b2deeb5ec82d8792b446076b7 unused module states from WebUI\r\n\r\n### Fixed\r\n\r\n- bac9dc238f0e6845caee0cc0885f9023c60ce657 `tw_icon_state` not defined\r\n- 7b601c9c1b337bb75d9b5d076db1419744080cab `zh_CN.json` file syntax\r\n- 0ba665e931f5b513d31dae13a8d8565eed3cc4c8 errors while compiling\r\n- 80e87fea8dbfe04ba3d93ace088ac7141d29c18d file descriptor gap\r\n- d3291e8b97bcf77fc1c0670c55098f8dafc38a06 uninitialized memory access\r\n- c868c7b1c985ba2b50bee468ce35255a4fc8c931 `DIR` resource leak\r\n- 698f8948d89185bbd91b1c33b5a2d4c64d01b26d infinite loop in Font Loading feature\r\n- 749bc11550cd15674ac92c95e776195a73d2072e `process_name` memory leak in RVU\r\n- 077c3779aa714bffe866c20176b9b22f32ad3f99 `performed_hiding` with garbage memory\r\n- 05d30233241576a36958bda2a0c1eacc010fba27 integer underflow in state tracking\r\n- 3445f355bca61cbe014dfc68d16ce478440f3c3a `FILE` resource leak\r\n- af059ad1c3d92960cde11b5076731f950db00418 symtab size inconsistency returned by 2 functions\r\n- 23cd2bb6bd8f995921e6d59614e27e7610003a66 handling NULL/malformed node list\r\n- f1f55259b1a1d47a0e0aef6800f673d773655e01 Maps Hiding never taking effect\r\n- d3885ec6341074c3b6af3aa747c95d73478758a3 treat `array_` as raw bytes\r\n- 26d5f4d2bdb672b1715ab1d891908113effb86ea Zygote Mountinfo Leak Hiding not properly resetting\r\n\r\n### Updated\r\n\r\n- bcb8f29491b1d64116174c28f606c937afadb374 version to `0.0.11`\r\n\r\n### Added\r\n\r\n- 055cee1fcf9c7f8e519e8e156dbaf50163d5432d Contributor Assistant\r\n- a73a094260329704ea22fb813a99042149396826 bug and feature request templates\r\n- 5ed9dc59781fc7e21c747ff095418999c99b1035 Russian translation\r\n- 15a80129c3b1d3f491bb51be694f59ae8e440519 German translation\r\n- 036cb08309320e17932acac4953aba9e263caf35 Ukrainian translation\r\n- d60002fd4a807f76351353444b6f93b3143e6cef `analyze` target\r\n- 2e24b0f965b687c811f87d293360934cd834aaa1 `g_atexit_lock` handling\r\n\r\n### Improved\r\n\r\n- c2591e3dfaf49fc84b89d527d74dc732f05b333a Zygote Mountinfo Leak Hiding performance\r\n- f2a8bd4cc79a224ac5e4fe0c3403e8653ad0d312 `symtabs_` memory allocation efficiency\r\n- d239bba7db19b8f2e638ae3eea0918170bcc84d5 `Makefile` compatibility\r\n- 5438368d6563fae221bf7083fd5d0be128416f5d unlock mutex before `read`\r\n- 533d555291ffbfc6116e226221eafec2523b9e82 support `D1` and `C1` symbol\r\n\r\n## Full Changelog\r\n\r\nThe [full changelog of this release can be seen here](https://github.com/PerformanC/Treat-Wheel-Zygisk/compare/0.0.10...0.0.11)\r\n",
+          "size": 233358,
+          "prerelease": false,
+          "sha256": "f2f26bc3af8ae0c8bd208070b1042716aba95c65b279c683dd68813ee51cc0a7"
+        }
+      ]
+    },
+    {
+      "id": "komodo_beta_props",
+      "name": "Pixel 9 Pro XL (KOMODO_BETA) Props",
+      "version": "2026-12-05",
+      "versionCode": 261205,
+      "author": "Elcapitanoe",
+      "description": "Spoof your device props to KOMODO_BETA [DP21.261204.009] (Dec 2026)",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Elcapitanoe/Komodo-Build-Prop",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Elcapitanoe/Komodo-Build-Prop",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/komodo_beta_props/track.json",
+        "name": "komodo_beta_props"
+      },
+      "versions": [
+        {
+          "timestamp": 1797570225,
+          "version": "2026-12-05",
+          "versionCode": 261205,
+          "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1218/Komodo_beta_DP21.261204.009.zip",
+          "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP21.261204.009.zip`\n- Build Description: `komodo_beta-user DEV DP21.261204.009 17239458 release-keys`\n- File hash (SHA256): `10ef0e23d578d97329d35df2a82442c52515d9ab35d8d4868c41d10378c72204`\n\n",
+          "size": 71508,
+          "prerelease": false,
+          "sha256": "10ef0e23d578d97329d35df2a82442c52515d9ab35d8d4868c41d10378c72204"
+        }
+      ]
+    },
+    {
+      "id": "susfs_studio",
+      "name": "SUSFS Studio",
+      "version": "1.2.0",
+      "versionCode": 10200,
+      "author": "LyraVoid",
+      "description": "Independent SUSFS diagnostics and configuration manager for KSU",
+      "added": 1798626854,
+      "category": "KernelSU",
+      "categories": [
+        "KernelSU",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/LyraVoid/SUSFS-Studio",
+      "license": "AGPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/LyraVoid/SUSFS-Studio",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/susfs_studio/track.json",
+        "name": "susfs_studio"
+      },
+      "versions": [
+        {
+          "timestamp": 1796033111,
+          "version": "1.2.0",
+          "versionCode": 10200,
+          "zipUrl": "https://github.com/LyraVoid/SUSFS-Studio/releases/download/v1.2.0/susfs-studio-1.2.0-arm64.zip",
+          "changelog": "SUSFS Studio 1.2.0 restores dynamic kstat full clone for devices with built-in SUSFS. Existing Studio archives can be used as-is.\n\n## Highlights\n\n- **Built-in SUSFS** — Studio captures the full-clone rule before mounting and retargets it after mounting through the kernel control ABI. The kernel retains the recorded link count and reads the file size again when retargeting.\n- **LKM** — full clone continues to use the dedicated writable kstat proc control. Ordinary dynamic and static kstat are unchanged.\n- **Existing rules** — with automatic application enabled, reboot after upgrading so Studio can run both mount phases. Applying from an already mounted session cannot recreate the pre-mount snapshot.\n\n## Installation\n\nInstall `susfs-studio-1.2.0-arm64.zip` through a compatible root manager and follow its activation instructions. Studio requires Android arm64, an existing SUSFS provider, and a manager with module WebUI support.\n\n## Verification\n\nRelease CI passed native and WebUI checks, browser tests, packaging, and the Android arm64 build. The built-in GKI reboot path was covered by source review and regression tests; the full reboot sequence was not verified on a physical device for this release.\n\nDownload the ZIP and its `.bundle` to verify the Sigstore signature:\n\n```bash\ncosign verify-blob \\\n  --bundle susfs-studio-1.2.0-arm64.zip.bundle \\\n  --certificate-identity https://github.com/LyraVoid/SUSFS-Studio/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  susfs-studio-1.2.0-arm64.zip\n```\n\n`SHA256SUMS` and its signature bundle are also attached. [Full changelog](https://github.com/LyraVoid/SUSFS-Studio/compare/v1.1.0...v1.2.0)\n\n---\n\n## 简体中文\n\nSUSFS Studio 1.2.0 恢复了内置 SUSFS 的动态 kstat 完整克隆。已有 Studio 归档可以直接沿用。\n\n### 更新要点\n\n- **内置 SUSFS**：挂载前采集完整克隆规则，挂载后通过内核接口重新绑定目标。内核保留记录的链接数，重新绑定时会再读取一次文件大小。\n- **LKM**：完整克隆继续使用专用的可写 kstat proc 接口。普通动态 kstat 和静态 kstat 的行为不变。\n- **已有规则**：如果已启用自动应用，更新后重启即可让 Studio 跑完挂载前后两个阶段。挂载后手动应用无法补采挂载前快照。\n\n### 安装\n\n通过兼容的 Root 管理器安装 `susfs-studio-1.2.0-arm64.zip`，并按管理器提示使模块生效。设备需为 Android arm64、已提供 SUSFS，且管理器需支持模块 WebUI。\n\n### 验证\n\n发布 CI 已通过原生和 WebUI 检查、浏览器测试、打包及 Android arm64 构建。内置 GKI 路径已通过源码核对和回归测试，本版尚未在真机上复测完整的重启流程。发布附件含 Sigstore 签名和 SHA-256 校验和，验证命令见上方。[完整变更](https://github.com/LyraVoid/SUSFS-Studio/compare/v1.1.0...v1.2.0)\n",
+          "size": 6896165,
+          "prerelease": false,
+          "sha256": "9b4aecc977d6efd380dbf9e5ca4b2ee2e4babd29274f409ccc8038daa9d01d0a"
+        }
+      ]
+    },
+    {
+      "id": "susfs_lkm_loader",
+      "name": "SUSFS LKM Loader",
+      "version": "ver2.3.0",
+      "versionCode": 13,
+      "author": "matsuzaka-yuki",
+      "description": "KernelSU-compatible SUSFS loader with automatic selection across 8 upstream arm64 KMIs (5.10-6.18). No rule management. Reboot required.",
+      "added": 1798626854,
+      "category": "KernelSU",
+      "categories": [
+        "KernelSU",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/matsuzaka-yuki/susfs-lkm-module",
+      "license": "GPL-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/matsuzaka-yuki/susfs-lkm-module",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/susfs_lkm_loader/track.json",
+        "name": "susfs_lkm_loader"
+      },
+      "versions": [
+        {
+          "timestamp": 1795824666,
+          "version": "ver2.3.0",
+          "versionCode": 13,
+          "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/ver2.3.0/susfs-lkm-module-ver2.3.0-arm64-multi-kmi.zip",
+          "changelog": "Tracks upstream LKM release [ver2.3.0](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/ver2.3.0). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+          "size": 18369195,
+          "prerelease": false,
+          "sha256": "521bf74e51469f415cc8b6b2022b62fe41005bde21a01507552220ea33f8f843"
+        }
+      ]
+    },
+    {
+      "id": "onyxzygisk",
+      "name": "OnyxZygisk",
+      "version": "v1.09",
+      "versionCode": 399,
+      "author": "OnyxZygisk",
+      "description": "🧬 ptrace-powered Zygisk runtime · Root-agnostic · WebUI · FN modules · Hot-plug · Mount isolation",
+      "added": 1798626854,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
+      "license": "AGPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/OnyxZygisk/OnyxZygisk",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/onyxzygisk/track.json",
+        "name": "onyxzygisk"
+      },
+      "versions": [
+        {
+          "timestamp": 1789991106,
+          "version": "v1.09",
+          "versionCode": 399,
+          "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.09/OnyxZygisk-v1.09-399-820b68b-release.zip",
+          "changelog": "## OnyxZygisk v1.09\n\n### Changes\n\n- **WebUI rebuilt from scratch on React 19 + Vite + Tailwind CSS 4**, replacing the Vue 3 frontend. The new design system is strictly monochrome: hierarchy comes from type size, weight, hairlines, surface level and spacing, never from hue.\n- Five tabs, each one tap away: **Status / Modules / FN / Logs / Settings**.\n- The Status tab now leads the runtime section with one plain word — Working / Stopped / Checking / Installed, not running / Unknown — with the raw monitor rows underneath as the evidence. A partially healthy system reads as exactly that instead of collapsing into one coloured badge.\n- New interface-scale setting, and the module authors are credited in the About section.\n- Added three build-time guards that scan the compiled output rather than the sources: no chromatic value can reach the stylesheet; every i18n key the sources use exists in `en.xml`; and the development bridge cannot reach a release bundle.\n- Added Playwright behaviour and axe accessibility suites (light, dark and amoled), replacing Vitest. Biome replaces ESLint + Prettier.\n- **Fixed the released `versionCode`**: the android job cloned shallowly, so `git rev-list HEAD --count` returned 1 and every archive shipped `versionCode=4` — the v1.08 asset is literally named `OnyxZygisk-v1.08-4-ebae065-release.zip`. Root managers compare that value to decide whether an update is newer, so a release cut without the fix would have carried the same number as v1.08 and never been offered as an update. This release reports **399**.\n- Fixed the android job aborting before compilation on the SDK package Google removed, by moving to `android-actions/setup-android@v4`.\n- Fixed a `webuiBuild` input that declared `package-lock.json` while the project uses pnpm; Gradle validates declared inputs before running a task, so the module zip build would have failed.\n\n### Verification\n\n- Android release package built successfully for arm64-v8a, armeabi-v7a, x86, and x86_64 — `versionCode=399`, `commitHash=820b68b`.\n- Zig core tests: 15 passed.\n- WebUI unit guards: 37 passed (monochrome, i18n coverage, release bundle).\n- WebUI behaviour and accessibility: 53 specs passed, including axe in light, dark and amoled.\n- Biome check clean across 42 files; `tsc --noEmit` clean.\n",
+          "size": 4070203,
+          "prerelease": false,
+          "sha256": "76fc0ed44186a628d3816a2830320e234ed62e1aa962be99bc1bf224f5505de7"
+        }
+      ]
+    },
+    {
+      "id": "zloader_core",
+      "name": "z-loader",
+      "version": "v0.6.4-129-d53c7-release",
+      "versionCode": 604,
+      "author": "wangxin3531",
+      "description": "eBPF-based Zygote process injection framework (no ZygiskNext/ReZygisk required)",
+      "added": 1798626854,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/wangxin3531/ZLoader-Vega",
+      "license": "Unknown",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/wangxin3531/ZLoader-Vega",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/zloader_core/track.json",
+        "name": "zloader_core"
+      },
+      "versions": [
+        {
+          "timestamp": 1798479140,
+          "version": "v0.6.4-129-d53c7-release",
+          "versionCode": 604,
+          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.4-129-d53c7-release/ZLoader-Vega-v0.6.4-129-d53c7-release.zip",
+          "changelog": "## ZLoader-Vega v0.6.4-129-d53c7-release\n\n> **⚠️ 使用建议**：从 `v0.6.4-129` 开始，建议在 Root 管理器（KernelSU / SukiSU / FinaSU 等）中关闭自带的「默认卸载模块（Umount Modules）」功能，改由 ZLoader 全权接管全局卸载；可避免双重卸载引发的时序冲突与不必要异常，卸载策略在 ZLoader WebUI「工具 → 卸载配置」中统一管理。\n>\n> **⚠️ Recommendation**: Starting from `v0.6.4-129`, disable the built-in \"Umount Modules\" option in your Root Manager (KernelSU / SukiSU / FinaSU, etc.) and let ZLoader take full control of global umounting; this avoids double-umount timing conflicts and unexpected errors. Manage the policy in ZLoader WebUI (*Tools → Umount Configuration*).\n\n### 中文版 Release Notes\n\n#### ⚠️ 使用建议\n- **从本版本开始，建议关闭 Root 管理器（KSU / SukiSU / FinaSU）自带的「默认卸载模块」开关**，交由 ZLoader 统一接管卸载与环境隔离，减少双重卸载冲突。\n\n#### ✨ 核心优化\n1. **隐蔽性与去特征化加固**\n   - **受控载荷目录**：`/dev` 载荷目录迁至 `/dev/.zloader/lsposed`（统一 `0711`、`1000:0`、`u:object_r:system_file:s0`），普通 App 无法遍历目录，同时继续保持 **0 `sepolicy.rule`**。\n   - **Unix 套接字去特征**：scope 同步、companion broker 及 legacy 回退套接字统一改绑至中性路径 `/dev/.d/s`、`/dev/.d/b`、`/dev/.d/c`，消除 `/proc/net/unix` 中的 `zloader` / `lsposed` / `scope.sock` / `companion` / `/data/adb` 明文特征（保留兼容符号链接）。\n   - **隔离进程零接触**：新增 `isolatedProcess` / `app_zygote`（UID 90000–99999）前置过滤，在 `mmap`/`memfd`/`ptrace` 之前直接放行；native exec 的 ZN 模块改由 `memfd` + `ZLB_BOOT_CFG` 预初始化注入。\n2. **零空转事件驱动与跨内核兼容**\n   - 移除 debugfs 15 秒周期 sleep 轮询，全面切换为事件驱动巡检（zygote 启动 / 注入 / `RequireUmount` / 软重载触发）+ `epoll` / `inotify` 监听，空闲待机零周期唤醒。\n   - 新增 `probe_runtime_env` 跨内核分级（GKI 5.x / 6.x / fallback）与 `audit_sepolicy_clean` 自检。\n3. **运维与诊断能力增强**\n   - 新增 50 条容量实时事件环（`recent_events.jsonl`），覆盖注入、隔离、debugfs 清理与熔断记录。\n   - 新增 CLI/WebUI 能力：Scope Dry-Run 模拟判定（`--dry-run <uid> <pkg>`）、单模块热启停、一键清理 debugfs、一键清熔断、单文件 JSON 配置备份与原子恢复。\n4. **WebUI 全面重构**\n   - 新增 **Fluent / Glasmio / Material / MIUIX** 四套结构级主题，支持四语言同步。\n   - 新增可展开的「健康体检中心」、全屏实时事件流（支持五类筛选）、卸载配置合并卡，以及 KSU / SukiSU / FinaSU 卸载全权接管引导提示。\n\n#### 🐛 关键修复\n1. **寄生管理器与掉权访问修复**：将 `/dev/.zloader` 与 `/dev/.zloader/lsposed` 权限统一修正为 `0711` 并补齐父目录 `system_file` 标签，配合 `FLAG_CACHE_READY` 缓存，彻底解决 `com.android.shell`（UID 2000）及掉权后作用域 App 无法穿越读取载荷、冷重启寄生管理器打不开的问题。\n2. **`boot_guard` 误杀与启动健壮性**：修复开机完成后 `boot_guard.cnt` 未清零导致的误触发问题（支持原子清零）；`env_probe.json` 改为原子落盘，对探测与镜像阶段非零返回显式容错，确保 `--supervise` 稳定拉起。\n3. **Scene 后挂 debugfs/tracefs 竞争修复**：在 `RequireUmount` 入口联动隔离非标 `/dev/*` debugfs/tracefs（先 `MS_PRIVATE` 再 `MNT_DETACH`），解决后挂模块导致的时序漏网问题。\n4. **全局卸载排除名单净化**：彻底解耦 `umount_scope.list` 与 `umount_exclude.list`，切换卸载模式或保存作用域不再误写入排除名单，并新增「清空排除名单」一键热重载。\n5. **私有 ELF 加载稳定性收口**：在保留受控路径与 native ZN `memfd` 注入的同时，恢复符号解析（`dlvsym`/`dlsym`）与系统 linker 安全回退链路，消除 `MissingSymbol` 回归，确保需要 Zygisk 支持的模块稳定激活。\n6. **WebUI 实机缺陷修复**：修复 Glasmio 下拉菜单穿模、风格描述截断、健康自检模块计数异常、作用域页全局卸载三态徽章不同步，以及兼容层诊断事件行文字截断问题。\n\n---\n\n### English Release Notes\n\n#### ⚠️ Recommendation\n- **Starting from `v0.6.4-129`, it is recommended to disable the built-in \"Umount Modules\" option in your Root Manager (KernelSU / SukiSU / FinaSU, etc.)** and let ZLoader take full control of global umounting. This avoids double-umount timing conflicts and allows unified management via ZLoader WebUI (*Tools → Umount Configuration*).\n\n#### ✨ Key Improvements\n1. **Stealth & Artifact Hardening**\n   - **Controlled Payload Directory**: Relocated `/dev` payload directory to `/dev/.zloader/lsposed` (unified `0711`, `1000:0`, `u:object_r:system_file:s0`), blocking directory listing by untrusted apps while maintaining **0 `sepolicy.rule`**.\n   - **Anonymized Unix Sockets**: Rebound scope sync, companion broker, and legacy fallback sockets to neutral paths (`/dev/.d/s`, `/dev/.d/b`, `/dev/.d/c`), eliminating `zloader`, `lsposed`, `scope.sock`, `companion`, and `/data/adb` plaintext strings from `/proc/net/unix` (compatibility symlink preserved).\n   - **Zero-Touch Isolated Processes**: Added early filtering for `isolatedProcess` / `app_zygote` (UID 90000–99999) prior to `mmap`/`memfd`/`ptrace`; native-exec ZN modules now inject via `memfd` + `ZLB_BOOT_CFG` pre-init.\n2. **Zero-Polling Event-Driven Architecture & Cross-Kernel Support**\n   - Removed the 15-second periodic sleep polling for debugfs, switching fully to event-driven checks (zygote startup / injection / `RequireUmount` / soft reload) + `epoll` / `inotify` with zero idle wakeups.\n   - Added `probe_runtime_env` cross-kernel tiering (GKI 5.x / 6.x / fallback) and `audit_sepolicy_clean` self-audit.\n3. **Operations & Diagnostics**\n   - Added a 50-entry real-time event ring buffer (`recent_events.jsonl`) covering injection, quarantine, debugfs cleanup, and circuit-breaker events.\n   - Added CLI/WebUI tools: Scope Dry-Run (`--dry-run <uid> <pkg>`), per-module hot toggle, one-tap debugfs cleanup, circuit-breaker reset, and single-file JSON config backup/atomic restore.\n4. **WebUI Overhaul**\n   - Added 4 structural themes (**Fluent / Glasmio / Material / MIUIX**) with 4-language parity.\n   - Added expandable Health Check Center, full-screen live event stream with 5-category filters, unified Umount Configuration card, and Root Manager umount takeover guidance.\n\n#### 🐛 Bug Fixes\n1. **Parasitic Manager & Dropped-Privilege Access**: Fixed `/dev/.zloader` and `/dev/.zloader/lsposed` permissions to `0711` with `system_file` context on the parent directory (paired with `FLAG_CACHE_READY`), resolving failures where `com.android.shell` (UID 2000) and scoped apps couldn't traverse payload paths after cold reboot.\n2. **`boot_guard` False Triggers & Boot Robustness**: Fixed `boot_guard.cnt` not resetting after boot completion (now atomic reset); `env_probe.json` writes atomically, and non-zero exits in probe/mirror stages are gracefully handled so `--supervise` always starts.\n3. **Late-Mounted debugfs/tracefs Race**: Coupled non-standard `/dev/*` debugfs/tracefs isolation (`MS_PRIVATE` then `MNT_DETACH`) into `RequireUmount` to catch late mounts from third-party modules like Scene.\n4. **Umount Exclude List Isolation**: Decoupled `umount_scope.list` from `umount_exclude.list` so switching modes or saving scopes never pollutes the exclude list, plus one-tap exclude list clear with hot reload.\n5. **Private ELF Loader Stability**: Restored safe `dlvsym`/`dlsym` symbol resolution and system linker fallback alongside controlled paths and `memfd` ZN injection, eliminating `MissingSymbol` regressions so Zygisk-dependent modules load reliably.\n6. **WebUI Fixes**: Resolved Glasmio dropdown bleed-through, truncated theme descriptions, health-check module count mismatch, out-of-sync global umount badge on the Scope page, and truncated compat diagnostic rows.\n\n---\n",
+          "size": 2212431,
+          "prerelease": false,
+          "sha256": "748d72bfd0c6d377b2d046970911ecb75aeea751abfb08c3fdd388a02e42a4bb"
+        }
+      ]
+    },
+    {
+      "id": "zygisknextsu",
+      "name": "ZNNext",
+      "version": "v3.3.2 (576-f39886f-release)",
+      "versionCode": 576,
+      "author": "VeryBaaad",
+      "description": "Standalone Zygisk Next module loader.",
+      "added": 1798626854,
+      "category": "Zygisk",
+      "categories": [
+        "Zygisk",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/VeryBaaad/ZNNext",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/VeryBaaad/ZNNext",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/zygisknextsu/track.json",
+        "name": "zygisknextsu"
+      },
+      "versions": [
+        {
+          "timestamp": 1798551220,
+          "version": "v3.3.2 (576-f39886f-release)",
+          "versionCode": 576,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.1...v3.3.2\n",
+          "size": 9064945,
+          "prerelease": false,
+          "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190"
+        }
+      ]
+    },
+    {
+      "id": "com.chiller3.alterinstaller",
+      "name": "AlterInstaller",
+      "version": "v2.4",
+      "versionCode": 132096,
+      "author": "chenxiaolong",
+      "description": "Change PackageManager installer fields on boot",
+      "added": 1798626854,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/chenxiaolong/AlterInstaller",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/chenxiaolong/AlterInstaller",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/com.chiller3.alterinstaller/track.json",
+        "name": "com.chiller3.alterinstaller"
+      },
+      "versions": [
+        {
+          "timestamp": 1782509228,
+          "version": "v2.4",
+          "versionCode": 132096,
+          "zipUrl": "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.4/AlterInstaller-2.4-release.zip",
+          "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because the module has privileged access to the system.\r\n",
+          "size": 167413,
+          "prerelease": false,
+          "sha256": "46faa0f04d4ec6a7ef378994f3d3f6bdb3a1c244489d576f1bbbe6a43645de5d"
+        }
+      ]
+    },
+    {
+      "id": "bootanimation-module-ronux",
+      "name": "Bootanimation",
+      "version": "v1.3-stable",
+      "versionCode": 12,
+      "author": "readonlynux",
+      "description": "Bootanimation module without OverlayFS",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/readonlynux/bootanimation-module",
+      "license": "MIT",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/readonlynux/bootanimation-module",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/bootanimation-module-ronux/track.json",
+        "name": "bootanimation-module-ronux"
+      },
+      "versions": [
+        {
+          "timestamp": 1792245522,
+          "version": "v1.3-stable",
+          "versionCode": 12,
+          "zipUrl": "https://github.com/readonlynux/bootanimation-module/releases/download/v1.3-stable/bootanimation-module-v1.3-stable.zip",
+          "changelog": "\n# 📃 • CHANGELOG\n\n- WebUI is now stable\n- Applying a bootanimation is now atomic: the file is copied to a temporary file first and only replaces the current one once the copy succeeds, so a failed copy an no longer leave a corrupted bootanimation behind\n- Minor fixes and general logic improvements\n\n---\n\n## What's Changed\n* [refactor: general improvements #21](https://github.com/readonlynux/bootanimation-module/pull/21)\n\n**Full Changelog**: https://github.com/readonlynux/bootanimation-module/compare/v1.2.2-stable...v1.3-stable\n\n---\n",
+          "size": 13974,
+          "prerelease": false,
+          "sha256": "b46a83365d53a2a483c072d5b280398b8eb9d2dce0461c4d5a9fed0acd5f4600"
+        }
+      ]
+    },
+    {
+      "id": "video-to-bootanimation",
+      "name": "Video To Bootanimation",
+      "version": "V8",
+      "versionCode": 8,
+      "author": "Magisk-Modules-Alt-Repo",
+      "description": "set Videos as Bootanimation",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/video-to-bootanimation/track.json",
+        "name": "video-to-bootanimation"
+      },
+      "versions": [
+        {
+          "timestamp": 1762693083,
+          "version": "V8",
+          "versionCode": 8,
+          "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases/download/V8/video-to-bootanimation-offline-V8.zip",
+          "changelog": "## Video To Bootanimation V8\n\n**Version Code:** 8\n\n### Downloads\n- **Offline Module**: Contains all binaries (~larger size, no internet needed during installation)\n- **Online Module**: Downloads binaries during installation (~smaller size, requires internet)\n\n### Changelog\nSee [changelog.md](https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/main/changelog.md) for details.\n\n### Installation\n1. Download either the offline or online version\n2. Flash via Magisk Manager\n3. Reboot\n",
+          "size": 33272083,
+          "prerelease": false,
+          "sha256": "f6ef0a45606c475d8bf4bd83471bd74d1fb98997129445908ef5303fc5207ede"
+        }
+      ]
+    },
+    {
+      "id": "caros-switcher",
+      "name": "CarOS Profile Switcher (Wired & Wireless AA)",
+      "version": "0.2.7",
+      "versionCode": 8,
+      "author": "Doezer",
+      "description": "Auto WIRED/WIRELESS switching + Smart WiFi + Nova default + charge limit + carbox parking mode. Config: /data/adb/caros/config.env. v0.2.7: author metadata update",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Doezer/CarOS-Profile-Switcher",
+      "license": "MIT",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Doezer/CarOS-Profile-Switcher",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/caros-switcher/track.json",
+        "name": "caros-switcher"
+      },
+      "versions": [
+        {
+          "timestamp": 1796066362,
+          "version": "0.2.7",
+          "versionCode": 8,
+          "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.7/CarOS_Profile_Switcher-v0.2.7.zip",
+          "changelog": "## CarOS Profile Switcher v0.2.7\n\n\n### Changed\n- Author metadata (`module.prop`, README, LICENSE) now uses the Doezer handle\n\n\n### Installation\n1. Télécharger le ZIP ci-dessous\n2. Magisk → Modules → Installer depuis le stockage\n3. Choisir le ZIP puis redémarrer\n\nConfiguration : `/data/adb/caros/config.env` (voir [EXAMPLES.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/EXAMPLES.md)).\n\n**Prérequis** : Magisk v20.4+, Android Auto, accès root.\n",
+          "size": 16716,
+          "prerelease": false,
+          "sha256": "26e9799ac713cac362dfddbf2f1b0d2f732b5794ba7efcca72a05324d1dc3898"
+        }
+      ]
+    },
+    {
+      "id": "disable-low-ram",
+      "name": "Disable Low Ram Flag",
+      "version": "v1",
+      "versionCode": 1,
+      "author": "Magisk-Modules-Alt-Repo",
+      "description": "This module disable ro.config.low_ram flag on Android Go edition",
+      "added": 1798626854,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Magisk-Modules-Alt-Repo/disable-low-ram",
+      "license": "GPL-3.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Magisk-Modules-Alt-Repo/disable-low-ram",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/disable-low-ram/track.json",
+        "name": "disable-low-ram"
+      },
+      "versions": [
+        {
+          "timestamp": 1750508837,
+          "version": "v1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/disable-low-ram/releases/download/1.0/disable-low-ram_v1.0.zip",
+          "changelog": "**v1.0**\r\n* Initial",
+          "size": 2144,
+          "prerelease": false,
+          "sha256": "8e11b5be1dd1b4056c74d327d49556ed49e8cc8c6c7542be3709650eeeb77219"
+        }
+      ]
+    },
+    {
+      "id": "hyperos-accessibility-fix",
+      "name": "HyperOS accessibility fix",
+      "version": "1.0.6",
+      "versionCode": 106,
+      "author": "chkndrp",
+      "description": "Stop HyperOS from randomly disabling accessibility services | Click Action to view logs",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/chkndrp/hyperos-accessibility-fix",
+      "license": "GPL-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/chkndrp/hyperos-accessibility-fix",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/hyperos-accessibility-fix/track.json",
+        "name": "hyperos-accessibility-fix"
+      },
+      "versions": [
+        {
+          "timestamp": 1795253835,
+          "version": "1.0.6",
+          "versionCode": 106,
+          "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip",
+          "changelog": "##  Changelog:\r\n- Moved the missing command check higher and added more commands to prevent silent errors\r\n- Minor changes to the README\r\n- Added `module.yaml` for the KernelSU development portal\r\n\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)\r\n* Flash it in magisk app, or using command line\r\n\r\n## Download hint:\r\n✅ `hyperos-accessibility-fix-1.0.6.zip` ✅\r\n❌ `xx source code.zip` ❌\r\n\r\n---\r\n\r\n[![Donate](https://img.shields.io/badge/Donate-006400?logo=ko-fi&logoColor=white)](https://ko-fi.com/chkndrp) [![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n",
+          "size": 23726,
+          "prerelease": false,
+          "sha256": "6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1"
+        }
+      ]
+    },
+    {
+      "id": "twrp-keep",
+      "name": "TWRP A/B Retention Script",
+      "version": "Magisk",
+      "versionCode": 1,
+      "author": "Magisk-Modules-Repo",
+      "description": "Keep TWRP installed after an A/B OTA - Flash this after each OTA has installed, but before you install Magisk to Inactive Slot from the Magisk app",
+      "added": 1798626854,
+      "category": "Utility",
+      "categories": [
+        "Utility",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Magisk-Modules-Repo/twrp-keep",
+      "license": "Unknown",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Magisk-Modules-Repo/twrp-keep",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/twrp-keep/track.json",
+        "name": "twrp-keep"
+      },
+      "versions": [
+        {
+          "timestamp": 1786186359,
+          "version": "Magisk",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/Magisk-Modules-Repo/twrp-keep/releases/download/20260808/TWRP_A_B_Retention_Script-Magisk-1.zip",
+          "changelog": "Latest",
+          "size": 8306,
+          "prerelease": false,
+          "sha256": "0594df9ae2efc9f46f7b0647c85f8b6777afaa6500d9c8dd2fe65f07d40621e6"
+        }
+      ]
+    },
+    {
+      "id": "vanadiumwebviewmanager",
+      "name": "Vanadium WebView Manager",
+      "version": "3.1",
+      "versionCode": 31,
+      "author": "LeanxModulostk",
+      "description": "Vanadium: GrapheneOS's hardened Chromium-based browser and WebView, focused on security and privacy. Installs and updates WebView, Browser and Config, with WebUI.",
+      "added": 1798626854,
+      "category": "Apps",
+      "categories": [
+        "Apps",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/LeanxModulostk/VanadiumWebviewManager",
+      "license": "Unknown",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/LeanxModulostk/VanadiumWebviewManager",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/vanadiumwebviewmanager/track.json",
+        "name": "vanadiumwebviewmanager"
+      },
+      "versions": [
+        {
+          "timestamp": 1794601886,
+          "version": "3.1",
+          "versionCode": 31,
+          "zipUrl": "https://github.com/LeanxModulostk/VanadiumWebviewManager/releases/download/v31/Vanadium_Webview_Manager_v3.1.zip",
+          "changelog": "<img width=\"1200\" height=\"600\" alt=\"banner\" src=\"https://github.com/user-attachments/assets/3f25e548-0246-48f4-a93a-b4832ce3ea75\" />\r\n\r\nVanadium is the privacy and security focused browser and Android System WebView from GrapheneOS, based on Chromium. It includes hardening against exploits, reduced attack surface and privacy improvements, and it receives frequent updates to stay in sync with upstream Chromium security fixes.\r\n\r\nThis module installs and updates Vanadium WebView, Browser and Config, and sets Vanadium as the active system WebView.\r\n\r\nChangelog:\r\nAdd button to access webview settings \r\n\r\n[Channels Telegram](https://t.me/modulostk)",
+          "size": 4060477,
+          "prerelease": false,
+          "sha256": "534a84938d3d5cd7bf8c8b80e3b8591a070aab04742569d6afedc6275ea8c67b"
+        }
+      ]
+    },
+    {
+      "id": "vanadium-webviewbrowser",
+      "name": "Vanadium WebView & Vanadium Browser Installer",
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "author": "NoneBaiano",
+      "description": "Change your system WebView with Vanadium WebView and installs Vanadium Browser.",
+      "added": 1798626854,
+      "category": "Apps",
+      "categories": [
+        "Apps",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser",
+      "license": "GPL-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/vanadium-webviewbrowser/track.json",
+        "name": "vanadium-webviewbrowser"
+      },
+      "versions": [
+        {
+          "timestamp": 1793248158,
+          "version": "v1.3.0",
+          "versionCode": 130,
+          "zipUrl": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser/releases/download/v1.3.0/Vanadium-WebViewBrowser_v1.3.0.zip",
+          "changelog": "Changelogs:\r\n- Updated the Vanadium Browser download URL to the ARM64 build\r\n- Updated the Vanadium WebView download URL to the ARM64 multilib build\r\n- Removed the Trichrome Library dependency, including its installation, uninstallation, and documentation references\r\n- Updated \"module.prop\"",
+          "size": 6142639,
+          "prerelease": false,
+          "sha256": "05b12ddb44e138cd65e1b7446d036651e7e539c16272165e806f02051f51545e"
+        }
+      ]
+    },
+    {
+      "id": "vanadium-webview",
+      "name": "Vanadium SystemWebView",
+      "version": "159.0.8154.112.0",
+      "versionCode": 1797588493,
+      "author": "hddq",
+      "description": "Adds Vanadium as a selectable Android System WebView provider",
+      "added": 1798626854,
+      "category": "Apps",
+      "categories": [
+        "Apps",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/hddq/magisk-vanadium-webview",
+      "license": "MIT",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/hddq/magisk-vanadium-webview",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/vanadium-webview/track.json",
+        "name": "vanadium-webview"
+      },
+      "versions": [
+        {
+          "timestamp": 1797584927,
+          "version": "159.0.8154.112.0",
+          "versionCode": 1797588493,
+          "zipUrl": "https://github.com/hddq/magisk-vanadium-webview/releases/download/v159.0.8154.112.0-0bf5c966efc7/VanadiumSystemWebView-v159.0.8154.112.0-0bf5c966efc7.zip",
+          "changelog": "## Vanadium System WebView — Magisk Module\n\nAutomated build from [GrapheneOS Vanadium](https://gitlab.com/grapheneos/platform_external_vanadium/-/commit/0bf5c966efc7aed7fc37137ecf68f520ae8d640b) (branch `17-qpr2`), APK version 159.0.8154.112.0.\n\nInstall the attached ZIP through Magisk Manager and reboot.\n",
+          "size": 142465458,
+          "prerelease": false,
+          "sha256": "15a7f3a52142be7007a093d9caecf9bc0d9d0da36fd5bd548ebb4ba300fccaab"
+        }
+      ]
+    },
+    {
+      "id": "s23_ultra_tweaks",
+      "name": "S23 Ultra Tweaks",
+      "version": "v1.8.39",
+      "versionCode": 1839,
+      "author": "dtechterminal",
+      "description": "S24 features on a rooted Galaxy S23 Ultra in six categories (connectivity, camera, display, Galaxy AI, battery, carrier); open the module page to choose.",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/dtechterminal/s23-ultra-tweaks",
+      "license": "GPL-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/dtechterminal/s23-ultra-tweaks",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/s23_ultra_tweaks/track.json",
+        "name": "s23_ultra_tweaks"
+      },
+      "versions": [
+        {
+          "timestamp": 1798290941,
+          "version": "v1.8.39",
+          "versionCode": 1839,
+          "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.39/s23-ultra-tweaks-v1.8.39.zip",
+          "changelog": "- **Microsoft Edge and other Chromium apps made the framework restart after an apply** (#213). On an SM-S918B (S918BXXSAGZK4, Android 17, SukiSU), the apply's framework restart restarted zygote but left the separate native zygote service `zygote_next` running, which then logged `Failed to poll server file descriptors: Bad file descriptor`. Chromium's native sandboxed processes failed to start and system_server's watchdog restarted. When `init.svc.zygote_next` is `running`, the restart now restarts it first, waits (up to 10 s) for its new pid and for `zygote.zygote_next.server_ready=true`, then 3 s more, before restarting zygote. Waiting for the pid alone wasn't enough in the reporter's first test. Phones without that service are unchanged. The reporter's test build (S918BXXSAGZK4) kept Edge up for over 3 minutes of use with no framework restart and no EBADF errors. Not tested on our phone.\n\n",
+          "size": 1300847,
+          "prerelease": false,
+          "sha256": "9eb0c6df84cbab1af037b3d81eb928becc84e439f664112b609cbee2e350221b"
+        }
+      ]
+    },
+    {
+      "id": "samsung-dex-standalone-mode",
+      "name": "Samsung DeX standalone mode",
+      "version": "2026.3",
+      "versionCode": 7,
+      "author": "supermarsx",
+      "description": "Patch `floating_feature.xml` to enable Samsung Dex standalone mode, available on devices supporting at least one Dex mode.",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode",
+      "license": "MIT",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/samsung-dex-standalone-mode/track.json",
+        "name": "samsung-dex-standalone-mode"
+      },
+      "versions": [
+        {
+          "timestamp": 1776284537,
+          "version": "2026.3",
+          "versionCode": 7,
+          "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.3/magisk-samsung-dex-standalone-mode.zip",
+          "changelog": "",
+          "size": 8169,
+          "prerelease": false,
+          "sha256": "a62c430af97cd389a93ae13878ee072a344ef323edfb45bcbbf93e9e33058de6"
+        }
+      ]
+    },
+    {
+      "id": "nextboard",
+      "name": "NextBoard",
+      "version": "1.0.7",
+      "versionCode": 87,
+      "author": "AlirezaParsi",
+      "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/AlirezaParsi/NextBoard",
+      "license": "Apache-2.0",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/AlirezaParsi/NextBoard",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/nextboard/track.json",
+        "name": "nextboard"
+      },
+      "versions": [
+        {
+          "timestamp": 1798550992,
+          "version": "1.0.7",
+          "versionCode": 87,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip",
+          "changelog": "### Clipboard\n* **Only the link:** links, numbers and emails have a button on their clip. One tap pastes just that\n* **Filters:** icons above the clips show only links, numbers, emails or pictures\n* **Short words:** name a clip addr, type addr in any app, and it is one tap away\n* **Locked clips:** hidden until you use your fingerprint or PIN. They are not encrypted\n* **Undo:** a deleted clip can come back for a few seconds\n\n### Typing\n* **Wrong language?** Change it and tap once, your last words are typed again with the right letters\n* **5/6** shows its result while you type, like other sums\n\n### Look\n* **First page:** your last clips and all tools in one place. Hold the button beside the microphone\n* **Your own button:** a tap on it opens the PC keys as before. Want the clipboard or the first page there? Tap the pencil on the first page and choose\n* **Your theme:** the pages have the background and key colors of your Gboard\n* **Icons** for cut, copy, paste and undo on the Edit page\n\n### More\n* **About:** the sign at the top of the settings page has the version, the Telegram channel and the chat\n* **10 new languages:** Arabic, Russian, Turkish, Spanish, Portuguese, Indonesian, Hindi, German, French and Chinese\n* **Report a problem:** the settings page writes a file you can send. Your clips and what you type are not in it\n\n",
+          "size": 460995,
+          "prerelease": false,
+          "sha256": "b259646a744323f30b793208c82649e5b09c197c8c38dabe254581dbfa9b41ae"
+        }
+      ]
+    },
+    {
+      "id": "viper4android-re",
+      "name": "ViPER4Android Reverse Engineered",
+      "version": "v2.1.2",
+      "versionCode": 20261116,
+      "author": "likelikeslike",
+      "description": "ViPER4Android Reverse Engineered is an audio enhancing software to provide everyone with a better audio experience",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/likelikeslike/ViPERFX_RE",
+      "license": "Unknown",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/likelikeslike/ViPERFX_RE",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/viper4android-re/track.json",
+        "name": "viper4android-re"
+      },
+      "versions": [
+        {
+          "timestamp": 1794755833,
+          "version": "v2.1.2",
+          "versionCode": 20261116,
+          "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.2/ViPER4Android-RE-v2.1.2.zip",
+          "changelog": "## 2.1.2\r\n\r\n### Fixed\r\n\r\n- Pure bass+ issue (likelikeslike/ViPERDSP/pull/7)\r\n- **AIDL**: ODM config mount issue (#36)\r\n- **AIDL**: MediaTek devices SELinux rules(#38)\r\n\r\n### App Requirements:\r\n\r\n2.1.1+",
+          "size": 618428,
+          "prerelease": false,
+          "sha256": "16155702c772c4ba68b2dd0bd8c0b3cc5c0d2811b8e9bf4fca99ebd1343342f3"
+        }
+      ]
+    },
+    {
+      "id": "obu",
+      "name": "Oplus Brightness Unlock",
+      "version": "1.9",
+      "versionCode": 10,
+      "author": "Unnidentified",
+      "description": "Manual and auto max brightness unlock only, for OnePlus/Realme/Oppo. Patches your own display config at install time. No other tweaks.",
+      "added": 1798626854,
+      "category": "Customization",
+      "categories": [
+        "Customization",
+        "Magisk"
+      ],
+      "homepage": "https://github.com/Unnidentified/oplus-brightness-ksu",
+      "license": "MIT",
+      "verified": true,
+      "track": {
+        "type": "GIT",
+        "added": 1798626854,
+        "source": "https://github.com/Unnidentified/oplus-brightness-ksu",
+        "antifeatures": null,
+        "build_metadata": "https://zelect0r.github.io/zamr/modules/obu/track.json",
+        "name": "obu"
+      },
+      "versions": [
+        {
+          "timestamp": 1797628705,
+          "version": "1.9",
+          "versionCode": 10,
+          "zipUrl": "https://github.com/Unnidentified/oplus-brightness-ksu/releases/download/v1.9/oplus-brightness-unlock-v1.9.zip",
+          "changelog": "Pre-release testing fix for auto-mode max brightness capped by `OplusFeatureDynamicBrightnessRange` (`dynamic_brightness_range_config.xml`).\r\n\r\n- Raises `<lux-max>` entries below panel top nit up to panel top nit while leaving `<lux>` and `<lux-min>` untouched\r\n- Keeps all previously patched files on in-place upgrades\r\n- Shortens README and moves full reference docs to `docs/`\r\n- Updates the repo icon\r\n\r\nInstalled and confirmed booting on a base OnePlus 15 (CPH2747, Android 17). No bootloops.",
+          "size": 11890,
+          "prerelease": false,
+          "sha256": "71dab52d5d08f5d6be89d3e6cd841ad63c03d71d28c1f7410caa544db5847aa4"
+        }
+      ]
     }
   ]
 }

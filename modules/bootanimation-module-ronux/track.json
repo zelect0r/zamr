@@ -1,0 +1,22 @@
+{
+  "id": "bootanimation-module-ronux",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/readonlynux/bootanimation-module.git",
+  "license": "MIT",
+  "homepage": "https://github.com/readonlynux/bootanimation-module",
+  "source": "https://github.com/readonlynux/bootanimation-module",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1792245522.0,
+  "versions": 2
+}

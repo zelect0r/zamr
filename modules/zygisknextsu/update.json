@@ -1,0 +1,16 @@
+{
+  "id": "zygisknextsu",
+  "timestamp": 1798551220,
+  "versions": [
+    {
+      "timestamp": 1798551220,
+      "version": "v3.3.2 (576-f39886f-release)",
+      "versionCode": 576,
+      "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.1...v3.3.2\n",
+      "size": 9064945,
+      "prerelease": false,
+      "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190"
+    }
+  ]
+}

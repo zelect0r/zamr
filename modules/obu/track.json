@@ -1,0 +1,22 @@
+{
+  "id": "obu",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Unnidentified/oplus-brightness-ksu.git",
+  "license": "MIT",
+  "homepage": "https://github.com/Unnidentified/oplus-brightness-ksu",
+  "source": "https://github.com/Unnidentified/oplus-brightness-ksu",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1797628705.0,
+  "versions": 2
+}

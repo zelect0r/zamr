@@ -1,0 +1,22 @@
+{
+  "id": "susfs_lkm_loader",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/matsuzaka-yuki/susfs-lkm-module.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/matsuzaka-yuki/susfs-lkm-module",
+  "source": "https://github.com/matsuzaka-yuki/susfs-lkm-module",
+  "category": "KernelSU",
+  "categories": [
+    "KernelSU",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1795824666.0,
+  "versions": 2
+}

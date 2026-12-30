@@ -1,0 +1,22 @@
+{
+  "id": "zloader_core",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/wangxin3531/ZLoader-Vega.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/wangxin3531/ZLoader-Vega",
+  "source": "https://github.com/wangxin3531/ZLoader-Vega",
+  "category": "Zygisk",
+  "categories": [
+    "Zygisk",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1798479140.0,
+  "versions": 2
+}

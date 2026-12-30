@@ -1,0 +1,22 @@
+{
+  "id": "caros-switcher",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Doezer/CarOS-Profile-Switcher.git",
+  "license": "MIT",
+  "homepage": "https://github.com/Doezer/CarOS-Profile-Switcher",
+  "source": "https://github.com/Doezer/CarOS-Profile-Switcher",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1796066362.0,
+  "versions": 2
+}

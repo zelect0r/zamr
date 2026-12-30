@@ -1,0 +1,16 @@
+{
+  "id": "zygisk_iohide",
+  "timestamp": 1797756429,
+  "versions": [
+    {
+      "timestamp": 1797756429,
+      "version": "v3.2.0",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/ymceric1/zygisk_iohide/releases/download/v3.2.0/zygisk_iohide-v3.2.0.zip",
+      "changelog": "## zygisk_iohide v3.2.0\n\nKeeps version v3.2.0 and the no-mount layout.\n\n- **Primary path (BTF available):** reads real I/O accounting through `task_struct` offsets resolved from `/sys/kernel/btf/vmlinux`\n- **Fallback path (BTF unavailable):** captures the seven `/proc/self/io` counters via `kprobe/seq_printf`; the fallback probe is not attached when BTF primary mode is active\n- `kretprobe/seq_read` rewrites the returned text in place\n- No system mount, Zygisk injection, seccomp, SIGSYS, memfd, or userspace hooks\n- GPL-3.0; thanks to original author MONTAGEM JeTeeZnTmax\n\n### Assets\n- `zygisk_iohide-v3.2.0.zip` — module package\n- `zygisk_iohide-v3.2.0-source.zip` — source package\n\n### Requirements\narm64 root device (Magisk / KernelSU / APatch); kernel BPF syscall, kprobes/kprobe perf events, and SELinux permission for `bpf`/`perf_event` where applicable. BTF is optional; the fallback additionally requires an out-of-line `seq_printf` symbol.",
+      "size": 368991,
+      "prerelease": false,
+      "sha256": "374fc347b8af762d6ef944c227352ada68c8672b9714124fd52d5556cc1cde67"
+    }
+  ]
+}

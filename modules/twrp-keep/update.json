@@ -1,0 +1,16 @@
+{
+  "id": "twrp-keep",
+  "timestamp": 1786186359,
+  "versions": [
+    {
+      "timestamp": 1786186359,
+      "version": "Magisk",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/Magisk-Modules-Repo/twrp-keep/releases/download/20260808/TWRP_A_B_Retention_Script-Magisk-1.zip",
+      "changelog": "Latest",
+      "size": 8306,
+      "prerelease": false,
+      "sha256": "0594df9ae2efc9f46f7b0647c85f8b6777afaa6500d9c8dd2fe65f07d40621e6"
+    }
+  ]
+}

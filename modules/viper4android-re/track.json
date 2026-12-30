@@ -1,0 +1,22 @@
+{
+  "id": "viper4android-re",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/likelikeslike/ViPERFX_RE.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/likelikeslike/ViPERFX_RE",
+  "source": "https://github.com/likelikeslike/ViPERFX_RE",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1794755833.0,
+  "versions": 2
+}

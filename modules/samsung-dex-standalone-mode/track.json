@@ -1,0 +1,22 @@
+{
+  "id": "samsung-dex-standalone-mode",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode.git",
+  "license": "MIT",
+  "homepage": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode",
+  "source": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1776284537.0,
+  "versions": 2
+}

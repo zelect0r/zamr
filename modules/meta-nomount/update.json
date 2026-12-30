@@ -1,0 +1,16 @@
+{
+  "id": "meta-nomount",
+  "timestamp": 1798584723,
+  "versions": [
+    {
+      "timestamp": 1798584723,
+      "version": "v1.4.2",
+      "versionCode": 104002,
+      "zipUrl": "https://github.com/Bouteillepleine/NoMount-Suite/releases/download/v1.4.2/00_NoMount-Module-v1.4.2.zip",
+      "changelog": "**v1.4.2 · engine v36 · 1.36.19 ([engine]: rebuilt kernel or the zip's engine module)**\n\n- [engine] updating or removing an app whose file a module replaces no longer damages the data partition\n- [engine] folders a module adds are numbered like their neighbours, and mounts inside them stay\n- [Suite] fewer false warnings, one finding per module\n- [Suite] new: `nomount why <package>` says what an app still sees; `nomount accept <id>` marks a warning as fine for you\n- [Suite] apps you hide with HMA are now concealed in the kernel too, without listing them in `uidconceal`\n- [Suite] files a module mounts over its own stay served after Reload\n- [Suite] clearer install log; no pause after the manager's safe mode\n- [WebUI] \"This is fine for me\" on warnings, \"Still finds root?\" under hidden apps, hide several apps at once\n- [WebUI] Reload and Take over say what they did; Status keeps showing what waits for a reboot\n- [WebUI] swipe between tabs, with an arrow at the edge you swipe from; the title bar stays; Back goes to Status first; findings in Chinese\n\n> One zip: it uses NoMount built into the kernel, or loads it as a module on GKI 5.10 to 6.18.\n\n```\na67b62c900b848e1e454d12e8e62990c562d2ccba3807c52941dde09c7ed7cd3  00_NoMount-Module-v1.4.2.zip\n```\n\nBuilt by https://github.com/Bouteillepleine/NoMount-Suite/actions/runs/52637365855 at 46cdd28884f0db433a3549a87aae53aec3ea83b0\n",
+      "size": 2766205,
+      "prerelease": false,
+      "sha256": "a67b62c900b848e1e454d12e8e62990c562d2ccba3807c52941dde09c7ed7cd3"
+    }
+  ]
+}

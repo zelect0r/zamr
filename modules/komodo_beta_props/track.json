@@ -1,0 +1,22 @@
+{
+  "id": "komodo_beta_props",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Elcapitanoe/Komodo-Build-Prop.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/Elcapitanoe/Komodo-Build-Prop",
+  "source": "https://github.com/Elcapitanoe/Komodo-Build-Prop",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1797570225.0,
+  "versions": 2
+}

@@ -1,0 +1,22 @@
+{
+  "id": "s23_ultra_tweaks",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/dtechterminal/s23-ultra-tweaks.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/dtechterminal/s23-ultra-tweaks",
+  "source": "https://github.com/dtechterminal/s23-ultra-tweaks",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1798290941.0,
+  "versions": 2
+}

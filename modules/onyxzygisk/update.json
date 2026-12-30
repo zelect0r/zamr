@@ -1,0 +1,16 @@
+{
+  "id": "onyxzygisk",
+  "timestamp": 1789991106,
+  "versions": [
+    {
+      "timestamp": 1789991106,
+      "version": "v1.09",
+      "versionCode": 399,
+      "zipUrl": "https://github.com/OnyxZygisk/OnyxZygisk/releases/download/v1.09/OnyxZygisk-v1.09-399-820b68b-release.zip",
+      "changelog": "## OnyxZygisk v1.09\n\n### Changes\n\n- **WebUI rebuilt from scratch on React 19 + Vite + Tailwind CSS 4**, replacing the Vue 3 frontend. The new design system is strictly monochrome: hierarchy comes from type size, weight, hairlines, surface level and spacing, never from hue.\n- Five tabs, each one tap away: **Status / Modules / FN / Logs / Settings**.\n- The Status tab now leads the runtime section with one plain word — Working / Stopped / Checking / Installed, not running / Unknown — with the raw monitor rows underneath as the evidence. A partially healthy system reads as exactly that instead of collapsing into one coloured badge.\n- New interface-scale setting, and the module authors are credited in the About section.\n- Added three build-time guards that scan the compiled output rather than the sources: no chromatic value can reach the stylesheet; every i18n key the sources use exists in `en.xml`; and the development bridge cannot reach a release bundle.\n- Added Playwright behaviour and axe accessibility suites (light, dark and amoled), replacing Vitest. Biome replaces ESLint + Prettier.\n- **Fixed the released `versionCode`**: the android job cloned shallowly, so `git rev-list HEAD --count` returned 1 and every archive shipped `versionCode=4` — the v1.08 asset is literally named `OnyxZygisk-v1.08-4-ebae065-release.zip`. Root managers compare that value to decide whether an update is newer, so a release cut without the fix would have carried the same number as v1.08 and never been offered as an update. This release reports **399**.\n- Fixed the android job aborting before compilation on the SDK package Google removed, by moving to `android-actions/setup-android@v4`.\n- Fixed a `webuiBuild` input that declared `package-lock.json` while the project uses pnpm; Gradle validates declared inputs before running a task, so the module zip build would have failed.\n\n### Verification\n\n- Android release package built successfully for arm64-v8a, armeabi-v7a, x86, and x86_64 — `versionCode=399`, `commitHash=820b68b`.\n- Zig core tests: 15 passed.\n- WebUI unit guards: 37 passed (monochrome, i18n coverage, release bundle).\n- WebUI behaviour and accessibility: 53 specs passed, including axe in light, dark and amoled.\n- Biome check clean across 42 files; `tsc --noEmit` clean.\n",
+      "size": 4070203,
+      "prerelease": false,
+      "sha256": "76fc0ed44186a628d3816a2830320e234ed62e1aa962be99bc1bf224f5505de7"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "susfs_lkm_loader",
+  "timestamp": 1795824666,
+  "versions": [
+    {
+      "timestamp": 1795824666,
+      "version": "ver2.3.0",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/matsuzaka-yuki/susfs-lkm-module/releases/download/ver2.3.0/susfs-lkm-module-ver2.3.0-arm64-multi-kmi.zip",
+      "changelog": "Tracks upstream LKM release [ver2.3.0](https://github.com/inforcqb/susfs4ksu-lkm/releases/tag/ver2.3.0). Multi-KMI arm64, hash-verified against upstream.lock.json.",
+      "size": 18369195,
+      "prerelease": false,
+      "sha256": "521bf74e51469f415cc8b6b2022b62fe41005bde21a01507552220ea33f8f843"
+    }
+  ]
+}

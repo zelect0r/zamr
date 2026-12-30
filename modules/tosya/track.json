@@ -1,0 +1,22 @@
+{
+  "id": "tosya",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Rouyashiki/Tosya.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/Rouyashiki/Tosya",
+  "source": "https://github.com/Rouyashiki/Tosya",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1798364171.0,
+  "versions": 2
+}

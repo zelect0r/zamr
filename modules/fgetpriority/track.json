@@ -1,0 +1,22 @@
+{
+  "id": "fgetpriority",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/aerath-stuff/fgetpriority.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/aerath-stuff/fgetpriority",
+  "source": "https://github.com/aerath-stuff/fgetpriority",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1793860256.0,
+  "versions": 2
+}

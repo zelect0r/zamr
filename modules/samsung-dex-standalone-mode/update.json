@@ -1,0 +1,16 @@
+{
+  "id": "samsung-dex-standalone-mode",
+  "timestamp": 1776284537,
+  "versions": [
+    {
+      "timestamp": 1776284537,
+      "version": "2026.3",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.3/magisk-samsung-dex-standalone-mode.zip",
+      "changelog": "",
+      "size": 8169,
+      "prerelease": false,
+      "sha256": "a62c430af97cd389a93ae13878ee072a344ef323edfb45bcbbf93e9e33058de6"
+    }
+  ]
+}

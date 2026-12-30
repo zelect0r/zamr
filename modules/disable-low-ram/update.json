@@ -1,0 +1,16 @@
+{
+  "id": "disable-low-ram",
+  "timestamp": 1750508837,
+  "versions": [
+    {
+      "timestamp": 1750508837,
+      "version": "v1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/disable-low-ram/releases/download/1.0/disable-low-ram_v1.0.zip",
+      "changelog": "**v1.0**\r\n* Initial",
+      "size": 2144,
+      "prerelease": false,
+      "sha256": "8e11b5be1dd1b4056c74d327d49556ed49e8cc8c6c7542be3709650eeeb77219"
+    }
+  ]
+}

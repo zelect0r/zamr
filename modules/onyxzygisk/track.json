@@ -1,0 +1,22 @@
+{
+  "id": "onyxzygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/OnyxZygisk/OnyxZygisk.git",
+  "license": "AGPL-3.0",
+  "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
+  "source": "https://github.com/OnyxZygisk/OnyxZygisk",
+  "category": "Zygisk",
+  "categories": [
+    "Zygisk",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1789991106.0,
+  "versions": 2
+}

@@ -1,0 +1,22 @@
+{
+  "id": "meta-overlayfsx",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/RipperHybrid/meta-overlayfsx.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/RipperHybrid/meta-overlayfsx",
+  "source": "https://github.com/RipperHybrid/meta-overlayfsx",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1798088721.0,
+  "versions": 2
+}

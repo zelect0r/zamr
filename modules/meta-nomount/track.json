@@ -1,0 +1,22 @@
+{
+  "id": "meta-nomount",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Bouteillepleine/NoMount-Suite.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/Bouteillepleine/NoMount-Suite",
+  "source": "https://github.com/Bouteillepleine/NoMount-Suite",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1798584723.0,
+  "versions": 2
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vanadium-webviewbrowser",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser",
+  "source": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser",
+  "category": "Apps",
+  "categories": [
+    "Apps",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1793248158.0,
+  "versions": 2
+}

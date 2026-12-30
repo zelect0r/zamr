@@ -1,0 +1,16 @@
+{
+  "id": "viper4android-re",
+  "timestamp": 1794755833,
+  "versions": [
+    {
+      "timestamp": 1794755833,
+      "version": "v2.1.2",
+      "versionCode": 20261116,
+      "zipUrl": "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.2/ViPER4Android-RE-v2.1.2.zip",
+      "changelog": "## 2.1.2\r\n\r\n### Fixed\r\n\r\n- Pure bass+ issue (likelikeslike/ViPERDSP/pull/7)\r\n- **AIDL**: ODM config mount issue (#36)\r\n- **AIDL**: MediaTek devices SELinux rules(#38)\r\n\r\n### App Requirements:\r\n\r\n2.1.1+",
+      "size": 618428,
+      "prerelease": false,
+      "sha256": "16155702c772c4ba68b2dd0bd8c0b3cc5c0d2811b8e9bf4fca99ebd1343342f3"
+    }
+  ]
+}

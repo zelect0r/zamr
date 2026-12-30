@@ -1,0 +1,16 @@
+{
+  "id": "caros-switcher",
+  "timestamp": 1796066362,
+  "versions": [
+    {
+      "timestamp": 1796066362,
+      "version": "0.2.7",
+      "versionCode": 8,
+      "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.7/CarOS_Profile_Switcher-v0.2.7.zip",
+      "changelog": "## CarOS Profile Switcher v0.2.7\n\n\n### Changed\n- Author metadata (`module.prop`, README, LICENSE) now uses the Doezer handle\n\n\n### Installation\n1. Télécharger le ZIP ci-dessous\n2. Magisk → Modules → Installer depuis le stockage\n3. Choisir le ZIP puis redémarrer\n\nConfiguration : `/data/adb/caros/config.env` (voir [EXAMPLES.md](https://github.com/Doezer/CarOS-Profile-Switcher/blob/main/EXAMPLES.md)).\n\n**Prérequis** : Magisk v20.4+, Android Auto, accès root.\n",
+      "size": 16716,
+      "prerelease": false,
+      "sha256": "26e9799ac713cac362dfddbf2f1b0d2f732b5794ba7efcca72a05324d1dc3898"
+    }
+  ]
+}

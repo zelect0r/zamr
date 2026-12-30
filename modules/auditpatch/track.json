@@ -1,0 +1,22 @@
+{
+  "id": "auditpatch",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/silvzr/AuditPatch.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/silvzr/AuditPatch",
+  "source": "https://github.com/silvzr/AuditPatch",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1777557961.0,
+  "versions": 2
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hyperos-accessibility-fix",
+  "timestamp": 1795253835,
+  "versions": [
+    {
+      "timestamp": 1795253835,
+      "version": "1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip",
+      "changelog": "##  Changelog:\r\n- Moved the missing command check higher and added more commands to prevent silent errors\r\n- Minor changes to the README\r\n- Added `module.yaml` for the KernelSU development portal\r\n\r\n\r\n## Installation:\r\n* [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)\r\n* Flash it in magisk app, or using command line\r\n\r\n## Download hint:\r\n✅ `hyperos-accessibility-fix-1.0.6.zip` ✅\r\n❌ `xx source code.zip` ❌\r\n\r\n---\r\n\r\n[![Donate](https://img.shields.io/badge/Donate-006400?logo=ko-fi&logoColor=white)](https://ko-fi.com/chkndrp) [![GitHub Releases](https://img.shields.io/github/downloads/chkndrp/hyperos-accessibility-fix/total?style=flat&logo=github&labelColor=black&color=black)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/hyperos-accessibility-fix?style=flat&logo=sourceforge&labelColor=black&color=black)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)\r\n\r\n",
+      "size": 23726,
+      "prerelease": false,
+      "sha256": "6dd6d0dd02ada973ae51845cd1abbea985e531bad7baf2ff6fab64889dadfce1"
+    }
+  ]
+}

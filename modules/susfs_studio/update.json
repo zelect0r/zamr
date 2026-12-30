@@ -1,0 +1,16 @@
+{
+  "id": "susfs_studio",
+  "timestamp": 1796033111,
+  "versions": [
+    {
+      "timestamp": 1796033111,
+      "version": "1.2.0",
+      "versionCode": 10200,
+      "zipUrl": "https://github.com/LyraVoid/SUSFS-Studio/releases/download/v1.2.0/susfs-studio-1.2.0-arm64.zip",
+      "changelog": "SUSFS Studio 1.2.0 restores dynamic kstat full clone for devices with built-in SUSFS. Existing Studio archives can be used as-is.\n\n## Highlights\n\n- **Built-in SUSFS** — Studio captures the full-clone rule before mounting and retargets it after mounting through the kernel control ABI. The kernel retains the recorded link count and reads the file size again when retargeting.\n- **LKM** — full clone continues to use the dedicated writable kstat proc control. Ordinary dynamic and static kstat are unchanged.\n- **Existing rules** — with automatic application enabled, reboot after upgrading so Studio can run both mount phases. Applying from an already mounted session cannot recreate the pre-mount snapshot.\n\n## Installation\n\nInstall `susfs-studio-1.2.0-arm64.zip` through a compatible root manager and follow its activation instructions. Studio requires Android arm64, an existing SUSFS provider, and a manager with module WebUI support.\n\n## Verification\n\nRelease CI passed native and WebUI checks, browser tests, packaging, and the Android arm64 build. The built-in GKI reboot path was covered by source review and regression tests; the full reboot sequence was not verified on a physical device for this release.\n\nDownload the ZIP and its `.bundle` to verify the Sigstore signature:\n\n```bash\ncosign verify-blob \\\n  --bundle susfs-studio-1.2.0-arm64.zip.bundle \\\n  --certificate-identity https://github.com/LyraVoid/SUSFS-Studio/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  susfs-studio-1.2.0-arm64.zip\n```\n\n`SHA256SUMS` and its signature bundle are also attached. [Full changelog](https://github.com/LyraVoid/SUSFS-Studio/compare/v1.1.0...v1.2.0)\n\n---\n\n## 简体中文\n\nSUSFS Studio 1.2.0 恢复了内置 SUSFS 的动态 kstat 完整克隆。已有 Studio 归档可以直接沿用。\n\n### 更新要点\n\n- **内置 SUSFS**：挂载前采集完整克隆规则，挂载后通过内核接口重新绑定目标。内核保留记录的链接数，重新绑定时会再读取一次文件大小。\n- **LKM**：完整克隆继续使用专用的可写 kstat proc 接口。普通动态 kstat 和静态 kstat 的行为不变。\n- **已有规则**：如果已启用自动应用，更新后重启即可让 Studio 跑完挂载前后两个阶段。挂载后手动应用无法补采挂载前快照。\n\n### 安装\n\n通过兼容的 Root 管理器安装 `susfs-studio-1.2.0-arm64.zip`，并按管理器提示使模块生效。设备需为 Android arm64、已提供 SUSFS，且管理器需支持模块 WebUI。\n\n### 验证\n\n发布 CI 已通过原生和 WebUI 检查、浏览器测试、打包及 Android arm64 构建。内置 GKI 路径已通过源码核对和回归测试，本版尚未在真机上复测完整的重启流程。发布附件含 Sigstore 签名和 SHA-256 校验和，验证命令见上方。[完整变更](https://github.com/LyraVoid/SUSFS-Studio/compare/v1.1.0...v1.2.0)\n",
+      "size": 6896165,
+      "prerelease": false,
+      "sha256": "9b4aecc977d6efd380dbf9e5ca4b2ee2e4babd29274f409ccc8038daa9d01d0a"
+    }
+  ]
+}

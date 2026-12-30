@@ -1,0 +1,22 @@
+{
+  "id": "vanadium-webview",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/hddq/magisk-vanadium-webview.git",
+  "license": "MIT",
+  "homepage": "https://github.com/hddq/magisk-vanadium-webview",
+  "source": "https://github.com/hddq/magisk-vanadium-webview",
+  "category": "Apps",
+  "categories": [
+    "Apps",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1797584927.0,
+  "versions": 2
+}

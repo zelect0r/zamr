@@ -1,0 +1,22 @@
+{
+  "id": "vanadiumwebviewmanager",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LeanxModulostk/VanadiumWebviewManager.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LeanxModulostk/VanadiumWebviewManager",
+  "source": "https://github.com/LeanxModulostk/VanadiumWebviewManager",
+  "category": "Apps",
+  "categories": [
+    "Apps",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1794601886.0,
+  "versions": 2
+}

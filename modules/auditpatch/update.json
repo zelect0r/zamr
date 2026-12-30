@@ -1,0 +1,16 @@
+{
+  "id": "auditpatch",
+  "timestamp": 1777557961,
+  "versions": [
+    {
+      "timestamp": 1777557961,
+      "version": "v1.2.0 (18-014691d-release)",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/silvzr/AuditPatch/releases/download/v1.2.0/Audit-Patch-v1.2.0-18-014691d-release.zip",
+      "changelog": "**Full Changelog**: https://github.com/silvzr/AuditPatch/compare/v1.1.3...v1.2.0",
+      "size": 400827,
+      "prerelease": false,
+      "sha256": "5938422de775472b34492c379bbbba763199d9b909e85a48e1c746304771851b"
+    }
+  ]
+}

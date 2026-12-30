@@ -1,0 +1,16 @@
+{
+  "id": "vanadium-webviewbrowser",
+  "timestamp": 1793248158,
+  "versions": [
+    {
+      "timestamp": 1793248158,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser/releases/download/v1.3.0/Vanadium-WebViewBrowser_v1.3.0.zip",
+      "changelog": "Changelogs:\r\n- Updated the Vanadium Browser download URL to the ARM64 build\r\n- Updated the Vanadium WebView download URL to the ARM64 multilib build\r\n- Removed the Trichrome Library dependency, including its installation, uninstallation, and documentation references\r\n- Updated \"module.prop\"",
+      "size": 6142639,
+      "prerelease": false,
+      "sha256": "05b12ddb44e138cd65e1b7446d036651e7e539c16272165e806f02051f51545e"
+    }
+  ]
+}

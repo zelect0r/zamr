@@ -1,0 +1,22 @@
+{
+  "id": "hyperos-accessibility-fix",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/chkndrp/hyperos-accessibility-fix.git",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/chkndrp/hyperos-accessibility-fix",
+  "source": "https://github.com/chkndrp/hyperos-accessibility-fix",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1795253835.0,
+  "versions": 2
+}

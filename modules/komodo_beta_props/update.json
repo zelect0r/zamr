@@ -1,0 +1,16 @@
+{
+  "id": "komodo_beta_props",
+  "timestamp": 1797570225,
+  "versions": [
+    {
+      "timestamp": 1797570225,
+      "version": "2026-12-05",
+      "versionCode": 261205,
+      "zipUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop/releases/download/v26.1218/Komodo_beta_DP21.261204.009.zip",
+      "changelog": "Automated build with 1 new module(s).\n\n## Pixel 9 Pro XL (Komodo)\n- File name: `Komodo_beta_DP21.261204.009.zip`\n- Build Description: `komodo_beta-user DEV DP21.261204.009 17239458 release-keys`\n- File hash (SHA256): `10ef0e23d578d97329d35df2a82442c52515d9ab35d8d4868c41d10378c72204`\n\n",
+      "size": 71508,
+      "prerelease": false,
+      "sha256": "10ef0e23d578d97329d35df2a82442c52515d9ab35d8d4868c41d10378c72204"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dirtysepbypass",
+  "timestamp": 1780184128,
+  "versions": [
+    {
+      "timestamp": 1780184128,
+      "version": "v3.0.0",
+      "versionCode": 30000,
+      "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass.zip",
+      "changelog": "## What's New\r\n\r\nFully defeats DirtySepolicy v2.2, which rewrote its detection to bypass libselinux entirely and query the kernel's SELinux filesystem directly.\r\n\r\n### New interception layer\r\n\r\n- **`/sys/fs/selinux/access`** — intercepts write+read to mask framework allow rules from kernel access vector decisions, and rewrites `seqno` to 1 to defeat the new `avdSeqNo` policy-reload detection\r\n- **`/sys/fs/selinux/status`** — patches `sequence` and `policyload` fields to clean-boot values (kernel-version-aware: < 6.10 vs >= 6.10)\r\n- **`read` + `pread64` hooks** — new hooks to intercept and modify kernel responses in-flight\r\n- **Numeric resolution via sysfs** — resolves class/perm IDs by reading `/sys/fs/selinux/class/` directly, no longer depends on libselinux symbols\r\n\r\n### Robustness\r\n\r\n- Handles fd reuse when `close()` bypasses PLT hooks (common on some Android versions)\r\n- Covers additional selinuxfs query files (`create`, `member`, `relabel`, `user`, `validatetrans`) that could be used for future context-existence probing\r\n- Matches `/proc/*/attr/*` broadly (covers `thread-self`, explicit PIDs, all attr files)\r\n- Supports both `/sys/fs/selinux/` and legacy `/selinux/` mount points\r\n- Libselinux API hooks retained as defense-in-depth for older detectors\r\n\r\n### Install\r\n\r\nFlash `dirtysepbypass.zip` via Magisk app or:\r\n```sh\r\nsu -c \"magisk --install-module /sdcard/dirtysepbypass.zip\"\r\nsu -c reboot\r\n```\r\n",
+      "size": 11133,
+      "prerelease": false,
+      "sha256": "0b026e67178c5202dedbf9ee23d3aa039471e131ed1c7cf6d7b2a8b3faa19ca1"
+    }
+  ]
+}

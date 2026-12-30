@@ -1,0 +1,22 @@
+{
+  "id": "twrp-keep",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Magisk-Modules-Repo/twrp-keep.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Magisk-Modules-Repo/twrp-keep",
+  "source": "https://github.com/Magisk-Modules-Repo/twrp-keep",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1786186359.0,
+  "versions": 2
+}

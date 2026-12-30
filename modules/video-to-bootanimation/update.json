@@ -1,0 +1,16 @@
+{
+  "id": "video-to-bootanimation",
+  "timestamp": 1762693083,
+  "versions": [
+    {
+      "timestamp": 1762693083,
+      "version": "V8",
+      "versionCode": 8,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases/download/V8/video-to-bootanimation-offline-V8.zip",
+      "changelog": "## Video To Bootanimation V8\n\n**Version Code:** 8\n\n### Downloads\n- **Offline Module**: Contains all binaries (~larger size, no internet needed during installation)\n- **Online Module**: Downloads binaries during installation (~smaller size, requires internet)\n\n### Changelog\nSee [changelog.md](https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/main/changelog.md) for details.\n\n### Installation\n1. Download either the offline or online version\n2. Flash via Magisk Manager\n3. Reboot\n",
+      "size": 33272083,
+      "prerelease": false,
+      "sha256": "f6ef0a45606c475d8bf4bd83471bd74d1fb98997129445908ef5303fc5207ede"
+    }
+  ]
+}

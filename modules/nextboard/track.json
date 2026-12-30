@@ -1,0 +1,22 @@
+{
+  "id": "nextboard",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/AlirezaParsi/NextBoard.git",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/AlirezaParsi/NextBoard",
+  "source": "https://github.com/AlirezaParsi/NextBoard",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798626854,
+  "last_update": 1798550992.0,
+  "versions": 2
+}

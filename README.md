@@ -82,7 +82,7 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 ## Features
 
-- **Live module index** — search, filter, and sort all 124 modules on the [live page](https://zelect0r.github.io/zamr/); filters are reflected in the URL and shareable
+- **Live module index** — search, filter, and sort all 204 modules on the [live page](https://zelect0r.github.io/zamr/); filters are reflected in the URL and shareable
 - **VirusTotal checks** — every latest release is scanned daily; results (`detections/total`) with scan date appear right on the page, `?sort=vt` shows flagged modules first
 - **Downloads leaderboard** — all modules ranked by GitHub release downloads, plus a stats overview (modules, modules with downloads, downloads, VirusTotal, views)
 - **Safety indicators** — health dot per module (up to date / stale / flagged) and a stale badge linked to open watchdog issues
@@ -97,11 +97,11 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 | Metric | Value |
 | --- | --- |
-| Modules published | 124 |
-| Modules with tracked downloads | 121 |
-| Total downloads (latest releases) | 3,391,033 |
+| Modules published | 204 |
+| Modules with tracked downloads | 201 |
+| Total downloads (latest releases) | 3,831,075 |
 | Total views (cumulative since 28 Dec 2026) | 109 |
-| VirusTotal clean / flagged | 123 / 1 |
+| VirusTotal clean / flagged | 127 / 1 (76 pending) |
 
 Download counts reflect GitHub-hosted modules only; GitLab-hosted modules (AlwaysStrong variants) do not expose public download counters. Live values are always in the badges above; this table is refreshed manually along with releases.
 

@@ -1,0 +1,18 @@
+{
+  "id": "com.chiller3.bcr",
+  "timestamp": 1795048901,
+  "versions": [
+    {
+      "timestamp": 1795048901,
+      "version": "v3.12",
+      "versionCode": 199680,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2714803,
+      "prerelease": false,
+      "sha256": "8f568248a5e81751631fb42d846f2230e585aae7c24f9ecc4912e18880cb53b6"
+    }
+  ],
+  "version": "v3.12",
+  "versionCode": 199680
+}

@@ -1,0 +1,18 @@
+{
+  "id": "MFGA",
+  "timestamp": 1797575133,
+  "versions": [
+    {
+      "timestamp": 1797575133,
+      "version": "17.1.2.12-18-alpha2",
+      "versionCode": 1717180006,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180006/MFGA-17.1.2.12-18-alpha2.1717180006.zip",
+      "changelog": " 17.1.2.12-18-alpha2(1717180006)\r\n - 1.同步部分字体\r\n - 2.WebUI:新增主字体字重(粗细)修改，需 Android 12+\r\n - 3.优化重启后的屏蔽GMSF状态判断逻辑\r\n -------\r\n17.1.2.12-18-alpha2(1717180006)\r\n - 1.Synced fonts\r\n - 2.WebUI:Added primary font weight customization requires Android 12+\r\n - 3.Optimized post-reboot GMSF blocking status detection logic",
+      "size": 133050155,
+      "prerelease": false,
+      "sha256": "c4288266e523993742079383853194367f9b7230338568322d9177b5cd51cd36"
+    }
+  ],
+  "version": "17.1.2.12-18-alpha2",
+  "versionCode": 1717180006
+}

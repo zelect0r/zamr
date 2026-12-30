@@ -1,0 +1,18 @@
+{
+  "id": "swapboost",
+  "timestamp": 1798141455,
+  "versions": [
+    {
+      "timestamp": 1798141455,
+      "version": "v2.0.0",
+      "versionCode": 20000,
+      "zipUrl": "https://github.com/yadavnikhil03/SwapBoost-Pro/releases/download/v2.0.0/SwapBoost-Pro-v2.0.0.zip",
+      "changelog": "\nRewritten from scratch. Works with Magisk, KernelSU and APatch.\n\n### New\n- WebUI with live memory use, four profiles and manual control of every setting. Changes apply without a reboot.\n- Stock profile that gives your ROM's own values back.\n- zRAM compression can be chosen from what your kernel offers.\n- Settings pause themselves if the phone restarts twice right after applying them.\n- Updates arrive in your root manager.\n\n### Fixed\n- The ZIP contained an empty installer script, so managers that rely on it installed nothing.\n- zRAM was resized without a reset, which the kernel refuses once zRAM is in use.\n- The swapfile asked for a negative priority, which `swapon` does not accept.\n- Settings were read from `/sdcard` before it was available.\n- Swappiness above 100 failed on kernels older than 5.8. It now falls back to 100.\n- Android 17 sets up zRAM after boot and could undo the changes. SwapBoost now waits for it.\n- Swap is checked after it is turned on, and formatted again if the kernel uses only part of it.\n\n### Removed\n- The SELinux rule that let the kernel access everything. It was not needed.\n- `/sdcard/swapboost.conf`. Any app with storage access could use it to run commands as root.\n- I/O scheduler changes.\n\n### Changed\n- The swapfile is now off unless you turn it on. The old `/data/swapfile` is deleted; a size you had set in `swapboost.conf` is kept.\n",
+      "size": 22653,
+      "prerelease": false,
+      "sha256": "646b78478903a2383bc0e0bd00f9f370687a1903299191275474c070f4ffd270"
+    }
+  ],
+  "version": "v2.0.0",
+  "versionCode": 20000
+}

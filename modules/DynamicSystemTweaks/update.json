@@ -1,0 +1,18 @@
+{
+  "id": "DynamicSystemTweaks",
+  "timestamp": 1793169023,
+  "versions": [
+    {
+      "timestamp": 1793169023,
+      "version": "v4.9",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.9/DynamicSystemTweaks-v4.9.zip",
+      "changelog": "**Full Changelog**: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/compare/v4.8...v4.9",
+      "size": 9364,
+      "prerelease": false,
+      "sha256": "b7344650ad4c5adb58981cf6e6814f2a1916cc17cb1de9bae1c4ce9456db76b9"
+    }
+  ],
+  "version": "v4.9",
+  "versionCode": 29
+}

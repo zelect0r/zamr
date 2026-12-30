@@ -1,0 +1,22 @@
+{
+  "id": "geergit_zygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/pyshivam/geergit-discussion.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/pyshivam/geergit-discussion",
+  "source": "https://github.com/pyshivam/geergit-discussion",
+  "category": "Privacy",
+  "categories": [
+    "Privacy",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798237560.0,
+  "versions": 1
+}

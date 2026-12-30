@@ -1,0 +1,22 @@
+{
+  "id": "usb-arsenal",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ravindu644/USB-Arsenal.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/ravindu644/USB-Arsenal",
+  "source": "https://github.com/ravindu644/USB-Arsenal",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797081054.0,
+  "versions": 1
+}

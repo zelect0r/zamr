@@ -1,0 +1,18 @@
+{
+  "id": "duckusb_zygisk",
+  "timestamp": 1798586200,
+  "versions": [
+    {
+      "timestamp": 1798586200,
+      "version": "2.2.6",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Bouteillepleine/DuckUSB/releases/download/zygisk-v2.2.6/DuckUSB-Zygisk-2.2.6-release.zip",
+      "changelog": "## What's Changed\n* Fix the crash next to Vector and the review findings, 2.2.6 by @Bouteillepleine in https://github.com/Bouteillepleine/DuckUSB/pull/20\n\n\n**Full Changelog**: https://github.com/Bouteillepleine/DuckUSB/compare/zygisk-v2.2.5...zygisk-v2.2.6",
+      "size": 1103780,
+      "prerelease": false,
+      "sha256": "ba44ead0138d53f1fa328bcc4f5c14f8b6cf8907c8713f23e361188f74d6f2c7"
+    }
+  ],
+  "version": "2.2.6",
+  "versionCode": 42
+}

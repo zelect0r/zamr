@@ -1,0 +1,22 @@
+{
+  "id": "perfmtk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/JUANIMAN/PerfMTK.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/JUANIMAN/PerfMTK",
+  "source": "https://github.com/JUANIMAN/PerfMTK",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798519685.0,
+  "versions": 1
+}

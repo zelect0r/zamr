@@ -1,0 +1,22 @@
+{
+  "id": "busybox-brutal",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/feravolt/Busybox-brutal.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/feravolt/Busybox-brutal",
+  "source": "https://github.com/feravolt/Busybox-brutal",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797762800.0,
+  "versions": 1
+}

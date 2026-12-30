@@ -1,0 +1,22 @@
+{
+  "id": "duck-toolbox",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/eltavine/Duck-ToolBox.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/eltavine/Duck-ToolBox",
+  "source": "https://github.com/eltavine/Duck-ToolBox",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798058950.0,
+  "versions": 1
+}

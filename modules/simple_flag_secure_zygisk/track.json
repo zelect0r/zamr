@@ -1,0 +1,22 @@
+{
+  "id": "simple_flag_secure_zygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ShivamXD6/Simple-Flag-Secure.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/ShivamXD6/Simple-Flag-Secure",
+  "source": "https://github.com/ShivamXD6/Simple-Flag-Secure",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1792403480.0,
+  "versions": 1
+}

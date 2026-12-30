@@ -1,0 +1,18 @@
+{
+  "id": "doppid",
+  "timestamp": 1795802785,
+  "versions": [
+    {
+      "timestamp": 1795802785,
+      "version": "0.1.0",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/andrielc/doppid/releases/download/v0.1.0/doppid-v0.1.0.zip",
+      "changelog": "# 🎭 DoppId v0.1.0\r\n\r\n**Per-app device identity for rooted Android.**\r\n\r\nDoppId gives chosen apps their own `android_id`, advertising ID, app set ID and\r\nWidevine device ID. Every other app, and the system, keeps the real device.\r\n\r\n## ✨ Highlights\r\n\r\n- **Per-app `android_id`** — each target gets its own SSAID; every other app keeps\r\n  the real one.\r\n- **Advertising ID / app set ID** — swapped at the Binder boundary, with no dex,\r\n  no classloader changes and no worker thread.\r\n- **Widevine device ID** — only `MediaDrm.getPropertyByteArray(\"deviceUniqueId\")`\r\n  is replaced.\r\n- **One phone identity, many apps** — the three device ids are shared by the\r\n  targets; each app keeps its own `android_id`.\r\n- **Reversible** — originals are recorded, `uninstall.sh` restores them, and a\r\n  copy of each settings file is kept before the first write.\r\n- **KernelSU + Magisk** — one arm64 module, Zygisk API 4.\r\n\r\n## 📦 Assets\r\n\r\n| File | What |\r\n|---|---|\r\n| `doppid-v0.1.0.zip` | The module for KernelSU or Magisk |\r\n| `doppid-test.apk` | Test app; logs every id as a target reads it |\r\n| `SHA256SUMS` | Checksums |\r\n| `updates.json` | Update metadata for the managers |\r\n\r\n## ✅ Requirements\r\n\r\n- KernelSU or Magisk, with Zygisk.\r\n- arm64, Android 8.0+.\r\n- App set ID needs Android 14+; `android_id` handles ABX (12+) and plain XML.\r\n\r\n## 🚀 Install\r\n\r\n1. Install `doppid-v0.1.0.zip` from the manager, or run `./install.sh` from source.\r\n2. Reboot.\r\n3. As root: `sh /data/adb/modules/doppid/cli enable <package>`\r\n4. Reboot for the `android_id`; the other three apply at the app's next start.\r\n5. Check with `sh /data/adb/modules/doppid/cli status` and `./probe.sh --module`.\r\n\r\n> Upgrading from the pre-release `SpoofNewDev` name? Uninstall the old module and\r\n> the old `io.spoofnewdev.test` app first; the module id and data directory changed.\r\n\r\n## ⚠️ Limits\r\n\r\n- It changes four identifiers, not the whole device fingerprint.\r\n- It does not hide root, and does not touch Play Integrity.\r\n- The Widevine id can break protected playback; trace mode writes Binder replies to logcat.\r\n- Full list: https://github.com/andrielc/doppid#limits\r\n\r\n## 🧪 Tested\r\n\r\nPixel 10, Android 17, KernelSU + Zygisk Next 1.5.3; also inside a hardened app\r\ncompiled ahead of time.\r\n\r\nFull documentation: https://github.com/andrielc/doppid\n\n**Full Changelog**: https://github.com/andrielc/doppid/commits/v0.1.0",
+      "size": 97450,
+      "prerelease": false,
+      "sha256": "01cf9ef907c1d40214207b4119af79c9ff50361756b79527e9454ede9a386fef"
+    }
+  ],
+  "version": "0.1.0",
+  "versionCode": 1
+}

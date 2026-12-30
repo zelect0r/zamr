@@ -1,0 +1,18 @@
+{
+  "id": "targetedhide",
+  "timestamp": 1791729406,
+  "versions": [
+    {
+      "timestamp": 1791729406,
+      "version": "v3",
+      "versionCode": 300,
+      "zipUrl": "https://github.com/VisionR1/TargetedHide/releases/download/v3/TargetedHide-v3.zip",
+      "changelog": "* **Faster Folder Loading:** Reduced lag and freezing when opening large folders, photo galleries, or music libraries.\r\n* **Smooth App Performance:** Streamlined file handling to maintain responsiveness and reduce processing overhead.\r\n* **Better Custom Software Support:** Fixed storage path issues on custom manufacturer software (like Xiaomi/MIUI) so files and folders recognize correctly.\r\n* **Optimized Background Processing:** Prevented worker thread delays when apps handle multiple files at the same time.",
+      "size": 173715,
+      "prerelease": false,
+      "sha256": "4ae40d3712f1f82bda6f11741d1511eb56f3a7e486797a41c0e67e3518931392"
+    }
+  ],
+  "version": "v3",
+  "versionCode": 300
+}

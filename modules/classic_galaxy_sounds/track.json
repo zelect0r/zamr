@@ -1,0 +1,22 @@
+{
+  "id": "classic_galaxy_sounds",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Kutjaneiro/Classic-galaxy-sounds.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Kutjaneiro/Classic-galaxy-sounds",
+  "source": "https://github.com/Kutjaneiro/Classic-galaxy-sounds",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795049758.0,
+  "versions": 1
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ih8SecureLock",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/j-hc/ih8SecureLock.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/j-hc/ih8SecureLock",
+  "source": "https://github.com/j-hc/ih8SecureLock",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1792264085.0,
+  "versions": 1
+}

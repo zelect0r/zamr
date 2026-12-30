@@ -1,0 +1,18 @@
+{
+  "id": "EvilFont",
+  "timestamp": 1796318663,
+  "versions": [
+    {
+      "timestamp": 1796318663,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v2.2/Evilfont-v2.2.zip",
+      "changelog": "### 🚀 What's New\r\n\r\n#### ✅ Added\r\n- **Dastkhat_Diamond Font**: A customized version of Dastkhat with diamond-shaped dots.\r\n- **Dastkhat_Round Font**: A customized version of Dastkhat with a rounded style.\r\n- **iOS 26.4 Emojis**: New stable iOS emoji pack.\r\n\r\n#### 🔄 Changed\r\n- **Installer Efficiency**: Optimized resource extraction to install only the selected font and emoji directly to their destination while eliminating unnecessary operations.\r\n- **Clean Installation**: Automatically removes previous installation files to prevent leftover resources and conflicts during reinstallation.\r\n\r\n#### ❌ Removed\r\n- **macOS 26 Emojis**: Removed due to display issues.\r\n\r\n##### _Do you like this release? A quick star on GitHub would mean a lot! ⭐_",
+      "size": 85291824,
+      "prerelease": false,
+      "sha256": "1deec2fdfa68257acb831867546d1ec3e55f7eab1baf980de32c5dcbad753779"
+    }
+  ],
+  "version": "v2.2",
+  "versionCode": 22
+}

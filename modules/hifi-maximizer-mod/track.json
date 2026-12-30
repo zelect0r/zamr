@@ -1,0 +1,22 @@
+{
+  "id": "hifi-maximizer-mod",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/yzyhk904/hifi-maximizer-mod.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/yzyhk904/hifi-maximizer-mod",
+  "source": "https://github.com/yzyhk904/hifi-maximizer-mod",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1788097626.0,
+  "versions": 1
+}

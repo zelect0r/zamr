@@ -1,0 +1,18 @@
+{
+  "id": "cubic-adblock",
+  "timestamp": 1798490863,
+  "versions": [
+    {
+      "timestamp": 1798490863,
+      "version": "v3.33",
+      "versionCode": 3033,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.33/Cubic-AdBlock.zip",
+      "changelog": "## v3.33 - 28-12-26\n\n- Update Hosts\n\n## v3.32 - 21-12-26\n\n- Update Hosts\n\n## v3.31 - 15-12-26\n\n- Update Hosts\n\n## v3.30 - 08-12-26\n\n- Update Hosts\n\n## v3.29 - 01-12-26\n\n- Update Hosts\n\n## v3.28 - 23-11-26\n\n- Update Hosts\n\n## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3773929,
+      "prerelease": false,
+      "sha256": "d91004b6ebc076b47308c5b059239ef8109d5bd349312446c2c3690f03a24be8"
+    }
+  ],
+  "version": "v3.33",
+  "versionCode": 3033
+}

@@ -1,0 +1,18 @@
+{
+  "id": "asoul_affinity_opt",
+  "timestamp": 1789755874,
+  "versions": [
+    {
+      "timestamp": 1789755874,
+      "version": "Kana",
+      "versionCode": 284,
+      "zipUrl": "https://github.com/nakixii/Magisk_AsoulOpt/releases/download/Kana/Magisk_AsoulOpt_Kana.zip",
+      "changelog": "<img width=\"1134\" height=\"1938\" alt=\"118271723_p0\" src=\"https://github.com/user-attachments/assets/76ae449c-d3db-4f75-ad68-3aa99de8bc68\" />\r\n\r\nSource: https://www.pixiv.net/artworks/118271723\r\n\r\n新增 可对游戏单独指定 mode 和 rt / Add per-game override of mode and rt  \r\n新增 修改配置无需重启 / No reboot required to update config  \r\n  \r\n优化列表 / Optimized games  \r\n- 和平精英 / PUBGM  \r\n- ZenlessZoneZero  \r\n  \r\n新增支持 / New supported games  \r\n- CookieRun: Kingdom  \r\n- CookieRun: OvenSmash  \r\n- 杀戮尖塔2  \r\n- 街球艺术  \r\n- World of Warships: Legends  \r\n- 被尘封的故事  \r\n- Pokémon GO  \r\n",
+      "size": 19491,
+      "prerelease": false,
+      "sha256": "c571df3301fba596bc4dd0fa799146602d216e6b45a72db52744cbbc964736b0"
+    }
+  ],
+  "version": "Kana",
+  "versionCode": 284
+}

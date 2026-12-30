@@ -1,0 +1,22 @@
+{
+  "id": "cubic-adblock",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Vaz15k/Cubic-AdBlock.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Vaz15k/Cubic-AdBlock",
+  "source": "https://github.com/Vaz15k/Cubic-AdBlock",
+  "category": "Adblocking and Hosts Files",
+  "categories": [
+    "Adblocking and Hosts Files",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798490863.0,
+  "versions": 1
+}

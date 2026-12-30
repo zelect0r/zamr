@@ -1,0 +1,18 @@
+{
+  "id": "custom-certificates",
+  "timestamp": 1797757978,
+  "versions": [
+    {
+      "timestamp": 1797757978,
+      "version": "v3.7",
+      "versionCode": 57,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.7/custom-certificates-v3.7.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v3.6...v3.7",
+      "size": 99948,
+      "prerelease": false,
+      "sha256": "dc662de6cad3fb0751ae75434fe6fcd95605023526f61a54c7228cb34e84ecb5"
+    }
+  ],
+  "version": "v3.7",
+  "versionCode": 57
+}

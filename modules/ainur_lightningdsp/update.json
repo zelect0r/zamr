@@ -1,0 +1,18 @@
+{
+  "id": "ainur_lightningdsp",
+  "timestamp": 1798047451,
+  "versions": [
+    {
+      "timestamp": 1798047451,
+      "version": "v6.7.8",
+      "versionCode": 232,
+      "zipUrl": "https://github.com/zahahah/LightningDSP/releases/download/v6.7.8/LightningDSP-v6.7.8.zip",
+      "changelog": "# LightningDSP 6.7.8\n\nThis update lets Fusion Mode release its audio capture route when nothing is playing. The ZIP includes [LightningDSP Manager 1.7.8](https://github.com/zahahah/LightningDSP-App/releases/tag/LightningDSPManager-1.7.8). You only need the separate APK if you want to update the app on its own.\n\n### Fusion Mode\n- **Auto-suspend Fusion when idle** releases the capture route after 30 seconds without audio while the screen is off. Fusion starts again when the screen wakes, even before you unlock.\n- Music that's already playing keeps Fusion active. Audio that starts while Fusion is suspended uses Android's normal audio route until the screen wakes.\n- The option is on by default. Turn it off under **Audio Processing → Fusion Mode options** if you prefer to keep Fusion active. Global and Session Mode are unchanged.\n\nThe reporter on [issue #5](https://github.com/zahahah/LightningDSP/issues/5) confirmed that their OnePlus 15 enters deep sleep when Fusion is idle and that the effects return after unlocking. Thanks for testing!\n\n### Installing\n- Module **6.7.8 (232)** · Root app **1.7.8 (174)**. The ZIP contains the same signed root universal APK available separately. The audio driver and native helper are unchanged.\n- Android 14/API 34 is the minimum supported version, with Android 17 as the development focus. Global and Session Mode on KernelSU need a compatible mounting metamodule; Fusion needs root only.\n- The optional SystemUI panel requires a compatible Vector/LSPosed framework and its SystemUI scope. Legacy drivers are available for verified HIDL audio hosts. Device firmware determines which audio paths and hooks are available.\n",
+      "size": 54246788,
+      "prerelease": false,
+      "sha256": "846a291be1ef563958f567e33d3973e63f46ed8f36f00b72a5166f97c8106848"
+    }
+  ],
+  "version": "v6.7.8",
+  "versionCode": 232
+}

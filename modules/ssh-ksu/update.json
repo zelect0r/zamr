@@ -1,0 +1,18 @@
+{
+  "id": "ssh-ksu",
+  "timestamp": 1797420317,
+  "versions": [
+    {
+      "timestamp": 1797420317,
+      "version": "1.3.0",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/jtnqr/ssh-ksu/releases/download/v1.3.0/ssh-ksu-1.3.0.zip",
+      "changelog": "# ssh-ksu v1.3.0\n\nThis release moves the module binaries out of `system/` and into the module's own directory, so `sshd` and the bundled tools no longer depend on anything being mounted at `/system/bin`. SSH now starts on setups where the module's files are not mounted, including KernelSU with NoMount (#2).\n\n### What changed\n- Moved binaries from `system/bin` to `bin/` and built `sshd` to re-exec `sshd-session` and `sshd-auth` from there.\n- Added root-only permissions on `sshd` log and pid files.\n- Updated existing login profiles to the new binary path on upgrade.\n- Fixed SSH not starting when the `/system/bin` helpers are missing.\n- Fixed the daemon log reporting a successful start after a failed launch.\n\nDo not downgrade to 1.2.x after installing this release. Older builds look for `sshd-session` and `sshd-auth` under `/system/bin` again and fail unless that directory is mounted.\n\nDownload `ssh-ksu-1.3.0.zip` below (`arm64-v8a` + `x86_64`) or update in-app via KernelSU / APatch / Magisk Manager.\n\nFull changelog: https://github.com/jtnqr/ssh-ksu/compare/v1.2.2...v1.3.0\n",
+      "size": 14290306,
+      "prerelease": false,
+      "sha256": "4e3c2f5f6aa35bd16a53cd5f0215d44f214e538812f8149bc2deeb64101fd869"
+    }
+  ],
+  "version": "1.3.0",
+  "versionCode": 7
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ainur_lightningdsp",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/zahahah/LightningDSP.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/zahahah/LightningDSP",
+  "source": "https://github.com/zahahah/LightningDSP",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798047451.0,
+  "versions": 1
+}

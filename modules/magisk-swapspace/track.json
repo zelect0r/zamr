@@ -1,0 +1,22 @@
+{
+  "id": "magisk-swapspace",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/chkndrp/magisk-swapspace.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/chkndrp/magisk-swapspace",
+  "source": "https://github.com/chkndrp/magisk-swapspace",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798494098.0,
+  "versions": 1
+}

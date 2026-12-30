@@ -1,0 +1,18 @@
+{
+  "id": "universal-gms-doze",
+  "timestamp": 1792967689,
+  "versions": [
+    {
+      "timestamp": 1792967689,
+      "version": "1.9.4",
+      "versionCode": 194,
+      "zipUrl": "https://github.com/LeanxModulostk/universal-gms-doze/releases/download/1.9.4/gms_1.9.4.zip",
+      "changelog": "<img width=\"1020\" height=\"460\" alt=\"1793044189104\" src=\"https://github.com/user-attachments/assets/f41d5ecf-f410-4550-85b4-716f76e515f6\" />\r\n\r\n\r\nPatches Google Play services, Google Play Store and certain processes/services to be able to use battery optimizations\r\n\r\n- Donations: [PayPal](https://www.paypal.me/LeanHijosdesusMadres) - [LiberaPay](https://liberapay.com/LeanHijosdesusMadres) - [Ko-fi](https://ko-fi.com/leantupapi) - [Binance](https://app.binance.com/qr/dplk7b28e9c123ff4e378b472505b0adba63) - [SociaBuzz](https://sociabuzz.com/leanhijosdesusmadres/support) - [More](https://t.me/modulemagiskChiase/4846)",
+      "size": 642039,
+      "prerelease": false,
+      "sha256": "49efa224f0c3413595b15b8d18c8cd04ef5a6165e3cc49b6230dae9ccfa2f98c"
+    }
+  ],
+  "version": "1.9.4",
+  "versionCode": 194
+}

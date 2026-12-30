@@ -1,0 +1,18 @@
+{
+  "id": "magisk-frida",
+  "timestamp": 1798060292,
+  "versions": [
+    {
+      "timestamp": 1798060292,
+      "version": "17.32.3-1",
+      "versionCode": 17320301,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.3-1/MagiskFrida-17.32.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 148513688,
+      "prerelease": false,
+      "sha256": "c1091daa0d2c3abdc9e9e81878bced9272b2eb627142ef4488de7138134366b6"
+    }
+  ],
+  "version": "17.32.3-1",
+  "versionCode": 17320301
+}

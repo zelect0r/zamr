@@ -1,0 +1,18 @@
+{
+  "id": "scenethesky",
+  "timestamp": 1791328422,
+  "versions": [
+    {
+      "timestamp": 1791328422,
+      "version": "Monster (20260930)",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/WeirdMidas/SkySceneAddon/releases/download/20260930/SkyScene.Add-on.zip",
+      "changelog": "Brutal changes to how the SkyScene Add-on improves memory management, preventing bypasses, reducing intervention in modified kernels, and improving compatibility with various kernels and custom ROMs A ton of things were removed, so we can't talk much about them here, since there are many (and I've forgotten most of them over time).\r\n\r\nDownload the module from the releases below and test it. There have been many modifications, so testing is welcome to see if you like this version. You might notice a significant boost in the overall fluidity of the UI (at least I experienced this improvement on my SOC).\r\n\r\n- Added: Now the user can see the maximum amount of RAM their device has in the panel, cool, right?\r\n- Improved and Removed: Kswapd in Traditional LRU is more predictable, slightly improving UI fluidity. The mlocked adjustment has been removed, as it has become less necessary with kswapd acting more predictably.\r\n- Removed: Functions that I didn't use or that were implemented incorrectly.",
+      "size": 57406,
+      "prerelease": false,
+      "sha256": "b1d7257384eeba7ef7619450e94b6247afe390c56d331a9fc2e128b26199b2ce"
+    }
+  ],
+  "version": "Monster (20260930)",
+  "versionCode": 21
+}

@@ -1,0 +1,22 @@
+{
+  "id": "razr-airdrop",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Th0rgal/qualcomm-airdrop.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Th0rgal/qualcomm-airdrop",
+  "source": "https://github.com/Th0rgal/qualcomm-airdrop",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795895872.0,
+  "versions": 1
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vpnhide_zygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/okhsunrog/vpnhide.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/okhsunrog/vpnhide",
+  "source": "https://github.com/okhsunrog/vpnhide",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1791811523.0,
+  "versions": 1
+}

@@ -1,0 +1,18 @@
+{
+  "id": "smalipatcher_reborn",
+  "timestamp": 1798096728,
+  "versions": [
+    {
+      "timestamp": 1798096728,
+      "version": "v0.5.2-dev",
+      "versionCode": 502,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.5.2-dev/SmaliPatcherReborn-module-v0.5.2-dev.zip",
+      "changelog": "Smali Patcher Reborn v0.5.2-dev — patches your phone's own `services.jar` on the device, at install time. Android 10 to 17, as a Magisk/KernelSU/APatch module, plus a Windows/Linux/macOS desktop app.\n\n## What's new since v0.5.1-dev\n\n- **Fixed: patching failed on Android 10, 11 and 12.** v0.5.1-dev stopped with \"Patch failed. Nothing was changed on your system\" on these versions. If that happened to you, install this version. Tested by installing and booting on Android 10, 11 and 12 emulators.\n- **Fixed: Android 17 on Pixel.** Some `services.jar` files hold several dex files in one container, and only the first was searched. All of them are read now. Tested on a Pixel 8 with Android 17.\n\nNot tested on Samsung hardware — please report results.\n\n## Downloads\n\n- `SmaliPatcherReborn-module-v0.5.2-dev.zip` — the Magisk/KernelSU/APatch module alone\n- `SmaliPatcherReborn-windows-x64.exe` — Windows desktop app\n- `SmaliPatcherReborn-linux-x64.tar.gz` — Linux desktop app (extract, no chmod needed)\n- `SmaliPatcherReborn-macos-arm64-UNTESTED.tar.gz` / `SmaliPatcherReborn-macos-x64-UNTESTED.tar.gz` — macOS builds, not yet tested on real hardware\n\nChecksums are in `SHA256SUMS.txt`.\n",
+      "size": 1097882,
+      "prerelease": false,
+      "sha256": "a2e79d93a121f84e873a522cd742f99e1272305bf079e12a1149ba5a802d8fc4"
+    }
+  ],
+  "version": "v0.5.2-dev",
+  "versionCode": 502
+}

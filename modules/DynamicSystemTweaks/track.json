@@ -1,0 +1,22 @@
+{
+  "id": "DynamicSystemTweaks",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module",
+  "source": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1793169023.0,
+  "versions": 1
+}

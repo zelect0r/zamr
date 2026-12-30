@@ -1,0 +1,22 @@
+{
+  "id": "audio-misc-settings",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings",
+  "source": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1793022337.0,
+  "versions": 1
+}

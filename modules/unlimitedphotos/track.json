@@ -1,0 +1,22 @@
+{
+  "id": "unlimitedphotos",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Rev4N1/GPhotosUnlimited.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Rev4N1/GPhotosUnlimited",
+  "source": "https://github.com/Rev4N1/GPhotosUnlimited",
+  "category": "Apps",
+  "categories": [
+    "Apps",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1789633410.0,
+  "versions": 1
+}

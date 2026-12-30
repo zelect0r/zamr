@@ -1,0 +1,22 @@
+{
+  "id": "block_ota_update",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/manhgdev/Block-OTA-Update.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/manhgdev/Block-OTA-Update",
+  "source": "https://github.com/manhgdev/Block-OTA-Update",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1786451256.0,
+  "versions": 1
+}

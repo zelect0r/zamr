@@ -1,0 +1,22 @@
+{
+  "id": "doppid",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/andrielc/doppid.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/andrielc/doppid",
+  "source": "https://github.com/andrielc/doppid",
+  "category": "Privacy",
+  "categories": [
+    "Privacy",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795802785.0,
+  "versions": 1
+}

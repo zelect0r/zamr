@@ -1,0 +1,22 @@
+{
+  "id": "rclone",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/NewFuture/rclone-fuse3-magisk.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/NewFuture/rclone-fuse3-magisk",
+  "source": "https://github.com/NewFuture/rclone-fuse3-magisk",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1794138502.0,
+  "versions": 1
+}

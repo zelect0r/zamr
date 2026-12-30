@@ -1,0 +1,22 @@
+{
+  "id": "targetedhide",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/VisionR1/TargetedHide.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VisionR1/TargetedHide",
+  "source": "https://github.com/VisionR1/TargetedHide",
+  "category": "Privacy",
+  "categories": [
+    "Privacy",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1791729406.0,
+  "versions": 1
+}

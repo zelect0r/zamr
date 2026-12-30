@@ -1,0 +1,22 @@
+{
+  "id": "MagicalProtection",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/programminghoch10/MagicalProtection.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/programminghoch10/MagicalProtection",
+  "source": "https://github.com/programminghoch10/MagicalProtection",
+  "category": "Adblocking and Hosts Files",
+  "categories": [
+    "Adblocking and Hosts Files",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1788911826.0,
+  "versions": 1
+}

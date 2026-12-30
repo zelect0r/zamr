@@ -1,0 +1,18 @@
+{
+  "id": "stopservices",
+  "timestamp": 1796133682,
+  "versions": [
+    {
+      "timestamp": 1796133682,
+      "version": "v1.1",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/LeanxModulostk/Stop_Service/releases/download/v1.1/Stop_Services_v1.1.zip",
+      "changelog": "<img width=\"2000\" height=\"2000\" alt=\"1795149088842\" src=\"https://github.com/user-attachments/assets/d475c0d7-88f5-46d0-9acb-b36a861b2445\" />\r\n\r\n# Stop Services!\r\n\r\nA module that stops logging, tracing and telemetry services on Android at boot, with a WebUI to manage the list and check the result.\r\n\r\nChangelog:\r\n- Remove non-logging services from the default list (thermal-engine, cnss-daemon, vendor.lowi, wfd*/wifidisplay*, CastManagerService, vendor.ipacm-diag)\r\n- Added minidump64 to the default list\r\n- Replace `chmod -R 777 $MODPATH` with set_perm_recursive 0 0 0755 0644 (customize.sh)\r\n\r\n# Support: [Telegram](https://t.me/modulostk)",
+      "size": 1234576,
+      "prerelease": false,
+      "sha256": "9b69eb2af1c83d462f4a2197583c492ffa56b5026eb55cc242a5cac3c93a52e0"
+    }
+  ],
+  "version": "v1.1",
+  "versionCode": 2
+}

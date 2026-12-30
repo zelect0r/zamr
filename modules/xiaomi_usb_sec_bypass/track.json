@@ -1,0 +1,22 @@
+{
+  "id": "xiaomi_usb_sec_bypass",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/CHERWING/xiaomi_usb_security_bypass.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/CHERWING/xiaomi_usb_security_bypass",
+  "source": "https://github.com/CHERWING/xiaomi_usb_security_bypass",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797782330.0,
+  "versions": 1
+}

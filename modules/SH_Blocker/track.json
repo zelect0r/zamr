@@ -1,0 +1,22 @@
+{
+  "id": "SH_Blocker",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/pantsufan/BlockAds.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/pantsufan/BlockAds",
+  "source": "https://github.com/pantsufan/BlockAds",
+  "category": "Adblocking and Hosts Files",
+  "categories": [
+    "Adblocking and Hosts Files",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797388237.0,
+  "versions": 1
+}

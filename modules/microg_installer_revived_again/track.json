@@ -1,0 +1,22 @@
+{
+  "id": "microg_installer_revived_again",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/spacealtctrl/microg_installer_revived_again.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/spacealtctrl/microg_installer_revived_again",
+  "source": "https://github.com/spacealtctrl/microg_installer_revived_again",
+  "category": "Privacy",
+  "categories": [
+    "Privacy",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797943571.0,
+  "versions": 1
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ByeBlur",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LeanxModulostk/Bye-Blur.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LeanxModulostk/Bye-Blur",
+  "source": "https://github.com/LeanxModulostk/Bye-Blur",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1794603475.0,
+  "versions": 1
+}

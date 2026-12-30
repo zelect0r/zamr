@@ -1,0 +1,18 @@
+{
+  "id": "KernelEnhancer",
+  "timestamp": 1794204835,
+  "versions": [
+    {
+      "timestamp": 1794204835,
+      "version": "6.0 (stable-2026.11.09)",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V6.0/KernelEnhancerV6.0.zip",
+      "changelog": "**Kernel** **Enhancer** V6.0 (stable-2026.11.09)\r\n\r\n- Three profiles now: Battery, Balanced, Performance. Your old V5 tuning is the Balanced one.\r\n- Action button cycles through the profiles and applies them right away, no reboot.\r\n- Restore stock puts every original kernel value back, also without a reboot.\r\n- New WebUI in the Network Enhancer style, with Light / Extreme Black themes and 15 languages.\r\n- Home shows your profile, kernel, RAM/ZRAM usage and CPU clusters live.\r\n- Logs viewer with search, copy and export, plus a one-tap bug report.\r\n- Zip is signed and every file is checked on install, so a modified zip won't flash.",
+      "size": 2631758,
+      "prerelease": false,
+      "sha256": "7175286bf8b2ab84acc8a040d689817c76bbe9883ca1d7d26d58062f4753d00f"
+    }
+  ],
+  "version": "6.0 (stable-2026.11.09)",
+  "versionCode": 60
+}

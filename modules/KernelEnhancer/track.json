@@ -1,0 +1,22 @@
+{
+  "id": "KernelEnhancer",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/RAAJK20Pro/KernelEnhancer.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/RAAJK20Pro/KernelEnhancer",
+  "source": "https://github.com/RAAJK20Pro/KernelEnhancer",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1794204835.0,
+  "versions": 1
+}

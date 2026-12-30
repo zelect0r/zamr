@@ -1,0 +1,18 @@
+{
+  "id": "encore",
+  "timestamp": 1791234296,
+  "versions": [
+    {
+      "timestamp": 1791234296,
+      "version": "5.2.2 (1571-47cdb70-main)",
+      "versionCode": 1571,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.2.2/encore-5.2.2-1571-47cdb70-main.zip",
+      "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Fix binder resolver for Android version newer than A12\r\n- Fix binder resolver for jailbreak users\r\n- Various UI/UX optimization and translation update on WebUI\r\n- Other misc changes and optimizations\r\n\r\n**Full Changelog**: https://github.com/Rem01Gaming/encore/compare/5.2.1...5.2.2",
+      "size": 2309385,
+      "prerelease": false,
+      "sha256": "4613856c5b87e79240d358c58baae1ec293c142cabc7d6ebd5a04788be49423b"
+    }
+  ],
+  "version": "5.2.2 (1571-47cdb70-main)",
+  "versionCode": 1571
+}

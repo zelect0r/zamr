@@ -1,0 +1,22 @@
+{
+  "id": "MyJetBrainsMonoFont",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Mars-Wave/jetbrains-font-magisk-module.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Mars-Wave/jetbrains-font-magisk-module",
+  "source": "https://github.com/Mars-Wave/jetbrains-font-magisk-module",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795679993.0,
+  "versions": 1
+}

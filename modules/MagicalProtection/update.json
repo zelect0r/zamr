@@ -1,0 +1,18 @@
+{
+  "id": "MagicalProtection",
+  "timestamp": 1788911826,
+  "versions": [
+    {
+      "timestamp": 1788911826,
+      "version": "mv19-hv121-46cc856",
+      "versionCode": 1900121,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv121/MagicalProtection-mv19-hv121.zip",
+      "changelog": "",
+      "size": 1618052,
+      "prerelease": false,
+      "sha256": "3a8227fd3204af49afe0e7b73ad051111793dec808ffbaf37d49a9eae9dc390f"
+    }
+  ],
+  "version": "mv19-hv121-46cc856",
+  "versionCode": 1900121
+}

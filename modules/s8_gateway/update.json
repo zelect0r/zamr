@@ -1,0 +1,18 @@
+{
+  "id": "s8_gateway",
+  "timestamp": 1797423363,
+  "versions": [
+    {
+      "timestamp": 1797423363,
+      "version": "v1.6.10",
+      "versionCode": 169,
+      "zipUrl": "https://github.com/shao-ye/android-usb-gateway/releases/download/v1.6.10/android-usb-gateway-magisk-v1.6.10.zip",
+      "changelog": "## What's Changed (v1.6.10)\n\n### 简体中文\n- **修复 Android 发布包 `sing-box` 兼容性（#1，感谢 @mc373906408）**：发布流水线改为使用 Android NDK 交叉编译真正的 `android/arm64`（Bionic `/system/bin/linker64`）版本 `sing-box`，彻底解决部分 Android 设备刷入旧版 `linux-arm64`（glibc）二进制时报 `no such file or directory` 无法启动的问题；同时自动补齐 `route.default_domain_resolver: \"dns_direct\"` 并兼容老配置。\n- **防止 TPROXY / DNS 监听自环回连（#1，感谢 @mc373906408）**：在 `sing-box` 路由规则最顶部与 `iptables OUTPUT`（`mark 0xff`）加入自环保护，阻止异常连接打回 `12345~12347` / `15353~15354` 监听口引发多核 CPU 飙升。\n- **调试日志改为默认关闭 + 有界留存（#1，感谢 @mc373906408）**：新增「实时连接与日志」页调试日志开关与持久化 `s8-debug.conf`（默认关闭，输出直连 `/dev/null`）；开启后总容量限制 5 GiB、按天无断网 `copytruncate` 轮转、自动清理 3 天前日志，且采用真实文件句柄确保「仅升级面板」热重启不断网。\n- **「概览与设备分配」与「代理组」页面 3 秒无感实时刷新**：两页均新增独立的「自动刷新 3s」开关（默认开启，切后台/切标签页/打开弹窗自动暂停）；概览页采用原地 DOM 局部更新，不打断备注输入和出口下拉选择；代理组页采用按卡片增量更新并保留「测归属」进度。\n- **后端轮询性能优化**：合并 `/api/status` 中重复的设备枚举、缓存运营商属性（响应从 ~647ms 降至 ~99ms）；`/api/groups` 改为单次批量 `GET /proxies` 并与 `/connections` 并发获取（响应从 ~895ms 降至 ~63ms）。\n- **恢复 `wlan0:9080` 可选局域网转发规则**：在 `magisk-module/service.sh` 中补回 `LAN_FWD_PORT=\"9080\"` 转发规则，确保持久化跨升级不丢失。\n\n### English\n- **Android-Compatible `sing-box` Release Binary (#1, thanks @mc373906408)**: Cross-compile `sing-box` for `android/arm64` (Bionic `/system/bin/linker64`) with Android NDK in the release workflow instead of packaging upstream glibc `linux-arm64`, fixing `no such file or directory` startup failures on Android; also auto-populates `route.default_domain_resolver: \"dns_direct\"` with legacy config fallback.\n- **TPROXY & DNS Self-Dial Loop Guard (#1, thanks @mc373906408)**: Adds top-level `hijack-dns` / loopback `reject` rules in `sing-box` and `iptables OUTPUT` (`mark 0xff`) guards to prevent listener self-dial loops from pegging CPU cores.\n- **Opt-In Bounded Debug Logging (#1, thanks @mc373906408)**: Adds a Live-tab debug logging toggle backed by `s8-debug.conf` (off by default, redirected to `/dev/null`), 5 GiB aggregate cap, 72h auto-pruning, zero-disconnect daily `copytruncate`, and pipe-free `*os.File` descriptors so panel hot-restarts never trigger `SIGPIPE` on running cores.\n- **3-Second Live Auto-Refresh for Overview & Proxy Groups**: Adds per-tab \"Live 3s\" toggles (auto-pausing in background, other tabs, or open modals). Overview patches dynamic cells in-place without disrupting note inputs or egress dropdowns; Proxy Groups diffs per card and preserves in-progress GeoIP probes.\n- **Backend Polling Optimizations**: Deduplicated device scans & cached cellular operator prop in `/api/status` (~647ms → ~99ms); batched Clash `GET /proxies` concurrently with `/connections` in `/api/groups` (~895ms → ~63ms).\n- **Restore Optional `wlan0:9080` LAN Port Forward**: Re-added `LAN_FWD_PORT=\"9080\"` forwarding rules in `magisk-module/service.sh` so LAN-to-USB-host forwarding persists across upgrades.\n\n**Full Changelog**: https://github.com/shao-ye/android-usb-gateway/compare/v1.6.9...v1.6.10",
+      "size": 37825623,
+      "prerelease": false,
+      "sha256": "d824530ee1cd94431fb24b611762061f5a9055c20a897fb42c40754c17e28189"
+    }
+  ],
+  "version": "v1.6.10",
+  "versionCode": 169
+}

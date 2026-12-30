@@ -1,0 +1,18 @@
+{
+  "id": "classic_galaxy_sounds",
+  "timestamp": 1795049758,
+  "versions": [
+    {
+      "timestamp": 1795049758,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/Kutjaneiro/Classic-galaxy-sounds/releases/download/v1.0.3/ClassicGalaxySounds-v1.0.3-Android-root-module.zip",
+      "changelog": "## Which file do I need?\n\n**📱 On your Samsung phone: `ClassicGalaxySounds-…-Android-root-module.zip`**\nThis is the one most people need. It's a root module, not a sound pack:\ninstall it in Magisk, KernelSU or APatch (*Modules → Install*). Put the\nofficial firmware of the old Galaxy in your **Download** folder first; the\nmodule extracts the sounds from it. Requirements and steps:\n[README](https://github.com/Kutjaneiro/classic-galaxy-sounds#readme).\n\n> ⚠️ With temporary root, don't press *Reboot* after installing: no reboot is\n> needed, and a full reboot drops root.\n\n**💻 Optional, on a computer: `SoundExtractor-…`**\nOnly if you'd rather extract the sounds on a computer and copy them to the\nphone. Pick the one for your system: Windows, macOS (Apple Silicon or Intel)\nor Linux.\n\n\n**Full Changelog**: https://github.com/Kutjaneiro/Classic-galaxy-sounds/commits/v1.0.3",
+      "size": 1976875,
+      "prerelease": false,
+      "sha256": "e5195f5557a2e0a27d0b2ad2e4cae723427654716fbd1b8db5495618cd6ae351"
+    }
+  ],
+  "version": "v1.0.3",
+  "versionCode": 103
+}

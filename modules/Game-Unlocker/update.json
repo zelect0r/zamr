@@ -1,0 +1,18 @@
+{
+  "id": "Game-Unlocker",
+  "timestamp": 1798575705,
+  "versions": [
+    {
+      "timestamp": 1798575705,
+      "version": "v2.3.0-beta.5",
+      "versionCode": 235,
+      "zipUrl": "https://github.com/yadavnikhil03/GameUnlocker/releases/download/v2.3.0-beta.5/GameUnlocker_v2.3.0-beta.5.zip",
+      "changelog": "\n### New\n- **Report a problem.** This button in Settings opens the bug report form on GitHub with your log already filled in. You see everything before you post it.\n\n### Fixed\n- Games no longer see a different Android version than your phone has. The version did not fit the rest of the system, which can crash games on phones that are not on Android 16.\n- The maker of the Samsung phones and of Snapdragon chips is now written the way real phones write it.\n- The Games log has only Game Unlocker's own lines. It could include your list of installed modules when you opened KernelSU.\n- The message that says where a file was saved fits on the screen.\n\n### Changed\n- The saved log has everything a bug report needs: your phone, root manager, Zygisk, memory, and the setup of your installed games.\n- The Crashes tab shows why Android closed a game, for example because the phone ran out of memory (Android 11+).\n- Performance mode logs each change once. On phones that keep resetting the speed limits, it filled the log every few seconds.\n- New phones no longer have an Android version field, since it is not used anymore.\n\n",
+      "size": 3500791,
+      "prerelease": true,
+      "sha256": "ff9175a678c15ca64d82e9db4e21d1af8fdc4aa76f71416375be49b2fdeffc7d"
+    }
+  ],
+  "version": "v2.3.0-beta.5",
+  "versionCode": 235
+}

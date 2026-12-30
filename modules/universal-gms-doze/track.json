@@ -1,0 +1,22 @@
+{
+  "id": "universal-gms-doze",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LeanxModulostk/universal-gms-doze.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LeanxModulostk/universal-gms-doze",
+  "source": "https://github.com/LeanxModulostk/universal-gms-doze",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1792967689.0,
+  "versions": 1
+}

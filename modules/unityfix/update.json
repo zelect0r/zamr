@@ -1,0 +1,18 @@
+{
+  "id": "unityfix",
+  "timestamp": 1795309651,
+  "versions": [
+    {
+      "timestamp": 1795309651,
+      "version": "10",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/LeanxModulostk/UnityFix/releases/download/v10/UnityFix_v10.zip",
+      "changelog": "<img width=\"830\" height=\"460\" alt=\"unityfix\" src=\"https://github.com/user-attachments/assets/862dab1f-f184-410f-b28c-b206e13438ac\" />\r\n\r\n\r\nImproves the performance of Call of Duty Mobile, Genshin Impact and other Unity engine games (You can add the library for a game or app via the web UI.)\r\n\r\n- Donations: [PayPal](https://www.paypal.me/LeanHijosdesusMadres) - [LiberaPay](https://liberapay.com/LeanHijosdesusMadres) - [Ko-fi](https://ko-fi.com/leantupapi) - [Binance](https://app.binance.com/qr/dplk7b28e9c123ff4e378b472505b0adba63) - [SociaBuzz](https://sociabuzz.com/leanhijosdesusmadres/support) - [More](https://t.me/modulemagiskChiase/4846)",
+      "size": 856934,
+      "prerelease": false,
+      "sha256": "5d7c6412b9d3b8e915961ba7bd57fe3fe3bf30a0a24cf31360fe57d40fdd5f49"
+    }
+  ],
+  "version": "10",
+  "versionCode": 10
+}

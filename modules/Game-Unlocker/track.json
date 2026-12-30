@@ -1,0 +1,22 @@
+{
+  "id": "Game-Unlocker",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/yadavnikhil03/GameUnlocker.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/yadavnikhil03/GameUnlocker",
+  "source": "https://github.com/yadavnikhil03/GameUnlocker",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798575705.0,
+  "versions": 1
+}

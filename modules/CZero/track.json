@@ -1,0 +1,22 @@
+{
+  "id": "CZero",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Nagikun0/CZero.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Nagikun0/CZero",
+  "source": "https://github.com/Nagikun0/CZero",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798625132.0,
+  "versions": 1
+}

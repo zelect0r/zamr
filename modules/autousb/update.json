@@ -1,0 +1,18 @@
+{
+  "id": "autousb",
+  "timestamp": 1797045365,
+  "versions": [
+    {
+      "timestamp": 1797045365,
+      "version": "1.1.2",
+      "versionCode": 10102,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.2/autousb-1.1.2.zip",
+      "changelog": "# Auto USB v1.1.2\n\n## Changelog\n\n- Diagnostics now shows the USB debugging state and the number of authorized ADB hosts\n- The log sheet refreshes automatically every 2 seconds while it is open\n- Added shell regression tests and a GitHub Actions CI workflow\n\n## Features\n\n- Five modes with one-tap locking\n\n- ADB turns on when the cable is plugged in and off when it is unplugged\n\n- MIUIX-style WebUI with light/dark themes\n\n## Support\n\n| Item | Requirement |\n|---|---|\n| Manager | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) and above |\n| Architecture | Any — pure shell + front-end |\n\n## Install\n\n1. Download from [Releases](../../releases)\n2. Flash it in your manager\n3. Reboot\n4. Open the WebUI and pick a mode\n\n## Command reference\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n\n\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n\n# Auto USB v1.1.2\n\n## 本次更新日志如下\n\n- 诊断信息新增 USB 调试状态与已授权主机数量\n- 日志面板打开时每 2 秒自动刷新\n- 新增脚本回归测试与 GitHub Actions CI\n\n## 功能\n\n- 五种模式一键锁定\n\n- 插线自动开启 adb，拔线关闭\n\n- MIUIX 风格 WebUI，支持深浅色切换\n\n## 支持\n\n| 项目 | 要求 |\n|---|---|\n| 管理器 | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) 及以上 |\n| 架构 | 不限，纯 shell + 前端 |\n\n## 安装\n\n1. 从[Releases](../../releases)下载\n2. 在管理器里刷入\n3. 重启\n4. 打开 WebUI 选模式\n\n## 命令速查\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n",
+      "size": 233445,
+      "prerelease": false,
+      "sha256": "ce1bda2d4121ec8c17c321d6fb3969e30875fd0775611aaa2eabe754e07aac7a"
+    }
+  ],
+  "version": "1.1.2",
+  "versionCode": 10102
+}

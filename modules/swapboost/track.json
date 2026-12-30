@@ -1,0 +1,22 @@
+{
+  "id": "swapboost",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/yadavnikhil03/SwapBoost-Pro.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/yadavnikhil03/SwapBoost-Pro",
+  "source": "https://github.com/yadavnikhil03/SwapBoost-Pro",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798141455.0,
+  "versions": 1
+}

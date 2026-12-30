@@ -1,0 +1,22 @@
+{
+  "id": "nano-ndk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Magisk-Modules-Repo/nano-ndk.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Magisk-Modules-Repo/nano-ndk",
+  "source": "https://github.com/Magisk-Modules-Repo/nano-ndk",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798223219.0,
+  "versions": 1
+}

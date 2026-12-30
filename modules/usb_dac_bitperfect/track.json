@@ -1,0 +1,22 @@
+{
+  "id": "usb_dac_bitperfect",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ArupEn1/Auto-Samplerate-Changer-Android.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/ArupEn1/Auto-Samplerate-Changer-Android",
+  "source": "https://github.com/ArupEn1/Auto-Samplerate-Changer-Android",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795047580.0,
+  "versions": 1
+}

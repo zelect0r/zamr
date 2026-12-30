@@ -1,0 +1,18 @@
+{
+  "id": "mmrl_wpd",
+  "timestamp": 1791639877,
+  "versions": [
+    {
+      "timestamp": 1791639877,
+      "version": "7.0.0",
+      "versionCode": 700,
+      "zipUrl": "https://github.com/Googlers-Repo/wpd/releases/download/v7.0.0/mmrl_wpd-7.0.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/Googlers-Repo/wpd/commits/v7.0.0",
+      "size": 293353,
+      "prerelease": false,
+      "sha256": "0e1cebe5bafc5ae66119a6111358232c97c40fc1cf1771294e324a97b4ce968a"
+    }
+  ],
+  "version": "7.0.0",
+  "versionCode": 700
+}

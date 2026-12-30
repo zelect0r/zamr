@@ -1,0 +1,18 @@
+{
+  "id": "leanspoof",
+  "timestamp": 1795536914,
+  "versions": [
+    {
+      "timestamp": 1795536914,
+      "version": "v1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/LeanxModulostk/LeanSpoof/releases/download/v1/Spoof-Root-Temporary_v1.zip",
+      "changelog": "Unlocks the max FPS (165/144/120) for your games such as CODM, Free Fire, PUBG and more... \r\n\r\n- Game list in the WebUI.\r\n\r\n✅ Compatible with temporary root and regular root\r\n✅Tested by me on CODM and Free Fire\r\n✅ You can easily return your device to its default settings\r\n- Screenshots\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-12-46-53_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/094c7a24-1dc7-4004-8cac-d49d25027cfb\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-13-29-43_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/6bc6d1b2-855b-4a12-aa9f-84e23e231690\" />\r\n<img width=\"1080\" height=\"2400\" alt=\"Screenshot_2026-11-24-12-13-37-82_baaa51257c82a8b3f281ce09e6f2493f\" src=\"https://github.com/user-attachments/assets/5e75339b-17e7-44d6-a29c-556662fe1466\" />\r\n",
+      "size": 80961,
+      "prerelease": false,
+      "sha256": "49cbd77bcc5891201e4f4e419d65a827f8b69937cbf774b853e4ee820b25ba85"
+    }
+  ],
+  "version": "v1",
+  "versionCode": 1
+}

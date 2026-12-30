@@ -1,0 +1,18 @@
+{
+  "id": "ih8SecureLock",
+  "timestamp": 1792264085,
+  "versions": [
+    {
+      "timestamp": 1792264085,
+      "version": "v11",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v11/ih8SecureLock-v11.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v10...v11",
+      "size": 16181,
+      "prerelease": false,
+      "sha256": "7537d01ac63e5624730baf2a52917ccab0489fb706749fcba94e2f80b4c47790"
+    }
+  ],
+  "version": "v11",
+  "versionCode": 11
+}

@@ -1,0 +1,22 @@
+{
+  "id": "MFGA",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Numbersf/MakeFontsGreatAgain.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Numbersf/MakeFontsGreatAgain",
+  "source": "https://github.com/Numbersf/MakeFontsGreatAgain",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797575133.0,
+  "versions": 1
+}

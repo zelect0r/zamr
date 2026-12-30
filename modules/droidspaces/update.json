@@ -1,0 +1,18 @@
+{
+  "id": "droidspaces",
+  "timestamp": 1797965456,
+  "versions": [
+    {
+      "timestamp": 1797965456,
+      "version": "v7.6.0",
+      "versionCode": 7600,
+      "zipUrl": "https://github.com/latifangren/droidspaces-webui/releases/download/v7.6.0/droidspaces-unified-v7.6.0.zip",
+      "changelog": "Upgrade to Droidspaces-OSS v7.6.0: jailed rootfs extraction, unprivileged containers + conversion, cpuset, tcp6/udp6 port forwards, stop --all, template checksum verification + archive cache/resume. Full audit fixes included. Reboot once after updating.",
+      "size": 3663448,
+      "prerelease": false,
+      "sha256": "a709866b4ecbd3ef25b6840ecaed98738fd75592798e7d656eb4ce1de7f32ba1"
+    }
+  ],
+  "version": "v7.6.0",
+  "versionCode": 7600
+}

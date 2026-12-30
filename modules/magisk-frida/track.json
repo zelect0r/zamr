@@ -1,0 +1,22 @@
+{
+  "id": "magisk-frida",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ViRb3/magisk-frida.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/ViRb3/magisk-frida",
+  "source": "https://github.com/ViRb3/magisk-frida",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798060292.0,
+  "versions": 1
+}

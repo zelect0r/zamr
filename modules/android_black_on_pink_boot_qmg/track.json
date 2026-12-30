@@ -1,0 +1,22 @@
+{
+  "id": "android_black_on_pink_boot_qmg",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/John0n1/SMbootFX.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/John0n1/SMbootFX",
+  "source": "https://github.com/John0n1/SMbootFX",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1788042144.0,
+  "versions": 1
+}

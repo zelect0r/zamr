@@ -1,0 +1,22 @@
+{
+  "id": "x1v-inf-core",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/ryncsn/xperia-1-v-infinity.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/ryncsn/xperia-1-v-infinity",
+  "source": "https://github.com/ryncsn/xperia-1-v-infinity",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798359492.0,
+  "versions": 1
+}

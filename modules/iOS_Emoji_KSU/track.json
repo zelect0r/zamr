@@ -1,0 +1,22 @@
+{
+  "id": "iOS_Emoji_KSU",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/n4bi10p/Ios-emoji.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/n4bi10p/Ios-emoji",
+  "source": "https://github.com/n4bi10p/Ios-emoji",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1783971194.0,
+  "versions": 1
+}

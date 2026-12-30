@@ -1,0 +1,18 @@
+{
+  "id": "phdroid",
+  "timestamp": 1797062263,
+  "versions": [
+    {
+      "timestamp": 1797062263,
+      "version": "2.0.5",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.5/phDroid-2.0.5.zip",
+      "changelog": "## What's Changed\n* Fix 6.1/6.6 IPC/PID/vendor/teardown P0 bugs and accelerate hot paths across GKI 5.10–6.18 by @ha7v in https://github.com/Dere3046/_patchHarmony/pull/18\n\n\n**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.4...v2.0.5",
+      "size": 30582676,
+      "prerelease": false,
+      "sha256": "9a149d67d58ba921445ec6478481061f75a90596cbe41e77341e6ac3c8d82dd0"
+    }
+  ],
+  "version": "2.0.5",
+  "versionCode": 11
+}

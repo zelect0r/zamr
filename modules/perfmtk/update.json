@@ -1,0 +1,18 @@
+{
+  "id": "perfmtk",
+  "timestamp": 1798519685,
+  "versions": [
+    {
+      "timestamp": 1798519685,
+      "version": "v18.4",
+      "versionCode": 184,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.4/PerfMTK-v18.4.zip",
+      "changelog": "# Changelog\r\n\r\n## v18.4\r\n\r\n- **Critical Fix — MediaTek `*_sysrst` Kernel Panic Guard**: Added defense-in-depth filtering for destructive thermal cooling devices (`sysrst`, `shutdown`, `reboot`, `reset`, `panic`, `poweroff`, `power_off`) across hardware probing (with deterministic specificity scoring), `device.conf` loading (auto-sanitizes existing configs without requiring `--reprobe`), runtime `cur_state` writes (`charge_driver`, `thermal_driver`, `gpu_driver`), and `ThermalHook` classification. Fixes kernel panics in `mtktscharger_sysrst_set_cur_state` (e.g., Redmi 13 / `MT6769` kernel `6.6`).\r\n- **Idle / Screen-Off Power & Wakeup Fixes**: Probed initial power-supply state at startup, restricted charge maintenance ticks to plugged-in sessions with immediate re-arm on bypass changes, cleared Battery Care suspension on unplug, widened `lmkd_driver` calm/stress/vmstat polling intervals, and suppressed redundant `EV_WORKER_DONE` events when safety state is unchanged.\r\n- **Display & Profile Switch Latency**: Skipped display and `thermalservice reset` calls while `DISPLAY_OFF`, preserved display cache across `EV_SCREEN_ON`, batched settings reads via parallel filtered `cmd settings list` (with `get` fallback), pre-checked props before `resetprop`, and added `10 s -> 30 s -> 60 s` reinforce backoff.\r\n- **Thermal & Adaptive Budget Stability**: Applied immediate `cpu_driver_reinforce()` (and `gpu_driver_reinforce()` in `performance`) on `FX_SET_THERMAL_GUARD`, tightened `mcupm_trip` (`cpu_temp_c >= 82°C`, dwell/min-hold, suppresses duplicate trims when thermally guarded), tuned high-FPS (`>65 FPS`) lobby detection, and eliminated `EACCES` chmod churn in CPU/GPU drivers.\r\n- **Companion Compatibility**: Compatible with `PerfMTK Manager v10.1.0` and `PerfMTK-Hook v6.4` (no SHM or capabilities JSON ABI changes).\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v18.3...v18.4",
+      "size": 897821,
+      "prerelease": false,
+      "sha256": "7448e115fbd894002bda66556bb8520d0a17176a7f23d7c2bbf76f6b64d86ca1"
+    }
+  ],
+  "version": "v18.4",
+  "versionCode": 184
+}

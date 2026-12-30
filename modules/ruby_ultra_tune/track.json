@@ -1,0 +1,22 @@
+{
+  "id": "ruby_ultra_tune",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/official-Arvind/ruby-ultra-tune.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/official-Arvind/ruby-ultra-tune",
+  "source": "https://github.com/official-Arvind/ruby-ultra-tune",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798385722.0,
+  "versions": 1
+}

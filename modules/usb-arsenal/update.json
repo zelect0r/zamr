@@ -1,0 +1,18 @@
+{
+  "id": "usb-arsenal",
+  "timestamp": 1797081054,
+  "versions": [
+    {
+      "timestamp": 1797081054,
+      "version": "v1.8.5",
+      "versionCode": 18500214,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.8.5/usb-arsenal-v1.8.5-8bbfc5f.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.8.5 (8bbfc5f)\n* storage: name each drive after its image (d44ca64)\n* docs: why there is no ADB function in our gadget (08b99a4)\n* fix: say a booted system stops when Apply replugs (162c5b5)\n",
+      "size": 568101,
+      "prerelease": false,
+      "sha256": "6c7d5fee024557b41bc6fd36a030911ad52d48a1c257e80ca3b9e96112a1d74c"
+    }
+  ],
+  "version": "v1.8.5",
+  "versionCode": 18500214
+}

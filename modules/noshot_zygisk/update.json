@@ -1,0 +1,18 @@
+{
+  "id": "noshot_zygisk",
+  "timestamp": 1795696202,
+  "versions": [
+    {
+      "timestamp": 1795696202,
+      "version": "v2.1.1",
+      "versionCode": 211,
+      "zipUrl": "https://github.com/LyraVoid/NoShot/releases/download/v2.1.1/noshot_zygisk_v2.1.1.zip",
+      "changelog": "This release adds a system-side guard for screen-capture callbacks.\n\n**Overview**\n\nNoShot clears `FLAG_SECURE` in the outgoing `IWindowSession` parcel, so the window server never sees the window as protected. On top of that, `system_server` can now swallow the callbacks Android fires when a capture starts, for apps that watch for them.\n\n- `capture_guard` in `settings.conf`: `0` (default), `observe`, `1`. At `1` the `onScreenCaptured` and recording callbacks are dropped while a protected window is on screen; `observe` only counts them, for checking a setup.\n- The guard is system-wide: the callback parcel carries the target binder, not the app that started the capture. Windows that do not match the expected layout are passed through untouched.\n- The boot-loop fuse only counts installs that follow the previous one within 120 s, so restarting zygote by hand does not trip it.\n- WebUI row for the three levels, a status line on the home page, and the guard state in diagnostics.\n- Works under Magisk, KernelSU and APatch, including standalone Zygisk implementations such as Zygisk Next.\n\n**Install**\n\nFlash the ZIP in Magisk, KernelSU or APatch, reboot once so the host enumerates the module, then pick apps in the WebUI. Upgrading from an earlier version keeps `settings.conf`; `capture_guard` is not written until you set it.\n\n**Verified**\n\nOnePlus 13T, Android 17 (API 37), KernelSU with Zygisk Next 1.5.3. With `capture_guard=1` the app's callback count stayed at 0 across three screenshots while `dumpsys window` still reported the window as visible in screen recording; at `0` and `observe` it fired as usual. Screenshots of a protected app return real pixels instead of black.\n\n---\n\n本次更新增加了系统侧的截屏回调防护。\n\n**概述**\n\nNoShot 在发往窗口服务的 binder 事务里清掉 `FLAG_SECURE`，窗口服务端不会把窗口标记为受保护。在此之上，`system_server` 现在还可以拦截系统在开始截屏时发出的回调，供有监听截屏行为的应用使用。\n\n- `settings.conf` 里的 `capture_guard`：`0`（默认）、`observe`、`1`。设为 `1` 时，只要有受保护窗口在屏，`onScreenCaptured` 与录屏回调就会被丢弃；`observe` 只做计数，用来确认环境是否生效。\n- 该防护是全局的：回调包裹里带的是目标 binder，而不是发起截屏的应用。结构不符合预期的包裹会原样放过。\n- 防回环熔断只统计与上一次安装相隔 120 秒以内的重复安装，手动重启 zygote 不会触发。\n- WebUI 增加了三档设置行、首页状态提示，诊断信息里也能看到防护状态。\n- 支持 Magisk、KernelSU 与 APatch，也支持 Zygisk Next 这类独立 Zygisk 实现。\n\n**安装**\n\n用 Magisk / KernelSU / APatch 刷入 ZIP，重启一次让宿主枚举到模块，然后在 WebUI 里勾选应用。从旧版本升级会保留 `settings.conf`；`capture_guard` 在你主动设置前不会写入。\n\n**已验证**\n\nOnePlus 13T / Android 17（API 37）/ KernelSU + Zygisk Next 1.5.3。`capture_guard=1` 时连拍三张，应用侧回调计数始终为 0，而 `dumpsys window` 仍显示该窗口 `isVisibleInScreenRecording=true`；设为 `0` 和 `observe` 时回调正常触发。受保护应用的截图返回的是真实画面，不再是全黑。\n",
+      "size": 312587,
+      "prerelease": false,
+      "sha256": "0ff32d3244bb43e46532ae75655b929b19b4005cfb88ed81ad83a80b103c316c"
+    }
+  ],
+  "version": "v2.1.1",
+  "versionCode": 211
+}

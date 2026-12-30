@@ -1,0 +1,22 @@
+{
+  "id": "autousb",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Shuos118/Auto-USB.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Shuos118/Auto-USB",
+  "source": "https://github.com/Shuos118/Auto-USB",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797045365.0,
+  "versions": 1
+}

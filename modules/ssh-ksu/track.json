@@ -1,0 +1,22 @@
+{
+  "id": "ssh-ksu",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/jtnqr/ssh-ksu.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/jtnqr/ssh-ksu",
+  "source": "https://github.com/jtnqr/ssh-ksu",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797420317.0,
+  "versions": 1
+}

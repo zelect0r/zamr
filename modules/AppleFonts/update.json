@@ -1,0 +1,18 @@
+{
+  "id": "AppleFonts",
+  "timestamp": 1789288552,
+  "versions": [
+    {
+      "timestamp": 1789288552,
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/kvmy666/iosEmojis-Font-module/releases/download/v1.3.1/AppleFonts-v1.3.1.zip",
+      "changelog": "### v1.3.1 — emoji size + text-default emoji fix\n\n- **Fixed shrunk emoji.** The macOS 26 CBDT build labeled each strike's `ppem` as the bitmap pixel size, dropping Apple's ~1.17em overshoot (upstream issue #103), so emoji rendered ~14% small. Strike ppem is now rescaled (17/22/27/34/41/45/55/82). No bitmap data was modified.\n- **Fixed text-default emoji** (❤️ ☹️ ♾️ © ™ …) rendering Android. The macOS 26 build dropped the cmap **format-14** (Unicode Variation Sequences) table, so Android/Minikin could not resolve U+FE0F sequences and fell back to the stock legacy font. A format-14 table with 371 sequences is rebuilt at build time.\n- Restored the `fonts.xml` emoji-family promotion for apps that parse it.\n- Added `tools/fix_emoji.py`; the build ships the repaired font automatically.\n- Verified on OnePlus CPH2747 (Android 16): strikes [17,22,27,34,41,45,55,82], format-14 ×371.\n\n**Known limitation:** apps that use EmojiCompat (X/Twitter, Snapchat) can still show Google's emoji because they load Google's downloadable `NotoColorEmojiCompat` font independently of the system font.",
+      "size": 122240703,
+      "prerelease": false,
+      "sha256": "befbafd2c70d61125327503a16a4a430f5d3ce7b9f2a90ab41a06944a7a2cf09"
+    }
+  ],
+  "version": "v1.3.1",
+  "versionCode": 131
+}

@@ -1,0 +1,22 @@
+{
+  "id": "aroma_next_installer",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Miustone/AROMA-Next-Installer.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Miustone/AROMA-Next-Installer",
+  "source": "https://github.com/Miustone/AROMA-Next-Installer",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1796520576.0,
+  "versions": 1
+}

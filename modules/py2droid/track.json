@@ -1,0 +1,22 @@
+{
+  "id": "py2droid",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Mrakorez/py2droid.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Mrakorez/py2droid",
+  "source": "https://github.com/Mrakorez/py2droid",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797705278.0,
+  "versions": 1
+}

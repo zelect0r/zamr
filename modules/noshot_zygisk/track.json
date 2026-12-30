@@ -1,0 +1,22 @@
+{
+  "id": "noshot_zygisk",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LyraVoid/NoShot.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LyraVoid/NoShot",
+  "source": "https://github.com/LyraVoid/NoShot",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795696202.0,
+  "versions": 1
+}

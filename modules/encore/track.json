@@ -1,0 +1,22 @@
+{
+  "id": "encore",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Rem01Gaming/encore.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Rem01Gaming/encore",
+  "source": "https://github.com/Rem01Gaming/encore",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1791234296.0,
+  "versions": 1
+}

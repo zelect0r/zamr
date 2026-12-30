@@ -1,0 +1,18 @@
+{
+  "id": "usb_dac_bitperfect",
+  "timestamp": 1795047580,
+  "versions": [
+    {
+      "timestamp": 1795047580,
+      "version": "v0.7.1",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/ArupEn1/Auto-Samplerate-Changer-Android/releases/download/v0.7.1/Auto-Samplerate-Changer-v0.7.1.zip",
+      "changelog": "## v0.7.1\r\n\r\nFixes Bluetooth headphones with per-output profiles, and adds finer media volume steps.\r\n\r\n**Fixed**\r\n- **Bluetooth with per-output profiles:** a Bluetooth headset used to count as \"Speaker / other\". If that was set to `safest`, which doesn't play on Bluetooth, the sound stayed on the speaker or jack after connecting. Bluetooth is now detected on its own and has its own row in the profiles card (Auto tab), next to USB DAC, 3.5 mm jack and Speaker / other. Left on \"keep current mode\" it isn't touched. `bypass-offload-safer` works for it.\r\n- The Status tab warns if `safest` is in effect while Bluetooth is connected.\r\n\r\n**New**\r\n- **Finer media volume steps** (experimental, off by default): Audio tab, or `bprate volsteps <16-150>`. Android has 15 volume steps on most phones, this goes up to 150. It's there to make life easier, for example on Bluetooth headphones or a USB DAC without a volume control of its own, where the phone's volume is the only control. Needs a reboot. `off` changes nothing. Worked with 75 and 150 steps on a Moto Edge 30 Fusion. Some ROMs may ignore it.\r\n\r\n**Changed**\r\n- Auto tab: the per-output rows only show once \"Switch mode by output\" is on. While it's off, the card explains what it does.\r\n- New Auto tab screenshots in the README.\r\n\r\n**Good to know**\r\n- Bluetooth switching was tried on a Moto Edge 30 Fusion. On an LG V30+ and a Samsung the module detected the AirPods correctly, but I only checked the detection there, not the whole switch.\r\n- Auto-follow is off after every install. Turn it on in the Auto tab.\r\n- Full list of changes: [CHANGELOG.md](https://github.com/ArupEn1/Auto-Samplerate-Changer-Android/blob/main/CHANGELOG.md)\r\n",
+      "size": 146089,
+      "prerelease": true,
+      "sha256": "dc4d925484987ecc9bf6e73c13b12e6c9ce8aef8914b168c3b4df5450f7290c1"
+    }
+  ],
+  "version": "v0.7.1",
+  "versionCode": 34
+}

@@ -1,0 +1,18 @@
+{
+  "id": "enable_miui_adb",
+  "timestamp": 1792007808,
+  "versions": [
+    {
+      "timestamp": 1792007808,
+      "version": "v1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/Ylarod/enable-miui-adb/releases/download/v1.1.1/enable_miui_adb-111-v1.1.1.zip",
+      "changelog": "**Full Changelog**: https://github.com/Ylarod/enable-miui-adb/compare/v1.1.0...v1.1.1",
+      "size": 2208,
+      "prerelease": false,
+      "sha256": "c82a83cb87dbda207bf7d842c51b8265dc76f11a7c13cd0d1f93927bb5a32ea2"
+    }
+  ],
+  "version": "v1.1.1",
+  "versionCode": 111
+}

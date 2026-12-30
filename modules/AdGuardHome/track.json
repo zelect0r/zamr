@@ -1,0 +1,22 @@
+{
+  "id": "AdGuardHome",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/twoone-3/AdGuardHomeForRoot.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/twoone-3/AdGuardHomeForRoot",
+  "source": "https://github.com/twoone-3/AdGuardHomeForRoot",
+  "category": "Adblocking and Hosts Files",
+  "categories": [
+    "Adblocking and Hosts Files",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1797929619.0,
+  "versions": 1
+}

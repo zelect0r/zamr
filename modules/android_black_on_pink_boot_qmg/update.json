@@ -1,0 +1,18 @@
+{
+  "id": "android_black_on_pink_boot_qmg",
+  "timestamp": 1788042144,
+  "versions": [
+    {
+      "timestamp": 1788042144,
+      "version": "3.1.0",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/John0n1/SMbootFX/releases/download/3.1.0/android-black-on-pink-bootfx-3.1.0-magisk.zip",
+      "changelog": "**Full Changelog**: https://github.com/John0n1/SMbootFX/compare/3.0.3...3.1.0",
+      "size": 3623164,
+      "prerelease": false,
+      "sha256": "232c38ed60a090f38fecef6f372825752b9804576e261d66f7321e977eb87ff8"
+    }
+  ],
+  "version": "3.1.0",
+  "versionCode": 310
+}

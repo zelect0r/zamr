@@ -1,0 +1,22 @@
+{
+  "id": "leanspoof",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LeanxModulostk/LeanSpoof.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LeanxModulostk/LeanSpoof",
+  "source": "https://github.com/LeanxModulostk/LeanSpoof",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795536914.0,
+  "versions": 1
+}

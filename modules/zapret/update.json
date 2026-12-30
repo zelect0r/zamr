@@ -1,0 +1,18 @@
+{
+  "id": "zapret",
+  "timestamp": 1795291245,
+  "versions": [
+    {
+      "timestamp": 1795291245,
+      "version": "v74",
+      "versionCode": 74,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/74/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 23becb8\n",
+      "size": 27605922,
+      "prerelease": false,
+      "sha256": "afdcd6a48ba97d3e43192bbed3b654e3e0afded4e4cd0e586a936b382cc9a3c2"
+    }
+  ],
+  "version": "v74",
+  "versionCode": 74
+}

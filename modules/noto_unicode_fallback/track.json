@@ -1,0 +1,22 @@
+{
+  "id": "noto_unicode_fallback",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/anemia004/noto-unicode-fallback-magisk.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/anemia004/noto-unicode-fallback-magisk",
+  "source": "https://github.com/anemia004/noto-unicode-fallback-magisk",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795373800.0,
+  "versions": 1
+}

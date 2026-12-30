@@ -1,0 +1,22 @@
+{
+  "id": "tcp_optimiser",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/fatalcoder524/TCP_Optimiser_Module.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/fatalcoder524/TCP_Optimiser_Module",
+  "source": "https://github.com/fatalcoder524/TCP_Optimiser_Module",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1782879758.0,
+  "versions": 1
+}

@@ -1,0 +1,18 @@
+{
+  "id": "busybox-brutal",
+  "timestamp": 1797762800,
+  "versions": [
+    {
+      "timestamp": 1797762800,
+      "version": "v1.39.0.4",
+      "versionCode": 13904,
+      "zipUrl": "https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.4/Brutal_busybox_v1.39.0.4_feravolt_multiarch.zip",
+      "changelog": "[**Download the Magisk / KernelSU Next module**](https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.4/Brutal_busybox_v1.39.0.4_feravolt_multiarch.zip)\n\nAlmost two years since my last BusyBox update.. About time I gave it some love again :)\n\nOne ZIP for **ARMv7, ARM64, x86 and x86-64**. The installer picks the right binary. All four builds have the same **469 commands**.\n\n### What's new since v1.38.0.1?\n\n- Moved to the BusyBox 1.39 development tree and updated my Android patches.\n- Kept all 400 commands from the previous release and added 69 more, including tools from Android's Toybox.\n- Switched `chcon`, `getenforce`, `load_policy`, `restorecon`, `runcon` and `setenforce` to the AOSP Toybox versions.\n- Sped up `ls`, `base64`, `tail`, `head`, `cmp` and a bunch of text processing tools. Cut down on reads from `/proc` in `top` and kept its CPU sampling interval.\n- Fixed SHA hardware acceleration on 32-bit x86.\n- Built with Android NDK r30, Clang `-O3`, full LTO and LLVM Polly. The 32-bit builds target Android 7.0. The 64-bit builds target Android 17 and support 16 KB pages.\n\n### Installation\n\nInstall `Brutal_busybox_v1.39.0.4_feravolt_multiarch.zip` in Magisk or KernelSU Next and reboot. Already using my module? Just install it over the old version. If you use a different BusyBox module, remove it and reboot first.\n\nThe installer leaves `su` and `toybox` alone. To use a specific applet, run `busybox ls`, `busybox top`, etc. Run `busybox --list` for the full list.\n\n[Full applet list and discussion on 4PDA](https://4pda.to/forum/index.php?showtopic=915158&view=findpost&p=95475185) · [Benchmarks against official BusyBox 1.39](https://github.com/feravolt/Busybox-brutal/tree/fc5a3c7a132a21aedb0785d189e481c5d4bf9228/docs/performance/1.39.0.4/upstream) · [Build and tests](https://github.com/feravolt/Busybox-brutal/actions/runs/50615605379)\n\nModule SHA-256 `623e83e9e33b5c52cc0dd06b556960fecce254fa7edd0a7b56650de00593a48d`\r\n",
+      "size": 7118189,
+      "prerelease": false,
+      "sha256": "623e83e9e33b5c52cc0dd06b556960fecce254fa7edd0a7b56650de00593a48d"
+    }
+  ],
+  "version": "v1.39.0.4",
+  "versionCode": 13904
+}

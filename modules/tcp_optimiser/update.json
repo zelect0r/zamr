@@ -1,0 +1,18 @@
+{
+  "id": "tcp_optimiser",
+  "timestamp": 1782879758,
+  "versions": [
+    {
+      "timestamp": 1782879758,
+      "version": "2.5",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.5/TCP_Optimiser-2.5-17.zip",
+      "changelog": "1. Fix multiq total_bands detection.\r\n2. Update service.sh timings to prevent some race conditions. [OnePlus devices]\r\n3. Create post-fs-data.d directory if it doesn't exist.\r\n4. Add support for local tc binary which supports all qdiscs.\r\n5. Fix qdisc reset in following cases:\r\n   - Toggle Airplane Mode.\r\n   - Toggle WiFi / Cellular.\r\n6. Add qdisc monitor to prevent netd from changing qdisc.\r\n7. Simplify fq_codel leaf queue for htb.\r\n8. Add bbr3 detection in post-fs stage.\r\n9. Enable full screen mode to prevent navigation bar from interfering.\r\n10. Add pfifo_head_drop, pie, fq_pie and cake full support.\r\n11. Optimize sysctl parameters for low latency, high throughput and stability.\r\n12. Add newly introduced PLB sysctl param support for optimisations.\r\n13. Reduce initrwnd max value to 20 based on RFC 6928.\r\n14. Set tcp_mem dynamically.\r\n\r\nNote:\r\n1. More qdisc tuning will be added in next version when I get more information from many users.\r\n2. qdisc fine-tuning currently doesn't support custom mode. Might be added in future.\r\n3. If your kernel supports bbr3, then please use fq / cake / fq_pie for best results.\r\n4. Some kernels convert bbrv1 to bbrv3 and keep the name as bbr. Even in that case use fq / cake / fq_pie instead of other qdisc.",
+      "size": 396040,
+      "prerelease": false,
+      "sha256": "803b949b436ebe2f1639e0d946ae0442032330156944e1dcfae26cf7b294ed7a"
+    }
+  ],
+  "version": "2.5",
+  "versionCode": 17
+}

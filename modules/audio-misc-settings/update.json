@@ -1,0 +1,18 @@
+{
+  "id": "audio-misc-settings",
+  "timestamp": 1793022337,
+  "versions": [
+    {
+      "timestamp": 1793022337,
+      "version": "v1.3.12",
+      "versionCode": 1312,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.12/magisk-module-audio-misc-v1.3.12.zip",
+      "changelog": "* Fixed a CSD (Calculated Sound Dose) disabling feature for recent Android\r\n* Fixed ro.config.media_vol_steps missing in some situations\r\n\r\nInfo:\r\nI made new magisk module for avoiding digital distortions (usual hard clipping, DRC (Dynamic Range Compression or peak limiter) in codec encoders, and hardware DRC in earphones for hardware safety) around 0dBFS peaks when using the absolute volume of bluetooth devices, especially effective for LDAC (in 32bit depth and high quality mode). Because Google removed \"Disable absolute volume\" toggle switch on Android 17. See [BT clipping preventer](https://github.com/yzyhk904/bt-clipping-preventer).",
+      "size": 28426,
+      "prerelease": false,
+      "sha256": "8638f60237d965c5e531af978217d797e5433ac64bf6cfd4278b00c988e3f36b"
+    }
+  ],
+  "version": "v1.3.12",
+  "versionCode": 1312
+}

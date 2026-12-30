@@ -1,0 +1,18 @@
+{
+  "id": "ruby_ultra_tune",
+  "timestamp": 1798385722,
+  "versions": [
+    {
+      "timestamp": 1798385722,
+      "version": "v3.4.0",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.4.0/ruby-ultra-tune-v3.4.0.zip",
+      "changelog": "## Ruby Ultra Tune v3.4.0 (versionCode 45)\n\n**Zero-Trade-Off Clean Architecture** — maximum multitasking, 120Hz fluidity, and true idle battery savings with zero forced clocks, zero aggressive app killing, and zero user-app interference. Verified live across all 3 profiles on Redmi Note 12 Pro 5G (`ruby`, MT6877, HyperOS 2.0 / Android 14) with **111 OK / 0 FAIL / 0 MISS**.\n\n### Highlights\n- **Kernel cgroup v2 Cached Apps Freezer + `max_cached_processes=48`:** Enables `use_freezer=true` (`10s` debounce) + `cached_apps_freezer=enabled` with 48 cached/empty slots. Instead of killing apps and wasting battery on cold restarts, idle cached apps stay resident for instant resume at **0.0% CPU**.\n- **Relaxed 6GB/8GB VM Watermarks:** `vm.watermark_scale_factor=50`, `vm.extra_free_kbytes=24576`, `vm.swappiness=60`, `vm.vfs_cache_pressure=80` — zero premature LMKD/empty-proc evictions.\n- **100% Clean & Generic:** Removed all hardcoded third-party/user/personal app rules. Only pure MIUI/Xiaomi system telemetry daemons (`msa.global`, `analytics`, `mipicks`, `discover`, `misightservice`, `aicr`, `guardprovider`, `mirror`) are purged/restricted.\n- **Zero Static Clocks / Zero SELinux Denials:** 8-day hardware proof: `0` kernel SELinux AVC denials, A55 `57.7%` @ `500 MHz`, A78 `62.3%` @ `650 MHz` (only `4.0%` @ `2.6 GHz`), GPU `385 MHz` idle floor in all 3 modes.\n",
+      "size": 23283,
+      "prerelease": false,
+      "sha256": "8b3a2ad6f54f5aac4b6b920c0995601ca4f50a11859da17735a7d36e62a2b5ea"
+    }
+  ],
+  "version": "v3.4.0",
+  "versionCode": 45
+}

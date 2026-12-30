@@ -1,0 +1,18 @@
+{
+  "id": "vpnhide_zygisk",
+  "timestamp": 1791811523,
+  "versions": [
+    {
+      "timestamp": 1791811523,
+      "version": "v1.3.1",
+      "versionCode": 10301,
+      "zipUrl": "https://github.com/okhsunrog/vpnhide/releases/download/v1.3.1/vpnhide-zygisk.zip",
+      "changelog": "### Added\n- KPM now supports Linux 4.4 kernels.\n- Choose the app language in Settings → Appearance: system default, English, Russian or Simplified Chinese. Module error messages follow the selected language too.\n\n### Changed\n- Developer settings have their own page, with separate controls for changelog and version-mismatch notices. Changes take effect immediately.\n- Help search handles multi-word queries and prioritizes title and keyword matches.\n\n### Fixed\n- Fixed Java hiding for apps sharing an ID and policy-cache races. Temporary read failures retain the last working policy without excessive retries or logging; telemetry snapshots survive write failures.\n- Fixed cramped save controls, dashboard tiles and module headings on narrow screens or with large text. Layouts that fit stay unchanged.\n- The kernel interfaces tunl0, gre0 and gretap0 are no longer mistaken for VPN interfaces.\n- Fixed Java-layer VPN hiding on Android 11.\n- Fixed KPM socket-binding leaks on some vendor kernels and false incomplete-hook warnings on kernels before 5.3.\n- Dashboard, Statistics, diagnostics and debug reports now show consistent results and backend status. Reports include clearer failure details, and exports explain incomplete captures.\n- UI preferences no longer flicker back to defaults after a language change or screen recreation. Prepared exports survive opening the file picker.\n\n[Full changelog](https://github.com/okhsunrog/vpnhide/compare/v1.3.0...v1.3.1)\n",
+      "size": 896418,
+      "prerelease": false,
+      "sha256": "a9804b843424fa1c0587d7fe76ae2462c2484bf2892c012fa78e48e83aff0ac7"
+    }
+  ],
+  "version": "v1.3.1",
+  "versionCode": 10301
+}

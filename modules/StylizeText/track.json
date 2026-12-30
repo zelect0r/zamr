@@ -1,0 +1,22 @@
+{
+  "id": "StylizeText",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/RipperHybrid/FontCraft.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/RipperHybrid/FontCraft",
+  "source": "https://github.com/RipperHybrid/FontCraft",
+  "category": "Customization",
+  "categories": [
+    "Customization",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1786603990.0,
+  "versions": 1
+}

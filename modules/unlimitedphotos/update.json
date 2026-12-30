@@ -1,0 +1,18 @@
+{
+  "id": "unlimitedphotos",
+  "timestamp": 1789633410,
+  "versions": [
+    {
+      "timestamp": 1789633410,
+      "version": "v5",
+      "versionCode": 50000,
+      "zipUrl": "https://github.com/Rev4N1/GPhotosUnlimited/releases/download/v5/GPhotosUnlimited-v5.zip",
+      "changelog": "- Fix features (e.g. Unblur), only the features listed in `fgp.prop` are overridden and everything else passes through ([#20](https://github.com/Rev4N1/GPhotosUnlimited/issues/20))\r\n- Make Pixel feature spoofing configurable: add a `# Feature Overrides` section to `fgp.prop` so any `hasSystemFeature` query can be set to `true`/`false`\r\n- Avoid future detection of Dobby by switching spoofProps libc hooking method to latest ShadowHook (thanks @pershoot)\r\n- Fix restoring from module versions up to v3: also remove stale `pixel_*_exclusive.xml` overrides and fully clean up the empty `$MODPATH/system` directory\r\n- Drop dead zygisk guards in `customize.sh`/`post-fs-data.sh` (zygisk has been required since rebase)\r\n\r\nNote: Unfortunately the switch back to ShadowHook drops x86 and x86_64 support.",
+      "size": 216361,
+      "prerelease": false,
+      "sha256": "9eb5af1622d4621871ceaf8f1c17d7c73eae763fde625a22482172d84596f3e0"
+    }
+  ],
+  "version": "v5",
+  "versionCode": 50000
+}

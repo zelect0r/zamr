@@ -1,0 +1,18 @@
+{
+  "id": "adbdisabler",
+  "timestamp": 1797042791,
+  "versions": [
+    {
+      "timestamp": 1797042791,
+      "version": "1.1.4",
+      "versionCode": 10104,
+      "zipUrl": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.4/ADB-Disabler-1.1.4.zip",
+      "changelog": "### ADB Disabler\n## 本次更新日志\n\n- 新增 update.json，支持在模块管理器内检查更新\n- module.prop 增加 updateJson 字段，并补充 CHANGELOG 更新日志\n- 更新检查使用 jsDelivr 镜像，国内网络可直接访问\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.4.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |\n",
+      "size": 188065,
+      "prerelease": false,
+      "sha256": "1e3ba1721ecafcd4c04a7896b80c407ce1ae3e919d290375812f6a5faf6156af"
+    }
+  ],
+  "version": "1.1.4",
+  "versionCode": 10104
+}

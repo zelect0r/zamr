@@ -1,0 +1,22 @@
+{
+  "id": "enable_miui_adb",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Ylarod/enable-miui-adb.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Ylarod/enable-miui-adb",
+  "source": "https://github.com/Ylarod/enable-miui-adb",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1792007808.0,
+  "versions": 1
+}

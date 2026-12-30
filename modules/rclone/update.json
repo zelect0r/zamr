@@ -1,0 +1,18 @@
+{
+  "id": "rclone",
+  "timestamp": 1794138502,
+  "versions": [
+    {
+      "timestamp": 1794138502,
+      "version": "v1.76.0",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.76.0/magisk-rclone_x86_64.zip",
+      "changelog": "## Rclone v1.76.0 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.76.0\n\n### 📝 Release Notes\n\nThis is the v1.76.0 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-76-0-2026-11-06).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 38957115,
+      "prerelease": false,
+      "sha256": "fe50831e85005fd9452d88f6ae63a4a7faf23f4de7d86cf3fbfe36e2451f4324"
+    }
+  ],
+  "version": "v1.76.0",
+  "versionCode": 41
+}

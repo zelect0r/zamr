@@ -1,0 +1,22 @@
+{
+  "id": "BetterKnownInstalled",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/Pixel-Props/BetterKnownInstalled.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
+  "source": "https://github.com/Pixel-Props/BetterKnownInstalled",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1789077975.0,
+  "versions": 1
+}

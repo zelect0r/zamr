@@ -1,0 +1,18 @@
+{
+  "id": "ByeBlur",
+  "timestamp": 1794603475,
+  "versions": [
+    {
+      "timestamp": 1794603475,
+      "version": "v9",
+      "versionCode": 9,
+      "zipUrl": "https://github.com/LeanxModulostk/Bye-Blur/releases/download/v9/Bye.Blur-v9.zip",
+      "changelog": "<img width=\"2000\" height=\"2000\" alt=\"lean\" src=\"https://github.com/user-attachments/assets/2b3f69a3-2372-4781-94e3-3ed5d949e054\" />\r\n\r\n\r\n_Disable the blur effect, this improves performance by discarding this complex visual effect_\r\n\r\n- Donations: [PayPal](https://www.paypal.me/LeanHijosdesusMadres) - [LiberaPay](https://liberapay.com/LeanHijosdesusMadres) - [Ko-fi](https://ko-fi.com/leantupapi) - [Binance](https://app.binance.com/qr/dplk7b28e9c123ff4e378b472505b0adba63) - [SociaBuzz](https://sociabuzz.com/leanhijosdesusmadres/support) - [More](https://t.me/modulemagiskChiase/4846)\r\n\r\n## Lean",
+      "size": 629462,
+      "prerelease": false,
+      "sha256": "690385a9b9f3ed7c785f1bc8a33df66328d56f1977c6a880b000488a69014dc5"
+    }
+  ],
+  "version": "v9",
+  "versionCode": 9
+}

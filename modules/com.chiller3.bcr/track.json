@@ -1,0 +1,22 @@
+{
+  "id": "com.chiller3.bcr",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/chenxiaolong/BCR.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/chenxiaolong/BCR",
+  "source": "https://github.com/chenxiaolong/BCR",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795048901.0,
+  "versions": 1
+}

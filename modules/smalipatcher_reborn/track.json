@@ -1,0 +1,22 @@
+{
+  "id": "smalipatcher_reborn",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/saadnahid7/SmaliPatcherReborn.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/saadnahid7/SmaliPatcherReborn",
+  "source": "https://github.com/saadnahid7/SmaliPatcherReborn",
+  "category": "Integrity",
+  "categories": [
+    "Integrity",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1798096728.0,
+  "versions": 1
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SH_Blocker",
+  "timestamp": 1797388237,
+  "versions": [
+    {
+      "timestamp": 1797388237,
+      "version": "v2.77",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/pantsufan/BlockAds/releases/download/v2.77/BlockAds-v2.77.zip",
+      "changelog": "# Changelog\n- Updated Hosts File",
+      "size": 538508,
+      "prerelease": false,
+      "sha256": "89508caa90e515fa5ece806a75bbc46d09443b85ad814f265237dcb9443a2091"
+    }
+  ],
+  "version": "v2.77",
+  "versionCode": 7
+}

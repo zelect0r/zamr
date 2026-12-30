@@ -1,0 +1,22 @@
+{
+  "id": "unityfix",
+  "enable": true,
+  "verified": true,
+  "update_to": "https://github.com/LeanxModulostk/UnityFix.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/LeanxModulostk/UnityFix",
+  "source": "https://github.com/LeanxModulostk/UnityFix",
+  "category": "Battery",
+  "categories": [
+    "Battery",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798631700,
+  "last_update": 1795309651.0,
+  "versions": 1
+}

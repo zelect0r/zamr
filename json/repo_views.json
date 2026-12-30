@@ -1,9 +1,9 @@
 {
-  "count": 96,
+  "count": 95,
   "uniques": 62,
-  "total_views": 103,
-  "total_uniques": 67,
-  "updated": 1798595629,
+  "total_views": 109,
+  "total_uniques": 72,
+  "updated": 1798620758,
   "daily": {
     "2026-12-13T00:00:00Z": {
       "count": 4,
@@ -68,10 +68,14 @@
     "2026-12-28T00:00:00Z": {
       "count": 15,
       "uniques": 7
+    },
+    "2026-12-29T00:00:00Z": {
+      "count": 6,
+      "uniques": 5
     }
   },
   "history": {
     "2026-12-29": 103,
-    "2026-12-30": 103
+    "2026-12-30": 109
   }
 }

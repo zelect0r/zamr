@@ -12,6 +12,7 @@ from pathlib import Path
 
 VT = 'https://www.virustotal.com/api/v3'
 DEFAULT_TTL = 86400  # 24 h
+DEFAULT_PENDING_COOLDOWN = 1800  # 30 min before re-checking submitted URLs
 
 
 def req(method, path, key, data=None):
@@ -88,21 +89,28 @@ def fetch_or_submit(url, key):
     return {'status': 'error', 'stats': normalize_stats({}), 'url': gui, 'scanned_at': 0, 'checked_at': int(time.time()), 'error': str(payload)[:200]}, False
 
 
-def is_fresh(info, now, ttl):
-    if not info or info.get('status') not in ('clean', 'flagged'):
+def is_fresh(info, now, ttl, pending_cooldown=DEFAULT_PENDING_COOLDOWN):
+    if not info or info.get('status') not in ('clean', 'flagged', 'pending'):
         return False
     checked = info.get('checked_at') or 0
     try:
         checked = float(checked)
     except Exception:
         return False
-    return checked > 0 and now - checked < ttl
+    if checked <= 0:
+        return False
+    age = now - checked
+    if info.get('status') == 'pending':
+        return age < pending_cooldown
+    return age < ttl
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--root', default=Path(__file__).resolve().parent.parent)
     parser.add_argument('--ttl', type=int, default=DEFAULT_TTL, help='Cache TTL in seconds (default: 86400)')
+    parser.add_argument('--pending-cooldown', type=int, default=DEFAULT_PENDING_COOLDOWN,
+                        help='Seconds to wait before re-checking pending URLs (default: 1800)')
     parser.add_argument('--force', action='store_true', help='Ignore cached results and re-check every URL')
     args = parser.parse_args()
     root = Path(args.root)
@@ -151,7 +159,7 @@ def main():
     queried = 0
 
     for i, (mid, url) in enumerate(urls, 1):
-        if not args.force and is_fresh(results.get(url), now, args.ttl):
+        if not args.force and is_fresh(results.get(url), now, args.ttl, args.pending_cooldown):
             skipped += 1
             stats = results[url].get('stats') or {}
             print(f'[{i}/{len(urls)}] {mid}: cached {stats.get("malicious",0)}/{stats.get("total",0)}')

@@ -182,7 +182,7 @@ def main():
 
     out_dir = root / "assets/badges/white"
     out_dir.mkdir(parents=True, exist_ok=True)
-    vt_png = out_dir / "vt-logo-white.png"
+    vt_png = root / "assets/badges/vt-logo-white.png"
     vt_logo_uri = (
         "data:image/png;base64," + base64.b64encode(vt_png.read_bytes()).decode("ascii")
         if vt_png.exists() else ""

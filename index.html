@@ -136,7 +136,10 @@
       background: linear-gradient(120deg, var(--accent), var(--accent2));
       -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .stat span { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .stat span {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+    }
     /* ---------- About ---------- */
     #about {
       max-width: 860px; margin: 0 auto 88px; padding: 26px 30px;
@@ -170,7 +173,10 @@
     }
     .top10 .name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .top10 .name:hover { color: var(--accent); }
-    .top10 .dl { margin-left: auto; color: var(--muted); font-size: .84rem; white-space: nowrap; font-weight: 650; }
+    .top10 .dl {
+      display: inline-flex; align-items: center; gap: 4px;
+      margin-left: auto; color: var(--muted); font-size: .84rem; white-space: nowrap; font-weight: 650;
+    }
     /* ---------- Toolbar ---------- */
     .toolbar {
       display: flex; gap: 14px; flex-wrap: wrap; align-items: end; justify-content: space-between;
@@ -192,7 +198,7 @@
       background: color-mix(in srgb, var(--panel-solid) 70%, transparent); color: var(--text);
       border: 1px solid var(--line); border-radius: 999px;
       height: 46px; padding: 0 18px; font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer;
-      display: inline-flex; align-items: center; justify-content: center;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
       transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
     }
     .refresh:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
@@ -259,14 +265,23 @@
     td.module .meta { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
     td.updated { color: var(--muted); font-size: .8rem; max-width: 104px; white-space: normal; overflow-wrap: anywhere; }
     td.keywords { color: var(--muted); max-width: 110px; white-space: normal; overflow-wrap: anywhere; }
+    .ico {
+      display: inline-block; width: 13px; height: 13px; flex: none;
+      vertical-align: -2px; color: inherit;
+    }
+    .ico.lg { width: 15px; height: 15px; }
+    .pill, .stale, .latest-chip, .vt-btn, .links a, .links .copy-link,
+    .clog-toggle, .cmp-toggle {
+      display: inline-flex; align-items: center; gap: 5px; vertical-align: middle;
+    }
     .pill {
-      display: inline-block; padding: 3px 10px; border-radius: 999px;
+      padding: 3px 10px; border-radius: 999px;
       background: color-mix(in srgb, var(--muted) 14%, transparent);
       color: var(--muted); font-size: .76rem; font-weight: 700; white-space: nowrap;
     }
     .pill.yes { background: color-mix(in srgb, var(--accent2) 16%, transparent); color: var(--accent2); }
     .stale {
-      display: inline-block; margin: 9px 0 0 6px; padding: 2px 9px; border-radius: 999px;
+      margin: 9px 0 0 6px; padding: 2px 9px; border-radius: 999px;
       background: color-mix(in srgb, var(--amber) 16%, transparent);
       color: var(--amber); font-size: .7rem; font-weight: 800; letter-spacing: .03em;
       text-transform: uppercase; text-decoration: none; white-space: nowrap;
@@ -306,7 +321,8 @@
     .sw-toast[hidden] { display: none !important; }
     .sw-toast button { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent);
       border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); border-radius: 999px;
-      padding: 5px 14px; font: inherit; font-weight: 700; cursor: pointer; }
+      padding: 5px 14px; font: inherit; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; }
     .vt-cell { display: flex; flex-direction: column; gap: 6px; }
     .vt-btn {
       display: inline-flex; align-items: center; gap: 5px;
@@ -323,7 +339,7 @@
 
     /* ---------- Latest / Compare ---------- */
     .latest { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 20px; }
-    .latest-label { font-size: .82rem; color: var(--muted); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+    .latest-label { display: inline-flex; align-items: center; gap: 5px; font-size: .82rem; color: var(--muted); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
     .latest-chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: .82rem; font-weight: 600; color: var(--text); text-decoration: none; }
     .latest-chip:hover { border-color: var(--accent); color: var(--accent); }
     .cmp { margin: 0 0 24px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--panel); }
@@ -393,12 +409,12 @@
       <h1>zelect0r's Android Modules Repository</h1>
       <p>Live module index for Magisk, KernelSU, APatch and MMRL. Data is loaded directly from the published index and can be searched and sorted.</p>
       <div class="actions">
-        <a class="button primary" href="https://zelect0r.github.io/zamr/">MMRL repository</a>
-        <a class="button" href="https://github.com/zelect0r/zamr">Source on GitHub</a>
-        <a class="button" href="json/modules.json">Index (JSON)</a>
-        <a class="button" href="#about">About</a>
-        <a class="button" href="feed.xml">RSS feed</a>
-        <a class="button" href="https://ko-fi.com/zelect0r">Ko-fi</a>
+        <a class="button primary" data-ico="modules" href="https://zelect0r.github.io/zamr/">MMRL repository</a>
+        <a class="button" data-ico="github" href="https://github.com/zelect0r/zamr">Source on GitHub</a>
+        <a class="button" data-ico="fileCode" href="json/modules.json">Index (JSON)</a>
+        <a class="button" data-ico="grid" href="#about">About</a>
+        <a class="button" data-ico="rss" href="feed.xml">RSS feed</a>
+        <a class="button" data-ico="kofi" href="https://ko-fi.com/zelect0r">Ko-fi</a>
       </div>
       <div id="stats" class="stats"></div>
       <div id="charts" class="charts"></div>
@@ -441,13 +457,13 @@
           </div>
         </div>
         <div class="toolbar-right">
-          <button id="toggle-top" class="refresh" type="button" aria-expanded="false">Top Downloads</button>
-          <button id="export-csv" class="refresh" type="button">CSV</button>
-          <button id="export-json" class="refresh" type="button">JSON</button>
-          <button id="theme-toggle" class="refresh" type="button" aria-pressed="false">Light</button>
-          <button id="reset-filters" class="refresh" type="button" hidden>Reset filters</button>
-          <button id="new-btn" class="refresh" type="button" hidden></button>
-          <button id="refresh" class="refresh" type="button">Refresh</button>
+          <button id="toggle-top" class="refresh" data-ico="trophy" type="button" aria-expanded="false">Top Downloads</button>
+          <button id="export-csv" class="refresh" data-ico="fileCode" type="button">CSV</button>
+          <button id="export-json" class="refresh" data-ico="fileCode" type="button">JSON</button>
+          <button id="theme-toggle" class="refresh" data-ico="eye" type="button" aria-pressed="false">Light</button>
+          <button id="reset-filters" class="refresh" data-ico="sync" type="button" hidden>Reset filters</button>
+          <button id="new-btn" class="refresh" data-ico="calendar" type="button" hidden></button>
+          <button id="refresh" class="refresh" data-ico="sync" type="button">Refresh</button>
           <div id="status" role="status">Loading index…</div>
         </div>
       </div>
@@ -481,7 +497,7 @@
     <footer>Release data is synchronized automatically from upstream releases. Root modules modify your system: create a backup first.</footer>
     <div id="sw-update" class="sw-toast" hidden>
       <span>New version available</span>
-      <button id="sw-refresh" type="button">Refresh</button>
+      <button id="sw-refresh" data-ico="sync" type="button">Refresh</button>
     </div>
   </main>
   <script>
@@ -506,10 +522,48 @@
     const cmpRowsEl = document.querySelector('#compare-rows');
     let compareIds = new Set();
 
+    // White theme-aware icons (same set as the README badges), using
+    // currentColor so they follow the surrounding text color in both themes.
+    const ICONS = {
+      download: 'M8 2v8m0 0l-3-3m3 3l3-3M2.5 13.5h11',
+      sync: 'M13 7a5 5 0 0 0-8.7-3.2L3 5m0-3v3h3M3 9a5 5 0 0 0 8.7 3.2L13 11m0 3v-3h-3',
+      eye: 'M1.5 8s2.6-4.5 6.5-4.5S14.5 8 14.5 8 11.9 12.5 8 12.5 1.5 8 1.5 8zM8 9.7a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4z',
+      trophy: 'M5 2.5h6v4a3 3 0 0 1-6 0v-4zM5 3.5H3v1.5A2.5 2.5 0 0 0 5.5 7.5M11 3.5h2v1.5A2.5 2.5 0 0 1 10.5 7.5M8 9.5v2.5M5.5 13h5',
+      modules: 'M8 1.5l6 3.2v6.6L8 14.5l-6-3.2V4.7L8 1.5zM2 4.7l6 3.2 6-3.2M8 7.9v6.6',
+      packageDownload: 'M8 1.5l6 3.2v6.6L8 14.5l-6-3.2V4.7L8 1.5zM2 4.7l6 3.2 6-3.2M8 8.7v3m0 0l-1.3-1.3M8 11.7l1.3-1.3',
+      grid: 'M2 2.5h5v5H2zM9 2.5h5v5H9zM2 9h5v5H2zM9 9h5v5H9z',
+      fileCode: 'M4 1.5h5l3 3v10H4zM9 1.5v3h3M6.5 8.5L5 10l1.5 1.5M9.5 8.5L11 10l-1.5 1.5',
+      history: 'M3 8a5 5 0 1 0 1.4-3.5M3 3v2.5h2.5M8 5v3.3l2.2 1.3',
+      rss: 'M2.6 7.4a6 6 0 0 1 6 6M2.6 3.4a10 10 0 0 1 10 10M3.4 12.6h.01',
+      calendar: 'M2.5 4h11v9.5h-11zM5 2.5v3M11 2.5v3M2.5 7h11M5 9.5h2M5 11.5h4',
+      vt: 'M1.5 2.5h13v11h-13L8.2 8z',
+      copy: 'M5.5 5.5V2.5h8v8h-3M2.5 5.5h8v8h-8z',
+      kofi: { d: 'M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8zM6 2v2M10 2v2M14 2v2', vb: '0 0 24 24' },
+      github: {
+        d: 'M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z',
+        fill: true
+      }
+    };
+    function icon(name, cls) {
+      const spec = ICONS[name];
+      if (!spec) return '';
+      const item = typeof spec === 'string' ? { d: spec } : spec;
+      const paint = item.fill
+        ? 'fill="currentColor" stroke="none"'
+        : 'fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"';
+      return `<svg class="ico${cls ? ' ' + cls : ''}" viewBox="${item.vb || '0 0 16 16'}" aria-hidden="true" ${paint}><path d="${item.d}"/></svg>`;
+    }
+    function setPill(el, ico, text) {
+      if (el) el.innerHTML = icon(ico) + escape(text);
+    }
+    for (const el of document.querySelectorAll('[data-ico]')) {
+      el.insertAdjacentHTML('afterbegin', icon(el.dataset.ico));
+    }
+
     function applyTheme(theme) {
       document.documentElement.dataset.theme = theme;
       try { localStorage.setItem('zamr-theme', theme); } catch (_) {}
-      themeBtn.textContent = theme === 'light' ? 'Dark' : 'Light';
+      themeBtn.innerHTML = icon('eye') + (theme === 'light' ? 'Dark' : 'Light');
       themeBtn.setAttribute('aria-pressed', String(theme === 'light'));
     }
     const savedTheme = (() => { try { return localStorage.getItem('zamr-theme'); } catch (_) { return null; } })();
@@ -520,7 +574,7 @@
       const btn = ev.target.closest('.copy-link');
       if (!btn) return;
       const url = btn.dataset.copy || '';
-      const done = () => { const old = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = old; }, 1200); };
+      const done = () => { const old = btn.innerHTML; btn.innerHTML = icon('copy') + 'Copied'; setTimeout(() => { btn.innerHTML = old; }, 1200); };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(done).catch(() => {});
       } else {
@@ -561,7 +615,7 @@
     newBtn.addEventListener('click', () => {
       onlyNew = !onlyNew;
       newBtn.setAttribute('aria-pressed', String(onlyNew));
-      newBtn.textContent = onlyNew ? `Hide ${newSince.length} new` : `${newSince.length} new`;
+      setPill(newBtn, 'calendar', onlyNew ? `Hide ${newSince.length} new` : `${newSince.length} new`);
       render();
     });
     const cardsEl = document.querySelector('#cards');
@@ -710,7 +764,7 @@
         const m = all.find(x => x.id === e.id);
         const href = m?.homepage ? ` href="${escape(m.homepage)}"` : '';
         const name = m ? escape(m.name) : escape(e.id);
-        return `<li><span class="rank">${i+1}</span><a class="name"${href} target="_blank" rel="noopener noreferrer">${name}</a><span class="dl">⬇ ${formatNumber(e.c)}</span></li>`;
+        return `<li><span class="rank">${i+1}</span><a class="name"${href} target="_blank" rel="noopener noreferrer">${name}</a><span class="dl">${icon('download')}${formatNumber(e.c)}</span></li>`;
       }).join('');
     }
 
@@ -803,9 +857,9 @@
       const lst = [...mods].sort((a,b) => b.updatedTs - a.updatedTs).slice(0, 5);
       if (!lst.length) return;
       latestEl.hidden = false;
-      latestEl.innerHTML = '<span class="latest-label">Latest updates:</span>' + lst.map(m => {
+      latestEl.innerHTML = `<span class="latest-label">${icon('history')}Latest updates:</span>` + lst.map(m => {
         const url = m.homepage || '#';
-        return `<a class="latest-chip" href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(m.name)} ${escape(m.version)}</a>`;
+        return `<a class="latest-chip" href="${escape(url)}" target="_blank" rel="noopener noreferrer">${icon('modules')}${escape(m.name)} ${escape(m.version)}</a>`;
       }).join('');
     }
     function renderCompare() {
@@ -859,16 +913,16 @@
           const home = escape(m.homepage);
           const meta = [m.version ? escape(m.version) : '', m.author ? authorLinks(m.author) : ''].filter(Boolean).join(' · ');
           const compat = escape(m.compat);
-          const webui = m.webui ? '<span class="pill yes">Yes</span>' : '<span class="pill">No</span>';
+          const webui = m.webui ? `<span class="pill yes">${icon('grid')}Yes</span>` : '<span class="pill">No</span>';
           const vt = m.vt.url
-            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}<small>${escape(m.vt.target || '')}${m.vt.verified ? ` · verified ${escape(m.vt.verified)}` : ''}</small></div></div>`
+            ? `<div class="vt-cell"><a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">${icon('vt')}VirusTotal</a><div class="vt-result ${m.vt.className}" title="${escape(m.vt.detail || '')}">${escape(m.vt.resultText || '')}<small>${escape(m.vt.target || '')}${m.vt.verified ? ` · verified ${escape(m.vt.verified)}` : ''}</small></div></div>`
             : '<span class="pill">—</span>';
-          const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
-          const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">Copy</button>` : '';
-          const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
-          const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">Changelog</button>` : '';
-          const cmpBtn = `<button type="button" class="cmp-toggle" data-id="${escape(m.id)}" aria-pressed="${compareIds.has(m.id) ? 'true' : 'false'}">${compareIds.has(m.id) ? 'In compare' : 'Compare'}</button>`;
-          const stale = isStale(m) ? ' <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
+          const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">${icon('download')}Download</a>` : '';
+          const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">${icon('copy')}Copy</button>` : '';
+          const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">${icon('github')}Project</a>` : '';
+          const clog = m.release?.changelog ? `<button type="button" class="clog-toggle" data-id="${escape(m.id)}">${icon('history')}Changelog</button>` : '';
+          const cmpBtn = `<button type="button" class="cmp-toggle" data-id="${escape(m.id)}" aria-pressed="${compareIds.has(m.id) ? 'true' : 'false'}">${icon('grid')}${compareIds.has(m.id) ? 'In compare' : 'Compare'}</button>`;
+          const stale = isStale(m) ? ` <a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">${icon('github')}stale</a>` : '';
           const h = healthOf(m);
           const clogRow = m.release?.changelog ? `<tr class="clog-row" data-for="${escape(m.id)}" hidden><td colspan="12">${renderClog(m.release.changelog)}</td></tr>` : '';
           return `<tr data-id="${escape(m.id)}">
@@ -889,17 +943,17 @@
         cardsEl.innerHTML = items.map(m => {
           const name = escape(m.name);
           const home = escape(m.homepage);
-          const vt = m.vt.url ? `<a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">VirusTotal ${escape(m.vt.resultText || '')}</a>` : '';
-          const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">Download</a>` : '';
-          const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">Copy</button>` : '';
-          const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">Project</a>` : '';
-          const stale = isStale(m) ? '<a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">stale</a>' : '';
+          const vt = m.vt.url ? `<a class="vt-btn ${m.vt.className}" href="${escape(m.vt.url)}" target="_blank" rel="noopener noreferrer" title="${escape(m.vt.detail || '')}">${icon('vt')}VirusTotal ${escape(m.vt.resultText || '')}</a>` : '';
+          const dl = m.download ? `<a class="download" href="${escape(m.download)}" target="_blank" rel="noopener noreferrer">${icon('download')}Download</a>` : '';
+          const copy = m.download ? `<button type="button" class="copy-link" data-copy="${escape(m.download)}" aria-label="Copy download link">${icon('copy')}Copy</button>` : '';
+          const proj = m.homepage ? `<a href="${home}" target="_blank" rel="noopener noreferrer">${icon('github')}Project</a>` : '';
+          const stale = isStale(m) ? `<a class="stale" href="https://github.com/zelect0r/zamr/issues?q=is%3Aissue+label%3Awatchdog" target="_blank" rel="noopener" title="Stale module - check open watchdog issues">${icon('github')}stale</a>` : '';
           const h = healthOf(m);
           return `<div class="card">
             <div class="card-top"><span class="dot ${h.c}" title="${escape(h.t)}"></span>${m.homepage ? `<a class="name" href="${home}" target="_blank" rel="noopener noreferrer">${name}</a>` : `<span class="name">${name}</span>`}${m.author ? `<span class="meta">${authorLinks(m.author)}</span>` : ''}${stale}</div>
             <div class="card-ver">${escape(m.version)} · ${escape(m.updated)}</div>
             <div class="card-desc">${escape(m.description)}</div>
-            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ⬇ ${escape(formatNumber(m.downloads))}` : ''}</div>
+            <div class="card-meta">${escape(m.category)} · ${escape(m.compat)} · API ${escape(m.api) || '—'} · ${escape(m.arch)}${m.downloads != null ? ` · ${icon('download')}${escape(formatNumber(m.downloads))}` : ''}</div>
             <div class="links">${copy}${dl}${proj}${vt}</div>
           </div>`;
         }).join('');
@@ -948,14 +1002,14 @@
       const tss = all.map(i => i.updatedTs).filter(Boolean);
       const avgDays = tss.length ? Math.round((Date.now()/1000 - tss.reduce((a,b)=>a+b,0)/tss.length) / 86400) : '';
       const tiles = [
-        { value: index.modules.length, label: 'Modules' },
-        { value: withDownloads, label: 'Modules with downloads' },
-        { value: dlPayload.total_downloads != null ? dlPayload.total_downloads.toLocaleString('de-DE') : '', label: 'Downloads' },
-        { value: total ? `${clean}/${total}` : '', label: 'VT clean' },
-        { value: views, label: 'Views', title: viewsTitle },
-        { value: avgDays ? `${avgDays}d` : '', label: 'Ø Update age' }
+        { ico: 'modules', value: index.modules.length, label: 'Modules' },
+        { ico: 'packageDownload', value: withDownloads, label: 'Modules with downloads' },
+        { ico: 'download', value: dlPayload.total_downloads != null ? dlPayload.total_downloads.toLocaleString('de-DE') : '', label: 'Downloads' },
+        { ico: 'vt', value: total ? `${clean}/${total}` : '', label: 'VT clean' },
+        { ico: 'eye', value: views, label: 'Views', title: viewsTitle },
+        { ico: 'history', value: avgDays ? `${avgDays}d` : '', label: 'Ø Update age' }
       ];
-      el.innerHTML = tiles.map(t => `<div class="stat"${t.title ? ` title="${escape(t.title)}"` : ''}><b>${escape(typeof t.value === 'number' ? t.value.toLocaleString('de-DE') : String(t.value))}</b><span>${escape(t.label)}</span></div>`).join('');
+      el.innerHTML = tiles.map(t => `<div class="stat"${t.title ? ` title="${escape(t.title)}"` : ''}><b>${escape(typeof t.value === 'number' ? t.value.toLocaleString('de-DE') : String(t.value))}</b><span>${icon(t.ico)}${escape(t.label)}</span></div>`).join('');
     }
 
     function sparkline(hist, gid) {
@@ -988,7 +1042,7 @@
 
     async function load() {
       refreshEl.disabled = true;
-      refreshEl.textContent = 'Refresh…';
+      setPill(refreshEl, 'sync', 'Refresh…');
       try {
         const [idxRes, vtRes, dlRes, viewsRes] = await Promise.all([
           fetch(`json/modules.json?v=${Date.now()}`, { cache: 'no-store' }),
@@ -1045,7 +1099,7 @@
         newSince = lastVisit ? all.filter(i => i.updatedTs > lastVisit) : [];
         if (newBtn) {
           newBtn.hidden = !newSince.length;
-          newBtn.textContent = newSince.length ? `${newSince.length} new` : '';
+          setPill(newBtn, 'calendar', newSince.length ? `${newSince.length} new` : '');
         }
         localStorage.setItem('zamr-last-visit', String(Math.floor(Date.now() / 1000)));
 
@@ -1121,7 +1175,7 @@
               const show = topSection.hidden;
               topSection.hidden = !show;
               toggleTopEl.setAttribute('aria-expanded', String(show));
-              toggleTopEl.textContent = show ? 'Hide Top downloads' : 'Top Downloads';
+              setPill(toggleTopEl, 'trophy', show ? 'Hide Top downloads' : 'Top Downloads');
             }
           });
           rowsEl.addEventListener('click', (ev) => {
@@ -1137,7 +1191,7 @@
             const row = document.querySelector(`tr.clog-row[data-for="${btn.dataset.id}"]`);
             if (!row) return;
             row.hidden = !row.hidden;
-            btn.textContent = row.hidden ? 'Changelog' : 'Hide changelog';
+            setPill(btn, 'history', row.hidden ? 'Changelog' : 'Hide changelog');
           });
           cmpRowsEl.addEventListener('click', (ev) => {
             const rm = ev.target.closest('.cmp-remove');
@@ -1149,7 +1203,7 @@
             const show = topSection.hidden;
             topSection.hidden = !show;
             toggleTopEl.setAttribute('aria-expanded', String(show));
-            toggleTopEl.textContent = show ? 'Hide Top downloads' : 'Top Downloads';
+            setPill(toggleTopEl, 'trophy', show ? 'Hide Top downloads' : 'Top Downloads');
           });
           exportCsvEl.addEventListener('click', () => {
             const head = ['id','name','author','version','updated','category','keywords','compat','webui','license','api','arch','downloads','download','homepage','vtStatus','vtDetections','vtUrl'];
@@ -1177,7 +1231,7 @@
         statusEl.textContent = 'Index unavailable';
       } finally {
         refreshEl.disabled = false;
-        refreshEl.textContent = 'Refresh';
+        setPill(refreshEl, 'sync', 'Refresh');
       }
     }
     refreshEl.addEventListener('click', load);
@@ -1222,7 +1276,7 @@
     if (location.hash === '#top-section') {
       topSection.hidden = false;
       toggleTopEl?.setAttribute('aria-expanded', 'true');
-      if (toggleTopEl) toggleTopEl.textContent = 'Hide Top downloads';
+      if (toggleTopEl) setPill(toggleTopEl, 'trophy', 'Hide Top downloads');
       setTimeout(() => topSection.scrollIntoView({ behavior: 'auto', block: 'start' }), 300);
     }
   </script>

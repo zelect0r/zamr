@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798654220.248
+    "timestamp": 1798659460.9484708
   },
   "modules": [
     {
@@ -12296,8 +12296,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10245",
-      "versionCode": 10245,
+      "version": "v0.7.0-10246",
+      "versionCode": 10246,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)",
       "added": 1797103924,
@@ -12311,7 +12311,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "verified": true,
-      "size": 5026012,
+      "size": 5026079,
       "permissions": [
         "magisk.permission.POST_FS_DATA",
         "magisk.permission.ACTION",
@@ -12335,9 +12335,18 @@
       },
       "versions": [
         {
+          "timestamp": 1798658378,
+          "version": "v0.7.0-10246",
+          "versionCode": 10246,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10246`\n- Version code: `10246`\n- Ref: `main`\n- Commit: `6e2772faa7443a73474ae05a31677dca27a348e4`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/52821267599\n",
+          "size": 5026079,
+          "prerelease": false
+        },
+        {
           "timestamp": 1798577024,
-          "version": "v0.7.0-10245",
-          "versionCode": 10245,
+          "version": "ci-52609247279",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10245`\n- Version code: `10245`\n- Ref: `main`\n- Commit: `79b1dec15bc0bc7b884ba42dfa83760210fdf525`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/52609247279\n",
           "size": 5026012,

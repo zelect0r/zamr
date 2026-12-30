@@ -66,7 +66,7 @@ def capture(root: Path, output: Path, width: int = VIEWPORT_W, crop_pad: int = C
             # preview fills the README width without empty side margins.
             bounds = page.evaluate(
                 """(limit) => {
-                  const sels = ['main', '.hero', '#stats', '#charts', '#about', '#latest', '#top-section', '.toolbar', 'table'];
+                  const sels = ['.hero', '#stats', '#charts', '#about', '#latest', '#top-section', '.toolbar', 'table'];
                   let left = null, right = null;
                   for (const sel of sels) {
                     for (const el of document.querySelectorAll(sel)) {

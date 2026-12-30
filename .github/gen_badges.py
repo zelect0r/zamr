@@ -51,6 +51,7 @@ BADGES = [
     ("modules", "Modules", "modules"),
     ("modules-with-downloads", "Modules with downloads", "modules_with_downloads"),
     ("vt-clean", "VirusTotal clean", "vt_clean"),
+    ("vt-pending", "VirusTotal pending", "vt_pending"),
     ("vt-flagged", "VirusTotal flagged", "vt_flagged"),
     ("module-overview", "Module Overview", "Open Live Page"),
     ("module-index", "Module Index", "JSON"),
@@ -65,11 +66,12 @@ BADGES = [
 ]
 
 # VirusTotal badges use the white VirusTotal shield logo.
-VT_BADGES = {"vt-scan", "vt-clean", "vt-flagged", "vt-results"}
+VT_BADGES = {"vt-scan", "vt-clean", "vt-pending", "vt-flagged", "vt-results"}
 # Fresh filenames invalidate GitHub's aggressive README image cache.
 OUT_NAMES = {
     "vt-scan": "virustotal-scan",
     "vt-clean": "virustotal-clean",
+    "vt-pending": "virustotal-pending",
     "vt-flagged": "virustotal-flagged",
     "vt-results": "virustotal-results",
 }
@@ -173,10 +175,12 @@ def main():
         results = vt_payload.get("results", {})
         clean = sum(1 for r in results.values() if isinstance(r, dict) and r.get("status") == "clean")
         flagged = sum(1 for r in results.values() if isinstance(r, dict) and r.get("status") == "flagged")
+        pending = sum(1 for r in results.values() if isinstance(r, dict) and r.get("status") == "pending")
         total = len(results)
     except Exception:
-        clean, flagged, total = 0, 0, 0
+        clean, flagged, pending, total = 0, 0, 0, 0
     state["vt_clean"] = f"{clean}/{total}"
+    state["vt_pending"] = pending
     state["vt_flagged"] = flagged
 
     longest = max(len(label) for _, label, _ in BADGES)
@@ -197,7 +201,7 @@ def main():
     for fname, label, key in BADGES:
         if key == "state":
             value = state.get("watchdog", 0)
-        elif key in ("total_views", "total_downloads", "modules", "modules_with_downloads", "vt_clean", "vt_flagged"):
+        elif key in ("total_views", "total_downloads", "modules", "modules_with_downloads", "vt_clean", "vt_pending", "vt_flagged"):
             value = state.get(key, 0)
         else:
             value = key

@@ -38,6 +38,10 @@
 </p>
 
 <p align="center">
+<a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/white/virustotal-pending.svg" width="400" height="30" alt="VirusTotal pending"></a>
+</p>
+
+<p align="center">
 <a href="https://zelect0r.github.io/zamr/?sort=vt"><img src="assets/badges/white/virustotal-flagged.svg" width="400" height="30" alt="VirusTotal flagged"></a>
 </p>
 

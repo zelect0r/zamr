@@ -46,9 +46,14 @@ jobs:
           base64 -w0 /tmp/vt.sig > json/vt.sig
           rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/vt.sig
 
+      - name: Refresh badges from VirusTotal results
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/gen_badges.py --status --root "$GITHUB_WORKSPACE"
+
       - name: Commit VirusTotal results
         run: |
-          files="json/vt.json json/vt.sig"
+          files="json/vt.json json/vt.sig assets/badges/white"
           if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi

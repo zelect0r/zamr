@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798584361.6703303
+    "timestamp": 1798597066.6339028
   },
   "modules": [
     {
@@ -17647,8 +17647,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.42",
-      "versionCode": 10660,
+      "version": "v1.9.43",
+      "versionCode": 10661,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17661,6 +17661,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798585554,
+          "version": "v1.9.43",
+          "versionCode": 10661,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.43/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.43\n\nSource: [4bafa5f355eb638e5d066e423b3df56779b90c26](https://github.com/LIghtJUNction/magicnet-android/commit/4bafa5f355eb638e5d066e423b3df56779b90c26)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 006c3c5ef773211b5a48e61e6233190071153030\nSource commit: 4bafa5f355eb638e5d066e423b3df56779b90c26\n\n<!-- magicnet-release run=52629284850 artifact=18192720181 snapshot=006c3c5ef773211b5a48e61e6233190071153030 -->\n",
+          "size": 3488718,
+          "prerelease": false
+        },
         {
           "timestamp": 1798563918,
           "version": "v1.9.42",
@@ -18479,15 +18488,6 @@
           "changelog": "## What's Changed\n* fix(webui): restore native proxy group members by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/170\n* fix(mcp): reject FIFOs before reading files and logs by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/171\n* fix(runtime): reject incomplete configuration fingerprints by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/172\n* refactor(webui): centralize subscription lifecycle status by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/169\n* perf(core): reduce allocation churn during concurrent connection setup by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/176\n* fix(voice): add TCP fallback rules and protocol-aware connection diagnostics by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/175\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.12...v1.3.13",
           "size": 91337988,
           "prerelease": false
-        },
-        {
-          "timestamp": 1788744246,
-          "version": "v1.3.12",
-          "versionCode": 1312,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.3.12/MagicNet.zip",
-          "changelog": "**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.11...v1.3.12",
-          "size": 91033191,
-          "prerelease": false
         }
       ],
       "track": {
@@ -18496,7 +18496,7 @@
         "type": "GIT",
         "name": "magicnet"
       },
-      "size": 3488715,
+      "size": 3488718,
       "readme": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/README.md",
       "support": "https://github.com/LIghtJUNction/MagicNet/issues",
       "arch": [

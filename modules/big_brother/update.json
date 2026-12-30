@@ -3,6 +3,15 @@
   "timestamp": 1797108446.0,
   "versions": [
     {
+      "timestamp": 1798649661,
+      "version": "v0.8.2",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip",
+      "changelog": "## What's Changed\n* Record started programs and service calls that were missed by @lihenggui in https://github.com/lihenggui/bigbrother/pull/373\n* Hide USB debugging from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/374\n* Keep isolated apps from files picked before on Android 13 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/376\n* Support arm64 5.10 kernels without BTF by @lihenggui in https://github.com/lihenggui/bigbrother/pull/375\n* Hide root, bootloader and accessibility state from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/377\n* Show isolated apps a Snapdragon 835 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/379\n* Group an isolated app's items, and fold the advanced options by @lihenggui in https://github.com/lihenggui/bigbrother/pull/380\n* Let the user choose the processor apps are shown by @lihenggui in https://github.com/lihenggui/bigbrother/pull/381\n* Release v0.8.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/382\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.8.0...v0.8.2",
+      "size": 12634396,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798497098,
       "version": "v0.8.0",
       "versionCode": 26,
@@ -176,6 +185,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.8.0",
-  "versionCode": 26
+  "version": "v0.8.2",
+  "versionCode": 27
 }

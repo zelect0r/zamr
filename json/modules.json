@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798644550.1975517
+    "timestamp": 1798653328.0187197
   },
   "modules": [
     {
@@ -9274,8 +9274,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.8.0",
-      "versionCode": 26,
+      "version": "v0.8.2",
+      "versionCode": 27,
       "author": "Mercury Li",
       "description": "Records app access to private data and shows you what apps look at behind your back",
       "added": 1797103924,
@@ -9291,7 +9291,7 @@
       "homepage": "https://github.com/lihenggui/bigbrother",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 12377620,
+      "size": 12634396,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -9312,6 +9312,15 @@
         "name": "big_brother"
       },
       "versions": [
+        {
+          "timestamp": 1798649661,
+          "version": "v0.8.2",
+          "versionCode": 27,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip",
+          "changelog": "## What's Changed\n* Record started programs and service calls that were missed by @lihenggui in https://github.com/lihenggui/bigbrother/pull/373\n* Hide USB debugging from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/374\n* Keep isolated apps from files picked before on Android 13 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/376\n* Support arm64 5.10 kernels without BTF by @lihenggui in https://github.com/lihenggui/bigbrother/pull/375\n* Hide root, bootloader and accessibility state from isolated apps by @lihenggui in https://github.com/lihenggui/bigbrother/pull/377\n* Show isolated apps a Snapdragon 835 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/379\n* Group an isolated app's items, and fold the advanced options by @lihenggui in https://github.com/lihenggui/bigbrother/pull/380\n* Let the user choose the processor apps are shown by @lihenggui in https://github.com/lihenggui/bigbrother/pull/381\n* Release v0.8.2 by @lihenggui in https://github.com/lihenggui/bigbrother/pull/382\n\n\n**Full Changelog**: https://github.com/lihenggui/bigbrother/compare/v0.8.0...v0.8.2",
+          "size": 12634396,
+          "prerelease": false
+        },
         {
           "timestamp": 1798497098,
           "version": "v0.8.0",
@@ -20875,8 +20884,8 @@
     {
       "id": "svchub",
       "name": "SvcHub",
-      "version": "v1.6.1",
-      "versionCode": 17,
+      "version": "v1.6.2",
+      "versionCode": 18,
       "author": "LimpidMo",
       "description": "App-Manager",
       "added": 1782357243,
@@ -20889,6 +20898,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798645663,
+          "version": "v1.6.2",
+          "versionCode": 18,
+          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip",
+          "changelog": "## [1.6.2] - 2026-12-30\n\n### Added\n\n- 新增外部访问参数设置项，支持修改监听地址、端口、会话与 Token 有效期和登录锁定策略\n\n### Changed\n\n- 调整新装模块外部访问默认端口由 5555 改为 8888，升级保留原有配置的端口不变\n\n### Fixed\n\n- 修复首次使用默认密码登录后修改密码提示配置写入校验不一致的问题\n\n",
+          "size": 209668,
+          "prerelease": false
+        },
         {
           "timestamp": 1798186695,
           "version": "v1.6.1",
@@ -21050,7 +21068,7 @@
         "type": "GIT",
         "name": "svchub"
       },
-      "size": 200013,
+      "size": 209668,
       "readme": "https://raw.githubusercontent.com/LimpidMo/SvcHub/main/README.md",
       "support": "https://github.com/LimpidMo/SvcHub/issues",
       "arch": [
@@ -23446,8 +23464,8 @@
     {
       "id": "tosya",
       "name": "Tosya",
-      "version": "v0.8.0-10225",
-      "versionCode": 10225,
+      "version": "v0.8.0-10226",
+      "versionCode": 10226,
       "author": "Rouyashiki",
       "description": "Kernel-level app hiding companion for Hide My Applist (HMA / HMA-OSS)",
       "added": 1798626854,
@@ -23469,9 +23487,18 @@
       },
       "versions": [
         {
+          "timestamp": 1798646021,
+          "version": "v0.8.0-10226",
+          "versionCode": 10226,
+          "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52784898895/Tosya-v0.8.0-10226-all-kmi-arm64.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10226`\n- Version code: `10226`\n- Ref: `main`\n- Commit: `980418625e2ac2076376f1db2f42d93077913843`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52784898895\n",
+          "size": 2148073,
+          "prerelease": false
+        },
+        {
           "timestamp": 1798367771,
-          "version": "v0.8.0-10225",
-          "versionCode": 10225,
+          "version": "ci-52095424884",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52095424884/Tosya-v0.8.0-10225-all-kmi-arm64.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10225`\n- Version code: `10225`\n- Ref: `main`\n- Commit: `7e965ce3d737433b1a63b55e566d3a3597459524`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52095424884\n",
           "size": 2024022,
@@ -23523,7 +23550,7 @@
           "prerelease": false
         }
       ],
-      "size": 2024022,
+      "size": 2148073,
       "readme": "https://raw.githubusercontent.com/Rouyashiki/Tosya/main/README.md",
       "support": "https://github.com/Rouyashiki/Tosya/issues"
     },

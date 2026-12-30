@@ -3,6 +3,15 @@
   "timestamp": 1798552255.3600752,
   "versions": [
     {
+      "timestamp": 1798645663,
+      "version": "v1.6.2",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip",
+      "changelog": "## [1.6.2] - 2026-12-30\n\n### Added\n\n- 新增外部访问参数设置项，支持修改监听地址、端口、会话与 Token 有效期和登录锁定策略\n\n### Changed\n\n- 调整新装模块外部访问默认端口由 5555 改为 8888，升级保留原有配置的端口不变\n\n### Fixed\n\n- 修复首次使用默认密码登录后修改密码提示配置写入校验不一致的问题\n\n",
+      "size": 209668,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798186695,
       "version": "v1.6.1",
       "versionCode": 17,
@@ -157,6 +166,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.6.1",
-  "versionCode": 17
+  "version": "v1.6.2",
+  "versionCode": 18
 }

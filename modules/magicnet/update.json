@@ -1,7 +1,16 @@
 {
   "id": "magicnet",
-  "timestamp": 1798607130.0,
+  "timestamp": 1798629109.0,
   "versions": [
+    {
+      "timestamp": 1798629109,
+      "version": "v1.9.45",
+      "versionCode": 10663,
+      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.45/magicnet_installer.zip",
+      "changelog": "# MagicNet v1.9.45\n\nSource: [34e6498cc9fc97aeb07c7138c628b456ac7c5d19](https://github.com/LIghtJUNction/magicnet-android/commit/34e6498cc9fc97aeb07c7138c628b456ac7c5d19)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: f4ced44cca3a0327f182284a5423c424dce7a7fd\nSource commit: 34e6498cc9fc97aeb07c7138c628b456ac7c5d19\n\n<!-- magicnet-release run=52732578676 artifact=18233907500 snapshot=f4ced44cca3a0327f182284a5423c424dce7a7fd -->\n",
+      "size": 3490988,
+      "prerelease": false
+    },
     {
       "timestamp": 1798607130,
       "version": "v1.9.44",
@@ -820,17 +829,8 @@
       "changelog": "## What's Changed\n* fix(install): 升级保留订阅并自动刷新完整配置模板 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/180\n* perf(network): 降低多连接场景的 DNS 捕获规则开销 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/182\n* style(webui): 打磨纸感界面与稳定的加载反馈 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/183\n* feat(install): 升级时保留订阅并自动重建完整配置 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/181\n* feat(install): 使用 kamfw 自动打开首次订阅配置页 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/185\n* fix(install): 整合首次配置页面，补齐繁体中文与项目入口 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/184\n* fix(install): 统一安装入口，修复默认浏览器回退并补真实浏览器测试 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/186\n* style(install): 图形化极简订阅页，加入 Telegram / Discord 群入口 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/187\n* feat(webui): Tailscale 可视化接入，无需手改 JSON by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/188\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.14...v1.3.15",
       "size": 88843938,
       "prerelease": false
-    },
-    {
-      "timestamp": 1789133057,
-      "version": "v1.3.14",
-      "versionCode": 1314,
-      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.3.14/MagicNet.zip",
-      "changelog": "## What's Changed\n* fix: harden sing-box DNS startup and refresh build submodules by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/179\n* fix(ci): 补齐子模块构建预检并修复 eBPF 启动回归 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/178\n* fix(ci): complete DNS startup and latest-submodule validation by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/177\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.13...v1.3.14",
-      "size": 91339177,
-      "prerelease": false
     }
   ],
-  "version": "v1.9.44",
-  "versionCode": 10662
+  "version": "v1.9.45",
+  "versionCode": 10663
 }

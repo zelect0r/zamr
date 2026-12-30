@@ -3,7 +3,7 @@
   "timestamp": 1797757978,
   "versions": [
     {
-      "timestamp": 1797757978,
+      "timestamp": 1797761578,
       "version": "v3.7",
       "versionCode": 57,
       "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.7/custom-certificates-v3.7.zip",
@@ -11,6 +11,87 @@
       "size": 99948,
       "prerelease": false,
       "sha256": "dc662de6cad3fb0751ae75434fe6fcd95605023526f61a54c7228cb34e84ecb5"
+    },
+    {
+      "timestamp": 1793081028,
+      "version": "v3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.6/custom-certificates-v3.6.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v3.5...v3.6",
+      "size": 98906,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793009657,
+      "version": "v3.5",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.5/custom-certificates-v3.5.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v3.3...v3.5",
+      "size": 91850,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792694606,
+      "version": "v3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.3/custom-certificates-v3.3.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v3.2...v3.3",
+      "size": 87261,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784449127,
+      "version": "v3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.2/custom-certificates-v3.2.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v3.1...v3.2",
+      "size": 86674,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779086674,
+      "version": "v3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.1/custom-certificates-v3.1.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v3.0...v3.1",
+      "size": 86331,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775584821,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v3.0/custom-certificates-v3.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v2.8...v3.0",
+      "size": 86535,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775546426,
+      "version": "v2.8",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v2.8/custom-certificates-v2.8.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v2.7...v2.8",
+      "size": 4642,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773038497,
+      "version": "v2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v2.4/custom-certificates-v2.4.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/compare/v2.1...v2.4",
+      "size": 3642,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1705284201,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/YujiaCheng1996/custom-certificates/releases/download/v2.3/custom-certificates-v2.3.zip",
+      "changelog": "**Full Changelog**: https://github.com/YujiaCheng1996/custom-certificates/commits/v2.3",
+      "size": 3568,
+      "prerelease": false
     }
   ],
   "version": "v3.7",

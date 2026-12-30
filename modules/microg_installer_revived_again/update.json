@@ -3,7 +3,7 @@
   "timestamp": 1797943571,
   "versions": [
     {
-      "timestamp": 1797943571,
+      "timestamp": 1797947171,
       "version": "v1.1.7",
       "versionCode": 1001007,
       "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.7/microg_installer_revived_again-v1.1.7.zip",
@@ -11,6 +11,105 @@
       "size": 331893,
       "prerelease": false,
       "sha256": "91ddbc08b942a0318f32c794f07d90ccf0b92ebe3e23a1c2567b97d12f36c184"
+    },
+    {
+      "timestamp": 1796611372,
+      "version": "v1.1.6",
+      "versionCode": 116,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.6/microg_installer_revived_again-v1.1.6.zip",
+      "changelog": "## What's New\n- Maintenance release: dependency updates\n\n## Requirements\n* Magisk or KernelSU\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\n* Signature spoofing support\n\n## Install\n1. Flash this module and Reboot.\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\n5. Reboot to apply.\n\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\n\n---\nBased on nift4's microG Installer Revived\n",
+      "size": 331880,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793539386,
+      "version": "v1.1.5",
+      "versionCode": 115,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.5/microg_installer_revived_again-v1.1.5.zip",
+      "changelog": "## What's New\n- Update vite: ^6.1.0 -> ^6.4.5\n\n## Requirements\n* Magisk or KernelSU\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\n* Signature spoofing support\n\n## Install\n1. Flash this module and Reboot.\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\n5. Reboot to apply.\n\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\n\n---\nBased on nift4's microG Installer Revived\n",
+      "size": 331879,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792271179,
+      "version": "v1.1.4",
+      "versionCode": 114,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.4/microg_installer_revived_again-v1.1.4.zip",
+      "changelog": "## What's New\n- Maintenance release: dependency updates\n\n## Requirements\n* Magisk or KernelSU\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\n* Signature spoofing support\n\n## Install\n1. Flash this module and Reboot.\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\n5. Reboot to apply.\n\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\n\n---\nBased on nift4's microG Installer Revived\n",
+      "size": 331852,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792271084,
+      "version": "v1.1.3",
+      "versionCode": 113,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.3/microg_installer_revived_again-v1.1.3.zip",
+      "changelog": "## What's New\n- Maintenance release: dependency updates\n\n## Requirements\n* Magisk or KernelSU\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\n* Signature spoofing support\n\n## Install\n1. Flash this module and Reboot.\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\n5. Reboot to apply.\n\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\n\n---\nBased on nift4's microG Installer Revived\n",
+      "size": 331848,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785646584,
+      "version": "v1.1.2",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.2/microg_installer_revived_again-v1.1.2.zip",
+      "changelog": "## What's New\n- Maintenance release: dependency updates\n\n## Requirements\n* Magisk or KernelSU\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\n* Signature spoofing support\n\n## Install\n1. Flash this module and Reboot.\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\n5. Reboot to apply.\n\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\n\n---\nBased on nift4's microG Installer Revived\n",
+      "size": 331843,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782737054,
+      "version": "v1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.1.1/microg_installer_revived_again-v1.1.1.zip",
+      "changelog": "## What's New\n- Verify downloaded APKs against GitHub SHA-256 before installing\n- Live download progress with curl/wget fallback\n- Clean up temporary APKs after install\n- Signature-based microG Companion detection during install\n- Keep the previous boot's debug log instead of wiping it\n- Module action button and uninstall cleanup\n- Graceful handling of GitHub API rate limits\n- Hardened WebUI shell command handling\n\n## Requirements\n* Magisk or KernelSU\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\n* Signature spoofing support\n\n## Install\n1. Flash this module and Reboot.\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\n5. Reboot to apply.\n\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\n\n---\nBased on nift4's microG Installer Revived\n",
+      "size": 331858,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778173706,
+      "version": "1.0.1-0",
+      "versionCode": 1010,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/1.0.1-0/microg_installer_revived_again-1.0.1-0.zip",
+      "changelog": "## What's New\r\n- Add Simplified Chinese (zh) translation — thanks @BiosFeel\r\n- Add Vietnamese (vi) translation — thanks @tinbilly\r\n- Add Brazilian Portuguese (ptbr) translation — thanks @pedroborraz\r\n- Add Croatian (hr) translation — thanks Marin\r\n\r\n## Requirements\r\n* Magisk or KernelSU\r\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\r\n* Signature spoofing support\r\n\r\n## Install\r\n1. Flash this module and Reboot.\r\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\r\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\r\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\r\n5. Reboot to apply.\r\n\r\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\r\n\r\n---\r\nBased on nift4's microG Installer Revived\r\n",
+      "size": 330203,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772705179,
+      "version": "v1.0.0-0",
+      "versionCode": 1000,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v1.0.0-0/microg_installer_revived_again-v1.0.0-0.zip",
+      "changelog": "## What's New\r\n* Initial full stable release\r\n* Rebuilt module logic to dynamically promote user-installed microG apps to system `priv-app`\r\n* Introduced a built-in KernelSU WebUI for managing module state (promote/demote)\r\n* Built-in APK downloader to directly fetch and update microG and Companion from GitHub releases\r\n\r\n## Requirements\r\n* Magisk or KernelSU\r\n* *For KSU* - A valid metamodule installed for partition mounting (e.g. `magic mount`, `mountify`, `overlayfs`)\r\n* Signature spoofing support\r\n\r\n## Install\r\n1. Flash this module and Reboot.\r\n2. Open the KernelSU / WebUI X manager and open this module's WebUI.\r\n3. Download and install your preferred versions of microG GmsCore and microG Companion via the Installer tab.\r\n4. Return to the Home tab and long-press \"Promote\" to push the apps to the system level.\r\n5. Reboot to apply.\r\n\r\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\r\n\r\n---\r\nBased on nift4's microG Installer Revived",
+      "size": 325354,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770640984,
+      "version": "v0.5.4-0",
+      "versionCode": 540,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v0.5.4-0/microg_installer_revived_again-v5.4.0.zip",
+      "changelog": "## What's New\r\n- Updated to support microG latest release:\r\n[https://github.com/microg/GmsCore/releases/tag/v0.3.13.250932](https://github.com/microg/GmsCore/releases/tag/v0.3.13.250932)\r\n- Added metamodule detection requirement before installation\r\n\r\n## Requirements\r\n- microG GmsCore 0.3.13.250932026 installed\r\n- microG Companion 0.3.13.84022626 installed\r\n- Signature spoofing support\r\n- Magisk or KernelSU\r\n- A valid metamodule installed at /data/adb/metamodule\r\n\r\n## Install\r\n1. Install microG GmsCore [0.3.13.250932026](https://github.com/microg/GmsCore/releases/download/v0.3.13.250932/com.google.android.gms-250932026.apk)\r\n2. Install microG Companion [0.3.13.84022626](https://github.com/microg/GmsCore/releases/download/v0.3.13.250932/com.android.vending-84022626.apk)\r\n3. Flash this module\r\n4. Reboot\r\n\r\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\r\n\r\n---\r\n\r\nBased on nift4's microG Installer Revived",
+      "size": 193124,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1768575839,
+      "version": "v0.5.3-0",
+      "versionCode": 530,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v0.5.3-0/microg_installer_revived_again-v5.3.0.zip",
+      "changelog": "## What's New\r\n- Updated to support microG latest release:\r\n[https://github.com/microg/GmsCore/releases/tag/v0.3.12.250932](https://github.com/microg/GmsCore/releases/tag/v0.3.12.250932)\r\n\r\n## Requirements\r\n- microG GmsCore 0.3.12.250932024 installed\r\n- microG Companion 0.3.12.84022624 installed\r\n- Signature spoofing support\r\n- Magisk or KernelSU\r\n\r\n## Install\r\n1. Install microG GmsCore [0.3.12.250932024](https://github.com/microg/GmsCore/releases/download/v0.3.12.250932/com.google.android.gms-250932024.apk)\r\n2. Install microG Companion [0.3.12.84022624](https://github.com/microg/GmsCore/releases/download/v0.3.12.250932/com.android.vending-84022624.apk)\r\n3. Flash this module\r\n4. Reboot\r\n\r\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\r\n\r\n---\r\n\r\nBased on nift4's microG Installer Revived",
+      "size": 193571,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1765537438,
+      "version": "v0.5.2-0",
+      "versionCode": 520,
+      "zipUrl": "https://github.com/spacealtctrl/microg_installer_revived_again/releases/download/v0.5.2-0/microg_installer_revived_again-v5.2.0.zip",
+      "changelog": "## What's New\r\n- Updated to support microG latest release:\r\n[https://github.com/microg/GmsCore/releases/tag/v0.3.11.250932](https://github.com/microg/GmsCore/releases/tag/v0.3.11.250932)\r\n\r\n## Requirements\r\n- microG GmsCore 0.3.11.250932022 installed\r\n- microG Companion 0.3.11.84022622 installed\r\n- Signature spoofing support\r\n- Magisk or KernelSU\r\n\r\n## Install\r\n1. Install microG GmsCore [0.3.11.250932022](https://github.com/microg/GmsCore/releases/download/v0.3.11.250932/com.google.android.gms-250932022.apk)\r\n2. Install microG Companion [0.3.11.84022622](https://github.com/microg/GmsCore/releases/download/v0.3.11.250932/com.android.vending-84022622.apk)\r\n3. Flash this module\r\n4. Reboot\r\n\r\nSee [README](https://github.com/spacealtctrl/microg_installer_revived_again) for full details\r\n\r\n---\r\n\r\nBased on nift4's microG Installer Revived",
+      "size": 193371,
+      "prerelease": true
     }
   ],
   "version": "v1.1.7",

@@ -3,14 +3,527 @@
   "timestamp": 1797929619,
   "versions": [
     {
-      "timestamp": 1797929619,
+      "timestamp": 1797933219,
       "version": "20261222",
       "versionCode": 62,
-      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261222/AdGuardHomeForRoot_armv7.zip",
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261222/AdGuardHomeForRoot_arm64.zip",
       "changelog": "## 更新内容\n\n- 更新内置 AdGuardHome 至 v1.0.3\n- 使用专用数字 GID `65000` 替代共享的 `net_raw` 组，用于识别 AdGuardHome 自身的 iptables 流量；升级保留旧配置时自动迁移\n- 重新启用重定向或 IPv6 阻断时重建已有 iptables 链，清理过期的 owner/绕过规则\n- 模块升级前自动清理旧版 iptables 规则并停止残留的 AdGuardHome 进程\n\n## What's Changed\n\n- Update bundled AdGuardHome to v1.0.3\n- Replace the shared `net_raw` group with a dedicated numeric GID (`65000`) for identifying AdGuardHome's own iptables traffic; migrate the old setting automatically when keeping configuration on upgrade\n- Rebuild existing iptables chains when re-enabling redirection or IPv6 blocking so stale owner/bypass rules are cleared\n- Clear old iptables rules and stop leftover AdGuardHome processes before module upgrade\n",
-      "size": 12405926,
+      "size": 11869218,
       "prerelease": false,
       "sha256": "6ccd02ead98e9104e1e363796157732e9bc24f073825053ca414642edce0766e"
+    },
+    {
+      "timestamp": 1797672979,
+      "version": "20261219",
+      "versionCode": 20261219,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261219/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 自动检测 IPv6 NAT：支持时将 IPv6 DNS 与热点 IPv6 查询转发到 AdGuardHome，不支持时阻断 IPv6 DNS 并自动放行热点 dnsmasq（UID 1052）\n- Auto-detect IPv6 NAT: forward IPv6 DNS and hotspot IPv6 queries to AdGuardHome when supported; otherwise block IPv6 DNS and automatically allow the tethering dnsmasq (UID 1052)\n- AdGuardHome 默认监听 `[::1]:5591`，启动时为旧配置自动补充 `::1`\n- Listen on `[::1]:5591` by default and add `::1` to older configurations on startup\n- 移除 `block_ipv6_dns` 与 `bypass_tether_dns` 配置项及对应 WebUI 开关\n- Remove the `block_ipv6_dns` and `bypass_tether_dns` settings and their web UI toggles\n- 打包目录改为 `build/`，仅保留 `pack.sh`，移除 `pack.ps1`\n- Use `build/` for packaging output and keep only `pack.sh` (remove `pack.ps1`)\n- 默认 DoH 上游改为阿里/腾讯域名地址\n- Use Alibaba/Tencent DoH domain upstreams by default\n- 移除 PID 文件依赖，WebUI 状态改为直接扫描 `/proc`，兼容缺少旧配置项的 `settings.conf`\n- Remove the PID file dependency; WebUI status scans `/proc` directly and works with `settings.conf` missing old keys\n",
+      "size": 11840136,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797558361,
+      "version": "20261218",
+      "versionCode": 20261218,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261218/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 恢复纯 shell 控制逻辑（`aghctl` 管理流程回退），继续保留标准 AdGuardHome 模块\n- Restore the pure shell runtime control flow (revert the `aghctl` management path) while keeping the standard AdGuardHome module\n- WebUI 语言包拆分为独立文件，并支持 `pt-PT` 自动识别\n- Split WebUI locales into per-language files and add automatic `pt-PT` detection\n- 日志高亮前先转义 HTML，避免日志内容注入页面\n- Escape log lines before highlighting to prevent log content from injecting HTML\n- 增加 armv7 专用更新源与安装时架构校验\n- Add the armv7-specific update feed and reject mismatched architectures during installation\n- 更新 AWAvenue 广告规则\n- Update the AWAvenue ad filtering rule list\n",
+      "size": 11840945,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796480818,
+      "version": "20261205",
+      "versionCode": 20261205,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261205/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- WebUI 改版：采用 AdGuard Home v1.0 的扁平风格，新增固定底栏（基本设置 / 查看日志 / 密码计算），页面标题与语言切换置顶，维护功能并入“查看日志”\n- Web UI redesign: adopt the AdGuard Home v1.0 flat style with a fixed bottom bar (Settings / Logs / Password), page title and language switcher on top, and maintenance actions moved into Logs\n- 启动 / 停止合并为单个按钮，并在按钮下方显示命令输出；首次加载使用中性状态，避免颜色闪烁\n- Merge start/stop into one toggle and show the command output below it; use a neutral initial state to avoid colour flashes\n- 性能优化：不再启动 AdGuardHome 查询版本号，首帧渲染后再刷新状态，轮询只读 PID，页面隐藏时暂停，bcrypt.js 按需加载\n- Performance: drop the AdGuardHome --version probe, refresh after the first paint, poll only the PID, pause polling while hidden, and lazy-load bcrypt.js\n- 语言包全部内联，改为同步渲染，消除切页或返回时的英文闪现；打包 Rubik 字体\n- Inline all locales and render synchronously to remove the English flash when switching tabs or returning; bundle the Rubik font\n- 同步 AdGuardHome v1.0.1\n- Sync AdGuardHome v1.0.1\n",
+      "size": 11867451,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796106840,
+      "version": "20261201",
+      "versionCode": 20261201,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261201/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 新增 `ignore_uid_list` 与 `bypass_tether_dns`：可按 UID / 用户名放行 DNS，缓解热点共享（`dns_tether`，UID 1052）在 IPv6 下无法解析的问题；`ADGUARD_BLOCK_DNS` 同时放行 AdGuardHome 自身，Web UI 可图形化配置 (#87)\n- Add `ignore_uid_list` and `bypass_tether_dns` to bypass DNS by UID or username and fix IPv6 resolution for tethered clients (`dns_tether`, UID 1052); `ADGUARD_BLOCK_DNS` now also bypasses AdGuardHome itself, and both options are configurable in the web UI (#87)\n- 更新内置广告过滤规则至 AWAvenue Ads Rule 1.7.9（2026-11-23）\n- Update the bundled ad filter list to AWAvenue Ads Rule 1.7.9 (2026-11-23)\n",
+      "size": 10741795,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793106671,
+      "version": "20261027",
+      "versionCode": 20261027,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261027/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 修复软重启后启停模块可能误杀系统进程的严重问题：瞬态 AdGuardHome 进程的 PID 会覆盖 agh.pid，该 PID 被复用到系统进程后，关闭模块会向它发送 SIGTERM（实测击中 system_server）导致设备重启 (#85)\n- Fix a critical bug where starting/stopping the module after a soft reboot could kill a system process: a transient AdGuardHome PID overwrote agh.pid, the PID was later reused by a system process, and stopping the module sent it SIGTERM (system_server in practice), rebooting the device (#85)\n- 进程身份改为按 /proc/<pid>/comm 校验：重入检测不再依赖 ps，软重启后直接接管仍在运行的核心；确认进程存活后才写入 PID；停止时只终止真正的 AdGuardHome 进程 (#85)\n- Identify processes by /proc/<pid>/comm: the re-entry check no longer relies on ps, a core that survived a soft reboot is adopted instead of respawned, the PID is written only after the process is confirmed, and stop only signals real AdGuardHome processes (#85)\n- 监听就绪检测先校验进程存活；service.sh 启动前清理残留的 inotifyd；修复 ksud 更新模块描述缺少 KSU_MODULE；安装器不再用 pkill -f 误杀自身 (#85)\n- Check process liveness before the DNS listener check, clean up stale inotifyd instances in service.sh, pass KSU_MODULE when updating the module description via ksud, and stop the installer's pkill -f from matching itself (#85)\n- 文档拆分为中文 / 英文两个目录，统一以 docs/index.md 作为双语索引\n- Split the docs into Chinese / English directories with docs/index.md as the shared bilingual index\n- CI 不再上传 Actions 产物，改由单个任务直接打包并发布，安装包统一从 Releases 获取\n- CI no longer uploads Actions artifacts; a single job builds and publishes directly, so install packages come only from Releases\n",
+      "size": 11321973,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792120431,
+      "version": "20261016",
+      "versionCode": 20261016,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261016/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 新增 Web UI “密码计算”分页：在本地把明文密码算成 AdGuardHome.yaml 所需的 bcrypt 哈希，可一键复制或双击确认直接写回配置文件（自动备份为 .bak，写入后需重启核心）\n- Add password generator tab in Web UI: compute the bcrypt hash locally, copy it or write it back to AdGuardHome.yaml with double-confirm (.bak backup, restart the core to take effect)\n- 新增 pack.sh（bash 版打包脚本），GitHub workflow 复用同一脚本打包\n- Add pack.sh and reuse it in the GitHub workflow for packaging\n- 更新文档\n- Update docs",
+      "size": 11320619,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787621981,
+      "version": "20260825",
+      "versionCode": 20260825,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260825/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 同步 AdGuard Home v0.107.79\n- Sync with AdGuard Home v0.107.79\n- 修复在重定向端口 53 前未等待 DNS 监听器的问题 (#77, by @Aliyerki)\n- Wait for the DNS listener before redirecting port 53 (#77, by @Aliyerki)\n- 修复拒绝 IPv6 DNS 而不是丢弃它的问题 (#78, by @Aliyerki)\n- Reject IPv6 DNS instead of dropping it (#78, by @Aliyerki)\n- 纠正 `debug.sh` 中的 ip6tables 命令\n- Correct ip6tables command in `debug.sh`\n- 注意此版本 `settings.conf` 新增了 startup_timeout 字段，若需要使用此字段请手动添加\n- Note that the startup_timeout field has been added to `settings.conf` in this version, please add it manually if you need to use this field",
+      "size": 11375804,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785236869,
+      "version": "20260728",
+      "versionCode": 20260728,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260728/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 同步 AdGuard Home v0.107.78\n- Sync with AdGuard Home v0.107.78\n- 修复检查 IPv6 NAT 支持的日志错误\n- Fix log error when checking IPv6 NAT support\n- settings.conf 新增 timezone 字段，支持自定义时区\n- Add timezone field in settings.conf to support custom timezone\n",
+      "size": 11359262,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783680438,
+      "version": "20260710",
+      "versionCode": 20260710,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260710/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 同步 AdGuard Home v0.107.77\n- Sync with AdGuard Home v0.107.77\n- 尝试修复模块状态描述修改的稳定性 (#72)\n- Attempt to fix the stability of module status description modification (#72)\n",
+      "size": 10889947,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779803984,
+      "version": "20260526",
+      "versionCode": 20260526,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260526/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 同步 AdGuard Home v0.107.76\n- Sync with AdGuard Home v0.107.76\n- 重写 WebUI 配置界面\n- Rewrite WebUI configuration page\n- 更新了默认配置文件 AdGuardHome.yaml\n- Updated default configuration file AdGuardHome.yaml\n- 恢复了 version.json\n- Restored version.json",
+      "size": 10877112,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776591063,
+      "version": "20260419",
+      "versionCode": 20260419,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260419/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 同步 AdGuard Home v0.107.74\n- Sync with AdGuard Home v0.107.74\n- 新增 WebUI 配置界面 #61 (wTNTw)\n- New WebUI interface #61 (wTNTw)",
+      "size": 10901399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773540837,
+      "version": "20260315",
+      "versionCode": 20260315,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260315/AdGuardHomeForRoot_arm64.zip",
+      "changelog": "# Changelog\n\n- 同步 AdGuard Home v0.107.73\n- Sync with AdGuard Home v0.107.73",
+      "size": 10817674,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772179391,
+      "version": "20260227",
+      "versionCode": 20260227,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260227/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 同步 AdGuard Home v0.107.72\r\n- Sync with AdGuard Home v0.107.72\r\n- 修复 debug.sh 中的错误 ([#54](https://github.com/twoone-3/AdGuardHomeForRoot/pull/54))\r\n- Fix the error in debug.sh ([#54](https://github.com/twoone-3/AdGuardHomeForRoot/pull/54))",
+      "size": 10763618,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771136813,
+      "version": "20260215",
+      "versionCode": 20260215,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20260215/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 添加 ipv6 dns 劫持功能 #53 (wTNTw)\r\n- Added ipv6 dns hijacking feature #53 (wTNTw)",
+      "size": 10673944,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765960253,
+      "version": "20251217",
+      "versionCode": 20251217,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20251217/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 更新 AdGuard Home 至 v0.107.71\r\n- Updated AdGuard Home to v0.107.71\r\n- 更新 AdGuardHome.yaml schema 31 -> 32\r\n- Updated AdGuardHome.yaml schema 31 -> 32\r\n- 更换为使用域名的 DoH 服务器\r\n- Switched to DoH servers using domain names\r\n- 移除了 --no-check-update 参数\r\n- Removed the --no-check-update parameter",
+      "size": 10673551,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762001060,
+      "version": "20251101",
+      "versionCode": 20251101,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20251101/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 更新 AdGuard Home 至 v0.107.69\r\n- Updated AdGuard Home to v0.107.69\r\n- 更新 AdGuardHome.yaml schema 30 -> 31\r\n- Updated AdGuardHome.yaml schema 30 -> 31\r\n",
+      "size": 10566703,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758467971,
+      "version": "20250921",
+      "versionCode": 20250921,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250921/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 更新 AdGuard Home 至 v0.107.66\r\n- Updated AdGuard Home to v0.107.66\r\n- 更新 AdGuardHome.yaml schema 29 -> 30\r\n- Updated AdGuardHome.yaml schema 29 -> 30\r\n",
+      "size": 10369529,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754183901,
+      "version": "20250803",
+      "versionCode": 20250803,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250803/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 更新 AdGuard Home 至 v0.107.64\r\n- Updated AdGuard Home to v0.107.64\r\n- 更新文档\r\n- Updated documentation\r\n",
+      "size": 10255553,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753406157,
+      "version": "20250725",
+      "versionCode": 20250725,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250725/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 修改了输出 bin.log 的逻辑，避免文件过大\r\n- Changed the logic for outputting bin.log to prevent file size from becoming too large\r\n- 默认配置关闭了 启用 EDNS 子网\r\n- Default configuration disables EDNS subnet\r\n- 简化了 iptables 的日志输出\r\n- Simplified the log output of iptables\r\n",
+      "size": 10265063,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751283490,
+      "version": "20250630",
+      "versionCode": 20250630,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250630/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 更新 AdGuardHome 至 v0.107.63\r\n- update AdGuardHome to v0.107.63\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 修改了模块的状态信息显示\r\n- Modify the status information display of the module\r\n- 增大了 DNS 缓存的大小\r\n- Increased the size of the DNS cache\r\n",
+      "size": 10265641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748787384,
+      "version": "20250601",
+      "versionCode": 20250601,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250601/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 更新 AdGuardHome 至 v0.107.62\r\n- update AdGuardHome to v0.107.62\r\n- 出于安全考虑，还是加回了 `--no-check-update` 参数\r\n- For security reasons, the `--no-check-update` parameter has been added back\r\n- 由于 WebUI 在多种管理器下表现不一致，还是添加回了 `webroot` 文件夹\r\n- Since the WebUI behaves inconsistently across different managers, the `webroot` folder has been added back\r\n- 例行更新广告规则\r\n- Routine update of ad rules\r\n- 文档目前还在完善中，欢迎 PR\r\n- The documentation is still being improved, PRs are welcome\r\n",
+      "size": 10149664,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747273797,
+      "version": "20250515",
+      "versionCode": 20250515,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250515/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 此次更新必须选择 不保留配置！！！\r\n- 修复语言无法被识别为英文的问题\r\n- 为 iptables 添加了更多日志\r\n- 将 setting.conf 的函数分离出来，便于后续更新\r\n- This update requires selecting \"Do not retain configuration\"!\r\n- Fixed an issue where the language could not be recognized as English\r\n- Added more logs for iptables\r\n- Separated the functions of `setting.conf` for easier future updates\r\n",
+      "size": 10127572,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747199059,
+      "version": "20250514",
+      "versionCode": 20250514,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250514/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 修复安装模块时 `settings.conf` 无法保留的问题\r\n- 优化了安装模块语序与emoji\r\n- 更新了密码加密串（原文未变）\r\n",
+      "size": 10125807,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746950989,
+      "version": "20250511",
+      "versionCode": 20250511,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250511/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Changelog\r\n\r\n- 添加了全模块中英双语支持\r\n- 尝试解决部分设备无法启动的问题\r\n- 添加了 debug.sh 作为排错工具\r\n- 移除了无效的黑白名单\r\n- 配置文件改名 setting.conf\r\n- 其它文本提示类的改进\r\n",
+      "size": 10125758,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745714405,
+      "version": "20250427",
+      "versionCode": 20250427,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250427/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Change Log\r\n\r\n- 优化了 DNS 配置\r\n- 更新秋风广告规则 1.6.5-release\r\n- 修改默认安装语言为中文\r\n- 优化了某些获取进程的方式\r\n- 取消了 --no-check-update 参数，现在用户可以在网页端自动更新 AdGuardHome\r\n",
+      "size": 10126253,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745066604,
+      "version": "20250419",
+      "versionCode": 20250419,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250419/AdGuardHomeForRoot_armv7.zip",
+      "changelog": "# Change Log\r\n\r\n- 优化了 AdGuardHome.yaml 的配置\r\n- 删除了 webroot 文件夹，因为在 KernelSU 中打开的页面无法弹出提示框，尝试多种方式无法解决，故删除\r\n- config.sh 新增 boot_delay 变量，用于延迟启动来避免某些冲突\r\n- 移动文档到 docs 文件夹\r\n- 新增 MIT 许可证\r\n",
+      "size": 10122921,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744889859,
+      "version": "20250417",
+      "versionCode": 20250417,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250417/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# Change Log\r\n\r\n- 更新了秋风广告规则 1.6.0-release\r\n- 更新 AdGuard Home v0.107.60\r\n- 小改 AdGuardHome.yaml 尝试优化网络连通性",
+      "size": 10123162,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742446683,
+      "version": "20250320",
+      "versionCode": 20250320,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20250320/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# Change Log\r\n\r\n- 修正 README 中的 https 为 http\r\n- 修正默认配置中误启用了edns-client-subnet\r\n- 更新了秋风广告规则 1.5.9-release\r\n- 在 config.sh 中新增 ignore_dest_list 和 ignore_src_list 两个配置项，用于忽略指定的目标地址或源地址\r\n- 润色模块状态显示\r\n- 更新 AdGuard Home v0.107.58\r\n",
+      "size": 10108974,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1734174051,
+      "version": "20241214",
+      "versionCode": 20241214,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241214/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# Change Log\r\n- 更新了广告规则\r\n- 更新了 AdGuardHome v0.107.55\r\n- 修改了 README.md",
+      "size": 9776445,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1732972912,
+      "version": "20241130",
+      "versionCode": 20241130,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241130/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# Change Log\r\n- 由于AdGuardHome官方版规则有所阉割，更改默认规则为秋风广告规则的Github原始版\r\n- 给 action.sh 增加了1s的延迟以及刷新页面提示\r\n- 调整杀死 AdGuardHome 的方式，使其在关闭时能正常保留日志",
+      "size": 9753392,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1732708234,
+      "version": "20241127",
+      "versionCode": 20241127,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241127/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# Change Log\r\n- 更新广告规则\r\n- 给 action.sh 增加了1s的延迟以及刷新页面提示\r\n- 调整杀死 AdGuardHome 的方式，使其在关闭时能正常保留日志",
+      "size": 9752997,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1732180915,
+      "version": "20241121",
+      "versionCode": 20241121,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241121/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# BREAKING CHANGES\r\n- 修改了 config.sh 的配置文件格式\r\n- 现在不会阻断除了 53 端口以外的 ipv6 流量了\r\n- 将 disable_iptable 文件移到配置文件，详情见 config.sh\r\n- 更新规则文件",
+      "size": 9752816,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1731112555,
+      "version": "20241109",
+      "versionCode": 20241109,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241109/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# ChangeLog\r\n- 新增 action.sh 用于开关模块\r\n- 新增 webroot 用于管理 AdGuardHome\r\n- 微调了 AdGuardHome.yaml 更新了秋风广告规则\r\n- 删除 agh_service.sh 转而使用 service.sh\r\n- 更完全地禁用ipv6\r\n- 删除了安装脚步中是否禁用iptables的选项\r\n- 安装脚本现在会根据系统语言本地化输出",
+      "size": 9752694,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1730302497,
+      "version": "20241030",
+      "versionCode": 20241030,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241030/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# ChangeLog\r\n- 修复在模块禁用时，开机模块状态显示错误\r\n- 优化了模块状态显示emoji\r\n- 优化了默认模块配置",
+      "size": 9751187,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1728736729,
+      "version": "20241012",
+      "versionCode": 20241012,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241012/AdGuardHomeForMagisk_armv7.zip",
+      "changelog": "# ChangeLog\r\n- 新增模块描述动态显示模块状态功能\r\n- 新增 [Wiki](https://github.com/twoone-3/AdGuardHomeForMagisk/wiki) 页面\r\n- 更新 `AdGuardHome` 到 v0.107.53\r\n- 更新 `AdGuardHome.yaml` 版本\r\n- 删除 `config.sh` 中的 manual 配置项，转而改用创建 `disable_iptable` 文件\r\n- 已于 10/12 21:59 重新上传，请下载最新版",
+      "size": 9751168,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1728265930,
+      "version": "20241007",
+      "versionCode": 20241007,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241007/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "# ChangeLog\r\n- 修复manual选项不生效的问题\r\n- fix manual option not work\r\n- 更改了模块更新安装时的备份方式\r\n- change the backup method when updating the module\r\n- 更新了 README.md\r\n- update README.md\r\n- 更改了默认DNS查询方式为parallel，提高了查询速度\r\n- change the default DNS query method to parallel, improve the query speed",
+      "size": 9594149,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1728094787,
+      "version": "20241005",
+      "versionCode": 20241005,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20241005/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "# ChangeLog\r\n- 修复关闭模块时开机仍然启动的问题\r\n- fix the problem that the module is still started when the module is closed\r\n- 更新了 README.md\r\n- update README.md",
+      "size": 9593366,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1727615464,
+      "version": "20240929",
+      "versionCode": 20240929,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240929/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "# ChangeLog\r\n- 修复禁用ipv6时的问题\r\n- Fix disable ipv6\r\n\r\n（奇怪上个版本明明有问题却没人反馈）",
+      "size": 9593365,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1727326170,
+      "version": "20240926",
+      "versionCode": 20240926,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240926/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "# BREAKING CHANGES\r\n- 完全重构了模块，请自行备份旧版配置文件（建议直接重新配置）\r\n- completely refactored the module, please backup the old configuration file by yourself (it is recommended to reconfigure directly)\r\n- 更新了DNS服务器，以及广告过滤规则，以及README.md\r\n- update DNS server and ad filter rules and README.md\r\n- 新增了配置文件，可以在`/data/adb/agh/scripts/config.sh`中修改配置\r\n- added configuration file, you can modify the configuration in `/data/adb/agh/scripts/config.sh`\r\n- 新增在 Magisk/KernelSU 中实时启动/停止模块的功能\r\n- added the ability to start/stop the module in real-time in Magisk/KernelSU\r\n- 修改备份逻辑，现在会自动备份原模块\r\n- modified the backup logic, now it will automatically backup the original module\r\n- 新增黑白名单功能，理论上是可以分应用，不过目前貌似没有效果，请自行测试\r\n- added black and white list function, theoretically can be separated by application, but currently seems to have no effect, please test by yourself",
+      "size": 9593390,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725691882,
+      "version": "20240907",
+      "versionCode": 20240907,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240907/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "# Change Log\r\n## 20240907\r\n- 您可以在安装过程中按下音量按钮来选择是否备份配置。\r\n- You can choose whether or not to back up your configuration by pressing the volume button during installation.\r\n- 您可以通过创建一个名为 `manual` 的文件来选择是否在每次启动时应用 iptables 规则。\r\n- You can choose whether to apply iptables rules in every boot by creating a file named `manual`.\r\n- 添加了 Magisk/KernelSU 的更新链接。\r\n- Add update links for Magisk/KernelSU.\r\n- 更新了 AWAvenue-Ads-Rule。\r\n- Update AWAvenue-Ads-Rule.",
+      "size": 9591265,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1724229942,
+      "version": "20240821",
+      "versionCode": 20240821,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240821/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "Backup fixed",
+      "size": 9590677,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1723891730,
+      "version": "20240817",
+      "versionCode": 20240817,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240817/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "- 更新了上游DNS连接方式，改用TLS连接\r\n- 新增了配置文件备份功能，在模块安装时可根据提示找到备份文件\r\n- Updated the upstream DNS connection method and switched to TLS connection\r\n- Added a configuration file backup function. When installing the module, you can find the backup file according to the prompt.",
+      "size": 9590675,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722164492,
+      "version": "20240728",
+      "versionCode": 20240728,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240728/AdGuardHomeForMagisk-armv7.zip",
+      "changelog": "- 微调了DNS服务器顺序\r\n- 分离多架构\r\n- 提高了iptables规则优先级，将在`sleep 5`后插入规则链\r\n- Fine-tuned DNS server order\r\n- Separated multiple architectures\r\n- Increased iptables rule priority, inserting rule chains after `sleep 5`",
+      "size": 9590514,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721899989,
+      "version": "20240725",
+      "versionCode": 20240725,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240725/AdGuardHomeForMagisk.zip",
+      "changelog": "- 因不支持弹窗确认操作，暂时移除KernelSU中的webroot管理面板\r\n- use_private_ptr_resolvers: false\r\n- 阻止所有ipv6 53端口的连接，增加可靠性\r\n- README update",
+      "size": 19040509,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721547948,
+      "version": "20240721",
+      "versionCode": 20240721,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240721/AdGuardHomeForMagisk.zip",
+      "changelog": "- 回退到自制的模块版本\r\n- 更新了 AdGuardHome 到 v0.107.52，我们解决了新版的兼容问题[issue link](https://github.com/AdguardTeam/AdGuardHome/issues/7002)，感谢[@LiBYan](https://t.me/Nalut4ever)提供的帮助\r\n- 新增了 armv7 支持\r\n- Rollback to the self-made module version\r\n- Updated AdGuardHome to v0.107.52, we solved the compatibility issue of the new version [issue link](https://github.com/AdguardTeam/AdGuardHome/issues/7002), thanks to [@LiBYan](https://t.me/Nalut4ever) for help\r\n- Added armv7 support",
+      "size": 19039323,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721044609,
+      "version": "20240715",
+      "versionCode": 20240715,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240715/AdGuardHomeForMagisk-20240715.zip",
+      "changelog": "本次更新又基于top大佬的模块魔改\r\n修改内容如下：\r\n- 修改DNS筛选规则为[秋风广告规则](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)，省电，少误杀\r\n- 添加了 KernelSU 的 web 管理页面支持\r\n- 移除了强制自动更新\r\n- 移除了赞助页面",
+      "size": 19268966,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1713322356,
+      "version": "20240417",
+      "versionCode": 20240417,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240417/AdGuardHomeForMagisk-20240417.zip",
+      "changelog": "降级了 AdGuardHome 到45版本\r\n加回了默认的filter，修改链接为raw github（可开全局代理更新）\r\n默认禁用了ipv6（方案来自box_for_magisk）",
+      "size": 9492629,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1708832616,
+      "version": "20240225",
+      "versionCode": 20240225,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240225/AdGuardHomeForMagisk-20240225.zip",
+      "changelog": "更新adgh二进制文件\r\n更新adgh配置文件schma\r\n观察到DoT污染严重，故改DoT回DoH以避免污染\r\n新增原理讲解，详见README",
+      "size": 9573883,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704090887,
+      "version": "20240101",
+      "versionCode": 20240101,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20240101/AdGuardHomeForMagisk-20240101.zip",
+      "changelog": "2024 新年快乐！\r\n在本次更新中，我们优化了配置文件，简化了模块description，更新了更详细的README，如果模块好用，请推荐给别人！",
+      "size": 8944789,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703305049,
+      "version": "20231223",
+      "versionCode": 20231223,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231223/AdGuardHomeForMagisk-20231223.zip",
+      "changelog": "修复LF问题，更新广告规则，解耦合iptables脚本以配合第三方软件实现启停，修改上游DNS为DoT\r\n欢迎加入：https://t.me/adguardhome_for_magisk_release\r\nAnywhere启动链接\r\n```\r\nanywhere://share/J2VP8X5qVhbI2sRvhZ6JXLZdx7Y6JLmsCgw9Wd7k7qce3ERvOaJlWHt61Y8oalvceraVdBkTbIymWLyhgxRQLeICFi3/GKuZYkqPJ3A6WQ8+xW4nTvmC9SwzER2X/9PFEtjgZsphvy2R8suN6BOE3Pm10gwmsdoLwCuLxs0uIA2VmP25Ur1GHTCogIgJoWBpJpz0QT1/LvBtNXXdFwkilQNF8VvcKAO3cgKns+I3hUk0T2rbsjVfj4UwxgYxi5Yg9yiV53hOzIzVZ9uZki3uy6TNTnThFXM+Hg88m8dron/cJM9Qg5Y979j0YTVrA9XakpnXKlF7UvaDM85FSjXZpkXCzbn00lWcvQ==\r\n```\r\nAnywhere停止链接\r\n```\r\nanywhere://share/J2VP8X5qVhbI2sRvhZ2hdp4467QzpcHDlkAQil7Mg6oDOLdzYgAJO+9fKKenP2M28XWZ71jveGDq1E/sCmMAhBqd5N04LZkJp0EYtrFp7Vw9xPsYBhlmwlaKWljr9iIAMGWOulpW7Zzhm/tpfaDIKjweOGfIsONgcoWq89Idmb215WTrhfju+OeoNqDicBqrOLI5iyI8fTCQifRm7m7hq53WMgN/BoYbWnyE34AeVO2hq5btVggCTBGunrftXnlweSY4ngaN8CmhTlDWQeyjMJRZMooTPHwcQm3fisvBY6McMaVV5lSLHBe+MNaK1EwnzQ0RjNJh/3eoVGQJgUUyN8swAmtakrwaNA==\r\n```",
+      "size": 8944275,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702983335,
+      "version": "20231219",
+      "versionCode": 20231219,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231219/AdGuardHome-20231219.zip",
+      "changelog": "更改DNS上游，增加备用DNS，修改grp为net_raw\r\n使用VPN的应用可能出现请求延迟，推荐使用nekobox\r\n欢迎加入：https://t.me/adguardhome_for_magisk_release",
+      "size": 8943897,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702899807,
+      "version": "20231218",
+      "versionCode": 20231218,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231218/AdguardHome.zip",
+      "changelog": "",
+      "size": 8944046,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702136090,
+      "version": "20231209",
+      "versionCode": 20231209,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231209/AdguardHome.zip",
+      "changelog": "",
+      "size": 8942399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702010961,
+      "version": "20231208",
+      "versionCode": 20231208,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231208/AdguardHome.zip",
+      "changelog": "注意，不要在网页更新adguardhome，否则会出现没有网络问题",
+      "size": 8909705,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701053680,
+      "version": "20231127",
+      "versionCode": 20231127,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231127/AdguardHome.zip",
+      "changelog": "",
+      "size": 8910101,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1700966017,
+      "version": "20231126",
+      "versionCode": 20231126,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231126/AdguardHome.zip",
+      "changelog": "- 新增了腾讯的DNS\r\n- 完善了规则",
+      "size": 8909470,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1700918146,
+      "version": "20231125",
+      "versionCode": 20231125,
+      "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20231125/AdguardHome.zip",
+      "changelog": "",
+      "size": 8909648,
+      "prerelease": false
     }
   ],
   "version": "20261222",

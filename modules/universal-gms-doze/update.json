@@ -3,7 +3,7 @@
   "timestamp": 1792967689,
   "versions": [
     {
-      "timestamp": 1792967689,
+      "timestamp": 1792971289,
       "version": "1.9.4",
       "versionCode": 194,
       "zipUrl": "https://github.com/LeanxModulostk/universal-gms-doze/releases/download/1.9.4/gms_1.9.4.zip",
@@ -11,6 +11,15 @@
       "size": 642039,
       "prerelease": false,
       "sha256": "49efa224f0c3413595b15b8d18c8cd04ef5a6165e3cc49b6230dae9ccfa2f98c"
+    },
+    {
+      "timestamp": 1780530453,
+      "version": "Magisk",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/LeanxModulostk/universal-gms-doze/releases/download/Magisk/Universal.GMS.Doze.v1.9.3.%40LeanTuPapi.zip",
+      "changelog": " Changelogs:\r\n• Android 16 support\r\n• OnePlus whitelist configuration patch\r\n• Fix mount\r\n• Fix file deletion error during installation\r\n",
+      "size": 380851,
+      "prerelease": false
     }
   ],
   "version": "1.9.4",

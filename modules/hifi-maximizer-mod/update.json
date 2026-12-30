@@ -3,7 +3,7 @@
   "timestamp": 1788097626,
   "versions": [
     {
-      "timestamp": 1788097626,
+      "timestamp": 1788104826,
       "version": "v2.6.0",
       "versionCode": 2600,
       "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.6.0/magisk-hifi-maximizer-mod-v2.6.0.zip",
@@ -11,6 +11,339 @@
       "size": 48182,
       "prerelease": false,
       "sha256": "f498ccb0aeb0aae85d7fda42cf935e1fe88a767e7f8cff9d7323b7bbbc5ff41e"
+    },
+    {
+      "timestamp": 1778311559,
+      "version": "v2.5.16",
+      "versionCode": 2516,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.16/magisk-hifi-maximizer-mod-v2.5.16-1.zip",
+      "changelog": "* Tuned I/O scheduling parameters for POCO F6, POCO F3, Motorola G54's and Pixel 6's \r\n\r\nEdit:\r\n* Added a USB DAC workaround for A17 (removed for betas) of Pixel 6's for greater than 192 kHz samplerates",
+      "size": 53401,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775396652,
+      "version": "v2.5.15",
+      "versionCode": 2515,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.15/magisk-hifi-maximizer-mod-v2.5.15.zip",
+      "changelog": "* Added a USB DAC workaround for A17 beta3 and qpr1 beta of Pixel 6's for greater than 192 kHz (up to 768 kHz) sample rates; they have a bug that cannot detect any appropriate sample rate and depth of a USB DAC, but they can or may work for USB DAC's having a XMOS digital interface chip if specifying any sample rate and depth\r\n",
+      "size": 53368,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768741030,
+      "version": "v2.5.14",
+      "versionCode": 2514,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.14/magisk-hifi-maximizer-mod-v2.5.14.zip",
+      "changelog": "* Optimized I/O scheduler tunables for MTK Dimensity\r\n* Changed the USB audio driver for Pixel 6's so as to use the USB HAL audio driver instead of the USB audio offload driver\r\n* Changed re-sampling parameters for Pixel 6's to use the same for cheapies\r\n* Fixed a bug that greater than 96 kHz sample rates had not been unlocked\r\n",
+      "size": 51917,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749307318,
+      "version": "v2.5.13",
+      "versionCode": 2513,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.13/magisk-hifi-maximizer-mod-v2.5.13.zip",
+      "changelog": "* Nullifying the volume listener for no compressing audio (maybe a peak limiter) on Motorola devices\r\n* Changed an error message for no Magisk mirrors\r\n",
+      "size": 48966,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746019211,
+      "version": "v2.5.12",
+      "versionCode": 2512,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.12/magisk-hifi-maximizer-mod-v2.5.12-1.zip",
+      "changelog": "* Tuned for POCO F3 and other \"kona\" board devices by adjusteding their core control parameters\r\n* Improved and fixed GPU boosting for recent Qcomm and Mtk SoC's\r\n\r\nFor users of Motorola and Xiaomi stock ROM's, try to install a GSI through DSU and this module together once, then you could know how much the ROM's degrade audio quality probably for adapting to regulations.\r\n\r\nEdit:\r\n* Fixed the audio policy configuration template for Tensor devices\r\n",
+      "size": 48981,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741670016,
+      "version": "v2.5.11",
+      "versionCode": 2511,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.11/magisk-hifi-maximizer-mod-v2.5.11.zip",
+      "changelog": "* Tuned for POCO F6 ( optimized for the stock kernel, but not for the ISIS kernel)\r\n",
+      "size": 47017,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1730102379,
+      "version": "v2.5.10",
+      "versionCode": 2510,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.10/magisk-hifi-maximizer-mod-v2.5.10.zip",
+      "changelog": "Adapted to run with my new module [\"Audio Samplerate Changer\"](https://github.com/yzyhk904/audio-samplerate-changer)\r\n",
+      "size": 46776,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729239365,
+      "version": "v2.5.9",
+      "versionCode": 259,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.9/magisk-hifi-maximizer-mod-v2.5.9.zip",
+      "changelog": "* Optimized I/O scheduler tunables for POCO F6\r\n* Added a support for Tensor G4 (zumapro)\r\n* Tuned I/O scheduler tunables especially for \"resampling-for-cheapies\"\r\n* Fixed an always 192 kHz USB  audio output mode for Pixel 8 and 9 series\r\n* Changed the USB offload driver configuration of Tensor devices to be automatic detection\r\n* Changed a mirroring warning for incompatible Magisk v28.0; Please use [Compatible magisk-mirroring](https://github.com/Magisk-Modules-Alt-Repo/compatible-magisk-mirroring) and Magisk v28.0 together\r\n",
+      "size": 45854,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722148850,
+      "version": "v2.5.8",
+      "versionCode": 258,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.8/magisk-hifi-maximizer-mod-v2.5.8-2.zip",
+      "changelog": "* Added disabling Dolby control support for USB DAC's on HyperOS not to reboot\r\n* Excluded \"MotorolaSettingsProvider\" on Motorala devices only for avoiding their bootloop\r\n* Changed the USB period_us from 2250 usec to 2000 usec to optimize for 48 kHz Opus tracks (recent majority)\r\n* Adjusted jitter optimizations and others for YTM's format change from AAC (141; 44.1 kHz & 256 kbps cbr stereo) to Opus (774; 48 kHz & 256 kbps vbr stereo)\r\n\r\nEdit:\r\n* Added new props \"audio.safemedia.force=false\" and \"audio.safemedia.csd.force=false\"\r\n* Fixed disabling Dolby control support (manufacturer mismatch)\r\n",
+      "size": 45897,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1719402359,
+      "version": "v2.5.7",
+      "versionCode": 257,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.7/magisk-hifi-maximizer-mod-v2.5.7.zip",
+      "changelog": "* Changed head ahead buffer sizes from 16960 kB to 17000 kB to reduce I/O jitter\r\n* Adjusted NrRequests of I/O scheduling\r\n* Changed dirty_ratio and dirty_background_ration to be 100 to reduce jitter\r\n* Adjusted re-sampling parameters for old devices\r\n* Changed adjustSoC_mq for A14 and later clover not to round I/O parameters\r\n* Adjusted cfq I/O parameters for SDM69x devices\r\n* Changed the way how to get the actual audio policy file path in the service phase because some ROM's fail to execute \"dumpsys\" in the phase\r\n",
+      "size": 45507,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1713162279,
+      "version": "v2.5.6",
+      "versionCode": 256,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.6/magisk-hifi-maximizer-mod-v2.5.6-1.zip",
+      "changelog": "* Added \"compatible Magisk-mirroring\" message for incompatible Magisk variants\r\n",
+      "size": 43375,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1709620609,
+      "version": "v2.5.5",
+      "versionCode": 255,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.5/magisk-hifi-maximizer-mod-v2.5.5.zip",
+      "changelog": "* Tuned the USB period size for many devices (2500 usec to 2250 usec)\r\n* Fixed logically wrong selinux prop settings (no meaning for magisk's magic mount mechanism)\r\n* Added checking incompatible Magisk variants\r\n",
+      "size": 43251,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704021511,
+      "version": "v2.5.4",
+      "versionCode": 254,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.4/magisk-hifi-maximizer-mod-v2.5.4-1.zip",
+      "changelog": "* Tuned the USB period size for Tensor devices (2625 usec to 2250 usec)\r\n* Fixed for Pixel 8's\r\n\r\nEdit: Fixed for Pixel 8's (USB period 2500 to 2250)\r\n",
+      "size": 43072,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1696318974,
+      "version": "v2.5.3",
+      "versionCode": 253,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.3/magisk-hifi-maximizer-mod-v2.5.3.zip",
+      "changelog": "* Changed the re-sampling parameters for Galaxy S4 to the general purpose ones (optimized for 3.5mm jack; not USB DAC's)\r\n* Reduced I/O scheduling jitter on Tensor and SDM660 devices\r\n* Reduced CFQ I/O scheduling jitter on Qcomm devices\r\n",
+      "size": 42986,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691851042,
+      "version": "v2.5.2",
+      "versionCode": 252,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.2/magisk-hifi-maximizer-mod-v2.5.2-2.zip",
+      "changelog": "* Tuned tunables of I/O scheduler\r\n* Added warning messages for unneeded magisk modules\r\n\r\nNote:  Don't forget to install [Audio jitter silencer](https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer) together for maximizing audio quality!\r\n\r\nEdit: Tuned tunables of I/O scheduler further",
+      "size": 42913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687683714,
+      "version": "v2.5.1",
+      "versionCode": 251,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.1/magisk-hifi-maximizer-mod-v2.5.1-2.zip",
+      "changelog": "* Stopped Tensor device's AOC daemon for reducing significant jitter\r\n* Optimized \"extras/jitter-reducer.sh\" for reducing I/O scheduling jitter on Tensor devices\r\n\r\n</br>\r\n\r\nNote: \r\nFully optimized for Tensor devices (having larger jitter than other usual devices) for demonstration and a reference as far as possible.\r\n\r\n1. Fixed192kHz & 32bit mode replay for both hires. and non-hires. music on USB DACs via mastering quality up-sampling\r\n2. Disabled a2dp hardware offload as default (no needless resampling for AAC & SBC codec)\r\n3. Disabled the AOC (Always on Computing) daemon being a main cause of Tensor device's worse audio quality\r\n\r\n</br></br>\r\nRecommendations:\r\n\r\n- [ ] Don't forget to use [Audio Jitter Silencer](https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer) together and uninstall \"Digital Wellbeing\" app (for reducing very large jitters)!\r\n\r\n- [ ] Don't use Am@zon music using a much worse internal re-sampler which bypasses the mastering quality up-sampling in the OS mixer (audioFlinger). Other music streaming services don't use such an internal re-sampler, as far as I know.\r\n\r\n</br></br>\r\nEdit: Optimized the USB period for Tensor devices.",
+      "size": 41838,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687181492,
+      "version": "v2.5.0",
+      "versionCode": 250,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.5.0/magisk-hifi-maximizer-mod-v2.5.0-2.zip",
+      "changelog": "* Optimized for Tensor devices by tuning GPU & I/O scheduling and replacing their stock audio policy configuration\r\n* Hid preinstalled \"Digital Wellbeing\" feature for reducing significant jitter (please manually uninstall this if remaining as a usual app)\r\n",
+      "size": 41035,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1683472923,
+      "version": "v2.4.1",
+      "versionCode": 241,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.4.1/magisk-hifi-maximizer-mod-v2.4.1.zip",
+      "changelog": "* Added support for ColorOS (experimental)\r\n",
+      "size": 37129,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1681207263,
+      "version": "v2.4.0",
+      "versionCode": 240,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/v2.4.0/magisk-hifi-maximizer-mod-v2.4.0.zip",
+      "changelog": "* Fixed some SELinux related bugs for Magisk v26.0's new magic mount feature\r\n* Diabled pre-installed Moto Dolby features for reducing large jitter caused by them\r\n",
+      "size": 36205,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1678260255,
+      "version": "V2.3.2",
+      "versionCode": 232,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.3.2/magisk-hifi-maximizer-mod-V2-3-2.zip",
+      "changelog": "Added support for Tensor devices to bypass their spatial audio feature for reducing jitter distortion.",
+      "size": 35350,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1674644407,
+      "version": "V2.3.1",
+      "versionCode": 231,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.3.1/magisk-hifi-maximizer-mod-V2-3-1.zip",
+      "changelog": "Added support for MTK A12 vendor primary audio HAL for reducing USB audio jitter.\r\nFixed a bug of DRC removing on phh GSI's (umounted in the boot process of phh GSI's)",
+      "size": 34596,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1668429262,
+      "version": "V2.3.0",
+      "versionCode": 230,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.3.0/magisk-hifi-maximizer-mod-V2-3-0.zip",
+      "changelog": "- Nullified volume listener libraries in \"soundfx\" folders for disabling slight compression (maybe a peak limiter only on Qcomm devices).\r\n- Tuned for \"mq-deadline\", \"kyber\" and \"none\" I/O scheduler (latest kernel common schedulers?).\r\n- Added support to the Nyx kernel 4.19\r\n- Restructured source codes to be sharable with the jitter-reducer.sh in USB_SampleRate_Changer, audio-misc-settings and drc-remover.",
+      "size": 33908,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1660401468,
+      "version": "V2.2.1",
+      "versionCode": 221,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.2.1/magisk-hifi-maximizer-mod-V2-2-1-1.zip",
+      "changelog": "Adjusted a USB transfer period of the USB HAL driver for reducing jitter.",
+      "size": 26573,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1654238638,
+      "version": "V2.2.0",
+      "versionCode": 220,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.2.0/magisk-hifi-maximizer-mod-V2-2-0-1.zip",
+      "changelog": "Tuned kernel tunables by assuming an audio scheduling tunable \"vendor.audio.adm.buffering.ms\" to be \"2\".\r\nAdjusted a USB period to reduce jitter.",
+      "size": 25674,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1652010924,
+      "version": "V2.1.8",
+      "versionCode": 218,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.8/magisk-hifi-maximizer-mod-V2-1-8.zip",
+      "changelog": "1. Disabled the Android doze system itself for reducing jitter considerably even though battery optimizations of app's are effective.\r\n2. Tuned kernel tunables for SDM 8 series, MTK Dimensity's and Galaxy S4 (LineageOS 18.1).\r\n",
+      "size": 24812,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1647785138,
+      "version": "V2.1.7",
+      "versionCode": 217,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.7/magisk-hifi-maximizer-mod-V2-1-7.zip",
+      "changelog": "Changed resampling parameters for A12 or later (not having an aliasing processing bug).\r\nTuned I/O scheduler tunables.",
+      "size": 23143,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1645352706,
+      "version": "V2.1.6",
+      "versionCode": 216,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.6/magisk-hifi-maximizer-mod-V2-1-6-1.zip",
+      "changelog": "Improved tunable values of the deadline I/O scheduler.",
+      "size": 22541,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1644573302,
+      "version": "V2.1.5",
+      "versionCode": 215,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.5/magisk-hifi-maximizer-mod-V2-1-5.zip",
+      "changelog": "Fixed a bug that DRC was not detected when updating from an old module.\r\nTuned parameters of the I/O scheduler.",
+      "size": 22732,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1642926280,
+      "version": "V2.1.4",
+      "versionCode": 214,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.4/magisk-hifi-maximizer-mod-V2-1-4.zip",
+      "changelog": "Resampling quality changes from attenuation 140dB & length 320 to 160dB & 480.",
+      "size": 22409,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1641568217,
+      "version": "V2.1.2",
+      "versionCode": 212,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.2/magisk-hifi-maximizer-mod-V2-1-2.zip",
+      "changelog": "Improved AudioFlinger's resampling quality (stopband 140dB, cutoff 91%)",
+      "size": 44830,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1640759349,
+      "version": "V2.1.1",
+      "versionCode": 211,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.1/magisk-hifi-maximizer-mod-V2-1-1-1.zip",
+      "changelog": "Enhanced the vm jitter reducer to handle \"swap_ratio\" and \"swap_ratio_enable\" for Snapdradons.\r\nOptimized tunables of the I/O jitter reducer.\r\nAdded LICENSE.\r\n",
+      "size": 23209,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1638529155,
+      "version": "V2.1.0",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.1.0/magisk-hifi-maximizer-mod-V2-1-0-1.zip",
+      "changelog": "The GPU frequency became to be fixed really at the max frequency for Qualcomm Soc and MediaTek SoC. And I/O scheduler tunables were optimized for audio clearness.",
+      "size": 11497,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1637043776,
+      "version": "V2.0.5",
+      "versionCode": 205,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.0.5/magisk-hifi-maximizer-mod-V2-0-5.zip",
+      "changelog": "nr_requests was optimized.",
+      "size": 11208,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1635419950,
+      "version": "V2.04",
+      "versionCode": 204,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.04/magisk-hifi-maximizer-mod-V2-0-4-1.zip",
+      "changelog": "Optimized I/O jitter reducer and fixed a bug disabling effects framework under PHH GSI's",
+      "size": 11026,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1633940656,
+      "version": "V2.0.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.0.2/magisk-hifi-maximizer-mod-V2-0-2-1.zip",
+      "changelog": "I/O tunables improved",
+      "size": 10889,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1631007696,
+      "version": "V2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.0.1/magisk-hifi-maximizer-mod-V2-0-1-3.zip",
+      "changelog": "Initial public release",
+      "size": 10837,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1630490772,
+      "version": "V2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/yzyhk904/hifi-maximizer-mod/releases/download/V2.0/magisk-hifi-maximizer-mod-V2-0.zip",
+      "changelog": "Initial public pre-release",
+      "size": 11311,
+      "prerelease": true
     }
   ],
   "version": "v2.6.0",

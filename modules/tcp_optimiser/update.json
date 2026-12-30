@@ -3,16 +3,132 @@
   "timestamp": 1782879758,
   "versions": [
     {
-      "timestamp": 1782879758,
-      "version": "2.5",
+      "timestamp": 1782886958,
+      "version": "v2.5",
       "versionCode": 17,
       "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.5/TCP_Optimiser-2.5-17.zip",
       "changelog": "1. Fix multiq total_bands detection.\r\n2. Update service.sh timings to prevent some race conditions. [OnePlus devices]\r\n3. Create post-fs-data.d directory if it doesn't exist.\r\n4. Add support for local tc binary which supports all qdiscs.\r\n5. Fix qdisc reset in following cases:\r\n   - Toggle Airplane Mode.\r\n   - Toggle WiFi / Cellular.\r\n6. Add qdisc monitor to prevent netd from changing qdisc.\r\n7. Simplify fq_codel leaf queue for htb.\r\n8. Add bbr3 detection in post-fs stage.\r\n9. Enable full screen mode to prevent navigation bar from interfering.\r\n10. Add pfifo_head_drop, pie, fq_pie and cake full support.\r\n11. Optimize sysctl parameters for low latency, high throughput and stability.\r\n12. Add newly introduced PLB sysctl param support for optimisations.\r\n13. Reduce initrwnd max value to 20 based on RFC 6928.\r\n14. Set tcp_mem dynamically.\r\n\r\nNote:\r\n1. More qdisc tuning will be added in next version when I get more information from many users.\r\n2. qdisc fine-tuning currently doesn't support custom mode. Might be added in future.\r\n3. If your kernel supports bbr3, then please use fq / cake / fq_pie for best results.\r\n4. Some kernels convert bbrv1 to bbrv3 and keep the name as bbr. Even in that case use fq / cake / fq_pie instead of other qdisc.",
       "size": 396040,
-      "prerelease": false,
-      "sha256": "803b949b436ebe2f1639e0d946ae0442032330156944e1dcfae26cf7b294ed7a"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781348746,
+      "version": "v2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.4/TCP_Optimiser-2.4-16.zip",
+      "changelog": "1. Support all rmnet and ccmni interfaces as Cellular.\r\n2. Add support for bbr3 detection during installation.\r\n3. Add support for qdisc configuration.\r\n4. Add initrwnd value capping.\r\n5. Optimize sysctl parameters for low latency and high throughput.\r\n6. Switched from heavy binary `date +%s` to internal timer.\r\n7. Add initcwnd and initrwnd support for IPv6.\r\n8. Use better parsing for get_active_iface.\r\n9. Wrap curly braces around variable name so busybox ash.\r\n10. Fine-tune qdisc parameters for common qdisc.\r\n11. Fix module.prop corruption and handle description reset in a better way.",
+      "size": 25446,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760711835,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.3/TCP_Optimiser-2.3-15.zip",
+      "changelog": "1. Fix update-binary to support Magisk Installation.",
+      "size": 23114,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760379312,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.2/TCP_Optimiser-2.2-14.zip",
+      "changelog": "1. Fix Vo-Wifi state detection.\r\n2. Fix module.prop corruption due to description update.\r\n3. Add Support for tun interface",
+      "size": 71603,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749037500,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.1/TCP_Optimiser-2.1-13.zip",
+      "changelog": "1. Add support for CCMNI interface devices.\r\n2. Fix Wi-Fi Calling issue in certain devices.\r\n3. Disable aggressive TCP pacing.\r\n4. Set root qdisc to fq_codel if BBR is selected.\r\n5. Enable Dynamic tcp_pacing_ratios based on interface and frequency bandwidth.\r\n6. Add MMRL insets.\r\n7. Add KSUN Banner.\r\n\r\nNote: The root qdisc is set to fq_codel instead of fq as it disables Wi-Fi calling in the long run.",
+      "size": 71673,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747338474,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v2.0/TCP_Optimiser-2.0-11.zip",
+      "changelog": "1. Add Webui to manage the module.\r\n2. Add Set initcwnd & initrwnd value to max feature.\r\n3. Fix the old config not saved during the update bug.\r\n4. Fix minor bugs in the script.\r\n5. Refactor shell scripts.\r\n6. Update Readme to provide more Information.",
+      "size": 69175,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747079453,
+      "version": "v1.9",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.9/TCP_Optimiser-1.9-10.zip",
+      "changelog": "1. Fix Installation related bugs.\r\n2. Add support for all algorithms supported by kernel.",
+      "size": 53475,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746961905,
+      "version": "v1.8",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.8/TCP_Optimiser-1.8-9.zip",
+      "changelog": "1. Add support for the rmnet interface name.\r\n\r\nNote: The Config file name remains the same, i.e. rmnet_data_*",
+      "size": 53351,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746889594,
+      "version": "v1.7",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.7/TCP_Optimiser-1.7-8.zip",
+      "changelog": "1. Remove Speedtest feature (Was not working).\r\n2. Fix config files not retained during update bug.",
+      "size": 53352,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746886734,
+      "version": "v1.6",
+      "versionCode": 16,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.6/TCP_Optimiser-1.6-7.zip",
+      "changelog": "1. Add Speedtest feature.",
+      "size": 1130460,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746884758,
+      "version": "v1.5",
+      "versionCode": 15,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.5/TCP_Optimiser-1.5-6.zip",
+      "changelog": "1. Fix Wrong icon in status issue.",
+      "size": 53196,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746883536,
+      "version": "v1.4",
+      "versionCode": 14,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.4/TCP_Optimiser-1.4-5.zip",
+      "changelog": "1. Fix Status update in description bug.",
+      "size": 53191,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746878194,
+      "version": "v1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.1/TCP_Optimiser-1.1-2.zip",
+      "changelog": "1. Create an Install script to create config files.\r\n2. Added a feature to check the interface and update the TCP congestion algorithm.\r\n3. Added debounce logic for quick toggles.\r\n4. Added logging during change.",
+      "size": 53184,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746816398,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/fatalcoder524/TCP_Optimiser_Module/releases/download/v1.0/TCP_Optimiser-1.0-1.zip",
+      "changelog": "Basic on-boot one-time config module.",
+      "size": 50974,
+      "prerelease": false
     }
   ],
-  "version": "2.5",
+  "version": "v2.5",
   "versionCode": 17
 }

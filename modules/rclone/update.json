@@ -3,7 +3,7 @@
   "timestamp": 1794138502,
   "versions": [
     {
-      "timestamp": 1794138502,
+      "timestamp": 1794142102,
       "version": "v1.76.0",
       "versionCode": 41,
       "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.76.0/magisk-rclone_x86_64.zip",
@@ -11,6 +11,258 @@
       "size": 38957115,
       "prerelease": false,
       "sha256": "fe50831e85005fd9452d88f6ae63a4a7faf23f4de7d86cf3fbfe36e2451f4324"
+    },
+    {
+      "timestamp": 1791619889,
+      "version": "v1.75.2",
+      "versionCode": 1752,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.75.2/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.75.2 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.75.2\n\n### 📝 Release Notes\n\nThis is the v1.75.2 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-75-2-2026-10-09).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 27968069,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788618425,
+      "version": "v1.75.1",
+      "versionCode": 1751,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.75.1/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.75.1 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.75.1\n\n### 📝 Release Notes\n\nThis is the v1.75.1 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-75-1-2026-09-04).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 27868644,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785690379,
+      "version": "v1.75.0",
+      "versionCode": 1750,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.75.0/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.75.0 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.75.0\n\n### 📝 Release Notes\n\nThis is the v1.75.0 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-75-0-2026-07-31).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 27841180,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783863903,
+      "version": "v1.74.4",
+      "versionCode": 1744,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.74.4/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.74.4 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.74.4\n\n### 📝 Release Notes\n\nThis is the v1.74.4 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-74-4-2026-07-08).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 25940885,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781188179,
+      "version": "v1.74.3",
+      "versionCode": 1743,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.74.3/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.74.3 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.74.3\n\n### 📝 Release Notes\n\nThis is the v1.74.3 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-74-3-2026-06-05).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 25877309,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780665799,
+      "version": "v1.74.2",
+      "versionCode": 1742,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.74.2/magisk-rclone_x86_64.zip",
+      "changelog": "## Rclone v1.74.2 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.74.2\n\n### 📝 Release Notes\n\nThis is the v1.74.2 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-74-2-2026-05-22).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 35962582,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778815355,
+      "version": "v1.74.1",
+      "versionCode": 1741,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.74.1/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.74.1 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.74.1\n\n### 📝 Release Notes\n\nThis is the v1.74.1 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-74-1-2026-05-08).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 25867628,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778164841,
+      "version": "v1.74.0",
+      "versionCode": 1740,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.74.0/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.74.0 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.74.0\n\n### 📝 Release Notes\n\nThis is the v1.74.0 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-74-0-2026-05-01).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 25838508,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777288776,
+      "version": "v1.73.5",
+      "versionCode": 1735,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.73.5/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.73.5 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.73.5\n\n### 📝 Release Notes\n\nThis is the v1.73.5 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-73-5-2026-04-19).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 32123920,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777288133,
+      "version": "v1.73.4",
+      "versionCode": 1734,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.73.4/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.73.4 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.73.4\n\n### 📝 Release Notes\n\nThis is the v1.73.4 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-73-4-2026-04-08).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 32117223,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774525855,
+      "version": "v1.73.3",
+      "versionCode": 1733,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.73.3/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.73.3 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.73.3\n\n### 📝 Release Notes\n\nThis is the v1.73.3 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-73-3-2026-03-23).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 32132982,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773277556,
+      "version": "v1.73.2",
+      "versionCode": 1732,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.73.2/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.73.2 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.73.2\n\n### 📝 Release Notes\n\nThis is the v1.73.2 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-73-2-2026-03-06).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 32109983,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771412817,
+      "version": "v1.73.1",
+      "versionCode": 1731,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.73.1/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.73.1 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.73.1\n\n### 📝 Release Notes\n\nThis is the v1.73.1 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-73-1-2026-02-17).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 32074319,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769874485,
+      "version": "v1.73.0",
+      "versionCode": 1730,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.73.0/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## Rclone v1.73.0 Release\n\n### 🔗 Links\n- **Rclone GitHub Release**: https://github.com/rclone/rclone/releases/tag/v1.73.0\n\n### 📝 Release Notes\n\nThis is the v1.73.0 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-73-0-2026-01-30).\n\n---\n\n*This release was automatically created when the version in module.prop was updated.*  \n*此版本是在 module.prop 中的版本更新时自动创建的。*\n",
+      "size": 32068257,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765547905,
+      "version": "v1.72.1",
+      "versionCode": 1721,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.72.1/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-72-1-2025-12-10\r\n\r\n## What's Changed\r\n* Add Copilot instructions for repository context by @Copilot in https://github.com/NewFuture/rclone-fuse3-magisk/pull/21\r\n* 🚀 Update Rclone from v1.72.0 to v1.72.1 by @github-actions[bot] in https://github.com/NewFuture/rclone-fuse3-magisk/pull/22\r\n* Integrate auto-release into build workflow on module.prop version changes by @Copilot in https://github.com/NewFuture/rclone-fuse3-magisk/pull/23\r\n\r\n\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.72.0...v1.72.1",
+      "size": 30951898,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763886309,
+      "version": "v1.72.0",
+      "versionCode": 1720,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.72.0/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-72-0-2025-11-21\r\n\r\n## What's Changed\r\n* 🚀 Update Rclone from v1.71.2 to v1.72.0 by @github-actions[bot] in https://github.com/NewFuture/rclone-fuse3-magisk/pull/19\r\n\r\n\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.71.2...v1.72.0",
+      "size": 30958725,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761061585,
+      "version": "v1.71.2",
+      "versionCode": 1712,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.71.2/magisk-rclone_arm64-v8a.zip",
+      "changelog": "## What's Changed\r\n* 🚀 Update Rclone from v1.71.1 to v1.71.2 by @github-actions[bot] in https://github.com/NewFuture/rclone-fuse3-magisk/pull/15\r\n\r\n\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.71.1...v1.71.2",
+      "size": 29105066,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758988929,
+      "version": "v1.71.1",
+      "versionCode": 1711,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.71.1/magisk-rclone_arm64-v8a.zip",
+      "changelog": "[v1.71.1](https://rclone.org/changelog/#v1-71-1-2025-09-24)",
+      "size": 29096560,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758121196,
+      "version": "v1.71.0",
+      "versionCode": 1710,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.71.0/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-71-0-2025-08-22\r\n\r\n## What's Changed\r\n* 🚀 Add automated Rclone version checking workflow by @Copilot in https://github.com/NewFuture/rclone-fuse3-magisk/pull/7\r\n* Update check-rclone-update workflow: add GitHub API token authentication and improve reliability by @Copilot in https://github.com/NewFuture/rclone-fuse3-magisk/pull/12\r\n* 🚀 Update Rclone from v1.70.3 to v1.71.0 by @github-actions[bot] in https://github.com/NewFuture/rclone-fuse3-magisk/pull/13\r\n\r\n## New Contributors\r\n* @Copilot made their first contribution in https://github.com/NewFuture/rclone-fuse3-magisk/pull/7\r\n* @github-actions[bot] made their first contribution in https://github.com/NewFuture/rclone-fuse3-magisk/pull/13\r\n\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.70.3...v1.71.0",
+      "size": 29099682,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752142946,
+      "version": "v1.70.3",
+      "versionCode": 1703,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.70.3/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-70-3-2025-07-09",
+      "size": 28959694,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751285213,
+      "version": "v1.70.2",
+      "versionCode": 1702,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.70.2/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-70-2-2025-06-27",
+      "size": 28957413,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750514707,
+      "version": "v1.70.1",
+      "versionCode": 1701,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.70.1/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-70-1-2025-06-19\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.70.0...v1.70.1",
+      "size": 28968319,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750514556,
+      "version": "v1.70.0",
+      "versionCode": 1700,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.70.0/magisk-rclone_arm64-v8a.zip",
+      "changelog": "https://rclone.org/changelog/#v1-70-0-2025-06-17\r\n\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.69.3...v1.70.0",
+      "size": 28970776,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748159101,
+      "version": "v1.69.3",
+      "versionCode": 1693,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.69.3/magisk-rclone_arm64-v8a.zip",
+      "changelog": "**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.69.2...v1.69.3",
+      "size": 27089233,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747464038,
+      "version": "v1.69.2-17",
+      "versionCode": 169217,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.69.2-17/magisk-rclone_arm64-v8a.zip",
+      "changelog": "Rclone sync\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.69.2...v1.69.2-17",
+      "size": 27088640,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746537693,
+      "version": "v1.69.2",
+      "versionCode": 1692,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.69.2/magisk-rclone_x86_64.zip",
+      "changelog": "**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/compare/v1.69.1-13...v1.69.2",
+      "size": 28922052,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745954464,
+      "version": "v1.69.1-13",
+      "versionCode": 169113,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.69.1-13/magisk-rclone_arm64-v8a.zip",
+      "changelog": "",
+      "size": 27073290,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745777753,
+      "version": "v1.69.1-11",
+      "versionCode": 169111,
+      "zipUrl": "https://github.com/NewFuture/rclone-fuse3-magisk/releases/download/v1.69.1-11/magisk-rclone_arm64-v8a.zip",
+      "changelog": "\r\n**Full Changelog**: https://github.com/NewFuture/rclone-fuse3-magisk/commits/v1.69.1-11",
+      "size": 27073235,
+      "prerelease": false
     }
   ],
   "version": "v1.76.0",

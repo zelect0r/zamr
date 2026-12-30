@@ -3,16 +3,114 @@
   "timestamp": 1791234296,
   "versions": [
     {
-      "timestamp": 1791234296,
-      "version": "5.2.2 (1571-47cdb70-main)",
+      "timestamp": 1791241496,
+      "version": "5.2.2",
       "versionCode": 1571,
       "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.2.2/encore-5.2.2-1571-47cdb70-main.zip",
       "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Fix binder resolver for Android version newer than A12\r\n- Fix binder resolver for jailbreak users\r\n- Various UI/UX optimization and translation update on WebUI\r\n- Other misc changes and optimizations\r\n\r\n**Full Changelog**: https://github.com/Rem01Gaming/encore/compare/5.2.1...5.2.2",
       "size": 2309385,
-      "prerelease": false,
-      "sha256": "4613856c5b87e79240d358c58baae1ec293c142cabc7d6ebd5a04788be49423b"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783654926,
+      "version": "5.2.1",
+      "versionCode": 521,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.2.1/encore-5.2.1-1533-361ab0e-main.zip",
+      "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Fix addon modules doesn't working when disable tweaks is enabled\r\n- Fix DND mode did not reset after exiting the game\r\n\r\n**Full Changelog**: https://github.com/Rem01Gaming/encore/compare/5.2...5.2.1",
+      "size": 2397096,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783176926,
+      "version": "5.2",
+      "versionCode": 52,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.2/encore-5.2-1523-15eb446-main.zip",
+      "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Implement binder monitor for system monitoring\r\n- Fix daemon crash due java companion issue on certain devices\r\n- Fix frequency locking on Adreno GPU\r\n- Fix `module.prop` corruption issue\r\n- GPU frequency now will be locked at high frequency on performance profile, reverting previous change on v5.1.1\r\n- [Add disable tweaks setting](https://t.me/rem01schannel/784)\r\n- DND setting now will reset if the focused window was changed\r\n- Various UI/UX optimization and translation update on WebUI\r\n- Other misc changes and optimizations\r\n\r\n**Full Changelog**: https://github.com/Rem01Gaming/encore/compare/5.1.1...5.2",
+      "size": 2407775,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775817066,
+      "version": "5.1.1",
+      "versionCode": 511,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.1.1/encore-5.1.1-1444-9ef7449-release.zip",
+      "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Fix daemon status reported incorrectly as stopped\r\n- Fix issue where module will not start service daemon due Mountify issue on Magisk\r\n- Fix race condition on DND setting causing incorrect value applied\r\n- Other misc changes and optimizations\r\n\r\n**Full Changelog**: https://github.com/Rem01Gaming/encore/compare/5.1...5.1.1",
+      "size": 2359424,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774575983,
+      "version": "5.1",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.1/encore-5.1-1431-f347713-release.zip",
+      "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Implement Java companion daemon for system info fetching, replacing `dumpsys` use\r\n- Fix performance regression caused by incorrect Inotify implementation\r\n- Implement event-driven architecture on native daemon\r\n- Any tweaks now will be applied instantly without any delay\r\n- Performance profile will no longer lock GPU frequency at highest frequency to prevent overheating and rapid battery drain\r\n- Adjust tweak for Snapdragon CPU Bus and DDR to prevent overheating and rapid battery drain\r\n- Update WebUI translation\r\n- Other misc changes and optimizations\r\n\r\n**Full Changelog**: https://github.com/Rem01Gaming/encore/compare/5.0...5.1",
+      "size": 2565092,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771228035,
+      "version": "5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/5.0/encore-5.0-1294-667f35e-release.zip",
+      "changelog": "### Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\nWhile this release may appear minor on the surface, the entire codebase has undergone significant refactoring and migration. The previously C-based daemon has been completely rewritten in C++ to leverage abstraction and object-oriented programming. Similarly, the WebUI has been fully rebuilt in VueJS, enabling a native-like single-page application experience.\r\n\r\n- Massive internal refactoring and code migration\r\n- UI/UX improvements in WebUI\r\n- Drop support for logging system interface to other processes/module\r\n- Fix performance profile stuck when exiting games\r\n- Other misc changes and optimizations",
+      "size": 3668051,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752404098,
+      "version": "4.6",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/4.6/encore-4.6-1080-2fa4940-release.zip",
+      "changelog": "###  Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Refactor and design changes on the WebUI\r\n- Implement WebUI X API for file read/write\r\n- WebUI translation updates\r\n- Exposes Encore's logging system to other processes/module\r\n- Add sanity check for dumpsys\r\n- Other misc changes and optimizations",
+      "size": 142900,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749637115,
+      "version": "4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/4.5/encore-4.5-1004-f8bf8f8-release.zip",
+      "changelog": "###  Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Fix root detection issue on module files\r\n- Mitigate buggy thermal throttling on post-startup in old MediaTek devices\r\n- Fix random reboot and performance dip on some devices\r\n- Add module banner for KernelSU Next\r\n- Add option to create WebUI shortcut\r\n- Add back DDR tweaks for Exynos and Tensor devices\r\n- Remove MMRL from action redirect WebUI\r\n- Shrink module size even more\r\n\r\n### Notes\r\n\r\nIn order to mitigate root detection, all configurations such as gamelists and preferences will be wiped. After the update, please set up the module again using the WebUI.\r\n\r\nThe Encore Addon API also changed on this update, please refer to the docs on the website.\r\n\r\n### Contributors\r\n\r\n- @e5u - Mandarin WebUI translation\r\n- @al4uu - WebUI translation",
+      "size": 175853,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748751289,
+      "version": "4.4",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/4.4/encore-4.4-972-620057d-release.zip",
+      "changelog": "###  Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Fix UI lags in normal mode on certain older MediaTek devices\r\n- Revert startup tweak (post-fs-data) to mitigate bootloops on some devices\r\n- Introduced Device Mitigation to fix certain device specific bugs\r\n- Better and more accurate SoC recognition\r\n- Update Mandarin WebUI translation\r\n- Reduces module size to ~190kB\r\n- Disable Oplus CPU limit\r\n- Refactor and de-spaghetti the profiler code\r\n- Other misc changes and optimizations\r\n\r\n### Contributors\r\n\r\n- @e5u - Mandarin WebUI translation\r\n- @fukiame - Vietnamese WebUI translation\r\n- @al4uu - WebUI translation\r\n- @mingzun09 - Mandarin readme translation\r\n\r\n---\r\n\r\n**MD5**: `13de2fef84d3776cc3ea82b2cec4863d`",
+      "size": 197828,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747732277,
+      "version": "4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/4.3/encore-4.3-933-36f8bbc-release.zip",
+      "changelog": "###  Thanks for using Encore Tweaks!\r\n\r\nYour continued support keeps this project going. If you enjoy the improvements and want to see more features in the future, [consider supporting the developer with a small donation](https://t.me/rem01schannel/670). Every bit helps!\r\n\r\n### Changelog\r\n\r\n- Introducing Lite Mode\r\n- Improve SoC recognition logic\r\n- Revert MTK PBM implement due random reboot issue\r\n- Fix system instability in some Snapdragon devices\r\n- Fix SoC recognition on some Google Tensor devices\r\n- Fix Monet color theme in the latest MMRL build\r\n- Update default WebUI color theme to \"purpleish\"\r\n- Disable GED KPI on performance profile\r\n- Drop kill logger feature\r\n- Other misc changes and optimizations\r\n\r\n---\r\n**MD5**: `b6113253c79bf311f6d75bbc8a35dcf3`",
+      "size": 856289,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747038654,
+      "version": "4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/4.2/encore-4.2-899-84bbcb5-release.zip",
+      "changelog": "### Changelog\r\n\r\n- Disable MTK PBM on performance profile\r\n- Update Vietnamese and Polish WebUI translation\r\n- Use `energy_step` for default CPU governor candidate\r\n- Remove unnecessary file creation on late_start service\r\n- Workaround for game freezes in Xiaomi peridot\r\n- Globally disable `iostats` and `add_random`\r\n- Reduce `nr_requests` to 32 on performance profile\r\n- Other misc changes and optimizations\r\n\r\n---\r\n**MD5**: `225bfb58140bd53dad537e8390198209`\r\n",
+      "size": 855270,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746191934,
+      "version": "4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/Rem01Gaming/encore/releases/download/4.1/encore-4.1-862-cc92fbc-release.zip",
+      "changelog": "### Changelog\r\n\r\n- Fix CPU governor defaulted as performance\r\n- Fix overheating after startup\r\n- Expose game information through `/dev/encore_game_info`\r\n- Reintroduce `cpu_dcvs` tweaks (LLCC, L3 and DDR)\r\n- Add more TCP congestion algo to use\r\n- Other misc changes and optimizations\r\n\r\n---\r\n**SHA256**: `44cbe2de95afb16dd9ac596a743583279ee64da56fe0669c22774021b1986066`\r\n",
+      "size": 854305,
+      "prerelease": false
     }
   ],
-  "version": "5.2.2 (1571-47cdb70-main)",
+  "version": "5.2.2",
   "versionCode": 1571
 }

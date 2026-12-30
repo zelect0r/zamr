@@ -3,7 +3,7 @@
   "timestamp": 1793022337,
   "versions": [
     {
-      "timestamp": 1793022337,
+      "timestamp": 1793025937,
       "version": "v1.3.12",
       "versionCode": 1312,
       "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.12/magisk-module-audio-misc-v1.3.12.zip",
@@ -11,6 +11,249 @@
       "size": 28426,
       "prerelease": false,
       "sha256": "8638f60237d965c5e531af978217d797e5433ac64bf6cfd4278b00c988e3f36b"
+    },
+    {
+      "timestamp": 1749307718,
+      "version": "v1.3.11",
+      "versionCode": 1311,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.11/magisk-module-audio-misc-v1.3.11.zip",
+      "changelog": "* Changed an error message for no Magisk mirrors\r\n",
+      "size": 27826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746019439,
+      "version": "v1.3.10",
+      "versionCode": 1310,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.10/magisk-module-audio-misc-v1.3.10.zip",
+      "changelog": "* Tuned for POCO F3 (Android 15)\r\n\r\nFor users of Motorola and Xiaomi stock ROM's, try to install a GSI through DSU and this module together once, then you could know how much the ROM's degrade audio quality probably for adapting to regulations.",
+      "size": 27719,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1730102169,
+      "version": "v1.3.9",
+      "versionCode": 139,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.9/magisk-module-audio-misc-v1.3.9.zip",
+      "changelog": "Adapted to run with my new module [\"Audio Samplerate Changer\"](https://github.com/yzyhk904/audio-samplerate-changer)",
+      "size": 27415,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722148365,
+      "version": "v1.3.8",
+      "versionCode": 138,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.8/magisk-module-audio-misc-v1.3.8-3.zip",
+      "changelog": "* Added disabling Dolby control support for USB DAC's on HyperOS not to reboot\r\n* Excluded \"MotorolaSettingsProvider\" on Motorala devices only for avoiding their bootloop\r\n* Changed the USB period_us from 2250 usec to 2000 usec to optimize for 48 kHz Opus tracks (recent majority)\r\n\r\nEdit:\r\n* Added new props \"audio.safemedia.force=false\" and \"audio.safemedia.csd.force=false\"\r\n* Fixed disabling Dolby control support (manufacturer mismatch)\r\n\r\nEdit2:\r\n* Changed a mirroring warning for incompatible Magisk v28.0; Please use [Compatible magisk-mirroring](https://github.com/Magisk-Modules-Alt-Repo/compatible-magisk-mirroring) and Magisk v28.0 together",
+      "size": 26421,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1713162643,
+      "version": "v1.3.7",
+      "versionCode": 137,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.7/magisk-module-audio-misc-v1.3.7-1.zip",
+      "changelog": "* Added \"compatible Magisk-mirroring\" message for incompatible Magisk variants\r\n",
+      "size": 25853,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1709620161,
+      "version": "v1.3.6",
+      "versionCode": 136,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.6/magisk-module-audio-misc-v1.3.6.zip",
+      "changelog": "* Tuned the USB period size for many devices (2500 usec to 2250 usec)\r\n* Added checking incompatible Magisk variants\r\n",
+      "size": 25695,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704021142,
+      "version": "v1.3.5",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.5/magisk-module-audio-misc-v1.3.5.zip",
+      "changelog": "* Changed the re-sampling parameters for Galaxy S4 to the general purpose ones (optimized for 3.5mm jack; not USB DAC's)\r\n* Tuned the USB period size for Tensor devices (2625 usec to 2250 usec)\r\n* Fixed for Pixel 8's\r\n",
+      "size": 25509,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1691936571,
+      "version": "v1.3.4",
+      "versionCode": 134,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.4/magisk-module-audio-misc-v1.3.4.zip",
+      "changelog": "* Tuned USB transfer period sizes\r\n\r\nNote: Don't forget to install [Audio Jitter Silencer](https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer) together and uninstall \"Digital Wellbeing\" app (for reducing very large jitters)!",
+      "size": 25457,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687681872,
+      "version": "v1.3.3",
+      "versionCode": 133,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.3/magisk-module-audio-misc-v1.3.3-2.zip",
+      "changelog": "* Stopped Tensor device's AOC daemon for reducing significant jitter\r\n\r\nNote: Don't forget to use [Audio Jitter Silencer](https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer) together and uninstall \"Digital Wellbeing\" app (for reducing very large jitters)!\r\n\r\nEdit: Optimized the USB period for Tensor devices.",
+      "size": 25351,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687180483,
+      "version": "v1.3.2",
+      "versionCode": 132,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.2/magisk-module-audio-misc-v1.3.2.zip",
+      "changelog": "* Hid preinstalled \"Digital Wellbeing\" feature for reducing significant jitter (please uninstall this manually if remaining as a usual app)",
+      "size": 25108,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1686569446,
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.1/magisk-module-audio-misc-v1.3.1.zip",
+      "changelog": "- Reduced the jitter of Tensor device's offload driver for USB DAC's",
+      "size": 24984,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1681206446,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/v1.3.0/magisk-module-audio-misc-v1.3.0.zip",
+      "changelog": "* Fixed some SELinux related bugs for Magisk v26.0's new magic mount feature.\r\n* Diabled pre-installed Moto Dolby features for reducing large jitter caused by them.\r\n",
+      "size": 23921,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1678259687,
+      "version": "V1.2.4",
+      "versionCode": 124,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.2.4/magisk-module-audio-misc-V1-2-4.zip",
+      "changelog": "Added support for Tensor devices to bypass their spatial audio feature for reducing jitter distortion.",
+      "size": 23232,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1674643279,
+      "version": "V1.2.3",
+      "versionCode": 123,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.2.3/magisk-module-audio-misc-V1-2-3.zip",
+      "changelog": "Added support for MTK A12 vendor primary audio HAL (i.e., optimizing the USB period size) to reduce USB audio jitter.\r\n(A12 MTK primary audio HAL tunnels USB output via USB audio HAL with a special period size)",
+      "size": 22513,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1668429918,
+      "version": "V1.2.2",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.2.2/magisk-module-audio-misc-V1-2-2.zip",
+      "changelog": "Restructured source codes to be sharable with [hifi-maximizer-mod](https://github.com/yzyhk904/hifi-maximizer-mod) at my another repository.",
+      "size": 22291,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1665036912,
+      "version": "V1.2.1",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.2.1/magisk-module-audio-misc-V1-2-1.zip",
+      "changelog": "Nullified volume listener libraries in \"soundfx\" folders for disabling slight compression (maybe a peak limiter only on Qcomm devices).\r\n\r\nNote: I recommend using <a href=\"https://github.com/Magisk-Modules-Alt-Repo/drc-remover\">\"DRC remover\"</a> additionally for disabling much larger compression (DRC) if on Qcomm devices.\r\n",
+      "size": 21946,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1659780754,
+      "version": "V1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.2.0/magisk-module-audio-misc-V1-2-0-1.zip",
+      "changelog": "Added a workaround for Android 12 SELinux bug w.r.t. \"ro.audio.usb.period_us\" property.\r\nChanged vendor.audio_hal.period_multiplier=2 to vendor.audio_hal.period_multiplier=1 for reducing jitter.\r\n",
+      "size": 21628,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1654073171,
+      "version": "V1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.1.0/magisk-module-audio-misc-V1-1-0.zip",
+      "changelog": "Set an audio scheduling tunable \"vendor.audio.adm.buffering.ms\" \"2\" to reduce jitter on all audio outputs.\r\nAdjusted a USB period to reduce jitter on the USB audio output.\r\n",
+      "size": 19461,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1652012317,
+      "version": "V1.0.9",
+      "versionCode": 109,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.9/magisk-module-audio-misc-V1-0-9.zip",
+      "changelog": "Tuned for MTK Dimensity's",
+      "size": 18697,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1650617888,
+      "version": "V1.0.8",
+      "versionCode": 108,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.8/magisk-module-audio-misc-V1-0-8.zip",
+      "changelog": "Improved the resampling quality for A12 (and latest A11) high performance devices.",
+      "size": 18176,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1649672836,
+      "version": "V1.0.7",
+      "versionCode": 107,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.7/magisk-module-audio-misc-V1-0-7.zip",
+      "changelog": "Tuned a USB transfer period for POCO F3 to reduce the jitter of PLL in a DAC",
+      "size": 18062,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1648898441,
+      "version": "V1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.6/magisk-module-audio-misc-V1-0-6.zip",
+      "changelog": "Optimized for POCO F3.",
+      "size": 18020,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1647431712,
+      "version": "V1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.5/magisk-module-audio-misc-V1-0-5-2.zip",
+      "changelog": "Changed resampling parameters for A12 and later (not having a certain resampling bug) to reduce the computational cost of resampling and raise its quality a little.\r\n\r\nEdit: Added some info about the effect framework and SBC HD. Changed the effective resampling frequency threshold from 44.1kHz to 48kHz to avoid intermodulation when resampling 44.1kHz to 44.1kHz (pass-through digital filtering).",
+      "size": 17674,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1644573907,
+      "version": "V1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.4/magisk-module-audio-misc-V1-0-4-1.zip",
+      "changelog": "Shortened the half filter length of resampling and enlarged a USB transfer period, for old MTK SoC's not to stutter.",
+      "size": 16795,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1642925978,
+      "version": "V1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.3/magisk-module-audio-misc-V1-0-3-1.zip",
+      "changelog": "Resampling quality changes from stop band attenuation 140dB & half length 320 to 160dB & 480.",
+      "size": 16588,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1642241194,
+      "version": "V1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.2/magisk-module-audio-misc-V1-0-2.zip",
+      "changelog": "Added ro.audio.usb.period_us=4000 or 5600 to system.prop to improve audio quality.",
+      "size": 16285,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1641869562,
+      "version": "V1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings/releases/download/V1.0.1/magisk-module-audio-misc-V1-0-1.zip",
+      "changelog": "Initial release on this repository",
+      "size": 15485,
+      "prerelease": false
     }
   ],
   "version": "v1.3.12",

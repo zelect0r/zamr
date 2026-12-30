@@ -1,18 +1,26 @@
 {
   "id": "system_app_nuker",
-  "timestamp": 1790994993,
+  "timestamp": 1791002193.0,
   "versions": [
     {
-      "timestamp": 1790994993,
-      "version": "v0.0",
-      "versionCode": 0,
-      "zipUrl": "https://github.com/chisewaguri/systemapp_nuker/releases/download/v2.2.6/SAN_v2.2.6.zip",
-      "changelog": "> You no longer need to reboot before opening the WebUI. Installing or updating the module refreshes the WebUI right away, and nuked apps still disappear after the next reboot.\n\n#### Scripts\n- install the new WebUI and scripts into the running module, and leave its whiteouts for the reboot\n- keep the running module as it was if that copy fails\n- remove the update flag after an install or a nuke, so KernelSU opens the WebUI before the reboot\n\n#### WebUI\n- soft reboot when KernelSU was loaded after boot, so root survives the reboot\n",
-      "size": 784050,
-      "prerelease": false,
-      "sha256": "7440d60829929836cddcac8de04817872a4ec0d412864cc9c3a37425e4c74e91"
+      "timestamp": 1742493462,
+      "version": "v1.1-release",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/chisewaguri/systemapp_nuker/releases/download/v1.1-release/SAN_v1.1-release.zip",
+      "changelog": "A new release, a new level of control. **v1.1** brings:  \r\n\r\n- **Raw Whiteouts Support** – Because sometimes, you just want things *gone*. Thanks to @backslashxx!  \r\n- **Developer Mode for Whiteouts** – Tap the header three times to unlock full manual control.  \r\n- **App Categorization System** – Know what you’re nuking before you regret it. Apps are now categorized as `essential`, `caution`, `safe`, and `google`.  \r\n\r\nWant to help improve the categorization? Contributions are welcome! More details here: [CONTRIBUTING.md](https://github.com/ChiseWaguri/systemapp_nuker/blob/master/CONTRIBUTING.md)  \r\n",
+      "size": 1233712,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742128553,
+      "version": "v1.0-release",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/chisewaguri/systemapp_nuker/releases/download/v1.0-release/SAN_v1.0-release.zip",
+      "changelog": "I'm excited to announce the first release of System App Nuker, a powerful yet safe module for removing unwanted system apps from your Android device.\r\n\r\n## Key Features\r\n- **User-Friendly WebUI**: Manage everything through an intuitive interface\r\n- **Safe Removal**: Non-destructive approach with built-in safety mechanisms\r\n- **Package List Management**: Import and export functionality for easy sharing\r\n- **Compatibility**: Works with Magisk, KernelSU, and Apatch\r\n\r\n## Contributors\r\nSpecial thanks to:\r\n- @KOWX712\r\n- @backslashxx\r\n\r\nThis module exist thanks to them!\r\n\r\nThis is just the beginning, feedback and bug reports are welcome! \r\nEnjoy a cleaner, leaner Android experience!",
+      "size": 1219312,
+      "prerelease": false
     }
   ],
-  "version": "v0.0",
-  "versionCode": 0
+  "version": "v1.1-release",
+  "versionCode": 11
 }

@@ -3,7 +3,7 @@
   "timestamp": 1797045365,
   "versions": [
     {
-      "timestamp": 1797045365,
+      "timestamp": 1797048965,
       "version": "1.1.2",
       "versionCode": 10102,
       "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.2/autousb-1.1.2.zip",
@@ -11,6 +11,69 @@
       "size": 233445,
       "prerelease": false,
       "sha256": "ce1bda2d4121ec8c17c321d6fb3969e30875fd0775611aaa2eabe754e07aac7a"
+    },
+    {
+      "timestamp": 1796447725,
+      "version": "1.1.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.1/autousb-1.1.1.zip",
+      "changelog": "# Auto USB v1.1.1\n\n## Changelog\n\n- WebUI language panel with 10 languages\n  (简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Español / Deutsch / Français / Português)\n- The language panel uses a compact popover, and the fade-out mask on the list disappears once you scroll to the bottom\n\n## Features\n\n- Five modes with one-tap locking\n\n- ADB turns on when the cable is plugged in and off when it is unplugged\n\n- MIUIX-style WebUI with light/dark themes\n\n## Support\n\n| Item | Requirement |\n|---|---|\n| Manager | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) and above |\n| Architecture | Any — pure shell + front-end |\n\n## Install\n\n1. Download from [Releases](../../releases)\n2. Flash it in your manager\n3. Reboot\n4. Open the WebUI and pick a mode\n\n## Command reference\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n\n\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n\n# Auto USB v1.1.1\n\n## 本次更新日志如下\n\n- WebUI 多语言面板，支持 10 种语言\n  （简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Español / Deutsch / Français / Português）\n- 语言面板采用紧凑弹层样式，滚动到底部时渐隐遮罩自动消失\n\n## 功能\n\n- 五种模式一键锁定\n\n- 插线自动开启 adb，拔线关闭\n\n- MIUIX 风格 WebUI，支持深浅色切换\n\n## 支持\n\n| 项目 | 要求 |\n|---|---|\n| 管理器 | Magisk / KernelSU / APatch |\n| Android | 8.0 (API 26) 及以上 |\n| 架构 | 不限，纯 shell + 前端 |\n\n## 安装\n\n1. 从[Releases](../../releases)下载\n2. 在管理器里刷入\n3. 重启\n4. 打开 WebUI 选模式\n\n## 命令速查\n\n```sh\nsu -c autousbctl status\nsu -c autousbctl lock on ptp\nsu -c autousbctl lock off\nsu -c autousbctl log 60\n```\n",
+      "size": 232664,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795702172,
+      "version": "1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.0/autousb-1.1.0.zip",
+      "changelog": "# Auto USB v1.1.0\r\n\r\n## Changelog\r\n\r\n- Rewrote the WebUI\r\n- Fixed several logic issues in the original implementation\r\n\r\n## Features\r\n\r\n- Five modes with one-tap locking\r\n\r\n- ADB turns on when the cable is plugged in and off when it is unplugged\r\n\r\n- MIUIX-style WebUI with light/dark themes\r\n\r\n## Support\r\n\r\n| Item | Requirement |\r\n|---|---|\r\n| Manager | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) and above |\r\n| Architecture | Any — pure shell + front-end |\r\n\r\n## Install\r\n\r\n1. Download from [Releases](../../releases)\r\n2. Flash it in your manager\r\n3. Reboot\r\n4. Open the WebUI and pick a mode\r\n\r\n## Command reference\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```\r\n\r\n\r\n-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n# Auto USB v1.1.0\r\n\r\n## 本次更新日志如下\r\n\r\n- 重写webui\r\n- 纠正原本逻辑上的一些问题\r\n\r\n## 功能\r\n\r\n- 五种模式一键锁定\r\n\r\n- 插线自动开启 adb，拔线关闭\r\n\r\n- MIUIX 风格 WebUI，支持深浅色切换\r\n\r\n## 支持\r\n\r\n| 项目 | 要求 |\r\n|---|---|\r\n| 管理器 | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) 及以上 |\r\n| 架构 | 不限，纯 shell + 前端 |\r\n\r\n## 安装\r\n\r\n1. 从[Releases](../../releases)下载\r\n2. 在管理器里刷入\r\n3. 重启\r\n4. 打开 WebUI 选模式\r\n\r\n## 命令速查\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```",
+      "size": 217542,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795356530,
+      "version": "1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.0.2/autousb-1.0.2.zip",
+      "changelog": "# Auto USB v1.0.2\r\n\r\n## Changelog\r\n\r\n- Added the missing module.yaml\r\n\r\n## Features\r\n\r\n- Five modes with one-tap locking\r\n\r\n- ADB turns on when the cable is plugged in and off when it is unplugged\r\n\r\n- MIUIX-style WebUI with light/dark themes\r\n\r\n## Support\r\n\r\n| Item | Requirement |\r\n|---|---|\r\n| Manager | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) and above |\r\n| Architecture | Any — pure shell + front-end |\r\n\r\n## Install\r\n\r\n1. Download from [Releases](../../releases)\r\n2. Flash it in your manager\r\n3. Reboot\r\n4. Open the WebUI and pick a mode\r\n\r\n## Command reference\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```\r\n\r\n\r\n\r\n------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n# Auto USB v1.0.2\r\n\r\n## 本次更新日志如下\r\n\r\n- 补齐module.yaml\r\n\r\n## 功能\r\n\r\n- 五种模式一键锁定\r\n\r\n- 插线自动开启 adb，拔线关闭\r\n\r\n- MIUIX 风格 WebUI，支持深浅色切换\r\n\r\n## 支持\r\n\r\n| 项目 | 要求 |\r\n|---|---|\r\n| 管理器 | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) 及以上 |\r\n| 架构 | 不限，纯 shell + 前端 |\r\n\r\n## 安装\r\n\r\n1. 从[Releases](../../releases)下载\r\n2. 在管理器里刷入\r\n3. 重启\r\n4. 打开 WebUI 选模式\r\n\r\n## 命令速查\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```",
+      "size": 62916,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795281556,
+      "version": "1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.0.1/autousb-1.0.1.zip",
+      "changelog": "## Auto USB v1.0.1 Update\r\n\r\n# Changelog\r\nAdd some security-related concerns.\r\n\r\n------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\r\n\r\n# 更新日志\r\n补充一些安全性问题\r\n---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+      "size": 62892,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795279315,
+      "version": "1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.0.0/autousb-1.0.0.zip",
+      "changelog": "# Auto USB v1.0.0\r\n\r\n### Major update\r\n\r\n### Module refactor\r\n\r\n## Changelog\r\n\r\n- Module refactor\r\n\r\n- Daemon PID path was wrong → always \"stopped\"\r\n\r\n- Execution failures were treated as \"disabled\"; \"disabled\" was also shown when no host was available\r\n\r\n- `ksu.exec` calling convention mismatch (a function passed as `opts` → never calls back)\r\n\r\n- KernelSU only returns the last stdout line → state was swallowed; switched to a single-line protocol\r\n\r\n- `state` called `svc`, stalling 2.2 s → binder-free fast path\r\n\r\n- WebView cached the old `script.js` → timestamped cache-busting\r\n\r\n- Added an enable switch\r\n\r\n- Fixed the \"host did not respond\" error\r\n\r\n- Fixed the \"uid=0\" error\r\n\r\n- The daemon reset the user-selected composition to `OFF_PROFILE` at boot\r\n\r\n- `service.sh` exiting took the whole process group down → switched to `setsid`\r\n\r\n- No locking around start/stop → double instances; PID reuse could kill an unrelated process\r\n\r\n- No retry when applying failed; kept rewriting blindly when the composition was unreadable\r\n\r\n- Uninstall did not restore `usb config` / `adb_enabled`\r\n\r\n- `update-binary` did not validate the module id\r\n\r\n- `update-binary` packaging permissions\r\n\r\n- `cfg_set` built values with `sed` incorrectly; a corrupt config silently disabled the module\r\n\r\n- `svc`/`settings` had no timeout; `norm` depended on `paste`\r\n\r\n- `INSECURE_ADB` default changed from 1 to 0\r\n\r\n- `build.py` output path, zip permission bits, CRLF issues\r\n\r\n## Features\r\n\r\n- Five modes with one-tap locking\r\n\r\n- ADB turns on when the cable is plugged in and off when it is unplugged\r\n\r\n- MIUIX-style WebUI with light/dark themes\r\n\r\n## Support\r\n\r\n| Item | Requirement |\r\n|---|---|\r\n| Manager | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) and above |\r\n| Architecture | Any — pure shell + front-end |\r\n\r\n## Install\r\n\r\n1. Download from [Releases](../../releases)\r\n2. Flash it in your manager\r\n3. Reboot\r\n4. Open the WebUI and pick a mode\r\n\r\n## Command reference\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```\r\n\r\n------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\r\n\r\n# Auto USB v1.0.0\r\n\r\n### 重大更新\r\n\r\n### 模块重构\r\n\r\n## 本次更新日志如下\r\n\r\n- 模块重构\r\n\r\n- 守护进程 PID 路径写错 → 永远「已停止」\r\n\r\n- 执行失败被当成「已停用」；无宿主也显示停用\r\n\r\n- ksu.exec 调用约定不兼容（函数当 opts → 永不回调）\r\n\r\n- KSU 只回 stdout 最后一行 → 状态被吞，改单行协议\r\n\r\n- state 调 svc 卡 2.2 秒 → 改无 binder 快路径\r\n\r\n- WebView 缓存旧 script.js → 加时间戳\r\n\r\n- 新增启用开关\r\n\r\n- 解决 host did not respond 报错\r\n\r\n- 解决 uid=0 报错\r\n\r\n- 开机把用户选的组合改回 OFF_PROFILE\r\n\r\n- service.sh 退出带走进程组 → 改 setsid\r\n\r\n- 启停无锁会双实例；PID 复用误杀\r\n\r\n- 应用失败不重试；读不到组合还每秒乱改\r\n\r\n- 卸载不还原 usb config / adb_enabled\r\n\r\n- update-binary 不校验 module id\r\n\r\n- update-binary 打包权限\r\n\r\n- cfg_set 用 sed 拼值错误；坏配置会静默关模块\r\n\r\n- svc/settings 无超时；norm 依赖 paste\r\n\r\n- INSECURE_ADB 默认 1 → 改 0\r\n\r\n- build.py 输出路径 zip 权限位 CRLF 问题\r\n\r\n## 功能\r\n\r\n- 五种模式一键锁定\r\n\r\n- 插线自动开启 adb，拔线关闭\r\n\r\n- MIUIX 风格 WebUI，支持深浅色切换\r\n\r\n## 支持\r\n\r\n| 项目 | 要求 |\r\n|---|---|\r\n| 管理器 | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) 及以上 |\r\n| 架构 | 不限，纯 shell + 前端 |\r\n\r\n## 安装\r\n\r\n1. 从[Releases](../../releases)下载\r\n2. 在管理器里刷入\r\n3. 重启\r\n4. 打开 WebUI 选模式\r\n\r\n## 命令速查\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60\r\n```\r\n",
+      "size": 65695,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794112456,
+      "version": "1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.1/autousb-1.1.zip",
+      "changelog": "# Auto USB v1.1\r\n\r\n- 新增模块图标（`webuiIcon` / `actionIcon`）\r\n- 图标主体垂直居中",
+      "size": 54626,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794033233,
+      "version": "1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.0/autousb-1.0.zip",
+      "changelog": "# Auto USB v1.0\r\n\r\nUSB 功能组合锁定模块。选定 MTP / PTP / USB 网卡 / MIDI / 仅充电\r\n之一后持续维持，被系统或其它工具改掉会立即纠正。\r\n\r\n## 功能\r\n\r\n- 五种模式一键锁定，改掉自动改回\r\n- 插线自动开启 adb，拔线关闭\r\n- 免指纹确认，任意主机插上即可调试\r\n- 无图标、无桌面入口，PackageManager 查不到\r\n- MIUIX 风格 WebUI，支持深浅色切换\r\n\r\n## 支持\r\n\r\n| 项目 | 要求 |\r\n|---|---|\r\n| 管理器 | Magisk / KernelSU / APatch |\r\n| Android | 8.0 (API 26) 及以上 |\r\n| 架构 | 不限，纯 shell + 前端 |\r\n\r\n## 安装\r\n\r\n1. 下载 `autousb-1.0.zip`\r\n2. 在管理器里刷入\r\n3. 重启\r\n4. 打开 WebUI 选模式，或用 `su -c autousbctl lock on mtp`\r\n\r\n## 已知限制\r\n\r\n- WebUI 需要宿主环境。KernelSU / APatch 自带，Magisk 需另装。\r\n  无宿主时界面只显示状态，配置走命令行。\r\n- 部分 ROM（三星、部分小米）插线时会弹系统自带的 USB 用途\r\n  对话框。模块预写 `persist.sys.usb.config` 能压掉一部分机型，\r\n  但不是全部——这取决于系统 UI，不在模块控制范围内。\r\n- 锁定模式下 `ON_DISCONNECT` / `OFF_PROFILE` 不生效。锁着就不该\r\n  有\"拔线恢复\"这回事，要拔线改变行为请切自动模式。\r\n\r\n## 命令速查\r\n\r\n```sh\r\nsu -c autousbctl status\r\nsu -c autousbctl lock on ptp\r\nsu -c autousbctl lock off\r\nsu -c autousbctl log 60",
+      "size": 41293,
+      "prerelease": false
     }
   ],
   "version": "1.1.2",

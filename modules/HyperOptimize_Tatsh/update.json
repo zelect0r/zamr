@@ -3,16 +3,15 @@
   "timestamp": 1785231294,
   "versions": [
     {
-      "timestamp": 1785231294,
-      "version": "v1.0.0",
+      "timestamp": 1785238494,
+      "version": "1.0.0",
       "versionCode": 20260728,
       "zipUrl": "https://github.com/TatshSiow/HyperOptimize/releases/download/1.0.0/HyperOptimize_v1.0.0.zip",
       "changelog": "> [!IMPORTANT]\r\n> HyperOS 1.0/2.0 will work conservatively, but not the priority support\r\n> Major safety-focused rewrite based on device testing\r\n\r\n\r\n> [!WARNING]\r\n> **Upgrade note**\r\n> For a clean baseline, uninstall the previous release and reboot before installing v1.0.0\r\n> Older releases did not record original device state, so their changes cannot always be restored automatically\r\n\r\n## Improved\r\n- Rewrite monolithic tuning script into small, independent modules/scripts\r\n- Uninstall will now restores original device values instead of applying guessed defaults\r\n- Added guarded cross-ROM property handling so unsupported controls are skipped.\r\n- Improved Magisk/KernelSU installation permissions and module organization.\r\n\r\n## Added\r\n- Added installer volume-key selector for Vulkan, performance tuning, diagnostic reduction, and experimental tuning\r\n- Optionally selectable Aggressive diagnostic reduction\r\n- Optionally selectable Experimental powersave tuning\r\n- Added strict presence and writability checks for properties, kernel controls, settings, and services\r\n- Changed file, property, setting, and service will be recorded, in order for safer revert\r\n- Added per-script and total summaries showing applied, unchanged, skipped, and failed changes\r\n- Added protection against running the service script more than once\r\n\r\n## Changed\r\n- Reduced unnecessary block-device accounting\r\n- Reduced selected kernel and renderer tracing\r\n- Conservative VM, network, Xiaomi scheduler, and printk tuning\r\n\r\n## Removed\r\n- Unverified, unsafe, device-specific, diagnostic-destructive, and performance-regressing tweaks\r\n- Reduced active unconditional properties from 205 to zero\r\n",
       "size": 17984,
-      "prerelease": false,
-      "sha256": "e02929f6c9b1104d472fce33a54188a4fa5e6bc51afc5232db86ae0eb6b42f5e"
+      "prerelease": false
     }
   ],
-  "version": "v1.0.0",
+  "version": "1.0.0",
   "versionCode": 20260728
 }

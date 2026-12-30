@@ -3,7 +3,7 @@
   "timestamp": 1797705278,
   "versions": [
     {
-      "timestamp": 1797705278,
+      "timestamp": 1797708878,
       "version": "v0.3.9",
       "versionCode": 20261219,
       "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.9/py2droid-v0.3.9.zip",
@@ -11,6 +11,132 @@
       "size": 18113705,
       "prerelease": false,
       "sha256": "7253573cc615f984b06509090b39dfc9f9fe86610e3362e7c90c126a40890432"
+    },
+    {
+      "timestamp": 1795633179,
+      "version": "v0.3.8",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.8/py2droid-v0.3.8.zip",
+      "changelog": "\n## [0.3.8] - 2026-11-25\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.10",
+      "size": 17910857,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791052491,
+      "version": "v0.3.7",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.7/py2droid-v0.3.7.zip",
+      "changelog": "\n## [0.3.7] - 2026-10-03\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.8",
+      "size": 17850466,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786017304,
+      "version": "v0.3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.6/py2droid-v0.3.6.zip",
+      "changelog": "\n## [0.3.6] - 2026-08-06\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.7\n\n### 📚 Documentation\n\n- Add project status and development notice to README",
+      "size": 17533640,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781118169,
+      "version": "v0.3.5",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.5/py2droid-v0.3.5.zip",
+      "changelog": "\n## [0.3.5] - 2026-06-10\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.6",
+      "size": 17522155,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778873617,
+      "version": "v0.3.4",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.4/py2droid-v0.3.4.zip",
+      "changelog": "\n## [0.3.4] - 2026-05-15\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.5",
+      "size": 16870531,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775655059,
+      "version": "v0.3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.3/py2droid-v0.3.3.zip",
+      "changelog": "\n## [0.3.3] - 2026-04-08\n\n### 💼 Other\n\n- *(patches)* Remove armv8l-support.patch\n- *(build.toml)* Set apply_patches = false",
+      "size": 16837413,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770197891,
+      "version": "v0.3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.1/py2droid-v0.3.1.zip",
+      "changelog": "\n## [0.3.1] - 2026-02-04\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.3",
+      "size": 16797410,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768825126,
+      "version": "v0.3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.3.0/py2droid-v0.3.0.zip",
+      "changelog": "Hey everyone! This is a minor release of Py2Droid. This time it doesn't contain a Python update, but instead includes important changes to the module, its operation, environment, and documentation.\r\n\r\n⚠️ This release contains breaking changes! Make sure to check [Breaking Changes](https://github.com/Mrakorez/py2droid#breaking-changes) before updating!\r\n\r\nAlso, I recommend reviewing the updated [README](https://github.com/Mrakorez/py2droid#readme) — it's not perfect, but should be significantly better than the previous version.\r\n\r\n* * *\r\n\r\n## [0.3.0] - 2026-01-19\r\n\r\n### 🚀 Features\r\n\r\n- *(module/env)* Set XDG_BIN_HOME\r\n- *(module/env)* Set PYTHONHOME\r\n- *(module/env)* Source .shrc if it exists\r\n- *(module/customize)* [**breaking**] Implement proper update workflow\r\n- *(module/customize)* Install pip by default\r\n- *(build)* Add `rm_if` option to debloat patterns\r\n- *(module/customize)* Validate HOME from env.sh\r\n- *(module/customize)* Improve user-friendly messages\r\n\r\n### 🐛 Bug Fixes\r\n\r\n- *(module)* Ignore pip warnings about running as root\r\n- *(module/customize)* Abort on env.sh source error\r\n- *(module/customize)* Cleanup on extraction error\r\n- Bundle CA certificates for HTTPS support\r\n- *(build)* Handle missing NDK gracefully\r\n- *(module/env)* Reset command hash after PATH modification\r\n\r\n### 💼 Other\r\n\r\n- Remove unnecessary libraries from distribution\r\n- Delete 32-bit-support.patch\r\n\r\n### 🚜 Refactor\r\n\r\n- *(module)* [**breaking**] Automate system/bin updates on boot\r\n- *(module/env)* Detect installation phase automatically\r\n- *(module/customize)* Use PYTHONHOME instead of prefix\r\n\r\n### 📚 Documentation\r\n\r\n- *(readme)* Add comprehensive documentation\r\n\r\n### 🎨 Styling\r\n\r\n- Remove backticks for better readability\r\n\r\n### ⚙️ Miscellaneous Tasks\r\n\r\n- *(gitignore)* Ignore build config variants",
+      "size": 16789434,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765005827,
+      "version": "v0.2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.2.2/py2droid-v0.2.2.zip",
+      "changelog": "\n## [0.2.2] - 2025-12-06\n\n### 🐛 Bug Fixes\n\n- *(module/update)* Correct zipUrl\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.2",
+      "size": 17610478,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764744749,
+      "version": "v0.2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.2.1/py2droid-v0.2.1.zip",
+      "changelog": "\n## [0.2.1] - 2025-12-03\n\n### 🐛 Bug Fixes\n\n- *(scripts/release)* Add optional 'v' prefix to version regex\n\n### 💼 Other\n\n- *(cpython)* Bump to v3.14.1",
+      "size": 17604182,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760260967,
+      "version": "v0.2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.2.0/py2droid-v0.2.0.zip",
+      "changelog": "> [!NOTE]\r\n> This release includes a minor CPython update (v3.14.0).\r\n> To avoid potential leftover files or compatibility issues,\r\n> a clean installation of the module is recommended.\r\n\r\n# Changelog\r\n\r\n## [0.2.0] - 2025-10-12\r\n\r\n### 🚀 Features\r\n\r\n- *(module)* Add in-app update support\r\n- *(scripts)* Add release automation script\r\n\r\n### 🐛 Bug Fixes\r\n\r\n- *(py2droid-update-bin)* Handle non-existent PATH entries\r\n\r\n### 💼 Other\r\n\r\n- *(cpython)* Add `--with-lto` flag\r\n- *(module)* Debloat `include` directory\r\n- *(cpython)* Drop 32-bit host builds\r\n- *(cpython)* Bump to v3.14.0\r\n\r\n### 🚜 Refactor\r\n\r\n- *(scripts)* Rework build script\r\n- *(config)* Align build.toml with the new build script\r\n- *(module)* Rework installation logic\r\n- *(py2droid-update-bin)* Improve code clarity\r\n\r\n### 📚 Documentation\r\n\r\n- *(readme)* Clean up and update README.md\r\n\r\n### ⚙️ Miscellaneous Tasks\r\n\r\n- Add cliff.toml\r\n- Move CHANGELOG.md to the project root\r\n- *(release)* Use git-cliff-action for release body generation\r\n- *(patches)* Update for CPython v3.14.0",
+      "size": 17583230,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1755348527,
+      "version": "v0.1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.1.2/Py2Droid-v0.1.2-arm.zip",
+      "changelog": "## 🤖 Automated Release\n\nThis is an automated release.\nFor a complete list of changes, see [CHANGELOG.md](module/CHANGELOG.md).\n",
+      "size": 8354631,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754740618,
+      "version": "v0.1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.1.1/Py2Droid-v0.1.1-arm.zip",
+      "changelog": "## 🤖 Automated Release\n\nThis is an automated release.\nFor a complete list of changes, see [CHANGELOG.md](module/CHANGELOG.md).\n",
+      "size": 8353311,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750000238,
+      "version": "v0.1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/Mrakorez/py2droid/releases/download/v0.1.0/Py2Droid-v0.1.0-arm.zip",
+      "changelog": "## 🤖 Automated Release\n\nThis is an automated release.\nFor a complete list of changes, see [CHANGELOG.md](module/CHANGELOG.md).\n",
+      "size": 8429961,
+      "prerelease": false
     }
   ],
   "version": "v0.3.9",

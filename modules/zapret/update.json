@@ -3,16 +3,672 @@
   "timestamp": 1795291245,
   "versions": [
     {
-      "timestamp": 1795291245,
-      "version": "v74",
+      "timestamp": 1795294845,
+      "version": "74",
       "versionCode": 74,
       "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/74/zapret-pocket.zip",
       "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 23becb8\n",
       "size": 27605922,
-      "prerelease": false,
-      "sha256": "afdcd6a48ba97d3e43192bbed3b654e3e0afded4e4cd0e586a936b382cc9a3c2"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795220826,
+      "version": "73",
+      "versionCode": 73,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/73/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 621da93\n",
+      "size": 27605027,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793792613,
+      "version": "72",
+      "versionCode": 72,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/72/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 5d08384\n",
+      "size": 27515717,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790845899,
+      "version": "71",
+      "versionCode": 71,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/71/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 5e10d3c\n",
+      "size": 27083169,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790429306,
+      "version": "70",
+      "versionCode": 70,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/70/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] f122d4a\n",
+      "size": 27075165,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789908284,
+      "version": "69",
+      "versionCode": 69,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/69/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] b55d28c\n",
+      "size": 27071517,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788128025,
+      "version": "68",
+      "versionCode": 68,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/68/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 0877520\n",
+      "size": 26886282,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787704535,
+      "version": "67",
+      "versionCode": 67,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/67/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] c6425c2\n",
+      "size": 26884472,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787584077,
+      "version": "66",
+      "versionCode": 66,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/66/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 0ab30b6\n",
+      "size": 26884982,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787525163,
+      "version": "65",
+      "versionCode": 65,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/65/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 97fd783\n",
+      "size": 26884311,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787501549,
+      "version": "64",
+      "versionCode": 64,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/64/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 9d9d445\n",
+      "size": 26884327,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787499927,
+      "version": "63",
+      "versionCode": 63,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/63/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 35ec681\n",
+      "size": 26884228,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786895016,
+      "version": "62",
+      "versionCode": 62,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/62/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] d81b668\n",
+      "size": 26209032,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786796186,
+      "version": "61",
+      "versionCode": 61,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/61/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 5594be1\n",
+      "size": 26209103,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786470545,
+      "version": "60",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/60/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 60da953\n",
+      "size": 26215996,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786289281,
+      "version": "59",
+      "versionCode": 59,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/59/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 02dfa64\n",
+      "size": 26215439,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786287608,
+      "version": "58",
+      "versionCode": 58,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/58/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] a866d00\n",
+      "size": 26215419,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786282201,
+      "version": "57",
+      "versionCode": 57,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/57/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 94f4e83\n",
+      "size": 26215443,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786273217,
+      "version": "56",
+      "versionCode": 56,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/56/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] f074bd9\n",
+      "size": 26215404,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786269809,
+      "version": "55",
+      "versionCode": 55,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/55/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 79602ce\n",
+      "size": 26214101,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786195523,
+      "version": "54",
+      "versionCode": 54,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/54/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 920f048\n",
+      "size": 26213796,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786011965,
+      "version": "53",
+      "versionCode": 53,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/53/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 06c1a80\n",
+      "size": 26225338,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785921454,
+      "version": "52",
+      "versionCode": 52,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/52/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] ad08291\n",
+      "size": 26225084,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785108513,
+      "version": "51",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/51/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] f57550a\n",
+      "size": 26205728,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785084349,
+      "version": "50",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/50/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] a8e5d4b\n",
+      "size": 26205734,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785080246,
+      "version": "49",
+      "versionCode": 49,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/49/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 9dcf5bb\n",
+      "size": 26205739,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785075866,
+      "version": "48",
+      "versionCode": 48,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/48/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] a16e8f9\n",
+      "size": 26205704,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784980728,
+      "version": "47",
+      "versionCode": 47,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/47/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] fc43893\n",
+      "size": 26205514,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784839846,
+      "version": "46",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/46/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] a8280b4\n",
+      "size": 26199980,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784701299,
+      "version": "45",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/45/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 1cf183d\n",
+      "size": 26202760,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784378837,
+      "version": "44",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/44/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 45f5627\n",
+      "size": 26193939,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784292067,
+      "version": "43",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/43/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] bf83279\n",
+      "size": 26159797,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784006181,
+      "version": "42",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/42/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] fd20cdd\n- fix(ci): build with committed assets when upstream repo is gone 1a85824\n- feat: Telegram bypass (tg-ws-proxy) + wssize profile + dnscrypt user overlays e783a5c\n",
+      "size": 26062051,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783191260,
+      "version": "41",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/41/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 2c1ff87\n",
+      "size": 29363563,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782832185,
+      "version": "40",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/40/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 5f07e1e\n",
+      "size": 29363181,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782582956,
+      "version": "39",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/39/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] df65d6c\n",
+      "size": 29363074,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782233231,
+      "version": "38",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/38/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] e159392\n",
+      "size": 29355606,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782215560,
+      "version": "37",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/37/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] 8b01e56\n",
+      "size": 29355601,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782170867,
+      "version": "36",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/36/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json, lua [skip ci] ff078e4\n- Add files via upload 127b6a6\n- Add files via upload 15b4290\n- Add files via upload 49fe619\n- Add files via upload 5d2f6fe\n- Add files via upload 513526d\n- Add files via upload 2517c83\n- Add files via upload 724bb07\n- Add files via upload 7e7074e\n- chore: update version, changelog, update.json, lua [skip ci] ff425cc\n- Delete .github/scripts/__pycache__ directory b09151e\n- Add files via upload e514f1b\n- Add files via upload 2b0137a\n- Create index.html 3ca3c26\n- Add files via upload 8e5ee65\n- Add files via upload 2222c15\n- Add files via upload 5a0622d\n- Add files via upload fa641d0\n- Add files via upload 10a0607\n- Add files via upload a84b990\n- Add files via upload 8eb8622\n- Update build.yml f6f8eee\n",
+      "size": 29346274,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777787042,
+      "version": "35",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/35/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] b421b56\n",
+      "size": 27423459,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777714803,
+      "version": "34",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/34/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] 6cb9ce8\n",
+      "size": 27422773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777673510,
+      "version": "33",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/33/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] f011d3c\n",
+      "size": 27422864,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777589244,
+      "version": "32",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/32/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] 2aa715f\n",
+      "size": 27422294,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777544669,
+      "version": "31",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/31/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] f152dc5\n",
+      "size": 27422034,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777536692,
+      "version": "30",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/30/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] d2f2354\n",
+      "size": 27422056,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777527863,
+      "version": "29",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/29/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] a7c4dc7\n",
+      "size": 27422051,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777516087,
+      "version": "28",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/28/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] 6227d11\n",
+      "size": 27422054,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776679734,
+      "version": "27",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/27/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] 296792a\n- Add files via upload 3944efc\n- Add files via upload 3318ca1\n- Add files via upload 2dda30c\n- Add files via upload eb82e1b\n- Add files via upload 205d7cf\n- Merge pull request #72 from sevcator/codex/task-title 371d65e\n- Fix false-positive download success when move fails 2120b62\n",
+      "size": 28862907,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776666236,
+      "version": "26",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/26/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] 2e2de71\n- Merge pull request #71 from sevcator/codex/fix-syntax-errors-in-shell-scripts b04ed8d\n- Fix zapret script syntax errors by normalizing line endings cdf8779\n- Merge pull request #70 from sevcator/codex/set-version-name-to-vtag-number 80ffcfd\n- chore: set version name to tag format 05d12ba\n- Merge pull request #69 from sevcator/codex/add-ipset-all-user.txt-file-and-strategies b427b97\n- Remove unnecessary strategy placeholder directory fe2ec21\n- Add files via upload ee23e9f\n- Add files via upload 2040d7d\n- Add files via upload cc2563c\n- Add files via upload ee55a96\n- Add files via upload e536bb8\n- Add files via upload 56ec58a\n- Add files via upload 78698f0\n",
+      "size": 28862205,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776102505,
+      "version": "25",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/25/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] 18b88c5\n- Update build.yml 9b79159\n- Update ipset-exclude-user.txt ff9d995\n- Delete module/list/ipset-all.txt.backup 770ef85\n- Add files via upload 84409e1\n- Add files via upload 63f0069\n- Add files via upload 5c65c1c\n- Update ipset-exclude-user.txt 645bace\n",
+      "size": 28681377,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775312638,
+      "version": "040426172344",
+      "versionCode": 2147483647,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/040426172344/zapret-pocket.zip",
+      "changelog": "- chore: update version, changelog, update.json [skip ci] c64d0d4\n- Fix cloaking link parsing and skip downloads by Content-Length a625f44\n- Fix linked list refresh for cloaking, blocked names and general list 5ca1f47\n- chore: update version, changelog, update.json [skip ci] 3dba21a\n- Add updateJson URL to module metadata 3d01e4c\n- chore: update version, changelog, update.json [skip ci] 9e5084c\n- Fix release notes format and deduplicate changelog entries f3b6c4a\n- Move list refresh to service.sh, remove update.sh d21c398\n- chore: update version, changelog, update.json [skip ci] 00b5ac1\n- chore: update version, changelog, update.json [skip ci] 4f60b90\n- Rework CI: upstream cron check, timestamp versioning, simplified release notes 0ff073c\n- chore: update version, changelog, update.json [skip ci] b2bebae\n- Add files via upload e33d242\n- chore: update version, changelog, update.json [skip ci] fcc5885\n- Update build.yml 1d811fc\n- chore: update version, changelog, update.json [skip ci] 1ca9422\n- Update build.yml e4eb4e1\n- Update generate-assets.py 1ae5f6e\n- Fix common.sh loop syntax for POSIX sh ef897b5\n- Remove backslash line continuations 473e7aa\n- Update module update flow and simplify CI scripts 9a35505\n- Revert \"Update DNSCrypt DNS redirect rules\" ed9b750\n- Update DNSCrypt DNS redirect rules eccd7b0\n- Update generated module sources [skip ci] e93ce2b\n- Auto-publish generated source files 18ca81b\n- Handle QUIC fake desync in generated strategies b042a1c\n- Update README.md 07a5338\n- Update README.md 90452d5\n- Generate cloaking rules from upstream hosts d7015a7\n- Start DNSCrypt with zapret service efb9868\n- Adjust DNSCrypt firewall rules 1959cbb\n- Refactor zapret config and setup CLI a3ec2e2\n- Enforce text-only module sources 7564ddd\n- Switch dnscrypt firewall to DNAT and ipv6 drop b18054f\n- Remove shell line continuations b3da0ed\n- Add ipset user lists and bin asset mapping cee76b1\n- Bump curl 32-bit Android API level e3495fe\n- Fix curl android compiler wrapper paths b2a2001\n- Bypass zlib configure Werror probe 9dfbc61\n- Fix Android workflow patch paths 06d4fad\n- Make strategy selection interactive 288a750\n- Fix Android build workflows 01711ce\n- Fix install and strategy toggles 837a675\n- Respect Magisk install path in customize 6a027d2\n- Prefer modules_update common.sh during install 6ad5bc8\n- Fix customize common.sh lookup during install 33c5b47\n- Fix tracked source binary check 4524c48\n- Move runtime scripts into strategy directory 827b030\n- Stabilize module runtime and layout f07fd0a\n- Inline module binary check in workflow 870284d\n- Remove tracked module binaries f5e4470\n- Initial commit ef749fb\n",
+      "size": 28509190,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756397807,
+      "version": "21.0",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/21.0/zapret-pocket.zip",
+      "changelog": "😣 eewwww\r\n\r\n**Full Changelog**: https://github.com/sevcator/zapret-pocket/compare/20.1...21.0",
+      "size": 25989136,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752908960,
+      "version": "20.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/20.1/zapret-Magisk.zip",
+      "changelog": "**Full Changelog**: https://github.com/sevcator/zapret-magisk/compare/20.0...20.1",
+      "size": 25451969,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752573639,
+      "version": "20.0",
+      "versionCode": 200,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/20.0/zapret-Magisk.zip",
+      "changelog": "",
+      "size": 25480510,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752287769,
+      "version": "19.2",
+      "versionCode": 192,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/19.2/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: e6cc880390ad0f0dd1d9154744f344d1c88a3bfb7ea0b0bd8452b1e5c58b176f\n",
+      "size": 24772846,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751202512,
+      "version": "19.1",
+      "versionCode": 191,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/19.1/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 7f518a7213078fb2ca6afcb8d1f41bd3d65170b739fad6ca215e20b50c923139\n",
+      "size": 28028491,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751109871,
+      "version": "19.0",
+      "versionCode": 190,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/19.0/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 696d834df100d0c122571a39412ab4847f1e5e5b5270a6623c16a0cc11065744\r\n",
+      "size": 28016954,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749390377,
+      "version": "18.3",
+      "versionCode": 183,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/18.3/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 34a4a0a3287b445ebd6d8a9e1a4595c24afec7178441ab75d93e7a900d10a9c2\n",
+      "size": 20771081,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748884593,
+      "version": "18.2",
+      "versionCode": 182,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/18.2/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: eb399e488a25ce9b2535db5df559fc96cd7b0ad813f927d91c140598607069cf\n",
+      "size": 20765494,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746981724,
+      "version": "18.1",
+      "versionCode": 181,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/18.1/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 0bd6f8ee8d2a1f4cdf213d899781ab0675fcd4cebdeb974a46d008375a293ff7\n",
+      "size": 19931440,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746627555,
+      "version": "18.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/18.0/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: a4a20babed1a23968d33fc9de30df8f8da1e7196628318408a80e3c5dd5cb154\n",
+      "size": 19928329,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745756711,
+      "version": "17.2",
+      "versionCode": 172,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/17.2/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 1254cf06dafc9fb75da80253b1e0c3a563ada605d6b4b63ef34bdb960be041de\n",
+      "size": 19897090,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745733602,
+      "version": "17.1",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/17.1/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 089cb68d260ebbe6f8a3547e382d67b8207d547a837a202d15913da923242ffb\n",
+      "size": 19897056,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744907174,
+      "version": "17.0",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/17.0/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 1ced3058384b342486a3db19eb70d05a3d9d71610083a44a2b29f835a97ac372\n",
+      "size": 19842969,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744205772,
+      "version": "16.3",
+      "versionCode": 163,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/16.3/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: afc1e55c62ca0aa69dee8357fd9d07bbe844ad8c4a655ba1f5a980506b711fba\n",
+      "size": 19840105,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744132795,
+      "version": "16.2",
+      "versionCode": 162,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/16.2/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: ebf7752bfa2273b703e7cff5eb310e18ed90903e4067fedd9fb6fe6fbc93a9d5\n",
+      "size": 20745689,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743933448,
+      "version": "16.1",
+      "versionCode": 161,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/16.1/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: aec7855487691052bf0788e129c6c3a2c8479d985e51c91145bb500d0aa9c32b\n",
+      "size": 19843508,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743929458,
+      "version": "16.0",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/16.0/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: d5635c9d0971b8b4e73bd1d175af2967b038f8362bf5d7198537238dafa2259c\n",
+      "size": 19843500,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742805971,
+      "version": "15.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/15.2/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: c4e7d2bf1f437855c97ba9b5c550a5b77700d44ca963b25dc77ee6aa4c28c05c\n",
+      "size": 290581,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742280999,
+      "version": "15.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/15.1/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 079ef752130baf422fb1ef73eafd8fe21b116f568389a35908f93b151303e385\n",
+      "size": 284893,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742110017,
+      "version": "15.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/15.0/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: 63652eeb9d47b78bf047d4037d97c3733cc427642d4d2e2b2a15b2032cb3397b\n",
+      "size": 284389,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742046848,
+      "version": "14.3",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/14.3/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: e2a5792887a1e572bebe41d8951aba8245ccd2d88adc678cb7fca546b0e92d07\n",
+      "size": 282291,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741910523,
+      "version": "14.2",
+      "versionCode": 142,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/14.2/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: c4a8853a0e8e80252391268c2862eafb4eb7de8183f475bf67fd8122897665fc\n",
+      "size": 281879,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741180704,
+      "version": "14.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/sevcator/zapret-pocket/releases/download/14.0/zapret-Magisk.zip",
+      "changelog": "🔑 SHA256: f25bbe584a1e1c9b44c04f476225bb16dd688c851db4ead2af91ddeec65557a2\r\n",
+      "size": 281030,
+      "prerelease": false
     }
   ],
-  "version": "v74",
+  "version": "74",
   "versionCode": 74
 }

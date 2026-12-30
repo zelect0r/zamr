@@ -3,16 +3,15 @@
   "timestamp": 1795895872,
   "versions": [
     {
-      "timestamp": 1795895872,
-      "version": "1.0.0",
+      "timestamp": 1795899472,
+      "version": "v1.0.0",
       "versionCode": 100,
       "zipUrl": "https://github.com/Th0rgal/qualcomm-airdrop/releases/download/v1.0.0/razr-airdrop-magisk-v1.0.0.zip",
       "changelog": "Prebuilt artifacts for Motorola Razr 60 Ultra, stock Android 15 kernel 6.6.46-android15-8. The .ko only loads on that exact build. Verify with SHA256SUMS.",
       "size": 9929865,
-      "prerelease": false,
-      "sha256": "ddd45cad8f7e710ec56687877a2f5c2ac7e60cac51dd1e672eb4a2c92b689e43"
+      "prerelease": false
     }
   ],
-  "version": "1.0.0",
+  "version": "v1.0.0",
   "versionCode": 100
 }

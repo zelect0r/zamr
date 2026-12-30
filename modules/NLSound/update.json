@@ -3,7 +3,7 @@
   "timestamp": 1790526028,
   "versions": [
     {
-      "timestamp": 1790526028,
+      "timestamp": 1790533228,
       "version": "v4.5",
       "versionCode": 1720,
       "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v4.5/NLSound.v4.5.Qcom.Devices.zip",
@@ -11,6 +11,105 @@
       "size": 51262,
       "prerelease": false,
       "sha256": "e1a69c5bef181ce18c1a96ba70aaf2062c783f9832c9ed9f32b936d80450a8c4"
+    },
+    {
+      "timestamp": 1746470273,
+      "version": "v4.4",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v4.4/NLSound.v4.4.Qualcomm.Devices.zip",
+      "changelog": "## **We have prepared a major update for you, aimed at improving the quality of the module and fixing many known bugs!**\r\n\r\n## **What was done:**\r\n\r\n### **💀 BUGFIXES**\r\n- Fixed a global issue related to installer item 16: it just didn't work due to a bug in the code. Now everything functions properly;\r\n- Fixed problem with acdb files downloading for some users: now everything works properly, thanks for your feedback.\r\n\r\n### **😋 CHANGES**\r\n- Made changes in the 14th item of the installer: now the code for making changes for all devices that do not have parameters selected by our team works properly;\r\n- We made some changes to the audio output patching policy: now RAW output (often used in games and other applications to output audio with minimal latency) is also subject to changes, but only the sample rate is patched for better compatibility;\r\n- Some code changes “under the hood” for better readability (renamed some variables and so on).\r\n\r\n### **😳 ADDED**\r\n- Nothing in this version.\r\n\r\n### **😭 REMOVED**\r\n- Nothing in this version.\r\n\r\n_______________________________________________________________________\r\n\r\n## Now you can help us translate the module into your language!\r\n\r\nWe have created a profile on Crowdin where you can conveniently translate the module into the language you need. \r\nAt the moment we are planning to translate the module into 30 of the most popular languages around the world. \r\nThe English version of the module installer has been uploaded to the platform for the template.\r\n\r\nLink on Crowdin - https://ru.crowdin.com/project/nlsound\r\n\r\n_______________________________________________________________________\r\n\r\n## We have abandoned the division of the module into STABLE and BETA versions\r\nThis is due to the lack of testers, lack of sufficient quality control. In other words, we cannot guarantee that the STABLE branch will work STABILIER THAN BETA because we lack the resources to test it. From this version onwards, the module will only have a version and a designation that it is for Qualcomm-based devices (even though the MTK branch is abandoned, we will continue to indicate this in the names so as not to mislead people with Tensor, Kirin, etc.).",
+      "size": 48827,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745835308,
+      "version": "v4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v4.3/NLSound.v4.3.Qualcomm.Devices.zip",
+      "changelog": "## **We have prepared a major update for you, aimed at improving the quality of the module and fixing many known bugs!**\r\n\r\n## **What was done:**\r\n\r\n### **💀 BUGFIXES**\r\n\r\n- Fixed an issue that caused the speaker to not work on Redmi Note 9 Pro device when using the 8 installer item;\r\n- Added fixes for correct operation of volume key selector for those who prefer to install the module via APatch. But, we need additional tests;\r\n- Fixed an issue that could cause a bootloop on a Poco F5 device when using the 14 point installer;\r\n- Fixed multiple issues with calls not working on some devices;\r\n- We have rewritten the patching of resourcemanger files and fixed several issues related to these files: now everything works correctly;\r\n- Fixed an issue that caused the module to not always fully restore past installation settings;\r\n\r\n### **😋 CHANGES**\r\n- Made changes to the 13 and 15 installer items working together: now your Dolby shouldn't die if you agreed to install both items;\r\n- We have prescribed the use of CLS_H_LOHIFI instead of CLS_H_H_HIFI for the mixer patch file patching clause, which should have a positive effect on the compatibility of the clause with a large number of devices and not affect the audio quality;\r\n- Numerous fixes have been made to the 13 installer item as well as 6, which should have a positive impact on compatibility with more devices;\r\n-  Changes were made to the structure of the module: we are tired of seeing how our developments are carelessly stolen by unscrupulous individuals, so we have to make amendments and complicate the structure of the module;\r\n- Numerous corrections have been made to the Chinese translation of the module. Nevertheless, we would not refuse your help, but about it a bit below;\r\n- Updated tinymix parameters for the 1+12 device;\r\n- A lot of work has been done on code refactoring;\r\n- We have made some improvements in mounting files in the system to reduce the number of mount points, which should have a positive effect on the performance of the module and not offset the negative effects of using it;\r\n- We have made many fixes to the module to make it work properly on the Mi 10 device;\r\n- Made some compatibility improvements to the 6 point installer for Realme 12 Pro+ and 1+12 devices;\r\n- We have once again reviewed the prop list and edited it a bit, but overall it won't affect anything, but we had to report it;\r\n- Many changes and fixes for the 1+7 lineup devices have been made to various items in the installer;\r\n- We've made some changes to the patching files for those who prefer to use KSU, KSU Next, and other crap;\r\n- The algorithm of searching for files in the system that will be modified by the module has been optimized: now this process is faster and works more accurately;\r\n-  We continue to work on improving the visual component of the module: in this version we have once again slightly changed the appearance of the installer. We hope you will like it;\r\n- Made changes to the audio_io_policy file patching: this should now work properly and without crashing on some devices;\r\n\r\n### **😳 ADDED**\r\n- We've added a button to the module to invoke some number of actions that may be useful to you;\r\n- As a test, we added support for Sony Xperia 1 II to the 14 point installer;\r\n\r\n### **😭 REMOVED**\r\n-  We removed the audio bitrate change when agreeing to install the 8 installer item;\r\n- Superfluous files were removed from the module, which also had a positive effect on the final weight of the module;\r\n\r\n_______________________________________________________________________\r\n\r\n## Now you can help us translate the module into your language!\r\n\r\nWe have created a profile on Crowdin where you can conveniently translate the module into the language you need. \r\nAt the moment we are planning to translate the module into 30 of the most popular languages around the world. \r\nThe English version of the module installer has been uploaded to the platform for the template.\r\n\r\nLink on Crowdin - https://ru.crowdin.com/project/nlsound\r\n\r\n_______________________________________________________________________\r\n\r\n## We have abandoned the division of the module into STABLE and BETA versions\r\nThis is due to the lack of testers, lack of sufficient quality control. In other words, we cannot guarantee that the STABLE branch will work STABILIER THAN BETA because we lack the resources to test it. From this version onwards, the module will only have a version and a designation that it is for Qualcomm-based devices (even though the MTK branch is abandoned, we will continue to indicate this in the names so as not to mislead people with Tensor, Kirin, etc.).",
+      "size": 47943,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1739131226,
+      "version": "v4.2-beta",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v4.2-beta/NLSound.v4.2.BETA.QCom.Deivces.zip",
+      "changelog": "Only for: Devices based on QUALCOMM.\r\nChangelog: [TeleType](https://teletype.in/@briclyaz/nlsound-v4.1-beta-changelog)\r\nNotes:\r\n\r\n    On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\nSupport group: [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\nSources: [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\nTrello: »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«",
+      "size": 67543,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729416850,
+      "version": "v4.1-beta",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v4.1-beta/NLSound.v4.1.BETA.QCom.Devices.zip",
+      "changelog": "Only for: Devices based on QUALCOMM.\r\nChangelog: [TeleType](https://teletype.in/@briclyaz/nlsound-v4.1-beta-changelog)\r\nNotes:\r\n\r\n    On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\nSupport group: [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\nSources: [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\nTrello: »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«",
+      "size": 1696826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722253943,
+      "version": "v4.0-stable",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v4.0-stable/NLSound.v4.0.STABLE.QCom.Devices.zip",
+      "changelog": "Only for: Devices based on QUALCOMM.\r\nChangelog: [TeleType](https://teletype.in/@briclyaz/nlsound-v4.0-stable-changelog)\r\nNotes:\r\n\r\n- If you are upgrading from versions 3.9 and below - do not use previous settings, perform manual installation to update the configuration file;\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\nSupport group: [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\nSources: [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\nTrello: »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«\r\n",
+      "size": 1694037,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1716731600,
+      "version": "v3.9-BETA",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v3.9-BETA/NLSound.v3.9.BETA.QCom.Devices.zip",
+      "changelog": "Only for: Devices based on QUALCOMM.\r\nChangelog: [TeleType](https://teletype.in/@briclyaz/nlsound-v3-9-beta-changelog)\r\nNotes:\r\n\r\n- ONLY CLEAN INSTALL\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\nSupport group: [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\nSources: [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\nTrello: »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«",
+      "size": 1703023,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1716709464,
+      "version": "v3.8-STABLE",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v3.8-STABLE/NLSound.v3.8.STABLE.QCom.Devices.zip",
+      "changelog": "Only for: Devices based on QUALCOMM.\r\nChangelog: [TeleType](https://teletype.in/@briclyaz/nlsound-v3-8-stable-changelog)\r\nNotes:\r\n\r\n- ONLY CLEAN INSTALL\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\nSupport group: [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\nSources: [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\nTrello: »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«",
+      "size": 1697163,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687102986,
+      "version": "v3.7-STABLE",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v3.7-STABLE/NLSound.v3.7.STABLE.QCom.Devices.zip",
+      "changelog": "**Only for:** Devices based on QUALCOMM.\r\n**Changelog:** [TeleType](https://teletype.in/@briclyaz/nlsound-v3-7-stable-changelog)\r\n**Notes:**\r\n- ONLY CLEAN INSTALL\r\n\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\n**Support group:** [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\n**Sources:** [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\n**Trello:** »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«\r\n",
+      "size": 2765305,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1679822404,
+      "version": "v3.6-STABLE",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v3.6-STABLE/NLSound.v3.6.STABLE.QCom.Devices.zip",
+      "changelog": "**Only for:** Devices based on QUALCOMM.\r\n**Changelog:** [TeleType](https://teletype.in/@briclyaz/nlsound-v3-6-stable-changelog)\r\n**Notes:**\r\n- ONLY CLEAN INSTALL\r\n\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\n**Support group:** [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\n**Sources:** [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\n**Trello:** »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«\r\n",
+      "size": 2092722,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1671361024,
+      "version": "v3.5-STABLE",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v3.5-STABLE/NLSound.v3.5.STABLE.HOTFIX.zip",
+      "changelog": "**Only for:** Devices based on QUALCOMM.\r\n**Changelog:** [TeleType](https://teletype.in/@briclyaz/nlsound-v3-5-stable-changelog)\r\n**Notes:**\r\n- ONLY CLEAN INSTALL\r\n\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\n**Support group:** [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\n**Sources:** [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\n**Trello:** »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«\r\n",
+      "size": 4673890,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1667585172,
+      "version": "v3.5-BETA",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/Briclyaz/NLSound/releases/download/v3.5-BETA/NLSound.v3.5.BETA.QCom.Devices.zip",
+      "changelog": "**Only for:** Devices based on QUALCOMM.\r\n**Changelog:** [TeleType](https://teletype.in/@briclyaz/nlsound-v3-5-beta-changelog)\r\n**Notes:**\r\n- ONLY CLEAN INSTALL\r\n\r\n- On devices based on processors lower than SDM625, work of the modification is not guaranteed.\r\n\r\n**Support group:** [@nlsound_support](https://github.com/Briclyaz/NLSound_module_QCom/releases/@nlsound_support)\r\n**Sources:** [Github](https://github.com/Briclyaz/NLSound_module_QCom)\r\n**Trello:** »[Click](https://trello.com/b/ZdH9mMGC/nlsound-qualcomm)«\r\n",
+      "size": 4980934,
+      "prerelease": false
     }
   ],
   "version": "v4.5",

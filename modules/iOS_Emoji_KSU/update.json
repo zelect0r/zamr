@@ -3,14 +3,22 @@
   "timestamp": 1783971194,
   "versions": [
     {
-      "timestamp": 1783971194,
+      "timestamp": 1783978394,
       "version": "2.051",
       "versionCode": 2051,
       "zipUrl": "https://github.com/n4bi10p/Ios-emoji/releases/download/v26.4/iOS_Emoji_KSU-v2.051-flashable.zip",
       "changelog": "## What's Changed\r\n* feat: ship dual Magisk/KernelSU emoji module v26.4 by @n4bi10p in https://github.com/n4bi10p/Ios-emoji/pull/9\r\n\r\n**Full Changelog**: https://github.com/n4bi10p/Ios-emoji/compare/v18.0...v26.4",
       "size": 34517593,
-      "prerelease": false,
-      "sha256": "938f9e275ff0afe1af87b2ebfc45e94ce4edf5856ce2cdda2cd40117575e893c"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741899382,
+      "version": "v18.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/n4bi10p/Ios-emoji/releases/download/v18.0/KernelSU_iOS-18.0_Emoji.zip",
+      "changelog": "### IOS Emoji v18.0 KernselSU module working!",
+      "size": 30431683,
+      "prerelease": false
     }
   ],
   "version": "2.051",

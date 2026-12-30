@@ -3,7 +3,7 @@
   "timestamp": 1796318663,
   "versions": [
     {
-      "timestamp": 1796318663,
+      "timestamp": 1796322263,
       "version": "v2.2",
       "versionCode": 22,
       "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v2.2/Evilfont-v2.2.zip",
@@ -11,6 +11,51 @@
       "size": 85291824,
       "prerelease": false,
       "sha256": "1deec2fdfa68257acb831867546d1ec3e55f7eab1baf980de32c5dcbad753779"
+    },
+    {
+      "timestamp": 1786449831,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v2.1/EvilFont-v2.1.zip",
+      "changelog": "### 🚀 What's New\r\n\r\n#### ✅ Added\r\n- **Vazirmatn_Round_Dots Font**: A customized version of Vazirmatn with round dots.\r\n\r\n#### 🔄 Changed\r\n- **Vazirmatn Font**: Updated font files for better look.\r\n- **MacOS_26 Emoji**: Updated to newer version.\r\n\r\n##### _Do you like this release? A quick star on GitHub would mean a lot ⭐_",
+      "size": 85649384,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779995706,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v2.0/EvilFont-v2.0.zip",
+      "changelog": "### 🚀 What's New\r\n\r\n#### ✅ Added\r\n-  **Interactive Installer**: Volume key navigation for selecting font and emoji style during setup.\r\n-  **13 Open-Source Fonts**: Expanded library with new Persian/Arabic typefaces..\r\n-  **Multiple Emoji Versions**: Support for both iOS 18.4 and macOS 26 emoji packs.\r\n-  **Modular Selection**: Option to install only a font, only the emoji pack, or both together.\r\n\r\n#### 🔄 Changed\r\n-  **Installation Flow**: Module now requires user interaction during installation to make selections.\r\n\r\n#### ❌ Removed\r\n-  **Legacy Font Pack**: The original single-font Teshrin pack has been replaced with the new multi-font library.\r\n\r\n##### _Do you like this release? A quick star on GitHub would mean a lot ⭐_",
+      "size": 84224379,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771287508,
+      "version": "v1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v1.2/EvilFont-v1.2.zip",
+      "changelog": "## 🛠 Improvements\r\n- **Performance**: Optimized font files for faster rendering and lower RAM usage.\r\n- **Cleanup**: Removed unnecessary files from the module structure.",
+      "size": 46482515,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752408245,
+      "version": "v1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v1.1/EvilFont_v1.1.zip",
+      "changelog": "- Updated to IOS 18.4 emojis. Thanks to [samuelngs/apple-emoji-linux](https://github.com/samuelngs/apple-emoji-linux).",
+      "size": 46483820,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750686878,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/dedeadend/EvilFont/releases/download/v1.0/EvilFont_v1.0.zip",
+      "changelog": "First stable release!",
+      "size": 46483797,
+      "prerelease": false
     }
   ],
   "version": "v2.2",

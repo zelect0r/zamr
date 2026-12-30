@@ -3,7 +3,7 @@
   "timestamp": 1791729406,
   "versions": [
     {
-      "timestamp": 1791729406,
+      "timestamp": 1791736606,
       "version": "v3",
       "versionCode": 300,
       "zipUrl": "https://github.com/VisionR1/TargetedHide/releases/download/v3/TargetedHide-v3.zip",
@@ -11,6 +11,24 @@
       "size": 173715,
       "prerelease": false,
       "sha256": "4ae40d3712f1f82bda6f11741d1511eb56f3a7e486797a41c0e67e3518931392"
+    },
+    {
+      "timestamp": 1790448315,
+      "version": "v2",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/VisionR1/TargetedHide/releases/download/v2/TargetedHide-v2.zip",
+      "changelog": "- **feat: implement MediaStore filtering to hide media across targeted apps (see https://github.com/VisionR1/TargetedHide/commit/b8f22f1fc81445c9e9601f5297c694dd3b10b068)**\r\n\r\n- **General Update (see https://github.com/VisionR1/TargetedHide/commit/83435326f8e6b3e1ce28e4560afac93f79ef33ed)**\r\n\r\n**NOTE:\r\nOn modern Android versions (Android 10+), gallery apps, messaging apps, and social media pickers do not look through your storage folders directly. Instead, they ask Android’s central media database (MediaStore) for photos, videos, and audio files.**\r\n\r\n**If a module only hides raw storage folders, photos can still show up in gallery apps as broken thumbnails, gray boxes, or lingering database entries.**\r\n\r\n**TargetedHide solves this by injecting a lightweight database filter directly into your targeted apps.**",
+      "size": 166149,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789137707,
+      "version": "v1",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/VisionR1/TargetedHide/releases/download/v1/TargetedHide-v1.zip",
+      "changelog": "## TargetedHide v1 — Initial Release\r\n\r\n* **Selective Hiding:** Hide files, folders, or packages from specific target apps while all other apps remain completely unaffected.\r\n* **True Invisibility:** Hidden items completely disappear from the target process as if they never existed.\r\n* **Package Hiding:** Write a package name (e.g., `com.example.app`) to hide it completely from the target app.\r\n* **Advanced Exclusions:** Use `!` to carve out exceptions, keeping specific files, subfolders, or packages visible inside hidden directories.\r\n* **Global & Per-App Config:** Apply a global hide list, or create custom configs for specific apps.\r\n",
+      "size": 162887,
+      "prerelease": false
     }
   ],
   "version": "v3",

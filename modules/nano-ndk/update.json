@@ -3,16 +3,15 @@
   "timestamp": 1798223219,
   "versions": [
     {
-      "timestamp": 1798223219,
-      "version": "9.4",
+      "timestamp": 1798226819,
+      "version": "9400",
       "versionCode": 9400,
       "zipUrl": "https://github.com/Magisk-Modules-Repo/nano-ndk/releases/download/9400/UPDATE-nano.Terminal.Editor.v9.4-signed.zip",
       "changelog": "- update to latest nano (9.4) [official source](https://cgit.git.savannah.gnu.org/cgit/nano.git/tree/?h=v9.4)",
       "size": 868296,
-      "prerelease": false,
-      "sha256": "ef14433e39c1c5ee550d11355a3f7305f81adb474aac907e19410af49c8621b0"
+      "prerelease": false
     }
   ],
-  "version": "9.4",
+  "version": "9400",
   "versionCode": 9400
 }

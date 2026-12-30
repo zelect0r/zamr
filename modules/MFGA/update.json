@@ -3,14 +3,292 @@
   "timestamp": 1797575133,
   "versions": [
     {
-      "timestamp": 1797575133,
+      "timestamp": 1797578733,
       "version": "17.1.2.12-18-alpha2",
       "versionCode": 1717180006,
-      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180006/MFGA-17.1.2.12-18-alpha2.1717180006.zip",
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180006/MFGA-SELFUSE-17.1.2.12-18-alpha2.1717180006.zip",
       "changelog": " 17.1.2.12-18-alpha2(1717180006)\r\n - 1.同步部分字体\r\n - 2.WebUI:新增主字体字重(粗细)修改，需 Android 12+\r\n - 3.优化重启后的屏蔽GMSF状态判断逻辑\r\n -------\r\n17.1.2.12-18-alpha2(1717180006)\r\n - 1.Synced fonts\r\n - 2.WebUI:Added primary font weight customization requires Android 12+\r\n - 3.Optimized post-reboot GMSF blocking status detection logic",
-      "size": 133050155,
-      "prerelease": false,
-      "sha256": "c4288266e523993742079383853194367f9b7230338568322d9177b5cd51cd36"
+      "size": 149583564,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796789001,
+      "version": "1717180005",
+      "versionCode": 1717180005,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180005/MFGA-SELFUSE-17.1.1.12-09-alpha.1717180005.zip",
+      "changelog": " 17.1.1.12-09-alpha(1717180005)\r\n - 1.Unicode18彩色Emoji的完整支持\r\n - 2.优化屏蔽GMS执行速度，新增恢复开关，新增重启重新执行\r\n - 3.修复屏蔽GMS可能出现应用闪退的问题(小概率可能还会触发)\r\n - 4.WebUI:屏蔽GMS状态开关记忆\r\n ------\r\n17.1.1.12-09-alpha(1717180005)\r\n - 1.Full support for Unicode 18 color emojis.\r\n - 2.Optimized GMS blocking performance, added a restore toggle, and added an option to reapply after reboot.\r\n - 3.Fixed an issue where blocking GMS could cause apps to crash (may still occur in rare cases).\r\n - 4.WebUI: Remember the GMS blocking toggle state.",
+      "size": 149565076,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788152707,
+      "version": "1717180003",
+      "versionCode": 1717180003,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180003/MFGA-SELFUSE-17.0.1.08-31-alpha2.1717180003.zip",
+      "changelog": "17.0.1.08-31-alpha2(1717180003)\r\n - 1.适配HyperOS4\r\n - 2.同步/新增部分字体，调整部分私用区符号颜色\r\n - 3*.新增Xposed版本MFGA覆盖一些内置了字体的应用\r\n - 4.增加了对部分Unicode18彩色Emoji的初步支持(早期预览版)\r\n```\r\n🛙🪋🪌🪍🫌🫝🫫🫹🫺\r\n```\r\n------\r\n17.0.1.08-31-alpha2(1717180003)\r\n - 1.Added support for HyperOS 4\r\n - 2.Synced/Added some fonts and adjusted the colors of some Private Use Area symbols\r\n - 3*.Added an Xposed version of MFGA to override fonts in some apps with built-in fonts\r\n - 4.Added preliminary support for some Unicode 18 colored emoji (early preview)\r\n```\r\n🛙🪋🪌🪍🫌🫝🫫🫹🫺\r\n```",
+      "size": 153978003,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782538698,
+      "version": "1717180001",
+      "versionCode": 1717180001,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1717180001/MFGA-SELFUSE-17.0.0.06-27-alpha.1717180001.zip",
+      "changelog": "17.0.0.06-27-alpha(1717180001)\r\n - 1.同步Roboto到3.0.16(SU)\r\n - 2.WebUI新增主字体上色，需支持COLRv0，Android10及以上\r\n - 3.调整主字体中部分组合类符号，修复缺失、在高安卓版本显示异常的情况\r\n ---------\r\n17.0.0.06-27-alpha(1717180001)\r\n - 1.Synchronized Roboto font to version 3.0.16(SU).\r\n - 2.Added main font colorization in WebUI; requires COLRv0 support, Android 10 and above\r\n - 3.Adjusted some composite symbols in the main font, fixing missing glyphs and display issues. on higher Android versions.\r\n ",
+      "size": 149945985,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776515088,
+      "version": "1635041502",
+      "versionCode": 1635041502,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1635041502/MFGA-SELFUSE-16.3.5.04-15-beta2.1635041502.zip",
+      "changelog": "16.3.5.04-15-beta2(1635041502)\r\n - 1.action.sh:修复WebUI模式下屏蔽GMS跳过暂停应用的问题\r\n - 2.WebUI:新增自动翻译、帮助界面；重命名图标标题clear为clean并优化图标大小；修复不统一的换行\r\n - 3.unicode_filter.sh、service.sh:加入自动翻译\r\n - 4.新增彩色图标字体MFGA.ttf（）\r\n - 5.fonts.xml:进一步提高兼容性\r\n --------\r\n16.3.5.04-15-beta2(1635041502)\r\n - 1.action.sh:Fixed the issue where GMS blocking skipped the pause application in WebUI mode.\r\n - 2.WebUI:Added automatic translation and help interface; renamed the icon title \"clear\" to \"clean\" and optimized the icon size; fixed inconsistent line breaks.\r\n - 3.unicode_filter.sh、service.sh:Added automatic translation.\r\n - 4.新增彩色图标字体MFGA.ttf（）\r\n - 5.fonts.xml:Further improved compatibility.",
+      "size": 149203326,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776249135,
+      "version": "1631041501",
+      "versionCode": 1631041501,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1631041501/MFGA-SELFUSE-16.3.1.04-15-beta.1631041501.zip",
+      "changelog": "16.3.1.04-15-beta(1631041501)\r\n - 1.unicode_filter.c:彻底修复区间跳跃和越界问题\r\n - 2.fonts.xml:适配红魔系统部分私用区符号调用\r\n - 3.Private-UseTest.ttf:适配部分Nerd图标符号\r\n - 4.同步DisableMiOverlay v1.0.6，修复Flutter 天气/相册崩溃、可变字体能力丧失问题\r\n--------\r\n16.3.1.04-15-beta(1631041501)\r\n - 1.unicode_filter.c:Completely fixed interval jumping and out-of-bounds issues.\r\n - 2.fonts.xml:Adapted symbol calls for certain Private Use Areas (PUA) in RedMagic OS.\r\n - 3.Private-UseTest.ttf:Adapted support for certain Nerd Font icons/symbols.\r\n - 4.Sync with DisableMiOverlay v1.0.6: Fixed crashes in Flutter-based apps (Weather/Gallery) and resolved the loss of variable font capabilities.",
+      "size": 149150122,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774270638,
+      "version": "1625032306",
+      "versionCode": 1625032306,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1625032306/MFGA-SELFUSE-16.2.5.03-23-alpha6.1625032306.zip",
+      "changelog": "16.2.5.03-23-alpha6(1625032306)\r\n - 1.fonts.xml:初步适配Android 17 Beta\r\n - 2.适配Unicode18除Seal分区外其他分区新增的所有符号@Losketch\r\n```\r\n𒑯𒑵𒑶𒑷𒑸𒑹𒑺𒑻𒑼𒑽𒑾𒑿\r\n𝽔𝽕𝽎𝼻𝼼𝼽𝼾𝼿𝽀𝽁𝽂𝽃𝽄𝽅𝽆𝽇𝽈𝽉𝽑𝽊𝽒𝽋𝽓𝽌𝽖𝽏𝽘𝽠𝽙𝽡𝽚𝽢𝽛𝽣𝽜𝽤𝽝𝽥𝽞𝽟𝽍\r\n𘸻𘸯𘸦𘸡𘸗𘸚𘸕𘸋𘸁𘸂𘸀\r\n𐻉𐻊𐻋𐻌𐻍𐻎𐻏𐻙𐻚𐻛𐻜𐻝𐻞𐻟𐻠𐻡𐻢𐻣𐻤𐻥𐻦𐻧𐻨𐻩𐻪𐻫𐻬𐻭𐻮𐻰𐻱𐻲𐻳𐻴𐻵𐻶𐻷𐻸𐻹\r\n🪋🪌🪍🫌🫝🫫🫹🫺\r\n⹠⹡⹢⹣꟢꟝\r\n₏𐥚𐥛𐥜\r\n```\r\n - 3.ZUno-Number.ttf:优化整体轮廓、清晰度，PUA小方块继续下移与底边对齐，直接绘制不再依赖符号\r\n - 4.LICENSES.md:调整一处说明\r\n - 5.customize.sh:正确处理保留GoogleSans*.ttf的特殊情况\r\n ------\r\n16.2.5.03-23-alpha6(1625032306)\r\n - 1.fonts.xml: Preliminary adaptation for Android 17 Beta\r\n - 2.Adapted all newly added Unicode 18 characters (except the Seal block) @Losketch\r\n```\r\n𒑯𒑵𒑶𒑷𒑸𒑹𒑺𒑻𒑼𒑽𒑾𒑿\r\n𝽔𝽕𝽎𝼻𝼼𝼽𝼾𝼿𝽀𝽁𝽂𝽃𝽄𝽅𝽆𝽇𝽈𝽉𝽑𝽊𝽒𝽋𝽓𝽌𝽖𝽏𝽘𝽠𝽙𝽡𝽚𝽢𝽛𝽣𝽜𝽤𝽝𝽥𝽞𝽟𝽍\r\n𘸻𘸯𘸦𘸡𘸗𘸚𘸕𘸋𘸁𘸂𘸀\r\n𐻉𐻊𐻋𐻌𐻍𐻎𐻏𐻙𐻚𐻛𐻜𐻝𐻞𐻟𐻠𐻡𐻢𐻣𐻤𐻥𐻦𐻧𐻨𐻩𐻪𐻫𐻬𐻭𐻮𐻰𐻱𐻲𐻳𐻴𐻵𐻶𐻷𐻸𐻹\r\n🪋🪌🪍🫌🫝🫫🫹🫺\r\n⹠⹡⹢⹣꟢꟝\r\n₏𐥚𐥛𐥜\r\n```\r\n - 3.ZUno-Number.ttf: Optimized overall outlines and clarity; PUA small squares are further lowered and aligned with the baseline; now rendered directly instead of relying on symbols\r\n - 4.LICENSES.md: Adjusted one description\r\n - 5.customize.sh: Properly handles the special case of preserving GoogleSans*.ttf",
+      "size": 149132023,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773975644,
+      "version": "1623032005",
+      "versionCode": 1623032005,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1623032005/MFGA-SELFUSE-16.2.3.03-20-alpha5.1623032005.zip",
+      "changelog": "16.2.3.03-20-alpha5(1623032005)\r\n - 1.移除一些非OFL许可字体\r\n - 2.新增ZUno-Number.ttf用于显示format4所有被删除、未启用的符号Unicode编码(私用区未启用右下角将有一个黑色方框)\r\n```\r\n被删除的 无-->⺚\r\n私用区的 \r\n```\r\n------\r\n16.2.3.03-20-alpha5(1623032005)\r\n - 1.Removed some non-OFL licensed fonts\r\n - 2.Added ZUno-Number.ttf to display Unicode code points of all deleted or disabled symbols in format4 (for private use areas, if not enabled, a black square will appear at the bottom-right)\r\n```\r\nDeleted 无-->⺚\r\nPrivate Use \r\n```",
+      "size": 148843195,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773541891,
+      "version": "1622031503",
+      "versionCode": 1622031503,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1622031503/MFGA-16.2.2.03-15-alpha3.1622031503.zip",
+      "changelog": "16.2.2.03-15-alpha3(1622031503)\r\n - 1.适配Unicode18.0 Miscellaneous Symbols and Arrows Extended分区符号(U+1DB00..U+1DB1C)\r\n```\r\n𝬀𝬁𝬂𝬃𝬄𝬅𝬆𝬇𝬈𝬉𝬊𝬋𝬌𝬍𝬎𝬏𝬐𝬑𝬒𝬓𝬔𝬕𝬖𝬗𝬘𝬙𝬚𝬛𝬜\r\n```\r\n - 2.适配Unicode18.0部分散装符号比如几何形状扩展、杂类符号补充分区\r\n```\r\n几何形状扩展:\r\n🟱🟲🟳🟴🟵🟶🟷🟸🟹🟺🟻🟼🟽🟾🟿\r\n杂类符号补充:\r\n𜻒𜻓𜻔𜻝𜻞𜻟𜻱𜻲𜻳𜻴𜻵𜻶𜻷𜻸𜻹𜻺𜻻𜻼𜻽\r\n```\r\n - 3.主字体同步、修复主分支同步问题、优化部分逻辑\r\n-------\r\n16.2.2.03-15-alpha3(1622031503)\r\n - 1.Added support for symbols in the Unicode 18.0 Miscellaneous Symbols and Arrows Extended block (U+1DB00..U+1DB1C).\r\n```\r\n𝬀𝬁𝬂𝬃𝬄𝬅𝬆𝬇𝬈𝬉𝬊𝬋𝬌𝬍𝬎𝬏𝬐𝬑𝬒𝬓𝬔𝬕𝬖𝬗𝬘𝬙𝬚𝬛𝬜\r\n```\r\n - 2.Added support for some Unicode 18.0 scattered symbols, such as those in the Geometric Shapes Extended、Miscellaneous Symbols Supplement block.\r\n```\r\nGeometric Shapes Extended:\r\n🟱🟲🟳🟴🟵🟶🟷🟸🟹🟺🟻🟼🟽🟾🟿\r\nMiscellaneous Symbols Supplement:\r\n𜻒𜻓𜻔𜻝𜻞𜻟𜻱𜻲𜻳𜻴𜻵𜻶𜻷𜻸𜻹𜻺𜻻𜻼𜻽\r\n```\r\n - 3.Synced the main font, fixed issues with main branch synchronization, and optimized some logic.",
+      "size": 128096092,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772368156,
+      "version": "1621030102",
+      "versionCode": 1621030102,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1621030102/MFGA-SELFUSE-16.2.1.03-01-alpha2.1621030102.zip",
+      "changelog": "16.2.1.03-01-alpha2(1621030102)\r\n - 1.WebUI新增允许屏蔽字体区间，除区间外的部分将继续生效\r\n```\r\n\r\n1.\r\n输入单个字体文件\r\n点击屏蔽/恢复，重启生效\r\n例:BraillePatterns.ttf\r\n2.\r\n输入单个字体文件+逗号[英]+括号[英](括号内填写Unicode编码)\r\n点击屏蔽/恢复，立即生效，fallback字体需重启生效\r\n例:BraillePatterns.ttf,(U+2800-U+28FF)\r\n3*.\r\n输入单个字体文件+逗号[英]+括号[英](括号内填写Unicode编码、区间之间用分号[英]隔开)\r\n例:Private-UseTest.ttf,(U+F002B-U+F003B;U+F0038-U+F003F)\r\n\r\n```\r\n - 2.支持WebUI屏蔽GMS字体，用于解决音量键无效的情况\r\n - 3.新定义U+E111为一加符号(非官方)\r\n -----\r\n16.2.1.03-01-alpha2(1621030102)\r\n - 1.WebUI now allows blocking specific font Unicode ranges. Glyphs outside the specified ranges will remain effective.\r\n```\r\n\r\n1.\r\nEnter a single font file.\r\nClick Disable/Restore. Takes effect after reboot.\r\nep:BraillePatterns.ttf\r\n2.\r\nEnter a single font file + comma + parentheses (Unicode range inside the parentheses).\r\nClick Disable/Restore. Takes effect immediately. Fallback fonts require a reboot.\r\nep: BraillePatterns.ttf,(U+2800-U+28FF)\r\n3*.\r\nEnter a single font file + comma + parentheses (Unicode ranges inside the parentheses, separated by semicolons).\r\nExample: Private-UseTest.ttf,(U+F002B-U+F003B;U+F0038-U+F003F)\r\n\r\n```\r\n - 2.Added support for blocking GMS fonts in WebUI, which can resolve cases where volume buttons become ineffective.\r\n - 3.Newly define U+E111 as a OnePlus symbol (unofficial).\r\n ",
+      "size": 150364316,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772168898,
+      "version": "1611022601",
+      "versionCode": 1611022601,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1611022601/MFGA-SELFUSE-16.1.1.02-26-alpha1.1611022601.zip",
+      "changelog": "16.1.1.02-26-alpha1(1611022601)\r\n - 1.customize.sh:优化处理管理器版本逻辑，修复可能因为残留导致的误判\r\n - 2.customize.sh:非小米设备且product中未找到.xml时不再空挂载product分区\r\n - 3.重新加回NotoUnicode.otf，用于处理低安卓版本Noto系列字体版本过低导致的缺失问题\r\n - 4.新增NotoSansPro.otf，使大部分Noto系列字体保持最新；同时接入remove_emoji_overlap功能，解决部分符号组合显示冲突\r\n - 5.删除原先内置的所有Noto*-VF字体\r\n - 6.优化weiui缩放和按钮\r\n ------\r\n16.1.1.02-26-alpha1(1611022601)\r\n - 1.customize.sh: Optimized the logic for handling manager versions and fixed potential misjudgments caused by leftover files.\r\n - 2.customize.sh: On non-Xiaomi devices, the product partition will no longer be mounted empty if no .xml is found in the product directory.\r\n - 3.Re-added NotoUnicode.otf to fix missing font issues caused by outdated Noto series fonts on lower Android versions.\r\n - 4.Added NotoSansPro.otf to keep most Noto series fonts up to date; also integrated the remove_emoji_overlap feature to resolve display conflicts for certain symbol combinations.\r\n - 5.Removed all previously built-in Noto-VF* fonts.\r\n - 6.Optimized weiui scaling and buttons.",
+      "size": 150345510,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771908479,
+      "version": "1610022306",
+      "versionCode": 1610022306,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1610022306/MFGA-SELFUSE-16.1.0.02-23-fix6.1610022306.zip",
+      "changelog": "16.1.0.02-23-fix6(1610022306)\r\n - 1.search_dirs.sh:新增撤销功能，你可以在模块根目录添加一个font*.xml并在fonts_list.yaml的reverse下方添加font*.xml，作为同名系统字体配置的新复制源而非全部使用模块根目录的fonts.xml\r\n - 2.search_dirs.sh:优化关闭功能，在任意- font*.xml前加上#则此行不处理\r\n - 3.customize.sh:优化小米设备的判断，根据ro.mi.os.version.name或ro.miui.ui.version.name是否存在决定是否处理\r\n - 4.适配Unicode18.0 Archaic Cuneiform Numerals分区符号(U+12550..U+1268F)\r\n```\r\n𒕐𒕑𒕒𒕓𒕔𒕕𒕖𒕗𒕘𒕙𒕚𒕛𒕜𒕝𒕞𒕟𒕠𒕡𒕢𒕣𒕤𒕥𒕦𒕧𒕨𒕩𒕪𒕫𒕬𒕭𒕮𒕯𒕰𒕱𒕲𒕳𒕴𒕵𒕶𒕷𒕸𒕹𒕺𒕻𒕼𒕽𒕾𒕿𒖀𒖁𒖂𒖃𒖄𒖅𒖆𒖇𒖈𒖉𒖊𒖋𒖌𒖍𒖎𒖏𒖐𒖑𒖒𒖓𒖔𒖕𒖖𒖗𒖘𒖙𒖚𒖛𒖜𒖝𒖞𒖟𒖠𒖡𒖢𒖣𒖤𒖥𒖦𒖧𒖨𒖩𒖪𒖫𒖬𒖭𒖮𒖯𒖰𒖱𒖲𒖳𒖴𒖵𒖶𒖷𒖸𒖹𒖺𒖻𒖼𒖽𒖾𒖿𒗀𒗁𒗂𒗃𒗄𒗅𒗆𒗇𒗈𒗉𒗊𒗋𒗌𒗍𒗎𒗏𒗐𒗑𒗒𒗓𒗔𒗕𒗖𒗗𒗘𒗙𒗚𒗛𒗜𒗝𒗞𒗟𒗠𒗡𒗢𒗣𒗤𒗥𒗦𒗧𒗨𒗩𒗪𒗫𒗬𒗭𒗮𒗯𒗰𒗱𒗲𒗳𒗴𒗵𒗶𒗷𒗸𒗹𒗺𒗻𒗼𒗽𒗾𒗿𒘀𒘁𒘂𒘃𒘄𒘅𒘆𒘇𒘈𒘉𒘊𒘋𒘌𒘍𒘎𒘏𒘐𒘑𒘒𒘓𒘔𒘕𒘖𒘗𒘘𒘙𒘚𒘛𒘜𒘝𒘞𒘟𒘠𒘡\r\n```\r\n - 5.优化Unicode18.0 Musical Symbols Supplement分区的部分符号\r\n - 6.更新UnicodiaFunky到3.1.0\r\n ---------\r\n16.1.0.02-23-fix6(1610022306)\r\n - 1.search_dirs.sh: Added an undo feature. You can place a font*.xml in the module root directory and add font*.xml under reverse in fonts_list.yaml as a new copy source for system fonts with the same name, instead of always using the module root fonts.xml.\r\n - 2.search_dirs.sh: Optimized the disable function. Adding # before any font*.xml line will skip processing that line.\r\n - 3.customize.sh: Improved Xiaomi device detection. Whether ro.mi.os.version.name or ro.miui.ui.version.name exists determines if processing is done.\r\n - 4.Adapted to Unicode 18.0 Archaic Cuneiform Numerals block symbols (U+12550..U+1268F):\r\n```\r\n𒕐𒕑𒕒𒕓𒕔𒕕𒕖𒕗𒕘𒕙𒕚𒕛𒕜𒕝𒕞𒕟𒕠𒕡𒕢𒕣𒕤𒕥𒕦𒕧𒕨𒕩𒕪𒕫𒕬𒕭𒕮𒕯𒕰𒕱𒕲𒕳𒕴𒕵𒕶𒕷𒕸𒕹𒕺𒕻𒕼𒕽𒕾𒕿𒖀𒖁𒖂𒖃𒖄𒖅𒖆𒖇𒖈𒖉𒖊𒖋𒖌𒖍𒖎𒖏𒖐𒖑𒖒𒖓𒖔𒖕𒖖𒖗𒖘𒖙𒖚𒖛𒖜𒖝𒖞𒖟𒖠𒖡𒖢𒖣𒖤𒖥𒖦𒖧𒖨𒖩𒖪𒖫𒖬𒖭𒖮𒖯𒖰𒖱𒖲𒖳𒖴𒖵𒖶𒖷𒖸𒖹𒖺𒖻𒖼𒖽𒖾𒖿𒗀𒗁𒗂𒗃𒗄𒗅𒗆𒗇𒗈𒗉𒗊𒗋𒗌𒗍𒗎𒗏𒗐𒗑𒗒𒗓𒗔𒗕𒗖𒗗𒗘𒗙𒗚𒗛𒗜𒗝𒗞𒗟𒗠𒗡𒗢𒗣𒗤𒗥𒗦𒗧𒗨𒗩𒗪𒗫𒗬𒗭𒗮𒗯𒗰𒗱𒗲𒗳𒗴𒗵𒗶𒗷𒗸𒗹𒗺𒗻𒗼𒗽𒗾𒗿𒘀𒘁𒘂𒘃𒘄𒘅𒘆𒘇𒘈𒘉𒘊𒘋𒘌𒘍𒘎𒘏𒘐𒘑𒘒𒘓𒘔𒘕𒘖𒘗𒘘𒘙𒘚𒘛𒘜𒘝𒘞𒘟𒘠𒘡\r\n```\r\n - 5.Optimized some symbols in the Unicode 18.0 Musical Symbols Supplement block.\r\n - 6.Updated UnicodiaFunky to version 3.1.0.",
+      "size": 148709564,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769131473,
+      "version": "1610012303",
+      "versionCode": 1610012303,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1610012303/MFGA-SELFUSE-16.1.0.01-23-fix3.1610012303.zip",
+      "changelog": "16.1.0.01-23-fix3(1610012303)\r\n - 1.lang.sh:适配更多场景，改为符合BCP 47的新识别写法\r\n - 2.search_dirs.sh:新增黑白名单功能，由模块根目录fonts_list.yaml控制\r\n ------\r\n16.1.0.01-23-fix3(1610012303)\r\n - 1.lang.sh: Adapted for more scenarios; switched to a new recognition format compliant with BCP 47.\r\n - 2.search_dirs.sh: Added whitelist/blacklist support, controlled by fonts_list.yaml in the module root directory.",
+      "size": 148635691,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768979912,
+      "version": "1609012102",
+      "versionCode": 1609012102,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1609012102/MFGA-SELFUSE-16.0.9.01-21-fix.1609012102.zip",
+      "changelog": "16.0.9.01-21-fix(1609012102)\r\n - 1.customize.sh:调整version_check检查逻辑及缩进，避免可能存在的误判及unknown operand\r\n - 2.customize.sh:修复检查安卓版本替换表情字体的逻辑在上一版本中被误删导致无法正确处理的问题\r\n - 3.action.sh:音量上下开启屏蔽gms字体逻辑对换，现在音量下是开始\r\n - 4.lang.sh:优化识别翻译语言方式\r\n - 5.新增日文、俄文翻译\r\n ------\r\n16.0.9.01-21-fix(1609012102)\r\n - 1.customize.sh: Adjusted the version_check logic and indentation to avoid potential misjudgments and unknown operand errors.\r\n - 2.customize.sh: Fixed an issue where the logic for checking the Android version to replace emoji fonts was accidentally removed in the previous release, causing incorrect handling.\r\n - 3.action.sh: Swapped the volume key behavior for enabling GMS font blocking — Volume Down now starts the process.\r\n - 4.lang.sh: Optimized the method for detecting the translation language.\r\n - 5.Added Japanese and Russian translations.",
+      "size": 148634592,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768911691,
+      "version": "1607012009",
+      "versionCode": 1607012009,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1607012009/MFGA-SELFUSE-16.0.7.01-20-beta9.1607012009.zip",
+      "changelog": " 16.0.7.01-20-beta9(1607012009)\r\n - 1.第一版本更新maple-font到7.9\r\n - 2.移除所有原先模块直接内置的font*.xml，现仅保留模块根目录的fonts.xml作为复制源，通过调用search_dirs.sh搜索字体配置文件绝对路径和文件名进行复制\r\n - 3.action.sh、customize.sh、search_dirs.sh的翻译改调用lang/lang.sh\r\n ---------\r\n 16.0.7.01-20-beta9(1607012009)\r\n - 1.Initial release updating maple-font to v7.9\r\n - 2.Removed all previously built-in font*.xml files from the module. Only fonts.xml in the module root is now kept as the copy source. Font configuration files are discovered via search_dirs.sh, which searches for their absolute paths and filenames before copying.\r\n - 3.Translations in action.sh, customize.sh, and search_dirs.sh are now handled by calling lang/lang.sh",
+      "size": 148629990,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768813162,
+      "version": "1606011907",
+      "versionCode": 1606011907,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1606011907/MFGA-SELFUSE-16.0.6.01-19-beta7.1606011907.zip",
+      "changelog": "16.0.6.01-19-beta7(1606011907)\r\n - 1.service.sh:强制将com.qidian.QDReader、com.dragon.read数据目录下的字体文件权限改为000以达到覆盖效果，还原请改为600\r\n - 2.更新DisableMiFontOverlay到1.5\r\n - 3.更新部分主字体\r\n ---------\r\n16.0.6.01-19-beta7(1606011907)\r\n - 1.service.sh: Forcibly changes the permissions of font files under the data directories of com.qidian.QDReader and com.dragon.read to 000 to achieve the override effect.\r\n - 2.Updated DisableMiFontOverlay to v1.5.\r\n - 3.Updated some primary fonts.",
+      "size": 148735892,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764554265,
+      "version": "1605102305",
+      "versionCode": 1605102305,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1605102305/MFGA-SELFUSE-16.0.5.10-23-beta5.1605102305.zip",
+      "changelog": "16.0.5.10-23-beta5(1605102305)\r\n - 1.修复Unknown-symbol-supplementRegular.ttf显示部分U+2600...U+27BF字符异常\r\n - 2.将Unicode17-new.ttf部分非Unicode17.0正式版公布字符移动到Unicode18-new.ttf\r\n ------\r\n16.0.5.10-23-beta5(1605102305)\r\n - 1.Fixed an issue where some characters in the range U+2600…U+27BF were displayed incorrectly in Unknown-symbol-supplementRegular.ttf\r\n - 2.Moved certain characters that are not part of the official Unicode 17.0 release from Unicode17-new.ttf to Unicode18-new.ttf",
+      "size": 148717171,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758966233,
+      "version": "1603092703",
+      "versionCode": 1603092703,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1603092703/MFGA-SELFUSE-16.0.3.09-27-beta3.1603092703.zip",
+      "changelog": "16.0.3.09-27-beta3(1603092703)\r\n - 1.修复鸿蒙5-私用区拓展A缺失的两个符号\r\n```\r\n U+F0AFE(󰫾)、U+F0ADD(󰫝)\r\n```\r\n - 2.优化webui-新增执行结果、字体目录字体预览,高亮部分提示,修复无法放大的问题\r\n - 3.重写README-en.md\r\n -------\r\n16.0.3.09-27-beta3 (1603092703)\r\n - 1.Fixed the two missing symbols in HarmonyOS 5 private area extension A\r\n```\r\nU+F0AFE(󰫾), U+F0ADD(󰫝)\r\n```\r\n - 2.Optimized WebUI – added execution results, font previews in the font directory, highlighted section hints, and fixed the zooming issue\r\n - 3.Rewrote README-en.md",
+      "size": 148711624,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758197023,
+      "version": "1602091802",
+      "versionCode": 1602091802,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1602091802/MFGA-SELFUSE-16.0.2.09-18-beta2.1602091802.zip",
+      "changelog": "16.0.2.09-18-beta2(1602091802)\r\n - 1.补全西夏文字部首补充分区、西夏文字补充分区缺失字符\r\n - 2.更新部分字体到最新(包括NotoColorEmoji更新到U17)\r\n - 3.优化中文README.md的排版\r\n - 4.从Unicode17-new移除U+1F6D8\r\n --------\r\n16.0.2.09-18-beta2(1602091802)\r\n- 1.Completed the missing characters in the Tangut Radicals Supplement block and the Tangut Supplement block.\r\n- 2.Updated some fonts to the latest version (including updating NotoColorEmoji to Unicode 17).\r\n- 3.Optimized the formatting of the Chinese README.md.\r\n- 4.Removed U+1F6D8 from Unicode17-new.",
+      "size": 148710712,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757946773,
+      "version": "1601091501",
+      "versionCode": 1601091501,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1601091501/MFGA-SELFUSE-16.0.1.09-15-beta1.1601091501.zip",
+      "changelog": "16.0.1.09-15-beta1(1601091501)\r\n - 1.加入webui,新功能:屏蔽单个字体(ttf、otf、ttc).禁止对主字体进行屏蔽操作,字体必须是模块路径中的\r\n - 2.采用新的方法去重,彻底解决NotoColorEmoji.ttf与Symbola-13.otf、Unknown-symbol-supplementRegular.ttf产生冲突导致部分符号组合显示异常\r\n - 3.适配Android9-11,同时解决在安卓版本小于10时系统无法识别COLRv1导致的NotoColorEmoji.ttf无效\r\n - 4.适配Android16\r\n------\r\n16.0.1.09-15-beta1 (1601091501)\r\n- 1.Added WebUI. New feature: block individual fonts (.ttf, .otf, .ttc). Blocking the main system font is not allowed; the font must come from the module path.\r\n- 2.Adopted a new deduplication method to completely fix conflicts between NotoColorEmoji.ttf and Symbola-13.otf / Unknown-symbol-supplementRegular.ttf that caused abnormal rendering of some symbol combinations.\r\n- 3.Adapted for Android 9–11, and resolved the issue where systems below Android 10 could not recognize COLRv1, which made NotoColorEmoji.ttf ineffective.\r\n- 4.Adapted for Android 16.",
+      "size": 147307326,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756033244,
+      "version": "1592082400",
+      "versionCode": 1592082400,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1592082400/MFGA-SELFUSE-15.9.2.08-24.1592082400.zip",
+      "changelog": "15.9.2.08-24(1592082400)\r\n - 1.更新主字体及部分副字体\r\n - 2.修复部分符号再次缺失\r\n - 3.适配鸿蒙5新增的已知所有符号3000个左右,均在私用区拓展A\r\n -------\r\n15.9.2.08-24(1592082400)\r\n- 1.Updated the main font and some secondary fonts\r\n- 2.Fixed the issue of some symbols missing again\r\n- 3.Adapted to approximately 3,000 new symbols added in HarmonyOS 5, all of which are in the U + F0000 Supplementary Private Use Area - A ",
+      "size": 137385101,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751006414,
+      "version": "1591062700",
+      "versionCode": 1591062700,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1591062700/MFGA-SELFUSE-15.9.1.06-27.1591062700.zip",
+      "changelog": "15.9.1.06-27(1591062700)\r\n - 1.修复一些符号的与标点符号混用问题\r\n - 2.修复两个主字体重要组合附加符号缺失\r\n - 3.修复表情符号和旧意大利两个分区缺失了5个符号(U+1032D..1032F、U+1F547..1F548)\r\n ```\r\n 𐌭𐌮𐌯🕇🕈\r\n ```\r\n-----\r\n15.9.1.06-27(1591062700)\r\n- 1.Fixed issues with mixing certain symbols and punctuation marks\r\n- 2.Fixed missing important combining marks in two primary fonts\r\n- 3.Fixed 5 missing characters in the Emoji and Old Italic blocks (U+1032D..1032F, U+1F547..1F548)\r\n```\r\n𐌭𐌮𐌯🕇🕈\r\n```",
+      "size": 117114459,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748758822,
+      "version": "1590060101",
+      "versionCode": 1590060101,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1590060101/MFGA-SELFUSE-15.9.0.06-01-RCTEST.1590060101.zip",
+      "changelog": "15.9.0.06-01-RCTEST(1590060101)\r\n - 1.删除Unknown-symbol-supplementRegular.ttf中部分冲突字符\r\n - 2.移除NazoMin+-Regular.otf\r\n - 3.字体配置文件升级至Android15->部分字体已经重新命名、少量字体后缀更改、加入DroidSansMono.ttf\r\n - 4.修复U+0B67、U+2364、U+20DD组合符号在部分场景不可见的问题\r\n ```\r\n ୧⍤⃝\r\n ```\r\n - 5.主字体改为ttf后缀、直接使用数字代表字重\r\n - 6.部分NotoSans字体后缀由-Medium改成-VF与Android15原生保持一致直接覆盖,阻止Android15可能的字体调用打架和重复问题\r\n ---------\r\n15.9.0.06-01-RCTEST(1590060101)\r\n - 1.删除Unknown-symbol-supplementRegular.ttf中部分冲突字符\r\n - 2.移除NazoMin+-Regular.otf\r\n - 3.字体配置文件升级至Android15->部分字体已经重新命名、少量字体后缀更改、加入DroidSansMono.ttf\r\n - 4.修复U+0B67、U+2364、U+20DD组合符号在部分场景不可见的问题\r\n ```\r\n ୧⍤⃝\r\n ```\r\n - 5.主字体改为ttf后缀、直接使用数字代表字重\r\n - 6.部分NotoSans字体后缀由-Medium改成-VF与Android15原生保持一致直接覆盖,阻止Android15可能的字体调用打架和重复问题",
+      "size": 117041350,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748332580,
+      "version": "1585052713",
+      "versionCode": 1585052713,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1585052713/MFGA-SELFUSE-15.8.5.05-27-beta13.1585052713.zip",
+      "changelog": "15.8.5.05-27-beta13(1585052713)\r\n - 1.更新UnicodiaFunky.ttf到最新版本,修复Unicode17.0中的U+20C1`⃁`显示问题\r\n - 2.通过删除Symbola-13.otf中的所有相关标点符号解决部分表情符号+标点后标点不可见显示为空格的问题。这个操作不会对主字体产生影响,因为显示Emoji的更多是在调用NotoColorEmoji而Symbola-13.otf是作为补充作用,大约有200个符号需要通过Symbola-13.otf显示,如果仍然有问题后面再处理吧（\r\n -------\r\n15.8.5.05-27-beta13(1585052713)\r\n- 1.Updated UnicodiaFunky.ttf to the latest version to fix the display issue of U+20C1`⃁`in Unicode 17.0.\r\n- 2.Resolved the issue where punctuation marks following certain emoji would appear as invisible spaces by removing all related punctuation symbols from Symbola-13.otf. This operation does not affect the main font, as emoji display primarily relies on NotoColorEmoji, and Symbola-13.otf only serves as a supplement. Around 200 symbols still rely on Symbola-13.otf for display. If further issues arise, they will be addressed later.",
+      "size": 114565122,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747309279,
+      "version": "1584051512",
+      "versionCode": 1584051512,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1584051512/MFGA-15.8.4.05-15-beta12.1584051512.zip",
+      "changelog": "15.8.4.05-15-beta12(1584051512)\r\n - 1.修复Flyme12无法使用的问题\r\n---------\r\n15.8.4.05-15-beta12(1584051512)\r\n- 1.Fix the issue that Flyme12 cannot be used",
+      "size": 112868113,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746851236,
+      "version": "1583051011",
+      "versionCode": 1583051011,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1583051011/MFGA-SELFUSE-15.8.3.05-10-beta11.1583051011.zip",
+      "changelog": "15.8.3.05-10-beta11(1583051011)\r\n - 1.修复三个ttf可能存在的调用错误（SELFUSE没这个问题）\r\n - 2.更新Maplemono至7.2、Iosevka至33.2.2\r\n - 3.移除NotoSansSymbols2.ttf\r\n  \r\n -------\r\n15.8.3.05-10-beta11(1583051011)\r\n- 1.Fixed possible call errors of three ttf (SELFUSE does not have this problem)\r\n- 2.Update Maplemono to 7.2, Iosevka to 33.2.2\r\n- 3.Remove NotoSansSymbols2.ttf",
+      "size": 114553885,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746330990,
+      "version": "1582050410",
+      "versionCode": 1582050410,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1582050410/MFGA-SELFUSE-15.8.2.05-04-beta10.1582050410.zip",
+      "changelog": "15.8.2.05-04-beta10(1582050410)\r\n - 1.更新Plangotic到2.9.5777,删除冲突部分,新增以下在拓展E区的部分汉字\r\n ```\r\n 𫜿𬺢𬺣𬺤𬺥𬺦𬺧𬺨𬺩𬺪𬺫𬺬𬺭\r\n ```\r\n - 2.修复Unicode16-new.ttf中也有一些奇怪的空格显示问题\r\n - 3.对标Unicode17 阿拉伯变体A分区(Arabic Presentation Forms-A)新增25个符号(U+FBC3..U+FBD2、U+FD90、U+FD91、U+FDC8..U+FDCE)\r\n ```\r\n ﷈﷉﷊﷋﷌﷍﷎﶑﶐﯃﯄﯅﯆﯇﯈﯉﯊﯋﯌﯍﯎﯏﯐﯑﯒\r\n ```\r\n-------\r\n15.8.2.05-04-beta10(1582050410)\r\n- 1.Update Plangotic to 2.9.5777, delete the conflicting parts, and add the following Chinese characters in the extended E area\r\n```\r\n𫜿𬺢𬺣𬺤𬺥𬺦𬺧𬺨𬺩𬺪𬺫𬺬𬺭\r\n```\r\n- 2.Fix some strange space display issues in Unicode16-new.ttf\r\n- 3.Benchmark Unicode17 Arabic Presentation Forms-A 25 new symbols(U+FBC3..U+FBD2、U+FD90、U+FD91、U+FDC8..U+FDCE)\r\n```\r\n﷈﷉﷊﷋﷌﷍﷎﶑﶐﯃﯄﯅﯆﯇﯈﯉﯊﯋﯌﯍﯎﯏﯐﯑﯒\r\n```\r\n",
+      "size": 115674818,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745043218,
+      "version": "1581041909",
+      "versionCode": 1581041909,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1581041909/MFGA-SELFUSE-15.8.1.04-19-beta9.1581041909.zip",
+      "changelog": "15.8.1.04-19-beta9(1581041909)\r\n - 1.修复font.xml一个缩进错误导致的优先级错误\r\n - 2.删除font.xml多余的一部分并重命名部分ttf\r\n - 3.新增ZUno-Number.ttf用于显示U+FFEF(不包括私用区)之前的所有被删除、未启用的符号Unicode编码,类似于unifont共1100个符号左右\r\n ```\r\n 比如被移除的 无-->⺚\r\n ```\r\n15.8.1.04-19-beta9 (1581041909)\r\n- 1.Fixed a priority issue caused by an indentation error in font.xml\r\n- 2.Removed redundant parts of font.xml and renamed some .ttf files\r\n- 3.Added ZUno-Number.ttf to display all deleted or disabled Unicode symbols before U+FFEF (excluding the Private Use Area), similar to unifont, covering around 1100 symbols\r\n```\r\nFor example, the removed 无 --> ⺚\r\n```\r\n![Screenshot_2025-04-19-13-58-53-11_c6d2f5838c1fca5283099d09ba458d93](https://github.com/user-attachments/assets/220e46c4-a9f5-4d79-a02f-5930d5082d86)",
+      "size": 115710710,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744896106,
+      "version": "1580041708",
+      "versionCode": 1580041708,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1580041708/MFGA-SELFUSE-15.8.0.04-17-beta8.1580041708.zip",
+      "changelog": "15.8.0.04-17-beta8(1580041708)\r\n - 1.Private-UseTest.ttf:新增一些PUA符号支持(U+E880...U+E887、U+E890...U+E895、U+E898...U+E89C、U+E8A0...U+E8B7)共41个符号\r\n ```\r\n \r\n ```\r\n-----------\r\n15.8.0.04-17-beta8(1580041708)\r\n- 1.Private-UseTest.ttf: Added some PUA symbol support (U+E880...U+E887, U+E890...U+E895, U+E898...U+E89C, U+E8A0...U+E8B7), a total of 41 symbols\r\n```\r\n\r\n```",
+      "size": 115675558,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743394483,
+      "version": "1579033007",
+      "versionCode": 1579033007,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1579033007/MFGA-15.7.9.03-30-beta7.1579033007.zip",
+      "changelog": "15.7.9.03-30-beta7(1579033007)\r\n - 1.删除PlangothicP2的中的U+A7F2...U+A7F4(Unicode14),使其和Unicode17中新增符号U+A7F1对齐\r\n ```\r\n ꟱ꟲꟳꟴ\r\n ```\r\n - 2.action.sh:开始时立即强制停止Chrome、Gmail应用,修复可能存在的`打不开应用重启恢复`的问题\r\n - 3.action.sh:优化部分中英翻译\r\n -------\r\n15.7.9.03-30-beta7(1579033007)\r\n- 1.Removed U+A7F2...U+A7F4 (Unicode14) from PlangothicP2 to align it with the newly added symbol U+A7F1 in Unicode17.\r\n```\r\n꟱ꟲꟳꟴ\r\n```\r\n- 2.action.sh: Force close Chrome and Gmail apps immediately at the start to fix the potential issue of \"app not opening and restarting\".\r\n- 3.action.sh: Optimized some Chinese and English translations.\r\n ",
+      "size": 113824569,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743300107,
+      "version": "1578033006",
+      "versionCode": 1578033006,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1578033006/MFGA-SELFUSE-15.7.8.03-30-beta6.1578033006.zip",
+      "changelog": "15.7.8.03-30-beta6(1578033006)\r\n - 1.[全球首发(17)]领先支持Unicode17.0最后一个新增分区 TaiYo分区所有符号(U+1E6C0..U+1E6FF)共55个符号\r\n ```\r\n 𞛀 𞛁 𞛂 𞛃 𞛄 𞛅 𞛆 𞛇 𞛈 𞛉 𞛊 𞛋 𞛌 𞛍 𞛎 𞛏\r\n𞛐 𞛑 𞛒 𞛓 𞛔 𞛕 𞛖 𞛗 𞛘 𞛙 𞛚 𞛛 𞛜 𞛝 𞛞 𞛟\r\n𞛠 𞛡 𞛢 𞛣 𞛤 𞛥 𞛦 𞛧 𞛨 𞛩 𞛪 𞛫 𞛬 𞛭 𞛮 𞛯\r\n𞛰 𞛱 𞛲 𞛳 𞛴 𞛵 𞛶 𞛷 𞛸 𞛹 𞛺 𞛻 𞛼 𞛽 𞛾 𞛿\r\n ```\r\n - 2.优化部分符号显示\r\n - 3.更新所有主字体并删除冲突部分\r\n - 4.customize.sh:修复一个Android版本号获取问题\r\n - 5.action.sh:新增音量键选择\r\n--------------\r\n15.7.8.03-30-beta6(1578033006)\r\n- 1.[Global First Release (17)] Leading support for the final newly added block in Unicode 17.0 – the TaiYo block (U+1E6C0..U+1E6FF), consisting of 55 symbols:\r\n```\r\n𞛀 𞛁 𞛂 𞛃 𞛄 𞛅 𞛆 𞛇 𞛈 𞛉 𞛊 𞛋 𞛌 𞛍 𞛎 𞛏  \r\n𞛐 𞛑 𞛒 𞛓 𞛔 𞛕 𞛖 𞛗 𞛘 𞛙 𞛚 𞛛 𞛜 𞛝 𞛞 𞛟  \r\n𞛠 𞛡 𞛢 𞛣 𞛤 𞛥 𞛦 𞛧 𞛨 𞛩 𞛪 𞛫 𞛬 𞛭 𞛮 𞛯  \r\n𞛰 𞛱 𞛲 𞛳 𞛴 𞛵 𞛶 𞛷 𞛸 𞛹 𞛺 𞛻 𞛼 𞛽 𞛾 𞛿\r\n```\r\n- 2.Optimized the display of certain symbols.\r\n- 3.Updated all primary fonts and removed conflicting parts.\r\n- 4.customize.sh: Fixed an issue with retrieving the Android version number.\r\n- 5.action.sh: Added volume key selection functionality.\r\n ",
+      "size": 115669980,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742087075,
+      "version": "1577031605",
+      "versionCode": 1577031605,
+      "zipUrl": "https://github.com/Numbersf/MakeFontsGreatAgain/releases/download/1577031605/MFGA-SELFUSE-15.7.7.03-16-beta5.1577031605.zip",
+      "changelog": "15.7.7.03-16-beta5(1577031605)\r\n - 1.更新Roboto到beta36\r\n - 2.更新遍黑体到3.6并删除冲突部分U+E020..U+E023\r\n 其中关于Unicode17.0的部分:\r\n ```\r\n 新增2个非表意文字々符：U+2B96，⮖、U+18D1D，𘴝\r\n 对标Unicode 17.0草案，修正7个改形的汉字：𮈺𠁗𣋰𣫲𥟌𩆬𬶘，新增4个汉字：𫜻𫜼𫜽𫜾\r\n ```\r\n----\r\n15.7.7.03-16-beta5(1577031605)\r\n- 1.Updated Roboto to beta36\r\n- 2.Updated Bianhei to 3.6 and removed conflicting characters U+E020..U+E023\r\n```\r\nRegarding Unicode 17.0:\r\n\r\n- Added 2 non-ideographic symbols: U+2B96 (⮖) and U+18D1D (𘴝)  \r\n- Aligned with the Unicode 17.0 draft, fixed 7 modified Chinese characters: 𮈺, 𠁗, 𣋰, 𣫲, 𥟌, 𩆬, 𬶘  \r\n- Added 4 new Chinese characters: 𫜻, 𫜼, 𫜽, 𫜾\r\n```",
+      "size": 115718811,
+      "prerelease": false
     }
   ],
   "version": "17.1.2.12-18-alpha2",

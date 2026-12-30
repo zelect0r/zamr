@@ -3,14 +3,13 @@
   "timestamp": 1784108624,
   "versions": [
     {
-      "timestamp": 1784108624,
+      "timestamp": 1784115824,
       "version": "v3.53.3",
       "versionCode": 20260715,
       "zipUrl": "https://github.com/rojenzaman/sqlite3-magisk-module/releases/download/2026.07.15/SQLite-v3.53.3-for-magisk.multi-arch.zip",
       "changelog": " - Updated to SQLite v3.53.3.",
       "size": 2791429,
-      "prerelease": false,
-      "sha256": "a7c00ae5c6b15d6c20adf5594b496503e88d19189e96e688bd26ec479a44e87c"
+      "prerelease": false
     }
   ],
   "version": "v3.53.3",

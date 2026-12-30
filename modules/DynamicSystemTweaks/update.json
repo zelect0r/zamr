@@ -3,7 +3,7 @@
   "timestamp": 1793169023,
   "versions": [
     {
-      "timestamp": 1793169023,
+      "timestamp": 1793172623,
       "version": "v4.9",
       "versionCode": 29,
       "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.9/DynamicSystemTweaks-v4.9.zip",
@@ -11,6 +11,105 @@
       "size": 9364,
       "prerelease": false,
       "sha256": "b7344650ad4c5adb58981cf6e6814f2a1916cc17cb1de9bae1c4ce9456db76b9"
+    },
+    {
+      "timestamp": 1792451679,
+      "version": "v4.8",
+      "versionCode": 48,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.8/DynamicSystemTweaks-v4.8.zip",
+      "changelog": "**Full Changelog**: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/compare/v4.7...v4.8",
+      "size": 9314,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778398366,
+      "version": "v4.7",
+      "versionCode": 47,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.7/DynamicSystemTweaks-v4.7.zip",
+      "changelog": "**Full Changelog**: https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/compare/v4.6...v4.7",
+      "size": 9416,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760938560,
+      "version": "v4.6",
+      "versionCode": 46,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.6/DynamicSystemTweaks-v4.6.zip",
+      "changelog": "**Full Changelog**: https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/compare/v4.5...v4.6",
+      "size": 7528,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757170954,
+      "version": "v4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.5/DynamicSystemTweaks-v4.5.zip",
+      "changelog": "**Full Changelog**: https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/compare/v4.4...v4.5",
+      "size": 7939,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745007370,
+      "version": "v4.4",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.4/DynamicSystemTweaks-v4.4.zip",
+      "changelog": "**Full Changelog**: https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/compare/v4.3...v4.4",
+      "size": 8250,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1738654344,
+      "version": "v4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.3/DynamicSystemTweaks-v4.3.zip",
+      "changelog": "**Full Changelog**: https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/compare/v4.2...v4.3",
+      "size": 8545,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737788628,
+      "version": "v4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.2/DynamicSystemTweaks-v4.2.zip",
+      "changelog": "**Full Changelog**: https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/compare/v4.1...v4.2",
+      "size": 8485,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1736310816,
+      "version": "v4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.1/DynamicSystemTweaks-v4.1.zip",
+      "changelog": "## What's Changed\r\n* Add files via upload by @PS2ClassicsVault in https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module/compare/v4.0...v4.1",
+      "size": 8533,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1734308698,
+      "version": "v4.0HF",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.0HF/DynamicSystemTweaks-v4.0HF.zip",
+      "changelog": "**v4.0HF - 12/15/2024**\r\n- Fixed an issue where noticable stutter was ouccuring this is now fixed.\r\n- Made improvements to facelock timeouts, HWUI gpu rendering and widevine cache values\r\n\r\n**Hotfix Notice:**\r\nThis is a hot fix to v4.0 as stutters were present that I was not aware of, it is now fixed!",
+      "size": 7832,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1734210747,
+      "version": "v4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v4.0/DynamicSystemTweaks-v4.0_Final.zip",
+      "changelog": "**v4.0 - 12/14/2024**\r\n- Added dex2oat threads line for optimal dalvik performance and set it to use 4 cpu cores by default.\r\n-Set dalvik-execution to int:fast\r\n\r\n# Note: \r\nIf you experience any bugs please report them so i can apply any hotfix to them otherwise i will no longer be updating this module this is the final release!",
+      "size": 7770,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1734073826,
+      "version": "v3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module/releases/download/v3.6/DynamicSystemTweaks-v3.6.zip",
+      "changelog": "**v3.6 - 12/13/2024**\r\n- Improved flashlight and camera flash intensity.\r\n- Disabled High volume notification when listening to audio on high volume for long periods of time.\r\n- Set USB OTG to be no longer disabled by software by default..\r\n- Improved system UI composition.",
+      "size": 7655,
+      "prerelease": false
     }
   ],
   "version": "v4.9",

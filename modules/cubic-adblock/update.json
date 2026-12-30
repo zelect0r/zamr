@@ -3,7 +3,7 @@
   "timestamp": 1798490863,
   "versions": [
     {
-      "timestamp": 1798490863,
+      "timestamp": 1798494463,
       "version": "v3.33",
       "versionCode": 3033,
       "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.33/Cubic-AdBlock.zip",
@@ -11,6 +11,897 @@
       "size": 3773929,
       "prerelease": false,
       "sha256": "d91004b6ebc076b47308c5b059239ef8109d5bd349312446c2c3690f03a24be8"
+    },
+    {
+      "timestamp": 1797885169,
+      "version": "v3.32",
+      "versionCode": 332,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.32/Cubic-AdBlock.zip",
+      "changelog": "## v3.32 - 21-12-26\n\n- Update Hosts\n\n## v3.31 - 15-12-26\n\n- Update Hosts\n\n## v3.30 - 08-12-26\n\n- Update Hosts\n\n## v3.29 - 01-12-26\n\n- Update Hosts\n\n## v3.28 - 23-11-26\n\n- Update Hosts\n\n## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3815190,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797325465,
+      "version": "v3.31",
+      "versionCode": 331,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.31/Cubic-AdBlock.zip",
+      "changelog": "## v3.31 - 15-12-26\n\n- Update Hosts\n\n## v3.30 - 08-12-26\n\n- Update Hosts\n\n## v3.29 - 01-12-26\n\n- Update Hosts\n\n## v3.28 - 23-11-26\n\n- Update Hosts\n\n## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3811633,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796691395,
+      "version": "v3.30",
+      "versionCode": 330,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.30/Cubic-AdBlock.zip",
+      "changelog": "## v3.30 - 08-12-26\n\n- Update Hosts\n\n## v3.29 - 01-12-26\n\n- Update Hosts\n\n## v3.28 - 23-11-26\n\n- Update Hosts\n\n## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3756148,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796085309,
+      "version": "v3.29",
+      "versionCode": 329,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.29/Cubic-AdBlock.zip",
+      "changelog": "## v3.29 - 01-12-26\n\n- Update Hosts\n\n## v3.28 - 23-11-26\n\n- Update Hosts\n\n## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3755994,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795474873,
+      "version": "v3.28",
+      "versionCode": 328,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.28/Cubic-AdBlock.zip",
+      "changelog": "## v3.28 - 23-11-26\n\n- Update Hosts\n\n## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3729050,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794864230,
+      "version": "v3.27",
+      "versionCode": 327,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.27/Cubic-AdBlock.zip",
+      "changelog": "## v3.27 - 16-11-26\n\n- Update Hosts\n\n## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3729174,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794260603,
+      "version": "v3.26",
+      "versionCode": 326,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.26/Cubic-AdBlock.zip",
+      "changelog": "## v3.26 - 09-11-26\n\n- Update Hosts\n\n## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3742026,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793653228,
+      "version": "v3.25",
+      "versionCode": 325,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.25/Cubic-AdBlock.zip",
+      "changelog": "## v3.25 - 02-11-26\n\n- Update Hosts\n\n## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3737632,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793037023,
+      "version": "v3.24",
+      "versionCode": 324,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.24/Cubic-AdBlock.zip",
+      "changelog": "## v3.24 - 26-10-26\n\n- Update Hosts\n\n## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3704101,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792432509,
+      "version": "v3.23",
+      "versionCode": 323,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.23/Cubic-AdBlock.zip",
+      "changelog": "## v3.23 - 19-10-26\n\n- Update Hosts\n\n## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3688444,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791837217,
+      "version": "v3.22",
+      "versionCode": 322,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.22/Cubic-AdBlock.zip",
+      "changelog": "## v3.22 - 12-10-26\n\n- Update Hosts\n\n## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3693287,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791230069,
+      "version": "v3.21",
+      "versionCode": 321,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.21/Cubic-AdBlock.zip",
+      "changelog": "## v3.21 - 05-10-26\n\n- Update Hosts\n\n## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3689398,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790621687,
+      "version": "v3.20",
+      "versionCode": 320,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.20/Cubic-AdBlock.zip",
+      "changelog": "## v3.20 - 28-09-26\n\n- Update Hosts\n\n## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3713337,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790011307,
+      "version": "v3.19",
+      "versionCode": 319,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.19/Cubic-AdBlock.zip",
+      "changelog": "## v3.19 - 21-09-26\n\n- Update Hosts\n\n## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3723661,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789405933,
+      "version": "v3.18",
+      "versionCode": 318,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.18/Cubic-AdBlock.zip",
+      "changelog": "## v3.18 - 14-09-26\n\n- Update Hosts\n\n## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3730758,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788799717,
+      "version": "v3.17",
+      "versionCode": 317,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.17/Cubic-AdBlock.zip",
+      "changelog": "## v3.17 - 07-09-26\n\n- Update Hosts\n\n## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3742537,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788200585,
+      "version": "v3.16",
+      "versionCode": 316,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.16/Cubic-AdBlock.zip",
+      "changelog": "## v3.16 - 31-08-26\n\n- Update Hosts\n\n## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3758204,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787574255,
+      "version": "v3.15",
+      "versionCode": 315,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.15/Cubic-AdBlock.zip",
+      "changelog": "## v3.15 - 24-08-26\n\n- Update Hosts\n\n## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3784416,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786969237,
+      "version": "v3.14",
+      "versionCode": 314,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.14/Cubic-AdBlock.zip",
+      "changelog": "## v3.14 - 17-08-26\n\n- Update Hosts\n\n## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3897110,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786365748,
+      "version": "v3.13",
+      "versionCode": 313,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.13/Cubic-AdBlock.zip",
+      "changelog": "## v3.13 - 10-08-26\n\n- Update Hosts\n\n## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 3958200,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785766391,
+      "version": "v3.12",
+      "versionCode": 312,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.12/Cubic-AdBlock.zip",
+      "changelog": "## v3.12 - 03-08-26\n\n- Update Hosts\n\n## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 4020841,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785161310,
+      "version": "v3.11",
+      "versionCode": 311,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.11/Cubic-AdBlock.zip",
+      "changelog": "## v3.11 - 27-07-26\n\n- Update Hosts\n\n## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 8185913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784555175,
+      "version": "v3.10",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.10/Cubic-AdBlock.zip",
+      "changelog": "## v3.10 - 20-07-26\n\n- Update Hosts\n\n## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 8303921,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783951331,
+      "version": "v3.9",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.9/Cubic-AdBlock.zip",
+      "changelog": "## v3.9 - 13-07-26\n\n- Update Hosts\n\n## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 7869812,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783349777,
+      "version": "v3.8",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.8/Cubic-AdBlock.zip",
+      "changelog": "## v3.8 - 06-07-26\n\n- Update Hosts\n\n## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 7736130,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782746909,
+      "version": "v3.7",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.7/Cubic-AdBlock.zip",
+      "changelog": "## v3.7 - 29-06-26\n\n- Update Hosts\n\n## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 11052876,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782145556,
+      "version": "v3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.6/Cubic-AdBlock.zip",
+      "changelog": "## v3.6 - 22-06-26\n\n- Update Hosts\n\n## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 7354664,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781542464,
+      "version": "v3.5",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.5/Cubic-AdBlock.zip",
+      "changelog": "## v3.5 - 15-06-26\n\n- Update Hosts\n\n## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 6937584,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780932393,
+      "version": "v3.4",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.4/Cubic-AdBlock.zip",
+      "changelog": "## v3.4 - 08-06-26\n\n- Update Hosts\n\n## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 7970709,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780334122,
+      "version": "v3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.3/Cubic-AdBlock.zip",
+      "changelog": "## v3.3 - 01-06-26\n\n- Update Hosts\n\n## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 8650856,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779719532,
+      "version": "v3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.2/Cubic-AdBlock.zip",
+      "changelog": "## v3.2 - 25-05-26\n\n- Update Hosts\n\n## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 8258430,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779115957,
+      "version": "v3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.1/Cubic-AdBlock.zip",
+      "changelog": "## v3.1 - 18-05-26\n\n- Update Hosts\n\n## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 8101636,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778985594,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.0/Cubic-AdBlock.zip",
+      "changelog": "## 3.0 - 16-05-26\n- Update Hosts\n- Using Python for practically everything\n- Custom allowlist functionality\n- Minor improves\n### **Based Hosts List**\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)",
+      "size": 8067763,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778509449,
+      "version": "v2.99",
+      "versionCode": 299,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.99/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.99**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6833127,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777900811,
+      "version": "v2.98",
+      "versionCode": 298,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.98/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.98**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6360486,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777295728,
+      "version": "v2.97",
+      "versionCode": 297,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.97/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.97**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6120998,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776690225,
+      "version": "v2.96",
+      "versionCode": 296,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.96/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.96**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6098904,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775479519,
+      "version": "v2.95",
+      "versionCode": 295,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.95/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.95**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6037032,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774875155,
+      "version": "v2.94",
+      "versionCode": 294,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.94/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.94**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5807693,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774269614,
+      "version": "v2.93",
+      "versionCode": 293,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.93/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.93**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5695060,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773665089,
+      "version": "v2.92",
+      "versionCode": 292,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.92/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.92**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5676031,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773059731,
+      "version": "v2.91",
+      "versionCode": 291,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.91/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.91**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5570585,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772454802,
+      "version": "v2.90",
+      "versionCode": 290,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.90/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.90**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5297009,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771850264,
+      "version": "v2.89",
+      "versionCode": 289,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.89/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.89**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5441649,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771245415,
+      "version": "v2.88",
+      "versionCode": 288,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.88/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.88**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5191450,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770640895,
+      "version": "v2.87",
+      "versionCode": 287,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.87/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.87**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5476946,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770035615,
+      "version": "v2.86",
+      "versionCode": 286,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.86/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.86**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5223260,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769430364,
+      "version": "v2.85",
+      "versionCode": 285,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.85/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.85**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5259361,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768825571,
+      "version": "v2.84",
+      "versionCode": 284,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.84/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.84**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5141825,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768220724,
+      "version": "v2.83",
+      "versionCode": 283,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.83/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.83**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 4829786,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767615848,
+      "version": "v2.82",
+      "versionCode": 282,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.82/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.82**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 4741471,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767011018,
+      "version": "v2.81",
+      "versionCode": 281,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.81/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.81**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5803817,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766406178,
+      "version": "v2.80",
+      "versionCode": 280,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.80/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.80**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5836250,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765801451,
+      "version": "v2.79",
+      "versionCode": 279,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.79/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.79**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5890948,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765196550,
+      "version": "v2.78",
+      "versionCode": 278,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.78/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.78**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5868656,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764591769,
+      "version": "v2.77",
+      "versionCode": 277,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.77/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.77**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5792768,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763986896,
+      "version": "v2.76",
+      "versionCode": 276,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.76/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.76**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5765284,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763382095,
+      "version": "v2.75",
+      "versionCode": 275,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.75/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.75**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5897468,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762777288,
+      "version": "v2.74",
+      "versionCode": 274,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.74/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.74**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6063655,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762172494,
+      "version": "v2.73",
+      "versionCode": 273,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.73/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.73**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5954349,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761567684,
+      "version": "v2.72",
+      "versionCode": 272,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.72/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.72**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5802002,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760962855,
+      "version": "v2.71",
+      "versionCode": 271,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.71/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.71**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5612445,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760358034,
+      "version": "v2.70",
+      "versionCode": 270,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.70/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.70**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5992239,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1759753228,
+      "version": "v2.69",
+      "versionCode": 269,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.69/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.69**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 5759329,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1759148438,
+      "version": "v2.68",
+      "versionCode": 268,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.68/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.68**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6017240,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758543615,
+      "version": "v2.67",
+      "versionCode": 267,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.67/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.67**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6982336,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757938806,
+      "version": "v2.66",
+      "versionCode": 266,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.66/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.66**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6943739,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757334069,
+      "version": "v2.65",
+      "versionCode": 265,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.65/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.65**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 8677536,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756729252,
+      "version": "v2.64",
+      "versionCode": 264,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.64/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.64**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 8405314,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756124450,
+      "version": "v2.63",
+      "versionCode": 263,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.63/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.63**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 8337350,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754914945,
+      "version": "v2.62",
+      "versionCode": 262,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.62/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.62**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 8104375,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754310202,
+      "version": "v2.61",
+      "versionCode": 261,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.61/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.61**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7971788,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753705414,
+      "version": "v2.60",
+      "versionCode": 260,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.60/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.60**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 8146085,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753100571,
+      "version": "v2.59",
+      "versionCode": 259,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.59/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.59**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7978405,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752495715,
+      "version": "v2.58",
+      "versionCode": 258,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.58/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.58**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7801742,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751890864,
+      "version": "v2.57",
+      "versionCode": 257,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.57/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.57**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7776086,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751286060,
+      "version": "v2.56",
+      "versionCode": 256,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.56/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.56**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7571973,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750681306,
+      "version": "v2.55",
+      "versionCode": 255,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.55/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.55**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7558535,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750076481,
+      "version": "v2.54",
+      "versionCode": 254,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.54/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.54**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7532587,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749471652,
+      "version": "v2.53",
+      "versionCode": 253,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.53/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.53**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7453690,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748866847,
+      "version": "v2.52",
+      "versionCode": 252,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.52/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.52**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7722335,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748261973,
+      "version": "v2.51",
+      "versionCode": 251,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.51/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.51**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7918234,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747657262,
+      "version": "v2.50",
+      "versionCode": 250,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.50/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.50**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7331460,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747052447,
+      "version": "v2.49",
+      "versionCode": 249,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.49/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.49**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6642913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746447574,
+      "version": "v2.48",
+      "versionCode": 248,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.48/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.48**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7013125,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745842765,
+      "version": "v2.47",
+      "versionCode": 247,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.47/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.47**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6974501,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745237947,
+      "version": "v2.46",
+      "versionCode": 246,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.46/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.46**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6953662,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744633148,
+      "version": "v2.45",
+      "versionCode": 245,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.45/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.45**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6883578,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744028387,
+      "version": "v2.44",
+      "versionCode": 244,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.44/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.44**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6759549,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742213928,
+      "version": "v2.43",
+      "versionCode": 243,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.43/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.43**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6622072,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741609094,
+      "version": "v2.42",
+      "versionCode": 242,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.42/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.42**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7066165,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741004285,
+      "version": "v2.41",
+      "versionCode": 241,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.41/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.41**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6971119,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1740399500,
+      "version": "v2.40",
+      "versionCode": 240,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.40/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.40**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6838990,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1739794675,
+      "version": "v2.39",
+      "versionCode": 239,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.39/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.39**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6928773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1739189852,
+      "version": "v2.38",
+      "versionCode": 238,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.38/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.38**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7004369,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1738585005,
+      "version": "v2.37",
+      "versionCode": 237,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.37/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.37**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7191015,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737980248,
+      "version": "v2.36",
+      "versionCode": 236,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.36/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.36**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 7320243,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737375421,
+      "version": "v2.35",
+      "versionCode": 235,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.35/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.35**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6910502,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1736770703,
+      "version": "v2.34",
+      "versionCode": 234,
+      "zipUrl": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v2.34/Cubic-AdBlock.zip",
+      "changelog": "### **Release Notes - v2.34**\n\n- Update Hosts File\n\n### **Based Hosts List**\n\n- [Steven Black](https://github.com/StevenBlack/hosts)\n- [NoTrack Tracker Blocklist](https://gitlab.com/quidsup/notrack-blocklists)\n- [GoodBye Ads](https://github.com/jerryn70/GoodbyeAds)\n- [Peter Lowe](https://pgl.yoyo.org/adservers/)\n- [1Hosts](https://o0.pages.dev)\n- [HaGeZi](https://github.com/hagezi/dns-blocklists)\n",
+      "size": 6783647,
+      "prerelease": false
     }
   ],
   "version": "v3.33",

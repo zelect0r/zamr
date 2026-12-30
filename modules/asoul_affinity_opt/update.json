@@ -3,7 +3,7 @@
   "timestamp": 1789755874,
   "versions": [
     {
-      "timestamp": 1789755874,
+      "timestamp": 1789763074,
       "version": "Kana",
       "versionCode": 284,
       "zipUrl": "https://github.com/nakixii/Magisk_AsoulOpt/releases/download/Kana/Magisk_AsoulOpt_Kana.zip",
@@ -11,6 +11,24 @@
       "size": 19491,
       "prerelease": false,
       "sha256": "c571df3301fba596bc4dd0fa799146602d216e6b45a72db52744cbbc964736b0"
+    },
+    {
+      "timestamp": 1776922112,
+      "version": "Kanata",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/nakixii/Magisk_AsoulOpt/releases/download/Kanata/Magisk_AsoulOpt_Kanata.zip",
+      "changelog": "<img width=\"2559\" height=\"4000\" alt=\"103954370_p0\" src=\"https://github.com/user-attachments/assets/4799fa08-2dad-4c66-8817-dc0ac0453968\" />\r\n\r\nSource: https://www.pixiv.net/artworks/103954370\r\n\r\n新增支持 / New supported games  \r\n- 洛克王国：世界  \r\n- 部落冲突  \r\n- 现代战舰  \r\n- HorizonWalker  \r\n- 王者荣耀：世界  \r\n- 异环  \r\n- Starward  \r\n- 星之翼  \r\n- 鹅鸭杀  \r\n",
+      "size": 17300,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1739149602,
+      "version": "Kanade",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/nakixii/Magisk_AsoulOpt/releases/download/Kanade/Magisk_AsoulOpt_Kanade.zip",
+      "changelog": "![104090137_p0](https://github.com/user-attachments/assets/2a744643-ee5e-48dd-a996-293eba008cc0)\r\nSource: https://www.pixiv.net/artworks/104090137\r\n\r\nHappy Birthday to Yoisaki Kanade!  \r\n  \r\n优化 放置方案  \r\n  \r\n适配列表  \r\n- 元气骑士前传  \r\n- 燕云十六声  \r\n- 鬼谷八荒  \r\n- PoppyMobile  \r\n- 逃跑吧！少年  \r\n- Ingress  \r\n- Modern Warships  \r\n- Blood Strike  \r\n",
+      "size": 14217,
+      "prerelease": false
     }
   ],
   "version": "Kana",

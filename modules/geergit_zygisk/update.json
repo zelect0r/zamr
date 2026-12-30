@@ -3,16 +3,15 @@
   "timestamp": 1798237560,
   "versions": [
     {
-      "timestamp": 1798237560,
-      "version": "5.0.1-6a5f90a",
-      "versionCode": 50004,
+      "timestamp": 1798241160,
+      "version": "v5.0.1-6a5f90a",
+      "versionCode": 5016590,
       "zipUrl": "https://github.com/pyshivam/geergit-discussion/releases/download/v5.0.1-6a5f90a/Geergit-v5.0.1-6a5f90a.zip",
       "changelog": "Geergit 5.0.1-6a5f90a (build 50004).\n\n### What's new\n- **Fixed target apps crashing or closing on launch on YukiSU** with its built-in Zygisk provider — page cleanup was dropping pages from YukiSU's private loader memory and closing target apps shortly after start. Target apps now launch and stay open with spoofing active.\n- **Accurate injection status in the module manager on YukiSU / YukiZygisk** — when YukiZygisk hides payload names from memory maps, module status now reads YukiZygisk's live module status instead of guessing from map names, avoiding a false `❌` when spoofing is working.\n- **Non-repeating license-pause protection** — when license verification fails, spoofing pauses and target apps run normally with real device info instead of being stopped repeatedly. Shows a persistent top banner with **Retry** and **Open License**, a **Paused** chip on enabled apps, and a status notification that opens the License screen. Recoverable clock-skew failures now self-heal.\n- **Fully automatic profile sync** — pending profile changes upload first and the latest server profiles download automatically on launch and on returning to the app; offline or failed syncs retry silently in the background. Removed manual sync buttons, sync error popups/banners and the global **Profiles** card in Settings (**Import .json / .den** remains on each app's **Profile tab** and in **Create Profile**).\n- **Clearer version row** — Account → App always shows `Build <versionCode>` alongside `v<versionName>`, independent of update-check network state.\n\n### Install\nFlash `Geergit-v5.0.1-6a5f90a.zip` in KernelSU / YukiSU / Magisk (Zygisk provider enabled; built-in YukiZygisk works directly, Magisk 26.0+), or let the module manager's update checker fetch it. Requires an active membership and online activation. Verify integrity with `Geergit-v5.0.1-6a5f90a.zip.sha256`.\n",
       "size": 36097727,
-      "prerelease": false,
-      "sha256": "9c037c9d1811dccbf06987d4009e452f2b367cb6ade36bcacd9c769502af18eb"
+      "prerelease": false
     }
   ],
-  "version": "5.0.1-6a5f90a",
-  "versionCode": 50004
+  "version": "v5.0.1-6a5f90a",
+  "versionCode": 5016590
 }

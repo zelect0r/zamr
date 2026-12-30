@@ -3,16 +3,69 @@
   "timestamp": 1790995714,
   "versions": [
     {
-      "timestamp": 1790995714,
-      "version": "3.1",
+      "timestamp": 1791002914,
+      "version": "v3.1",
       "versionCode": 8,
       "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v3.1/devicespooflab-v3.1.zip",
       "changelog": " - Only verified safe identity props are spoofed now: brand, manufacturer, model, build strings, fingerprints and serial\r\n  - Codename, product name, board and security patch now stay real (changing them could break the camera or sensors, crash SystemUI or bootloop some phones)\r\n  - Added a device picker with 10 real devices: Pixel 7 Pro, Pixel 8 Pro, Pixel 9 Pro, Galaxy S25 Ultra, Galaxy S24 Ultra, Galaxy A55, Galaxy A54, OnePlus 12, Xiaomi 14, Redmi Note 13 Pro 5G\r\n  - Personas use the device's real build for your Android version, or its closest one\r\n  - Added export / import for personas.\r\n  - Added failsafe. Persona now switches itself off if the phone fails to start up twice in a row with it on.\r\n  - Fixed the Action button not opening the WebUI on newer KernelSU, SukiSU and WebUI X",
       "size": 92899,
-      "prerelease": false,
-      "sha256": "215adbc2cf66509bfc44aff884d7733f48b8c8e6a393a49d0c523d255d2c1cf4"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780669013,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v3.0/devicespooflab-v3.0.zip",
+      "changelog": "",
+      "size": 76038,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777410245,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v2.3/devicespooflab-v2.3.zip",
+      "changelog": "Add Apatch/Kernel Su support\r\nDisabled some spoofing properties by default\r\nFixed crash on non pixel magisk devices",
+      "size": 29804,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769804975,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v2.2/devicespooflab-v2.2.zip",
+      "changelog": "Fixed the unzip error on magisk on kitsune / non avd or pixel devices\r\nMade dimension spoof disabled by default, and added toggleable switch for it in cli",
+      "size": 27464,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766641146,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v2.1/devicespooflab-v2.1.zip",
+      "changelog": "",
+      "size": 25733,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1765112693,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v2.0/devicespooflab-v2.0.zip",
+      "changelog": "",
+      "size": 20470,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763424846,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/yubunus/DeviceSpoofLab-Magisk/releases/download/v1.0/devicespooflab-v1.0.zip",
+      "changelog": "initial release",
+      "size": 13232,
+      "prerelease": false
     }
   ],
-  "version": "3.1",
+  "version": "v3.1",
   "versionCode": 8
 }

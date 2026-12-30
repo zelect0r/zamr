@@ -3,14 +3,67 @@
   "timestamp": 1789077975,
   "versions": [
     {
-      "timestamp": 1789077975,
+      "timestamp": 1789085175,
       "version": "v1.6.1",
       "versionCode": 1610,
       "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1610/BetterKnownInstalled-v1.6.1.zip",
       "changelog": "## BetterKnownInstalled v1.6.1\r\n\r\n### New\r\n- **OTA update support** — `updateJson` added to `module.prop`, so the manager can now notify you when a new BKI release is available.\r\n- **Regression harness (`tools/bki_debug.sh`)** — a self-contained test suite that dot-sources the *real* module functions and validates them against any `packages.xml` dump (e.g. from `abx2xml`) without touching the live system. Covers uid resolution, DB build/prune/update, patch semantics (no duplicate attributes, well-formed output), end-to-end `process_xml`, byte-identical idempotency, and the uninstall restore round-trip. Expect `24 passed, 0 failed`. Verified against a real 868-package `packages.xml` on-device.\r\n- **Full ABX variant support** — `installerUid-int`, `packageSource-int`, `isOrphaned-bool`, and `installInitiatorUninstalled-bool` attribute variants are now handled consistently across the patch, the metadata DB, and the uninstall restore.\r\n\r\n### Fixes\r\n- **Invalid XML on multi-line `packages.xml`** — when the system writes package attributes wrapped across multiple lines, the old engine injected a duplicate `installer` attribute (and silently skipped the wrapped attributes), which could make Package Manager reject the file. The new walker edits the complete `<package>` element regardless of line wrapping.\r\n- **`packages.xml` grew on every boot** — the old line-split → modify → collapse round-trip was not idempotent. The new pre-split and patch are fixed points: a second full run is byte-identical, verified by the harness.\r\n- **Multi-line packages skipped** — they were invisible to the `metadata.db` build/scan and to the v1.6.0 uninstall restore.\r\n\r\n### Changes\r\n- **Engine rewrite** — the 8-pass `sed` pipeline is replaced by a **single streaming `awk` pass** that walks the file once and edits one `<package>` element at a time. Output is now byte-minimal: everything outside patched user apps is preserved verbatim instead of being reformatted.\r\n- **`uninstall.sh` rebuilt on the same engine** — streaming restore (no more `tr '\\n' ' '` collapse), strips and re-injects all installer-related attribute variants, keeps the safety backup, atomic write + verify.\r\n- **Shared helpers consolidated** — `ensure_abx_tools()` and `restore_perms()` moved to `util_functions.sh` alongside `wait_for_data()`.\r\n\r\n### Technical\r\n- **Engine:** single-pass streaming `awk` (walker hands one `<package>…</package>` segment at a time to `handle_package()`); heredoc-quoted fragments, no `eval`\r\n- **Idempotency:** pre-split `s|</package>\\(.\\)|…\\n\\1|g` and the patch are both fixed points — repeated boots do not modify or grow the file\r\n- **State:** `metadata.db` schema unchanged (8 pipe-delimited fields) — v1.6.0 DBs are fully compatible\r\n- **Scope:** unchanged — `codePath=\"/data/app/\"` whitelist, `system=\"true\"`/`\"1\"` guard\r\n- **UID source:** `com.android.vending` self-entry → existing Play Store app fallback (both now multi-line-safe)\r\n\r\n### Upgrade Note\r\nUpgrading from v1.6.0 is seamless — the DB schema is unchanged and existing entries are reused. The v1.6.0 caveat still applies for apps first patched *before* v1.6.0 (their patched values are recorded as \"originals,\" so uninstall won't revert those to the true pre-BKI state). Everything installed after v1.6.0 restores exactly.\r\n\r\n### Full Changelog\r\n**[1600...1610](https://github.com/Pixel-Props/BetterKnownInstalled/compare/1600...1610)**\r\n",
       "size": 3022006,
-      "prerelease": false,
-      "sha256": "aeaa0b6ba5f4785da526aa9e94b1e87da8ea47b005eb700e752c70f0018fec19"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788804109,
+      "version": "1600",
+      "versionCode": 1600,
+      "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1600/BetterKnownInstalled-v1.6.0.zip",
+      "changelog": "## BetterKnownInstalled v1.6.0\r\n\r\n### New\r\n- **Stateful metadata database** — BKI now tracks per-app original values in `metadata.db` (pipe-delimited: `name|installer|installerUid|installInitiator|packageSource|installOriginator|isOrphaned|installInitiatorUninstalled`).\r\n - **First boot:** scans `packages.xml` and builds the DB from original values, then patches.\r\n - **Subsequent boots:** prunes dead entries, detects newly installed apps, and re-applies patches. No more blind full-scan of every app on every boot.\r\n- **Uninstall restoration** — new `uninstall.sh` restores each app's exact original metadata from `metadata.db` during the uninstall reboot, then deletes the DB. Previously patched apps no longer stay locked as `com.android.vending`.\r\n- **Atomic writes** — all XML modifications are staged to `.tmp` and moved into place (`cat > .tmp && mv -f`), eliminating the risk of a half-written `packages.xml` on crash or power loss.\r\n\r\n### Fixes\r\n- **Accurate uninstall** — v1.5.x left every patched app as `com.android.vending` after uninstall because there was no record of what the original installer was. The DB solves this permanently.\r\n- **Faster subsequent boots** — DB prune + new-app detection adds ~50 ms instead of re-processing 500+ apps every boot.\r\n\r\n### Changes\r\n- **Removed XML backup rotation** — the old 4-file rotating backup scheme is gone. `metadata.db` is the authoritative backup of original values. A single `packages.xml.safety` text copy is kept for crash recovery only.\r\n- **`wait_for_data()` moved to `util_functions.sh`** — shared between `post-fs-data.sh` and `uninstall.sh`.\r\n- **Added `riscv64` architecture support** in `get_arch()`.\r\n\r\n### Technical\r\n- **Engine:** `sed` (unchanged) + single-pass `awk` for DB operations\r\n- **State:** `metadata.db` in module directory, rebuilt on first boot, pruned/updated on subsequent boots\r\n- **Scope:** unchanged — `codePath=\"/data/app/\"` whitelist, `system=\"true\"`/`\"1\"` guard\r\n- **UID source:** `com.android.vending` self-entry → existing Play Store app fallback\r\n\r\n### Upgrade Note\r\nIf upgrading from v1.5.x, the DB is built from the *already patched* `packages.xml`. Apps previously patched will have their patched values recorded as \"originals,\" so uninstall will not revert those specific apps to their true pre-BKI state. Any app installed **after** v1.6.0 is fully tracked and will restore correctly.\r\n\r\n### Full Changelog\r\n**[1520...1600](https://github.com/Pixel-Props/BetterKnownInstalled/compare/1520...1600)**\r\n",
+      "size": 3018511,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788470890,
+      "version": "1520",
+      "versionCode": 1520,
+      "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1520/BetterKnownInstalled-v1.5.2.zip",
+      "changelog": "## BetterKnownInstalled v1.5.2\r\n\r\n### Fixes\r\n- **Tightened system-app detection** — v1.5.1 used a blacklist of partitions (`/system/`, `/vendor/`, `/product/`, `/odm/`, `/oem/`, `/apex/`) to skip system apps. This still leaked some updated system packages living in `/data/app/`. The logic is now inverted to a **whitelist**: only packages with `codePath=\"/data/app/\"` are processed, with an additional guard for `system=\"true\"`/`system=\"1\"`.\r\n- **Fixed missing `packageSource` injection** — v1.5.1 only replaced an existing `packageSource` attribute if its value was not `2`. Apps that never had the attribute (e.g., sideloaded installs) were left without it. The attribute is now **added when missing** and replaced when incorrect.\r\n- **Improved boolean cleanup** — `isOrphaned` and `installInitiatorUninstalled` are now stripped for both `\"true\"` and `\"1\"` values, covering both XML string styles.\r\n\r\n### Changes\r\n- Replaced blacklist-based `SYS_SKIP` with a concise whitelist (`/data/app/` + `system` flag).\r\n- Reduced `SYS_SKIP` from 8 lines to 4, making future maintenance easier.\r\n- No functional changes to the `sed` engine, UID extraction, or normalization pipeline.\r\n\r\n### Technical\r\n- **Engine:** `sed` (v1.4.0-style) with line normalization\r\n- **Scope:** `codePath=\"/data/app/\"` whitelist, with `system=\"true\"`/`\"1\"` guard\r\n- **UID source:** `com.android.vending` self-entry → existing Play Store app fallback\r\n\r\n### Full Changelog\r\n**[1510...1520](https://github.com/Pixel-Props/BetterKnownInstalled/compare/1510...1520)**",
+      "size": 3016588,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787499714,
+      "version": "1510",
+      "versionCode": 1510,
+      "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1510/BetterKnownInstalled-v1.5.1.zip",
+      "changelog": "## BetterKnownInstalled v1.5.1\r\n\r\n### Fixes\r\n- **Fixed vending UID extraction** — v1.5.0 could fail to resolve `com.android.vending`'s `userId`, falling back to `0` or the wrong UID. Now uses robust `grep` + `cut` extraction with a fallback to existing Play Store app entries.\r\n- **Fixed system apps being incorrectly patched** — v1.5.0 only checked `system=\"true\"`/`system=\"1\"`, missing updated system apps living in `/data/app/` without that flag. Now properly skips apps with `codePath` under `/system/`, `/vendor/`, `/product/`, `/odm/`, `/oem/`, and `/apex/`.\r\n- **Fixed single-line XML corruption** — `packages.xml` can be a single massive line. The old logic would skip the entire file if any system app appeared on it. The file is now normalized to one tag per line during processing, then collapsed back to preserve the original format.\r\n\r\n### Changes\r\n- Replaced the `while read` from v1.5.0 with v1.4.0's proven `sed` pass engine.\r\n- Introduced a `SYS_SKIP` variable to keep system-app guards DRY across all 8 sed passes.\r\n- Added a sanity check: aborts if `vending_uid` resolves to `0`.\r\n\r\n### Technical\r\n- **Engine:** `sed` (v1.4.0-style) with line normalization\r\n- **System skip:** `codePath` + `system` flag checks\r\n- **UID source:** `com.android.vending` self-entry → existing Play Store app fallback\r\n\r\n### Full Changelog\r\n**[1500...1510](https://github.com/Pixel-Props/BetterKnownInstalled/compare/1500...1510)**",
+      "size": 3016511,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786633618,
+      "version": "1500",
+      "versionCode": 1500,
+      "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1500/BetterKnownInstalled-v1.5.0.zip",
+      "changelog": "### What's Changed\r\n\r\n**Behavioral Fixes**\r\n- **No longer wipes `packages-warnings.xml`** — this file stores per-user AppWarnings dialog flags (deprecated SDK, unsupported display size, deprecated ABI, page-size mismatch). It is unrelated to DroidGuard/Play Integrity and wiping it only caused repeated warning dialogs.\r\n- **System packages are now skipped** — pre-installed OEM apps (`system=\"true\"`) are left untouched instead of being incorrectly marked as Play Store installs.\r\n- **`packageSource=\"2\"` is now added when missing** — previously only replaced existing non-store values; now ensures the attribute is present on every eligible package.\r\n- **`isOrphaned=\"1\"` and `installInitiatorUninstalled=\"1\"` are now handled** — in addition to `\"true\"`, matching AOSP's `getAttributeBoolean` behavior.\r\n\r\n**Under the Hood**\r\n- Switched to line-by-line processing for safer system-package filtering.\r\n- Updated `abx2xml` / `xml2abx` binaries to [rhythmcache/android-xml-converter build-11](https://github.com/rhythmcache/android-xml-converter/releases/tag/build-11), adding `riscv64` support.\r\n- Cleaned up README to reflect all current behavior.\r\n\r\n### Install\r\nFlash in Magisk / KernelSU / APatch and reboot.\r\n\r\n### Full Changelog\r\n**[1400...1500](https://github.com/Pixel-Props/BetterKnownInstalled/compare/1400...1500)**\r\n\r\n",
+      "size": 3016586,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757052357,
+      "version": "1400",
+      "versionCode": 1400,
+      "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1400/BetterKnownInstalled-v1.4.0.zip",
+      "changelog": "## Fixes for More `UNKNOWN_INSTALLED` Attributes\r\n\r\nThis release includes critical updates to address newly identified attributes that can trigger the `UNKNOWN_INSTALLED` status in DroidGuard.\r\n\r\n### Key Changes:\r\n\r\n* **Removed Problematic Attributes:** The module now removes the `isOrphaned=\"true\"` and `installInitiatorUninstalled=\"true\"` attributes, which were found to contribute to `UNKNOWN_INSTALLED` verdicts.\r\n* **Updated Package Source:** The `packageSource` attribute is now consistently set to `2` (representing `PACKAGE_SOURCE_STORE`), ensuring apps are correctly identified as being from an official store.\r\n\r\nThese changes further enhance the module's ability to provide a \"known\" installation status for apps, improving compatibility and stability for users of Play Services.\r\n\r\nThanks to @gavdoc38 for the work.",
+      "size": 1794756,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1738865147,
+      "version": "1337",
+      "versionCode": 1337,
+      "zipUrl": "https://github.com/Pixel-Props/BetterKnownInstalled/releases/download/1337/BetterKnownInstalled-v1.3.3.1337.zip",
+      "changelog": "",
+      "size": 1794419,
+      "prerelease": false
     }
   ],
   "version": "v1.6.1",

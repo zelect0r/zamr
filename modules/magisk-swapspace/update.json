@@ -3,7 +3,7 @@
   "timestamp": 1798494098,
   "versions": [
     {
-      "timestamp": 1798494098,
+      "timestamp": 1798497698,
       "version": "3.0",
       "versionCode": 30,
       "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/3.0/magisk-swapspace-3.0.zip",
@@ -11,6 +11,87 @@
       "size": 38468,
       "prerelease": false,
       "sha256": "f28fac90abda003434cdd96100160d0bf7bffa35ce73a235481ca54f87eaf4fc"
+    },
+    {
+      "timestamp": 1762036455,
+      "version": "2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/2.4/magiskswapspace.zip",
+      "changelog": "# Release 2.4\r\n```\r\nmagisk-swapspace by chickendrop89 ⓒ GPLv3 license\r\nusage: magiskswap <COMMAND> <VALUE> [OPTIONAL]\r\n\r\ncreate <size: GB> [priority] [preserve]\r\n  - Creates swapfile and swaps-on\r\n    (?) [preserve] option enables the previously disabled swapfile\r\n\r\nremove [preserve]\r\n  - Permanently swaps-off and deletes swapfile\r\n    (?) [preserve] option only disables it\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <0-200> [show] [reset]\r\n  - Controls how aggressively linux swaps anonymous memory\r\n\r\n() These commands are presistent across reboots ()\r\n```\r\n\r\n## Changelog\r\n- A small refactor of the logic\r\n- Fixed KernelSU OverlayFS \"insufficient space (0 GB available)\" errors\r\n\r\n------------------------\r\n\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/magisk-swapspace/total?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20releases&labelColor=black&color=grey)](https://github.com/chickendrop89/magisk-swapspace/releases) [![SourceForge](https://img.shields.io/sourceforge/dt/magisk-swapspace?style=for-the-badge&logo=sourceforge&logoColor=white&label=SourceForge&labelColor=black&color=grey)](https://sourceforge.net/projects/magisk-swapspace/files)\r\n",
+      "size": 27562,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746475437,
+      "version": "2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/2.3/magiskswapspace.zip",
+      "changelog": "# Release 2.3\r\n```\r\nmagisk-swapspace by chickendrop89 ⓒ GPLv3 license\r\nusage: magiskswap <COMMAND> <VALUE> [OPTIONAL]\r\n\r\ncreate <size: GB> [priority] [preserve]\r\n  - Creates swapfile and swaps-on\r\n    (?) [preserve] option enables the previously disabled swapfile\r\n\r\nremove [preserve]\r\n  - Permanently swaps-off and deletes swapfile\r\n    (?) [preserve] option only disables it\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <0-200> [show] [reset]\r\n  - Controls how agressively Linux swaps anonymous memory\r\n\r\n() These commands are presistent across reboots ()\r\n```\r\n\r\n## Changelog\r\n- Remove vfs-cache-pressure as it's kinda unrelated to this module\r\n- Add proper permissions to the swapfile during creation\r\n- Change module description/usage\r\n- Simplify the code a bit\r\n\r\n------------------------\r\n\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/magisk-swapspace/total?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20releases&labelColor=black&color=grey)](https://github.com/chickendrop89/magisk-swapspace/releases) [![SourceForge](https://img.shields.io/sourceforge/dt/magisk-swapspace?style=for-the-badge&logo=sourceforge&logoColor=white&label=SourceForge&labelColor=black&color=grey)](https://sourceforge.net/projects/magisk-swapspace/files)\r\n",
+      "size": 27416,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1733164002,
+      "version": "2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/2.2/magiskswapspace.zip",
+      "changelog": "# Release 2.2\r\n```\r\nmagisk-swapspace by chickendrop89 ⓒ GPLv3 license\r\nusage: magiskswap <COMMAND> <VALUE> [OPTIONAL]\r\n\r\ncreate <size: GB> [priority] [preserve]\r\n  - Creates swapfile and swaps-on\r\n    (?) [preserve] option enables the previously disabled swapfile\r\n\r\nremove [preserve]\r\n  - Permanently swaps-off and deletes swapfile\r\n    (?) [preserve] option only disables it\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <0-200> [show] [reset]\r\n  - Controls how agressively Linux swaps anonymous memory\r\n\r\nvfs-cache-pressure <1-∞> [show] [reset] \r\n  - Controls the tendency of the kernel to reclaim the memory\r\n\r\n(?) These commands are presistent across reboots (?)\r\n```\r\n\r\n## Changelog\r\n- Use better way of checking if boot completed\r\n- Sped up the installation a bit\r\n- Future-proof for newer magisk versions\r\n- Add support for MMRL repo.json\r\n##### ⚠️ This version is deprecating older superuser managers (Magisk: 26) (KSU: 0.9.3) ⚠️\r\n\r\n------------------------\r\n\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/magisk-swapspace/total?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20releases&labelColor=black&color=grey)](https://github.com/chickendrop89/magisk-swapspace/releases) [![SourceForge](https://img.shields.io/sourceforge/dt/magisk-swapspace?style=for-the-badge&logo=sourceforge&logoColor=white&label=SourceForge&labelColor=black&color=grey)](https://sourceforge.net/projects/magisk-swapspace/files)\r\n",
+      "size": 27888,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1724720246,
+      "version": "2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/2.1/magiskswapspace.zip",
+      "changelog": "# Release 2.1\r\n```\r\nmagisk-swapspace by chickendrop89 ⓒ GPLv3 license\r\nusage: magiskswap <COMMAND> <VALUE> [OPTIONAL]\r\n\r\ncreate <size: GB> [priority] [preserve]\r\n  - Creates swapfile and swaps-on\r\n    (?) [preserve] option enables the previously disabled swapfile\r\n\r\nremove [preserve]\r\n  - Permanently swaps-off and deletes swapfile\r\n    (?) [preserve] option only disables it\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <0-200> [show] [reset]\r\n  - Controls how agressively Linux swaps anonymous memory\r\n\r\nvfs-cache-pressure <1-∞> [show] [reset] \r\n  - Controls the tendency of the kernel to reclaim the memory\r\n\r\n(?) These commands are presistent across reboots (?)\r\n```\r\n\r\n## Changelog\r\n- Fix some unexpected behaviour with the free space check\r\n- Refactor some code to be POSIX compliant\r\n- Fix wrong command ranges with `swappiness`\r\n\r\n------------------------\r\n\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/magisk-swapspace/total?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20releases&labelColor=black&color=orange)](https://github.com/chickendrop89/magisk-swapspace/releases) [![SourceForge](https://img.shields.io/sourceforge/dt/magisk-swapspace?style=for-the-badge&logo=sourceforge&logoColor=white&label=SourceForge&labelColor=black&color=orange)](https://sourceforge.net/projects/magisk-swapspace/files)\r\n",
+      "size": 27216,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721411058,
+      "version": "2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/2.0/magiskswapspace.zip",
+      "changelog": "# Release 2.0\r\n```\r\nmagisk-swapspace by chickendrop89 ⓒ GPLv3 license\r\nusage: magiskswap <COMMAND> <VALUE> [OPTIONAL]\r\n\r\ncreate <size: GB> [priority] [preserve]\r\n  - Creates swapfile and swaps-on\r\n    (?) [preserve] option enables the previously disabled swapfile\r\n\r\nremove [preserve]\r\n  - Permanently swaps-off and deletes swapfile\r\n    (?) [preserve] option only disables it\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <0-200> [show] [reset]\r\n  - Controls how agressively Linux swaps anonymous memory\r\n\r\nvfs-cache-pressure <1-∞> [show] [reset] \r\n  - Controls the tendency of the kernel to reclaim the memory\r\n\r\n(?) These commands are presistent across reboots (?)\r\n```\r\n\r\n## Changelog\r\n- Reword the `add` command to `crerate`\r\n- Reword the `keep` option to `preserve`\r\n- Allow setting `swappiness` to `0` for some reason (not recommended)\r\n- Fix wrong command ranges with `create`\r\n- Make the usage block more understandable\r\n- Add a free space check\r\n- Optimize the code\r\n\r\n------------------------\r\n\r\n[![GitHub Releases](https://img.shields.io/github/downloads/chickendrop89/magisk-swapspace/total?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20releases&labelColor=black&color=orange)](https://github.com/chickendrop89/magisk-swapspace/releases) [![SourceForge](https://img.shields.io/sourceforge/dt/magisk-swapspace?style=for-the-badge&logo=sourceforge&logoColor=white&label=SourceForge&labelColor=black&color=orange)](https://sourceforge.net/projects/magisk-swapspace/files)",
+      "size": 27169,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1720540426,
+      "version": "1.3",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/1.3/magiskswapspace.zip",
+      "changelog": "# Release 1.3\r\n- Flash in **Magisk 20.4+** or **KernelSU 0.6.7+**\r\n\r\n```\r\nmagisk-swapspace by chickendrop89\r\nusage: magiskswap <NAME> <VALUE> [OPTIONAL]\r\n\r\nadd <size in GB> [priority] [keep]\r\n  - Creates swapfile and swaps-on\r\n\r\nremove [keep]   \r\n  - Permanently swaps-off and deletes swapfile\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <1-200> [show] [reset]\r\n  - Controls how agressively Linux swaps anonymous memory\r\n\r\nvfs-cache-pressure <1-∞> [show] [reset] \r\n  - Controls the tendency of the kernel to reclaim the memory\r\n\r\nNotes:\r\n- [remove keep, add keep]: \r\n Instead of deleting, swap-off permanently but keep the file,\r\n Later, use \"magiskswap add keep\" to use the old swapfile         \r\n```\r\n\r\n## Changelog\r\n- Upstream the MMT-EX template to 3.7\r\n- Stop the module from unnecessarily modifying `swappiness`\r\n",
+      "size": 87646,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703364457,
+      "version": "1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/1.2/magiskswapspace.zip",
+      "changelog": "# Release 1.2\r\n- Flash in **Magisk 20.4+** or **KernelSU 0.6.7+**\r\n\r\n```\r\nmagisk-swapspace by chickendrop89\r\nusage: magiskswap <NAME> <VALUE> [OPTIONAL]\r\n\r\nadd <size in GB> [priority] [keep]\r\n  - Creates swapfile and swaps-on\r\n\r\nremove [keep]   \r\n  - Permanently swaps-off and deletes swapfile\r\n\r\nstatus [swapon] [swapoff]\r\n  - Prints swapfile size and status\r\n\r\nswappiness <1-200> [show] [reset]\r\n  - Controls how agressively Linux swaps anonymous memory\r\n\r\nvfs-cache-pressure <1-∞> [show] [reset] \r\n  - Controls the tendency of the kernel to reclaim the memory\r\n\r\nNotes:\r\n- [remove keep, add keep]: \r\n Instead of deleting, swap-off permanently but keep the file,\r\n Later, use \"magiskswap add keep\" to use the old swapfile         \r\n```\r\n\r\n## Changelog\r\n- Add option to `swapon` and `swapoff` on demand (via `status` command)\r\n- Add option to `keep` the swapfile on removal, effectively just disabling it\r\n- Fix mangled output and spelling mistake with the `status` command",
+      "size": 214374,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701370182,
+      "version": "1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/1.1/magiskswapspace.zip",
+      "changelog": "# Release 1.1\r\n- Flash in **Magisk 20.4+** or **KernelSU 0.6.7+**\r\n\r\n```\r\n(magisk-swapspace) by chickendrop89                              \r\n usage: magiskswap <NAME> <VALUE> [OPTIONAL]                      \r\n                                                                  \r\n add <SIZE GB> [PRIORITY]                                         \r\n      - Creates swapfile and swaps-on                             \r\n                                                                  \r\n remove              - Removes swapfile and swaps-off             \r\n status              - Prints swapfile size and status            \r\n                                                                  \r\n swappiness <1-200> [show] [reset]                                \r\n     - Controls how agressively Linux swaps anonymous memory      \r\n                                                                  \r\n vfs-cache-pressure <1-∞> [show] [reset]                          \r\n     - Controls the tendency of the kernel to reclaim the memory\r\n```\r\n\r\n### Changelog:\r\n- Add option to `reset` the kernel tunables to unmodified value\r\n- Add option to `show` the current and unmodified kernel tunable values\r\n- Fix errors when tuning `swappiness` and `vfs-cache-pressure`\r\n- Make the usage block more readable",
+      "size": 152414,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701002286,
+      "version": "1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/chkndrp/magisk-swapspace/releases/download/1.0/magiskswapspace.zip",
+      "changelog": "# Release 1.0\r\n- Flash in **Magisk 20.4+** or **KernelSU 0.6.7+**\r\n\r\n```\r\n(magisk-swapspace) by chickendrop89                              \r\n usage: magiskswap <NAME> <VALUE> [OPTIONAL]                      \r\n                                                                  \r\n add <SIZE GB> [PRIORITY]                                         \r\n      - Creates swapfile and swaps-on                             \r\n                                                                  \r\n remove              - Removes swapfile and swaps-off             \r\n status              - Prints swapfile size and status            \r\n                                                                  \r\n swappiness <1-200> <blank to reset>                              \r\n     - Controls how agressively Linux swaps anonymous memory      \r\n                                                                  \r\n vfs-cache-pressure <1-∞> <blank to reset>                        \r\n     - Controls the tendency of the kernel to reclaim the memory\r\n```\r\n\r\n## Changelog\r\n- Initial release",
+      "size": 90451,
+      "prerelease": true
     }
   ],
   "version": "3.0",

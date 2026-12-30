@@ -3,16 +3,69 @@
   "timestamp": 1794204835,
   "versions": [
     {
-      "timestamp": 1794204835,
-      "version": "6.0 (stable-2026.11.09)",
+      "timestamp": 1794208435,
+      "version": "V6.0",
       "versionCode": 60,
       "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V6.0/KernelEnhancerV6.0.zip",
       "changelog": "**Kernel** **Enhancer** V6.0 (stable-2026.11.09)\r\n\r\n- Three profiles now: Battery, Balanced, Performance. Your old V5 tuning is the Balanced one.\r\n- Action button cycles through the profiles and applies them right away, no reboot.\r\n- Restore stock puts every original kernel value back, also without a reboot.\r\n- New WebUI in the Network Enhancer style, with Light / Extreme Black themes and 15 languages.\r\n- Home shows your profile, kernel, RAM/ZRAM usage and CPU clusters live.\r\n- Logs viewer with search, copy and export, plus a one-tap bug report.\r\n- Zip is signed and every file is checked on install, so a modified zip won't flash.",
       "size": 2631758,
-      "prerelease": false,
-      "sha256": "7175286bf8b2ab84acc8a040d689817c76bbe9883ca1d7d26d58062f4753d00f"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780907002,
+      "version": "V5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V5.0/KernelEnhancerV5.0.zip",
+      "changelog": "• Optimize CPU Scheduling \r\n• Improve Memory Management\r\n• Enhance Gaming Stability\r\n• Reduce System Latency \r\n• Improve Multitasking \r\n• Better Thermal Balance \r\n• Increase Overall Responsiveness \r\n• Maintain Battery Efficiency\r\n•📋Full Changelog: [Click Here](https://github.com/RAAJK20Pro/KernelEnhancer/blob/main/CHANGELOG.md)",
+      "size": 404890,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777492312,
+      "version": "V4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V4.0/KernelEnhancer-4.0.zip",
+      "changelog": "**KernelEnhancer**  V4\r\n• Improved boot-time execution & stability\r\n• Enhanced CPU, VM & I/O tuning logic\r\n• Optimized for better battery & lower latency\r\n• Refined scheduler and input boost behavior\r\n• Improved compatibility across kernels\r\n• Cleaner logging and execution flow",
+      "size": 392818,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754848286,
+      "version": "V3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V3.0/KernelEnhancer-3.0.zip",
+      "changelog": "",
+      "size": 14195,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753483918,
+      "version": "V2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V2.0/KernelEnhancer-2.0.zip",
+      "changelog": "KernelEnhancer V2.0 ( 2025/07/26)\r\n\r\nAuthor :- @RAAJK20Pro\r\n\r\n⚡ Performance Boost Tweaks\r\n⧫︎Optimized VM settings for multitasking  \r\n⧫︎Lower latency scheduler tweaks  \r\n⧫︎GPU perf unlocks (Adreno/Mali)  \r\n⧫︎Improved I/O scheduler tuning \r\n🎮 Gaming Focus & Battery \r\n⧫︎Reduced jitter with autogroup disable  \r\n⧫︎RT task prioritization\r\n⧫︎Low Latency & High Throughput\r\n🧠 Memory Management: \r\n⧫︎Dynamic Dalvik heap sizing (RAM-based)  \r\n⧫︎ZRAM/disk cache optimizations  \r\n⧫︎Periodic cache cleaning \r\n\r\n🔒 Stability\r\n⧫︎Emergency logging system  \r\n⧫︎File write retries for reliability  \r\n⧫︎Exclusive lock to prevent duplicates  ",
+      "size": 19627,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752262982,
+      "version": "V1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V1.1/KernelEnhancerV1.1.zip",
+      "changelog": " **Changelog** v1.1 – **KernelEnhancer**\r\n\r\n✅ Added dynamic CPU governor detection (schedutil, walt)\r\n\r\n⚡ Boosted CPU & GPU performance parameters\r\n\r\n🔁 Optimized I/O scheduler & storage latency\r\n\r\n🧠 Tuned virtual memory & ZRAM for smoother multitasking\r\n\r\n🎮 Disabled GPU thermal throttling for stable Gaming FPS\r\n\r\n📶 Removed Network Tweaks , Upcoming **NetworkEnhancer** Module\r\n\r\n📜 Logs stored in /sdcard/KernelEnhancer.log for easy tracking\r\n\r\n🔐 Added safe permission handling for system tweaks\r\n\r\n",
+      "size": 15505,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751202828,
+      "version": "V1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/RAAJK20Pro/KernelEnhancer/releases/download/V1.0/KernelEnhancer1.0.zip",
+      "changelog": "> **Performance** **Boost** —  Tuned Schedutil governor, and improves CPU/GPU scaling.\r\n\r\n> **Battery** **Friendly** — Reduced background load.\r\n\r\n> **Thermal** **Tweaks** — Disables aggressive GPU throttling and unnecessary kernel panic.\r\n\r\n> **Faster** **I/O** — Uses deadline scheduler with tuned queue parameters.\r\n\r\n> **Memory** **Optimizations** — Balanced swappiness, dirty ratios, ZRAM read-ahead, and cache pressure.\r\n\r\n> **Gaming** **Ready** — Lower latency, no throttling, smoother FPS.",
+      "size": 16083,
+      "prerelease": false
     }
   ],
-  "version": "6.0 (stable-2026.11.09)",
+  "version": "V6.0",
   "versionCode": 60
 }

@@ -3,7 +3,7 @@
   "timestamp": 1792403480,
   "versions": [
     {
-      "timestamp": 1792403480,
+      "timestamp": 1792410680,
       "version": "v10.1",
       "versionCode": 101,
       "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v10.1/Simple_Flag_Secure_Zygisk_v10.1.zip",
@@ -11,6 +11,78 @@
       "size": 19446,
       "prerelease": false,
       "sha256": "655131b211c4ad437ca8cbaabf08f37d3bb2b95cb14e97ecf837be826720c9a7"
+    },
+    {
+      "timestamp": 1792328530,
+      "version": "v10.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v10.0/Simple_Flag_Secure_Zygisk_v10.0.zip",
+      "changelog": "# 👀 Simple Flag Secure v10.0 — Unified Triple-Architecture Release\r\n\r\n> [!NOTE]\r\n> **Why jump to v10.0 (and where are v8 & v9)?**\r\n> During development, **v8** was built as the Standalone/Meta-Module architecture rewrite and **v9** was the dedicated Zygisk native overhaul. To eliminate confusing separate release trees, avoid fragmentation from unstable beta builds, and celebrate the arrival of the 3rd architecture (LSPatch/LSPosed for Non-Root), all developments have converged into **v10.0**!\r\n\r\n---\r\n\r\n### 📱 [v10] Non-Root Edition (LSPatch & LSPosed APK)\r\n- 🚀 **Works Without Root**: Take screenshots in restricted apps on unrooted phones by patching them with **[JingMatrix LSPatch](https://github.com/JingMatrix/LSPatch)**.\r\n- 🧩 **LSPosed Compatible**: Also works directly as a standard module inside LSPosed if your device is rooted.\r\n- 🔕 **Blocks Screenshot Alerts**: Stops apps (like WhatsApp, Snapchat) from notifying the sender or showing warning toasts when you take a screenshot.\r\n- 🪶 **Super Small**: Just **~16.5 KB**.\r\n\r\n---\r\n\r\n### ⚡ [v9] Zygisk Edition (RAM-Only / In-Memory)\r\n- 🥷 **Smart Per-App Hooking**:\r\n  - Automatically bypasses restrictions inside apps while staying completely hidden.\r\n  - Keeps banking and payment apps safe: add them to your DenyList or Umount list and screenshots will still work everywhere!\r\n- ⚡ **Recommended Setup**: Works best with **Zygisk Next** or **ReZygisk** (fixes issues on Xiaomi, OnePlus, and Samsung ROMs).\r\n- 🪶 **Zero File Changes**: Keeps your system 100% clean—nothing modified on disk. Download size is only **~19 KB**.\r\n\r\n---\r\n\r\n### 🛡️ [v8] Standalone Edition (No Zygisk Required)\r\n- 🛠️ **100% Standalone**: Automatically patches screenshot restrictions on boot without needing Zygisk or Xposed.\r\n- 📱 **OnePlus & Oppo Fix**: Fixed screenshot blocking on OnePlus (OxygenOS & ColorOS 14) so screenshots capture properly.\r\n- 🔄 **Built-in Auto-Mount**: Works out of the box on Magisk, KernelSU, and APatch.\r\n- 🥷 **Full SUSFS Support**: If your kernel supports SUSFS, Standalone is completely hidden without needing any extra hiding modules.\r\n- 🎛️ **Action Menu & Privacy Toggle**: Tap Action in your root manager and press **Volume Up** to toggle Privacy Mode (block screenshots everywhere) or **Volume Down** to save logs.\r\n- 🪶 **Tiny Size**: Just **~172 KB**.\r\n",
+      "size": 19290,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790443679,
+      "version": "v7.7",
+      "versionCode": 77,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v7.7/Simple_Flag_Secure_v7.7.zip",
+      "changelog": "# 👀 Simple Flag Secure v7.7 - (_Thala for a Reason_)\r\n\r\n- 🪶 **75% Smaller Size**: Shrunk from 1.1 MB down to just **286 KB** while keeping all features intact.\r\n- 📱 **Fixed Xiaomi & POCO (HyperOS / MIUI)**: Fixed screenshot blocking and capture timeouts on HyperOS and MIUI.\r\n- 🔕 **Removed Screen Share Warning**: Suppressed the annoying *\"App content hidden from screen share for security\"* popup on Android 15/16.\r\n- 🎛️ **Volume Key Action Menu**:\r\n  - **[Vol +]**: Instantly toggle between **Allowed** and **Blocked** (Privacy Mode) without rebooting.\r\n  - **[Vol -]**: Starts a live debug recording session with simple step-by-step guidance.\r\n- ⚡ **Easy 1-Click Log Recording**: Press any button (Power or Volume) to finish recording. Both `sfs_debug.log` and `services.jar` are automatically saved to your **Downloads** folder.\r\n- 🔋 **Zero Battery Drain**: 100% stock battery life with zero background services or daemons running.\r\n- 🎨 **Cleaner System Icons**: Clean notifications with official system icons for Allowed, Blocked, and Saved states.\r\n",
+      "size": 293005,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790254596,
+      "version": "v7",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v7/Simple_Flag_Secure_v7.zip",
+      "changelog": "### ✨ What's New in v7:\r\n\r\n* 🔄 **Added Action Button Mode Toggle** to switch between **ALLOWED** (screenshots unblocked) and **BLOCKED** (privacy mode) without rebooting.\r\n* 🔧 **Fixed the OnePlus Power Button issue** on OxygenOS/ColorOS by patching `verify`, restoring power menu and hardware key combinations.\r\n* 📦 **Removed the Meta-Module dependency** for KernelSU and APatch with fully standalone mounting support.\r\n* ⚡ **Added Smart SystemUI Reload** with a 3-second delay for applying mode changes system-wide without killing background apps.\r\n* 🛡️ **Added Action Button Guard** to prevent invalid toggles when `services.jar` is not mounted.\r\n* 📊 **Added Screenshot Mode Status** Displays the current mode (`[ 🔓 ALLOWED ]` / `[ 🔒 BLOCKED ]`) directly in the module manager.\r\n* 🔍 **Added Built-in Diagnostics** via `action.sh debug` for mount health, secure flags, window focus, and OEM policies.\r\n* 📝 **Auto-Saved Installation Logs**: Installation logs are now automatically saved to `/sdcard/Download/sfs_install.log` and the module folder without requiring manual saving.\r\n* 🚀 **Added Boot Integrity & Health Checks** with automatic mount verification and status notifications.\r\n* 🔔 **Added Rich Shell Notifications** for mode changes, boot status, and installation events.\r\n* 🔄 **Added Direct Manager Updates** with one-click update checks and downloads through Magisk, KernelSU, and APatch.\r\n* 🧹 **Added automatic cleanup** of diagnostic logs and temporary files when the module is uninstalled.\r\n\r\n### 📝 Must Read:\r\n\r\n* ⚠️ **Reboot is not required** when switching between ALLOWED and BLOCKED modes using the Action Button.\r\n* 📱 OnePlus/OxygenOS/ColorOS users should benefit from the power button and hardware key fixes.\r\n* 🧩 KernelSU and APatch users **no longer need Meta-Module** for mounting, while existing Meta-Module setups remain compatible.\r\n* 🔍 If the module reports `[Mount: FAIL]`, use `action.sh debug` to generate diagnostic logs before reporting an issue.\r\n* 🔄 **Remove the previous version of Simple Flag Secure before installing v7.**",
+      "size": 1318961,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789298001,
+      "version": "v6",
+      "versionCode": 6,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/v6/Simple_Flag_Secure_v6_Hotfix.zip",
+      "changelog": "## 🛠️ HotFix:\r\n1. **Fixed False-Positive KSU/APatch Notice:** Replaced leftover folder checks with active binary/env checks, so Magisk users will no longer see unnecessary metamodule warnings.\r\n2. **Fixed Temp File & Android 15 Container Crash:** Sanitized filename generation to eliminate directory-slash errors on multi-DEX containers (`classes.dex/1`) and added proper container repacking.\r\n\r\n### ✨ What's New in v6:\r\n\r\n* ⚡ **Reworked the patching engine using dexlib2** for significantly faster and more efficient processing.\r\n* 🚀 **Added parallel dex patching** to process multiple DEX files simultaneously.\r\n* 📈 **Achieved ~253% faster processing** compared to the version 5 in testing.\r\n* 🆕 **32-bit devices are supported again** v6 is no longer limited by the previous architecture-specific binaries.\r\n* 📱 **Tested on HyperOS Android 17** with the new patching engine.\r\n* 🧹 Removed the old `apktool.jar` based patching workflow and unnecessary binaries.\r\n* 🛠️ Added a new `SfsPatcher` class with improved patching logic and handling.\r\n* 🔧 Streamlined the module structure and replaced deprecated components with optimized alternatives.\r\n* 📦 Improved compatibility with newer Android versions and OEM ROMs.\r\n\r\n### 📝 Must Read:\r\n\r\n* 🗑️ **Remove the previous version of Simple Flag Secure before installing v6.**\r\n* ⚠️ OEM ROM compatibility may still vary depending on the ROM. Modified/customized OEM ROMs may not work.\r\n* ✅ Custom ROMs and supported OEM ROMs should benefit from the new dexlib2-based patching engine.\r\n* 🚀 v6 is a **major performance-focused update**, especially for devices with multiple dex files in services.jar.\r\n",
+      "size": 1313798,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750565818,
+      "version": "MOD-V4",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/MOD-V4/Simple-Flag-Secure-V4.zip",
+      "changelog": "# 🆕 Changelog - MOD-V4\r\n\r\n- 🙏 **Special Thanks**: Huge thanks to @NaoUsemDrogas for testing and valuable feedback!  \r\n- 🛠️ **File Permission Fixes**: Resolved permission issues on read-only ROMs for smoother installations.  \r\n- 🔊 **Volume Key Backup Wipe**: Added option to delete old backups using volume keys during install.  \r\n- ⚙️ **Better Arm64 Support**: Enhanced compatibility for arm64-only systems.  \r\n- 📦 **Reduced Module Size**: Optimized binaries and cleaned up assets for a lighter package (1.97MB to 1.60MB).",
+      "size": 1663807,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750516027,
+      "version": "MOD-V3",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/MOD-V3/Simple-Flag-Secure-V3.zip",
+      "changelog": "# 🆕 Changelog - MOD-V3\r\n\r\n- ⚙️ **Optimized Module Structure**: Reduced redundancy and cleaned up code for better maintainability.\r\n- 🚫 **Screenshot Detection Blocked**: Prevents apps from detecting when a screenshot is taken.\r\n- 🔗 **Improved Support & Compatibility**: Better handling on newer Android versions and different environments.\r\n- ⚡ **Boosted I/O Performance**: Uses fstrim and similar commands to improve performance during installation.\r\n- 📱 **OEM Compatibility**: May work on popular OEM skins like Realme UI, ColorOS, HyperOS, and One UI.",
+      "size": 2062496,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1718084990,
+      "version": "MOD-V2",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/MOD-V2/Simple.Flag.Secure.zip",
+      "changelog": "• Changed Temporary Directory to **/data/#SFS** to avoid Read Only Rom Issue",
+      "size": 2101601,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1717948558,
+      "version": "MOD",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/ShivamXD6/Simple-Flag-Secure/releases/download/MOD/Simple.Flag.Secure.zip",
+      "changelog": "- Initial Release",
+      "size": 2101585,
+      "prerelease": false
     }
   ],
   "version": "v10.1",

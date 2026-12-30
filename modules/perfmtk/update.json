@@ -3,7 +3,7 @@
   "timestamp": 1798519685,
   "versions": [
     {
-      "timestamp": 1798519685,
+      "timestamp": 1798523285,
       "version": "v18.4",
       "versionCode": 184,
       "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.4/PerfMTK-v18.4.zip",
@@ -11,6 +11,330 @@
       "size": 897821,
       "prerelease": false,
       "sha256": "7448e115fbd894002bda66556bb8520d0a17176a7f23d7c2bbf76f6b64d86ca1"
+    },
+    {
+      "timestamp": 1798509819,
+      "version": "v18.3",
+      "versionCode": 183,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.3/PerfMTK-v18.3.zip",
+      "changelog": "# Changelog\r\n\r\n## v18.3\r\n\r\n- **Per-Profile `GED_KPI_ENABLE` Control**: Added `GED_KPI_ENABLE` (`-1` Auto/Stock default, `0` Off, `1` On) with stock capture, drift reinforcement, clean restore on reset, and `features.ged_kpi` capability reporting.\r\n- **Per-Game Resolution Downscaling (Android 12+)**: Added `downscale=0.30..0.90` (step `0.05`) using the native `am compat` backend (avoids OEM Game Turbo cropping), atomic ledger (`/data/adb/perfmtk_backup/downscale_orig.conf`), `perfmtk --reset-downscale` / IPC cleanup, `features.game_downscale` capability reporting, and automatic restoration on uninstall.\r\n- **Render Booster & Adaptive Budget Fixes**: Added periodic in-memory thread clone re-auditing for late-spawned render threads, removed the `reinforce_policy_max_freqs` conflict in `performance`, switched `adaptive_budget` to read `/sys/kernel/thermal/is_cpu_limit` directly (multi-SoC 2/3-cluster safe), normalized kHz/Hz GPU OPP units for non-devfreq SoCs, ensured clean `adaptive_budget` / `cpu_driver` state resets across profile switches, and added an O(1) idle fast-path.\r\n- **HAL Hooks, Security & Engine Hardening**: Tightened PowerHAL/ThermalHAL cmdline matching to reject stub/example binaries, reduced `libperfmtk_powerhook.so` RSS (`-256 KB`) with lock-free atomic seqlock reads and cached `libperfmtk_thermalhook.so` prefix fast-path, locked `@perfmtkd_ctrl` mutations to `root` + `PerfMTK Manager`, unified the cached `fpsgo_status` reader, and resolved thread-safety/concurrency issues across drivers.\r\n- **Companion Compatibility**: Designed for `PerfMTK Manager v10.1.0` and `PerfMTK-Hook v6.4`.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v18.2...v18.3",
+      "size": 878420,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798433028,
+      "version": "v18.2",
+      "versionCode": 182,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.2/PerfMTK-v18.2.zip",
+      "changelog": "# Changelog\r\n\r\n## v18.2\r\n\r\n- **MediaTek GPU Compatibility Overhaul**:\r\n  - Fixed `loading_base_dvfs_step` ratchet bug: removed the `= 4` (`0x0004`) default that zeroed `ultra_low_step_size` and locked GPUs at max OPP in `balanced` / `powersave` / `powersave+` on non-CSF Mali GPUs. Explicit overrides now capture stock in **hex base 16**, preserve the high byte, write uncached, and restore on reset.\r\n  - Added multi-generation working GPU OPP probing (`stack_working_opp_table` → `gpu_working_opp_table` → `gpufreq_opp_dump` → `devfreq`), descending sort/deduplication, and `gpu_type = \"devfreq\"` detection when `/proc/gpufreq*` is absent — populating all OPPs on devices without devfreq.\r\n  - Fixed `/proc/gpufreqv2/limit_table` verb (`\"ignore\"` → `\"switch\"`), stopped blind lossy `timer_base_dvfs_margin = 798/0` writes, preserved stock `is_GED_KPI_enabled` in `powersave`/`powersave+`, gated `dvfs_loading_mode` to Mali CSF (`mcu_shader_pwroff_timeout_ns`), captured/restored `dcs_mode`, kept `GPU_GOVERNOR=\"dummy\"` on proxy devfreq, and updated `gpu_op_probe()` to accept `gpufreqv2`/`gpufreq` without devfreq.\r\n  - Updated `gpufreq_status` fallback telemetry to prioritize `[STACK OPP]`/`[STACK-OPP]` and support Linux `6.12` `[GPU-OPP]`.\r\n  - Added legacy Linux `3.18`–`4.14` fallbacks: shared GED HAL path resolver (`/sys/kernel/ged/hal` → `/sys/kernel/debug/ged/hal` → `/d/ged/hal`), `/proc/gpufreq/gpufreq_limited_thermal_ignore` (without touching PMIC `*_oc_ignore` / `*_low_batt_*` fuses), tabular `helio-dvfsrc/dvfsrc_opp_table` parsing (`[OPPxx]: ... <khz> khz`) for DRAM bounds and OPP release count, and debugfs/procfs `fpsgo_status` fallback in `render_booster`.\r\n  - **Note for upgrading users on devices with empty GPU bounds**: run `su -c \"perfmtk --reprobe\"` (or reinstall the module) so `device.conf` picks up the working OPP table.\r\n- **Manager Compatibility**: Fully compatible with `PerfMTK Manager v10.0.1` (no ABI changes).\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v18.1...v18.2",
+      "size": 843535,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798402518,
+      "version": "v18.1",
+      "versionCode": 181,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.1/PerfMTK-v18.1.zip",
+      "changelog": "# Changelog\r\n\r\n## v18.1\r\n\r\n- **Optional PowerHook & ThermalHook Selector (Custom Mode)**: Choose whether to install HAL hooks (`VOL+` install / `VOL-` safe mode) during Custom Mode installation.\r\n- **Safe Express Mode Android Gating**: Express Mode now enables HAL hooks automatically only on verified Android 14–16 (`SDK 34–36`), automatically skipping them on MIUI 14 / Android ≤ 13 (`SDK <= 33`) and Android 17+ (`SDK >= 37`) to prevent bootloops.\r\n- **1-Boot Bootloop Self-Recovery Fuse**: `post-fs-data.sh` writes `.hook_boot_pending` before mounting the HAL overlay and `service.sh` clears it on `sys.boot_completed=1`; if a boot ever fails to complete, the next boot automatically creates `.disable_hal_hooks` and skips the overlay.\r\n- **Dynamic `sepolicy.rule` Generation (Android 10 / Legacy Boot Fix)**: `sepolicy.rule` ships with base socket/SurfaceFlinger rules only (~1.3 KiB), and `customize.sh` appends rules only for the exact installed PowerHAL/ThermalHAL SELinux domains (`< 2.7 KiB` with hooks, `~1.3 KiB` without hooks), fixing the Android 10 (`begonia` / crDroid 6.27) boot regression caused by unused `mtk_hal_thermal` / `hal_thermal_mtk` rules pushing the file past 4 KiB.\r\n- **Legacy MT6785 / Kernel 4.14 Telemetry Fix**: Normalized `helio-dvfsrc/dvfsrc_dump` `DDR` values (Hz/kHz/MHz, with 16-line scan limit) and added `g_cur_opp_freq` parsing for `/proc/gpufreq/gpufreq_var_dump` plus 64-bit safe devfreq/GED/gpufreqv2 parsing so legacy devices report accurate DRAM and GPU frequencies instead of raw kHz or `N/A`.\r\n- **Manager Compatibility**: Fully compatible with `PerfMTK Manager v10.0.0` (no ABI changes).\r\n\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v18.0...v18.1",
+      "size": 833259,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798358869,
+      "version": "v18.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v18.0/PerfMTK-v18.0.zip",
+      "changelog": "# Changelog\r\n\r\n## v18.0\r\n\r\n- **Thermal Authority & ThermalHook Overlay**: Real-time ThermalHAL interception, `sports_mode=0` MCUPM silicon-cap unlock, PCB-NTC skin compensation with 2-sample emergency hysteresis, and automatic `battery/charge_control_limit` reset to `0` when stopping OEM thermal services (also on `THERMAL_EMERGENCY` exit).\r\n- **Render Booster v3.1 & Isolated Audio Plane**: Streamlined 3-plane architecture with `RbLedger` exact restore, O(Δ) thread discovery, `500 ms` clone micro-burst, FPSGO zombie-clamp rescue, dedicated Big-core Audio Plane (`0` underruns), `system-background` HWC protection, and `kswapd0` unpinning for UE5 games.\r\n- **AdaptiveBudgetCtrl**: Dynamic thermal/GPU/FPSGO budget controller with tabular `fpsgo_status` parsing, Vulkan UE5 safety guard, and zero ping-pong reinforcement across CPU/GPU drivers.\r\n- **Dynamic LMKD & MGLRU Memory Engine**: Capability-driven `lmkd` ratio calibration from live `zram0/mm_stat`, atomic snapshot/restore with `oom_kill` + PSI auto-rollback watchdog and 30-min clean cooldown auto-rearm (3/boot cap), anti-refault `<= 8 GB` presets (`60/30/1000/60`), and `smaps`-sorted background pageout.\r\n- **Network Latency Driver**: Reversible `bbr` + `fq_codel`, multi-NIC `operstate` RPS/RFS steering, and Wi-Fi low-latency mode.\r\n- **Smart Charge, PD/PPS Bypass & v17.3 Upgrade Hardening**: Idempotent `SMART_CHG_NAVIGATION` / `hq_chg` NVDC bypass, `7 s` post-plug-in PD/PPS leak detection with two-phase edge re-trigger (compatible with `batterysecret` VDM authentication), `s_stock_*` anti-poisoning across restarts/`perfmtk -d`, `smart_chg` auto-detection with opt-in `Performance` bypass defaults, `store_mode` rejection, and automatic legacy `v17.3` config migration in `customize.sh`.\r\n- **16 KB Page-Size & Daemon Efficiency**: Dynamic `_SC_PAGESIZE` SHM support, mmap seqlock PowerHook/ThermalHook gates with O(1) HAL liveness checks, and ~31% lower daemon CPU overhead.\r\n\r\n### Notes\r\n\r\nUpgrade installs automatically migrate legacy `v17.3` `store_mode`, dual-enabled bypass/turbo flags, and `<= 8 GB` presets.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v17.3...v18.0",
+      "size": 831580,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795557175,
+      "version": "v17.3",
+      "versionCode": 173,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v17.3/PerfMTKv17.3.zip",
+      "changelog": "# Changelog\r\n\r\n## v17.3\r\n\r\n- **PowerHook Overlay (Android 14+ AIDL)**: Real-time MediaTek PowerHAL interception that prevents OEM frequency caps, thermal FPS throttling, and unwanted background interference during gaming (automatically skipped on legacy HIDL / Android 13 and older).\r\n- **Next-Gen RenderBooster & Low-Latency Scheduling**: Modular thread routing with isolated Prime/Big/VIP cpusets and real-time GPU/display sync for faster touch response, steadier 120 FPS, and fewer micro-stutters.\r\n- **Smart Fast Charge, Hardware Bypass & Battery Care**: Clear separation between thermal fast-charge unthrottling and true hardware battery bypass, customizable charging cut-off limit (75%–90%), and real-time battery telemetry (current, voltage, power, cycles, and health).\r\n- **Zero-Copy Telemetry & Profile Management**: Ultra-lightweight shared-memory telemetry for PerfMTK Manager, automatic timestamped profile backups with management/deletion, and a fully device-agnostic profile generator (`perfmtk -g`).\r\n- **Thermal, GPU & Memory Calibration**: Cooler sustained gaming temperatures, low-thrash memory presets for `<= 8 GB` RAM devices, and smoother CPU/GPU scaling with reduced frame-time jitter.\r\n- **Expanded MediaTek Compatibility & Installer Hardening**: Dynamic multi-SoC support across Dimensity (9400/9300 All-Big, 8300/8200/9200 Tri-Cluster, 7200/7050 Dual-Cluster) and Helio G-series (G99/G96/G90T), plus safer daemon restarts, touch-immune installer prompts, and Android 14–16 OEM fixes.\r\n\r\n### Notes\r\n\r\nPlease run `su -c perfmtk -d` and `su -c perfmtk -g` to regenerate hardware configurations and profiles.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v17.1...v17.3",
+      "size": 469504,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791677394,
+      "version": "v17.1",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v17.1/PerfMTKv17.1.zip",
+      "changelog": "# Changelog\r\n\r\n## v17.1\r\n\r\n- Devfreq Memory Subsystem: `userspace` governor integration preventing DRAM clock lock.\r\n- Display Driver Stabilization: eliminated buffer tearing glitches and 144Hz panel lock.\r\n- Native SurfaceFlinger Phase Synchronization respecting OEM dynamic durations.\r\n\r\n### Notes\r\n\r\nPlease run `su -c perfmtk -d` and `su -c perfmtk -g` for regenerate profiles.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v17.0...v17.1",
+      "size": 302435,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791516278,
+      "version": "v17.0",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v17.0/PerfMTKv17.0.zip",
+      "changelog": "# Changelog\r\n\r\n## v17.0\r\n\r\n- New MediaTek DVFSRC Hardware Interconnect Driver.\r\n- Next-Gen RenderBooster.\r\n- Advanced MediaTek FSTB & FPSGO Quantile Pacing.\r\n- Complete Purge of Legacy Thermal Guardian.\r\n- 67W / 120W Fast Charge Unthrottling & Smart Bypass.\r\n- Linux VM, zRAM & Storage Pipeline Overhaul.\r\n- Dynamic Display Refresh Rate & SurfaceFlinger Phase Synchronization.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v16.5...v17.0",
+      "size": 303095,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790554813,
+      "version": "v16.5",
+      "versionCode": 165,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v16.5/PerfMTKv16.5.zip",
+      "changelog": "# Changelog\r\n\r\n## v16.5\r\n\r\n- Fully dynamic, universal hardware probing and profile generation: eliminated all device-specific hardcodes, dynamically detecting OPP frequencies, cluster topologies, and CPU governor policies across any MediaTek platform.\r\n- Main UI thread RenderBooster integration: pins and elevates the application's main thread alongside render threads to Big/Prime cores for stutter-free frame generation.\r\n- Dynamic panel refresh rate probing: automatically detects max display refresh rate and clamps target frame rates appropriately for 60Hz, 90Hz, 120Hz, and 144Hz panels.\r\n- Standardized balanced profile generation: optimized baseline frequencies and EAS energy-efficiency sweet spots.\r\n- Dynamic game frame rate adaptation: eliminated fixed phase offset overrides in favor of adaptive SurfaceFlinger sync.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v16.4...v16.5",
+      "size": 248647,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790450261,
+      "version": "v16.4",
+      "versionCode": 164,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v16.4/PerfMTKv16.4.zip",
+      "changelog": "# Changelog\r\n\r\n## v16.4\r\n\r\n- Apps assigned to `powersave` or `powersave+` profiles now receive a 2000 ms grace period in balanced mode with active UCLAMP top-app boost during startup.\r\n- Direct `package:PID` atomic socket delivery from `system_server` to the native daemon.\r\n- Tuned SurfaceFlinger phase offsets and touch timers via `system.prop` to eliminate frame pacing jitter.\r\n- Cleaned up legacy installer routines in `customize.sh`, delegating full control to the native C engine.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v16.3...v16.4",
+      "size": 244058,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790141657,
+      "version": "v16.3",
+      "versionCode": 163,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v16.3/PerfMTKv16.3.zip",
+      "changelog": "# Changelog\r\n\r\n## v16.3\r\n\r\n* **Universal Dynamic Hardware Detection**:\r\n  * Dynamic CPU core control.\r\n  * Dynamic Big-core affinity mask calculation for any topology (4+3+1, 4+4, 6+2, 2+6, 8+4, 3+3+2, 8, 4).\r\n  * Dynamic display resolution detection.\r\n  * Full dynamic support for `\"auto\"` directives across all configuration templates.\r\n  \r\n* **Other changes**:\r\n  * Refined RenderBooster\r\n  * SurfaceFlinger Game Frame Rate Unlock\r\n  * Automated ThermalService Status Override\r\n  * GPU DVFS Dual Frequency Bounds & Legacy `gpufreq` Support\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v16.2...v16.3",
+      "size": 240321,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789849526,
+      "version": "v16.2",
+      "versionCode": 162,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v16.2/PerfMTKv16.2.zip",
+      "changelog": "# Changelog\r\n\r\n## v16.2\r\n\r\n> [!NOTE]\r\n> This release marks a massive upgrade for PerfMTK, bringing together all features, improvements, and optimizations developed since version 15.2 into a single, polished release.\r\n\r\n### Highlights (What's New)\r\n\r\n* **Brand New Native Engine**:\r\n  * Completely rewritten from scratch in high-performance native code to replace legacy scripts.\r\n  * Ultra-lightweight: runs quietly in the background using virtually zero battery and under 3 MB of RAM.\r\n  * Instant performance profile switching with zero delay when launching or switching apps.\r\n\r\n* **Rock-Solid Gaming & Stutter-Free Experience**:\r\n  * Tuned for high-refresh-rate gaming (stable 90–120 FPS in demanding games like PUBG Mobile, Warzone, and Genshin Impact).\r\n  * Smarter workload management ensures screen rendering stays buttery smooth and free of micro-stutters.\r\n\r\n* **Ultra-Responsive Touch**:\r\n  * Automatically unlocks higher touch response rates on supported screens for lightning-fast aiming, tapping, and gesture tracking.\r\n  * Smoother, more accurate touch input with reduced input latency.\r\n\r\n* **Charge Bypass & Battery Care**:\r\n  * **Cooler Gaming While Charging**: Safely bypasses battery heat generation during heavy gaming sessions, keeping your phone cool in your hands.\r\n  * **Battery Health Protection**: Set custom maximum charge limits (such as 80%) to prolong your battery's lifespan over time.\r\n  * **Thermal Safety Guard**: Automatically protects your device from dangerous battery temperatures.\r\n\r\n* **Smart Thermal Guardian**:\r\n  * Proactive temperature management prevents sudden, jarring FPS drops (thermal throttling) during long gaming sessions.\r\n  * Gradually balances performance and heat so your games stay smooth without drastic frame dips.\r\n\r\n* **Universal MediaTek Device Support**:\r\n  * Fully compatible with both Dimensity and Helio chipsets.\r\n  * Works seamlessly across major Android skins (Xiaomi HyperOS / MIUI, OnePlus / OPPO / Realme ColorOS, Vivo OriginOS, Samsung One UI, and custom AOSP ROMs).\r\n\r\n* **Revamped Companion App (PerfMTK-Manager)**:\r\n  * Sleek, modern dashboard showing live CPU, GPU, memory, and temperature stats.\r\n  * Easy-to-use sliders and toggles to customize your performance profiles and battery settings.\r\n  * Handy Quick Settings tiles to switch profiles or toggle Charge Bypass directly from your notification panel.\r\n\r\n* **Improved Terminal Menu**:\r\n  * Running `su -c perfmtk` now opens a clear, interactive dashboard with easy-to-navigate menus in English.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v15.2...v16.2",
+      "size": 229205,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782667874,
+      "version": "v15.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v15.2/PerfMTKv15.2.zip",
+      "changelog": "# Changelog\r\n\r\n## v15.2\r\n\r\n### What's new\r\n\r\n* **Optimized GPU Engine**: Completely redesigned how graphics frequencies are mapped and applied, resulting in faster profile switches and better management of game profiles.\r\n\r\n### Improvements\r\n\r\n* **Reduced Battery & CPU Overhead**: Replaced heavy system command calls with native, lightweight shell functions, resulting in a cleaner execution with less power consumption when checking or changing profiles.\r\n* **Refined Status Interface**: Improved the layout of the device status display and corrected frequency unit reporting so that the dashboard shows exact, readable values.\r\n\r\n---\r\n\r\n### Notes\r\n\r\n* **Configuration Update Recommended**: It is highly recommended to regenerate your device and profile configurations after updating. You can do this by running the following commands in a terminal (with root access):\r\n  * `su -c perfmtk -d` (to regenerate device configurations)\r\n  * `su -c perfmtk -g` (to regenerate default profiles)\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v15.0...v15.2",
+      "size": 234124,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782455554,
+      "version": "v15.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v15.0/PerfMTKv15.0.zip",
+      "changelog": "# Changelog\r\n\r\n## v15.0\r\n\r\n### What's new\r\n\r\n* **Advanced CPU Tuning (Multi-Policy Support)**: You can now customize speed behaviors (governors and responsiveness limits) independently for each CPU cluster (e.g., performance and efficiency cores), allowing for highly optimized custom profiles.\r\n* **Better GPU Compatibility**: Improved hardware detection for newer MediaTek devices, ensuring the graphics processor frequencies are detected and managed correctly even on custom kernels.\r\n\r\n### Improvements\r\n\r\n* **Rock-solid profile validation**: The engine now performs a thorough self-diagnostic scan on your profile settings before applying them, preventing invalid configurations from causing system instability.\r\n* **Android System Reliability**: Cleaned up internal commands to use native Android shells rather than external utilities, reducing resource usage and ensuring smooth operation across all Android versions.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v14.4...v15.0",
+      "size": 229061,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782186220,
+      "version": "v14.4",
+      "versionCode": 144,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v14.4/PerfMTKv14.4.zip",
+      "changelog": "# Changelog\r\n\r\n## v14.4\r\n\r\n### What's new\r\n\r\n* **Smoother scrolling**: The module now automatically patches MediaTek's power table (`powerscntbl.xml`) to remove artificial CPU speed restrictions during scroll gestures, resulting in noticeably more fluid scrolling across all apps\r\n\r\n### Improvements\r\n\r\n* **Cleaner installation experience**: The installation menus have been reworked for better clarity and responsiveness\r\n* **Smarter memory configuration**: Dalvik heap settings are now fully calculated based on your device's actual RAM, ensuring a better balance between app performance and memory usage\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v14.3...v14.4",
+      "size": 204418,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781997101,
+      "version": "v14.3",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v14.3/PerfMTKv14.3.zip",
+      "changelog": "# Changelog\r\n\r\n## v14.3\r\n\r\n### Changed\r\n\r\n* **post-fs-data.sh**: revert memory management changes\r\n* **Optimized daemon and perfmtk**: Bug fixes and performance improvements \r\n* **service.sh tuning updates**: Set the nr_request parameter to 64 to speed up the I/O response, and add checks to the scripts tweak \r\n* **Installer improvements**: Dynamically set Dalvik settings based on the total amount of RAM\r\n\r\n### Added\r\n* Add support for the new versions of KSU\r\n* Add the new daemon settings: SCREEN_OFF_PROFILE and APP_DEBOUNCE_MS in app_profiles.conf\r\n\r\n---\r\n\r\n### Notes\r\n* Update the LSPosed module to v5.0 to improve compatibility\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v13.0...v14.3",
+      "size": 204204,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775338153,
+      "version": "v13.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v13.0/PerfMTKv13.0.zip",
+      "changelog": "# Changelog\r\n\r\n## v13.0\r\n\r\n### Changed\r\n\r\n* **post-fs-data.sh**: optimized memory handling (swap/zram) for lower latency and better responsiveness\r\n* **Optimized daemon**: reduced overhead, asynchronous logging, and more efficient execution model\r\n* **Optimized perfmtk**: removed reliance on external commands in parsing, significantly reducing profile application time\r\n* **service.sh tuning updates**: improved I/O parameters for better stability and responsiveness, and remove dirty_writeback_centisecs tweak \r\n* **Installer improvements**: cleaner flow, reduced complexity, and more reliable execution\r\n---\r\n\r\n### Notes\r\n\r\n* Update the LSPosed module to v4.0 to improve compatibility\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v12.2...v13.0",
+      "size": 196872,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774837338,
+      "version": "v12.2",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v12.2/PerfMTKv12.2.zip",
+      "changelog": "# Changelog\r\n\r\n## v12.2\r\n\r\n### Changed\r\n\r\n* Resolved an issue that could cause errors on some devices #39 \r\n\r\n---\r\n\r\n### Notes\r\n\r\n* **If you update:** Please run the command `su -c perfmtk -d` in the terminal after installing and restarting\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v12.1...v12.2",
+      "size": 192489,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774807405,
+      "version": "v12.1",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v12.1/PerfMTKv12.1.zip",
+      "changelog": "# Changelog\r\n\r\n## v12.1\r\n\r\n### Changed\r\n\r\n* Bug fixes and performance improvements\r\n* Improved hardware detection\r\n* New interactive menu\r\n* Improved animations \r\n\r\n---\r\n\r\n### Notes\r\n\r\n* **If you update:** Please run the command `su -c perfmtk -d` in the terminal after installing and restarting\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v12.0...v12.1",
+      "size": 189901,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774153788,
+      "version": "v12.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v12.0/PerfMTKv12.0.zip",
+      "changelog": "# Changelog\r\n\r\n## v12.0\r\n\r\n### Changed\r\n\r\n* Bumped version to **v12.0**\r\n* Bug fixes and performance improvements\r\n\r\n---\r\n\r\n### Daemon\r\n\r\n* Switched back to **STREAM_SOCKET** for IPC\r\n* Updated **SELinux** policies to support stream socket communication\r\n* Improved performance and efficiency\r\n* Reduced excessive logging\r\n\r\n---\r\n\r\n### Notes\r\n\r\n* **Breaking change:** The daemon now uses **STREAM_SOCKET** instead of DGRAM\r\n* **LSPosed module update required:**\r\n  The LSPosed module must be updated to use stream socket communication mechanism\r\n* Additional improvements and optimizations were also applied to the **LSPosed module** for better compatibility and performance\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v11.1...v12.0",
+      "size": 161030,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770702254,
+      "version": "v11.1",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v11.1/PerfMTKv11.1.zip",
+      "changelog": "# Changelog\r\n\r\n## v11.1\r\n\r\n### Added\r\n\r\n* Backup and restore logic for profile configurations.\r\n* Cache system to optimize frequent read operations.\r\n* Persistent logging system with severity levels: INFO, WARN, ERROR.\r\n* Extended CPU information in device configuration.\r\n* New command-line options:\r\n\r\n  * `--backup`\r\n  * `--restore`\r\n  * `--status`\r\n  * `--validate`\r\n* Detailed logging for all daemon operations.\r\n* Reduced overhead by minimizing subshell usage and unnecessary pipes.\r\n* Improved trap handling and process cleanup.\r\n\r\n---\r\n\r\n### Changed\r\n\r\n* Updated version to **v11.1**.\r\n* Updated execution path for `perfmtk_daemon`.\r\n* Improved overall performance, logging, and profile management.\r\n\r\n---\r\n\r\n### Daemon Changes\r\n\r\n* Switched IPC socket implementation from **STREAM** to **DGRAM**.\r\n* Updated SELinux policy rules to allow DGRAM socket communication.\r\n* Improved core logic for application switching and profile application.\r\n* Optimized string processing routines.\r\n\r\n---\r\n\r\n### Fixed\r\n\r\n* Multiple internal daemon bugs.\r\n* Edge cases in profile application and app context switching.\r\n\r\n---\r\n\r\n### Notes\r\n\r\n* **Important:** The daemon now uses a **DGRAM-based, message-oriented IPC model**.\r\n* **LSPosed module update required:**\r\n  The LSPosed module must be updated to use the new DGRAM socket communication mechanism.\r\n  Older versions expecting STREAM-based communication will no longer be compatible.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v10.9...v11.1",
+      "size": 160598,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767394890,
+      "version": "v10.9",
+      "versionCode": 109,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v10.9/PerfMTKv10.9.zip",
+      "changelog": "## Changelog\r\n\r\n### Added\r\n- **Automatic Hardware Detection** for MediaTek (MTK) devices\r\n- **Customizable Profile Configurations**: Profile configurations now editable via `.conf` files\r\n- **Persistent Configuration Storage**:\r\n  - Device config: `/data/adb/modules/perfmtk/config/device.conf`\r\n  - Profile configs: `/data/adb/modules/perfmtk/config/profiles/*.conf`\r\n\r\n\r\n#### New CLI commands:\r\n```\r\n- perfmtk --detect         # Detect device hardware\r\n- perfmtk --generate       # Generate default profiles\r\n- perfmtk --list           # List available profiles\r\n- perfmtk --info           # Show device hardware info\r\n- perfmtk --edit <profile> # Edit profile configuration\r\n- perfmtk <custom_profile> # Apply custom profile\r\n```\r\n\r\n### PerfMTK Daemon\r\n- **IPC via Unix Domain Socket**: Event-driven architecture using abstract Unix socket for improved battery efficiency\r\n  - Receives screen on/off state changes\r\n  - Receives foreground application package updates\r\n  - Integrated with LSPosed hook module (optional but recommended for best performance)\r\n- **Automatic Fallback**: Uses legacy `dumpsys power` and `dumpsys window` queries when LSPosed is not installed\r\n- **SELinux Policy**: Added proper policy to permit `system_server` → `perfmtk_daemon` socket connections\r\n\r\n### Other changes\r\n- Improved installation and boot scripts\r\n- Replaced brittle, line-based cleanup logic with marker-range operations\r\n- Replaced hard-coded I/O tuning in `service.sh` with dynamic I/O tuning\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v8.7...v10.9",
+      "size": 137886,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745041330,
+      "version": "v8.7",
+      "versionCode": 87,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v8.7/PerfMTKv8.7.zip",
+      "changelog": "# Changelog\r\n\r\n### PerfMTK Daemon\r\n- Improve daemon efficiency with adaptive monitoring, inotify, and concurrency optimizations\r\n- Replaced shell command pipeline with native parsing, reducing overhead and improving reliability. Also refined screen state logic.\r\n\r\n### Changed\r\n- The config file app_profiles.conf is now stored in /data/local to prevent it from being deleted during module updates. It will only be removed when the module is fully uninstalled.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v8.5...v8.7",
+      "size": 114292,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742766918,
+      "version": "v8.5",
+      "versionCode": 85,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v8.5/PerfMTKv8.5.zip",
+      "changelog": "# Changelog\r\n\r\n### Added\r\n- **PerfMTK Daemon**: Added a daemon that monitors foreground applications and applies the corresponding performance profile from the configuration file.\r\n- Added `app_profiles.conf` to define energy profiles for applications, with a default global profile when no application is in the foreground.\r\n- Updated `service.sh` to start the PerfMTK Daemon if available, with a log message for daemon startup.\r\n- **Customize Script**: \r\n  - Added detailed descriptions for each configuration option in `customize.sh`.\r\n  - Included more device information (RAM, SOC, etc.) at the beginning of the script.\r\n  - Added more informative messages during each installation step.\r\n  - Improved the presentation of the selection options.\r\n  - Added an option to install the daemon during the setup process.\r\n\r\n### Changed\r\n- **Compatibility**: Made scripts compatible with 32-bit systems.\r\n- **Keycheck**: Recompiled the `keycheck` binary for compatibility.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v8.0...v8.5",
+      "size": 111029,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737431362,
+      "version": "v8.0",
+      "versionCode": 80,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v8.0/PerfMTKv8.0.zip",
+      "changelog": "# Changelog\r\n\r\n- Bug fixes and user experience improvements in scripts when run in the terminal\r\n- Now checks if the selected profile is the current profile before applying it\r\n- Improved support for ufs devices\r\n- core_ctl settings improvements\r\n- profile settings improvements\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v7.7...v8.0",
+      "size": 57295,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1735609962,
+      "version": "v7.7",
+      "versionCode": 77,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v7.7/PerfMTKv7.7.zip",
+      "changelog": "# Changelog\r\n\r\n- Add feature to show progress animation in perfmtk script\r\n- Improved options management and improved help message in perfmtk script\r\n- Bug fixes and improvements to the installation script\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v7.6...v7.7",
+      "size": 55722,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1734833819,
+      "version": "v7.6",
+      "versionCode": 76,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v7.6/PerfMTKv7.6.zip",
+      "changelog": "# Changelog\r\n\r\n- You can now select whether to install some module features\r\n- Improvements in volume key selector\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v7.5...v7.6",
+      "size": 54284,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1733353872,
+      "version": "v7.5",
+      "versionCode": 75,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v7.5/PerfMTKv7.5.zip",
+      "changelog": "# Changelog\r\n\r\n- Fixed an issue that caused the lowest GPU frequency to be assigned to the 'performance' profile and the highest to the 'powersave' profile\r\n- Fixed an issue that caused the GPU frequency to not be applied on some devices\r\n- Added a new 'powersave+' profile for greater battery savings\r\n- Now the 'powersave+' profile is assigned the lowest GPU frequency while 'powersave' re-enables DVFS\r\n- New UFS memory settings added to supported devices\r\n- Now you can choose the system.prop configuration in the installation\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v6.9...v7.5",
+      "size": 54323,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1730496302,
+      "version": "v6.9",
+      "versionCode": 69,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v6.9/PerfMTKv6.9.zip",
+      "changelog": "# Changelog\r\n\r\n- Problems were solved in some module scripts.\r\n- An options menu is added when you run the script through terminal in both scripts.\r\n- The general logic of both scripts has been improved.\r\n- Improvements in the implementation of obtaining CPU frequencies in the perfmtk script.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v6.1...v6.9",
+      "size": 45998,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729899806,
+      "version": "v6.1",
+      "versionCode": 61,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v6.1/PerfMTKv6.1.zip",
+      "changelog": "# Changelog\r\n\r\n- Fixed an issue related to FPSGO.\r\n- Fixed an issue that caused the \"thermal_limit\" script to not run in the init script.\r\n- Fixed an issue that caused the profile and thermal settings to return to the default settings when updating the module.\r\n- Improvements in the general structure of the installation script.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v6.0...v6.1",
+      "size": 43423,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1726204970,
+      "version": "v6.0",
+      "versionCode": 60,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v6.0/PerfMTKv6.0.zip",
+      "changelog": "# Changelog\r\n\r\n- Added GPU frequency settings.\r\n- Improved important script functions.\r\n- Fixed syntax issues.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v5.7...v6.0",
+      "size": 41613,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721511952,
+      "version": "v5.7",
+      "versionCode": 57,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v5.7/PerfMTKv5.7.zip",
+      "changelog": "# Changelog\r\n\r\n- improved module installation script.\r\n- The maximum frequency of the third cluster was updated to a lower one in **powersave** mode.\r\n- Added core controller management.\r\n- fix update.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v5.5...v5.7",
+      "size": 41023,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1720592803,
+      "version": "v5.5",
+      "versionCode": 55,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v5.5/PerfMTKv5.5.zip",
+      "changelog": "# Changelog\r\n\r\n- Removed network settings.\r\n- Fixed an issue that caused profiles not to be applied after a reboot.\r\n- Performance profile improvements.\r\n- Now you can update directly from the magisk app.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v5.0...v5.5",
+      "size": 40179,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1720212309,
+      "version": "v5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v5.0/PerfMTKv5.0.zip",
+      "changelog": "# Changelog\r\n\r\n- Scripts were unified.\r\n- Fixed critical issues.\r\n- Improved compatibility with new chips.\r\n- Improved installation logic and init scripts.\r\n\r\n**Full Changelog**: https://github.com/JUANIMAN/PerfMTK/compare/v4.1...v5.0",
+      "size": 27452,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1717265043,
+      "version": "v4.1",
+      "versionCode": 41,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/v4.1/PerfMTKv4.1.zip",
+      "changelog": "**Changelog**:\r\n\r\n- Improved compatibility with more MTK devices\r\n- Improved main scripts.\r\n\r\n*Full Changelog*: https://github.com/JUANIMAN/PerfMTK/compare/PerfMTKv3.6...v4.1\r\n\r\n*Notes*:  Use latest version of magisk",
+      "size": 67909,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712681898,
+      "version": "PerfMTKv3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/PerfMTKv3.6/PerfMTKv3.6.zip",
+      "changelog": "## Changelog\r\n\r\n### English\r\n\r\n✨ Fixed a bug that caused scripts to not run properly.\r\n\r\n\r\n### Español\r\n\r\n✨ Se corrigió un error que causaba que los scripts no se ejecutaran correctamente.\r\n\r\n",
+      "size": 53360,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1711358178,
+      "version": "PerfMTK",
+      "versionCode": 0,
+      "zipUrl": "https://github.com/JUANIMAN/PerfMTK/releases/download/PerfMTK/PerfMTKv3.5.zip",
+      "changelog": "## Changelog\r\n\r\n### English\r\n\r\n**PerfMTK has been redesigned!**\r\n\r\n✨ Compatibility improvements:\r\n\r\n- Compatibility with more devices has been improved.\r\n- Performance has been optimized.\r\n\r\n**Script optimization:**\r\n\r\n⚡️ Script execution has been optimized to improve performance.\r\n- The code has been restructured to make it more modular and easier to maintain.\r\n- Several bugs affecting performance have been fixed.\r\n\r\n**New application for administration:**\r\n- A mobile application has been designed to facilitate the administration of the module.\r\n- The application offers a more intuitive and modern user experience.\r\n- The application includes support for English and Spanish languages.\r\n\r\n\r\n### Español\r\n\r\n**¡PerfMTK se ha rediseñado!**\r\n\r\n✨ Mejoras en la compatibilidad:\r\n\r\n- Se ha mejorado la compatibilidad con mas dispositivos.\r\n- Se ha optimizado el rendimiento.\r\n\r\n**Optimización de scripts:**\r\n\r\n⚡️ Se ha optimizado la ejecución de los scripts para mejorar el rendimiento.\r\n- Se ha reestructurado el código para hacerlo más modular y fácil de mantener.\r\n- Se han corregido varios errores que afectaban al rendimiento.\r\n\r\n**Nueva aplicación para la administración:**\r\n- Se ha diseñado una aplicación móvil para facilitar la administración del módulo.\r\n- La aplicación ofrece experiencia de usuario más intuitiva y moderna.\r\n- La aplicación incluye soporte para idiomas ingles y español.",
+      "size": 53696,
+      "prerelease": false
     }
   ],
   "version": "v18.4",

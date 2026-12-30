@@ -3,16 +3,906 @@
   "timestamp": 1788911826,
   "versions": [
     {
-      "timestamp": 1788911826,
-      "version": "mv19-hv121-46cc856",
+      "timestamp": 1788919026,
+      "version": "mv19-hv121",
       "versionCode": 1900121,
       "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv121/MagicalProtection-mv19-hv121.zip",
       "changelog": "",
       "size": 1618052,
-      "prerelease": false,
-      "sha256": "3a8227fd3204af49afe0e7b73ad051111793dec808ffbaf37d49a9eae9dc390f"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788313645,
+      "version": "mv19-hv120",
+      "versionCode": 19120,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv120/MagicalProtection-mv19-hv120.zip",
+      "changelog": "",
+      "size": 1621952,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787704539,
+      "version": "mv19-hv119",
+      "versionCode": 19119,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv119/MagicalProtection-mv19-hv119.zip",
+      "changelog": "",
+      "size": 1640631,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787099619,
+      "version": "mv19-hv118",
+      "versionCode": 19118,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv118/MagicalProtection-mv19-hv118.zip",
+      "changelog": "",
+      "size": 1663438,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786496237,
+      "version": "mv19-hv117",
+      "versionCode": 19117,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv117/MagicalProtection-mv19-hv117.zip",
+      "changelog": "",
+      "size": 1689940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785893107,
+      "version": "mv19-hv116",
+      "versionCode": 19116,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv116/MagicalProtection-mv19-hv116.zip",
+      "changelog": "",
+      "size": 1773815,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785288282,
+      "version": "mv19-hv115",
+      "versionCode": 19115,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv115/MagicalProtection-mv19-hv115.zip",
+      "changelog": "",
+      "size": 1852484,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784683460,
+      "version": "mv19-hv114",
+      "versionCode": 19114,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv114/MagicalProtection-mv19-hv114.zip",
+      "changelog": "",
+      "size": 1848049,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784078115,
+      "version": "mv19-hv113",
+      "versionCode": 19113,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv113/MagicalProtection-mv19-hv113.zip",
+      "changelog": "",
+      "size": 1812037,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783474005,
+      "version": "mv19-hv112",
+      "versionCode": 19112,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv112/MagicalProtection-mv19-hv112.zip",
+      "changelog": "",
+      "size": 1859896,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782871960,
+      "version": "mv19-hv111",
+      "versionCode": 19111,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv111/MagicalProtection-mv19-hv111.zip",
+      "changelog": "",
+      "size": 1832025,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782266765,
+      "version": "mv19-hv110",
+      "versionCode": 19110,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv110/MagicalProtection-mv19-hv110.zip",
+      "changelog": "",
+      "size": 1840177,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781663757,
+      "version": "mv19-hv109",
+      "versionCode": 19109,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv109/MagicalProtection-mv19-hv109.zip",
+      "changelog": "",
+      "size": 1841000,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781057339,
+      "version": "mv19-hv108",
+      "versionCode": 19108,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv108/MagicalProtection-mv19-hv108.zip",
+      "changelog": "",
+      "size": 1831203,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780454315,
+      "version": "mv19-hv107",
+      "versionCode": 19107,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv107/MagicalProtection-mv19-hv107.zip",
+      "changelog": "",
+      "size": 1861614,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779847830,
+      "version": "mv19-hv106",
+      "versionCode": 19106,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv106/MagicalProtection-mv19-hv106.zip",
+      "changelog": "",
+      "size": 1866144,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779242683,
+      "version": "mv19-hv105",
+      "versionCode": 19105,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv105/MagicalProtection-mv19-hv105.zip",
+      "changelog": "",
+      "size": 1787827,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778637532,
+      "version": "mv19-hv104",
+      "versionCode": 19104,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv104/MagicalProtection-mv19-hv104.zip",
+      "changelog": "",
+      "size": 1660933,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778031994,
+      "version": "mv19-hv103",
+      "versionCode": 19103,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv103/MagicalProtection-mv19-hv103.zip",
+      "changelog": "",
+      "size": 1632146,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777427529,
+      "version": "mv19-hv102",
+      "versionCode": 19102,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv102/MagicalProtection-mv19-hv102.zip",
+      "changelog": "",
+      "size": 1720835,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776820877,
+      "version": "mv19-hv101",
+      "versionCode": 19101,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv101/MagicalProtection-mv19-hv101.zip",
+      "changelog": "",
+      "size": 1691354,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776215996,
+      "version": "mv19-hv100",
+      "versionCode": 19100,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv100/MagicalProtection-mv19-hv100.zip",
+      "changelog": "",
+      "size": 1663580,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775611079,
+      "version": "mv19-hv99",
+      "versionCode": 1999,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv99/MagicalProtection-mv19-hv99.zip",
+      "changelog": "",
+      "size": 1642907,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775006590,
+      "version": "mv19-hv98",
+      "versionCode": 1998,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv98/MagicalProtection-mv19-hv98.zip",
+      "changelog": "",
+      "size": 1673668,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774400976,
+      "version": "mv19-hv97",
+      "versionCode": 1997,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv97/MagicalProtection-mv19-hv97.zip",
+      "changelog": "",
+      "size": 1665803,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773796280,
+      "version": "mv19-hv96",
+      "versionCode": 1996,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv96/MagicalProtection-mv19-hv96.zip",
+      "changelog": "",
+      "size": 1693617,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773190947,
+      "version": "mv19-hv95",
+      "versionCode": 1995,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv95/MagicalProtection-mv19-hv95.zip",
+      "changelog": "",
+      "size": 1725733,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772586246,
+      "version": "mv19-hv94",
+      "versionCode": 1994,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv94/MagicalProtection-mv19-hv94.zip",
+      "changelog": "",
+      "size": 1767078,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771981886,
+      "version": "mv19-hv93",
+      "versionCode": 1993,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv93/MagicalProtection-mv19-hv93.zip",
+      "changelog": "",
+      "size": 1792721,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771376991,
+      "version": "mv19-hv92",
+      "versionCode": 1992,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv92/MagicalProtection-mv19-hv92.zip",
+      "changelog": "",
+      "size": 1842435,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770772554,
+      "version": "mv19-hv91",
+      "versionCode": 1991,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv91/MagicalProtection-mv19-hv91.zip",
+      "changelog": "",
+      "size": 1818069,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770166973,
+      "version": "mv19-hv90",
+      "versionCode": 1990,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv90/MagicalProtection-mv19-hv90.zip",
+      "changelog": "",
+      "size": 1833487,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769561756,
+      "version": "mv19-hv89",
+      "versionCode": 1989,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv89/MagicalProtection-mv19-hv89.zip",
+      "changelog": "",
+      "size": 1829638,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768957001,
+      "version": "mv19-hv88",
+      "versionCode": 1988,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv88/MagicalProtection-mv19-hv88.zip",
+      "changelog": "",
+      "size": 1854535,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768352229,
+      "version": "mv19-hv87",
+      "versionCode": 1987,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv87/MagicalProtection-mv19-hv87.zip",
+      "changelog": "",
+      "size": 1775287,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767747323,
+      "version": "mv19-hv86",
+      "versionCode": 1986,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv86/MagicalProtection-mv19-hv86.zip",
+      "changelog": "",
+      "size": 1865897,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767203763,
+      "version": "mv19-hv85",
+      "versionCode": 1985,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv85/MagicalProtection-mv19-hv85.zip",
+      "changelog": "",
+      "size": 1842637,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758674741,
+      "version": "mv18-hv83",
+      "versionCode": 1883,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv83/MagicalProtection-mv18-hv83.zip",
+      "changelog": "",
+      "size": 3070976,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758069875,
+      "version": "mv18-hv82",
+      "versionCode": 1882,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv82/MagicalProtection-mv18-hv82.zip",
+      "changelog": "",
+      "size": 3008985,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757465081,
+      "version": "mv18-hv81",
+      "versionCode": 1881,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv81/MagicalProtection-mv18-hv81.zip",
+      "changelog": "",
+      "size": 2935926,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756860227,
+      "version": "mv18-hv80",
+      "versionCode": 1880,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv80/MagicalProtection-mv18-hv80.zip",
+      "changelog": "",
+      "size": 2855870,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1756255609,
+      "version": "mv18-hv79",
+      "versionCode": 1879,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv79/MagicalProtection-mv18-hv79.zip",
+      "changelog": "",
+      "size": 2778138,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1755650844,
+      "version": "mv18-hv78",
+      "versionCode": 1878,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv78/MagicalProtection-mv18-hv78.zip",
+      "changelog": "",
+      "size": 2627779,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1755046352,
+      "version": "mv18-hv77",
+      "versionCode": 1877,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv77/MagicalProtection-mv18-hv77.zip",
+      "changelog": "",
+      "size": 2609962,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754441764,
+      "version": "mv18-hv76",
+      "versionCode": 1876,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv76/MagicalProtection-mv18-hv76.zip",
+      "changelog": "",
+      "size": 2556762,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753836937,
+      "version": "mv18-hv75",
+      "versionCode": 1875,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv75/MagicalProtection-mv18-hv75.zip",
+      "changelog": "",
+      "size": 2496588,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753232105,
+      "version": "mv18-hv74",
+      "versionCode": 1874,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv74/MagicalProtection-mv18-hv74.zip",
+      "changelog": "",
+      "size": 2415913,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752627245,
+      "version": "mv18-hv73",
+      "versionCode": 1873,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv73/MagicalProtection-mv18-hv73.zip",
+      "changelog": "",
+      "size": 2361108,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752022407,
+      "version": "mv18-hv72",
+      "versionCode": 1872,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv72/MagicalProtection-mv18-hv72.zip",
+      "changelog": "",
+      "size": 2276554,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751417532,
+      "version": "mv18-hv71",
+      "versionCode": 1871,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv71/MagicalProtection-mv18-hv71.zip",
+      "changelog": "",
+      "size": 2198809,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750812745,
+      "version": "mv18-hv70",
+      "versionCode": 1870,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv70/MagicalProtection-mv18-hv70.zip",
+      "changelog": "",
+      "size": 2096363,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750207895,
+      "version": "mv18-hv69",
+      "versionCode": 1869,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv69/MagicalProtection-mv18-hv69.zip",
+      "changelog": "",
+      "size": 2185086,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1749603083,
+      "version": "mv18-hv68",
+      "versionCode": 1868,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv68/MagicalProtection-mv18-hv68.zip",
+      "changelog": "",
+      "size": 2221846,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748998293,
+      "version": "mv18-hv67",
+      "versionCode": 1867,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv67/MagicalProtection-mv18-hv67.zip",
+      "changelog": "",
+      "size": 2164114,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748393433,
+      "version": "mv18-hv66",
+      "versionCode": 1866,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv66/MagicalProtection-mv18-hv66.zip",
+      "changelog": "",
+      "size": 1863857,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747788635,
+      "version": "mv18-hv65",
+      "versionCode": 1865,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv65/MagicalProtection-mv18-hv65.zip",
+      "changelog": "",
+      "size": 1755443,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1747183758,
+      "version": "mv18-hv64",
+      "versionCode": 1864,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv64/MagicalProtection-mv18-hv64.zip",
+      "changelog": "",
+      "size": 1823637,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1746578929,
+      "version": "mv18-hv63",
+      "versionCode": 1863,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv63/MagicalProtection-mv18-hv63.zip",
+      "changelog": "",
+      "size": 1857884,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745974078,
+      "version": "mv18-hv62",
+      "versionCode": 1862,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv62/MagicalProtection-mv18-hv62.zip",
+      "changelog": "",
+      "size": 1866841,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1745369216,
+      "version": "mv18-hv61",
+      "versionCode": 1861,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv61/MagicalProtection-mv18-hv61.zip",
+      "changelog": "",
+      "size": 1829034,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744764464,
+      "version": "mv18-hv60",
+      "versionCode": 1860,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv60/MagicalProtection-mv18-hv60.zip",
+      "changelog": "",
+      "size": 1844931,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1744159548,
+      "version": "mv18-hv59",
+      "versionCode": 1859,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv59/MagicalProtection-mv18-hv59.zip",
+      "changelog": "",
+      "size": 1824158,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743554768,
+      "version": "mv18-hv58",
+      "versionCode": 1858,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv58/MagicalProtection-mv18-hv58.zip",
+      "changelog": "",
+      "size": 2173981,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742949892,
+      "version": "mv18-hv57",
+      "versionCode": 1857,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv57/MagicalProtection-mv18-hv57.zip",
+      "changelog": "",
+      "size": 2130675,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742345082,
+      "version": "mv18-hv56",
+      "versionCode": 1856,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv56/MagicalProtection-mv18-hv56.zip",
+      "changelog": "",
+      "size": 2128050,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741740226,
+      "version": "mv18-hv55",
+      "versionCode": 1855,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv55/MagicalProtection-mv18-hv55.zip",
+      "changelog": "",
+      "size": 2089247,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741135444,
+      "version": "mv18-hv54",
+      "versionCode": 1854,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv54/MagicalProtection-mv18-hv54.zip",
+      "changelog": "",
+      "size": 2114083,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1740530574,
+      "version": "mv18-hv53",
+      "versionCode": 1853,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv53/MagicalProtection-mv18-hv53.zip",
+      "changelog": "",
+      "size": 2138373,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1736296945,
+      "version": "mv18-hv52",
+      "versionCode": 1852,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv52/MagicalProtection-mv18-hv52.zip",
+      "changelog": "",
+      "size": 2181518,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1734482638,
+      "version": "mv18-hv51",
+      "versionCode": 1851,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv51/MagicalProtection-mv18-hv51.zip",
+      "changelog": "",
+      "size": 2100012,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1733273162,
+      "version": "mv18-hv50",
+      "versionCode": 1850,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv50/MagicalProtection-mv18-hv50.zip",
+      "changelog": "",
+      "size": 2116212,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1732668272,
+      "version": "mv18-hv49",
+      "versionCode": 1849,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv49/MagicalProtection-mv18-hv49.zip",
+      "changelog": "",
+      "size": 2165178,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1731458478,
+      "version": "mv18-hv48",
+      "versionCode": 1848,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv48/MagicalProtection-mv18-hv48.zip",
+      "changelog": "",
+      "size": 2060389,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721781426,
+      "version": "mv18-hv47",
+      "versionCode": 1847,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv47/MagicalProtection-mv18-hv47.zip",
+      "changelog": "",
+      "size": 2294348,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1719362073,
+      "version": "mv18-hv46",
+      "versionCode": 1846,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv46/MagicalProtection-mv18-hv46.zip",
+      "changelog": "",
+      "size": 2198586,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1718757296,
+      "version": "mv18-hv45",
+      "versionCode": 1845,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv45/MagicalProtection-mv18-hv45.zip",
+      "changelog": "",
+      "size": 2242865,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1715733179,
+      "version": "mv18-hv44",
+      "versionCode": 1844,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv44/MagicalProtection-mv18-hv44.zip",
+      "changelog": "",
+      "size": 2174437,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1714523705,
+      "version": "mv18-hv43",
+      "versionCode": 1843,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv43/MagicalProtection-mv18-hv43.zip",
+      "changelog": "",
+      "size": 2207289,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1713313892,
+      "version": "mv18-hv42",
+      "versionCode": 1842,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv42/MagicalProtection-mv18-hv42.zip",
+      "changelog": "",
+      "size": 2096413,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712709088,
+      "version": "mv18-hv41",
+      "versionCode": 1841,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv41/MagicalProtection-mv18-hv41.zip",
+      "changelog": "",
+      "size": 2078569,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712104292,
+      "version": "mv18-hv40",
+      "versionCode": 1840,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv18-hv40/MagicalProtection-mv18-hv40.zip",
+      "changelog": "",
+      "size": 2312630,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1711499443,
+      "version": "mv17-hv39",
+      "versionCode": 1739,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv17-hv39/MagicalProtection-mv17-hv39.zip",
+      "changelog": "",
+      "size": 2453513,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710894646,
+      "version": "mv17-hv38",
+      "versionCode": 1738,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv17-hv38/MagicalProtection-mv17-hv38.zip",
+      "changelog": "",
+      "size": 2377610,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1710289835,
+      "version": "mv17-hv37",
+      "versionCode": 1737,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv17-hv37/MagicalProtection-mv17-hv37.zip",
+      "changelog": "",
+      "size": 2497238,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1709685062,
+      "version": "mv16-hv36",
+      "versionCode": 1636,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv36/MagicalProtection-mv16-hv36.zip",
+      "changelog": "",
+      "size": 2346177,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1709080192,
+      "version": "mv16-hv35",
+      "versionCode": 1635,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv35/MagicalProtection-mv16-hv35.zip",
+      "changelog": "",
+      "size": 2307698,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1708475437,
+      "version": "mv16-hv34",
+      "versionCode": 1634,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv34/MagicalProtection-mv16-hv34.zip",
+      "changelog": "",
+      "size": 2241730,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1707870653,
+      "version": "mv16-hv33",
+      "versionCode": 1633,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv33/MagicalProtection-mv16-hv33.zip",
+      "changelog": "",
+      "size": 2139280,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1707265763,
+      "version": "mv16-hv32",
+      "versionCode": 1632,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv32/MagicalProtection-mv16-hv32.zip",
+      "changelog": "",
+      "size": 2086938,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1706661069,
+      "version": "mv16-hv31",
+      "versionCode": 1631,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv31/MagicalProtection-mv16-hv31.zip",
+      "changelog": "",
+      "size": 2125447,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1706056452,
+      "version": "mv16-hv30",
+      "versionCode": 1630,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv30/MagicalProtection-mv16-hv30.zip",
+      "changelog": "",
+      "size": 2081089,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1705451605,
+      "version": "mv16-hv29",
+      "versionCode": 1629,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv29/MagicalProtection-mv16-hv29.zip",
+      "changelog": "",
+      "size": 2101783,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704846808,
+      "version": "mv16-hv28",
+      "versionCode": 1628,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv28/MagicalProtection-mv16-hv28.zip",
+      "changelog": "",
+      "size": 2067585,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704241922,
+      "version": "mv16-hv27",
+      "versionCode": 1627,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv27/MagicalProtection-mv16-hv27.zip",
+      "changelog": "",
+      "size": 1982914,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703637067,
+      "version": "mv16-hv26",
+      "versionCode": 1626,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv26/MagicalProtection-mv16-hv26.zip",
+      "changelog": "",
+      "size": 1962356,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703031995,
+      "version": "mv16-hv25",
+      "versionCode": 1625,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv25/MagicalProtection-mv16-hv25.zip",
+      "changelog": "",
+      "size": 1985574,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702427544,
+      "version": "mv16-hv24",
+      "versionCode": 1624,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv24/MagicalProtection-mv16-hv24.zip",
+      "changelog": "",
+      "size": 1935491,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701822776,
+      "version": "mv16-hv23",
+      "versionCode": 1623,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv23/MagicalProtection-mv16-hv23.zip",
+      "changelog": "",
+      "size": 1997374,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1701217953,
+      "version": "mv16-hv22",
+      "versionCode": 1622,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv22/MagicalProtection-mv16-hv22.zip",
+      "changelog": "",
+      "size": 1981097,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1700613224,
+      "version": "mv16-hv21",
+      "versionCode": 1621,
+      "zipUrl": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv16-hv21/MagicalProtection-mv16-hv21.zip",
+      "changelog": "",
+      "size": 1976471,
+      "prerelease": false
     }
   ],
-  "version": "mv19-hv121-46cc856",
+  "version": "mv19-hv121",
   "versionCode": 1900121
 }

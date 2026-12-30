@@ -3,16 +3,24 @@
   "timestamp": 1798359492,
   "versions": [
     {
-      "timestamp": 1798359492,
-      "version": "0.5.21",
+      "timestamp": 1798363092,
+      "version": "v0.5.21",
       "versionCode": 28,
       "zipUrl": "https://github.com/ryncsn/xperia-1-v-infinity/releases/download/v0.5.21/x1v-inf-core-v0.5.21.zip",
       "changelog": "Release for all **Sony Xperia 1 V** variants (`XQ-DQ44/54/62/72`, `SO-51D`, `SOG10`, `A301SO` / `pdx234`) on stock Android 15 `67.2.A.3.178` & LineageOS `pdx234` (`67.2.A.3.178` vendor blobs).\n\n### Highlights since v0.5.11\n\n- **Multi-ROM & multi-SKU support:** Added LineageOS `pdx234` compatibility (auto-skipping stock-only 4K RROs, in-place `audio_policy_configuration.xml` and `fstab.zram` patching), in-place `WCNSS_qcom_cfg.ini` patching preserving regional regulatory settings, and KernelSU / APatch upgrade hardening.\n- **Camera & ISP:** Ported Xperia 1 VII Auto-HDR engine & 4–5 EV / +1.0 EV optical shadow brackets and 1 VI Ultrawide OIS shutter diagrams across all 3 rear lenses; reverted 1 VI `file_autoexposure.dat` to stock 1 V AE (fixing backlit underexposure); added Spectra 780 directional `Demosaic36`, hardware `CAC23` (Main/UW), deeper highlight-safe Still `LTM201`, and highlight-safe asymmetric `image_conv_marble.dat` CP tuning.\n- **Display & 4K UI:** Added 4K-aware `SystemUI` and `WirelessChargeManager` RRO overlays (keeping wireless charging coil, power button reveal, and fingerprint indicator aligned in both `1096p` and `4K`), plus 120 Hz SurfaceFlinger caching/phase/idle-timer and Vulkan HWUI tuning.\n- **Wired 3.5 mm Hi-Fi Audio:** Switched WCD9385 wired headphone output to fixed-rail linear Class-AB Hi-Fi (`CLS_AB_HIFI`) with `-4.5 dB` analog PGA gain staging, and exposed 24/32-bit PCM up to 384 kHz on wired sink ports (keeping `PCM_FLOAT` ≤ 192 kHz for Dolby Atmos).\n- **Network & Security:** Added `X1VInfWifiTcpOverlay` RRO (8 MB/4 MB Wi-Fi BBR TCP buffers, leaving 5G NR 16 MB/8 MB untouched), `tcp_mtu_probing=1`, `protected_hardlinks`/`protected_symlinks`, and IPv4 `send_redirects=0`.\n- **24 GB VM (`x1v-inf-ram24g v0.1.6`):** Switched THP `defrag` to `never` with gentle background compaction (`vm.compaction_proactiveness=15`), set `ro.kernel.watermark_scale_factor=50`, and added LineageOS 6 GB `zstd` `fstab.zram` support.\n\n### Assets\n\n- `x1v-inf-core-v0.5.21.zip` *(all Xperia 1 V)* — Camera/ISP/HDR suite, opt-in native 4K display + RROs, wired 3.5 mm Hi-Fi audio, UFS/WALT/Wi-Fi BBR/security tweaks, and SELinux AVC cleanup.\n- `x1v-inf-ram24g-v0.1.6.zip` *(24 GB RAM-modded Xperia 1 V only)* — THP (`defrag=never` + gentle compaction), 6 GB `zstd` zram, VM/ART/LMK tuning, and app compaction disabled.\n\n### SHA-256\n\n```text\n19bfd6a1a3da7cb39531554f1677bf0755e04ee4a3172cad5644e07b5339a233  x1v-inf-core-v0.5.21.zip\n8f8fba14ec7369f11fde363d92616e1211fc0d670fe32e1f5d38b129201d3a2b  x1v-inf-ram24g-v0.1.6.zip\n```\n",
       "size": 445268,
-      "prerelease": false,
-      "sha256": "19bfd6a1a3da7cb39531554f1677bf0755e04ee4a3172cad5644e07b5339a233"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797531522,
+      "version": "v0.5.11",
+      "versionCode": 511,
+      "zipUrl": "https://github.com/ryncsn/xperia-1-v-infinity/releases/download/v0.5.11/x1v-inf-core-v0.5.11.zip",
+      "changelog": "Initial release for **Sony Xperia 1 V** (stock Android 15 `67.2.A.3.178`).\n\n### Assets\n- **`x1v-inf-core-v0.5.11.zip`** *(all Xperia 1 V)* — 48 mm (2×) lossless zoom (+ `Photography Pro` Zygisk fix), Xperia 1 VI AI Super-Res/AI-AE & OIS curves, rear camera MFNR/Night/ISP/video tuning, opt-in native 4K display toggle (`1644×3840`, 60/120 Hz), wired 3.5 mm Hi-Fi DAC tuning & 24/32-bit output, UFS WriteBooster + `kyber` I/O, CPU/WALT/TCP tuning, Wi-Fi debug logs off, security sysctls, and SELinux AVC cleanup.\n- **`x1v-inf-ram24g-v0.1.4.zip`** *(24 GB RAM-modded Xperia 1 V only)* — Transparent Huge Pages, 6 GB `zstd` zram, VM/ART/LMK tuning, and compaction disabled.\n\n### SHA-256\n```text\nb4cc1bfa924fe1467a9a8ac30b1a31c712c1a01e1250f9e75ad3ce827ce8c020  x1v-inf-core-v0.5.11.zip\nc09d4aa4f3a6db39755f0a10d44996ba90b899fe2c5a6b0f278b487bec418011  x1v-inf-ram24g-v0.1.4.zip\n```",
+      "size": 706498,
+      "prerelease": false
     }
   ],
-  "version": "0.5.21",
+  "version": "v0.5.21",
   "versionCode": 28
 }

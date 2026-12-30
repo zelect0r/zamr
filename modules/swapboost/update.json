@@ -3,7 +3,7 @@
   "timestamp": 1798141455,
   "versions": [
     {
-      "timestamp": 1798141455,
+      "timestamp": 1798145055,
       "version": "v2.0.0",
       "versionCode": 20000,
       "zipUrl": "https://github.com/yadavnikhil03/SwapBoost-Pro/releases/download/v2.0.0/SwapBoost-Pro-v2.0.0.zip",
@@ -11,6 +11,24 @@
       "size": 22653,
       "prerelease": false,
       "sha256": "646b78478903a2383bc0e0bd00f9f370687a1903299191275474c070f4ffd270"
+    },
+    {
+      "timestamp": 1781609364,
+      "version": "v1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/yadavnikhil03/SwapBoost-Pro/releases/download/v1.1/SwapBoost-Pro-1.1.zip",
+      "changelog": "## SwapBoost-Pro 1.1\n\n### Release Notes\n- Please refer to the changelog on the project homepage.\n\n### Installation\nFlash via Magisk Manager or custom recovery (e.g., TWRP).\n\n\n**Full Changelog**: https://github.com/yadavnikhil03/SwapBoost-Pro/compare/v1.0...v1.1",
+      "size": 3264,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748211814,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/yadavnikhil03/SwapBoost-Pro/releases/download/v1.0/SwapBoost-v1.0-Pro.zip",
+      "changelog": "## 🚀 Major Features\r\n- Complete rewrite of the core swap management system\r\n- Persistent swapfile that survives reboots\r\n- Advanced zRAM configuration with priority controls\r\n\r\n## 🔧 Technical Improvements\r\n- VM parameter optimization for better memory management\r\n- Swappiness set to 120 for optimal balance\r\n- Cache pressure reduction to 50 for smoother multitasking\r\n- Error handling and recovery mechanisms\r\n- Kernel message logging for easier troubleshooting\r\n\r\n## ⚙️ Customization\r\n- User configuration support via `/sdcard/swapboost.conf`\r\n- Adjustable swap size and zRAM priority\r\n- Fallback to module configuration if user config not found\r\n- Module auto-update support via Magisk Manager\r\n\r\n## 📋 Installation Instructions\r\n1. Download the release ZIP\r\n2. Install through Magisk Manager\r\n3. Reboot your device\r\n4. (Optional) Create custom config at `/sdcard/swapboost.conf`\r\n\r\nEnjoy the enhanced performance of your device with SwapBoost Pro!",
+      "size": 3440,
+      "prerelease": false
     }
   ],
   "version": "v2.0.0",

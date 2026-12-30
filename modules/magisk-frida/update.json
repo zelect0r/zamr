@@ -3,7 +3,7 @@
   "timestamp": 1798060292,
   "versions": [
     {
-      "timestamp": 1798060292,
+      "timestamp": 1798063892,
       "version": "17.32.3-1",
       "versionCode": 17320301,
       "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.3-1/MagiskFrida-17.32.3-1.zip",
@@ -11,6 +11,897 @@
       "size": 148513688,
       "prerelease": false,
       "sha256": "c1091daa0d2c3abdc9e9e81878bced9272b2eb627142ef4488de7138134366b6"
+    },
+    {
+      "timestamp": 1798054367,
+      "version": "17.32.2-1",
+      "versionCode": 173221,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.2-1/MagiskFrida-17.32.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 148504717,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797457244,
+      "version": "17.32.1-1",
+      "versionCode": 173211,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.1-1/MagiskFrida-17.32.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 148637821,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797341975,
+      "version": "17.32.0-1",
+      "versionCode": 173201,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.32.0-1/MagiskFrida-17.32.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 148297548,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796731994,
+      "version": "17.31.1-1",
+      "versionCode": 173111,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.31.1-1/MagiskFrida-17.31.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146948469,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796430200,
+      "version": "17.31.0-1",
+      "versionCode": 173101,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.31.0-1/MagiskFrida-17.31.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146948880,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796324676,
+      "version": "17.30.2-1",
+      "versionCode": 173021,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.30.2-1/MagiskFrida-17.30.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146911452,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796236657,
+      "version": "17.30.1-1",
+      "versionCode": 173011,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.30.1-1/MagiskFrida-17.30.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146903791,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796062303,
+      "version": "17.30.0-1",
+      "versionCode": 173001,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.30.0-1/MagiskFrida-17.30.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146903017,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795984160,
+      "version": "17.29.0-1",
+      "versionCode": 172901,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.29.0-1/MagiskFrida-17.29.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146885566,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795824759,
+      "version": "17.28.1-1",
+      "versionCode": 172811,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.28.1-1/MagiskFrida-17.28.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146884277,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795723998,
+      "version": "17.28.0-1",
+      "versionCode": 172801,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.28.0-1/MagiskFrida-17.28.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146877641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795648045,
+      "version": "17.27.6-1",
+      "versionCode": 172761,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.6-1/MagiskFrida-17.27.6-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146872810,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795476524,
+      "version": "17.27.5-1",
+      "versionCode": 172751,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.5-1/MagiskFrida-17.27.5-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146852606,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795172520,
+      "version": "17.27.4-1",
+      "versionCode": 172741,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.4-1/MagiskFrida-17.27.4-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146835744,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795152335,
+      "version": "17.27.3-1",
+      "versionCode": 172731,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.3-1/MagiskFrida-17.27.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146836397,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795088263,
+      "version": "17.27.2-1",
+      "versionCode": 172721,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.2-1/MagiskFrida-17.27.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146791079,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795036888,
+      "version": "17.27.1-1",
+      "versionCode": 172711,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.1-1/MagiskFrida-17.27.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146791570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794950231,
+      "version": "17.27.0-1",
+      "versionCode": 172701,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.27.0-1/MagiskFrida-17.27.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146790817,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794871124,
+      "version": "17.26.4-1",
+      "versionCode": 172641,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.26.4-1/MagiskFrida-17.26.4-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146782964,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794572670,
+      "version": "17.26.3-1",
+      "versionCode": 172631,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.26.3-1/MagiskFrida-17.26.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146764687,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794072043,
+      "version": "17.26.2-1",
+      "versionCode": 172621,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.26.2-1/MagiskFrida-17.26.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146728415,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793971179,
+      "version": "17.26.1-1",
+      "versionCode": 172611,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.26.1-1/MagiskFrida-17.26.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146728497,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793918657,
+      "version": "17.26.0-1",
+      "versionCode": 172601,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.26.0-1/MagiskFrida-17.26.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146727943,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793657846,
+      "version": "17.25.2-1",
+      "versionCode": 172521,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.25.2-1/MagiskFrida-17.25.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146645485,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793545682,
+      "version": "17.25.1-1",
+      "versionCode": 172511,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.25.1-1/MagiskFrida-17.25.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146643795,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793370724,
+      "version": "17.25.0-1",
+      "versionCode": 172501,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.25.0-1/MagiskFrida-17.25.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146643095,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792402178,
+      "version": "17.24.3-1",
+      "versionCode": 172431,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.24.3-1/MagiskFrida-17.24.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146401310,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792327574,
+      "version": "17.24.2-1",
+      "versionCode": 172421,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.24.2-1/MagiskFrida-17.24.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146455796,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792237594,
+      "version": "17.24.1-1",
+      "versionCode": 172411,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.24.1-1/MagiskFrida-17.24.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146455940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792161316,
+      "version": "17.24.0-1",
+      "versionCode": 172401,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.24.0-1/MagiskFrida-17.24.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 146451305,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791574226,
+      "version": "17.23.3-1",
+      "versionCode": 172331,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.23.3-1/MagiskFrida-17.23.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107709660,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791557657,
+      "version": "17.23.2-1",
+      "versionCode": 172321,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.23.2-1/MagiskFrida-17.23.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107709554,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791471212,
+      "version": "17.23.1-1",
+      "versionCode": 172311,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.23.1-1/MagiskFrida-17.23.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107709778,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791387996,
+      "version": "17.23.0-1",
+      "versionCode": 172301,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.23.0-1/MagiskFrida-17.23.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107705206,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791190242,
+      "version": "17.22.2-1",
+      "versionCode": 172221,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.22.2-1/MagiskFrida-17.22.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107704833,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791109754,
+      "version": "17.22.1-1",
+      "versionCode": 172211,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.22.1-1/MagiskFrida-17.22.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107706193,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791010190,
+      "version": "17.22.0-1",
+      "versionCode": 172201,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.22.0-1/MagiskFrida-17.22.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107701714,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790970592,
+      "version": "17.21.0-1",
+      "versionCode": 172101,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.21.0-1/MagiskFrida-17.21.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107701864,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790907577,
+      "version": "17.20.0-1",
+      "versionCode": 172001,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.20.0-1/MagiskFrida-17.20.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107691464,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790338242,
+      "version": "17.19.0-1",
+      "versionCode": 171901,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.19.0-1/MagiskFrida-17.19.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107536917,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788982086,
+      "version": "17.18.0-1",
+      "versionCode": 171801,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.18.0-1/MagiskFrida-17.18.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 107177945,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785889585,
+      "version": "17.17.0-1",
+      "versionCode": 171701,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.17.0-1/MagiskFrida-17.17.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101516949,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784676309,
+      "version": "17.16.4-1",
+      "versionCode": 171641,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.16.4-1/MagiskFrida-17.16.4-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101515001,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784566300,
+      "version": "17.16.3-1",
+      "versionCode": 171631,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.16.3-1/MagiskFrida-17.16.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101515144,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784495952,
+      "version": "17.16.2-1",
+      "versionCode": 171621,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.16.2-1/MagiskFrida-17.16.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101515099,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784377535,
+      "version": "17.16.1-1",
+      "versionCode": 171611,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.16.1-1/MagiskFrida-17.16.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101499599,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784326999,
+      "version": "17.16.0-1",
+      "versionCode": 171601,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.16.0-1/MagiskFrida-17.16.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101499654,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783943379,
+      "version": "17.15.5-1",
+      "versionCode": 171551,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.15.5-1/MagiskFrida-17.15.5-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101456214,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783434582,
+      "version": "17.15.4-1",
+      "versionCode": 171541,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.15.4-1/MagiskFrida-17.15.4-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101454450,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782167241,
+      "version": "17.15.3-1",
+      "versionCode": 171531,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.15.3-1/MagiskFrida-17.15.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101446504,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782124881,
+      "version": "17.15.2-1",
+      "versionCode": 171521,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.15.2-1/MagiskFrida-17.15.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101446272,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781967070,
+      "version": "17.15.1-1",
+      "versionCode": 171511,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.15.1-1/MagiskFrida-17.15.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101446482,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781868775,
+      "version": "17.15.0-1",
+      "versionCode": 171501,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.15.0-1/MagiskFrida-17.15.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101446604,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781696214,
+      "version": "17.14.1-1",
+      "versionCode": 171411,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.14.1-1/MagiskFrida-17.14.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101438910,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781627484,
+      "version": "17.14.0-1",
+      "versionCode": 171401,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.14.0-1/MagiskFrida-17.14.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101432036,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781556345,
+      "version": "17.13.0-1",
+      "versionCode": 171301,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.13.0-1/MagiskFrida-17.13.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101405660,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781221414,
+      "version": "17.12.0-1",
+      "versionCode": 171201,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.12.0-1/MagiskFrida-17.12.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101401924,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780684495,
+      "version": "17.11.0-1",
+      "versionCode": 171101,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.11.0-1/MagiskFrida-17.11.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 101315703,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780362504,
+      "version": "17.10.1-1",
+      "versionCode": 171011,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.10.1-1/MagiskFrida-17.10.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100969723,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1780258023,
+      "version": "17.10.0-1",
+      "versionCode": 171001,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.10.0-1/MagiskFrida-17.10.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100958107,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779542524,
+      "version": "17.9.11-1",
+      "versionCode": 179111,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.11-1/MagiskFrida-17.9.11-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100807316,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778850921,
+      "version": "17.9.10-1",
+      "versionCode": 179101,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.10-1/MagiskFrida-17.9.10-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805852,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778786512,
+      "version": "17.9.9-1",
+      "versionCode": 17991,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.9-1/MagiskFrida-17.9.9-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805865,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778501824,
+      "version": "17.9.8-1",
+      "versionCode": 17981,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.8-1/MagiskFrida-17.9.8-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805000,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778232858,
+      "version": "17.9.7-1",
+      "versionCode": 17971,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.7-1/MagiskFrida-17.9.7-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805223,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777911929,
+      "version": "17.9.6-1",
+      "versionCode": 17961,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.6-1/MagiskFrida-17.9.6-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805200,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777752404,
+      "version": "17.9.5-1",
+      "versionCode": 17951,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.5-1/MagiskFrida-17.9.5-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805850,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777733572,
+      "version": "17.9.4-1",
+      "versionCode": 17941,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.4-1/MagiskFrida-17.9.4-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805942,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777452134,
+      "version": "17.9.3-1",
+      "versionCode": 17931,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.3-1/MagiskFrida-17.9.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805566,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777375285,
+      "version": "17.9.2-1",
+      "versionCode": 17921,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.2-1/MagiskFrida-17.9.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100805251,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1776886623,
+      "version": "17.9.1-2",
+      "versionCode": 17912,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.1-2/MagiskFrida-17.9.1-2.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100697043,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774611059,
+      "version": "17.9.1-1",
+      "versionCode": 17911,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.1-1/MagiskFrida-17.9.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100696655,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774557066,
+      "version": "17.9.0-1",
+      "versionCode": 17901,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.9.0-1/MagiskFrida-17.9.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100696622,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774366758,
+      "version": "17.8.3-1",
+      "versionCode": 17831,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.8.3-1/MagiskFrida-17.8.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100654654,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773491767,
+      "version": "17.8.2-1",
+      "versionCode": 17821,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.8.2-1/MagiskFrida-17.8.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100653182,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773408015,
+      "version": "17.8.1-1",
+      "versionCode": 17811,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.8.1-1/MagiskFrida-17.8.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100648717,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1773056240,
+      "version": "17.8.0-1",
+      "versionCode": 17801,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.8.0-1/MagiskFrida-17.8.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100012728,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771284793,
+      "version": "17.7.3-1",
+      "versionCode": 17731,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.7.3-1/MagiskFrida-17.7.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 100007868,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771066584,
+      "version": "17.7.2-1",
+      "versionCode": 17721,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.7.2-1/MagiskFrida-17.7.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99992458,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771022209,
+      "version": "17.7.1-1",
+      "versionCode": 17711,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.7.1-1/MagiskFrida-17.7.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99992824,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770995101,
+      "version": "17.7.0-1",
+      "versionCode": 17701,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.7.0-1/MagiskFrida-17.7.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99991163,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769206733,
+      "version": "17.6.2-1",
+      "versionCode": 17621,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.6.2-1/MagiskFrida-17.6.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99090165,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768950066,
+      "version": "17.6.1-1",
+      "versionCode": 17611,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.6.1-1/MagiskFrida-17.6.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99080468,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768743476,
+      "version": "17.6.0-1",
+      "versionCode": 17601,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.6.0-1/MagiskFrida-17.6.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99074218,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766401922,
+      "version": "17.5.2-1",
+      "versionCode": 17521,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.5.2-1/MagiskFrida-17.5.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99160977,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762369316,
+      "version": "17.5.1-1",
+      "versionCode": 17511,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.5.1-1/MagiskFrida-17.5.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99161089,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762264858,
+      "version": "17.5.0-1",
+      "versionCode": 17501,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.5.0-1/MagiskFrida-17.5.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99160673,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761957836,
+      "version": "17.4.4-1",
+      "versionCode": 17441,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.4.4-1/MagiskFrida-17.4.4-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99160970,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761942309,
+      "version": "17.4.3-1",
+      "versionCode": 17431,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.4.3-1/MagiskFrida-17.4.3-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99160743,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761756917,
+      "version": "17.4.2-1",
+      "versionCode": 17421,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.4.2-1/MagiskFrida-17.4.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99161042,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761316549,
+      "version": "17.4.1-1",
+      "versionCode": 17411,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.4.1-1/MagiskFrida-17.4.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99158704,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760256919,
+      "version": "17.4.0-1",
+      "versionCode": 17401,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.4.0-1/MagiskFrida-17.4.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99157475,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758298440,
+      "version": "17.3.2-1",
+      "versionCode": 17321,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.3.2-1/MagiskFrida-17.3.2-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99148628,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758177587,
+      "version": "17.3.1-1",
+      "versionCode": 17311,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.3.1-1/MagiskFrida-17.3.1-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99148596,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757973628,
+      "version": "17.3.0-1",
+      "versionCode": 17301,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.3.0-1/MagiskFrida-17.3.0-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99148133,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1755694987,
+      "version": "17.2.17-1",
+      "versionCode": 172171,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.2.17-1/MagiskFrida-17.2.17-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99148849,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754989881,
+      "version": "17.2.16-1",
+      "versionCode": 172161,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.2.16-1/MagiskFrida-17.2.16-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99148300,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754487260,
+      "version": "17.2.15-1",
+      "versionCode": 172151,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.2.15-1/MagiskFrida-17.2.15-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99149097,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753351926,
+      "version": "17.2.14-1",
+      "versionCode": 172141,
+      "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.2.14-1/MagiskFrida-17.2.14-1.zip",
+      "changelog": "https://github.com/frida/frida/releases",
+      "size": 99158796,
+      "prerelease": false
     }
   ],
   "version": "17.32.3-1",

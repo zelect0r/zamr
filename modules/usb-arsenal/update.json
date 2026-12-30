@@ -3,7 +3,7 @@
   "timestamp": 1797081054,
   "versions": [
     {
-      "timestamp": 1797081054,
+      "timestamp": 1797084654,
       "version": "v1.8.5",
       "versionCode": 18500214,
       "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.8.5/usb-arsenal-v1.8.5-8bbfc5f.zip",
@@ -11,6 +11,141 @@
       "size": 568101,
       "prerelease": false,
       "sha256": "6c7d5fee024557b41bc6fd36a030911ad52d48a1c257e80ca3b9e96112a1d74c"
+    },
+    {
+      "timestamp": 1797080319,
+      "version": "v1.8.0",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.8.0/usb-arsenal-v1.8.0-7b86bca.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.8.0 (7b86bca)\n* docs: pick, then start, and the in-place tether apply (264a891)\n* external: bump quacky to v1.6.0 (a0eccf5)\n* feat: Simplified Chinese for picking, Start, Applying and the replug sheet (a650ce3)\n* fix: show the bottom bar keys' focus outline whole (2c8aecb)\n* feat: pick on Home, start everything in one bind (8ef3f47)\n* docs: roadmap for one-shot start and the in-place tether apply (a19d5c8)\n* tether: apply without a replug when the host holds nothing stale (f775016)\n* gadget: one bind for several functions (start) (5dedb76)\n* kernel-patches: keep the GKI module ABI with the DVD patch (cccc85a)\n* feat: show the build's commit in help and the About row (9411125)\n* ci: drop GitHub's generated notes from the release body (1e6f0c4)\n",
+      "size": 567512,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796832951,
+      "version": "v1.7.0",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.7.0/usb-arsenal-v1.7.0-38a71dc.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.7.0 (38a71dc)\n* feat: Quacky's keyboard layout option (US / DE) (db9287b)\n* kernel-patches: the new f_hid interval patch needs git am -3 after a revert (a7bafc4)\n* hid: write an interval to every HID function on every start (7ae63e9)\n* kernel-patches: write the f_hid interval on every bind (1a75c64)\n* external: bump quacky to v1.5.0 (23d511f)\n* kernel-patches: Samsung 5.10 variant and 6.1 (97408fd)\n* Add Simplified Chinese translation (values-zh-rCN) (#10) (ce04fbe)\n* docs: split the user docs into an app guide, recipes and a CLI reference (dc6773c)\n* docs: Ventoy on an rw drive, and a compact README (195481c)\n* net: restore the tether address when a rebind keeps the ifindex (#9) (7558e91)\n* feat: move every app string into res/values for Weblate (533a7f4)\n* fix: drop the pad space from the help menu build date (f28951d)\n* refactor: drop the includes the tether split left unused (61d2df3)\n* refactor: put comments back above what they describe (c4ca54b)\n* docs: the module layout (967763a)\n* net: split iptables.c as Droidspaces does (4a91463)\n* refactor: split tether.c into gadgets/tether/ (585af8c)\n* net: split netlink.c as Droidspaces does (7eb0699)\n* net: split dhcp.c as Droidspaces does (760e7c7)\n* net: move ra.c to net/dhcp/, as Droidspaces has it (2e9b43f)\n* storage: split image preparation into storage/image.c (d0ed2d8)\n* refactor: move net.h to include/net/ (b9d2b4c)\n* kernel-patches: fix the NULL skb panic in Qualcomm 4.9's u_ether (5b7d56a)\n* docs: troubleshooting entry for mass_storage missing on a Qualcomm kernel (dcd3dd7)\n* kernel-patches: share f_mass_storage's android_usb device between instances (20c331a)\n* docs: add a copyable defconfig fragment to the kernel page (5ced5ed)\n* kernel-patches: port the f_hid bInterval attribute to 4.9 (8d7041e)\n",
+      "size": 551940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793109789,
+      "version": "v1.6.2",
+      "versionCode": 162,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.6.2/usb-arsenal-v1.6.2-94de82a.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.6.2 (94de82a)\n* external: bump quacky to v1.4.1 (2fd0899)\n\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.6.1...v1.6.2",
+      "size": 550521,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793094161,
+      "version": "v1.6.1",
+      "versionCode": 161,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.6.1/usb-arsenal-v1.6.1-c3cd40c.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.6.1 (c3cd40c)\n* external: bump quacky to v1.4.0 (82e8095)\n\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.6.0...v1.6.1",
+      "size": 550536,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793050308,
+      "version": "v1.6.0",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.6.0/usb-arsenal-v1.6.0-fbb38b6.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.6.0 (fbb38b6)\n* feat(app): touchpad gestures on Keys + mouse (b691893)\n* hid: add a horizontal wheel to the mouse report (5571b52)\n\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.5.2...v1.6.0",
+      "size": 550532,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793033524,
+      "version": "v1.5.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.5.2/usb-arsenal-v1.5.2-815b0ba.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.5.2 (815b0ba)\n* external: bump quacky to v1.3.0 - OS/LED detection is here ! (4625bf5)\n\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.5.1...v1.5.2",
+      "size": 550492,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793017268,
+      "version": "v1.5.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.5.1/usb-arsenal-v1.5.1-2f55079.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.5.1 (2f55079)\n* external: bump quacky to v1.2.2 (a8468be)\n\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.5.0...v1.5.1",
+      "size": 550498,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792935535,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.5.0/usb-arsenal-v1.5.0-0ea7885.zip",
+      "changelog": "## What's Changed\r\n* usb-arsenal: bump v1.5.0 (0ea7885)\r\n* docs: mention Quacky in the README (906035e)\r\n* fix: Quacky's unsaved mark compares the text, not the keys pressed (ae3d230)\r\n* fix: the Quacky editor's line numbers and its cursor under the keyboard (5a001f4)\r\n* kernel-patches: f_hid lifetime and rebind fixes for 4.9 to 6.6 (580d340)\r\n* fix: close /dev/hidgN holders before our gadget unbinds (f58dd8a)\r\n* docs: a headless install over one cable, in the README (c929762)\r\n* feat: the Quacky screen (df397e3)\r\n* feat: install quacky with the backend (5750267)\r\n* feat: vendor quacky as a submodule (eeaab99)\r\n\r\n\r\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.4.1...v1.5.0",
+      "size": 550490,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792877234,
+      "version": "v1.4.1",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.4.1/usb-arsenal-v1.4.1-467c135.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.4.1 (467c135)\n* docs: kernel requirements by feature, as the README beside the patches (be84267)\n* feat: one log for every run, and the app's Log screen tails it (e876a8d)\n* fix: tether start refuses a gateway cable name already in the container (6388842)\n* feat: a pen drive in the drive for a disk, padlocked when read-only (a9a8980)\n* Add f_hid patch in 5.10 folder since it's tested properly (#1) (fa2638c)\n\n\n## What's Changed\n* Add f_hid patch in 5.10 folder since it's tested properly by @subhu2008 in https://github.com/ravindu644/USB-Arsenal/pull/1\n\n## New Contributors\n* @subhu2008 made their first contribution in https://github.com/ravindu644/USB-Arsenal/pull/1\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.4.0...v1.4.1",
+      "size": 544075,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792865201,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.4.0/usb-arsenal-v1.4.0-a25ae00.zip",
+      "changelog": "## What's Changed\n* usb-arsenal: bump v1.4.0 (a25ae00)\n* ci: list every commit since the previous tag in a release (a884066)\n* feat: the upstream from a list, inputs that hold only their value, images in Disks (399fec4)\n* docs: a plainer README (854485b)\n* usb-arsenal: bump v1.3.1 (c4520a9)\n* fix: a DIP flips on the tap, then holds while its command runs (40ba7e1)\n* fix: an input's selection in ink, and a tap on bare ground lets it go (d09c7d3)\n* fix: an ejected LUN leaves the strip when you move off it (a08c071)\n* docs: rewrite the README around the app, with screenshots (038d576)\n\n\n**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.3.0...v1.4.0",
+      "size": 512538,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792856837,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.3.0/usb-arsenal-v1.3.0-bd43256.zip",
+      "changelog": "**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.2.0...v1.3.0",
+      "size": 512525,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792607887,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.2.0/usb-arsenal-v1.2.0-dc5a7e0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.1.0...v1.2.0",
+      "size": 486584,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792532099,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.1.0/usb-arsenal-v1.1.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.0.1...v1.1.0",
+      "size": 486578,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792423055,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.0.1/usb-arsenal-v1.0.1.zip",
+      "changelog": "**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/compare/v1.0.0...v1.0.1",
+      "size": 484579,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792419734,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/ravindu644/USB-Arsenal/releases/download/v1.0.0/usb-arsenal-v1.0.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ravindu644/USB-Arsenal/commits/v1.0.0",
+      "size": 483447,
+      "prerelease": false
     }
   ],
   "version": "v1.8.5",

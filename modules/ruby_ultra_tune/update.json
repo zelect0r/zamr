@@ -3,7 +3,7 @@
   "timestamp": 1798385722,
   "versions": [
     {
-      "timestamp": 1798385722,
+      "timestamp": 1798389322,
       "version": "v3.4.0",
       "versionCode": 45,
       "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.4.0/ruby-ultra-tune-v3.4.0.zip",
@@ -11,6 +11,168 @@
       "size": 23283,
       "prerelease": false,
       "sha256": "8b3a2ad6f54f5aac4b6b920c0995601ca4f50a11859da17735a7d36e62a2b5ea"
+    },
+    {
+      "timestamp": 1798097191,
+      "version": "v3.3.3",
+      "versionCode": 333,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.3.3/ruby-ultra-tune-v3.3.3.zip",
+      "changelog": "## Ruby Ultra Tune v3.3.3 (versionCode 44)\n\nVerified side-effects hotfix — live-tested across all 3 profiles on Redmi Note 12 Pro 5G (`ruby`, MT6877, HyperOS 2.0 / Android 14) with **111 OK / 0 FAIL / 0 MISS**.\n\n### Fixes\n- **Eliminated `usap_pool_primary` SELinux AVC Denials:** Removed `dalvik.vm.usap_pool_enabled=true` from `system.prop`.\n- **Stopped `empty #15/#16` & LMKD App Evictions:** Raised `max_cached_processes` back to `32` and relaxed `vm.watermark_scale_factor` (`100 → 60`) and `vm.extra_free_kbytes` (`36864 → 24576`).\n- **Fixed `com.android.soundrecorder` `SQLITE_BUSY`:** Moved from `RUN_ANY_IN_BACKGROUND ignore` to `standby-bucket rare` so MiCloud sync never hits DB locks.\n- **Essential-Only Daemon Protection:** Keeps only `com.jigar.upipaymentalert` and `eu.hxreborn.biometricapplock` (when installed) in Doze whitelist + `active` bucket.\n",
+      "size": 22937,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797819419,
+      "version": "v3.3.2",
+      "versionCode": 332,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.3.2/ruby-ultra-tune-v3.3.2.zip",
+      "changelog": "## Ruby Ultra Tune v3.3.2 (versionCode 43)\n\nOvernight side-effects audit & polish release — verified live across all 3 profiles on Redmi Note 12 Pro 5G (`ruby`, MT6877, HyperOS 2.0 / Android 14) with **111 OK / 0 FAIL / 0 MISS**.\n\n### Fixes\n- **Fixed `empty #13` Cached-App Trimming Side Effect:** Raised `max_cached_processes` from `24 → 28` (14 cached + 14 empty slots) to stop premature empty-process trimming while staying leaner than stock `32`.\n- **29 Hot-Path & Persist Logd Silencers:** Added 5 per-touch haptic & SurfaceFlinger silencers (`vendor.hardware.vibratorfeature`, `VibratorManagerService`, `MiEvent`, `MI-SF`, `BatteryStatsManagerStub`) on top of the verified `persist.log.tag.*` PowerHAL overrides.\n",
+      "size": 22397,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797758892,
+      "version": "v3.3.1",
+      "versionCode": 331,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.3.1/ruby-ultra-tune-v3.3.1.zip",
+      "changelog": "## Ruby Ultra Tune v3.3.1 (versionCode 42)\n\nTargeted polish release from the 48-hour post-`v3.3.0` deep kernel-to-userspace audit — verified live across all 3 profiles on Redmi Note 12 Pro 5G (`ruby`, MT6877, HyperOS 2.0 / Android 14) with **111 OK / 0 FAIL / 0 MISS**.\n\n### Fixes\n- **Fixed `persist.log.tag.*` PowerHAL Silencer Override (24 silencers):** HyperOS sets `persist.log.tag.libPowerHal=I`, `mtkpower_client=I`, `mtkpower@impl=I`, `BufferQueueProducer=I`, `SurfaceControl=I`, `GraphicBuffer=I`, and `misight=D`, which take precedence over `log.tag.*` in Android `liblog`. Now overrides `persist.log.tag.*` directly in both `system.prop` and `service.sh`.\n- **Disabled Xiaomi FastConnect Background BLE Scanner:** Sets `fast_connect_ble_scan_mode=0` and `is_fastconnect_scan_enable=0` on boot (normal Bluetooth & earbuds pairing/audio unaffected).\n- **Expanded Persistent Background-Bloat Restrictions:** Added `com.dubox.drive` (TeraBox) and `com.android.soundrecorder` (Xiaomi Cloud sync) to `RUN_ANY_IN_BACKGROUND ignore` + `standby-bucket restricted`, and placed `com.truecaller` into `standby-bucket rare` so live caller-ID stays intact.\n\n### Live Verification (`ruby` / MT6877)\n- `battery` / `balanced` / `snappy`: **111 OK / 0 FAIL / 0 MISS** across all 3 modes\n- `persist.log.tag.libPowerHal=S`, `persist.log.tag.mtkpower_client=S`\n- `fast_connect_ble_scan_mode=0`, `is_fastconnect_scan_enable=0`\n- Standby buckets verified: `dubox=45`, `soundrecorder=45`, `truecaller=40`\n",
+      "size": 21971,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797596506,
+      "version": "v3.3.0",
+      "versionCode": 330,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.3.0/ruby-ultra-tune-v3.3.0.zip",
+      "changelog": "## Ruby Ultra Tune v3.3.0 (versionCode 41)\n\nFull-device 5-day telemetry & log forensic audit release — verified live across all 3 profiles on Redmi Note 12 Pro 5G (`ruby`, MT6877, HyperOS 2.0 / Android 14) with **107 OK / 0 FAIL / 0 MISS**.\n\n### What the 5-Day Audit Caught & Fixed\n- **SystemUI & Launcher 120Hz GPU Ramp Tuning (Zero Idle Floor Preserved):** 5-day `gfxinfo` (144,920 frames) showed `10.5%` SystemUI jank dominated by slow GPU draw commands (`6,694`). Tuned `g_fb_dvfs_threshold` from `64 → 60` (`battery`) and `58 → 55` (`balanced`) while keeping the `385 MHz` idle floor locked in all modes.\n- **6GB RAM Anti-Allocstall & Anti-ZRAM-Churn VM Tuning:** 5-day `vmstat` showed `40.4M` major page faults and `35,827` `allocstall_normal` stalls. Tuned `vm.swappiness` `70 → 60`, `vm.vfs_cache_pressure` `85 → 80`, `vm.watermark_scale_factor` `70 → 100`, and `max_cached_processes` `32 → 24`.\n- **Persistent HyperOS Background-Bloat & Clickstream Lock:** Caught HyperOS resetting `RUN_ANY_IN_BACKGROUND` daily on clickstream/telemetry apps (`com.jio.myjio` fired 100 wakeups / `9m 57s` CPU; `com.miui.misightservice` sat at 91 MB RAM). `service.sh` now re-enforces `RUN_ANY_IN_BACKGROUND ignore` + `standby-bucket restricted` on boot for installed telemetry/bloat apps, expands Doze whitelist purge, and stops stale disabled `com.miui.daemon` processes.\n- **14 Hot-Path Logd Silencers:** Silenced the top 120Hz scroll/render/PowerHAL/telemetry logcat spammers (`AutofillManager`, `MiuiTelephonyDFS`, `skia`, `backgroundBlur`, `libPerfCtl`, `MIUIInput`, `GreezeManager`, `BufferQueueProducer`, `libPowerHal`, `mtkpower@impl`, `misight`) in `system.prop` and `service.sh` while keeping `Error`/`Fatal` logs intact.\n\n### Live Verification (`ruby` / MT6877)\n| Profile | Log Status | `schedutil` (up/down) | GPU Thr | FPSGO dbnc | CFS Wakeup Gran | VM (`swap`/`wm`) | Idle Floors | Sync Lock |\n|---|---|---|---|---|---|---|---|---|\n| `battery` | 107 OK / 0 FAIL / 0 MISS | `1000 / 16000 us` | `60` | `9 / 9` | `1.2 ms` | `60 / 100` | 500/650/385 MHz | `persistent` |\n| `balanced` | 107 OK / 0 FAIL / 0 MISS | `750 / 20000 us` | `55` | `7 / 7` | `1.0 ms` | `60 / 100` | 500/650/385 MHz | `persistent` |\n| `snappy` | 107 OK / 0 FAIL / 0 MISS | `500 / 25000 us` | `52` | `5 / 5` | `0.6 ms` | `60 / 100` | 500/650/385 MHz | `persistent` |\n",
+      "size": 21195,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797151889,
+      "version": "v3.2.0",
+      "versionCode": 320,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.2.0/ruby-ultra-tune-v3.2.0.zip",
+      "changelog": "## Ruby Ultra Tune v3.2.0 (versionCode 40)\n\nFull module audit & polish release — verified live across all 3 profiles on Redmi Note 12 Pro 5G (`ruby`, MT6877, HyperOS 2.0 / Android 14) with **111 OK / 0 FAIL / 0 MISS**.\n\n### Fixes & Improvements\n- **Single-Pass `service.sh`:** Loads `webui.conf` once up front — eliminates redundant double-writes of `schedutil` / `enforce_zero_floors`, prevents unnecessary `temp_state` bind-mount/unmount cycles when `THERMAL_LOCK=0`, and guarantees fresh installs apply full `balanced` FPSGO debounce (`7/7`).\n- **Instant Live Re-Apply (`--now`):** WebUI's **Re-Apply Tune** now runs `service.sh --now`, skipping the 5-second boot settle delay and refreshing telemetry immediately.\n- **WebUI Poll Race Fix:** Clears pending `pollTimer` ticks on profile/toggle clicks so UI pills never flicker back mid-write.\n- **Verified Sync Lock & Safe AOT:** Actively verifies `device_config get_sync_disabled_for_tests == persistent` in `boot_verify.log`, and adds `wmods`, `snapenhance`, `morphe`, and `revanced` to `scripts/safe_aot.sh`'s skip list.\n- **License Included in Release ZIP:** Custom **Personal Use Only (No Redistribution, Attribution Required)** `LICENSE` now ships inside every release ZIP.\n\n### Live Verification (`ruby` / MT6877)\n| Profile | Log Status | `schedutil` (up/down) | GPU Thr | FPSGO dbnc | CFS Wakeup Gran | Idle Floors | Sync Lock |\n|---|---|---|---|---|---|---|---|\n| `battery` | 111 OK / 0 FAIL / 0 MISS | `1000 / 16000 us` | `64` | `9 / 9` | `1.2 ms` | 500/650/385 MHz | `persistent` |\n| `balanced` | 111 OK / 0 FAIL / 0 MISS | `750 / 20000 us` | `58` | `7 / 7` | `1.0 ms` | 500/650/385 MHz | `persistent` |\n| `snappy` | 111 OK / 0 FAIL / 0 MISS | `500 / 25000 us` | `52` | `5 / 5` | `0.6 ms` | 500/650/385 MHz | `persistent` |\n",
+      "size": 19918,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797150517,
+      "version": "v3.1.4",
+      "versionCode": 314,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.1.4/ruby-ultra-tune-v3.1.4.zip",
+      "changelog": "### What's New in v3.1.4 (versionCode 39)\n- **Full Demand-Driven `snappy` Mode (Zero Static Floors):** Unlocks 4 hardware-verified zero-idle-cost MT6877 responsiveness knobs across all 3 profiles — FPSGO CPU & GPU frame-rescue debounce (`margin_mode_dbnc_a` & `margin_mode_gpu_dbnc_a`: `9`/`7`/`5` frames) and CFS preemption granularity (`sched_min_granularity_ns` `1.5`/`1.5`/`1.0 ms`, `sched_wakeup_granularity_ns` `1.2`/`1.0`/`0.6 ms`) — while keeping `enforce_zero_floors()` (`500/650/385 MHz` idle, `schedtune.boost=0`) strictly enforced in every mode.\n- **100% Synced Release Package:** Every file (`service.sh`, `webroot/index.html`, `customize.sh`, `system.prop`, `module.prop`, `module.yaml`, `update.json`, `README.md`, `changelog.md`) verified at `v3.1.4` (`versionCode=39`) prior to cutting this release.",
+      "size": 18766,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797148991,
+      "version": "v3.1.3",
+      "versionCode": 313,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.1.3/ruby-ultra-tune-v3.1.3.zip",
+      "changelog": "### What's New in v3.1.3 (versionCode 38)\n- **Universal Zero-Floor Guarantee (`enforce_zero_floors`):** Every profile (`battery`, `balanced`, `snappy`) explicitly resets and locks out static CPU/GPU floors (`hard_userlimit_min_cpu_freq` `-1/-1` = `500/650 MHz`, `gpu_cust_boost_freq=0` = `385 MHz`, `schedtune.boost=0`, `perfserv_ta_boost=0`) on both boot and live WebUI switches — guaranteeing zero idle battery tax in ANY mode and wiping any stale MIUI boost floors.\n- **Recalibrated `balanced` & `snappy` Profiles:** Distinct zero-floor tuning — `battery` (`1.00ms/16ms`, GPU `thr=64`, `LLP=15`), `balanced` (`0.75ms/20ms`, GPU `thr=58`, `LLP=8`), `snappy` (`0.50ms/25ms`, GPU `thr=52`, `LLP=0`).\n- **WebUI `toggleGed()` Fix:** Respects the active profile's GPU DVFS threshold (`64`/`58`/`52`) instead of hardcoding `64`.",
+      "size": 18231,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797126702,
+      "version": "v3.1.2",
+      "versionCode": 312,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.1.2/ruby-ultra-tune-v3.1.2.zip",
+      "changelog": "### What's New in v3.1.2 (versionCode 37)\n- **Fix GMS Phenotype `device_config` Reset:** Persistently locks `device_config` (`set_sync_disabled_for_tests persistent`) after setting `device_idle` (5m Deep Doze), `max_cached_processes=32`, and `max_phantom_processes`, stopping Google Play Services from silently reverting them to stock HyperOS defaults (`64.5m` Doze / `1000` cached apps).\n- **Automatic Doze Whitelist Bloat Purge:** Strips MIUI ad/telemetry/bloat packages (`com.miui.msa.global`, `com.miui.analytics`, `com.xiaomi.mipicks`, `com.miui.player`, `com.xiaomi.discover`, `com.xiaomi.aicr`) from the Deep Doze whitelist on boot.",
+      "size": 17492,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797018068,
+      "version": "v3.1.1",
+      "versionCode": 311,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.1.1/ruby-ultra-tune-v3.1.1.zip",
+      "changelog": "## Ruby Ultra Tune v3.1.1 (`versionCode=36`)\n\n### Highlights\n- **Android 14 Real 5-Min Deep Doze Fix (`device_config`):** Writes all 12 idle timers directly to `device_config put device_idle` (`light_after_inactive_to=60000`, `inactive_to=300000`, `sensing_to=0`, `locating_to=0`, `idle_after_inactive_to=0`) so `DeviceIdleController` actually enters Deep Doze in `5m` instead of HyperOS's `64.5m` default.\n- **Cached Process Hoarding Cap (`1000 -> 32`):** Sets `device_config put activity_manager max_cached_processes 32` (`CUR_TRIM_CACHED_PROCESSES=5`) to stop RAM starvation while coexisting cleanly with HyperOS's native `millet` cgroup2 freezer.\n- **Zero-Jank / Lower-Watt GPU Curve (`GED`):** Re-enabled `ged_smart_boost=1` with `g_fb_dvfs_threshold=64` (Battery) / `60` (Balanced) / `55` (Snappy) and `72` fallback (down from `80`), eliminating 120Hz `Slow issue draw commands` and `950 MHz (1,223 mW)` panic spikes while keeping idle floor at `385 MHz (239 mW)`.\n- **Unlocked A55 Race-to-Idle & 16ms `schedutil` Lock:** Removed the `1,800 MHz` A55 ceiling that pinned little cores for 31.7% of uptime, locked Battery `schedutil` to `up=1000us / down=16000us` (`1.92` frames @ 120Hz), and lowered `fpsgo/fbt/light_loading_policy` from `35` to `15`.\n- **6GB Zero-`allocstall` VM Calibration:** Calibrated `vm.watermark_scale_factor=70`, `vm.extra_free_kbytes=36864`, `vm.swappiness=70`, and `vm.vfs_cache_pressure=85` to eliminate direct reclaim freezes without waking `kswapd0` into a spin loop.\n- **Trimmed `powerscntbl.xml` Over-Boosting:** Cut `MTKPOWER_HINT_PROCESS_CREATE` hold from `1500/4000ms` to `600/1500ms` and trimmed `APP_TOUCH` / `UX_SCROLLING` floors to `C0=900 MHz / C1=910 MHz` (`UCLAMP_MIN_TA=30`).\n- **WebUI Sync:** Synced `webroot/index.html` profile presets and GED toggle with `v3.1.1`.",
+      "size": 18871,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796920932,
+      "version": "v3.1.0",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.1.0/ruby-ultra-tune-v3.1.0.zip",
+      "changelog": "## Ruby Ultra Tune v3.1.0 (`versionCode=35`)\n\n### Highlights\n- **Kernel Master Lock for `schedutil` Rate Limits:** Locks `/proc/perfmgr/boost_ctrl/eas_ctrl/debug_schedplus_{up,down}_throttle` (nanoseconds) alongside `fpsgo/fbt/enable_switch_down_throttle=0` and `0444` permissions so MediaTek `perfmgr`/`FPSGO` can no longer override `down_rate_limit_us` back to `1000us` in kernel space.\n- **Battery-Mode A55 1800 MHz Efficiency-Knee Ceiling:** Enforces `/proc/ppm/policy/hard_userlimit_max_cpu_freq \"0 1800000\"` in Battery mode (keeping little cores off the inefficient `2000 MHz` top OPP with zero 120Hz impact) and automatically uncaps (`\"0 -1\"`) in Balanced and Snappy modes, both on boot and live via WebUI.\n- **Zero-Lag Battery Profile:** Tuned Battery mode to `up=1000us / down=12000us` (1.44 frames @ 120Hz = zero frame-gap clock drops), `g_fb_dvfs_threshold=70`, and `fpsgo/fbt/light_loading_policy=35` (Balanced=`20`, Snappy=`0`).\n- **Fixed 6GB RAM `kswapd0` Spin Loop & ZRAM Thrashing:** Recalibrated `vm.watermark_scale_factor=40`, `vm.extra_free_kbytes=24576`, `vm.swappiness=60`, `vm.vfs_cache_pressure=100` (+133.5 MB active RAM by dropping total `high` watermark from 210.6 MB to 77.1 MB).\n- **Idle Battery Vampire Killers:** Disabled always-on background WiFi & BLE scanning (`wifi_scan_always_enabled=0`, `ble_scan_always_enabled=0`) and tuned Light Doze (`1m`) / Deep Doze (`5m`) constants.\n- **Audio Screen-Off Power Fix:** Lowered `powerscntbl.xml` headphone/speaker/USB audio CPU0 floor from `1200 MHz` to `740 MHz`.\n",
+      "size": 17985,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796877404,
+      "version": "v3.0.3",
+      "versionCode": 303,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.0.3/ruby-ultra-tune-v3.0.3.zip",
+      "changelog": "## Ruby Ultra Tune v3.0.3 (MT6877 / Redmi Note 12 Pro 5G)\n\n- **Immutable Release:** First immutable GitHub release for automatic validation and indexing on KernelSU Modules (`modules.kernelsu.org`).\n- **Repository Metadata:** Added MIT `LICENSE`, `module.yaml` (KernelSU Modules schema v1), and `common/repo.json` (MMRL / MMAR `json-v2`).\n- **Includes all v3.0.2 tunings:** Anti-reset `schedutil` (`0444` lock), `powerscntbl.xml` UCLAMP/boost fix, `vm.watermark_scale_factor=125` + `vm.extra_free_kbytes=65536`, F2FS urgent-GC taming, and WebUI Safe AOT fix.\n",
+      "size": 14752,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796876691,
+      "version": "v3.0.2",
+      "versionCode": 302,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.0.2/ruby-ultra-tune-v3.0.2.zip",
+      "changelog": "## Ruby Ultra Tune v3.0.2 (MT6877 / Redmi Note 12 Pro 5G)\n\nForensic 4-day log audit & fine-tuning release:\n\n- **Schedutil anti-reset lock (`0444`):** Locked `up_rate_limit_us` / `down_rate_limit_us` across both clusters (`1000us/18000us` Balanced, `1000us/14000us` Battery, `500us/25000us` Snappy) in `service.sh` and WebUI so MediaTek `perfmgr` cannot wipe them back to `0`.\n- **PowerHAL `powerscntbl.xml` fix:** Lowered `MTKPOWER_HINT_APP_TOUCH` `UCLAMP_MIN_TA` to `35` and tightened `PROCESS_CREATE` boost holds (`1500ms`/`4000ms`) to stop 33.6% CPU0 max-clock pinning and `2150 MHz` thermal throttling.\n- **VM & Memory reclaim tuning:** Raised `vm.watermark_scale_factor=125` and `vm.extra_free_kbytes=65536` to cut synchronous `allocstall` UI freezes.\n- **F2FS urgent-GC taming:** Set `gc_urgent_sleep_time=250` and `max_victim_search=1024` to stop background GC I/O spikes during foreground use.\n- **WebUI fix:** Fixed JS quote escaping bug on the Safe AOT button (`compileCoreApps()` template literal).\n- **Live verified:** Zero fail/miss lines in `boot_verify.log`; all sysfs/VM/F2FS nodes and bind-mounted `powerscntbl.xml` verified active.\n",
+      "size": 13607,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796450355,
+      "version": "v3.0.1",
+      "versionCode": 301,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.0.1/ruby-ultra-tune-v3.0.1.zip",
+      "changelog": "### v3.0.1\n- **Eliminated `kswapd0` ZRAM Thrashing:** Tuned `vm.watermark_scale_factor=50`, `vm.swappiness=80`, and `vm.vfs_cache_pressure=70` after 2-week `/proc/vmstat` audit caught 836M `kswapd0` scans.\n- **Enforced `dex2oat` Thread Caps Past `system_perf_init`:** Added `system_perf_init.dex2oat-threads=4` / `bg=2` in `system.prop` plus post-boot `resetprop` in `service.sh` so Xiaomi's early-boot daemon can't revert `dex2oat-threads` to `6`.\n- **Silenced `logd` Spam:** Added `log.tag.gralloc4=S`, `log.tag.VibratorManagerServiceImpl=S`, and `log.tag.MBrainLocalService=S` to cut `logd` CPU burn.\n- **Fixed WebUI Battery Profile Ramp & Added Safe AOT Helper (`scripts/safe_aot.sh`):** Tightened Battery profile to `1000us / 10000us / thr 70` (cutting SystemUI jank from 20.23% to 10.88% and Launcher jank to 4.20%) and added a Safe AOT button that compiles only uncompiled 3rd-party apps while skipping all system apps, Xposed/LSPosed modules, root managers, and hooked/overlay apps.",
+      "size": 13737,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796093624,
+      "version": "v3.0-stable",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.0-stable/ruby-ultra-tune-v3.0-stable.zip",
+      "changelog": "### v3.0 Stable\n- **Removed Game Mode daemon, WebUI & 15s/30s watchdogs:** Zero background polling, zero idle wakeups, dramatically cooler idle & better battery life.\n- **Immutable Flashlight & Hotspot Thermal Lock:** Locks `/sys/class/thermal/thermal_message/temp_state` to `0` using `chattr +i` + bind mount (blocks even root writes while keeping `mi_thermald` running for safe battery/charging thermals) + sets `miui_hotspot_auto_off=0`.\n- **Fixed F2FS / `installd` Full-Phone Freeze:** Restored safe F2FS checkpointing (`cp_interval=200`, `min_fsync_blocks=20`), read-first UFS `deadline` tuning (`read_expire=150`, `fifo_batch=4`), trickle dirty writeback (`dirty_ratio=10`), and pinned `dex2oat` to little cores `0-5` (`4` threads, `256m` heap) + enabled `usap_pool_enabled=true` in `system.prop`.\n- **Smooth Demand-Driven 120Hz Scaling:** Re-enabled `PPM_POLICY_SYS_BOOST` (`9 1`) & `PPM_POLICY_THERMAL` (`4 1`), enabled `FPSGO` frame-deadline rescue (`boost_ta=1`, `ultra_rescue=1`, `adopt_low_fps=0`, `margin_mode_gpu=1`), released GED GPU floor (`gpu_cust_boost_freq=0` -> 385 MHz idle) with `ged_smart_boost=1` & `g_fb_dvfs_threshold=65`, and tuned `schedutil` (`1000/20000 us`) + `/vendor/etc/powerscntbl.xml` scroll/install hints.\n- **Native Zero-Port WebUI (`webroot/index.html`):** Built-in APatch/KernelSU WebView dashboard with live CPU/GPU/RAM/temp telemetry, real persisted profiles (Battery / Balanced / Snappy), live Flashlight & Hotspot lock, FPSGO & GED toggles, AOT core-app compiler, and boot verification log viewer — zero open ports, zero background server.\n- **Post-Audit Optimizations:** Fixed `kswapd0` ZRAM thrashing (`watermark_scale_factor=50`, `swappiness=80`, `vfs_cache_pressure=70`), enforced `dex2oat` thread caps (`4/2`) after Xiaomi `system_perf_init` via `resetprop`, silenced `logd` spam (`gralloc4`, `VibratorManagerServiceImpl`, `MBrainLocalService`), and improved Battery profile ramp (`1000us / 10000us / thr 70`) to prevent SystemUI Vsync misses.\n",
+      "size": 13169,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789184307,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v2.3/ruby_ultra_tune-v2.3.zip",
+      "changelog": "Version 2.3 fixes an issue where unsafe buffer latching properties caused SystemUI to accumulate graphic buffers over time, triggering Xiaomi's GpuMemory monitoring threshold.\n\nChanges:\n- Removed debug.sf.latch_unsignaled, debug.hwui.use_buffer_age, and max_frame_buffer_acquired_buffers to allow normal HWUI buffer recycling.\n- Retained full CPUSet multitasking distribution, Schedutil 40ms hold time, F2FS idle garbage collection, and MTK PPM thermal unlocking.",
+      "size": 2462,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789158847,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v2.2/ruby_ultra_tune-v2.2.zip",
+      "changelog": "Version 2.2 completely eliminates UI micro-stutters and scrolling jitters everywhere across HyperOS / MIUI on Redmi Note 12 Pro 5G (ruby / MT6877).\n\nHighlights:\n- **AOT Native Compilation:** Core UI packages (Launcher, SystemUI, Gboard, Settings, Gallery, YouTube, WhatsApp) Ahead-Of-Time compiled to native ARM64 machine code, eliminating JIT compilation stalls.\n- **SurfaceFlinger Unsignaled Buffer Latching:** debug.sf.latch_unsignaled=1 eliminates ~8.3ms of frame composition latency at 120Hz.\n- **Schedutil Flick-Hold Pacing:** down_rate_limit_us=40000 holds CPU frequencies steady between finger flicks during list scrolling.\n- **F2FS I/O Hitch Elimination:** iostat_enable=0 and gc_idle=1 ensure disk garbage collection only runs when screen is idle.\n- **Optimized 120Hz Animation Curves:** 0.8x calibrated animation scaling for snappy, fluid motion.",
+      "size": 2621,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789157064,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v2.1/ruby_ultra_tune-v2.1.zip",
+      "changelog": "Version 2.1 introduces major multitasking and background responsiveness improvements for Redmi Note 12 Pro 5G (ruby / MT6877).\n\nHighlights:\n- **CPUSet Distribution:** Expanded background tasks to cores 0-3 and system-background to cores 0-5, removing the 3-core bottleneck.\n- **Top-App SchedTune & EAS Clamping:** Configured stune.boost=10, prefer_idle=1, and perf_ta_uclamp_min=120 for instant touch and app-switching responsiveness on Cortex-A78 big cores.\n- **Disabled MTK SysLimiter & Schedstats:** Eliminates artificial background throttling and profiling overhead.\n- **Async VM Memory Reclaim & Caching:** Increased ZRAM swappiness to 100 to keep uncompressed physical RAM available for app code caches; tuned watermark_scale_factor=120 to eliminate direct-reclaim frame drops.\n- **Disabled Android Phantom Process Killer:** Background processes can multitask without unexpected process termination.",
+      "size": 2599,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789156016,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v2.0/ruby_ultra_tune-v2.0.zip",
+      "changelog": "Initial release for Redmi Note 12 Pro 5G (ruby / MT6877). Features complete Wi-Fi hotspot overheat shutdown fix, MTK PPM thermal unlocking, EAS/schedutil governor optimizations, and storage/VM tuning.",
+      "size": 1857,
+      "prerelease": false
     }
   ],
   "version": "v3.4.0",

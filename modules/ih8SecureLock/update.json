@@ -3,7 +3,7 @@
   "timestamp": 1792264085,
   "versions": [
     {
-      "timestamp": 1792264085,
+      "timestamp": 1792271285,
       "version": "v11",
       "versionCode": 11,
       "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v11/ih8SecureLock-v11.zip",
@@ -11,6 +11,78 @@
       "size": 16181,
       "prerelease": false,
       "sha256": "7537d01ac63e5624730baf2a52917ccab0489fb706749fcba94e2f80b4c47790"
+    },
+    {
+      "timestamp": 1790252890,
+      "version": "v10",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v10/ih8SecureLock-v10.zip",
+      "changelog": "## What's Changed\r\n* fix: honor zygisk denylist and unload when unmounted by @nakoo in https://github.com/j-hc/ih8SecureLock/pull/13\r\n\r\n## New Contributors\r\n* @nakoo made their first contribution in https://github.com/j-hc/ih8SecureLock/pull/13\r\n\r\n**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v9...v10",
+      "size": 16209,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786658866,
+      "version": "v9",
+      "versionCode": 9,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v9/ih8SecureLock-v9.zip",
+      "changelog": "## What's Changed\r\n* implement for android 17(sdk 37) by @jackyzy823 in https://github.com/j-hc/ih8SecureLock/pull/11\r\n\r\n## New Contributors\r\n* @jackyzy823 made their first contribution in https://github.com/j-hc/ih8SecureLock/pull/11\r\n\r\n**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v8...v9",
+      "size": 16049,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775565687,
+      "version": "v8",
+      "versionCode": 8,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v8/ih8SecureLock-v8.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v7...v8",
+      "size": 15292,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775246145,
+      "version": "v7",
+      "versionCode": 7,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v7/ih8SecureLock-v7.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v4...v7",
+      "size": 15247,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772493821,
+      "version": "v6",
+      "versionCode": 6,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v6/ih8SecureLock-v6.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v4...v6",
+      "size": 15644,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772316221,
+      "version": "v4",
+      "versionCode": 4,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v4/ih8SecureLock-v4.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v3...v4",
+      "size": 14836,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771346710,
+      "version": "v3",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v3/ih8SecureLock-v3.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/compare/v2...v3",
+      "size": 15152,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771338848,
+      "version": "v2",
+      "versionCode": 2,
+      "zipUrl": "https://github.com/j-hc/ih8SecureLock/releases/download/v2/ih8SecureLock-v2.zip",
+      "changelog": "**Full Changelog**: https://github.com/j-hc/ih8SecureLock/commits/v2",
+      "size": 14350,
+      "prerelease": false
     }
   ],
   "version": "v11",

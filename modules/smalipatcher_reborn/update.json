@@ -3,7 +3,7 @@
   "timestamp": 1798096728,
   "versions": [
     {
-      "timestamp": 1798096728,
+      "timestamp": 1798100328,
       "version": "v0.5.2-dev",
       "versionCode": 502,
       "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.5.2-dev/SmaliPatcherReborn-module-v0.5.2-dev.zip",
@@ -11,6 +11,69 @@
       "size": 1097882,
       "prerelease": false,
       "sha256": "a2e79d93a121f84e873a522cd742f99e1272305bf079e12a1149ba5a802d8fc4"
+    },
+    {
+      "timestamp": 1794878544,
+      "version": "v0.5.1-dev",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.5.1-dev/SmaliPatcherReborn-module-v0.5.1-dev.zip",
+      "changelog": "Smali Patcher Reborn v0.5.1-dev — patches your phone's own `services.jar` on the device, at install time. Android 10 to 17, as a Magisk/KernelSU/APatch module, plus a Windows/Linux/macOS desktop app.\n\n## What's new since v0.5.0-dev\n\n- **Samsung One UI (Android 15) support.** Mock-location hiding and mock-without-developer-setting now match One UI's rearranged location code. Patching a Samsung device previously failed with \"none of ... matched on this ROM\".\n- The patch engine now reads the **Android 15+ dex container format (dex 041)** that One UI ships; before, it reported \"no classes.dex\" and refused the jar.\n- **GNSS updates off** now works on Android 12+ (including One UI) by switching off real fixes at the GNSS HAL callback.\n- Not fixed on Samsung: **Allow screenshots in secure windows** — One UI keeps the WindowManager code outside `services.jar`, so there is nothing here to patch for it.\n\nThe Samsung patches are verified at the patch level but have not yet been boot-tested on Samsung hardware — please report results.\n\n## Downloads\n\n- `SmaliPatcherReborn-module-v0.5.1-dev.zip` — the Magisk/KernelSU/APatch module alone\n- `SmaliPatcherReborn-windows-x64.exe` — Windows desktop app\n- `SmaliPatcherReborn-linux-x64.tar.gz` — Linux desktop app (extract, no chmod needed)\n- `SmaliPatcherReborn-macos-arm64-UNTESTED.tar.gz` / `SmaliPatcherReborn-macos-x64-UNTESTED.tar.gz` — macOS builds, not yet tested on real hardware\n\nChecksums are in `SHA256SUMS.txt`.\n",
+      "size": 1097252,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791264517,
+      "version": "v0.5.0-dev",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.5.0-dev/SmaliPatcherReborn-module-v0.5.0-dev.zip",
+      "changelog": "Smali Patcher Reborn v0.5.0-dev — patches your phone's own `services.jar` on the device, at install time. Android 10 to 17, as a Magisk/KernelSU/APatch module, plus a Windows/Linux/macOS desktop app.\n\n## What's new since v0.4.0-dev\n\n- **New patch: Overlay any** (off by default). Overlay apps can override any resource of their target on Android 11 to 17, and a differently signed overlay app can be installed on Android 13 to 17. Tested on emulators for Android 11 to 17. On Android 10 it is decided in native code, so the patch is not offered there.\n- **Unsupported patches are never offered or applied.** The install screen skips them, the WebUI hides them, the desktop app grays them out, and an install with nothing applicable is refused without changing anything.\n- **Boot guard:** the module now checks the patched `services.jar` is present and intact, and disables itself otherwise.\n- **Fix:** the desktop app could reuse an older extracted patch engine.\n\nFull details in CHANGELOG.md.\n\n## Downloads\n\n- `SmaliPatcherReborn-module-v0.5.0-dev.zip` — the Magisk/KernelSU/APatch module alone\n- `SmaliPatcherReborn-windows-x64.exe` — Windows desktop app\n- `SmaliPatcherReborn-linux-x64.tar.gz` — Linux desktop app (extract, no chmod needed)\n- `SmaliPatcherReborn-macos-arm64-UNTESTED.tar.gz` / `SmaliPatcherReborn-macos-x64-UNTESTED.tar.gz` — macOS builds, not yet tested on real hardware\n\nChecksums are in `SHA256SUMS.txt`.\n\n",
+      "size": 1097252,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790847811,
+      "version": "v0.4.0-dev",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.4.0-dev/SmaliPatcherReborn-module-v0.4.0-dev.zip",
+      "changelog": "Smali Patcher Reborn v0.4.0-dev — patches your phone's own `services.jar` on the device, at install time. Android 10 to 17, as a Magisk/KernelSU/APatch module, plus a Windows/Linux/macOS desktop app.\n\n## What's new since v0.3.2-dev\n\n- **Two new patches**, both off by default: **High volume warning off** (no safe-volume popup when raising headphone volume) and **GNSS updates off** (real GPS/GNSS fixes are ignored, for pairing with a mock location app). They work on Android 10 to 17.\n- Install screen: a new question \"Show the 2 extra options?\" opens them.\n- A signature-verification patch and a recovery-reboot patch were built, tested, and pulled before this release — see CHANGELOG.md for why.\n- App bumped to v0.4.0 to match.\n\n## Downloads\n\n- `SmaliPatcherReborn-module-v0.4.0-dev.zip` — the Magisk/KernelSU/APatch module alone\n- `SmaliPatcherReborn-windows-x64.exe` — Windows desktop app\n- `SmaliPatcherReborn-linux-x64.tar.gz` — Linux desktop app (extract, no chmod needed)\n- `SmaliPatcherReborn-macos-arm64-UNTESTED.tar.gz` / `SmaliPatcherReborn-macos-x64-UNTESTED.tar.gz` — macOS builds, not yet tested on real hardware\n\nChecksums are in `SHA256SUMS.txt`.\n",
+      "size": 1092288,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790824778,
+      "version": "v0.3.2-dev",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.3.2-dev/SmaliPatcherReborn-macos-x64-UNTESTED.zip",
+      "changelog": "Early release. Tested on Android emulators (Android 11-17, Magisk 30.7) and on two physical phones. Read the Safety section of the README first and make a backup.\n\n**New in 0.3.2 (app only)**\n- New app icon: a phoenix between code braces.\n- Linux and macOS downloads are now .tar.gz archives that keep the executable permission, so no chmod is needed.\n- The module is unchanged: `SmaliPatcherReborn-module-v0.3.1-dev.zip` is the same module as in 0.3.1.\n\n**Tested on real phones** (by the maintainer, installed from the root manager app and from the Windows desktop app)\n- Xiaomi Poco X3 Pro, crDroid, Android 15 (Magisk 31)\n- OnePlus 12R, OxygenOS, Android 16 (KernelSU 3.3)\n\n**Files**\n- Windows: `SmaliPatcherReborn-windows-x64.exe` (single file)\n- Linux: `SmaliPatcherReborn-linux-x64.tar.gz` (extract and run)\n- macOS (untested): `...macos-arm64-UNTESTED.tar.gz` for Apple silicon, `...macos-x64-UNTESTED.tar.gz` for Intel\n- Module only: `SmaliPatcherReborn-module-v0.3.1-dev.zip`, flash it in your root manager\n- The plain Linux file and the macOS .zip files are kept for older links.\n\nThanks to fOmey (Smali Patcher) and sabpprook (SmaliPatcherEx). By saadnahid7 - droidrooter.com\n",
+      "size": 62199649,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790823017,
+      "version": "v0.3.1-dev",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.3.1-dev/SmaliPatcherReborn-macos-arm64-UNTESTED.zip",
+      "changelog": "Early release. Tested on Android emulators (Android 11-17, Magisk 30.7) and on two physical phones. Read the Safety section of the README first and make a backup.\r\n\r\n**New in 0.3.1**\r\n- Install screen: a 3-second overview of the three questions, then each volume-key question shows what your key press chose, and a summary at the end. The stray 'Terminated' lines are gone and a key press registers at once.\r\n\r\n**Tested on real phones** (by the maintainer, installed from the root manager app and from the Windows desktop app)\r\n- Xiaomi Poco X3 Pro, crDroid, Android 15 (Magisk 31)\r\n- OnePlus 12R, OxygenOS, Android 16 (KernelSU 3.3)\r\n\r\n**Files**\r\n- `SmaliPatcherReborn-windows-x64.exe` / `SmaliPatcherReborn-linux-x64`: desktop app, single file. See the README for how to run it.\r\n- `SmaliPatcherReborn-module-v0.3.1-dev.zip`: the module alone, flash it in your root manager.\r\n- `...macos-*-UNTESTED.zip`: macOS builds, never run on a Mac.\r\n\r\nThanks to fOmey (Smali Patcher) and sabpprook (SmaliPatcherEx). By saadnahid7 - droidrooter.com\r\n",
+      "size": 60735763,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790784473,
+      "version": "v0.3.0-dev",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.3.0-dev/SmaliPatcherReborn-macos-x64-UNTESTED.zip",
+      "changelog": "Early release. Tested on Android emulators (Android 11-17, Magisk 30.7) and on two physical phones. Read the Safety section of the README first and make a backup.\n\n**Tested on real phones** (by the maintainer, installed from the root manager app and from the Windows desktop app)\n- Xiaomi Poco X3 Pro, crDroid, Android 15 (Magisk 31)\n- OnePlus 12R, OxygenOS, Android 16 (KernelSU 3.3)\n\n**Linux app**: tested on Ubuntu 24.04 (WSL): full cycle on an Android 16 emulator (install, reboot, active, uninstall) and manual jar patching; read-only status on the OnePlus over wireless adb.\n\n**New in 0.3.0**\n- **Manual jar patch**: copy system/framework off a phone, pick it in the app, and a ready-to-flash module is written into that folder (needs Java 17+). It refuses to install on a phone with a different services.jar.\n- Module updates from the Magisk / KernelSU / APatch app.\n- Status shows 'installed - reboot to apply' for modules waiting for a reboot.\n- Fix: Install button no longer fails with 'Call from invalid thread'.\n\n**Files**\n- `SmaliPatcherReborn-windows-x64.exe` / `SmaliPatcherReborn-linux-x64`: desktop app, single file.\n- `SmaliPatcherReborn-module-v0.3.0-dev.zip`: the module alone, flash it in your root manager.\n- `...macos-*-UNTESTED.zip`: macOS builds, never run on a Mac.\n\nThanks to fOmey (Smali Patcher) and sabpprook (SmaliPatcherEx). By saadnahid7 - droidrooter.com\n",
+      "size": 62202745,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790776701,
+      "version": "v0.2.0-dev",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/saadnahid7/SmaliPatcherReborn/releases/download/v0.2.0-dev/SmaliPatcherReborn-macos-x64-UNTESTED.zip",
+      "changelog": "Pre-release. Tested on Android emulators (API 30-37, Magisk 30.7); **not yet tested on a physical phone**, KernelSU or APatch. Read the Safety section of the README first and make a backup.\n\n- `SmaliPatcherReborn-windows-x64.exe` / `SmaliPatcherReborn-linux-x64`: desktop app (single file).\n- `SmaliPatcherReborn-module-v0.2.0-dev.zip`: the module alone, flash it in Magisk / KernelSU / APatch.\n- `...macos-*-UNTESTED.zip`: macOS builds, never run on a Mac.\n\nThanks to fOmey (Smali Patcher) and sabpprook (SmaliPatcherEx).\n",
+      "size": 58627833,
+      "prerelease": false
     }
   ],
   "version": "v0.5.2-dev",

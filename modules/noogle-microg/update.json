@@ -3,14 +3,122 @@
   "timestamp": 1794535664,
   "versions": [
     {
-      "timestamp": 1794535664,
+      "timestamp": 1794539264,
       "version": "v2026.11.13",
       "versionCode": 2026111300,
-      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.11.13/noogle-microg-v2026.11.13.zip",
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.11.13/noogle-microg-catfish-v2026.11.13.zip",
       "changelog": "- microG Services 0.3.18.252432, Companion 0.3.18.40226, Services Framework Proxy v0.1.0\n\n> Enjoying Noogle? Support its development on [Ko-fi](https://ko-fi.com/N5E229GJPZ), [GitHub Sponsors](https://github.com/sponsors/SelfRef) or [Liberapay](https://liberapay.com/SelfRef/donate).\n",
-      "size": 107131713,
+      "size": 106762745,
       "prerelease": false,
       "sha256": "1216257be9b1ebb41f914dcb8d45f8994adbaf322b9e57c4e5185a640e419c5b"
+    },
+    {
+      "timestamp": 1792984757,
+      "version": "v2026.10.26",
+      "versionCode": 20261026,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.26/noogle-microg-catfish-v2026.10.26.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- Installer and Action button show links to support development\n\n> Enjoying Noogle? Support its development on [Ko-fi](https://ko-fi.com/N5E229GJPZ), [GitHub Sponsors](https://github.com/sponsors/SelfRef) or [Liberapay](https://liberapay.com/SelfRef/donate).\n",
+      "size": 106437581,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792365699,
+      "version": "v2026.10.18.2",
+      "versionCode": 202610182,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.18.2/noogle-microg-catfish-v2026.10.18.2.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- Noogle Unbundle Fossify allows notifications for Fossify Clock and Calendar, alarms rang with nothing on screen to stop them\n",
+      "size": 106437442,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792364088,
+      "version": "v2026.10.18.1",
+      "versionCode": 202610181,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.18.1/noogle-microg-catfish-v2026.10.18.1.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- Switching to Noogle microG Catfish removes microG updates installed from F-Droid, they hid Catfish microG and needed signature spoofing again\n",
+      "size": 106437441,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792363178,
+      "version": "v2026.10.18",
+      "versionCode": 20261018,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.18/noogle-microg-v2026.10.18.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- New Noogle microG Catfish variant, microG carries Google's signatures, so it works without signature spoofing (no Vector/FakeGApps), but can't be updated as user app (idea from [microG_no_sigspoof](https://github.com/IsHacker003/microg_no_sigspoof) by IsHacker)\n- New Noogle microG Playful Catfish variant, keeps Play Store and works without signature spoofing\n- New Noogle Unbundle Hard variant, removes phone basics, accessibility, Google system components and Pixel extras too, apps with no replacement installed (launcher, phone, SMS, keyboard, camera) are kept\n- New Noogle Unbundle Fossify variant, Hard with Fossify apps as system apps (F-Droid versions, so F-Droid updates them), switches to Fossify Keyboard when the one in use is gone\n- Switching from Noogle Unbundle Hard back to Unbundle brings back apps removed only by Hard\n- microG permissions are granted reliably on first boot, some were skipped as not available when checked too early\n",
+      "size": 106796414,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792120207,
+      "version": "v2026.10.16",
+      "versionCode": 20261016,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.16/noogle-microg-playful-v2026.10.16.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- microG gets \"Display over other apps\" permission on first boot too, it was skipped before\n- microG Services and Companion are installed as user updates when Play Integrity Fix is installed, it hides module files from them and they crashed\n",
+      "size": 103538978,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792107262,
+      "version": "v2026.10.15.1",
+      "versionCode": 202610151,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.15.1/noogle-microg-playful-v2026.10.15.1.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- Services Framework Proxy is re-signed with newer signature schemes (v2/v3), some ROMs may reject its old v1 signature\n- Switching between Noogle microG and Playful brings back the right Play Store and clears data of switched apps\n",
+      "size": 103538480,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792099012,
+      "version": "v2026.10.15",
+      "versionCode": 20261015,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2026.10.15/noogle-microg-playful-v2026.10.15.zip",
+      "changelog": "- microG Services 0.3.17.252432, Companion 0.3.17.40226, Services Framework Proxy v0.1.0\n- New Noogle Unbundle module, removes other Google apps from system (they stay installable from store)\n- Background location and SMS permissions of microG are granted properly (they are restricted and need allowlisting)\n- Fixed clearing data of replaced Google apps on first boot (failed when run too early)\n- New Noogle microG Playful variant, keeps Play Store (build option -P bundles Play Store APK for ROMs without it)\n- Versions are release dates now, new microG versions are released automatically\n- Requires Magisk v29.0+\n- Updated privileged permissions for current microG (fixes bootloop with microG 0.3.12+)\n- Google apps to remove are detected on device instead of fixed paths (fixes Google Services Framework not removed)\n- microG permissions are granted automatically on first boot\n- Extract only native libraries needed by device\n- Fixed Action button when run from other directory\n- KernelSU and APatch: installer checks for metamodule and keeps removed Google apps on update\n- Support for Android 16 and 17 (Google Services in APEX)\n- Data of replaced Google apps is cleared on first boot (fixes \"Google keeps stopping\" crashes)\n- Google app updates are removed on every boot (fixes Play Store self-updating over microG Companion)\n- Permissions not existing on older Android versions are skipped\n",
+      "size": 103536576,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743759960,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2.1/noogle-microg-v2.1.zip",
+      "changelog": "- Prevent uninstall microG updates during self-check (Action button in Magisk)",
+      "size": 45155572,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743652479,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v2.0/noogle-microg-v2.0.zip",
+      "changelog": "- Restructured project\r\n- Better compatibility with stock Android\r\n- Fixed bootloop on NothingOS\r\n- Improved build script allows for different configurations\r\n- Removing app updates during module install\r\n- Improved GApps removing\r\n- Libraries extraction during install (fixes Google Maps)\r\n- Installing user app on top is supported but optional\r\n- Support for Play Integrity Fix (requires installing update)",
+      "size": 45155585,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743546898,
+      "version": "v1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v1.2/noogle-microg-v1.2.zip",
+      "changelog": "- Fixed removing GApps on Magisk v28.1 (current stable)",
+      "size": 45158460,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743502997,
+      "version": "v1.1",
+      "versionCode": 11,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v1.1/noogle-microg-v1.1.zip",
+      "changelog": "- Added Services Framework Proxy\r\n- Improved local building scripts",
+      "size": 45154465,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743474701,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/SelfRef/noogle-magisk/releases/download/v1.0/noogle-microg-v1.0.zip",
+      "changelog": "Initial version",
+      "size": 45134756,
+      "prerelease": false
     }
   ],
   "version": "v2026.11.13",

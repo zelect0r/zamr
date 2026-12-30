@@ -3,7 +3,7 @@
   "timestamp": 1795048901,
   "versions": [
     {
-      "timestamp": 1795048901,
+      "timestamp": 1795052501,
       "version": "v3.12",
       "versionCode": 199680,
       "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip",
@@ -11,6 +11,897 @@
       "size": 2714803,
       "prerelease": false,
       "sha256": "8f568248a5e81751631fb42d846f2230e585aae7c24f9ecc4912e18880cb53b6"
+    },
+    {
+      "timestamp": 1792032821,
+      "version": "v3.11",
+      "versionCode": 311,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.11/BCR-3.11-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2787358,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791935262,
+      "version": "v3.10",
+      "versionCode": 310,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.10/BCR-3.10-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2786683,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789616937,
+      "version": "v3.9",
+      "versionCode": 39,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.9/BCR-3.9-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2784477,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1788636835,
+      "version": "v3.8",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.8/BCR-3.8-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2782121,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787248394,
+      "version": "v3.7",
+      "versionCode": 37,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.7/BCR-3.7-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2795751,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786136956,
+      "version": "v3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.6/BCR-3.6-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2822930,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784337580,
+      "version": "v3.5",
+      "versionCode": 35,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.5/BCR-3.5-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2823094,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783096884,
+      "version": "v3.4",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.4/BCR-3.4-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2822844,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782515947,
+      "version": "v3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.3/BCR-3.3-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2822406,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781457544,
+      "version": "v3.2",
+      "versionCode": 32,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.2/BCR-3.2-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2803531,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779801186,
+      "version": "v3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.1/BCR-3.1-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2800928,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1779769162,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.0/BCR-3.0-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2800924,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1778896276,
+      "version": "v2.11",
+      "versionCode": 211,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.11/BCR-2.11-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2131362,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777945048,
+      "version": "v2.10",
+      "versionCode": 210,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.10/BCR-2.10-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2137560,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1777590511,
+      "version": "v2.9",
+      "versionCode": 29,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.9/BCR-2.9-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2128955,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774740213,
+      "version": "v2.8",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.8/BCR-2.8-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2120561,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772230689,
+      "version": "v2.7",
+      "versionCode": 27,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.7/BCR-2.7-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2101341,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1772158352,
+      "version": "v2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.6/BCR-2.6-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2101423,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771626924,
+      "version": "v2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.5/BCR-2.5-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2100419,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771393664,
+      "version": "v2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.4/BCR-2.4-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2098740,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771132505,
+      "version": "v2.3",
+      "versionCode": 23,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.3/BCR-2.3-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2098034,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771115616,
+      "version": "v2.2",
+      "versionCode": 22,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.2/BCR-2.2-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2100844,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1770682591,
+      "version": "v2.1",
+      "versionCode": 21,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.1/BCR-2.1-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2154964,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769993368,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v2.0/BCR-2.0-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2147834,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769049729,
+      "version": "v1.88",
+      "versionCode": 188,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.88/BCR-1.88-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2137616,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764284834,
+      "version": "v1.87",
+      "versionCode": 187,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.87/BCR-1.87-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2324150,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763780491,
+      "version": "v1.86",
+      "versionCode": 186,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.86/BCR-1.86-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2323560,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762638325,
+      "version": "v1.85",
+      "versionCode": 185,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.85/BCR-1.85-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2310688,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762395481,
+      "version": "v1.84",
+      "versionCode": 184,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.84/BCR-1.84-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2308280,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761870850,
+      "version": "v1.83",
+      "versionCode": 183,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.83/BCR-1.83-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2305209,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761350192,
+      "version": "v1.82",
+      "versionCode": 182,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.82/BCR-1.82-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2304725,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1759964793,
+      "version": "v1.81",
+      "versionCode": 181,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.81/BCR-1.81-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2304534,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1757727819,
+      "version": "v1.80",
+      "versionCode": 180,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.80/BCR-1.80-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2290352,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753492189,
+      "version": "v1.79",
+      "versionCode": 179,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.79/BCR-1.79-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2247684,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750292936,
+      "version": "v1.78",
+      "versionCode": 178,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.78/BCR-1.78-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2241405,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1740355735,
+      "version": "v1.77",
+      "versionCode": 177,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.77/BCR-1.77-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2220071,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1736211994,
+      "version": "v1.76",
+      "versionCode": 176,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.76/BCR-1.76-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2150878,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1735706862,
+      "version": "v1.75",
+      "versionCode": 175,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.75/BCR-1.75-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2149029,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1731631010,
+      "version": "v1.74",
+      "versionCode": 174,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.74/BCR-1.74-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2052042,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1730244172,
+      "version": "v1.73",
+      "versionCode": 173,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.73/BCR-1.73-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2054215,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1728855973,
+      "version": "v1.72",
+      "versionCode": 172,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.72/BCR-1.72-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2043620,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1726273858,
+      "version": "v1.71",
+      "versionCode": 171,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.71/BCR-1.71-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2031086,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1725921725,
+      "version": "v1.70",
+      "versionCode": 170,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.70/BCR-1.70-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2031162,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722640923,
+      "version": "v1.69",
+      "versionCode": 169,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.69/BCR-1.69-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2032695,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722477159,
+      "version": "v1.68",
+      "versionCode": 168,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.68/BCR-1.68-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2032699,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1722124068,
+      "version": "v1.67",
+      "versionCode": 167,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.67/BCR-1.67-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2005813,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1721341362,
+      "version": "v1.66",
+      "versionCode": 166,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.66/BCR-1.66-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2021744,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1719083442,
+      "version": "v1.65",
+      "versionCode": 165,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.65/BCR-1.65-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2022077,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1717797927,
+      "version": "v1.64",
+      "versionCode": 164,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.64/BCR-1.64-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2020680,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1716332843,
+      "version": "v1.63",
+      "versionCode": 163,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.63/BCR-1.63-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2002842,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712185000,
+      "version": "v1.62",
+      "versionCode": 162,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.62/BCR-1.62-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2073050,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1709447140,
+      "version": "v1.61",
+      "versionCode": 161,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.61/BCR-1.61-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2064995,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1707533201,
+      "version": "v1.60",
+      "versionCode": 160,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.60/BCR-1.60-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2064398,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703983846,
+      "version": "v1.59",
+      "versionCode": 159,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.59/BCR-1.59-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2059939,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1703970543,
+      "version": "v1.58",
+      "versionCode": 158,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.58/BCR-1.58-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2059897,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1702868536,
+      "version": "v1.57",
+      "versionCode": 157,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.57/BCR-1.57-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2053578,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1700782538,
+      "version": "v1.56",
+      "versionCode": 156,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.56/BCR-1.56-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2046811,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1699995189,
+      "version": "v1.55",
+      "versionCode": 155,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.55/BCR-1.55-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 2027273,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1697406476,
+      "version": "v1.54",
+      "versionCode": 154,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.54/BCR-1.54-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1920038,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1696463129,
+      "version": "v1.53",
+      "versionCode": 153,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.53/BCR-1.53-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1918897,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1695251213,
+      "version": "v1.52",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.52/BCR-1.52-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1918455,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1694457494,
+      "version": "v1.51",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.51/BCR-1.51-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1918509,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1693942899,
+      "version": "v1.50",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.50/BCR-1.50-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1917999,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1690769505,
+      "version": "v1.49",
+      "versionCode": 149,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.49/BCR-1.49-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1916107,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1689885709,
+      "version": "v1.48",
+      "versionCode": 148,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.48/BCR-1.48-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1916233,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1688337211,
+      "version": "v1.47",
+      "versionCode": 147,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.47/BCR-1.47-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1842882,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1686179356,
+      "version": "v1.46",
+      "versionCode": 146,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.46/BCR-1.46-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1841492,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1685746513,
+      "version": "v1.45",
+      "versionCode": 145,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.45/BCR-1.45-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1830810,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1684863194,
+      "version": "v1.44",
+      "versionCode": 144,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.44/BCR-1.44-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1821930,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1684458279,
+      "version": "v1.43",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.43/BCR-1.43-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1819879,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1683417122,
+      "version": "v1.42",
+      "versionCode": 142,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.42/BCR-1.42-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1810988,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1682126328,
+      "version": "v1.41",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.41/BCR-1.41-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1709945,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1681963149,
+      "version": "v1.40",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.40/BCR-1.40-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1701228,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1681060503,
+      "version": "v1.39",
+      "versionCode": 139,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.39/BCR-1.39-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1743670,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1679790458,
+      "version": "v1.38",
+      "versionCode": 138,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.38/BCR-1.38-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1740593,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677708515,
+      "version": "v1.37",
+      "versionCode": 137,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.37/BCR-1.37-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1857733,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677274576,
+      "version": "v1.36",
+      "versionCode": 136,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.36/BCR-1.36-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1857627,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677269817,
+      "version": "v1.35",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.35/BCR-1.35-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1857220,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677096963,
+      "version": "v1.34",
+      "versionCode": 134,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.34/BCR-1.34-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1848656,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1676177396,
+      "version": "v1.33",
+      "versionCode": 133,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.33/BCR-1.33-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1843229,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1676164096,
+      "version": "v1.32",
+      "versionCode": 132,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.32/BCR-1.32-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1843447,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1676163687,
+      "version": "v1.31",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.31/BCR-1.31-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1841061,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1673743550,
+      "version": "v1.30",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.30/BCR-1.30-release.zip",
+      "changelog": "The changelog can be found at: [`CHANGELOG.md`](./CHANGELOG.md).\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.\r\n",
+      "size": 1806070,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1672254793,
+      "version": "v1.29",
+      "versionCode": 129,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.29/BCR-1.29-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Add a new option for starting the recording in the paused state (Issue: #198, PR: #211, @chenxiaolong)\r\n  * If enabled, this allows the user to choose whether a call is recorded. If a recording starts in the paused state and is never resumed, then the empty output file is not saved.\r\n\r\nDocumentation changes:\r\n* README.md: Document hidden/advanced features (Issue: #212, PR: #213, @chenxiaolong)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1739616,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1672185704,
+      "version": "v1.28",
+      "versionCode": 128,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.28/BCR-1.28-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Inform the user that the device/firmware might not support call recording if an error origates from Android's internal components (PR: #206, @chenxiaolong)\r\n* Fix crash if any filename template value (eg. caller/contact name) contains \\ or $ (Issue: #207, PR: #209, @chenxiaolong)\r\n* Add support for pausing/resuming the recording (Issue: #198, PR: #210, @chenxiaolong)\r\n  * The button is in the `Call recording in progress` notification\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1734978,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1672104172,
+      "version": "v1.27",
+      "versionCode": 127,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.27/BCR-1.27-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update Polish translations (PR: #192, @Twoomatch)\r\n* Update Spanish translations (PR: #201, @nmayorga092)\r\n* Fix silent crash causing recording to not happen when debug mode is enabled (Issue: #195, PR: #203, @chenxiaolong)\r\n  * The bug was introduced in version 1.26\r\n* Add support for changing the filename timestamp format (Issue: #204, PR: #205, @chenxiaolong)\r\n  * Similar to the existing output filename options, this can only be done via the `bcr.properties` config file\r\n\r\nNon-user-facing changes:\r\n* Update Kotlin and AndroidX (PR: #196, @PatrykMis)\r\n* Update Build Tools (PR: #199, @PatrykMis)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1730916,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1670464530,
+      "version": "v1.26",
+      "versionCode": 126,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.26/BCR-1.26-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update Turkish and Russian translations (PR: #188, @EleoXDA)\r\n* Add hidden feature to customize the output filename (PR: #189, @chenxiaolong)\r\n  * To avoid complicating BCR's code, there is no UI option for this\r\n  * To customize the output filenames, copy [the default template](./app/src/main/res/raw/filename_template.properties) to `bcr.properties` in the output directory and edit the file\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1729875,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1669677899,
+      "version": "v1.25",
+      "versionCode": 125,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.25/BCR-1.25-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Add SIM slot ID to the filename if there are multiple active SIMs (Issue: #177, PR: #178, @chenxiaolong)\r\n* Fix share action in the recording complete notification always referencing an old recording (PR: #181, @chenxiaolong)\r\n* Add a new Delete action alongside Open and Share in the notifications (Issue: #179, PR: #182, @chenxiaolong)\r\n* Allow changing output settings when call recording is disabled (PR: #183, @chenxiaolong)\r\n\r\nDocumentation changes:\r\n* README.md: Explain what every permission is used for (PR: #180, @chenxiaolong)\r\n\r\nNon-user-facing changes:\r\n* Update gradle wrapper to 7.6.0 (PR: #174, @PatrykMis)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1725451,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1669326927,
+      "version": "v1.24",
+      "versionCode": 124,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.24/BCR-1.24-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Notification improvements (PR: #169, @chenxiaolong)\r\n  * A notification is now shown when a recording completes, with options for opening or sharing the recording in a 3rd party app.\r\n    * **NOTE: Manual action required.** For opening/sharing recordings to work, reset the output directory to the default and then select the output directory again. This is required because BCR previously only requested write access to the output directory, but not read access.\r\n    * These new notifications can be disabled in Android's settings by turning off the `Success alerts` notification channel.\r\n  * The file path in error notifications is now human readable instead of a URL-encoded `content://...`.\r\n* BCR will explicitly vibrate if vibration is enabled for its notification channels (PR: #167, #171, @quyenvsp, @chenxiaolong)\r\n  * This is needed because Android will not respect the notification vibration option during a phone call.\r\n\r\nNon-user-facing changes:\r\n* Updated all dependencies (PR: #160, @PatrykMis)\r\n* Fixed Gradle non-laziness, causing the execution of specific tasks to be slower (PR: #168, @chenxiaolong)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1720110,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1668023018,
+      "version": "v1.23",
+      "versionCode": 123,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.23/BCR-1.23-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update all dependencies and fix build system lint issues (PR: #155, @PatrykMis)\r\n* Add Slovak translation (PR: #161, @pvagner)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1296738,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1665347497,
+      "version": "v1.22",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.22/BCR-1.22-release.zip",
+      "changelog": "### Changelog\r\n\r\n* (Direct installs only) Add `/system/addon.d/` script to persist installation across OS updates (Issue: #142, PR: #144, @chenxiaolong)\r\n  * Only applies to LineageOS-based firmware\r\n* Improve logging in debug mode (Issue: #143, PR: #145, #147, #148, @chenxiaolong)\r\n  * Run logcat interactively for the duration of the call to ensure no lost log messages due to logcat overflow\r\n  * Include BCR version number in the logs\r\n* Improve output file writing reliability (Issue: #143, PR: #146, #149, #150, @chenxiaolong)\r\n* Improve call disconnection detection on buggy firmware (Issue: #143, PR: #151, @chenxiaolong)\r\n  * Works around Samsung OneUI's telephony framework bug where Android does not notify apps (including their own) when a call disconnects\r\n* Use non-blocking reads from call audio stream (Issue: #143, PR: #152, @chenxiaolong)\r\n  * Fixes recordings not stopping until another call becomes active on Samsung OneUI because `AudioRecord.read()` blocks forever as soon as a call disconnects\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1292621,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1664836146,
+      "version": "v1.21",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.21/BCR-1.21-release.zip",
+      "changelog": "### Changelog\r\n\r\n* (Direct installs only) Explicitly remount system as writable and ignore `ENOENT` errors during cleanup (Issue: #108, #138, PR: #139, @chenxiaolong)\r\n* Updated all dependencies (PR: #140, @chenxiaolong)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1291697,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1662672491,
+      "version": "v1.20",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.20/BCR-1.20-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update dependencies (PR: #121, #132, @PatrykMis)\r\n* Perform a direct install if `/system/bin/recovery` exists in the environment (Issue: #131, PR: #133, @chenxiaolong)\r\n  * Previously, only `/sbin/recovery` was used to detect if booted into recovery\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1291426,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1662239690,
+      "version": "v1.19",
+      "versionCode": 119,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.19/BCR-1.19-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Add support for flashing via recovery (Issue: #128, PR: #130, @chenxiaolong)\r\n  * This is for unrooted (non-Magisk) installs only. BCR will be installed to the system partition directly when flashed via recovery.\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1279936,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1660430180,
+      "version": "v1.18",
+      "versionCode": 118,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.18/BCR-1.18-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update gradle wrapper to 7.5.1 (PR: #116, @PatrykMis)\r\n* Fix plurals in Russian translations (PR: #117, @EleoXDA)\r\n* Add French translation (PR: #120, @NSO73)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1279719,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1659650991,
+      "version": "v1.17",
+      "versionCode": 117,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.17/BCR-1.17-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update dependencies and gradle wrapper (PR: #112, @PatrykMis)\r\n* Update Polish translations (PR: #112, @PatrykMis)\r\n* Fix silent crash when receiving a call from a private number (Issue: #111, PR: #114, @chenxiaolong)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1278990,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1658696572,
+      "version": "v1.16",
+      "versionCode": 116,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.16/BCR-1.16-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update Turkish translations (PR: #106, @EleoXDA)\r\n* Update Russian translations (PR: #107, @EleoXDA)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1258217,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1656202092,
+      "version": "v1.15",
+      "versionCode": 115,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.15/BCR-1.15-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Update Spanish translations (PR: #92, @nmayorga092)\r\n* Update Turkish translations (PR: #97, @EleoXDA)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1257808,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1655586081,
+      "version": "v1.14",
+      "versionCode": 114,
+      "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v1.14/BCR-1.14-release.zip",
+      "changelog": "### Changelog\r\n\r\n* Add support for a basic file retention policy (Issue: #25 #81 #88, PR: #90, @chenxiaolong)\r\n\r\nNon-user-facing changes:\r\n* Improve type-safety when loading and saving preferences (PR: #91, @chenxiaolong)\r\n\r\n---\r\n\r\nSee [`README.md`](./README.md) for information on how to install and use BCR.\r\n\r\nThe downloads are digitally signed. Please consider [verifying the digital signatures](./README.md#verifying-digital-signatures) because BCR is installed as a privileged system app.",
+      "size": 1257591,
+      "prerelease": false
     }
   ],
   "version": "v3.12",

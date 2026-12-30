@@ -3,16 +3,69 @@
   "timestamp": 1794746361,
   "versions": [
     {
-      "timestamp": 1794746361,
-      "version": "5.0",
+      "timestamp": 1794749961,
+      "version": "v5.0",
       "versionCode": 11,
       "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v5.0/Sortify-v5.0.zip",
       "changelog": "# Sortify changelog\n\n## 5.0 — 2026-11-15\n\n- Preserve filename collisions and compare duplicate contents.\n- Add validated settings, custom rules, categories and destinations.\n- Add stable-file checks and optional one-day organization delay.\n- Coordinate automatic, manual, WebUI and Undo operations with one lock.\n- Add preview, history, Undo protection and clean stop requests.\n- Add offline editorial WebUI with status, settings import/export and author credit.\n- Use one light theme with open sections, fading gradients, serif typography,\n  authored line art and flat colored result cells; remove outlined dashboard cards.\n- Bundle the WebUI script and fonts for offline use and direct-file previews.\n- Fresh installs start with automatic sorting off and a one-hour interval.\n- Fix shared-storage traversal through search-only parents and report the exact\n  path component on failure, while preserving symlink and final-access checks.\n- Keep installation output short, preserve failure diagnostics, and remove\n  unneeded architecture copies after selecting the native helper.\n- Replace the README/module banner to match the WebUI; remove obsolete sortify.conf.\n- Refresh the external ZIP checksum whenever packaging.\n- Keep module ID sortify; increase versionCode from 10 to 11.\n\nFresh installations start with the one-day delay enabled. Manual sorting follows\nthat delay too. To test sorting immediately, turn it off in Settings and save;\nthe 60-second stability check remains active. The one-day timer includes the time\nsince Sortify first observed an unchanged file, even for older downloads.\n\nManual sorting was confirmed on Cap's Android phone with KernelSU-Next. Host tests\ncover Preview, sorting, whole-run Undo, holds, settings validation and export.\nThis does not claim phone verification of every feature or module manager.\n",
       "size": 7112462,
-      "prerelease": false,
-      "sha256": "3be8834cf74f6c5e8e332fe781d47f95e15c2011d663692cfea6c901e18a2329"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768845653,
+      "version": "v4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v4.0/Sortify-v4.0.zip",
+      "changelog": "Sortify v4.0 is a major update that introduces a Native WebUI, making it easier than ever to control how your files are organized. You can now configure the module directly inside the KernelSU Manager without needing a terminal.\r\n\r\n​What's New in v4.0:\r\n\r\n​🌐 Native WebUI: Added a built-in settings dashboard. Tap the Settings/Globe icon on the module card to change the sort interval instantly.\r\n​⚡ Optimized Engine: Refined the background service for better battery efficiency and faster sorting.\r\n​🛡️ Enhanced Stability: Improved permission handling and directory management.",
+      "size": 128000,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1768799223,
+      "version": "v3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v3.0/Sortify-v3.0.zip",
+      "changelog": "## 🚀 Sortify v3.0\r\n\r\n### ✨ What’s new\r\n- Added a manual one-tap sort via the Magisk Action button\r\n- Users can now trigger sorting instantly without waiting for the interval\r\n- Automatic background sorting remains unchanged\r\n- Improved user feedback for manual runs\r\n\r\n### 🧠 Notes\r\n- Manual action runs once and does not start a background loop\r\n- No configuration changes required for existing users\r\n\r\n### 🧡 Credits\r\nThanks to @DaveRamirezCodes for the discussion and suggestion that inspired the manual action trigger.",
+      "size": 126060,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760770580,
+      "version": "v2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v2.0/Sortify-v2.0.zip",
+      "changelog": "## 🚀 Sortify v2.0\r\n**Highlights**\r\n- 🆕 Duplicate detection → safely moves same‑name files to `/Sortify/Duplicates`  \r\n- ⚡ Cleaner, centralized extension handling for easy customization  \r\n- 🧾 Improved logging & safer file moves (no overwrites) ",
+      "size": 129297,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760723404,
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v1.3.1/Sortify.v1.3.1.zip",
+      "changelog": "🧩 Sortify v1.3.1\r\n- 🧹 Removed unused post-fs-data.sh placeholder for cleaner structure\r\n- ⚙️ Internal cleanup and optimization\r\n- 🚫 No functional changes",
+      "size": 5215,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760723360,
+      "version": "v1.3",
+      "versionCode": 13,
+      "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v1.3/Sortify.v1.3.zip",
+      "changelog": "🛡️ Safety Update\r\n- Prevents moving hidden and incomplete download files (.crdownload, .partial, .tmp)\r\n- Renamed working directory to /sdcard/Sortify\r\n- Updated log file to sortify.log\r\n- Keeps logs trimmed to last 200 lines\r\n",
+      "size": 5174,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760179691,
+      "version": "v1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/xCaptaiN09/Sortify/releases/download/v1.2/Sortify.v1.2.zip",
+      "changelog": "Initial public release.\r\n- Automatically organizes files from /sdcard/Download/\r\n- Categorizes documents, images, videos, audio, archives, apps, and others.\r\n- Lightweight and offline.\r\n",
+      "size": 3913,
+      "prerelease": true
     }
   ],
-  "version": "5.0",
+  "version": "v5.0",
   "versionCode": 11
 }

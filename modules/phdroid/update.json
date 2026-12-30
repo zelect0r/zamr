@@ -3,16 +3,51 @@
   "timestamp": 1797062263,
   "versions": [
     {
-      "timestamp": 1797062263,
-      "version": "2.0.5",
+      "timestamp": 1797065863,
+      "version": "v2.0.5",
       "versionCode": 11,
-      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.5/phDroid-2.0.5.zip",
+      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.5/phDroid-2.0.5-main-native.zip",
       "changelog": "## What's Changed\n* Fix 6.1/6.6 IPC/PID/vendor/teardown P0 bugs and accelerate hot paths across GKI 5.10–6.18 by @ha7v in https://github.com/Dere3046/_patchHarmony/pull/18\n\n\n**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.4...v2.0.5",
-      "size": 30582676,
-      "prerelease": false,
-      "sha256": "9a149d67d58ba921445ec6478481061f75a90596cbe41e77341e6ac3c8d82dd0"
+      "size": 32118740,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795803022,
+      "version": "v2.0.4",
+      "versionCode": 204,
+      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.4/phDroid-2.0.4-main-native.zip",
+      "changelog": "**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.3...v2.0.4",
+      "size": 23568731,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795341033,
+      "version": "v2.0.3",
+      "versionCode": 203,
+      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.3/phDroid-2.0.3-main-native.zip",
+      "changelog": "**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.2...v2.0.3",
+      "size": 23481218,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795331974,
+      "version": "v2.0.2",
+      "versionCode": 202,
+      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.2/phDroid-2.0.2-main-native.zip",
+      "changelog": "**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.1...v2.0.2",
+      "size": 23264494,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795245356,
+      "version": "v2.0.1",
+      "versionCode": 201,
+      "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.1/phDroid-2.0.1-main.zip",
+      "changelog": "This update adds a WebUI to the  phDroid module, which is divided into Native and Main versions.",
+      "size": 21739114,
+      "prerelease": false
     }
   ],
-  "version": "2.0.5",
+  "version": "v2.0.5",
   "versionCode": 11
 }

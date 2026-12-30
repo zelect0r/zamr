@@ -3,16 +3,312 @@
   "timestamp": 1798473882,
   "versions": [
     {
-      "timestamp": 1798473882,
-      "version": "v1.5.12-0.85.2",
+      "timestamp": 1798477482,
+      "version": "v1.5.12",
       "versionCode": 10512,
       "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.12/magisk-netbird-10512-v1.5.12-0.85.2.zip",
       "changelog": "## v1.5.12 — NetBird v0.85.2\n- Added battery threshold and power-source automation conditions (`battery<=N`, `battery>=N`, `power:charging`, `power:battery`). Battery/power is queried lazily only when an enabled rule reaches it after higher-priority time/screen gates, reading Linux `power_supply` sysfs first and falling back to `dumpsys battery`; evaluation order is time → screen → battery → peer.\n- Updated the WebUI automation editor with battery/power condition controls, validation and hints.\n- 自动化新增电量阈值与供电状态条件（`battery<=N`、`battery>=N`、`power:charging`、`power:battery`）。仅在启用规则通过时间/屏幕等高优先级条件后才懒查询，优先读取 Linux `power_supply` sysfs，不可用时回退 `dumpsys battery`；按 时间 → 屏幕 → 电量 → Peer 顺序判定。\n- WebUI 自动化编辑器新增电量/供电条件控件、校验与提示。\n",
       "size": 3804072,
-      "prerelease": false,
-      "sha256": "ec909b5819f33efd062eb3a4778a7920bc1d69161c09d65df34251a45795d699"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798357639,
+      "version": "v1.5.11",
+      "versionCode": 1511,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.11/magisk-netbird-10511-v1.5.11-0.85.2.zip",
+      "changelog": "## v1.5.11 — NetBird v0.85.2\n- Skipped automation results (already connected/disconnected, or daemon not running) are now written to the execution history without sending a system notification; the notification reminder hint reflects that skipped results stay silent.\n- 自动化“已跳过”结果（已连接/已断开/守护进程未运行）现在只写入执行记录，不再发送系统通知；同步更新通知提醒提示文案。\n",
+      "size": 3801214,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798222624,
+      "version": "v1.5.10",
+      "versionCode": 1510,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.10/magisk-netbird-10510-v1.5.10-0.85.2.zip",
+      "changelog": "## v1.5.10 — NetBird v0.85.2\n- Fixed v1.5.9 automation regressions: screen duration tokens are isolated per rule, duration conditions work as levels under all-match for later peer events, range + screen state triggers on state changes inside the window, stale peer snapshots rebuild a baseline after gaps/reboots, per-rule range state handles re-enabling/new rules/restarts, unknown screen reads preserve elapsed time, and rule edits/toggles reset per-rule timers.\n- Extended schedule tolerances for long screen durations, stopped any-match schedules from hiding lower-priority peer/screen events inside their tolerance window, added a timeout to dumpsys reads, and broadened window fallback matching.\n- 修复 v1.5.9 自动化回归：屏幕时长 token 按规则隔离，全部满足模式下持续时间作为状态条件支持后续 Peer 事件，时间范围 + 屏幕状态支持窗口内状态变化触发；过期 Peer 快照在间隔/重启后重建基准，时间范围状态按规则保存以支持重新启用/新建规则/重启，屏幕读取未知时保留已累计时长，规则编辑与启停会重置对应计时。\n- 为长时间屏幕条件扩展日程容忍窗口，修复任一满足模式在容忍窗口内屏蔽低优先级 Peer/屏幕事件的问题；dumpsys 读取增加超时并放宽 window 回退匹配。\n",
+      "size": 3801132,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798131715,
+      "version": "v1.5.9",
+      "versionCode": 159,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.9/magisk-netbird_armv7-10509-v1.5.9-0.85.2.zip",
+      "changelog": "## v1.5.9 — NetBird v0.85.2\n- Added screen-state automation conditions (screen on/off and sustained duration) plus time-range conditions that support crossing midnight. Screen detection falls back through dumpsys power, window policy and deviceidle; rules are evaluated by priority (time → screen → peer) and only query lower-priority sources when needed, with screen durations accumulated only inside their time window.\n- Updated the WebUI automation editor with time-range and screen controls, duration units and clearer hints.\n- 自动化新增熄屏/亮屏及持续时长条件，并新增支持跨午夜的时间范围条件；屏幕检测按 dumpsys power → window policy → deviceidle 回退。规则按“时间 → 屏幕 → Peer”优先级短路评估、按需查询，屏幕持续时长仅在时间窗内累计。\n- WebUI 自动化编辑器新增时间范围与屏幕条件控件、时长单位和提示。\n",
+      "size": 1364212,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797754505,
+      "version": "v1.5.8",
+      "versionCode": 158,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.8/magisk-netbird-10508-v1.5.8-0.85.2.zip",
+      "changelog": "## v1.5.8 — NetBird v0.85.2\n- Added peer-event automation triggers for a specific peer: peer online, peer offline, and connection type change to P2P or Relayed. Peer state is tracked between evaluations so rules fire only on transitions.\n- Added a Notify automation action that sends a system notification with the rule name; notify actions do not conflict with connect/disconnect rules in the same minute.\n- Updated the WebUI automation editor for peer triggers and the Notify action, and fixed the edit-rule bottom sheet: opening it no longer auto-focuses an input or pops up the keyboard, and keyboard layout uses native viewport resizing instead of per-frame JS viewport updates to avoid lag and page height deformation.\n- 自动化触发条件新增指定 Peer 的上线、下线以及连接方式变为 P2P/Relayed；在两次评估之间记录 Peer 状态，仅在状态切换时触发。\n- 自动化动作新增“通知”，使用规则名称发送系统通知；通知动作不会与同一分钟的 connect/disconnect 规则冲突。\n- WebUI 自动化编辑器适配 Peer 触发条件与通知动作；修复编辑规则 Bottom Sheet：弹出时不再自动聚焦输入框或弹出键盘，键盘布局交由原生视口处理，移除逐帧 JS 视口计算，避免卡顿和页面高度变形。\n",
+      "size": 3795377,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797749509,
+      "version": "v1.5.7",
+      "versionCode": 157,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.7/magisk-netbird-10507-v1.5.7-0.85.2.zip",
+      "changelog": "## v1.5.7 — NetBird v0.85.2\n- Added a Management URL row to the WebUI connection details, hidden as `***` by default with a small reveal button. Tapping the address (hidden or visible) opens it in the system browser, or copies it when external opening is unavailable.\n- WebUI 连接信息新增\"管理地址\"一行，默认显示 `***` 隐藏，旁边有小按钮用于查看；点击地址（隐藏或显示状态下）会直接跳转系统浏览器，不支持跳转时改为复制地址。\n",
+      "size": 3793570,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797707733,
+      "version": "v1.5.6",
+      "versionCode": 156,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.6/magisk-netbird-10506-v1.5.6-0.85.2.zip",
+      "changelog": "## v1.5.6 — NetBird v0.85.2\n- Improved mirror fallback when the installer downloads the pinned NetBird binary: added more built-in public GitHub proxy mirrors and optional custom mirrors in `/data/adb/netbird/mirrors` (one prefix or `{url}` template per line; `#` comments). Every attempt is still verified against the SHA-256 checksums embedded in the module package.\n- 完善安装器下载固定版本 NetBird 二进制时的镜像回退：增加多个内置公共 GitHub 加速镜像，并支持在 `/data/adb/netbird/mirrors` 配置自定义镜像（每行一个前缀或包含 `{url}` 的模板，`#` 开头为注释）；所有下载源仍会使用包内 SHA-256 校验和验证。\n",
+      "size": 3792392,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797706732,
+      "version": "v1.5.5",
+      "versionCode": 155,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.5/magisk-netbird-10505-v1.5.5-0.85.2.zip",
+      "changelog": "## v1.5.5 — NetBird v0.85.2\n- Added per-architecture release packages and code-only (\"thin\") releases: when NetBird is unchanged, packages omit the NetBird binary and the installer reuses a matching installed binary or downloads the pinned version with SHA-256 verification (with mirror fallback). Releases that update NetBird still bundle the matching architecture binary, and a universal code-only ZIP remains available for KernelSU Modules.\n- Moved version numbers into the single-source `VERSIONS` file (`tools/version.sh sync`/`check`); the release workflow validates the tag and sync state, derives `versionCode`, and generates update manifests automatically.\n- Added installer and version-sync test coverage; fixed minute-boundary flakiness in the automation test.\n- 新增按架构发布包和仅代码（瘦身）发布包：NetBird 未更新时不再附带 NetBird 二进制，安装器会复用已安装且版本匹配的二进制，或按固定版本下载并校验 SHA-256（支持镜像回退）；更新 NetBird 的版本仍附带对应架构二进制，同时保留通用仅代码包供 KernelSU Modules 使用。\n- 版本号统一由 `VERSIONS` 单一来源管理（`tools/version.sh sync`/`check`）；发布 workflow 会校验 tag 与同步状态、自动推导 `versionCode` 并生成更新清单。\n- 新增安装器与版本同步测试覆盖，并修复自动化测试在分钟边界偶发失败的问题。\n",
+      "size": 3791778,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797701908,
+      "version": "v1.5.4",
+      "versionCode": 154,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.4/magisk-netbird-10504-v1.5.4-0.85.2.zip",
+      "changelog": "## v1.5.4 — NetBird v0.85.2\n- Fixed automation notifications not appearing: post them as the shell uid (`busybox setuidgid 2000`) instead of root, and detach stdin during rule evaluation so `cmd notification post` succeeds.\n- Updated the bundled official NetBird client to v0.85.2 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes the upstream `NB_DNS_KEEP_UPSTREAM_ORDER` option to keep the configured DNS upstream order, plus refreshed UBI base images.\n- 修复自动化通知不显示的问题：改为以 shell 用户（`busybox setuidgid 2000`）发送通知，避免 root 发送的通知在新版 Android/HyperOS 上被静默丢弃；规则执行时断开 stdin，避免 `cmd notification post` 调用失败。\n- 更新随包官方 NetBird 客户端至 v0.85.2，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游新增的 `NB_DNS_KEEP_UPSTREAM_ORDER` 选项（保持 DNS 上游顺序），以及 UBI 基础镜像刷新。\n",
+      "size": 50542773,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797393238,
+      "version": "v1.5.3",
+      "versionCode": 153,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.3/magisk-netbird-10503-v1.5.3-0.85.1.zip",
+      "changelog": "## v1.5.3 — NetBird v0.85.1\n- Updated the bundled official NetBird client to v0.85.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Includes upstream client fixes for PTY request bounds and preserving configured preshared keys for idle peers with the kernel backend.\n- Added per-rule Android system notifications for automation success, skipped, failed, and conflict outcomes. Legacy rules default to notifications off, and notification failures do not affect network actions.\n- Reduced redundant WebUI work in status loading, automation log statistics, and peer sorting; defer network prefetch to idle time and improve long-list rendering.\n- 更新随包官方 NetBird 客户端至 v0.85.1，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端对 PTY 请求长度的检查，以及内核后端保留空闲 Peer 预共享密钥的修复。\n- 自动化规则新增独立的 Android 系统通知开关，支持成功、跳过、失败和冲突结果；旧规则默认关闭通知，通知失败不影响网络动作。\n- 优化状态加载、自动化日志统计和 Peer 排序中的重复工作；将网络预取延后至空闲时执行，并改善长列表渲染。\n",
+      "size": 50540457,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796891985,
+      "version": "v1.5.2",
+      "versionCode": 152,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.2/magisk-netbird-10502-v1.5.2-0.85.0.zip",
+      "changelog": "## v1.5.2 — NetBird v0.85.0\n- Updated the bundled official NetBird client to v0.85.0 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Carries the upstream client security fixes: a userspace WireGuard buffer could seal a packet for the wrong peer, a malformed STUN response could stop a kernel-mode daemon, and routed IP fragments could bypass the userspace firewall ACLs.\n- DNS interception benefits from the upstream resolver changes: staggered upstream failover, demoted bad upstreams, EDE 18 failover, and host resolvers refreshed after a network change.\n- Removed the unused `NB_CONFIG` export; NetBird v0.84+ no longer reads it and the daemon still receives `--config` explicitly. Upstream v0.84/v0.85 features such as the embedded VNC server and post-quantum ML-KEM stay opt-in and are not exposed by the module.\n- 更新随包官方 NetBird 客户端至 v0.85.0，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 包含上游客户端安全修复：用户态 WireGuard 缓冲区可能把封包发给错误的 peer、畸形 STUN 响应可终止内核态守护进程、转发的 IP 分片可绕过用户态防火墙 ACL。\n- DNS 接管受益于上游解析器改动：上游错峰故障切换、坏上游降级、EDE 18 故障切换，以及换网后刷新宿主解析器。\n- 移除未使用的 `NB_CONFIG` 导出；NetBird v0.84+ 不再读取该变量，守护进程仍通过 `--config` 显式传入。上游 v0.84/v0.85 的内置 VNC 与后量子 ML-KEM 等能力保持可选，模块不对外暴露。\n",
+      "size": 50535358,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795758055,
+      "version": "v1.5.1",
+      "versionCode": 151,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.1/magisk-netbird-10501-v1.5.1-0.83.2.zip",
+      "changelog": "## v1.5.1 — NetBird v0.83.2\n- Fixed an Android DNS lifecycle race where Toybox `tr` could spin at 100% CPU if the helper exited while its `/proc/<pid>/cmdline` was being checked; stream the read through `cat` so errors become EOF and cleanup can proceed. ([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- Made settings PATH setup idempotent, preventing repeated sourcing from duplicating the module and `/system/bin` entries. ([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- Updated the official NetBird client to v0.83.2 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums. The client now falls back to the system hostname when the device name is empty.\n- 修复 Android DNS 生命周期竞态：helper 退出时检查 `/proc/<pid>/cmdline` 可能导致 Toybox `tr` 占满单核；改为通过 `cat` 读取，使读取错误转为 EOF，避免阻塞清理。([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- 将 settings.sh 中的 PATH 初始化改为幂等，避免重复 source 时反复追加模块路径和 `/system/bin`。([PR #5](https://github.com/ahsaboy/magisk-netbird/pull/5))\n- 更新官方 NetBird 客户端至 v0.83.2，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。该版本在设备名为空时回退使用系统主机名。\n",
+      "size": 49144002,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795143256,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.0/magisk-netbird-10500-v1.5.0-0.83.1.zip",
+      "changelog": "## v1.5.0 — NetBird v0.83.1\n- Added opt-in Android DNS interception for the default network, with a WebUI switch and `netbird.service dns on|off|status|check`. The bundled helper sends peer, custom-zone, and match-domain queries to NetBird, and falls back to the original resolver for names NetBird does not own. DNS interception remains off by default. ([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- Added IPv4/IPv6 DNS handling, VPN-aware routing, health-based fallback, and ownership-tracked firewall cleanup. Encrypted DNS and non-default networks remain outside the interception scope. ([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- Updated the bundled official NetBird client to v0.83.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- 新增默认关闭的 Android DNS 接管功能，可通过 WebUI 开关或 `netbird.service dns on|off|status|check` 控制。随包提供的 helper 会将 Peer、自定义区域和匹配域名查询交给 NetBird；NetBird 不负责的名称则回退到原解析器。([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- 新增 IPv4/IPv6 DNS 处理、兼顾 VPN 的路由、健康检查回退及按归属清理防火墙规则；加密 DNS 和非默认网络不在接管范围内。([PR #4](https://github.com/ahsaboy/magisk-netbird/pull/4))\n- 更新官方 NetBird 客户端至 v0.83.1，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n",
+      "size": 49143265,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794411049,
+      "version": "v1.4.13",
+      "versionCode": 1413,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.13/magisk-netbird-10413-v1.4.13-0.82.1.zip",
+      "changelog": "## v1.4.13 — NetBird v0.82.1\n- Updated the official NetBird client to v0.82.1 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Hardened SSH authentication and lifecycle handling: reject username changes during JWT authentication, close handshakes and unauthorized sessions, run SFTP through `su`, and default SSH off for stored configs without a peer key.\n- Fixed userspace firewall handling of unspecified local addresses, prevented forwarded traffic from exiting its ingress interface, and corrected nftables peer-protocol matching behind IPv6 extension headers.\n- Removed peers from the interface when they leave the network map and their lazy connection is idle.\n- 更新官方 NetBird 客户端至 v0.82.1，覆盖 x86_64、arm64-v8a 和 armv7；发布时校验上游 SHA-256。\n- 加固 SSH 认证与会话管理：拒绝 JWT 认证期间变更用户名，关闭握手中及已失去授权的会话，SFTP 通过 `su` 启动；缺少 peer key 的旧配置默认关闭 SSH。\n- 修正用户态防火墙对未指定本地地址的识别，阻止转发流量从入站接口原路发出，并修复 IPv6 扩展头后的 nftables peer 协议匹配。\n- peer 离开 network map 且 lazy connection 空闲时，从接口移除该 peer。\n",
+      "size": 45255524,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793527020,
+      "version": "v1.4.12",
+      "versionCode": 1412,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.12/magisk-netbird-10412-v1.4.12-0.82.0.zip",
+      "changelog": "## v1.4.12 — NetBird v0.82.0\n- Updated the official NetBird client to v0.82.0 for x86_64, arm64-v8a, and armv7; release packaging verifies upstream SHA-256 checksums.\n- Fixed Android underlay routing to match NetBird's fwmark, preserving tethered traffic instead of matching every UID 0 packet. Thanks to York Wu for the contribution.\n- Compact peer rows and paginated automation history; redesigned automation rules with stable ordering, search/filters, editing, and execution details.\n- NetBird updates since v0.81.4 include safer SSH session handling (v0.81.5), more stable HA route selection, `status --table`, and Rosenpass deprecation (v0.82.0).\n- 更新 NetBird 官方客户端至 v0.82.0，覆盖 x86_64、arm64-v8a 和 armv7；发布打包时校验上游 SHA-256。\n- 修正 Android 下层路由规则，改为匹配 NetBird fwmark，避免 UID 0 规则错误影响热点转发流量。感谢 York Wu 的贡献。\n- 精简 Peer 列表并为自动化历史分页；重做规则界面，支持稳定顺序、搜索筛选、编辑和执行详情。\n- NetBird 自 v0.81.4 后的更新包括加固 SSH 会话（v0.81.5）、提升 HA 路由稳定性、新增 `status --table` 及弃用 Rosenpass（v0.82.0）。\n",
+      "size": 45222893,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793062548,
+      "version": "v1.4.11",
+      "versionCode": 1411,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.11/magisk-netbird-10411-v1.4.11-0.81.5.zip",
+      "changelog": "## v1.4.11 — NetBird v0.81.4\n- Added scheduled connect/disconnect rules with priorities and a persistent execution journal.\n- Kept the daemon watcher independent from connection state, with 30-second heartbeats and 30/300-second status probes.\n- Updated the official NetBird client to v0.81.4 and improved WebUI feedback and mobile behavior.\n",
+      "size": 45129474,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792784231,
+      "version": "v1.4.10",
+      "versionCode": 1410,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.10/magisk-netbird-10410-v1.4.10-0.81.3.zip",
+      "changelog": "## v1.4.10 — NetBird v0.81.3\n- Optimized the status watcher: one shared `status --json` call per cycle (was up to three netbird CLI spawns) with the module.prop description now parsed from JSON, and an idle mode while the client is disconnected — route re-checks and watchdog restarts are skipped and the cycle relaxes to `NB_IDLE_UPDATE_INTERVAL` (default 300s), so a downed client costs almost nothing. `webui up` starts a dead daemon on demand (detached, with auto-connect) and refreshes underlay routes immediately on reconnect.\n- Added confirmed connection controls to the WebUI overview: Reconnect/Disconnect (fast daemon-IPC `up`/`down` reusing persisted flags) and Start/Stop daemon. Daemon lifecycle runs detached (`nohup`) with the page polling status, so closing the WebUI cannot interrupt it; every control requires a confirmation dialog. New fixed `webui` service actions: `up`, `down`, `daemon-start`, `daemon-stop`.\n- Fixed the WebUI misreading a disconnected client as a stopped daemon: netbird's `daemonStatus` reports the connection state, so the page now tracks process state and connection state separately. After `webui down` the banner shows \"disconnected\" (with the stop/start controls intact) instead of switching to the start-daemon card; Connect/Disconnect buttons disable according to the current connection state and a needs-login state is surfaced.\n- Restyled WebUI notices as centered translucent-gray toasts with rounded corners.\n- Silenced the 5-second refresh cooldown on implicit loads (tab switches no longer pop an \"updated recently\" toast), deduplicated concurrent identical commands, and added a background Networks prefetch so the first Networks view renders instantly.\n- Tab switches now render the destination view with its loading placeholder first and defer the data read until the slide transition finishes (240ms), removing the animation stutter caused by firing the root-command bridge mid-transition; stale timers are ignored when switching again quickly.\n- Fixed the English \"Refresh system routes\"/\"Refresh runtime rules\" labels overflowing their two-column action buttons (shortened copy plus wrapping allowed in the action grid).\n- Implicit-load failures now surface in-page instead of as toasts: Networks shows an error placeholder with retry, diagnostics show the error in the output area, and status-bridge errors appear as a detail line inside the banner. Toasts are reserved for explicit switch/confirm actions.\n- When the daemon is stopped, views drop cached rows and show a \"daemon is stopped\" placeholder (Networks and Peers), and no doomed read commands are fired; the Networks cache is invalidated the moment status reports the daemon stopped, so stale rows never survive inside the 5-second cooldown.\n- A running-but-disconnected client no longer triggers the raw \"failed to list network: not connected\" error: Networks shows a friendly not-connected placeholder (or a connecting indicator), the route rows and bulk enable/disable actions are hidden outside the healthy state, and the doomed `networks list` call is skipped; remaining error messages drop the CLI's \"Error: \" prefix.\n- Fixed the watchdog restart path: `kill \"$pid\"2>/dev/null` was missing a space, so TERM/KILL targeted a nonexistent PID and a wedged daemon was never actually killed before the restart attempt.\n- Deduplicated the busybox-timeout wrappers in the status watcher (`nb_with_timeout`) and made `client_cmd` delegate to `webui_client`.\n- Removed the WebUI forwarding-rules view: NetBird dropped the `forwarding` CLI command in v0.81.0 together with management-side ingress ports, so the view always failed with `unknown command \"forwarding\"`.\n- The `webui forwarding` service action now returns an explicit \"no longer available in NetBird v0.81.0+\" error instead of passing the raw CLI failure through, so stale cached WebUI pages show a clear message.\n- The Networks view now shows a loading state while retrying after a failed load, matching the removed forwarding view's behavior.\n- Moved the WebUI bridge sources (`view-model.mjs`, `kernelsu.js`) out of `module/webroot/` into `ui/src/`, so the shipped webroot contains only build output; removed the duplicate `ui/src/lib/utils.ts` and two unused i18n strings.\n- Install-time extraction now skips the `update.json` / `updates/*.json` download manifests (managers fetch updates via the `updateJson` URL in `module.prop`, so the copies in `MODPATH` were dead weight).\n",
+      "size": 45073244,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792770944,
+      "version": "v1.4.9",
+      "versionCode": 149,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.9/magisk-netbird-10409-v1.4.9-0.81.3.zip",
+      "changelog": "## v1.4.9 — NetBird v0.81.3\n\n- Updated the bundled official NetBird client from `0.80.0` to `0.81.3` for `x86_64`, `arm64-v8a`, and `armv7` packages, each archive SHA-256 verified against the official release checksums before packaging.\n- Carries the upstream v0.81.x client changes: relayed connections in kernel mode no longer require eBPF (replaced by loopback endpoint addressing), one unreachable relay no longer churns the other relay connections, ICE session IDs survive remote restarts with fewer unnecessary reconnects, and the signal stream registration wait is bounded for faster failure detection.\n- Re-created the `/dev/netbird` and `/dev/netbird.service` entry-point symlinks on every boot, so the CLI stays reachable after reboot on KernelSU without a mount metamodule (and in late-load mode), where `/dev` is wiped and the module's `system/bin` overlay is not mounted.\n- On KernelSU, the dynamic module status is now also published through the `ksud module config` `override.description` key; Magisk and older managers keep reading the periodically refreshed `module.prop`.\n",
+      "size": 45072549,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792033505,
+      "version": "v1.4.8",
+      "versionCode": 148,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.8/magisk-netbird-10408-v1.4.8-0.80.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.4.7...v1.4.8",
+      "size": 45085104,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791950393,
+      "version": "v1.4.7",
+      "versionCode": 147,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.7/magisk-netbird-10407-v1.4.7-0.80.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.4.6...v1.4.7",
+      "size": 45085031,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791541172,
+      "version": "v1.4.6",
+      "versionCode": 146,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.6/magisk-netbird-arm64-v8a-v1.4.6.zip",
+      "changelog": "## v1.4.6 — NetBird v0.80.0\n\n- Moved daemon start/stop selection to the module ACTION button with bilingual Volume Up/Down prompts, keeping the WebUI read-only for daemon lifecycle operations.\n- Fixed watchdog BusyBox detection and documented the WebUI cgroup workaround.\n\n",
+      "size": 14031496,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791469790,
+      "version": "v1.4.5",
+      "versionCode": 145,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.5/magisk-netbird-arm64-v8a.zip",
+      "changelog": "## v1.4.5 — NetBird v0.80.0\n\n- Streamlined the mobile WebUI with parsed route domains/resolved IPs, automatic peer traffic units, bilingual controls, quieter visuals, and disabled global overscroll stretch.\n- Added five-second refresh cooldowns when switching Peers and Networks, while keeping immediate view changes and silent data refreshes.\n- Removed Debug actions and the test-only repository directory from the release tree; Network selection controls are integrated into the main Networks card.\n\n",
+      "size": 14030946,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791461186,
+      "version": "v1.4.4",
+      "versionCode": 144,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.4/magisk-netbird-arm64-v8a.zip",
+      "changelog": "## v1.4.4 — NetBird v0.80.0\n\n- Fixed deselection of Network/Route IDs that begin with a dot, such as `.nb.test`.\n- Disabled the WebUI page's global overscroll stretch effect while preserving normal scrolling.\n- Added regression coverage for Network ID validation and the structured status/Network parsers.\n\n",
+      "size": 14028957,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791450995,
+      "version": "v1.4.3",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.3/magisk-netbird-armv7.zip",
+      "changelog": "## v1.4.3 — NetBird v0.80.0\n\n- Reworked the KernelSU WebUI into a mobile-first control panel with structured status, peer, network, forwarding, health, profile, state, version, and configuration views.\n- Removed the raw log/output panel and replaced command output with parsed cards, lists, badges, empty states, and actionable error messages.\n- Added fixed WebUI service actions for Network/Routes selection, health checks, configuration inspection, profiles, local debug bundles, bounded packet capture, and validated firewall trace.\n- Kept WebUI commands allowlisted and parameter-validated; debug actions require confirmation, packet capture is limited to 1-30 seconds, and bundles are never uploaded.\n- Corrected nested NetBird status JSON parsing for daemon, management, signal, and peer counts; all start controls now require confirmation.\n- Fixed Network/Route IDs that begin with a dot, such as `.nb.test`, being rejected when deselecting a route.\n\n",
+      "size": 14598770,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791446466,
+      "version": "v1.4.2",
+      "versionCode": 142,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.2/magisk-netbird-arm64-v8a.zip",
+      "changelog": "## v1.4.2 — NetBird v0.80.0\n\n- Added a KernelSU WebUI control panel with status, start, stop, restart, peers, bounded logs, version, route refresh, and runtime refresh actions.\n- Kept the no-argument ACTION entry compatible while adding fixed, validated action dispatch through `action.sh` and `netbird.service`.\n- Added `log --once` for non-blocking manager output and propagated route, firewall, CA, daemon, watcher, and cleanup failures through service exit codes.\n- Packaged the WebUI in local and GitHub Actions release archives and documented the KernelSU interaction model.\n\n",
+      "size": 14021810,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791202731,
+      "version": "v1.4.1",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.1/magisk-netbird-arm64-v8a.zip",
+      "changelog": "## v1.4.1 — NetBird v0.80.0\n\n- Completed Android IPv4/IPv6 overlay route precedence handling and re-applied root underlay route rules for both families during network changes.\n- Added safer Android route-table detection and stale module-rule cleanup across Wi-Fi, cellular, and multi-network configurations.\n- Added an automatic userspace firewall and userspace WireGuard fallback for Android kernels without a usable IPv6 `ip6tables` `nat` table, with `NB_FORCE_USERSPACE_FIREWALL` and `NB_WG_KERNEL_DISABLED` overrides.\n- Clarified that `NB_DISABLE_IPV6` disables NetBird overlay IPv6 and is not a firewall compatibility workaround.\n\n",
+      "size": 14015865,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791136914,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.0/magisk-netbird-x86_64.zip",
+      "changelog": "## v1.4.0 — NetBird v0.80.0\n\n- Updated the bundled official NetBird client from `0.79.0` to `0.80.0` for `x86_64`, `arm64-v8a`, and `armv7` packages. The armv7 package continues to use NetBird's official `linux/armv6` build, which is compatible with the supported 32-bit ARM devices.\n- Kept release integrity checks in place: each architecture archive is downloaded from NetBird's official release and verified against its published SHA-256 checksum before packaging.\n- Carries the upstream v0.80.0 client fixes for relay disconnect peer notifications, larger daemon IPC responses (up to 16 MiB), safer HTTPS install-script downloads, and Windows service/IPC hardening. Server-side v0.80.0 changes are intentionally not described as module features because this project only bundles the client binary.\n- Refreshed the per-architecture Magisk update manifests and legacy arm64 manifest to advertise `v1.4.0-(0.80.0)`.\n\n",
+      "size": 15450940,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790076929,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.3.0/magisk-netbird-arm64-v8a.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.2.0...v1.3.0",
+      "size": 14001615,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1790068306,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.2.0/magisk-netbird-x86_64.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/commits/v1.2.0",
+      "size": 15425738,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781891633,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.0.3/Magisk-NetBird-v1.0.3.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.1.0...v1.0.3",
+      "size": 13091235,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781890458,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.1.0/Magisk-NetBird-v1.1.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.0.2...v1.1.0",
+      "size": 13091932,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781890137,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.0.2/Magisk-NetBird-v1.0.2.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.0.1...v1.0.2",
+      "size": 13091800,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781877888,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.0.1/Magisk-NetBird-v1.0.1.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/compare/v1.0.0...v1.0.1",
+      "size": 13091555,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781875273,
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.0.0/Magisk-NetBird-v1.0.0.zip",
+      "changelog": "**Full Changelog**: https://github.com/ahsaboy/magisk-netbird/commits/v1.0.0",
+      "size": 13090272,
+      "prerelease": false
     }
   ],
-  "version": "v1.5.12-0.85.2",
+  "version": "v1.5.12",
   "versionCode": 10512
 }

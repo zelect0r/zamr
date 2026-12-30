@@ -3,7 +3,7 @@
   "timestamp": 1797965456,
   "versions": [
     {
-      "timestamp": 1797965456,
+      "timestamp": 1797969056,
       "version": "v7.6.0",
       "versionCode": 7600,
       "zipUrl": "https://github.com/latifangren/droidspaces-webui/releases/download/v7.6.0/droidspaces-unified-v7.6.0.zip",
@@ -11,6 +11,42 @@
       "size": 3663448,
       "prerelease": false,
       "sha256": "a709866b4ecbd3ef25b6840ecaed98738fd75592798e7d656eb4ce1de7f32ba1"
+    },
+    {
+      "timestamp": 1794308473,
+      "version": "v7.2.0",
+      "versionCode": 720,
+      "zipUrl": "https://github.com/latifangren/droidspaces-webui/releases/download/v7.2.0/droidspaces-unified-v7.2.0.zip",
+      "changelog": "",
+      "size": 3494146,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793562441,
+      "version": "v7.1.0",
+      "versionCode": 710,
+      "zipUrl": "https://github.com/latifangren/droidspaces-webui/releases/download/v7.1.0/droidspaces-unified-v7.1.0.zip",
+      "changelog": "﻿# Changelog\r\n\r\nAll notable changes to **Droidspaces WebUI** are documented in this file.\r\n\r\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\r\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\r\n\r\n---\r\n\r\n## [v7.1.0-webui] - 2026-11-01\r\n\r\n### Highlights & Engine Upgrade\r\n- **Upgraded Core C Musl Runtime to v7.1.0**:\r\n  - Binary source: [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)\r\n  - Release Commit: `4344dc5fc4ab981f1cf2df54c93bf32a6ebbdc85` (tag: `v7.1.0`)\r\n  - Target: ARM64 (`aarch64`), statically linked with Musl C libc.\r\n\r\n### Added\r\n- **Dedicated About Page & System Diagnostics (`About.svelte`)**:\r\n  - Added new navigation route `About` in desktop sidebar (`AppSidebar.svelte`) and mobile navigation (`FloatingDock.svelte`).\r\n  - Displays component version matrix (WebUI `v7.1.0`, Core C Musl `v7.1.0` @ `4344dc5`, Module `v7.1.0 (7100)`).\r\n  - Shows live Android host telemetry (Device Model, Linux Kernel, Root Manager `KernelSU`/`Magisk`, SELinux status, and System Uptime).\r\n  - Consolidated **Kernel Diagnostics & Capabilities (34 Probes)** from Settings into About page, centralizing all hardware and kernel health checks in one place.\r\n  - Implemented robust clipboard copy helper with `document.execCommand('copy')` fallback for plain HTTP Wi-Fi access where `navigator.clipboard` is restricted by browsers.\r\n  - Added one-click **Copy Diagnostics Report** button formatting full system specs and kernel diagnostics into Markdown for debugging.\r\n  - Added storage topology reference paths and quick CLI/ADB command cheatsheet.\r\n  - Added open-source credits and toggleable GNU General Public License v3.0 (GPLv3) viewer.\r\n- **GNU General Public License v3.0 (GPLv3)**:\r\n  - Added project [LICENSE](LICENSE) adhering to upstream Droidspaces-OSS licensing terms.\r\n- **Storage Target Filesystem Probe & Compatibility Analysis**:\r\n  - Added REST endpoint `POST /api/host/storage/probe` analyzing mount points (`/proc/mounts`) with longest-prefix matching.\r\n  - Automatically identifies filesystem capability tiers: `FULL` (ext4/btrfs), `IMAGE_ONLY` (f2fs/exfat/noexec), and `UNUSABLE` (tmpfs/virtual/read-only).\r\n  - Displays live Neo-Brutalist diagnostic badge in `CreateModal.svelte` with free space telemetry and safety guidance.\r\n- **Blank Sparse ext4 Disk Image Creator**:\r\n  - Added REST endpoint `POST /api/host/storage/create-image` creating sparse `.img` files via `truncate` and `mkfs.ext4` / `mke2fs`.\r\n  - Added \"+ New Blank Image\" inline generator in `CreateModal.svelte` (4GB, 8GB, 16GB, 32GB, 64GB presets) for instant creation on restricted Android filesystems.\r\n- **Systemd Unit Drop-in Override Editor (`override.conf`)**:\r\n  - Added REST endpoints `GET`, `POST`, and `DELETE` for `/api/containers/{name}/services/{service}/override`.\r\n  - Implemented base64 streaming for atomic writes to `/etc/systemd/system/<service>.d/override.conf` and automatic `systemctl daemon-reload`.\r\n  - Added dedicated code editor in `ServicesTab.svelte` with quick-insert presets (`Restart=always`, `Environment`, `Reset ExecStart`, `MemoryMax`).\r\n- **Interactive Container Configuration Editing**:\r\n  - Added REST API endpoints `GET /api/containers/{name}/config` and `PUT /api/containers/{name}/config` for structured inspection and updating of container settings.\r\n  - Implemented `GetContainerConfigDetails` and `UpdateContainerConfig` with atomic persistence, automatic `container.env` syncing, and cache invalidation.\r\n  - Added `EditModal.svelte` featuring a 5-tab Neo-Brutalist editor for Resources, Network, Display & Hardware, System & Boot, and Advanced Options.\r\n  - Added immediate restart support (`restart_now`) for running containers with dual action buttons (\"Save Changes\" and \"Save & Restart\").\r\n  - Integrated Edit triggers in `Containers.svelte` action bar (`Sliders` icon) and `DetailModal.svelte` specs tab.\r\n- **Complete 34-Probe Kernel Diagnostics Alignment**:\r\n  - Expanded `/api/check` JSON parser and human-readable descriptions to match all 34 upstream Droidspaces probes, adding `epoll`, `signalfd`, `devtmpfs`, and `fuse`.\r\n  - Added live kernel capability gating warnings inside `EditModal.svelte` (`cfs_bandwidth`, `memcg`, `user_ns`, `macvlan`, and `swap_limit`).\r\n- **Machine-Readable JSON Flags (`--json`) with Backward Compatibility**:\r\n  - Migrated `show`, `info`, and `check` commands to `--json` with adaptive fallback to `--format` for older binaries.\r\n- **Host Swap Isolation Controls (`--allow-swap`)**:\r\n  - Memory-limited containers are strictly isolated from host zram swap by default.\r\n  - Added `--allow-swap` flag / `allow_swap=1` configuration support and toggle in `CreateModal`.\r\n  - Added `swap_limit` kernel probe in `/api/check` and `swap_allowed` status field on containers.\r\n- **First-class `runit` Init System Integration**:\r\n  - Added `runit` init detection and service management (`sv up`, `sv down`, `sv restart`, `sv reload`, enable, disable, and log inspection) in `services.go`.\r\n  - Added `chkrunit.sh` helper in `deploy/magisk/bin/`.\r\n- **systemd 259+ Seccomp Mount API Shim Compatibility**:\r\n  - Exposed kernel probe `mount_api` via `/api/check` reflecting upstream dynamic seccomp fallback for modern systemd on kernels without 5.2 mount API.\r\n- **Hybrid Official Droidspaces RootFS Catalog**:\r\n  - Direct integration with `Droidspaces/Droidspaces-rootfs-builder` rootfs repository (22 pre-tuned Android rootfs).\r\n  - Built-in embedded fallback and SHA-256 integrity check.\r\n  - Multi-tab filter (Official Android-ready vs Vanilla LXC) and Desktop GUI tab.\r\n- **Frontend Bundle Code Splitting**:\r\n  - Chunks split into `index.js` (261 kB), `icons.js` (315 kB), and `xterm.js` (334 kB).\r\n  - Initial dashboard load time reduced by >70%.\r\n\r\n### Fixed\r\n- **Network Mode Configuration Key Synchronization**: Fixed container network mode inspection in `client.go` to prioritize upstream `net_mode` before falling back to legacy `net`, preventing `gateway`, `macvlan`, or `host` modes from defaulting to `nat` when read from disk.\r\n- **RootFS Delete Path Traversal (CWE-22)**: Hardened `DeleteTemplate` with strict regex and `filepath.Base` validation.\r\n- **Version Alignment**: Updated WebUI AppSidebar badge to `v7.1.0`, Settings runtime to `Droidspaces v7.1.0`, and `module.prop` to `v7.1.0` (`7100`).\r\n- **CLI Exec Strict Order Fix**: Fixed argument order in `execContext` so `-u <user>` precedes `run`, preventing \"Failed to execute command: No such file or directory\" when running commands as non-root users.\r\n- **Removed Invalid `-e` Flag**: Replaced invalid `-e` flag loop in container start with safe environment file generation passed via `-E`.\r\n- **Durable Configuration Writes**: Upstream `fsync` protection before renaming `container.config` preventing 0-byte config files on F2FS after dirty reboots.\r\n- **Sparse Disk Image Resize**: Updated `sparsemgr.sh` to leverage native `resize2fs` metadata minimum calculation, eliminating fragile `awk` math.\r\n\r\n---",
+      "size": 3491264,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791995339,
+      "version": "v7.0.0",
+      "versionCode": 700,
+      "zipUrl": "https://github.com/latifangren/droidspaces-webui/releases/download/v7.0.0/droidspaces-unified-v7.0.0.zip",
+      "changelog": "",
+      "size": 3363679,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791673173,
+      "version": "v1.0.0-rc1",
+      "versionCode": 1001,
+      "zipUrl": "https://github.com/latifangren/droidspaces-webui/releases/download/v1.0.0-rc1/droidspaces-unified-v1.0.0-rc1.zip",
+      "changelog": "",
+      "size": 3344721,
+      "prerelease": true
     }
   ],
   "version": "v7.6.0",

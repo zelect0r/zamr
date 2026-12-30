@@ -40,14 +40,16 @@ jobs:
       - name: Commit preview image
         run: |
           file="assets/landing-preview-dark.png"
-          if [ -z "$(git status --porcelain -- "$file")" ]; then
+          readme="README.md"
+          if [ -z "$(git status --porcelain -- "$file" "$readme")" ]; then
             echo "Preview image unchanged."
             exit 0
           fi
           cp "$file" /tmp/landing-preview-dark.png
+          cp "$readme" /tmp/README.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$file"
+          git add "$file" "$readme"
           git commit -m "Update landing page preview screenshot"
           for attempt in 1 2 3; do
             if git push; then
@@ -56,9 +58,10 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/landing-preview-dark.png "$file"
-            if [ -z "$(git status --porcelain -- "$file")" ]; then
+            cp /tmp/README.md "$readme"
+            if [ -z "$(git status --porcelain -- "$file" "$readme")" ]; then
               exit 0
             fi
-            git add "$file"
+            git add "$file" "$readme"
             git commit -m "Update landing page preview screenshot" || exit 0
           done

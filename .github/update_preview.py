@@ -2,8 +2,10 @@
 """Capture the top section (hero through #about) of the landing page."""
 import argparse
 import functools
+import hashlib
 import http.server
 import math
+import re
 import socketserver
 import threading
 from pathlib import Path
@@ -14,6 +16,7 @@ VIEWPORT_W = 1280
 VIEWPORT_H = 1600
 BOTTOM_PAD = 40
 MIN_PNG_BYTES = 10_000
+RAW_PREVIEW_URL = "https://raw.githubusercontent.com/zelect0r/zamr/main/assets/landing-preview-dark.png"
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -69,7 +72,26 @@ def capture(root: Path, output: Path, width: int = VIEWPORT_W) -> None:
     size = output.stat().st_size if output.exists() else 0
     if size < MIN_PNG_BYTES:
         raise RuntimeError(f"Captured screenshot looks too small ({size} bytes): {output}")
-    print(f"wrote {output} ({width}x{clip_h}, {size} bytes)")
+    digest = hashlib.sha256(output.read_bytes()).hexdigest()[:8]
+    print(f"wrote {output} ({width}x{clip_h}, {size} bytes, sha256={digest})")
+    update_readme_cache_buster(root, digest)
+
+
+def update_readme_cache_buster(root: Path, digest: str) -> None:
+    readme = root / "README.md"
+    if not readme.exists():
+        return
+    text = readme.read_text(encoding="utf-8")
+    new_url = f"{RAW_PREVIEW_URL}?v={digest}"
+    updated, count = re.subn(
+        r'(?:https://raw\.githubusercontent\.com/zelect0r/zamr/main/)?assets/landing-preview-dark\.png(?:\?v=[0-9a-f]+)?',
+        new_url,
+        text,
+        count=1,
+    )
+    if count and updated != text:
+        readme.write_text(updated, encoding="utf-8")
+        print(f"updated README.md preview URL -> {new_url}")
 
 
 def main() -> None:

@@ -114,6 +114,24 @@ def sanitize_version_code(code, module_id="", version=""):
     return value
 
 
+def clamp_versions(versions, module_id=""):
+    """Keep update.json codes inside int32 so they match the published index.
+
+    MMRL parses versionCode as a signed 32-bit Int in both json/modules.json
+    and per-module update.json. When an upstream module.prop or release tag
+    carries a larger number, clamp both files identically instead of leaving
+    them out of sync (the CI checks that the two agree on the newest version).
+    """
+    changed = False
+    for version in versions or []:
+        code = version.get("versionCode")
+        safe = sanitize_version_code(code, module_id, version.get("version", ""))
+        if safe is not None and safe != code:
+            version["versionCode"] = safe
+            changed = True
+    return changed
+
+
 def parse_timestamp(value: str):
     if not value:
         return int(time.time())
@@ -642,6 +660,8 @@ def main():
                 print(f"[{module_id}] no GitLab releases found, leaving as-is")
                 continue
 
+            if clamp_versions(versions, module_id):
+                changed = True
             update_json = load_json(update_file)
             # A failed HEAD request yields size 0, keep the size we already
             # published for that release instead of churning the index.
@@ -850,6 +870,8 @@ def main():
         entry = all_versions[0]
         url = entry["zipUrl"]
         size = entry["size"]
+        if clamp_versions(all_versions, module_id):
+            local_changed = True
 
         if local_changed:
             changed = True

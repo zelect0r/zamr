@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798755797.5333004
+    "timestamp": 1798757372.0512357
   },
   "modules": [
     {
@@ -33218,8 +33218,8 @@
     {
       "id": "phdroid",
       "name": "phDroid",
-      "version": "v2.1.0",
-      "versionCode": 12,
+      "version": "v2.1.1",
+      "versionCode": 13,
       "author": "Dere3046 XiYueSauce",
       "description": "patchHarmony wrapper",
       "added": 1798631700,
@@ -33241,12 +33241,12 @@
       },
       "versions": [
         {
-          "timestamp": 1798723452,
-          "version": "v2.1.0",
-          "versionCode": 12,
-          "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.0/phDroid-2.1.0-main-native.zip",
-          "changelog": "## What's Changed\n* feat(misc,webui,pkg): HooKern v2 misc hardening, standalone consumer modules, and observability/manifest packaging by @ha7v in https://github.com/Dere3046/_patchHarmony/pull/23\n* refactor(misc,pkg,webui): remove monolithic misc mode and unify on standalone modules by @ha7v in https://github.com/Dere3046/_patchHarmony/pull/24\n\n\n**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.5...v2.1.0",
-          "size": 34667237,
+          "timestamp": 1798756844,
+          "version": "v2.1.1",
+          "versionCode": 13,
+          "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.1/phDroid-2.1.1.zip",
+          "changelog": "**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.1.0...v2.1.1",
+          "size": 33120979,
           "prerelease": false
         },
         {
@@ -33295,7 +33295,7 @@
           "prerelease": false
         }
       ],
-      "size": 34667237,
+      "size": 33120979,
       "readme": "https://raw.githubusercontent.com/Dere3046/_patchHarmony/main/README.md",
       "support": "https://github.com/Dere3046/_patchHarmony/issues"
     },

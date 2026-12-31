@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798704218.7328649
+    "timestamp": 1798716042.1545372
   },
   "modules": [
     {
@@ -23482,8 +23482,8 @@
     {
       "id": "tosya",
       "name": "Tosya",
-      "version": "v0.8.0-10226",
-      "versionCode": 10226,
+      "version": "v0.8.0-10227",
+      "versionCode": 10227,
       "author": "Rouyashiki",
       "description": "Kernel-level app hiding companion for Hide My Applist (HMA / HMA-OSS)",
       "added": 1798626854,
@@ -23505,9 +23505,18 @@
       },
       "versions": [
         {
+          "timestamp": 1798714486,
+          "version": "v0.8.0-10227",
+          "versionCode": 10227,
+          "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52951284235/Tosya-v0.8.0-10227-all-kmi-arm64.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10227`\n- Version code: `10227`\n- Ref: `main`\n- Commit: `c1872f2fe25e05a781df3e57baebf2c3d5ec88b7`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52951284235\n",
+          "size": 2482265,
+          "prerelease": false
+        },
+        {
           "timestamp": 1798646021,
-          "version": "v0.8.0-10226",
-          "versionCode": 10226,
+          "version": "ci-52784898895",
+          "versionCode": 2147483647,
           "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52784898895/Tosya-v0.8.0-10226-all-kmi-arm64.zip",
           "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10226`\n- Version code: `10226`\n- Ref: `main`\n- Commit: `980418625e2ac2076376f1db2f42d93077913843`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52784898895\n",
           "size": 2148073,
@@ -23568,7 +23577,7 @@
           "prerelease": false
         }
       ],
-      "size": 2148073,
+      "size": 2482265,
       "readme": "https://raw.githubusercontent.com/Rouyashiki/Tosya/main/README.md",
       "support": "https://github.com/Rouyashiki/Tosya/issues"
     },
@@ -26648,8 +26657,8 @@
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "v1.0.8",
-      "versionCode": 103,
+      "version": "v1.0.9",
+      "versionCode": 115,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "added": 1798626854,
@@ -26670,6 +26679,15 @@
         "name": "nextboard"
       },
       "versions": [
+        {
+          "timestamp": 1798714783,
+          "version": "v1.0.9",
+          "versionCode": 115,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip",
+          "changelog": "### Fixed\n* The button was missing after a restart on some phones, until Gboard started again\n* While the phone is locked, nobody can open your clips, Scan or Fix it\n* Tapping \"Write a report\" many times could turn NextBoard off\n\n",
+          "size": 513670,
+          "prerelease": false
+        },
         {
           "timestamp": 1798642265,
           "version": "v1.0.8",
@@ -26752,7 +26770,7 @@
           "prerelease": false
         }
       ],
-      "size": 507984,
+      "size": 513670,
       "readme": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/README.md",
       "support": "https://github.com/AlirezaParsi/NextBoard/issues"
     },

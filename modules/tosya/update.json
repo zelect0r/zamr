@@ -3,9 +3,18 @@
   "timestamp": 1798364171,
   "versions": [
     {
+      "timestamp": 1798714486,
+      "version": "v0.8.0-10227",
+      "versionCode": 10227,
+      "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52951284235/Tosya-v0.8.0-10227-all-kmi-arm64.zip",
+      "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10227`\n- Version code: `10227`\n- Ref: `main`\n- Commit: `c1872f2fe25e05a781df3e57baebf2c3d5ec88b7`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52951284235\n",
+      "size": 2482265,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798646021,
-      "version": "v0.8.0-10226",
-      "versionCode": 10226,
+      "version": "ci-52784898895",
+      "versionCode": 2147483647,
       "zipUrl": "https://github.com/Rouyashiki/Tosya/releases/download/ci-52784898895/Tosya-v0.8.0-10226-all-kmi-arm64.zip",
       "changelog": "Automated all-KMI module build.\n\n- Version: `v0.8.0-10226`\n- Version code: `10226`\n- Ref: `main`\n- Commit: `980418625e2ac2076376f1db2f42d93077913843`\n- Build: https://github.com/Rouyashiki/Tosya/actions/runs/52784898895\n",
       "size": 2148073,
@@ -66,6 +75,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.8.0-10226",
-  "versionCode": 10226
+  "version": "v0.8.0-10227",
+  "versionCode": 10227
 }

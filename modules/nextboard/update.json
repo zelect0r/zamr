@@ -1,7 +1,16 @@
 {
   "id": "nextboard",
-  "timestamp": 1798550992,
+  "timestamp": 1798714783.0,
   "versions": [
+    {
+      "timestamp": 1798714783,
+      "version": "v1.0.9",
+      "versionCode": 115,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip",
+      "changelog": "### Fixed\n* The button was missing after a restart on some phones, until Gboard started again\n* While the phone is locked, nobody can open your clips, Scan or Fix it\n* Tapping \"Write a report\" many times could turn NextBoard off\n\n",
+      "size": 513670,
+      "prerelease": false
+    },
     {
       "timestamp": 1798642265,
       "version": "v1.0.8",
@@ -84,6 +93,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.0.8",
-  "versionCode": 103
+  "version": "v1.0.9",
+  "versionCode": 115
 }

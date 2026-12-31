@@ -3,6 +3,15 @@
   "timestamp": 1798629109.0,
   "versions": [
     {
+      "timestamp": 1798675828,
+      "version": "v1.9.46",
+      "versionCode": 10664,
+      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.46/magicnet_installer.zip",
+      "changelog": "# MagicNet v1.9.46\n\nSource: [3a8cf9d46ae5c15607a98201e50559a2b3c9ab66](https://github.com/LIghtJUNction/magicnet-android/commit/3a8cf9d46ae5c15607a98201e50559a2b3c9ab66)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 7961c34c10574d1a1aef1422cc49586d3fd4d33a\nSource commit: 3a8cf9d46ae5c15607a98201e50559a2b3c9ab66\n\n<!-- magicnet-release run=52854824914 artifact=18284876804 snapshot=7961c34c10574d1a1aef1422cc49586d3fd4d33a -->\n",
+      "size": 3490990,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798629109,
       "version": "v1.9.45",
       "versionCode": 10663,
@@ -820,17 +829,8 @@
       "changelog": "## What's Changed\n* fix(installer): 自动打开订阅配置页，取消复制链接流程 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/189\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.15...v1.3.16",
       "size": 88843627,
       "prerelease": false
-    },
-    {
-      "timestamp": 1789209394,
-      "version": "v1.3.15",
-      "versionCode": 1315,
-      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.3.15/MagicNet.zip",
-      "changelog": "## What's Changed\n* fix(install): 升级保留订阅并自动刷新完整配置模板 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/180\n* perf(network): 降低多连接场景的 DNS 捕获规则开销 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/182\n* style(webui): 打磨纸感界面与稳定的加载反馈 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/183\n* feat(install): 升级时保留订阅并自动重建完整配置 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/181\n* feat(install): 使用 kamfw 自动打开首次订阅配置页 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/185\n* fix(install): 整合首次配置页面，补齐繁体中文与项目入口 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/184\n* fix(install): 统一安装入口，修复默认浏览器回退并补真实浏览器测试 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/186\n* style(install): 图形化极简订阅页，加入 Telegram / Discord 群入口 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/187\n* feat(webui): Tailscale 可视化接入，无需手改 JSON by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/188\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.14...v1.3.15",
-      "size": 88843938,
-      "prerelease": false
     }
   ],
-  "version": "v1.9.45",
-  "versionCode": 10663
+  "version": "v1.9.46",
+  "versionCode": 10664
 }

@@ -1,5 +1,5 @@
 {
-  "updated": 1798675993,
+  "updated": 1798679484,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1625,20 +1625,6 @@
       "scanned_at": 1798629400,
       "checked_at": 1798629461
     },
-    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.45/magicnet_installer.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40NS9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 1798632917,
-      "checked_at": 1798634686
-    },
     "https://github.com/Nagikun0/CZero/releases/download/v1.3.45/CZero_v1.3.45.zip": {
       "status": "clean",
       "stats": {
@@ -2844,6 +2830,20 @@
       "checked_at": 1798659574
     },
     "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip": {
+      "status": "clean",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 60,
+        "undetected": 33,
+        "timeout": 0,
+        "total": 93
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvWXVraVp5Z2lzay9yZWxlYXNlcy9kb3dubG9hZC9jaS01MjgyMTI2NzU5OS9ZdWtpWnlnaXNrLXYwLjcuMC0xMDI0Ni1hbGwta21pLWFybTY0LXY4YS56aXA",
+      "scanned_at": 1798674749,
+      "checked_at": 1798679484
+    },
+    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.46/magicnet_installer.zip": {
       "status": "pending",
       "stats": {
         "malicious": 0,
@@ -2853,9 +2853,9 @@
         "timeout": 0,
         "total": 0
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvWXVraVp5Z2lzay9yZWxlYXNlcy9kb3dubG9hZC9jaS01MjgyMTI2NzU5OS9ZdWtpWnlnaXNrLXYwLjcuMC0xMDI0Ni1hbGwta21pLWFybTY0LXY4YS56aXA",
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40Ni9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
       "scanned_at": 0,
-      "checked_at": 1798674749
+      "checked_at": 1798679500
     }
   }
 }

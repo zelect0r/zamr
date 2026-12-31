@@ -1,6 +1,12 @@
 name: RSS feed
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "json/modules.json"
+      - ".github/gen_rss.py"
+      - ".github/workflows/rss.yml"
   schedule:
     - cron: "10 8 * * 1"
   workflow_dispatch:

@@ -23,13 +23,18 @@ def main():
     modules = index.get("modules", [])
 
     now = datetime.datetime.now(datetime.timezone.utc)
-    items = []
+    entries = []
     for m in modules:
         r = (m.get("versions") or [{}])[0]
+        ts = r.get("timestamp") or 0
+        entries.append((ts, m, r))
+    entries.sort(key=lambda item: item[0], reverse=True)
+
+    items = []
+    for ts, m, r in entries:
         title = f"{m.get('name') or m['id']} {r.get('version') or ''}".strip()
         link = r.get("zipUrl") or (m.get("homepage") or "")
         desc = m.get("description") or ""
-        ts = r.get("timestamp") or 0
         if ts:
             pub = datetime.datetime.fromtimestamp(ts, datetime.timezone.utc)
         else:

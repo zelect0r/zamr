@@ -3,6 +3,15 @@
   "timestamp": 1797880984,
   "versions": [
     {
+      "timestamp": 1798730319,
+      "version": "v9.3.4.21_beta",
+      "versionCode": 3,
+      "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.21_beta/DebugTools_9.3.4.21_beta.zip",
+      "changelog": "",
+      "size": 96380510,
+      "prerelease": true
+    },
+    {
       "timestamp": 1797884584,
       "version": "v9.3.4.20",
       "versionCode": 3,
@@ -13,6 +22,6 @@
       "sha256": "cd4f1b86a0111571c3ead97d47027a1a27925849b73f6062389c944d6ed5e35f"
     }
   ],
-  "version": "v9.3.4.20",
+  "version": "v9.3.4.21_beta",
   "versionCode": 3
 }

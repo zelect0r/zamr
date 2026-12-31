@@ -3,6 +3,15 @@
   "timestamp": 1798586200,
   "versions": [
     {
+      "timestamp": 1798727338,
+      "version": "zygisk-v2.2.8",
+      "versionCode": 44,
+      "zipUrl": "https://github.com/Bouteillepleine/DuckUSB/releases/download/zygisk-v2.2.8/DuckUSB-Zygisk-2.2.8-release.zip",
+      "changelog": "- Soft reboots no longer turn the hooks off (#24)\n- A soft reboot no longer leaves one more helper process running\n- Diagnostics: \"active since\" counts from the last system start, also after a soft reboot\n\n**Full Changelog**: https://github.com/Bouteillepleine/DuckUSB/compare/zygisk-v2.2.7...zygisk-v2.2.8\n",
+      "size": 4991294,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798632464,
       "version": "zygisk-v2.2.7",
       "versionCode": 43,
@@ -192,6 +201,6 @@
       "prerelease": false
     }
   ],
-  "version": "zygisk-v2.2.7",
-  "versionCode": 43
+  "version": "zygisk-v2.2.8",
+  "versionCode": 44
 }

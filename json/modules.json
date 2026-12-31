@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798716042.1545372
+    "timestamp": 1798731145.7586794
   },
   "modules": [
     {
@@ -23045,7 +23045,7 @@
     {
       "id": "debug-tools",
       "name": "Debug Tools",
-      "version": "v9.3.4.20",
+      "version": "v9.3.4.21_beta",
       "versionCode": 3,
       "author": "bnsmb",
       "description": "Debug Tools Magisk module",
@@ -23059,6 +23059,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798730319,
+          "version": "v9.3.4.21_beta",
+          "versionCode": 3,
+          "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.21_beta/DebugTools_9.3.4.21_beta.zip",
+          "changelog": "",
+          "size": 96380510,
+          "prerelease": true
+        },
         {
           "timestamp": 1797884584,
           "version": "v9.3.4.20",
@@ -23077,14 +23086,14 @@
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/debug-tools/track.json"
       },
-      "size": 92737922,
+      "size": 96380510,
       "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-Debug-tools/main/README.md",
       "support": "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/issues"
     },
     {
       "id": "compression-tools",
       "name": "Compression Tools",
-      "version": "v2.0.0",
+      "version": "v2.1.0_beta",
       "versionCode": 3,
       "author": "bnsmb",
       "description": "Compression Tools Magisk module",
@@ -23098,6 +23107,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798730383,
+          "version": "v2.1.0_beta",
+          "versionCode": 3,
+          "zipUrl": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.1.0_beta/compression_tools_2.1.0_beta.zip",
+          "changelog": "",
+          "size": 12253120,
+          "prerelease": true
+        },
         {
           "timestamp": 1798050131,
           "version": "v2.0.0",
@@ -23116,7 +23134,7 @@
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/compression-tools/track.json"
       },
-      "size": 12242729,
+      "size": 12253120,
       "readme": "https://raw.githubusercontent.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/main/README.md",
       "support": "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/issues"
     },
@@ -27247,8 +27265,8 @@
     {
       "id": "duckusb_zygisk",
       "name": "DuckUSB (Zygisk)",
-      "version": "zygisk-v2.2.7",
-      "versionCode": 43,
+      "version": "zygisk-v2.2.8",
+      "versionCode": 44,
       "author": "XxxY",
       "description": "Hides USB debugging, wireless debugging and Developer Options from chosen apps, and suppresses the USB debugging notification.",
       "added": 1798631700,
@@ -27269,6 +27287,15 @@
         "name": "duckusb_zygisk"
       },
       "versions": [
+        {
+          "timestamp": 1798727338,
+          "version": "zygisk-v2.2.8",
+          "versionCode": 44,
+          "zipUrl": "https://github.com/Bouteillepleine/DuckUSB/releases/download/zygisk-v2.2.8/DuckUSB-Zygisk-2.2.8-release.zip",
+          "changelog": "- Soft reboots no longer turn the hooks off (#24)\n- A soft reboot no longer leaves one more helper process running\n- Diagnostics: \"active since\" counts from the last system start, also after a soft reboot\n\n**Full Changelog**: https://github.com/Bouteillepleine/DuckUSB/compare/zygisk-v2.2.7...zygisk-v2.2.8\n",
+          "size": 4991294,
+          "prerelease": false
+        },
         {
           "timestamp": 1798632464,
           "version": "zygisk-v2.2.7",
@@ -27459,7 +27486,7 @@
           "prerelease": false
         }
       ],
-      "size": 4990222,
+      "size": 4991294,
       "readme": "https://raw.githubusercontent.com/Bouteillepleine/DuckUSB/main/README.md",
       "support": "https://github.com/Bouteillepleine/DuckUSB/issues"
     },
@@ -32153,8 +32180,8 @@
     {
       "id": "busybox-brutal",
       "name": "Brutal Busybox",
-      "version": "v1.39.0.4",
-      "versionCode": 13904,
+      "version": "v1.39.0.6",
+      "versionCode": 13906,
       "author": "FeraVolt",
       "description": "Static BusyBox for ARMv7, ARM64, x86 and x86-64. Android NDK Clang with LTO and Polly. Based on BusyBox development sources.",
       "added": 1798631700,
@@ -32176,6 +32203,15 @@
       },
       "versions": [
         {
+          "timestamp": 1798725562,
+          "version": "v1.39.0.6",
+          "versionCode": 13906,
+          "zipUrl": "https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.6/Brutal_busybox_v1.39.0.6_feravolt_multiarch.zip",
+          "changelog": "Rebuilt my BusyBox on fresh [BusyBox 1.39 sources](https://git.busybox.net/busybox/commit/?id=a4de0a6aa30c962e1f2536043dc805b9cb346394). One ZIP for Magisk and KernelSU Next, with the same [469 applets](https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.6/applets-1.39.0.6.txt) on all four architectures.\n\n### Changes since v1.39.0.4\n\n- Restored the **Android 6.0 (API 23)** build target for 32-bit ARMv7 and x86. ARM64 and x86-64 still target Android 17 (API 37) with 16 KB page support.\n- Fixed a startup crash on older kernels, including Linux 4.9, when `MADV_WIPEONFORK` returned `EINVAL`. BusyBox used to exit before running any command.\n- Fixed the installer for KernelSU. It now skips the `:` and `[[` symlinks that could prevent modules from mounting under `/system`. Both applets are still available through BusyBox.\n- Merged 54 upstream commits through `a4de0a6aa`. Enabled HTTPS in `uhttpd` and picked up fixes for `wget --post-file`, `awk`, `tr`, `chattr` and `udhcpd`.\n\nFlash the multiarch ZIP in your module manager and reboot. The TXT file lists every applet.\n\n[Four-architecture build and checks](https://github.com/feravolt/Busybox-brutal/actions/runs/52973280553) · [Simulated old-kernel startup test](https://github.com/feravolt/Busybox-brutal/actions/runs/52973718851)\n\nZIP SHA-256 `ca81d519f7b26b95906e0d99374eb60a93150540d9510266a469aefe6ae7669b`\r\n",
+          "size": 7134162,
+          "prerelease": false
+        },
+        {
           "timestamp": 1797766400,
           "version": "v1.39.0.4",
           "versionCode": 13904,
@@ -32186,7 +32222,7 @@
           "sha256": "623e83e9e33b5c52cc0dd06b556960fecce254fa7edd0a7b56650de00593a48d"
         }
       ],
-      "size": 7118189,
+      "size": 7134162,
       "readme": "https://raw.githubusercontent.com/feravolt/Busybox-brutal/main/README.md",
       "support": "https://github.com/feravolt/Busybox-brutal/issues"
     },
@@ -33146,8 +33182,8 @@
     {
       "id": "phdroid",
       "name": "phDroid",
-      "version": "v2.0.5",
-      "versionCode": 11,
+      "version": "v2.1.0",
+      "versionCode": 12,
       "author": "Dere3046 XiYueSauce",
       "description": "patchHarmony wrapper",
       "added": 1798631700,
@@ -33168,6 +33204,15 @@
         "name": "phdroid"
       },
       "versions": [
+        {
+          "timestamp": 1798723452,
+          "version": "v2.1.0",
+          "versionCode": 12,
+          "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.0/phDroid-2.1.0-main-native.zip",
+          "changelog": "## What's Changed\n* feat(misc,webui,pkg): HooKern v2 misc hardening, standalone consumer modules, and observability/manifest packaging by @ha7v in https://github.com/Dere3046/_patchHarmony/pull/23\n* refactor(misc,pkg,webui): remove monolithic misc mode and unify on standalone modules by @ha7v in https://github.com/Dere3046/_patchHarmony/pull/24\n\n\n**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.0.5...v2.1.0",
+          "size": 34667237,
+          "prerelease": false
+        },
         {
           "timestamp": 1797065863,
           "version": "v2.0.5",
@@ -33214,7 +33259,7 @@
           "prerelease": false
         }
       ],
-      "size": 32118740,
+      "size": 34667237,
       "readme": "https://raw.githubusercontent.com/Dere3046/_patchHarmony/main/README.md",
       "support": "https://github.com/Dere3046/_patchHarmony/issues"
     },

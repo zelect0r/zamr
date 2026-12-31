@@ -1,7 +1,16 @@
 {
   "id": "busybox-brutal",
-  "timestamp": 1797762800,
+  "timestamp": 1798725562.0,
   "versions": [
+    {
+      "timestamp": 1798725562,
+      "version": "v1.39.0.6",
+      "versionCode": 13906,
+      "zipUrl": "https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.6/Brutal_busybox_v1.39.0.6_feravolt_multiarch.zip",
+      "changelog": "Rebuilt my BusyBox on fresh [BusyBox 1.39 sources](https://git.busybox.net/busybox/commit/?id=a4de0a6aa30c962e1f2536043dc805b9cb346394). One ZIP for Magisk and KernelSU Next, with the same [469 applets](https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.6/applets-1.39.0.6.txt) on all four architectures.\n\n### Changes since v1.39.0.4\n\n- Restored the **Android 6.0 (API 23)** build target for 32-bit ARMv7 and x86. ARM64 and x86-64 still target Android 17 (API 37) with 16 KB page support.\n- Fixed a startup crash on older kernels, including Linux 4.9, when `MADV_WIPEONFORK` returned `EINVAL`. BusyBox used to exit before running any command.\n- Fixed the installer for KernelSU. It now skips the `:` and `[[` symlinks that could prevent modules from mounting under `/system`. Both applets are still available through BusyBox.\n- Merged 54 upstream commits through `a4de0a6aa`. Enabled HTTPS in `uhttpd` and picked up fixes for `wget --post-file`, `awk`, `tr`, `chattr` and `udhcpd`.\n\nFlash the multiarch ZIP in your module manager and reboot. The TXT file lists every applet.\n\n[Four-architecture build and checks](https://github.com/feravolt/Busybox-brutal/actions/runs/52973280553) · [Simulated old-kernel startup test](https://github.com/feravolt/Busybox-brutal/actions/runs/52973718851)\n\nZIP SHA-256 `ca81d519f7b26b95906e0d99374eb60a93150540d9510266a469aefe6ae7669b`\r\n",
+      "size": 7134162,
+      "prerelease": false
+    },
     {
       "timestamp": 1797766400,
       "version": "v1.39.0.4",
@@ -13,6 +22,6 @@
       "sha256": "623e83e9e33b5c52cc0dd06b556960fecce254fa7edd0a7b56650de00593a48d"
     }
   ],
-  "version": "v1.39.0.4",
-  "versionCode": 13904
+  "version": "v1.39.0.6",
+  "versionCode": 13906
 }

@@ -185,6 +185,10 @@
       background: var(--panel); border: 1px solid var(--line); backdrop-filter: blur(var(--blur));
     }
     .toolbar-left { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; }
+    .sort-row { display: flex; gap: 8px; align-items: center; }
+    .sort-row select { min-width: 170px; }
+    .sort-row button { min-width: 46px; padding: 10px 12px; }
+    .sort-control { display: none; }
     .toolbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     label { display: block; font-size: .76rem; color: var(--muted); margin-bottom: 6px; font-weight: 650; letter-spacing: .04em; }
     input, select {
@@ -388,6 +392,8 @@
       .stat { min-width: 0; }
       .table-wrap { display: none; }
       .cards { display: flex; flex-direction: column; gap: 14px; }
+      .sort-control { display: block; width: 100%; }
+      .sort-row select { flex: 1; min-width: 0; width: 100%; }
       .card {
         display: flex; flex-direction: column; gap: 10px;
         padding: 18px; border-radius: var(--radius);
@@ -462,6 +468,23 @@
             <label for="compat">Compatibility</label>
             <select id="compat"><option value="">All</option><option>Magisk</option><option>KernelSU</option><option>APatch</option></select>
           </div>
+          <div class="sort-control">
+            <label for="sort-select">Sort</label>
+            <div class="sort-row">
+              <select id="sort-select">
+                <option value="updated">Updated</option>
+                <option value="name">Name</option>
+                <option value="category">Category</option>
+                <option value="compat">Compatibility</option>
+                <option value="downloads">Downloads</option>
+                <option value="vt">VirusTotal</option>
+                <option value="license">License</option>
+                <option value="api">API</option>
+                <option value="arch">Arch</option>
+              </select>
+              <button id="sort-dir" class="refresh" type="button" aria-label="Toggle sort direction" title="Toggle sort direction">↓</button>
+            </div>
+          </div>
         </div>
         <div class="toolbar-right">
           <button id="toggle-top" class="refresh" data-ico="trophy" type="button" aria-expanded="false">Top Downloads</button>
@@ -513,6 +536,8 @@
     const qEl = document.querySelector('#q');
     const catEl = document.querySelector('#category');
     const compatEl = document.querySelector('#compat');
+    const sortSelectEl = document.querySelector('#sort-select');
+    const sortDirBtn = document.querySelector('#sort-dir');
     const exportCsvEl = document.querySelector('#export-csv');
     const exportJsonEl = document.querySelector('#export-json');
     const topSection = document.querySelector('#top-section');
@@ -723,6 +748,11 @@
     let all = [];
     let sortKey = 'updated';
     let sortDir = -1;
+    const sortDefaults = { updated: -1, downloads: -1, vt: -1, name: 1, category: 1, compat: 1, license: 1, api: 1, arch: 1, webui: -1, keywords: 1 };
+    function syncSortUi() {
+      if (sortSelectEl) sortSelectEl.value = sortKey;
+      if (sortDirBtn) { sortDirBtn.textContent = sortDir === 1 ? '↑' : '↓'; sortDirBtn.setAttribute('aria-label', sortDir === 1 ? 'Sort ascending' : 'Sort descending'); }
+    }
 
     const formatNumber = (n) => {
       const x = Number(n) || 0;
@@ -1159,16 +1189,35 @@
           if (params.has('m')) targetModule = params.get('m');
           fillTop10(dlPayloadGlobal);
           if (params.get('sort') === 'vt') { sortKey = 'vt'; sortDir = -1; }
+          if (params.get('sort') === 'downloads') { sortKey = 'downloads'; sortDir = -1; }
+          if (params.get('sort') === 'name') { sortKey = 'name'; sortDir = params.get('dir') === '-1' ? -1 : 1; }
+          if (params.get('sort') === 'category') { sortKey = 'category'; sortDir = params.get('dir') === '-1' ? -1 : 1; }
+          if (params.get('sort') === 'compat') { sortKey = 'compat'; sortDir = params.get('dir') === '-1' ? -1 : 1; }
+          if (params.get('sort') === 'license') { sortKey = 'license'; sortDir = params.get('dir') === '-1' ? -1 : 1; }
+          if (params.get('sort') === 'api') { sortKey = 'api'; sortDir = params.get('dir') === '-1' ? -1 : 1; }
+          if (params.get('sort') === 'arch') { sortKey = 'arch'; sortDir = params.get('dir') === '-1' ? -1 : 1; }
+          if (params.get('sort') === 'updated') { sortKey = 'updated'; sortDir = params.get('dir') === '1' ? 1 : -1; }
+          if (params.get('dir') === '1' && !params.get('sort')) { sortDir = 1; }
+          syncSortUi();
           for (const btn of document.querySelectorAll('th button[data-sort]')) {
             btn.addEventListener('click', () => {
               const key = btn.dataset.sort;
-              if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = (key === 'vt' || key === 'updated') ? -1 : 1; }
-              render(); syncState();
+              if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = (key === 'vt' || key === 'updated' || key === 'downloads') ? -1 : 1; }
+              syncSortUi(); render(); syncState();
             });
           }
           qEl.addEventListener('input', () => { render(); syncState(); });
           catEl.addEventListener('change', () => { render(); syncState(); });
           compatEl.addEventListener('change', () => { render(); syncState(); });
+          if (sortSelectEl) sortSelectEl.addEventListener('change', () => {
+            sortKey = sortSelectEl.value;
+            sortDir = sortDefaults[sortKey] ?? 1;
+            syncSortUi(); render(); syncState();
+          });
+          if (sortDirBtn) sortDirBtn.addEventListener('click', () => {
+            sortDir *= -1;
+            syncSortUi(); render(); syncState();
+          });
           document.addEventListener('keydown', (e) => {
             const tag = document.activeElement ? document.activeElement.tagName : '';
             const typing = /INPUT|SELECT|TEXTAREA/.test(tag);

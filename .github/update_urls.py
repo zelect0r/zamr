@@ -282,6 +282,12 @@ def pick_asset(
                 for a in zips
                 if "-inject" not in a["name"].lower() and "-nopif" not in a["name"].lower()
             ]
+    if module_id == "hybrid_mount":
+        # Releases ship a regular build and a dedicated Wear build; the track
+        # must point at the normal (non-Wear) ZIP.
+        non_wear = [a for a in zips if "wear" not in (a.get("name") or "").lower()]
+        if non_wear:
+            zips = non_wear
     if not zips:
         return None
 

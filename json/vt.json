@@ -1,5 +1,5 @@
 {
-  "updated": 1798743830,
+  "updated": 1798753853,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2673,21 +2673,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2xpaGVuZ2d1aS9iaWdicm90aGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjguMi9iaWdfYnJvdGhlci12MC44LjIuYXBrLnppcA",
       "scanned_at": 1798654286,
-      "checked_at": 1798659528
-    },
-    "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xpbXBpZE1vL1N2Y0h1Yi9yZWxlYXNlcy9kb3dubG9hZC92MS42LjIvU3ZjSHViLTE4LTEuNi4yLnppcA",
-      "scanned_at": 1798654301,
-      "checked_at": 1798659559
+      "checked_at": 1798753854
     },
     "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip": {
       "status": "clean",
@@ -2758,20 +2744,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40Ny9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
       "scanned_at": 1798704834,
       "checked_at": 1798716172
-    },
-    "https://github.com/Rouyashiki/Tosya/releases/download/ci-52951284235/Tosya-v0.8.0-10227-all-kmi-arm64.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvVG9zeWEvcmVsZWFzZXMvZG93bmxvYWQvY2ktNTI5NTEyODQyMzUvVG9zeWEtdjAuOC4wLTEwMjI3LWFsbC1rbWktYXJtNjQuemlw",
-      "scanned_at": 1798717065,
-      "checked_at": 1798731393
     },
     "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip": {
       "status": "clean",
@@ -2856,6 +2828,34 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RlcmUzMDQ2L19wYXRjaEhhcm1vbnkvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4wL3BoRHJvaWQtMi4xLjAtbWFpbi1uYXRpdmUuemlw",
       "scanned_at": 1798735000,
       "checked_at": 1798743907
+    },
+    "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xpbXBpZE1vL1N2Y0h1Yi9yZWxlYXNlcy9kb3dubG9hZC92MS42LjMvU3ZjSHViLTE5LTEuNi4zLnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798753870
+    },
+    "https://github.com/Rouyashiki/Tosya/releases/download/ci-53014151835/Tosya-v0.8.0-10228-all-kmi-arm64.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvVG9zeWEvcmVsZWFzZXMvZG93bmxvYWQvY2ktNTMwMTQxNTE4MzUvVG9zeWEtdjAuOC4wLTEwMjI4LWFsbC1rbWktYXJtNjQuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798753885
     }
   }
 }

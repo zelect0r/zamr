@@ -5,20 +5,27 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 05:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:29:16 +0000</lastBuildDate>
+    <item>
+      <title>MagicNet v1.9.47</title>
+      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.47/magicnet_installer.zip</link>
+      <description>Performance/Tweaks</description>
+      <guid isPermaLink="false">magicnet-v1.9.47</guid>
+      <pubDate>Thu, 31 Dec 2026 05:09:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meow Zygisk v6</title>
+      <link>https://github.com/MeowDump/MeowZygisk/releases/download/v6/v6-MeowZygisk.zip</link>
+      <description>Transparent Zygisk implementation (ReZygisk-based) for Magisk/KernelSU.</description>
+      <guid isPermaLink="false">meowzygisk-v6</guid>
+      <pubDate>Thu, 31 Dec 2026 03:22:10 +0000</pubDate>
+    </item>
     <item>
       <title>LSPosed v2.2.3-log (7998)</title>
       <link>https://github.com/LSPosed/LSPosed/releases/download/ci-7998/LSPosed-v2.2.3-7998-release-log.zip</link>
       <description>Rooted Android hook framework (Zygisk).</description>
       <guid isPermaLink="false">lsposed-v2.2.3-log (7998)</guid>
       <pubDate>Thu, 31 Dec 2026 01:35:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>MagicNet v1.9.46</title>
-      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.46/magicnet_installer.zip</link>
-      <description>Performance/Tweaks</description>
-      <guid isPermaLink="false">magicnet-v1.9.46</guid>
-      <pubDate>Thu, 31 Dec 2026 00:10:28 +0000</pubDate>
     </item>
     <item>
       <title>YukiZygisk v0.7.0-10246</title>
@@ -299,13 +306,6 @@
       <description>YouTube Morphe module</description>
       <guid isPermaLink="false">youtube-morphe-v21.35.448 (patches 2.8.0.mpp)</guid>
       <pubDate>Fri, 25 Dec 2026 16:29:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meow Zygisk v5</title>
-      <link>https://github.com/MeowDump/MeowZygisk/releases/download/v5/v5-MeowZygisk.zip</link>
-      <description>Transparent Zygisk implementation (ReZygisk-based) for Magisk/KernelSU.</description>
-      <guid isPermaLink="false">meowzygisk-v5</guid>
-      <pubDate>Fri, 25 Dec 2026 13:15:44 +0000</pubDate>
     </item>
     <item>
       <title>COPG v7.9.7</title>

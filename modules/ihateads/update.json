@@ -3,6 +3,33 @@
   "timestamp": 1798326276.0,
   "versions": [
     {
+      "timestamp": 1798748867,
+      "version": "v1.0.183",
+      "versionCode": 283,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.183/ihateads-v1.0.183-universal.zip",
+      "changelog": "- **VPN apps on the Bypass list connect faster**\n  Fixes the 1.0.182 change: VPN apps are now detected, so their own DNS lookups go straight to the network.\n",
+      "size": 18431571,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798748021,
+      "version": "v1.0.182",
+      "versionCode": 10182,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.182/ihateads-v1.0.182-universal.zip",
+      "changelog": "- **VPN apps on the Bypass list connect faster**\n  Their own DNS lookups now go straight to the network instead of through IHateAds.\n",
+      "size": 18431434,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798746201,
+      "version": "v1.0.181",
+      "versionCode": 10181,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.181/ihateads-v1.0.181-universal.zip",
+      "changelog": "- **Filter DNS inside other VPNs** (#34): new switch, off by default.\n  In **Settings → Advanced settings → DNS**. When it is on, DNS lookups of apps that use another VPN app are filtered too, instead of going straight to that VPN's DNS server.\n",
+      "size": 18431278,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798573400,
       "version": "v1.0.180",
       "versionCode": 280,
@@ -875,35 +902,8 @@
       "changelog": "Release v1.0.138-canary.5\n",
       "size": 12473146,
       "prerelease": true
-    },
-    {
-      "timestamp": 1798031234,
-      "version": "v1.0.138-canary.3",
-      "versionCode": 101383,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.3/ihateads-v1.0.138-canary.3-universal.zip",
-      "changelog": "Release v1.0.138-canary.3\n",
-      "size": 12471976,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1798030442,
-      "version": "v1.0.138-canary.2",
-      "versionCode": 101382,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.2/ihateads-v1.0.138-canary.2-universal.zip",
-      "changelog": "Release v1.0.138-canary.2\n",
-      "size": 12464019,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1798029635,
-      "version": "v1.0.138-canary.1",
-      "versionCode": 101381,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.1/ihateads-v1.0.138-canary.1-universal.zip",
-      "changelog": "Release v1.0.138-canary.1\n",
-      "size": 12463739,
-      "prerelease": true
     }
   ],
-  "version": "v1.0.180",
-  "versionCode": 280
+  "version": "v1.0.183",
+  "versionCode": 283
 }

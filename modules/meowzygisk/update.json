@@ -1,7 +1,16 @@
 {
   "id": "meowzygisk",
-  "timestamp": 1798204544.0,
+  "timestamp": 1798687330.0,
   "versions": [
+    {
+      "timestamp": 1798687330,
+      "version": "v6",
+      "versionCode": 6000,
+      "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v6/v6-MeowZygisk.zip",
+      "changelog": "> Release Date: 31/12/2026\r\n\r\n# What's New? \r\n\r\n- Fixed Magisk app not detecting Zygisk on some ROMs\r\n- Fixed Zygisk modules not loading when SELinux rules were not applied\r\n- Fixed possible bootloop on Android 10 \r\n- WebUI now shows modules that failed to load instead of reporting them as injected\r\n- WebUI now shows a notice for daemon restarts and Meow Wheel problems\r\n- Removed debug build warning from WebUI\r\n- Renamed remaining ReZygisk strings to MeowZygisk\r\n- Updated translations",
+      "size": 799719,
+      "prerelease": false
+    },
     {
       "timestamp": 1798204544,
       "version": "v5",
@@ -58,6 +67,6 @@
       "prerelease": false
     }
   ],
-  "version": "v5",
-  "versionCode": 5000
+  "version": "v6",
+  "versionCode": 6000
 }

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798686033.4323428
+    "timestamp": 1798699726.7598686
   },
   "modules": [
     {
@@ -5172,8 +5172,8 @@
     {
       "id": "meowzygisk",
       "name": "Meow Zygisk",
-      "version": "v5",
-      "versionCode": 5000,
+      "version": "v6",
+      "versionCode": 6000,
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅 & @PerformanC",
       "description": "Transparent Zygisk implementation (ReZygisk-based) for Magisk/KernelSU.",
       "added": 1792260970,
@@ -5188,7 +5188,7 @@
       "homepage": "https://github.com/MeowDump/MeowZygisk",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 791981,
+      "size": 799719,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -5212,6 +5212,15 @@
         "name": "meowzygisk"
       },
       "versions": [
+        {
+          "timestamp": 1798687330,
+          "version": "v6",
+          "versionCode": 6000,
+          "zipUrl": "https://github.com/MeowDump/MeowZygisk/releases/download/v6/v6-MeowZygisk.zip",
+          "changelog": "> Release Date: 31/12/2026\r\n\r\n# What's New? \r\n\r\n- Fixed Magisk app not detecting Zygisk on some ROMs\r\n- Fixed Zygisk modules not loading when SELinux rules were not applied\r\n- Fixed possible bootloop on Android 10 \r\n- WebUI now shows modules that failed to load instead of reporting them as injected\r\n- WebUI now shows a notice for daemon restarts and Meow Wheel problems\r\n- Removed debug build warning from WebUI\r\n- Renamed remaining ReZygisk strings to MeowZygisk\r\n- Updated translations",
+          "size": 799719,
+          "prerelease": false
+        },
         {
           "timestamp": 1798204544,
           "version": "v5",
@@ -17665,8 +17674,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.46",
-      "versionCode": 10664,
+      "version": "v1.9.47",
+      "versionCode": 10665,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17679,6 +17688,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798693794,
+          "version": "v1.9.47",
+          "versionCode": 10665,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.47/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.47\n\nSource: [fb0950bec3384c58f917ded17ed7de72645148cd](https://github.com/LIghtJUNction/magicnet-android/commit/fb0950bec3384c58f917ded17ed7de72645148cd)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 190c67cea2251e6203bf37f4c78dca364ef3e0a9\nSource commit: fb0950bec3384c58f917ded17ed7de72645148cd\n\n<!-- magicnet-release run=52902802156 artifact=18306255376 snapshot=190c67cea2251e6203bf37f4c78dca364ef3e0a9 -->\n",
+          "size": 3490992,
+          "prerelease": false
+        },
         {
           "timestamp": 1798675828,
           "version": "v1.9.46",
@@ -18497,15 +18515,6 @@
           "changelog": "> [!CAUTION]\n> **已弃用 / DEPRECATED**\n>\n> 此 1.4.x 版本已确认存在问题，**请勿下载、安装或继续使用**。发布资产仅保留用于追溯和调试。\n>\n> This v1.4.x release is deprecated and known to be problematic. **Do not install or use it.** Assets are retained for traceability/debugging.\n\n---\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.16...v1.4.0",
           "size": 88855246,
           "prerelease": true
-        },
-        {
-          "timestamp": 1789216025,
-          "version": "v1.3.16",
-          "versionCode": 1316,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.3.16/MagicNet.zip",
-          "changelog": "## What's Changed\n* fix(installer): 自动打开订阅配置页，取消复制链接流程 by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/189\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.15...v1.3.16",
-          "size": 88843627,
-          "prerelease": false
         }
       ],
       "track": {
@@ -18514,7 +18523,7 @@
         "type": "GIT",
         "name": "magicnet"
       },
-      "size": 3490990,
+      "size": 3490992,
       "readme": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/README.md",
       "support": "https://github.com/LIghtJUNction/MagicNet/issues",
       "arch": [

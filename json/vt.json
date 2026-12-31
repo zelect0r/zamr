@@ -1,5 +1,5 @@
 {
-  "updated": 1798754824,
+  "updated": 1798755879,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2788,32 +2788,32 @@
       "checked_at": 1798743907
     },
     "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xpbXBpZE1vL1N2Y0h1Yi9yZWxlYXNlcy9kb3dubG9hZC92MS42LjMvU3ZjSHViLTE5LTEuNi4zLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798753870
+      "scanned_at": 1798753869,
+      "checked_at": 1798755880
     },
     "https://github.com/Rouyashiki/Tosya/releases/download/ci-53014151835/Tosya-v0.8.0-10228-all-kmi-arm64.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 58,
+        "undetected": 35,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JvdXlhc2hpa2kvVG9zeWEvcmVsZWFzZXMvZG93bmxvYWQvY2ktNTMwMTQxNTE4MzUvVG9zeWEtdjAuOC4wLTEwMjI4LWFsbC1rbWktYXJtNjQuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798753885
+      "scanned_at": 1798753885,
+      "checked_at": 1798755895
     },
     "https://github.com/krilikd-factory/AutoSystemBoost/releases/download/67/ASB-V67.zip": {
       "status": "pending",

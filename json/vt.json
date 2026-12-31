@@ -1,5 +1,5 @@
 {
-  "updated": 1798679484,
+  "updated": 1798686114,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2844,18 +2844,18 @@
       "checked_at": 1798679484
     },
     "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.46/magicnet_installer.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40Ni9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798679500
+      "scanned_at": 1798679500,
+      "checked_at": 1798686114
     }
   }
 }

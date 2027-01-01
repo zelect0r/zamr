@@ -1,5 +1,5 @@
 {
-  "updated": 1798836234,
+  "updated": 1798837322,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2773,20 +2773,6 @@
       "scanned_at": 1798770477,
       "checked_at": 1798772432
     },
-    "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-scg20-airdrop/s23-ultra-tweaks-v1.8.41-test-scg20-airdrop-test.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC90ZXN0LXRlc3Qtc2NnMjAtYWlyZHJvcC9zMjMtdWx0cmEtdHdlYWtzLXYxLjguNDEtdGVzdC1zY2cyMC1haXJkcm9wLXRlc3Quemlw",
-      "scanned_at": 1798799839,
-      "checked_at": 1798803021
-    },
     "https://github.com/dpejoh/specter/releases/download/v2.1.0/specter-v2.1.0.zip": {
       "status": "clean",
       "stats": {
@@ -2856,6 +2842,20 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0FsaXJlemFQYXJzaS9OZXh0Qm9hcmQvcmVsZWFzZXMvZG93bmxvYWQvdjEuMS4wL05leHRCb2FyZC0xLjEuMC56aXA",
       "scanned_at": 0,
       "checked_at": 1798836342
+    },
+    "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-228-pkgcache/s23-ultra-tweaks-v1.8.41-test-228-pkgcache-test.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC90ZXN0LXRlc3QtMjI4LXBrZ2NhY2hlL3MyMy11bHRyYS10d2Vha3MtdjEuOC40MS10ZXN0LTIyOC1wa2djYWNoZS10ZXN0LnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798837322
     }
   }
 }

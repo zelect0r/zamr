@@ -1,4 +1,4 @@
-<p align="center"><a href="https://zelect0r.github.io/zamr/"><img src="https://raw.githubusercontent.com/zelect0r/zamr/main/assets/landing-preview-dark.png?v=00079c9c" width="100%" alt="Landing page preview (dark mode)"></a></p>
+<p align="center"><a href="https://zelect0r.github.io/zamr/"><img src="https://raw.githubusercontent.com/zelect0r/zamr/main/assets/landing-preview-dark.png?v=27a3db7c" width="100%" alt="Landing page preview (dark mode)"></a></p>
 
 
 ---

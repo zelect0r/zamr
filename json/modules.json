@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798802703.429899
+    "timestamp": 1798807612.718094
   },
   "modules": [
     {
@@ -7833,8 +7833,8 @@
     {
       "id": "specter",
       "name": "Specter",
-      "version": "v2.0.0",
-      "versionCode": 20021,
+      "version": "v2.1.0",
+      "versionCode": 21022,
       "author": "dpejoh",
       "description": "Unified Play Integrity and root hiding stack for Android",
       "added": 1797059016,
@@ -7850,7 +7850,7 @@
       "homepage": "https://github.com/dpejoh/specter",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 600058,
+      "size": 602304,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -7874,6 +7874,15 @@
         "name": "specter"
       },
       "versions": [
+        {
+          "timestamp": 1798803579,
+          "version": "v2.1.0",
+          "versionCode": 21022,
+          "zipUrl": "https://github.com/dpejoh/specter/releases/download/v2.1.0/specter-v2.1.0.zip",
+          "changelog": "# v2.1.0\n\n### Highlights\n\n- **Automatic dependency setup**: the installer now auto-installs **Zygisk Next** (when no Zygisk implementation is present) and **Play Integrity Fork** (when no PIF module is present), alongside **Tricky Store OSS**, for single-flash setup.\n- **Full live RKP keybox pool**: `keybox.sh` now keeps every live, unexpired, active RKP keybox across all providers in the random selection and fallback pool instead of collapsing the entire catalog to a single entry, with a fast single-pass `awk` expiry filter and `mksh`-safe randomness.\n- **LineageOS-safe defaults**: `toggle_rom_fingerprint_names` now defaults to off so Specter no longer wipes `lineage.*` OTA properties, aux camera lists, or `vendor.lineage_health` out of the box.\n- **Atomic `module.prop` updates & recovery**: `refresh_module_description()` now serialises writes under a PID lock, validates temporary outputs before atomic rename, and automatically recovers from `module.prop.bak` if `module.prop` is empty or corrupt.\n- **Airtight Zygisk detection**: `_zygisk_variant()` now checks provider binaries (`lib*/libzygisk.so`, `bin/zygiskd*`, `bin/zygisk-ptrace*`, `machikado`), known provider IDs (`zygisksu`, `rezygisk`, `neozygisk`, `nyazygisk`), Magisk built-in Zygisk, and live daemon task comms whilst skipping modules marked for removal and ignoring Zygisk consumer modules.\n\n### Changes and fixes\n\n- **First-install AOSP keybox replacement**: detects and replaces the bundled AOSP software-attestation keybox automatically instead of treating it as healthy.\n- **Keystore security patch clamping**: clamps stale vendor security patch dates and syncs sibling `security_patch.txt`.\n- **Play Integrity Fork support**: detects `playintegrityfork` under its new module ID and prefers the installed variant's prop file over stale leftovers.\n- **Action & scheduler fixes**: runs `gms.sh` after PIF in `action.sh`, fixes scheduled `keybox_watch` exiting on `/dev/null` output, and removes unused `kill_play_store.sh`.\n- **WebUI & docs**: uses async reload on setup and keybox details pages, updates Top Contributors sorting and credits, and refreshes README installation steps.\n\n",
+          "size": 602304,
+          "prerelease": false
+        },
         {
           "timestamp": 1794298614,
           "version": "v2.0.0",
@@ -24500,13 +24509,13 @@
           "timestamp": 1798786834,
           "version": "v0.6.5-139-b4038-release",
           "versionCode": 651394038,
-          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.5-139-b4038-release/ZLoader-Vega-source-v0.6.5-139-b4038-release.zip",
-          "changelog": "# ZLoader-Vega v0.6.5-139-b4038-release\n\n> `v0.6.5` 系列最终定稿封版（`versionCode=605`），基于 MITNC 协议发布。\n\n## 核心更新\n\n- **ARM64 PAC / 39-bit VA 深度适配**：动态解析 `SpecializeCommon` 入口序言并统一以 `entry_sp` 签名跳板，根治高通 5.15 内核等硬件 PAC 全开环境下的冷开机 `SIGILL` 崩溃。\n- **安装期硬件画像**：刷入时自动探测 SoC 平台、CPU PAC/BTI 标志与实测用户态 VA 位宽，写入 `boot_plan.conf`。\n- **USAP 预派生池默认放行**：从默认副 Zygote 黑名单移除 `usap64` / `usap32`，覆盖升级时自动清理旧条目，保留用户自定义配置。\n- **最小 SELinux 白名单**：`sepolicy.rule` 仅保留唯一有效规则 `allow system_server system_server process execmem`，保障 LSPosed 与 HMA-WEB 等原生模块开箱激活，绝不写入第三方模块目录。\n- **进程内无痕加固**：私有 ELF 与远端注入默认采用匿名 RX 映射并打 `dalvik-jit-code-cache` 中性 VMA 名（仅 `execmem` 被拒时回退密封 memfd）；私有模块名中性化为 `private.so`；目标进程侧移除全部 logcat 与文件日志写入，统一收敛至进程内 `trace_buf`。\n\n## 校验信息（SHA-256）\n\n- `ZLoader-Vega-v0.6.5-139-b4038-release.zip`: `442d06597d0b5002a671158bce60255de5dc61e08dd1fa989926b28d4434ef22`\n- `ZLoader-Vega-source-v0.6.5-139-b4038-release.zip`: `c9b959e9107f8ff7bd663e5ce870d9a24f68d4d66c0a414f702be43097e71abc`\n",
-          "size": 2359732,
+          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.5-139-b4038-release/ZLoader-Vega-v0.6.5-139-b4038-release.zip",
+          "changelog": "# ZLoader-Vega v0.6.5-139-b4038-release\n\n> `v0.6.5` 系列最终定稿封版（`versionCode=605`），基于 MITNC 协议发布。\n\n## 核心更新\n\n- **ARM64 PAC / 39-bit VA 深度适配**：动态解析 `SpecializeCommon` 入口序言并统一以 `entry_sp` 签名跳板，根治高通 5.15 内核等硬件 PAC 全开环境下的冷开机 `SIGILL` 崩溃。\n- **安装期硬件画像**：刷入时自动探测 SoC 平台、CPU PAC/BTI 标志与实测用户态 VA 位宽，写入 `boot_plan.conf`。\n- **USAP 预派生池默认放行**：从默认副 Zygote 黑名单移除 `usap64` / `usap32`，覆盖升级时自动清理旧条目，保留用户自定义配置。\n- **最小 SELinux 白名单**：`sepolicy.rule` 仅保留唯一有效规则 `allow system_server system_server process execmem`，保障 LSPosed 与 HMA-WEB 等原生模块开箱激活，绝不写入第三方模块目录。\n- **进程内无痕加固**：私有 ELF 与远端注入默认采用匿名 RX 映射并打 `dalvik-jit-code-cache` 中性 VMA 名（仅 `execmem` 被拒时回退密封 memfd）；私有模块名中性化为 `private.so`；目标进程侧移除全部 logcat 与文件日志写入，统一收敛至进程内 `trace_buf`。\n\n## 校验信息（SHA-256，仅刷机包随 Release 分发；源码不随 Release 附带）\n\n- `ZLoader-Vega-v0.6.5-139-b4038-release.zip`: `442d06597d0b5002a671158bce60255de5dc61e08dd1fa989926b28d4434ef22`\n",
+          "size": 2247615,
           "prerelease": false
         }
       ],
-      "size": 2359732,
+      "size": 2247615,
       "readme": "https://raw.githubusercontent.com/wangxin3531/ZLoader-Vega/main/README.md",
       "support": "https://github.com/wangxin3531/ZLoader-Vega/issues"
     },

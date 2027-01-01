@@ -1,5 +1,5 @@
 {
-  "updated": 1798802760,
+  "updated": 1798804362,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1329,7 +1329,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZlcnlCYWFhZC9aTk5leHQvcmVsZWFzZXMvZG93bmxvYWQvdjMuMy4yL1pOTmV4dC12My4zLjItNTc2LWYzOTg4NmYtcmVsZWFzZS56aXA",
       "scanned_at": 1798628639,
-      "checked_at": 1798716387
+      "checked_at": 1798804378
     },
     "https://github.com/chenxiaolong/AlterInstaller/releases/download/v2.4/AlterInstaller-2.4-release.zip": {
       "status": "clean",
@@ -1343,7 +1343,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2NoZW54aWFvbG9uZy9BbHRlckluc3RhbGxlci9yZWxlYXNlcy9kb3dubG9hZC92Mi40L0FsdGVySW5zdGFsbGVyLTIuNC1yZWxlYXNlLnppcA",
       "scanned_at": 1798628655,
-      "checked_at": 1798716402
+      "checked_at": 1798804393
     },
     "https://github.com/readonlynux/bootanimation-module/releases/download/v1.3-stable/bootanimation-module-v1.3-stable.zip": {
       "status": "clean",
@@ -1357,7 +1357,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JlYWRvbmx5bnV4L2Jvb3RhbmltYXRpb24tbW9kdWxlL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjMtc3RhYmxlL2Jvb3RhbmltYXRpb24tbW9kdWxlLXYxLjMtc3RhYmxlLnppcA",
       "scanned_at": 1798628671,
-      "checked_at": 1798716417
+      "checked_at": 1798804409
     },
     "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases/download/V8/video-to-bootanimation-offline-V8.zip": {
       "status": "clean",
@@ -1371,7 +1371,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01hZ2lzay1Nb2R1bGVzLUFsdC1SZXBvL3ZpZGVvLXRvLWJvb3RhbmltYXRpb24vcmVsZWFzZXMvZG93bmxvYWQvVjgvdmlkZW8tdG8tYm9vdGFuaW1hdGlvbi1vZmZsaW5lLVY4LnppcA",
       "scanned_at": 1798628687,
-      "checked_at": 1798716433
+      "checked_at": 1798804424
     },
     "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.7/CarOS_Profile_Switcher-v0.2.7.zip": {
       "status": "clean",
@@ -1385,7 +1385,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RvZXplci9DYXJPUy1Qcm9maWxlLVN3aXRjaGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjIuNy9DYXJPU19Qcm9maWxlX1N3aXRjaGVyLXYwLjIuNy56aXA",
       "scanned_at": 1798628702,
-      "checked_at": 1798716448
+      "checked_at": 1798804439
     },
     "https://github.com/Magisk-Modules-Alt-Repo/disable-low-ram/releases/download/1.0/disable-low-ram_v1.0.zip": {
       "status": "clean",
@@ -1399,7 +1399,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01hZ2lzay1Nb2R1bGVzLUFsdC1SZXBvL2Rpc2FibGUtbG93LXJhbS9yZWxlYXNlcy9kb3dubG9hZC8xLjAvZGlzYWJsZS1sb3ctcmFtX3YxLjAuemlw",
       "scanned_at": 1798628718,
-      "checked_at": 1798716464
+      "checked_at": 1798804455
     },
     "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip": {
       "status": "clean",
@@ -1413,7 +1413,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Noa25kcnAvaHlwZXJvcy1hY2Nlc3NpYmlsaXR5LWZpeC9yZWxlYXNlcy9kb3dubG9hZC8xLjAuNi9oeXBlcm9zLWFjY2Vzc2liaWxpdHktZml4LTEuMC42LnppcA",
       "scanned_at": 1798628734,
-      "checked_at": 1798716479
+      "checked_at": 1798804470
     },
     "https://github.com/Magisk-Modules-Repo/twrp-keep/releases/download/20260808/TWRP_A_B_Retention_Script-Magisk-1.zip": {
       "status": "clean",
@@ -1427,7 +1427,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01hZ2lzay1Nb2R1bGVzLVJlcG8vdHdycC1rZWVwL3JlbGVhc2VzL2Rvd25sb2FkLzIwMjYwODA4L1RXUlBfQV9CX1JldGVudGlvbl9TY3JpcHQtTWFnaXNrLTEuemlw",
       "scanned_at": 1798628750,
-      "checked_at": 1798716494
+      "checked_at": 1798804485
     },
     "https://github.com/LeanxModulostk/VanadiumWebviewManager/releases/download/v31/Vanadium_Webview_Manager_v3.1.zip": {
       "status": "clean",
@@ -1441,7 +1441,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xlYW54TW9kdWxvc3RrL1ZhbmFkaXVtV2Vidmlld01hbmFnZXIvcmVsZWFzZXMvZG93bmxvYWQvdjMxL1ZhbmFkaXVtX1dlYnZpZXdfTWFuYWdlcl92My4xLnppcA",
       "scanned_at": 1798628765,
-      "checked_at": 1798716510
+      "checked_at": 1798804501
     },
     "https://github.com/NoneBaiano/Vanadium-WebViewBrowser/releases/download/v1.3.0/Vanadium-WebViewBrowser_v1.3.0.zip": {
       "status": "clean",
@@ -1455,7 +1455,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05vbmVCYWlhbm8vVmFuYWRpdW0tV2ViVmlld0Jyb3dzZXIvcmVsZWFzZXMvZG93bmxvYWQvdjEuMy4wL1ZhbmFkaXVtLVdlYlZpZXdCcm93c2VyX3YxLjMuMC56aXA",
       "scanned_at": 1798628781,
-      "checked_at": 1798716525
+      "checked_at": 1798804516
     },
     "https://github.com/hddq/magisk-vanadium-webview/releases/download/v159.0.8154.112.0-0bf5c966efc7/VanadiumSystemWebView-v159.0.8154.112.0-0bf5c966efc7.zip": {
       "status": "clean",
@@ -1469,7 +1469,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2hkZHEvbWFnaXNrLXZhbmFkaXVtLXdlYnZpZXcvcmVsZWFzZXMvZG93bmxvYWQvdjE1OS4wLjgxNTQuMTEyLjAtMGJmNWM5NjZlZmM3L1ZhbmFkaXVtU3lzdGVtV2ViVmlldy12MTU5LjAuODE1NC4xMTIuMC0wYmY1Yzk2NmVmYzcuemlw",
       "scanned_at": 1798628797,
-      "checked_at": 1798716540
+      "checked_at": 1798804531
     },
     "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.3/magisk-samsung-dex-standalone-mode.zip": {
       "status": "clean",
@@ -1483,7 +1483,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3N1cGVybWFyc3gvbWFnaXNrLXNhbXN1bmctZGV4LXN0YW5kYWxvbmUtbW9kZS9yZWxlYXNlcy9kb3dubG9hZC8yMDI2LjMvbWFnaXNrLXNhbXN1bmctZGV4LXN0YW5kYWxvbmUtbW9kZS56aXA",
       "scanned_at": 1798628828,
-      "checked_at": 1798716571
+      "checked_at": 1798804546
     },
     "https://github.com/Unnidentified/oplus-brightness-ksu/releases/download/v1.9/oplus-brightness-unlock-v1.9.zip": {
       "status": "clean",
@@ -1497,7 +1497,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1VubmlkZW50aWZpZWQvb3BsdXMtYnJpZ2h0bmVzcy1rc3UvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS9vcGx1cy1icmlnaHRuZXNzLXVubG9jay12MS45LnppcA",
       "scanned_at": 1798628876,
-      "checked_at": 1798716601
+      "checked_at": 1798804577
     },
     "https://github.com/likelikeslike/ViPERFX_RE/releases/download/v2.1.2/ViPER4Android-RE-AIDL-v2.1.2.zip": {
       "status": "clean",
@@ -1511,7 +1511,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2xpa2VsaWtlc2xpa2UvVmlQRVJGWF9SRS9yZWxlYXNlcy9kb3dubG9hZC92Mi4xLjIvVmlQRVI0QW5kcm9pZC1SRS1BSURMLXYyLjEuMi56aXA",
       "scanned_at": 1798629400,
-      "checked_at": 1798716586
+      "checked_at": 1798804562
     },
     "https://github.com/Nagikun0/CZero/releases/download/v1.3.45/CZero_v1.3.45.zip": {
       "status": "clean",
@@ -2815,20 +2815,6 @@
       "scanned_at": 1798799792,
       "checked_at": 1798802791
     },
-    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.49/magicnet_installer.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40OS9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 1798799808,
-      "checked_at": 1798802806
-    },
     "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.5-139-b4038-release/ZLoader-Vega-source-v0.6.5-139-b4038-release.zip": {
       "status": "clean",
       "stats": {
@@ -2856,6 +2842,20 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC90ZXN0LXRlc3Qtc2NnMjAtYWlyZHJvcC9zMjMtdWx0cmEtdHdlYWtzLXYxLjguNDEtdGVzdC1zY2cyMC1haXJkcm9wLXRlc3Quemlw",
       "scanned_at": 1798799839,
       "checked_at": 1798803021
+    },
+    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.50/magicnet_installer.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS41MC9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798804363
     }
   }
 }

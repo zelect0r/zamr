@@ -1,5 +1,5 @@
 {
-  "updated": 1798770461,
+  "updated": 1798772401,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1485,20 +1485,6 @@
       "scanned_at": 1798628797,
       "checked_at": 1798716540
     },
-    "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.39/s23-ultra-tweaks-v1.8.39.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC92MS44LjM5L3MyMy11bHRyYS10d2Vha3MtdjEuOC4zOS56aXA",
-      "scanned_at": 1798628812,
-      "checked_at": 1798716556
-    },
     "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/download/2026.3/magisk-samsung-dex-standalone-mode.zip": {
       "status": "clean",
       "stats": {
@@ -2830,20 +2816,34 @@
       "checked_at": 1798757481
     },
     "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.48/magicnet_installer.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS40OC9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798770461
+      "scanned_at": 1798770461,
+      "checked_at": 1798772401
     },
     "https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.3/phDroid-2.1.3-native.zip": {
+      "status": "clean",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 60,
+        "undetected": 33,
+        "timeout": 0,
+        "total": 93
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RlcmUzMDQ2L19wYXRjaEhhcm1vbnkvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4zL3BoRHJvaWQtMi4xLjMtbmF0aXZlLnppcA",
+      "scanned_at": 1798770477,
+      "checked_at": 1798772432
+    },
+    "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-scg20/s23-ultra-tweaks-v1.8.39-scg20-test.zip": {
       "status": "pending",
       "stats": {
         "malicious": 0,
@@ -2853,9 +2853,9 @@
         "timeout": 0,
         "total": 0
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RlcmUzMDQ2L19wYXRjaEhhcm1vbnkvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS4zL3BoRHJvaWQtMi4xLjMtbmF0aXZlLnppcA",
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC90ZXN0LXNjZzIwL3MyMy11bHRyYS10d2Vha3MtdjEuOC4zOS1zY2cyMC10ZXN0LnppcA",
       "scanned_at": 0,
-      "checked_at": 1798770477
+      "checked_at": 1798772417
     }
   }
 }

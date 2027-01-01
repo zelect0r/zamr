@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798807612.718094
+    "timestamp": 1798829339.142193
   },
   "modules": [
     {
@@ -14923,10 +14923,19 @@
         "name": "ihateads"
       },
       "readme": "https://raw.githubusercontent.com/ash-iir/ihateads/main/README.md",
-      "version": "v1.0.186",
-      "versionCode": 286,
-      "size": 18429401,
+      "version": "v1.0.187",
+      "versionCode": 287,
+      "size": 18446414,
       "versions": [
+        {
+          "timestamp": 1798820123,
+          "version": "v1.0.187",
+          "versionCode": 287,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.187/ihateads-v1.0.187-universal.zip",
+          "changelog": "- **VPN apps with their own DNS** (#36): with \"Filter DNS inside other VPNs\" on, a VPN app's own DNS no longer goes through IHateAds, which could cause a DNS query loop. The switch covers the system DNS of apps inside the tunnel. A VPN app with its own DNS resolver can now use `127.0.0.1:15353` as its upstream DNS to get filtered answers (these lookups are logged under the VPN app). A short hint under the switch explains this.\n",
+          "size": 18446414,
+          "prerelease": false
+        },
         {
           "timestamp": 1798791927,
           "version": "v1.0.186",
@@ -15818,15 +15827,6 @@
           "changelog": "- **NordVPN sign out removes the key everywhere (`src/nordvpn.rs`, `src/api.rs`)**: **Sign out** now also removes the key from the saved VPN settings, their backup copy and the tunnel file, and turns the VPN off if NordVPN was connected.\n- **Backup warning (WebUI)**: exporting a backup that contains VPN private keys first asks you to confirm and keep the file private.\n- **NordVPN after a restore (WebUI)**: when the NordVPN connection is present but you are not signed in (for example after restoring a backup), it is listed under Profiles, so it can be seen, used or removed.\n- **NordVPN switches away from a dead server (`src/proxy.rs`)**: if the server stops answering for about 3 minutes, IHateAds picks another server in the same country and connects to it. If three servers in a row do not answer, the VPN is turned off so the internet keeps working (unless the kill switch is on), and the card says to check the subscription.\n- **\"Server not responding\" (WebUI)**: when a WireGuard tunnel sends but gets no answer, the VPN status shows **Server not responding** instead of **Connected**.\n",
           "size": 12505494,
           "prerelease": false
-        },
-        {
-          "timestamp": 1798092251,
-          "version": "v1.0.139-canary.1",
-          "versionCode": 101391,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.139-canary.1/ihateads-v1.0.139-canary.1-universal.zip",
-          "changelog": "Release v1.0.139-canary.1\n",
-          "size": 12505501,
-          "prerelease": true
         }
       ],
       "arch": [
@@ -17701,8 +17701,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.50",
-      "versionCode": 10668,
+      "version": "v1.9.51",
+      "versionCode": 10669,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17715,6 +17715,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798823008,
+          "version": "v1.9.51",
+          "versionCode": 10669,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.51\n\nSource: [77136184ed43550f46cb5447941efed98889e0dd](https://github.com/LIghtJUNction/magicnet-android/commit/77136184ed43550f46cb5447941efed98889e0dd)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: e5f48336b34c7b49749d7d0053e66334611265e7\nSource commit: 77136184ed43550f46cb5447941efed98889e0dd\n\n<!-- magicnet-release run=53167273190 artifact=18413204583 snapshot=e5f48336b34c7b49749d7d0053e66334611265e7 -->\n",
+          "size": 3490995,
+          "prerelease": false
+        },
         {
           "timestamp": 1798801335,
           "version": "v1.9.50",
@@ -18568,7 +18577,7 @@
         "type": "GIT",
         "name": "magicnet"
       },
-      "size": 3490992,
+      "size": 3490995,
       "readme": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/README.md",
       "support": "https://github.com/LIghtJUNction/MagicNet/issues",
       "arch": [
@@ -26736,8 +26745,8 @@
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "v1.0.9",
-      "versionCode": 115,
+      "version": "v1.1.0",
+      "versionCode": 122,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "added": 1798626854,
@@ -26758,6 +26767,15 @@
         "name": "nextboard"
       },
       "versions": [
+        {
+          "timestamp": 1798815767,
+          "version": "v1.1.0",
+          "versionCode": 122,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip",
+          "changelog": "### New: Format\n* **Bold, code, lists, links** and more with one tap\n* Writes them the way GitHub, .md files, Telegram, WhatsApp or Discord want\n* Changes only what you selected, or the word at the cursor\n* A second tap takes it off again\n* Works in Termux too\n\nOpen it from the Edit page or the NextBoard menu.\n\n### Also new\n* **Paste as code:** hold a clip\n* **Calmer bar:** Symbols and Fonts moved to the NextBoard menu\n\n### Fixed\n* Short messages were hidden when Gboard's notifications are off\n\n",
+          "size": 534019,
+          "prerelease": false
+        },
         {
           "timestamp": 1798714783,
           "version": "v1.0.9",
@@ -26849,7 +26867,7 @@
           "prerelease": false
         }
       ],
-      "size": 513670,
+      "size": 534019,
       "readme": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/README.md",
       "support": "https://github.com/AlirezaParsi/NextBoard/issues"
     },

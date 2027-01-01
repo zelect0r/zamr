@@ -1,7 +1,16 @@
 {
   "id": "magicnet",
-  "timestamp": 1798801335.0,
+  "timestamp": 1798823008.0,
   "versions": [
+    {
+      "timestamp": 1798823008,
+      "version": "v1.9.51",
+      "versionCode": 10669,
+      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/magicnet_installer.zip",
+      "changelog": "# MagicNet v1.9.51\n\nSource: [77136184ed43550f46cb5447941efed98889e0dd](https://github.com/LIghtJUNction/magicnet-android/commit/77136184ed43550f46cb5447941efed98889e0dd)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: e5f48336b34c7b49749d7d0053e66334611265e7\nSource commit: 77136184ed43550f46cb5447941efed98889e0dd\n\n<!-- magicnet-release run=53167273190 artifact=18413204583 snapshot=e5f48336b34c7b49749d7d0053e66334611265e7 -->\n",
+      "size": 3490995,
+      "prerelease": false
+    },
     {
       "timestamp": 1798801335,
       "version": "v1.9.50",
@@ -849,6 +858,6 @@
       "prerelease": true
     }
   ],
-  "version": "v1.9.50",
-  "versionCode": 10668
+  "version": "v1.9.51",
+  "versionCode": 10669
 }

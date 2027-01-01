@@ -1,7 +1,16 @@
 {
   "id": "nextboard",
-  "timestamp": 1798714783.0,
+  "timestamp": 1798815767.0,
   "versions": [
+    {
+      "timestamp": 1798815767,
+      "version": "v1.1.0",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip",
+      "changelog": "### New: Format\n* **Bold, code, lists, links** and more with one tap\n* Writes them the way GitHub, .md files, Telegram, WhatsApp or Discord want\n* Changes only what you selected, or the word at the cursor\n* A second tap takes it off again\n* Works in Termux too\n\nOpen it from the Edit page or the NextBoard menu.\n\n### Also new\n* **Paste as code:** hold a clip\n* **Calmer bar:** Symbols and Fonts moved to the NextBoard menu\n\n### Fixed\n* Short messages were hidden when Gboard's notifications are off\n\n",
+      "size": 534019,
+      "prerelease": false
+    },
     {
       "timestamp": 1798714783,
       "version": "v1.0.9",
@@ -93,6 +102,6 @@
       "prerelease": false
     }
   ],
-  "version": "v1.0.9",
-  "versionCode": 115
+  "version": "v1.1.0",
+  "versionCode": 122
 }

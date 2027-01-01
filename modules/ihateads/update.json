@@ -3,6 +3,15 @@
   "timestamp": 1798326276.0,
   "versions": [
     {
+      "timestamp": 1798820123,
+      "version": "v1.0.187",
+      "versionCode": 287,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.187/ihateads-v1.0.187-universal.zip",
+      "changelog": "- **VPN apps with their own DNS** (#36): with \"Filter DNS inside other VPNs\" on, a VPN app's own DNS no longer goes through IHateAds, which could cause a DNS query loop. The switch covers the system DNS of apps inside the tunnel. A VPN app with its own DNS resolver can now use `127.0.0.1:15353` as its upstream DNS to get filtered answers (these lookups are logged under the VPN app). A short hint under the switch explains this.\n",
+      "size": 18446414,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798791927,
       "version": "v1.0.186",
       "versionCode": 286,
@@ -893,17 +902,8 @@
       "changelog": "- **NordVPN sign out removes the key everywhere (`src/nordvpn.rs`, `src/api.rs`)**: **Sign out** now also removes the key from the saved VPN settings, their backup copy and the tunnel file, and turns the VPN off if NordVPN was connected.\n- **Backup warning (WebUI)**: exporting a backup that contains VPN private keys first asks you to confirm and keep the file private.\n- **NordVPN after a restore (WebUI)**: when the NordVPN connection is present but you are not signed in (for example after restoring a backup), it is listed under Profiles, so it can be seen, used or removed.\n- **NordVPN switches away from a dead server (`src/proxy.rs`)**: if the server stops answering for about 3 minutes, IHateAds picks another server in the same country and connects to it. If three servers in a row do not answer, the VPN is turned off so the internet keeps working (unless the kill switch is on), and the card says to check the subscription.\n- **\"Server not responding\" (WebUI)**: when a WireGuard tunnel sends but gets no answer, the VPN status shows **Server not responding** instead of **Connected**.\n",
       "size": 12505494,
       "prerelease": false
-    },
-    {
-      "timestamp": 1798092251,
-      "version": "v1.0.139-canary.1",
-      "versionCode": 101391,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.139-canary.1/ihateads-v1.0.139-canary.1-universal.zip",
-      "changelog": "Release v1.0.139-canary.1\n",
-      "size": 12505501,
-      "prerelease": true
     }
   ],
-  "version": "v1.0.186",
-  "versionCode": 286
+  "version": "v1.0.187",
+  "versionCode": 287
 }

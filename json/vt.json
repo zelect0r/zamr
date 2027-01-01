@@ -1,5 +1,5 @@
 {
-  "updated": 1798773807,
+  "updated": 1798792778,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -13,7 +13,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2JpbmRob3N0cy9iaW5kaG9zdHMvcmVsZWFzZXMvZG93bmxvYWQvdjIuMS41L2JpbmRob3N0cy56aXA",
       "scanned_at": 1798419620,
-      "checked_at": 1798699805
+      "checked_at": 1798792779
     },
     "https://github.com/zelect0r/dt2w-fix/releases/download/v1.1/dt2w-fix-v1.1.zip": {
       "status": "clean",
@@ -27,7 +27,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3plbGVjdDByL2R0MnctZml4L3JlbGVhc2VzL2Rvd25sb2FkL3YxLjEvZHQydy1maXgtdjEuMS56aXA",
       "scanned_at": 1798419635,
-      "checked_at": 1798699820
+      "checked_at": 1798792794
     },
     "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip": {
       "status": "clean",
@@ -41,7 +41,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Zya25rcmM0NC9ITUEtT1NTL3JlbGVhc2VzL2Rvd25sb2FkL29zcy0xNzkvSE1BLU9TUy1aWUdJU0stb3NzLTE3OS1yZWxlYXNlLnppcA",
       "scanned_at": 1798419650,
-      "checked_at": 1798699835
+      "checked_at": 1798792809
     },
     "https://github.com/Keinta15/Magisk-iOS-Emoji/releases/download/v26.4/Magisk_iOS_Emoji_26.4.zip": {
       "status": "clean",
@@ -55,7 +55,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0tlaW50YTE1L01hZ2lzay1pT1MtRW1vamkvcmVsZWFzZXMvZG93bmxvYWQvdjI2LjQvTWFnaXNrX2lPU19FbW9qaV8yNi40LnppcA",
       "scanned_at": 1798419681,
-      "checked_at": 1798699866
+      "checked_at": 1798792840
     },
     "https://github.com/chenxiaolong/MSD/releases/download/v2.9/MSD-2.9-release.zip": {
       "status": "clean",
@@ -69,7 +69,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2NoZW54aWFvbG9uZy9NU0QvcmVsZWFzZXMvZG93bmxvYWQvdjIuOS9NU0QtMi45LXJlbGVhc2Uuemlw",
       "scanned_at": 1798419696,
-      "checked_at": 1798699881
+      "checked_at": 1798792855
     },
     "https://github.com/j-hc/revanced-magisk-module/releases/download/20221141/music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "status": "clean",
@@ -83,7 +83,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2otaGMvcmV2YW5jZWQtbWFnaXNrLW1vZHVsZS9yZWxlYXNlcy9kb3dubG9hZC8yMDIyMTE0MS9tdXNpYy1tb3JwaGUtbW9kdWxlLXY5LjM1LjU0LWFybTY0LXY4YS56aXA",
       "scanned_at": 1798419712,
-      "checked_at": 1798699897
+      "checked_at": 1798792871
     },
     "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip": {
       "status": "clean",
@@ -97,7 +97,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0ppbmdNYXRyaXgvTmVvWnlnaXNrL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjQvTmVvWnlnaXNrLXYyLjQtMjg5LXJlbGVhc2Uuemlw",
       "scanned_at": 1798419729,
-      "checked_at": 1798699912
+      "checked_at": 1798792886
     },
     "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.10-inject-s/PlayIntegrityFix_v4.10-inject-s.zip": {
       "status": "clean",
@@ -111,7 +111,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0tPV1g3MTIvUGxheUludGVncml0eUZpeC9yZWxlYXNlcy9kb3dubG9hZC92NC4xMC1pbmplY3Qtcy9QbGF5SW50ZWdyaXR5Rml4X3Y0LjEwLWluamVjdC1zLnppcA",
       "scanned_at": 1798419744,
-      "checked_at": 1798699928
+      "checked_at": 1798792901
     },
     "https://github.com/osm0sis/PlayIntegrityFork/releases/download/v19/PlayIntegrityFork-v19.zip": {
       "status": "clean",
@@ -125,7 +125,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL29zbTBzaXMvUGxheUludGVncml0eUZvcmsvcmVsZWFzZXMvZG93bmxvYWQvdjE5L1BsYXlJbnRlZ3JpdHlGb3JrLXYxOS56aXA",
       "scanned_at": 1798419760,
-      "checked_at": 1798699943
+      "checked_at": 1798792916
     },
     "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip": {
       "status": "clean",
@@ -139,7 +139,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1BlcmZvcm1hbkMvUmVaeWdpc2svcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4wL1JlWnlnaXNrLXYxLjAuMC1yZWxlYXNlLnppcA",
       "scanned_at": 1798419775,
-      "checked_at": 1798699958
+      "checked_at": 1798792932
     },
     "https://github.com/sidex15/susfs4ksu-module/releases/download/v1.5.2%2B_R28/ksu_module_susfs_1.5.2%2B.zip": {
       "status": "clean",
@@ -153,7 +153,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3NpZGV4MTUvc3VzZnM0a3N1LW1vZHVsZS9yZWxlYXNlcy9kb3dubG9hZC92MS41LjIlMkJfUjI4L2tzdV9tb2R1bGVfc3VzZnNfMS41LjIlMkIuemlw",
       "scanned_at": 1798419790,
-      "checked_at": 1798699974
+      "checked_at": 1798792947
     },
     "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip": {
       "status": "clean",
@@ -167,7 +167,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0ppbmdNYXRyaXgvVEVFU2ltdWxhdG9yL3JlbGVhc2VzL2Rvd25sb2FkL2NhbmFyeS03Ny9URUVTaW11bGF0b3ItdjQuMC03Ny04M2Y3NWZjLVJlbGVhc2Uuemlw",
       "scanned_at": 1798419806,
-      "checked_at": 1798699989
+      "checked_at": 1798792962
     },
     "https://github.com/Enginex0/TEESimulator-RS/releases/download/v6.0.1-307/TEESimulator-RS-v6.0.1-307-Release.zip": {
       "status": "clean",
@@ -181,7 +181,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0VuZ2luZXgwL1RFRVNpbXVsYXRvci1SUy9yZWxlYXNlcy9kb3dubG9hZC92Ni4wLjEtMzA3L1RFRVNpbXVsYXRvci1SUy12Ni4wLjEtMzA3LVJlbGVhc2Uuemlw",
       "scanned_at": 1798419821,
-      "checked_at": 1798700005
+      "checked_at": 1798792977
     },
     "https://github.com/Enginex0/tricky-addon-enhanced/releases/download/v5.48.0/TA_enhanced-v5.48.0-release.zip": {
       "status": "clean",
@@ -195,7 +195,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0VuZ2luZXgwL3RyaWNreS1hZGRvbi1lbmhhbmNlZC9yZWxlYXNlcy9kb3dubG9hZC92NS40OC4wL1RBX2VuaGFuY2VkLXY1LjQ4LjAtcmVsZWFzZS56aXA",
       "scanned_at": 1798419836,
-      "checked_at": 1798700020
+      "checked_at": 1798792993
     },
     "https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/download/v5.0-beta.4/TrickyAddonModule-v5.0-beta.4.zip": {
       "status": "clean",
@@ -209,7 +209,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0tPV1g3MTIvVHJpY2t5LUFkZG9uLVVwZGF0ZS1UYXJnZXQtTGlzdC9yZWxlYXNlcy9kb3dubG9hZC92NS4wLWJldGEuNC9Ucmlja3lBZGRvbk1vZHVsZS12NS4wLWJldGEuNC56aXA",
       "scanned_at": 1798419851,
-      "checked_at": 1798700035
+      "checked_at": 1798793008
     },
     "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip": {
       "status": "clean",
@@ -223,7 +223,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0ppbmdNYXRyaXgvVmVjdG9yL3JlbGVhc2VzL2Rvd25sb2FkL2NhbmFyeS0zMTIwL1ZlY3Rvci12Mi4yLTMxMjAtUmVsZWFzZS56aXA",
       "scanned_at": 1798419867,
-      "checked_at": 1798700051
+      "checked_at": 1798793024
     },
     "https://github.com/j-hc/revanced-magisk-module/releases/download/20221141/youtube-morphe-module-v21.35.448-all.zip": {
       "status": "clean",
@@ -237,7 +237,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2otaGMvcmV2YW5jZWQtbWFnaXNrLW1vZHVsZS9yZWxlYXNlcy9kb3dubG9hZC8yMDIyMTE0MS95b3V0dWJlLW1vcnBoZS1tb2R1bGUtdjIxLjM1LjQ0OC1hbGwuemlw",
       "scanned_at": 1798419882,
-      "checked_at": 1798700066
+      "checked_at": 1798793039
     },
     "https://github.com/snake-4/Zygisk-Assistant/releases/download/v2.1.4/Zygisk-Assistant-v2.1.4-1013f8a-release.zip": {
       "status": "clean",
@@ -251,7 +251,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3NuYWtlLTQvWnlnaXNrLUFzc2lzdGFudC9yZWxlYXNlcy9kb3dubG9hZC92Mi4xLjQvWnlnaXNrLUFzc2lzdGFudC12Mi4xLjQtMTAxM2Y4YS1yZWxlYXNlLnppcA",
       "scanned_at": 1798419897,
-      "checked_at": 1798700081
+      "checked_at": 1798793054
     },
     "https://github.com/j-hc/zygisk-detach/releases/download/v1.24.0/zygisk-detach-v1.24.0.zip": {
       "status": "clean",
@@ -265,7 +265,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2otaGMvenlnaXNrLWRldGFjaC9yZWxlYXNlcy9kb3dubG9hZC92MS4yNC4wL3p5Z2lzay1kZXRhY2gtdjEuMjQuMC56aXA",
       "scanned_at": 1798419913,
-      "checked_at": 1798700096
+      "checked_at": 1798793070
     },
     "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip": {
       "status": "clean",
@@ -279,7 +279,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvWnlnaXNrTmV4dC9yZWxlYXNlcy9kb3dubG9hZC92MS41LjMvWnlnaXNrLU5leHQtMS41LjMtODgwLTIyYTFiZjUtcmVsZWFzZS56aXA",
       "scanned_at": 1798419928,
-      "checked_at": 1798700112
+      "checked_at": 1798793085
     },
     "https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip": {
       "status": "clean",
@@ -293,7 +293,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0Ryc2V4by9Gcm9zdHkvcmVsZWFzZXMvZG93bmxvYWQvNC43L0Zyb3N0eS00Ljcuemlw",
       "scanned_at": 1798419944,
-      "checked_at": 1798700127
+      "checked_at": 1798793100
     },
     "https://github.com/symbuzzer/livebootmodule/releases/download/v6.0.1/livebootmodule.zip": {
       "status": "clean",
@@ -307,7 +307,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3N5bWJ1enplci9saXZlYm9vdG1vZHVsZS9yZWxlYXNlcy9kb3dubG9hZC92Ni4wLjEvbGl2ZWJvb3Rtb2R1bGUuemlw",
       "scanned_at": 1795528035,
-      "checked_at": 1798700142
+      "checked_at": 1798793116
     },
     "https://github.com/MeowDump/Integrity-Box/releases/download/v54/v54-Integrity-Box-18-12-2026.zip": {
       "status": "clean",
@@ -321,7 +321,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01lb3dEdW1wL0ludGVncml0eS1Cb3gvcmVsZWFzZXMvZG93bmxvYWQvdjU0L3Y1NC1JbnRlZ3JpdHktQm94LTE4LTEyLTIwMjYuemlw",
       "scanned_at": 1798418737,
-      "checked_at": 1798704297
+      "checked_at": 1798793131
     },
     "https://github.com/beakthoven/TrickyStoreOSS/releases/download/v3.1.0/Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip": {
       "status": "clean",
@@ -335,7 +335,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2JlYWt0aG92ZW4vVHJpY2t5U3RvcmVPU1MvcmVsZWFzZXMvZG93bmxvYWQvdjMuMS4wL1RyaWNreS1TdG9yZS1PU1MtdjMuMS4wLTE3Mi00MTM4M2Y1LVJlbGVhc2Uuemlw",
       "scanned_at": 1798420336,
-      "checked_at": 1798704328
+      "checked_at": 1798793146
     },
     "https://github.com/rexackermann/magisk-cpu-disable-screenoff/releases/download/v3.7/CPU-Screen-Off-v3.7-flashable.zip": {
       "status": "clean",
@@ -349,7 +349,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JleGFja2VybWFubi9tYWdpc2stY3B1LWRpc2FibGUtc2NyZWVub2ZmL3JlbGVhc2VzL2Rvd25sb2FkL3YzLjcvQ1BVLVNjcmVlbi1PZmYtdjMuNy1mbGFzaGFibGUuemlw",
       "scanned_at": 1798420351,
-      "checked_at": 1798704343
+      "checked_at": 1798793161
     },
     "https://github.com/mariayuno/TermuxSu-Magisk/releases/download/v2.7/TermuxSu-v2.7.zip": {
       "status": "clean",
@@ -363,7 +363,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL21hcmlheXVuby9UZXJtdXhTdS1NYWdpc2svcmVsZWFzZXMvZG93bmxvYWQvdjIuNy9UZXJtdXhTdS12Mi43LnppcA",
       "scanned_at": 1798420382,
-      "checked_at": 1798704359
+      "checked_at": 1798793177
     },
     "https://github.com/rexackermann/imgdrive/releases/download/v4.0/imgdrive-v4.0.zip": {
       "status": "clean",
@@ -377,7 +377,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JleGFja2VybWFubi9pbWdkcml2ZS9yZWxlYXNlcy9kb3dubG9hZC92NC4wL2ltZ2RyaXZlLXY0LjAuemlw",
       "scanned_at": 1798420398,
-      "checked_at": 1798704375
+      "checked_at": 1798793192
     },
     "https://github.com/5ec1cff/TrickyStore/releases/download/1.4.1/Tricky-Store-v1.4.1-245-72b2e84-release.zip": {
       "status": "flagged",
@@ -391,7 +391,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tLzVlYzFjZmYvVHJpY2t5U3RvcmUvcmVsZWFzZXMvZG93bmxvYWQvMS40LjEvVHJpY2t5LVN0b3JlLXYxLjQuMS0yNDUtNzJiMmU4NC1yZWxlYXNlLnppcA",
       "scanned_at": 1767581477,
-      "checked_at": 1798704391
+      "checked_at": 1798793207
     },
     "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip": {
       "status": "clean",
@@ -405,7 +405,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3F3cTIzMy9PaE15S2V5bWludC9yZWxlYXNlcy9kb3dubG9hZC8xLjMuMC03NzQyODY1L09oTXlLZXltaW50LXJlbGVhc2UtYXJtNjQtdjhhLTEuMy4wLTc3NDI4NjUuemlw",
       "scanned_at": 1798420429,
-      "checked_at": 1798704406
+      "checked_at": 1798793223
     },
     "https://github.com/RipperHybrid/AshLooper/releases/download/v10.1/AshReXcue_Bootloop_Protector_10.1_201.zip": {
       "status": "clean",
@@ -419,7 +419,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1JpcHBlckh5YnJpZC9Bc2hMb29wZXIvcmVsZWFzZXMvZG93bmxvYWQvdjEwLjEvQXNoUmVYY3VlX0Jvb3Rsb29wX1Byb3RlY3Rvcl8xMC4xXzIwMS56aXA",
       "scanned_at": 1798420506,
-      "checked_at": 1798704421
+      "checked_at": 1798793238
     },
     "https://github.com/zelect0r/ospl-fix/releases/download/v2.1/ospl-fix-v2.1.zip": {
       "status": "clean",
@@ -433,7 +433,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3plbGVjdDByL29zcGwtZml4L3JlbGVhc2VzL2Rvd25sb2FkL3YyLjEvb3NwbC1maXgtdjIuMS56aXA",
       "scanned_at": 1798420537,
-      "checked_at": 1798704436
+      "checked_at": 1798793253
     },
     "https://github.com/zelect0r/mmfu/releases/download/v2.0/mmfu-v2.0.zip": {
       "status": "clean",
@@ -447,7 +447,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3plbGVjdDByL21tZnUvcmVsZWFzZXMvZG93bmxvYWQvdjIuMC9tbWZ1LXYyLjAuemlw",
       "scanned_at": 1798420552,
-      "checked_at": 1798704452
+      "checked_at": 1798793268
     },
     "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.2/NyaZygisk-v2.7.2-508-release.zip": {
       "status": "clean",
@@ -461,7 +461,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0hTU2t5Qm95L055YVp5Z2lzay9yZWxlYXNlcy9kb3dubG9hZC92Mi43LjIvTnlhWnlnaXNrLXYyLjcuMi01MDgtcmVsZWFzZS56aXA",
       "scanned_at": 1798420568,
-      "checked_at": 1798704467
+      "checked_at": 1798793284
     },
     "https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip": {
       "status": "clean",
@@ -475,7 +475,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2RwZWpvaC9zcGVjdGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjAuMC9zcGVjdGVyLXYyLjAuMC56aXA",
       "scanned_at": 1798420584,
-      "checked_at": 1798704482
+      "checked_at": 1798793299
     },
     "https://github.com/pavelc4/auriya/releases/download/v2.3.0/auriya-2.3.0-1108-cfbbf67-release.zip": {
       "status": "clean",
@@ -489,7 +489,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3BhdmVsYzQvYXVyaXlhL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjMuMC9hdXJpeWEtMi4zLjAtMTEwOC1jZmJiZjY3LXJlbGVhc2Uuemlw",
       "scanned_at": 1798420614,
-      "checked_at": 1798704513
+      "checked_at": 1798793314
     },
     "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.27/adblocker-v0.1.27.apk.zip": {
       "status": "clean",
@@ -503,7 +503,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2xpaGVuZ2d1aS9BREJsb2NrZXIvcmVsZWFzZXMvZG93bmxvYWQvdjAuMS4yNy9hZGJsb2NrZXItdjAuMS4yNy5hcGsuemlw",
       "scanned_at": 1798420630,
-      "checked_at": 1798704528
+      "checked_at": 1798793329
     },
     "https://github.com/cyanmint/lkm4ctr/releases/download/4.0.5/lkm4ctr-kernelsu-module.zip": {
       "status": "clean",
@@ -517,7 +517,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2N5YW5taW50L2xrbTRjdHIvcmVsZWFzZXMvZG93bmxvYWQvNC4wLjUvbGttNGN0ci1rZXJuZWxzdS1tb2R1bGUuemlw",
       "scanned_at": 1798420677,
-      "checked_at": 1798704544
+      "checked_at": 1798793360
     },
     "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.23/ReSuSFS.zip": {
       "status": "clean",
@@ -531,7 +531,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FobWVkLWFsbmFzc2lmL1JlU3VTRlMvcmVsZWFzZXMvZG93bmxvYWQvdjI2LjEwLjIzL1JlU3VTRlMuemlw",
       "scanned_at": 1798420693,
-      "checked_at": 1798704559
+      "checked_at": 1798793375
     },
     "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip": {
       "status": "clean",
@@ -545,7 +545,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hamlwL1JLUC1NZnItQXV0by1NYXRjaC9yZWxlYXNlcy9kb3dubG9hZC92MC40LjktY2FuYXJ5LTIzMy9ya3AtbWZyLWF1dG8tY2FuYXJ5LXYwLjQuOS1iOWE0ZGRiLnppcA",
       "scanned_at": 1798420708,
-      "checked_at": 1798704574
+      "checked_at": 1798793391
     },
     "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.7-r3/Shellscaled-1.106.7-r3-arm64.zip": {
       "status": "clean",
@@ -559,7 +559,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0t5dXViaVJhbi9TaGVsbHNjYWxlZC9yZWxlYXNlcy9kb3dubG9hZC92MS4xMDYuNy1yMy9TaGVsbHNjYWxlZC0xLjEwNi43LXIzLWFybTY0LnppcA",
       "scanned_at": 1798420724,
-      "checked_at": 1798704589
+      "checked_at": 1798793406
     },
     "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.7/KernelSU-Tailscaled-v2.0.7.zip": {
       "status": "clean",
@@ -573,7 +573,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1dheW5lU2hhby9LZXJuZWxTVS1UYWlsc2NhbGVkL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjAuNy9LZXJuZWxTVS1UYWlsc2NhbGVkLXYyLjAuNy56aXA",
       "scanned_at": 1798420739,
-      "checked_at": 1798704605
+      "checked_at": 1798793421
     },
     "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip": {
       "status": "clean",
@@ -587,7 +587,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL21obWl0aHUvU21hcnQtQnlwYXNzLUNoYXJnaW5nL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjEuMi9TbWFydC1CeXBhc3MtQ2hhcmdpbmctdjEuMS4yLnppcA",
       "scanned_at": 1798420755,
-      "checked_at": 1798704620
+      "checked_at": 1798793437
     },
     "https://github.com/mzggr0914/sidewire/releases/download/v1.3.0/SideWire-KernelSU-v1.3.0-arm64.zip": {
       "status": "clean",
@@ -601,7 +601,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL216Z2dyMDkxNC9zaWRld2lyZS9yZWxlYXNlcy9kb3dubG9hZC92MS4zLjAvU2lkZVdpcmUtS2VybmVsU1UtdjEuMy4wLWFybTY0LnppcA",
       "scanned_at": 1798420786,
-      "checked_at": 1798704635
+      "checked_at": 1798793452
     },
     "https://github.com/PEMessage/tailscale-bindhosts/releases/download/v1.0.0/tailscale-bindhosts-1-v1.0.0.zip": {
       "status": "clean",
@@ -615,7 +615,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1BFTWVzc2FnZS90YWlsc2NhbGUtYmluZGhvc3RzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMC90YWlsc2NhbGUtYmluZGhvc3RzLTEtdjEuMC4wLnppcA",
       "scanned_at": 1798420801,
-      "checked_at": 1798704650
+      "checked_at": 1798793467
     },
     "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.3.1/magic_mount_rs-4.3.1-1017-universal.zip": {
       "status": "clean",
@@ -629,7 +629,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1Rvb2xzLWN4LWFwcC9tZXRhLW1hZ2ljX21vdW50LXJzL3JlbGVhc2VzL2Rvd25sb2FkL3Y0LjMuMS9tYWdpY19tb3VudF9ycy00LjMuMS0xMDE3LXVuaXZlcnNhbC56aXA",
       "scanned_at": 1798420864,
-      "checked_at": 1798704666
+      "checked_at": 1798793483
     },
     "https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.1.2/OPCamera-v1.1.2-6-6T.zip": {
       "status": "clean",
@@ -643,7 +643,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2p1bGlhemVyby9PUENhbWVyYS02LTZ0L3JlbGVhc2VzL2Rvd25sb2FkL3YxLjEuMi9PUENhbWVyYS12MS4xLjItNi02VC56aXA",
       "scanned_at": 1798420879,
-      "checked_at": 1798704681
+      "checked_at": 1798793498
     },
     "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip": {
       "status": "clean",
@@ -657,7 +657,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RyLVRTTkcvYWx0ZGIvcmVsZWFzZXMvZG93bmxvYWQvMC40LjAvYWx0ZGItdjAuNC4wLWFybTY0LnppcA",
       "scanned_at": 1798420895,
-      "checked_at": 1798704696
+      "checked_at": 1798793514
     },
     "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip": {
       "status": "clean",
@@ -671,7 +671,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0luZmluaXRpMTUxL2FjYy13aXRoLXdlYnVpL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjcuMC9hY2Mtd2l0aC13ZWJ1aV92MS43LjBfMTA3MDAuemlw",
       "scanned_at": 1798420911,
-      "checked_at": 1798704712
+      "checked_at": 1798793529
     },
     "https://github.com/ferrdishx/gms-optimizer-reborn/releases/download/1.0.2/gms-optimizer-reborn-1.0.2.zip": {
       "status": "clean",
@@ -685,7 +685,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2ZlcnJkaXNoeC9nbXMtb3B0aW1pemVyLXJlYm9ybi9yZWxlYXNlcy9kb3dubG9hZC8xLjAuMi9nbXMtb3B0aW1pemVyLXJlYm9ybi0xLjAuMi56aXA",
       "scanned_at": 1798420926,
-      "checked_at": 1798704727
+      "checked_at": 1798793544
     },
     "https://github.com/ferrdishx/LMK-Controller/releases/download/v1.5.0/LMK_Controller-v1.5.0.zip": {
       "status": "clean",
@@ -699,7 +699,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2ZlcnJkaXNoeC9MTUstQ29udHJvbGxlci9yZWxlYXNlcy9kb3dubG9hZC92MS41LjAvTE1LX0NvbnRyb2xsZXItdjEuNS4wLnppcA",
       "scanned_at": 1798420942,
-      "checked_at": 1798704742
+      "checked_at": 1798793560
     },
     "https://github.com/mchipta/HyperOS-Torch-Hold/releases/download/v1.2/HyperOS-Torch-Hold-1.2.zip": {
       "status": "clean",
@@ -713,7 +713,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL21jaGlwdGEvSHlwZXJPUy1Ub3JjaC1Ib2xkL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjIvSHlwZXJPUy1Ub3JjaC1Ib2xkLTEuMi56aXA",
       "scanned_at": 1798420957,
-      "checked_at": 1798704758
+      "checked_at": 1798793575
     },
     "https://github.com/ukriu/HyperUnlocked/releases/download/v2.4.0/HyperUnlocked.zip": {
       "status": "clean",
@@ -727,7 +727,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3Vrcml1L0h5cGVyVW5sb2NrZWQvcmVsZWFzZXMvZG93bmxvYWQvdjIuNC4wL0h5cGVyVW5sb2NrZWQuemlw",
       "scanned_at": 1798420973,
-      "checked_at": 1798704773
+      "checked_at": 1798793590
     },
     "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip": {
       "status": "clean",
@@ -741,7 +741,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0FsaXJlemFQYXJzaS9DT1BHL3JlbGVhc2VzL2Rvd25sb2FkL3Y3LjkuNy9DT1BHLXY3LjkuNy56aXA",
       "scanned_at": 1798421005,
-      "checked_at": 1798704788
+      "checked_at": 1798793606
     },
     "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/releases/download/v8.152-35f37db/YetAnotherBootloopProtector-152-v8.152-35f37db.zip": {
       "status": "clean",
@@ -755,7 +755,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01hZ2lzay1Nb2R1bGVzLUFsdC1SZXBvL1lldEFub3RoZXJCb290bG9vcFByb3RlY3Rvci9yZWxlYXNlcy9kb3dubG9hZC92OC4xNTItMzVmMzdkYi9ZZXRBbm90aGVyQm9vdGxvb3BQcm90ZWN0b3ItMTUyLXY4LjE1Mi0zNWYzN2RiLnppcA",
       "scanned_at": 1798421020,
-      "checked_at": 1798704803
+      "checked_at": 1798793621
     },
     "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.92/android-luks-mounter-v1.5.92.zip": {
       "status": "clean",
@@ -1133,7 +1133,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3l1ZGhhcm4vSHlwZXJDb29sL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjYuMi9IeXBlckNvb2xfdjIuNi4yLnppcA",
       "scanned_at": 1798597117,
-      "checked_at": 1798700158
+      "checked_at": 1798793345
     },
     "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.78/ssmcp-magisk-arm64.zip": {
       "status": "clean",
@@ -2645,7 +2645,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0h5YnJpZC1Nb3VudC9tZXRhLWh5YnJpZF9tb3VudC9yZWxlYXNlcy9kb3dubG9hZC92Ni4zLjAvSHlicmlkLU1vdW50LTYuMy4wLTIyMDkuemlw",
       "scanned_at": 1798699851,
-      "checked_at": 1798704282
+      "checked_at": 1798792824
     },
     "https://github.com/LSPosed/LSPosed/releases/download/ci-7998/LSPosed-v2.2.3-7998-release-log.zip": {
       "status": "clean",
@@ -2659,7 +2659,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS03OTk4L0xTUG9zZWQtdjIuMi4zLTc5OTgtcmVsZWFzZS1sb2cuemlw",
       "scanned_at": 1798700173,
-      "checked_at": 1798704819
+      "checked_at": 1798793636
     },
     "https://github.com/MeowDump/MeowZygisk/releases/download/v6/v6-MeowZygisk.zip": {
       "status": "clean",
@@ -2844,18 +2844,18 @@
       "checked_at": 1798772432
     },
     "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-scg20/s23-ultra-tweaks-v1.8.39-scg20-test.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC90ZXN0LXNjZzIwL3MyMy11bHRyYS10d2Vha3MtdjEuOC4zOS1zY2cyMC10ZXN0LnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798772417
+      "scanned_at": 1798772416,
+      "checked_at": 1798793651
     }
   }
 }

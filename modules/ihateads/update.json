@@ -3,6 +3,33 @@
   "timestamp": 1798326276.0,
   "versions": [
     {
+      "timestamp": 1798791927,
+      "version": "v1.0.186",
+      "versionCode": 286,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.186/ihateads-v1.0.186-universal.zip",
+      "changelog": "- **Strict Private DNS inside other VPNs** (#35): with a custom Private DNS hostname, DNS-over-TLS inside another VPN is no longer rejected. A test with a real VPN tunnel showed Android does not reliably fall back to plain DNS there, so apps inside the tunnel would lose DNS. Port-53 DNS inside tunnels is still filtered with \"Filter DNS inside other VPNs\" on, and QUIC handling is unchanged.\n",
+      "size": 18429401,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798790788,
+      "version": "v1.0.185",
+      "versionCode": 10185,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.185/ihateads-v1.0.185-universal.zip",
+      "changelog": "- **Private DNS modes** (#35): the numeric Private DNS values used on older Android versions are now recognised too, so strict-mode handling also applies there.\n",
+      "size": 18430193,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798790034,
+      "version": "v1.0.184",
+      "versionCode": 10184,
+      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.184/ihateads-v1.0.184-universal.zip",
+      "changelog": "- **Filtering inside other VPNs** (#35): with \"Filter DNS inside other VPNs\" on, QUIC traffic of other apps inside another VPN now falls back to TCP (where it can be filtered), and DNS-over-TLS inside another VPN is filtered too when Private DNS is set to a custom hostname (strict mode). The phone's own Private DNS on the normal network is unchanged.\n",
+      "size": 18430942,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798748867,
       "version": "v1.0.183",
       "versionCode": 283,
@@ -875,35 +902,8 @@
       "changelog": "Release v1.0.139-canary.1\n",
       "size": 12505501,
       "prerelease": true
-    },
-    {
-      "timestamp": 1798039000,
-      "version": "v1.0.138",
-      "versionCode": 10138,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138/ihateads-v1.0.138-universal.zip",
-      "changelog": "- **NordVPN sign-in (`src/nordvpn.rs`, WebUI)**: VPN → Profiles has a **NordVPN** card. Sign in once with an access token (the card opens the token page). After that, pick a country or the fastest server and tap **Connect**; each connect picks the least busy server. While connected, the card shows the country, server and IP, with **Switch server** and **Disconnect**. The token is never saved, only the WireGuard key, and **Sign out** removes it.\n",
-      "size": 12473231,
-      "prerelease": false
-    },
-    {
-      "timestamp": 1798038677,
-      "version": "v1.0.138-canary.6",
-      "versionCode": 101386,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.6/ihateads-v1.0.138-canary.6-universal.zip",
-      "changelog": "Release v1.0.138-canary.6\n",
-      "size": 12473239,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1798033487,
-      "version": "v1.0.138-canary.5",
-      "versionCode": 101385,
-      "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.5/ihateads-v1.0.138-canary.5-universal.zip",
-      "changelog": "Release v1.0.138-canary.5\n",
-      "size": 12473146,
-      "prerelease": true
     }
   ],
-  "version": "v1.0.183",
-  "versionCode": 283
+  "version": "v1.0.186",
+  "versionCode": 286
 }

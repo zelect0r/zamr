@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798773744.2524908
+    "timestamp": 1798792715.8001845
   },
   "modules": [
     {
@@ -14914,10 +14914,37 @@
         "name": "ihateads"
       },
       "readme": "https://raw.githubusercontent.com/ash-iir/ihateads/main/README.md",
-      "version": "v1.0.183",
-      "versionCode": 283,
-      "size": 18431571,
+      "version": "v1.0.186",
+      "versionCode": 286,
+      "size": 18429401,
       "versions": [
+        {
+          "timestamp": 1798791927,
+          "version": "v1.0.186",
+          "versionCode": 286,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.186/ihateads-v1.0.186-universal.zip",
+          "changelog": "- **Strict Private DNS inside other VPNs** (#35): with a custom Private DNS hostname, DNS-over-TLS inside another VPN is no longer rejected. A test with a real VPN tunnel showed Android does not reliably fall back to plain DNS there, so apps inside the tunnel would lose DNS. Port-53 DNS inside tunnels is still filtered with \"Filter DNS inside other VPNs\" on, and QUIC handling is unchanged.\n",
+          "size": 18429401,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798790788,
+          "version": "v1.0.185",
+          "versionCode": 10185,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.185/ihateads-v1.0.185-universal.zip",
+          "changelog": "- **Private DNS modes** (#35): the numeric Private DNS values used on older Android versions are now recognised too, so strict-mode handling also applies there.\n",
+          "size": 18430193,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798790034,
+          "version": "v1.0.184",
+          "versionCode": 10184,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.184/ihateads-v1.0.184-universal.zip",
+          "changelog": "- **Filtering inside other VPNs** (#35): with \"Filter DNS inside other VPNs\" on, QUIC traffic of other apps inside another VPN now falls back to TCP (where it can be filtered), and DNS-over-TLS inside another VPN is filtered too when Private DNS is set to a custom hostname (strict mode). The phone's own Private DNS on the normal network is unchanged.\n",
+          "size": 18430942,
+          "prerelease": false
+        },
         {
           "timestamp": 1798748867,
           "version": "v1.0.183",
@@ -15790,33 +15817,6 @@
           "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.139-canary.1/ihateads-v1.0.139-canary.1-universal.zip",
           "changelog": "Release v1.0.139-canary.1\n",
           "size": 12505501,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1798039000,
-          "version": "v1.0.138",
-          "versionCode": 10138,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138/ihateads-v1.0.138-universal.zip",
-          "changelog": "- **NordVPN sign-in (`src/nordvpn.rs`, WebUI)**: VPN → Profiles has a **NordVPN** card. Sign in once with an access token (the card opens the token page). After that, pick a country or the fastest server and tap **Connect**; each connect picks the least busy server. While connected, the card shows the country, server and IP, with **Switch server** and **Disconnect**. The token is never saved, only the WireGuard key, and **Sign out** removes it.\n",
-          "size": 12473231,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1798038677,
-          "version": "v1.0.138-canary.6",
-          "versionCode": 101386,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.6/ihateads-v1.0.138-canary.6-universal.zip",
-          "changelog": "Release v1.0.138-canary.6\n",
-          "size": 12473239,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1798033487,
-          "version": "v1.0.138-canary.5",
-          "versionCode": 101385,
-          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.138-canary.5/ihateads-v1.0.138-canary.5-universal.zip",
-          "changelog": "Release v1.0.138-canary.5\n",
-          "size": 12473146,
           "prerelease": true
         }
       ],
@@ -17692,8 +17692,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.48",
-      "versionCode": 10666,
+      "version": "v1.9.49",
+      "versionCode": 10667,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17706,6 +17706,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798779835,
+          "version": "v1.9.49",
+          "versionCode": 10667,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.49/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.49\n\nSource: [1ca799f969c5452c9deeda0f67ca292acce77b76](https://github.com/LIghtJUNction/magicnet-android/commit/1ca799f969c5452c9deeda0f67ca292acce77b76)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 95c3f0cb645a51b87a8dbec86271286de8ff865e\nSource commit: 1ca799f969c5452c9deeda0f67ca292acce77b76\n\n<!-- magicnet-release run=53089615270 artifact=18383025874 snapshot=95c3f0cb645a51b87a8dbec86271286de8ff865e -->\n",
+          "size": 3490994,
+          "prerelease": false
+        },
         {
           "timestamp": 1798758515,
           "version": "v1.9.48",
@@ -18541,7 +18550,7 @@
         "type": "GIT",
         "name": "magicnet"
       },
-      "size": 3490992,
+      "size": 3490994,
       "readme": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/README.md",
       "support": "https://github.com/LIghtJUNction/MagicNet/issues",
       "arch": [
@@ -24456,8 +24465,8 @@
     {
       "id": "zloader_core",
       "name": "z-loader",
-      "version": "v0.6.4-129-d53c7-release",
-      "versionCode": 604,
+      "version": "v0.6.5-139-b4038-release",
+      "versionCode": 651394038,
       "author": "wangxin3531",
       "description": "eBPF-based Zygote process injection framework (no ZygiskNext/ReZygisk required)",
       "added": 1798626854,
@@ -24479,44 +24488,16 @@
       },
       "versions": [
         {
-          "timestamp": 1798482740,
-          "version": "v0.6.4-129-d53c7-release",
-          "versionCode": 604,
-          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.4-129-d53c7-release/ZLoader-Vega-v0.6.4-129-d53c7-release.zip",
-          "changelog": "## ZLoader-Vega v0.6.4-129-d53c7-release\n\n> **⚠️ 使用建议**：从 `v0.6.4-129` 开始，建议在 Root 管理器（KernelSU / SukiSU / FinaSU 等）中关闭自带的「默认卸载模块（Umount Modules）」功能，改由 ZLoader 全权接管全局卸载；可避免双重卸载引发的时序冲突与不必要异常，卸载策略在 ZLoader WebUI「工具 → 卸载配置」中统一管理。\n>\n> **⚠️ Recommendation**: Starting from `v0.6.4-129`, disable the built-in \"Umount Modules\" option in your Root Manager (KernelSU / SukiSU / FinaSU, etc.) and let ZLoader take full control of global umounting; this avoids double-umount timing conflicts and unexpected errors. Manage the policy in ZLoader WebUI (*Tools → Umount Configuration*).\n\n### 中文版 Release Notes\n\n#### ⚠️ 使用建议\n- **从本版本开始，建议关闭 Root 管理器（KSU / SukiSU / FinaSU）自带的「默认卸载模块」开关**，交由 ZLoader 统一接管卸载与环境隔离，减少双重卸载冲突。\n\n#### ✨ 核心优化\n1. **隐蔽性与去特征化加固**\n   - **受控载荷目录**：`/dev` 载荷目录迁至 `/dev/.zloader/lsposed`（统一 `0711`、`1000:0`、`u:object_r:system_file:s0`），普通 App 无法遍历目录，同时继续保持 **0 `sepolicy.rule`**。\n   - **Unix 套接字去特征**：scope 同步、companion broker 及 legacy 回退套接字统一改绑至中性路径 `/dev/.d/s`、`/dev/.d/b`、`/dev/.d/c`，消除 `/proc/net/unix` 中的 `zloader` / `lsposed` / `scope.sock` / `companion` / `/data/adb` 明文特征（保留兼容符号链接）。\n   - **隔离进程零接触**：新增 `isolatedProcess` / `app_zygote`（UID 90000–99999）前置过滤，在 `mmap`/`memfd`/`ptrace` 之前直接放行；native exec 的 ZN 模块改由 `memfd` + `ZLB_BOOT_CFG` 预初始化注入。\n2. **零空转事件驱动与跨内核兼容**\n   - 移除 debugfs 15 秒周期 sleep 轮询，全面切换为事件驱动巡检（zygote 启动 / 注入 / `RequireUmount` / 软重载触发）+ `epoll` / `inotify` 监听，空闲待机零周期唤醒。\n   - 新增 `probe_runtime_env` 跨内核分级（GKI 5.x / 6.x / fallback）与 `audit_sepolicy_clean` 自检。\n3. **运维与诊断能力增强**\n   - 新增 50 条容量实时事件环（`recent_events.jsonl`），覆盖注入、隔离、debugfs 清理与熔断记录。\n   - 新增 CLI/WebUI 能力：Scope Dry-Run 模拟判定（`--dry-run <uid> <pkg>`）、单模块热启停、一键清理 debugfs、一键清熔断、单文件 JSON 配置备份与原子恢复。\n4. **WebUI 全面重构**\n   - 新增 **Fluent / Glasmio / Material / MIUIX** 四套结构级主题，支持四语言同步。\n   - 新增可展开的「健康体检中心」、全屏实时事件流（支持五类筛选）、卸载配置合并卡，以及 KSU / SukiSU / FinaSU 卸载全权接管引导提示。\n\n#### 🐛 关键修复\n1. **寄生管理器与掉权访问修复**：将 `/dev/.zloader` 与 `/dev/.zloader/lsposed` 权限统一修正为 `0711` 并补齐父目录 `system_file` 标签，配合 `FLAG_CACHE_READY` 缓存，彻底解决 `com.android.shell`（UID 2000）及掉权后作用域 App 无法穿越读取载荷、冷重启寄生管理器打不开的问题。\n2. **`boot_guard` 误杀与启动健壮性**：修复开机完成后 `boot_guard.cnt` 未清零导致的误触发问题（支持原子清零）；`env_probe.json` 改为原子落盘，对探测与镜像阶段非零返回显式容错，确保 `--supervise` 稳定拉起。\n3. **Scene 后挂 debugfs/tracefs 竞争修复**：在 `RequireUmount` 入口联动隔离非标 `/dev/*` debugfs/tracefs（先 `MS_PRIVATE` 再 `MNT_DETACH`），解决后挂模块导致的时序漏网问题。\n4. **全局卸载排除名单净化**：彻底解耦 `umount_scope.list` 与 `umount_exclude.list`，切换卸载模式或保存作用域不再误写入排除名单，并新增「清空排除名单」一键热重载。\n5. **私有 ELF 加载稳定性收口**：在保留受控路径与 native ZN `memfd` 注入的同时，恢复符号解析（`dlvsym`/`dlsym`）与系统 linker 安全回退链路，消除 `MissingSymbol` 回归，确保需要 Zygisk 支持的模块稳定激活。\n6. **WebUI 实机缺陷修复**：修复 Glasmio 下拉菜单穿模、风格描述截断、健康自检模块计数异常、作用域页全局卸载三态徽章不同步，以及兼容层诊断事件行文字截断问题。\n\n---\n\n### English Release Notes\n\n#### ⚠️ Recommendation\n- **Starting from `v0.6.4-129`, it is recommended to disable the built-in \"Umount Modules\" option in your Root Manager (KernelSU / SukiSU / FinaSU, etc.)** and let ZLoader take full control of global umounting. This avoids double-umount timing conflicts and allows unified management via ZLoader WebUI (*Tools → Umount Configuration*).\n\n#### ✨ Key Improvements\n1. **Stealth & Artifact Hardening**\n   - **Controlled Payload Directory**: Relocated `/dev` payload directory to `/dev/.zloader/lsposed` (unified `0711`, `1000:0`, `u:object_r:system_file:s0`), blocking directory listing by untrusted apps while maintaining **0 `sepolicy.rule`**.\n   - **Anonymized Unix Sockets**: Rebound scope sync, companion broker, and legacy fallback sockets to neutral paths (`/dev/.d/s`, `/dev/.d/b`, `/dev/.d/c`), eliminating `zloader`, `lsposed`, `scope.sock`, `companion`, and `/data/adb` plaintext strings from `/proc/net/unix` (compatibility symlink preserved).\n   - **Zero-Touch Isolated Processes**: Added early filtering for `isolatedProcess` / `app_zygote` (UID 90000–99999) prior to `mmap`/`memfd`/`ptrace`; native-exec ZN modules now inject via `memfd` + `ZLB_BOOT_CFG` pre-init.\n2. **Zero-Polling Event-Driven Architecture & Cross-Kernel Support**\n   - Removed the 15-second periodic sleep polling for debugfs, switching fully to event-driven checks (zygote startup / injection / `RequireUmount` / soft reload) + `epoll` / `inotify` with zero idle wakeups.\n   - Added `probe_runtime_env` cross-kernel tiering (GKI 5.x / 6.x / fallback) and `audit_sepolicy_clean` self-audit.\n3. **Operations & Diagnostics**\n   - Added a 50-entry real-time event ring buffer (`recent_events.jsonl`) covering injection, quarantine, debugfs cleanup, and circuit-breaker events.\n   - Added CLI/WebUI tools: Scope Dry-Run (`--dry-run <uid> <pkg>`), per-module hot toggle, one-tap debugfs cleanup, circuit-breaker reset, and single-file JSON config backup/atomic restore.\n4. **WebUI Overhaul**\n   - Added 4 structural themes (**Fluent / Glasmio / Material / MIUIX**) with 4-language parity.\n   - Added expandable Health Check Center, full-screen live event stream with 5-category filters, unified Umount Configuration card, and Root Manager umount takeover guidance.\n\n#### 🐛 Bug Fixes\n1. **Parasitic Manager & Dropped-Privilege Access**: Fixed `/dev/.zloader` and `/dev/.zloader/lsposed` permissions to `0711` with `system_file` context on the parent directory (paired with `FLAG_CACHE_READY`), resolving failures where `com.android.shell` (UID 2000) and scoped apps couldn't traverse payload paths after cold reboot.\n2. **`boot_guard` False Triggers & Boot Robustness**: Fixed `boot_guard.cnt` not resetting after boot completion (now atomic reset); `env_probe.json` writes atomically, and non-zero exits in probe/mirror stages are gracefully handled so `--supervise` always starts.\n3. **Late-Mounted debugfs/tracefs Race**: Coupled non-standard `/dev/*` debugfs/tracefs isolation (`MS_PRIVATE` then `MNT_DETACH`) into `RequireUmount` to catch late mounts from third-party modules like Scene.\n4. **Umount Exclude List Isolation**: Decoupled `umount_scope.list` from `umount_exclude.list` so switching modes or saving scopes never pollutes the exclude list, plus one-tap exclude list clear with hot reload.\n5. **Private ELF Loader Stability**: Restored safe `dlvsym`/`dlsym` symbol resolution and system linker fallback alongside controlled paths and `memfd` ZN injection, eliminating `MissingSymbol` regressions so Zygisk-dependent modules load reliably.\n6. **WebUI Fixes**: Resolved Glasmio dropdown bleed-through, truncated theme descriptions, health-check module count mismatch, out-of-sync global umount badge on the Scope page, and truncated compat diagnostic rows.\n\n---\n",
-          "size": 2212431,
-          "prerelease": false,
-          "sha256": "748d72bfd0c6d377b2d046970911ecb75aeea751abfb08c3fdd388a02e42a4bb"
-        },
-        {
-          "timestamp": 1798196548,
-          "version": "v0.6.3-119-e7a9f-release",
-          "versionCode": 6311979,
-          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.3-119-e7a9f-release/ZLoader-Vega-v0.6.3-119-e7a9f-release.zip",
-          "changelog": "## ZLoader-Vega v0.6.3-119-e7a9f-release\n\n**versionCode**: `603` | **License**: `MITNC (MIT + Not Claude)`\n\n### 核心更新\n- **非标 `debugfs` 传播组自动隔离与自检**：启动及每 15 秒周期自动巡检 `init` 与 `zygote` 挂载命名空间，对 `/dev/**` 下的非标 `debugfs` 执行纯 libc `MS_PRIVATE` 隔离，消除 `NativeTest peer group gap (Missing master ID)` 告警；同步在 `--self-audit` 与 WebUI 诊断卡提供 `peer_group_mid` 定位与建议。\n- **Zygisk API 洁净室深度补齐**：\n  - 完整实现 `exemptFd` 生命周期管理，specialize 窗口结束后自动清空登记表，杜绝跨进程 fd 复用误放行。\n  - 加固 `hookJniNativeMethods` 签名与指针边界校验，修复 release 下潜在引用 UB，失败时结构化记录事件不崩宿主。\n- **PLT/GOT 单页最小权限改写**：仅对命中 GOT 槽位所在单页临时提权，写入并刷新 AArch64 缓存后严格还原原始页权限（RELRO 保持 `r--p`），模块回滚/卸载时自动复原调用链。\n- **`linker64` 三级自适应降级**：按 `Feature → PathFallback → SafeDegrade` 自动适配跨版本及国产 ROM，异常降级写入结构化诊断事件。\n- **WebUI 与日志收敛**：单文件离线玻璃拟态 WebUI，新增四语言协议展示与 `peer_group_mid` 诊断提示；全量日志统一按 `≤256KB` / `≤120 行` 轮转。\n- **协议切换**：自研核心正式切换为单一 **`MITNC (MIT + Not Claude)`** 协议；`third_party/aya` 保持独立第三方隔离。\n\n### 底层红线与实机验收\n- `PT_TLS=0` | `16 KB` 页对齐（`0x4000`） | AArch64 `BTI` | `0 libc++` | `0` 活跃 `sepolicy.rule`\n- RMX5060 / Android 16 / FinaSU 实机验证：蜜罐检测 `v2.4.8` 全域 `0/100`，Duck Detector `0 危险 / 0 警告 / 22 就绪`，LSPosed + Scene 调度共存稳定。\n\n### 校验信息（SHA-256）\n- `ZLoader-Vega-v0.6.3-119-e7a9f-release.zip`: `09943f298076a49a03d5cdd6a6100ae532e534f6c48b3f9f5e46eb64c36253f2`\n- `ZLoader-Vega-source-v0.6.3-119-e7a9f-release.zip`: `80c2730f79353eb214960a43020e7f07dfdd10d9abd61f96ae86a49887b3c46e`\n",
-          "size": 2164674,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1798028128,
-          "version": "v0.6.2-114-fe513-release",
-          "versionCode": 62114513,
-          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.2-114-fe513-release/ZLoader-Vega-v0.6.2-114-fe513-release.zip",
-          "changelog": "## ZLoader-Vega v0.6.2-114-fe513-release\n\n### 主要更新\n\n- 修复远端注入调用与主伴随通道无超时导致的进程卡死/黑屏死锁：`handlers.rs` 的 `zlb_tp_specialize` 与 `companion/broker.rs` 的 `REQ_PRIMARY_COMPANION` 增加超时；异常路径恢复寄存器、`detach_once` 并补发 `SIGCONT`。\n- 软重启升级：`soft_reboot_prep.sh` 修正 `lspd` 与 `zloader` 的启动时序竞态，优先探测并委派 `/data/adb/ksud soft-reboot`。\n- 作用域监听：`on_scope_change.sh` 忽略 SQLite 临时文件事件（`-shm`/`-journal`），防抖收敛到 1 秒。\n- 覆盖安装保留历史配置：`customize.sh` 升级迁移对齐 12 项旧配置与默认种子。\n- WebUI 大版本重构：单文件 116.1 KB，四语言 183 键，按压/震动反馈、防连点锁、三态 Toast、窄屏适配。\n- 注入引擎 / 私有 ELF 加载 / umount 链路强化；新增 `scope_guard`、`ksu_bridge`、`self_audit`、`ns_cache`、`elf_ext` 模块与 3000 ms 硬超时原语。\n- 新增冷启动 `zygote64` 低位 PID 只读快照与 WebUI 软重启引擎实时探测。\n- 打包审计断言 672 条、Release 单测 416、宿主测试 97、升级保留测试 42 通过；`cargo check --workspace` 零警告。\n\n### Highlights\n\n- Fixed hangs/deadlocks from unbounded waits in remote injection and the primary companion channel; added timeouts with register restore, `detach_once` and `SIGCONT` on error paths.\n- Soft-reboot ordering/race fixes and delegation to native `/data/adb/ksud soft-reboot`.\n- Scope watcher now ignores SQLite temp files (`-shm`/`-journal`) and debounces to 1 s.\n- Overwrite install preserves historical config (12 legacy config keys + default seeds).\n- WebUI rebuilt: single-file 116.1 KB, 4 languages x 183 keys, press/haptic feedback, anti-double-tap lock, tri-state Toast, narrow-screen support.\n- Hardened injection, private ELF loading and umount paths; new `scope_guard`/`ksu_bridge`/`self_audit`/`ns_cache`/`elf_ext` modules and 3000 ms hard-timeout primitives.\n- New cold-boot low-PID zygote64 snapshot and live soft-reboot engine detection in WebUI.\n\n### 协议\n\n- 沿用原 LICENSE（GPL-3.0），本次未更改协议。\n",
-          "size": 2130509,
-          "prerelease": false
-        },
-        {
-          "timestamp": 1797908506,
-          "version": "v0.6.1-100-4d910-release",
-          "versionCode": 611004910,
-          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.1-100-4d910-release/ZLoader-Vega-v0.6.1-100-4d910-release.zip",
-          "changelog": "## ZLoader-Vega v0.6.1-100-4d910-release\n\n### 主要更新\n\n- 修复部分 Root 管理器在安装后移除 customize.sh 时，运行期完整性检查误报并触发保护退出的问题。\n- 将校验清单分为 20 项运行期常驻文件与 3 项安装期文件；成功安装后清理旧的完整性与启动保护残留标记。\n- 源码相对 v0.6.0 还包含 Zygisk 兼容层拆分、WebUI 和构建工具调整，详情以源码及变更记录为准。\n\n安装包包含 ARM64 主程序和 ARM64/ARM32 库，不含 x86_64 主程序。\n\n构建回执报告 498 项单测、629 项打包断言及 42 项安装器测试通过；本次版本尚未完成真机回归。源码快照无原始 Git 提交号，二进制与源码的对应关系依据构建回执，无法仅凭压缩包独立证明。\n\n### Highlights\n\n- Fix a runtime integrity false positive when a root manager removes customize.sh after installation.\n- Separate checks into 20 persistent runtime files and 3 installer files, and clear stale integrity and boot-protection flags after a successful installation.\n- The source snapshot also contains compatibility-layer, WebUI, and build-tool changes relative to v0.6.0; consult the source and changelog for details.\n\nThis package contains an ARM64 executable and ARM64/ARM32 libraries; it does not contain an x86_64 executable.\n\nThe supplied build receipt reports 498 passing unit tests, 629 packaging assertions, and 42 installer test cases. Device regression has not been performed for this build. The source snapshot has no original Git commit ID; its relationship to the binary is based on the supplied build receipt and cannot be independently established from the archives alone.\n\n### 协议\n\n- 沿用原 LICENSE（GPL-3.0），本次未更改协议。\n",
-          "size": 2065892,
+          "timestamp": 1798786834,
+          "version": "v0.6.5-139-b4038-release",
+          "versionCode": 651394038,
+          "zipUrl": "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.5-139-b4038-release/ZLoader-Vega-source-v0.6.5-139-b4038-release.zip",
+          "changelog": "# ZLoader-Vega v0.6.5-139-b4038-release\n\n> `v0.6.5` 系列最终定稿封版（`versionCode=605`），基于 MITNC 协议发布。\n\n## 核心更新\n\n- **ARM64 PAC / 39-bit VA 深度适配**：动态解析 `SpecializeCommon` 入口序言并统一以 `entry_sp` 签名跳板，根治高通 5.15 内核等硬件 PAC 全开环境下的冷开机 `SIGILL` 崩溃。\n- **安装期硬件画像**：刷入时自动探测 SoC 平台、CPU PAC/BTI 标志与实测用户态 VA 位宽，写入 `boot_plan.conf`。\n- **USAP 预派生池默认放行**：从默认副 Zygote 黑名单移除 `usap64` / `usap32`，覆盖升级时自动清理旧条目，保留用户自定义配置。\n- **最小 SELinux 白名单**：`sepolicy.rule` 仅保留唯一有效规则 `allow system_server system_server process execmem`，保障 LSPosed 与 HMA-WEB 等原生模块开箱激活，绝不写入第三方模块目录。\n- **进程内无痕加固**：私有 ELF 与远端注入默认采用匿名 RX 映射并打 `dalvik-jit-code-cache` 中性 VMA 名（仅 `execmem` 被拒时回退密封 memfd）；私有模块名中性化为 `private.so`；目标进程侧移除全部 logcat 与文件日志写入，统一收敛至进程内 `trace_buf`。\n\n## 校验信息（SHA-256）\n\n- `ZLoader-Vega-v0.6.5-139-b4038-release.zip`: `442d06597d0b5002a671158bce60255de5dc61e08dd1fa989926b28d4434ef22`\n- `ZLoader-Vega-source-v0.6.5-139-b4038-release.zip`: `c9b959e9107f8ff7bd663e5ce870d9a24f68d4d66c0a414f702be43097e71abc`\n",
+          "size": 2359732,
           "prerelease": false
         }
       ],
-      "size": 2212431,
+      "size": 2359732,
       "readme": "https://raw.githubusercontent.com/wangxin3531/ZLoader-Vega/main/README.md",
       "support": "https://github.com/wangxin3531/ZLoader-Vega/issues"
     },
@@ -25965,8 +25946,8 @@
     {
       "id": "s23_ultra_tweaks",
       "name": "S23 Ultra Tweaks",
-      "version": "v1.8.39",
-      "versionCode": 1839,
+      "version": "v1.8.41",
+      "versionCode": 1841,
       "author": "dtechterminal",
       "description": "S24 features on a rooted Galaxy S23 Ultra in six categories (connectivity, camera, display, Galaxy AI, battery, carrier); open the module page to choose.",
       "added": 1798626854,
@@ -25988,13 +25969,31 @@
       },
       "versions": [
         {
-          "timestamp": 1798769822,
-          "version": "v1.8.39",
-          "versionCode": 1839,
-          "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-scg20/s23-ultra-tweaks-v1.8.39-scg20-test.zip",
-          "changelog": "**Test build, not a normal release.** It's for one phone: the **au Galaxy S23 Ultra (SCG20) running SCG20KDU1FZIF** (#219). Everyone else should use the [latest release](https://github.com/dtechterminal/s23-ultra-tweaks/releases/latest).\n\nThis is the first build for the SCG20. It's v1.8.39 plus one change (branch `bot/219-scg20`, PR #220):\n\n- The installer, the module and the module page accept the model `SCG20`. Since v1.8.20 they only accepted `SM-S918*` and `SC-52D`, so an SCG20 couldn't update past v1.8.19 without spoofing `ro.product.model`.\n\nTweaks that need a firmware-specific patch (AirDrop, Wi-Fi 7, Hide KernelSU, Charging watts, the Wi-Fi 7 icon, Color tone) still have no SCG20KDU1FZIF patch in this build and stay greyed out. **No SCG20 has run this build yet.**\n\n**Steps**\n1. **Safety first.** On the module page, turn off *More options → Turn features back on after a restart*. Then, if the phone misbehaves, a normal reboot brings back stock. If it keeps misbehaving, uninstall the module from KernelSU and reboot.\n2. Install `s23-ultra-tweaks-*.zip` from this pre-release in KernelSU over your v1.8.19 and reboot.\n3. On the module page, pick what you use now plus **Log video** and **Lock screen weather effect**, and tap **Apply**. The screen goes black once while Android restarts.\n4. Try them: Camera → Video → the Log option; Wallpaper and style → Lock screen → Weather; and Audio Eraser on a video in Gallery.\n5. Report back on #219:\n   - Did the install work, and did the phone stay up?\n   - Paste the module page's *Show log* (or `/data/adb/s23tweaks/tweaks.log`), or attach a bug report (module page → *Make a bug report*) as a `.txt`/`.zip` file.\n   - For each of Log video, Weather and Audio Eraser: does it show up and work? If not, what exactly happens (option missing, error message, app closes)?\n   - If an option is greyed out, send the line under it.\n\nOnce it's confirmed, the change goes into the next normal release and this pre-release will be deleted.\n\n---\nBuilt by the maintainer's bot from 30f4141d745421232bd4221c132a1b5692f71be8 (branch `bot/219-scg20`). Not tested on the maintainer's phone.\n",
-          "size": 1300872,
+          "timestamp": 1798782419,
+          "version": "v1.8.41",
+          "versionCode": 1841,
+          "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-scg20-airdrop/s23-ultra-tweaks-v1.8.41-test-scg20-airdrop-test.zip",
+          "changelog": "Test build for #219: AirDrop and Wi-Fi 7 on the Galaxy S23 Ultra au (SCG20) on `SCG20KDU1FZIF`.\n\n**For:** SCG20 on `SCG20KDU1FZIF` (KDI). This is the first AirDrop/Wi-Fi 7 build for the SCG20. Not tested on our phone.\n\n## What changed\n\n- `SCG20KDU1FZIF` is added to the firmwares that AirDrop (`airdrop`) and Wi-Fi 7 (`wifi7`) accept.\n- Your phone runs the same kernel build (`5.15.197-android13-8-34343818`) as the firmwares already supported. The module's four Wi-Fi kernel modules match your phone's stock modules: 0 symbol version mismatches. Your `amss20.bin` is the same file as on S918BXXSAGZK4. So the existing AirDrop download is used unchanged.\n\nNothing else differs from v1.8.41.\n\n## Steps\n\n1. Download `s23-ultra-tweaks-*.zip` below and install it in KernelSU over v1.8.41. Reboot.\n2. Open the module page. AirDrop and Wi-Fi 7 should no longer say \"Not available\". Pick `airdrop` (and `wifi7` if you like) and tap Apply. Wait for `DONE`. Wi-Fi drops for a moment while the driver is swapped.\n3. Check that Wi-Fi reconnects and the internet works.\n4. If you have an Apple device nearby: on the phone, Quick Share > Share with Apple devices, then send a photo in each direction.\n\n## How to back out\n\n- On the module page, turn off \"Turn features back on after a restart\" first.\n- A reboot puts the stock Wi-Fi driver back. Unpick `airdrop`/`wifi7` and apply, or reinstall v1.8.41 from the releases page.\n- If the phone misbehaves (Wi-Fi won't come back, reboots), uninstall the module from KernelSU and reboot.\n\n## What to report in #219\n\n- Did the phone stay up, and did Wi-Fi reconnect after the apply?\n- Does AirDrop work (sending and receiving with an Apple device), if you can try it?\n- With `wifi7`: does Wi-Fi still connect? Say if you have a Wi-Fi 7 router.\n- Paste the module page's \"Show log\", or `/data/adb/s23tweaks/tweaks.log`.\n- If Wi-Fi fails: the output of `dmesg | grep -iE \"kiwi_v2|cnss|mhi|wonder\" | tail -40` in a root shell.\n\n---\nBuilt by the maintainer's bot from 74614ceb4ebd7460105bf8fb29bd7b5925cab848 (branch `bot/219-airdrop-scg20`). Not tested on the maintainer's phone.\n",
+          "size": 1301254,
           "prerelease": true
+        },
+        {
+          "timestamp": 1798781055,
+          "version": "v1.8.41",
+          "versionCode": 1841,
+          "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.41/s23-ultra-tweaks-v1.8.41.zip",
+          "changelog": "- **hideksu, chargewatts and the Wi-Fi 7 icon on SCG20KDU1FZIF** (Galaxy S23 Ultra au, KDI, #219). This is the first build of these tweaks for the SCG20. CI fetches that firmware's `services.jar`, `SystemUI.apk` and `AODService_v80.apk` from Samsung. Their MD5s match the reporter's phone. CI builds both payloads (`payloads/hideksu-SCG20.sh`, `payloads/chargewatts-SCG20.sh`). The rows are added to `PAYLOADS`, `HIDEKSU_JARS`, `CW_ROWS`, `HKS_MD5` and `CW_MD5`. The reporter's test build (SCG20KDU1FZIF, KDI) applied, Android and the status bar stayed up, the patched `services.jar` was bound, and the watts showed in the charging notification and on the lock screen. Their Always On Display is the Galaxy Store's 8.9.68.10, which no payload patches yet, so the AOD line was left stock and the log said so. The Wi-Fi 7 icon is unconfirmed. Not tested on our phone.\n\n",
+          "size": 1301231,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798775813,
+          "version": "v1.8.40",
+          "versionCode": 1840,
+          "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.40/s23-ultra-tweaks-v1.8.40.zip",
+          "changelog": "- **Galaxy S23 Ultra au (SCG20)** (#219). The installer, the module and the module page now accept the model `SCG20`, so the phone no longer needs its model spoofed. This is the first build for the SCG20. Tweaks that don't depend on the firmware are offered as on other models. Firmware-specific ones (`airdrop`, `wifi7`, `hideksu`, `chargewatts`, `colortone`) aren't offered on SCG20KDU1FZIF yet. The reporter's test build (SCG20KDU1FZIF, KDI) installed, the phone stayed up, and Log video and the lock screen weather effect worked. Not tested on our phone.\n\n",
+          "size": 1300872,
+          "prerelease": false
         },
         {
           "timestamp": 1798294541,
@@ -26003,8 +26002,7 @@
           "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.39/s23-ultra-tweaks-v1.8.39.zip",
           "changelog": "- **Microsoft Edge and other Chromium apps made the framework restart after an apply** (#213). On an SM-S918B (S918BXXSAGZK4, Android 17, SukiSU), the apply's framework restart restarted zygote but left the separate native zygote service `zygote_next` running, which then logged `Failed to poll server file descriptors: Bad file descriptor`. Chromium's native sandboxed processes failed to start and system_server's watchdog restarted. When `init.svc.zygote_next` is `running`, the restart now restarts it first, waits (up to 10 s) for its new pid and for `zygote.zygote_next.server_ready=true`, then 3 s more, before restarting zygote. Waiting for the pid alone wasn't enough in the reporter's first test. Phones without that service are unchanged. The reporter's test build (S918BXXSAGZK4) kept Edge up for over 3 minutes of use with no framework restart and no EBADF errors. Not tested on our phone.\n\n",
           "size": 1300847,
-          "prerelease": false,
-          "sha256": "9eb0c6df84cbab1af037b3d81eb928becc84e439f664112b609cbee2e350221b"
+          "prerelease": false
         },
         {
           "timestamp": 1798008078,
@@ -26628,7 +26626,7 @@
           "prerelease": true
         }
       ],
-      "size": 1300872,
+      "size": 1301254,
       "readme": "https://raw.githubusercontent.com/dtechterminal/s23-ultra-tweaks/main/README.md",
       "support": "https://github.com/dtechterminal/s23-ultra-tweaks/issues"
     },

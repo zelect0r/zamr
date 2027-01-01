@@ -1,15 +1,33 @@
 {
   "id": "s23_ultra_tweaks",
-  "timestamp": 1798290941,
+  "timestamp": 1798781055.0,
   "versions": [
     {
-      "timestamp": 1798769822,
-      "version": "v1.8.39",
-      "versionCode": 1839,
-      "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-scg20/s23-ultra-tweaks-v1.8.39-scg20-test.zip",
-      "changelog": "**Test build, not a normal release.** It's for one phone: the **au Galaxy S23 Ultra (SCG20) running SCG20KDU1FZIF** (#219). Everyone else should use the [latest release](https://github.com/dtechterminal/s23-ultra-tweaks/releases/latest).\n\nThis is the first build for the SCG20. It's v1.8.39 plus one change (branch `bot/219-scg20`, PR #220):\n\n- The installer, the module and the module page accept the model `SCG20`. Since v1.8.20 they only accepted `SM-S918*` and `SC-52D`, so an SCG20 couldn't update past v1.8.19 without spoofing `ro.product.model`.\n\nTweaks that need a firmware-specific patch (AirDrop, Wi-Fi 7, Hide KernelSU, Charging watts, the Wi-Fi 7 icon, Color tone) still have no SCG20KDU1FZIF patch in this build and stay greyed out. **No SCG20 has run this build yet.**\n\n**Steps**\n1. **Safety first.** On the module page, turn off *More options → Turn features back on after a restart*. Then, if the phone misbehaves, a normal reboot brings back stock. If it keeps misbehaving, uninstall the module from KernelSU and reboot.\n2. Install `s23-ultra-tweaks-*.zip` from this pre-release in KernelSU over your v1.8.19 and reboot.\n3. On the module page, pick what you use now plus **Log video** and **Lock screen weather effect**, and tap **Apply**. The screen goes black once while Android restarts.\n4. Try them: Camera → Video → the Log option; Wallpaper and style → Lock screen → Weather; and Audio Eraser on a video in Gallery.\n5. Report back on #219:\n   - Did the install work, and did the phone stay up?\n   - Paste the module page's *Show log* (or `/data/adb/s23tweaks/tweaks.log`), or attach a bug report (module page → *Make a bug report*) as a `.txt`/`.zip` file.\n   - For each of Log video, Weather and Audio Eraser: does it show up and work? If not, what exactly happens (option missing, error message, app closes)?\n   - If an option is greyed out, send the line under it.\n\nOnce it's confirmed, the change goes into the next normal release and this pre-release will be deleted.\n\n---\nBuilt by the maintainer's bot from 30f4141d745421232bd4221c132a1b5692f71be8 (branch `bot/219-scg20`). Not tested on the maintainer's phone.\n",
-      "size": 1300872,
+      "timestamp": 1798782419,
+      "version": "v1.8.41",
+      "versionCode": 1841,
+      "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-scg20-airdrop/s23-ultra-tweaks-v1.8.41-test-scg20-airdrop-test.zip",
+      "changelog": "Test build for #219: AirDrop and Wi-Fi 7 on the Galaxy S23 Ultra au (SCG20) on `SCG20KDU1FZIF`.\n\n**For:** SCG20 on `SCG20KDU1FZIF` (KDI). This is the first AirDrop/Wi-Fi 7 build for the SCG20. Not tested on our phone.\n\n## What changed\n\n- `SCG20KDU1FZIF` is added to the firmwares that AirDrop (`airdrop`) and Wi-Fi 7 (`wifi7`) accept.\n- Your phone runs the same kernel build (`5.15.197-android13-8-34343818`) as the firmwares already supported. The module's four Wi-Fi kernel modules match your phone's stock modules: 0 symbol version mismatches. Your `amss20.bin` is the same file as on S918BXXSAGZK4. So the existing AirDrop download is used unchanged.\n\nNothing else differs from v1.8.41.\n\n## Steps\n\n1. Download `s23-ultra-tweaks-*.zip` below and install it in KernelSU over v1.8.41. Reboot.\n2. Open the module page. AirDrop and Wi-Fi 7 should no longer say \"Not available\". Pick `airdrop` (and `wifi7` if you like) and tap Apply. Wait for `DONE`. Wi-Fi drops for a moment while the driver is swapped.\n3. Check that Wi-Fi reconnects and the internet works.\n4. If you have an Apple device nearby: on the phone, Quick Share > Share with Apple devices, then send a photo in each direction.\n\n## How to back out\n\n- On the module page, turn off \"Turn features back on after a restart\" first.\n- A reboot puts the stock Wi-Fi driver back. Unpick `airdrop`/`wifi7` and apply, or reinstall v1.8.41 from the releases page.\n- If the phone misbehaves (Wi-Fi won't come back, reboots), uninstall the module from KernelSU and reboot.\n\n## What to report in #219\n\n- Did the phone stay up, and did Wi-Fi reconnect after the apply?\n- Does AirDrop work (sending and receiving with an Apple device), if you can try it?\n- With `wifi7`: does Wi-Fi still connect? Say if you have a Wi-Fi 7 router.\n- Paste the module page's \"Show log\", or `/data/adb/s23tweaks/tweaks.log`.\n- If Wi-Fi fails: the output of `dmesg | grep -iE \"kiwi_v2|cnss|mhi|wonder\" | tail -40` in a root shell.\n\n---\nBuilt by the maintainer's bot from 74614ceb4ebd7460105bf8fb29bd7b5925cab848 (branch `bot/219-airdrop-scg20`). Not tested on the maintainer's phone.\n",
+      "size": 1301254,
       "prerelease": true
+    },
+    {
+      "timestamp": 1798781055,
+      "version": "v1.8.41",
+      "versionCode": 1841,
+      "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.41/s23-ultra-tweaks-v1.8.41.zip",
+      "changelog": "- **hideksu, chargewatts and the Wi-Fi 7 icon on SCG20KDU1FZIF** (Galaxy S23 Ultra au, KDI, #219). This is the first build of these tweaks for the SCG20. CI fetches that firmware's `services.jar`, `SystemUI.apk` and `AODService_v80.apk` from Samsung. Their MD5s match the reporter's phone. CI builds both payloads (`payloads/hideksu-SCG20.sh`, `payloads/chargewatts-SCG20.sh`). The rows are added to `PAYLOADS`, `HIDEKSU_JARS`, `CW_ROWS`, `HKS_MD5` and `CW_MD5`. The reporter's test build (SCG20KDU1FZIF, KDI) applied, Android and the status bar stayed up, the patched `services.jar` was bound, and the watts showed in the charging notification and on the lock screen. Their Always On Display is the Galaxy Store's 8.9.68.10, which no payload patches yet, so the AOD line was left stock and the log said so. The Wi-Fi 7 icon is unconfirmed. Not tested on our phone.\n\n",
+      "size": 1301231,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798775813,
+      "version": "v1.8.40",
+      "versionCode": 1840,
+      "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.40/s23-ultra-tweaks-v1.8.40.zip",
+      "changelog": "- **Galaxy S23 Ultra au (SCG20)** (#219). The installer, the module and the module page now accept the model `SCG20`, so the phone no longer needs its model spoofed. This is the first build for the SCG20. Tweaks that don't depend on the firmware are offered as on other models. Firmware-specific ones (`airdrop`, `wifi7`, `hideksu`, `chargewatts`, `colortone`) aren't offered on SCG20KDU1FZIF yet. The reporter's test build (SCG20KDU1FZIF, KDI) installed, the phone stayed up, and Log video and the lock screen weather effect worked. Not tested on our phone.\n\n",
+      "size": 1300872,
+      "prerelease": false
     },
     {
       "timestamp": 1798294541,
@@ -18,8 +36,7 @@
       "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.39/s23-ultra-tweaks-v1.8.39.zip",
       "changelog": "- **Microsoft Edge and other Chromium apps made the framework restart after an apply** (#213). On an SM-S918B (S918BXXSAGZK4, Android 17, SukiSU), the apply's framework restart restarted zygote but left the separate native zygote service `zygote_next` running, which then logged `Failed to poll server file descriptors: Bad file descriptor`. Chromium's native sandboxed processes failed to start and system_server's watchdog restarted. When `init.svc.zygote_next` is `running`, the restart now restarts it first, waits (up to 10 s) for its new pid and for `zygote.zygote_next.server_ready=true`, then 3 s more, before restarting zygote. Waiting for the pid alone wasn't enough in the reporter's first test. Phones without that service are unchanged. The reporter's test build (S918BXXSAGZK4) kept Edge up for over 3 minutes of use with no framework restart and no EBADF errors. Not tested on our phone.\n\n",
       "size": 1300847,
-      "prerelease": false,
-      "sha256": "9eb0c6df84cbab1af037b3d81eb928becc84e439f664112b609cbee2e350221b"
+      "prerelease": false
     },
     {
       "timestamp": 1798008078,
@@ -643,6 +660,6 @@
       "prerelease": true
     }
   ],
-  "version": "v1.8.39",
-  "versionCode": 1839
+  "version": "v1.8.41",
+  "versionCode": 1841
 }

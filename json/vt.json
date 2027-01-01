@@ -1,5 +1,5 @@
 {
-  "updated": 1798829423,
+  "updated": 1798836234,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -1105,7 +1105,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi43L05ldFByb3h5X3Y5LjIuN18xMzUzX2FuZHJvaWRfYXJtNjQuemlw",
       "scanned_at": 1798559739,
-      "checked_at": 1798743831
+      "checked_at": 1798836266
     },
     "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip": {
       "status": "clean",
@@ -2647,20 +2647,6 @@
       "scanned_at": 1798704313,
       "checked_at": 1798802760
     },
-    "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0FsaXJlemFQYXJzaS9OZXh0Qm9hcmQvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC45L05leHRCb2FyZC0xLjAuOS56aXA",
-      "scanned_at": 1798717081,
-      "checked_at": 1798829822
-    },
     "https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.21_beta/DebugTools_9.3.4.21_beta.zip": {
       "status": "clean",
       "stats": {
@@ -2673,7 +2659,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1EZWJ1Zy10b29scy9yZWxlYXNlcy9kb3dubG9hZC92OS4zLjQuMjFfYmV0YS9EZWJ1Z1Rvb2xzXzkuMy40LjIxX2JldGEuemlw",
       "scanned_at": 1798734907,
-      "checked_at": 1798743846
+      "checked_at": 1798836296
     },
     "https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.1.0_beta/compression_tools_2.1.0_beta.zip": {
       "status": "clean",
@@ -2687,7 +2673,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Juc21iL01hZ2lzay1Nb2R1bGUtd2l0aC1jb21wcmVzc2lvbi10b29scy1mb3ItQW5kcm9pZC9yZWxlYXNlcy9kb3dubG9hZC92Mi4xLjBfYmV0YS9jb21wcmVzc2lvbl90b29sc18yLjEuMF9iZXRhLnppcA",
       "scanned_at": 1798734922,
-      "checked_at": 1798743862
+      "checked_at": 1798836312
     },
     "https://github.com/Bouteillepleine/DuckUSB/releases/download/zygisk-v2.2.8/DuckUSB-Zygisk-2.2.8-release.zip": {
       "status": "clean",
@@ -2701,7 +2687,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0JvdXRlaWxsZXBsZWluZS9EdWNrVVNCL3JlbGVhc2VzL2Rvd25sb2FkL3p5Z2lzay12Mi4yLjgvRHVja1VTQi1aeWdpc2stMi4yLjgtcmVsZWFzZS56aXA",
       "scanned_at": 1798734938,
-      "checked_at": 1798743877
+      "checked_at": 1798836358
     },
     "https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.6/Brutal_busybox_v1.39.0.6_feravolt_multiarch.zip": {
       "status": "clean",
@@ -2715,7 +2701,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2ZlcmF2b2x0L0J1c3lib3gtYnJ1dGFsL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjM5LjAuNi9CcnV0YWxfYnVzeWJveF92MS4zOS4wLjZfZmVyYXZvbHRfbXVsdGlhcmNoLnppcA",
       "scanned_at": 1798734969,
-      "checked_at": 1798743892
+      "checked_at": 1798836373
     },
     "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip": {
       "status": "clean",
@@ -2787,20 +2773,6 @@
       "scanned_at": 1798770477,
       "checked_at": 1798772432
     },
-    "https://github.com/ash-iir/ihateads/releases/download/v1.0.186/ihateads-v1.0.186-universal.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xODYvaWhhdGVhZHMtdjEuMC4xODYtdW5pdmVyc2FsLnppcA",
-      "scanned_at": 1798799792,
-      "checked_at": 1798802791
-    },
     "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-scg20-airdrop/s23-ultra-tweaks-v1.8.41-test-scg20-airdrop-test.zip": {
       "status": "clean",
       "stats": {
@@ -2815,35 +2787,35 @@
       "scanned_at": 1798799839,
       "checked_at": 1798803021
     },
-    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.50/magicnet_installer.zip": {
+    "https://github.com/dpejoh/specter/releases/download/v2.1.0/specter-v2.1.0.zip": {
       "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
         "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS41MC9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 1798804363,
-      "checked_at": 1798807674
-    },
-    "https://github.com/dpejoh/specter/releases/download/v2.1.0/specter-v2.1.0.zip": {
-      "status": "pending",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
-        "timeout": 0,
-        "total": 0
-      },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2RwZWpvaC9zcGVjdGVyL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjEuMC9zcGVjdGVyLXYyLjEuMC56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798829515
+      "scanned_at": 1798829515,
+      "checked_at": 1798836235
     },
     "https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.5-139-b4038-release/ZLoader-Vega-v0.6.5-139-b4038-release.zip": {
+      "status": "clean",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 59,
+        "undetected": 34,
+        "timeout": 0,
+        "total": 93
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3dhbmd4aW4zNTMxL1pMb2FkZXItVmVnYS9yZWxlYXNlcy9kb3dubG9hZC92MC42LjUtMTM5LWI0MDM4LXJlbGVhc2UvWkxvYWRlci1WZWdhLXYwLjYuNS0xMzktYjQwMzgtcmVsZWFzZS56aXA",
+      "scanned_at": 1798829807,
+      "checked_at": 1798836327
+    },
+    "https://github.com/ash-iir/ihateads/releases/download/v1.0.187/ihateads-v1.0.187-universal.zip": {
       "status": "pending",
       "stats": {
         "malicious": 0,
@@ -2853,9 +2825,37 @@
         "timeout": 0,
         "total": 0
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3dhbmd4aW4zNTMxL1pMb2FkZXItVmVnYS9yZWxlYXNlcy9kb3dubG9hZC92MC42LjUtMTM5LWI0MDM4LXJlbGVhc2UvWkxvYWRlci1WZWdhLXYwLjYuNS0xMzktYjQwMzgtcmVsZWFzZS56aXA",
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2FzaC1paXIvaWhhdGVhZHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xODcvaWhhdGVhZHMtdjEuMC4xODctdW5pdmVyc2FsLnppcA",
       "scanned_at": 0,
-      "checked_at": 1798829807
+      "checked_at": 1798836250
+    },
+    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/magicnet_installer.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS41MS9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798836281
+    },
+    "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0FsaXJlemFQYXJzaS9OZXh0Qm9hcmQvcmVsZWFzZXMvZG93bmxvYWQvdjEuMS4wL05leHRCb2FyZC0xLjEuMC56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798836342
     }
   }
 }

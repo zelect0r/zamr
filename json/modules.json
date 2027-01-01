@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798757372.0512357
+    "timestamp": 1798764922.394669
   },
   "modules": [
     {
@@ -17692,8 +17692,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.47",
-      "versionCode": 10665,
+      "version": "v1.9.48",
+      "versionCode": 10666,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17706,6 +17706,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798758515,
+          "version": "v1.9.48",
+          "versionCode": 10666,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.48/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.48\n\nSource: [dc34903adceee54203570f7bc3cf724c968ba272](https://github.com/LIghtJUNction/magicnet-android/commit/dc34903adceee54203570f7bc3cf724c968ba272)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 964e53c17cffe460f27f3e28a74fd71ce145e8b6\nSource commit: dc34903adceee54203570f7bc3cf724c968ba272\n\n<!-- magicnet-release run=53049807091 artifact=18364779463 snapshot=964e53c17cffe460f27f3e28a74fd71ce145e8b6 -->\n",
+          "size": 3490992,
+          "prerelease": false
+        },
         {
           "timestamp": 1798693794,
           "version": "v1.9.47",
@@ -18523,15 +18532,6 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.4.1/MagicNet.zip",
           "changelog": "> [!CAUTION]\n> **已弃用 / DEPRECATED**\n>\n> 此 1.4.x 版本已确认存在问题，**请勿下载、安装或继续使用**。发布资产仅保留用于追溯和调试。\n>\n> This v1.4.x release is deprecated and known to be problematic. **Do not install or use it.** Assets are retained for traceability/debugging.\n\n---\n\n## What's Changed\n* fix(ci): migrate ChatGPT Voice rules to maintained GitLab source by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/193\n* fix(installer): wrap footer utilities on mobile by @LIghtJUNction in https://github.com/LIghtJUNction/MagicNet/pull/192\n\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.4.0...v1.4.1",
           "size": 88861376,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1789228480,
-          "version": "v1.4.0",
-          "versionCode": 140,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.4.0/MagicNet.zip",
-          "changelog": "> [!CAUTION]\n> **已弃用 / DEPRECATED**\n>\n> 此 1.4.x 版本已确认存在问题，**请勿下载、安装或继续使用**。发布资产仅保留用于追溯和调试。\n>\n> This v1.4.x release is deprecated and known to be problematic. **Do not install or use it.** Assets are retained for traceability/debugging.\n\n---\n\n**Full Changelog**: https://github.com/LIghtJUNction/MagicNet/compare/v1.3.16...v1.4.0",
-          "size": 88855246,
           "prerelease": true
         }
       ],
@@ -20939,7 +20939,7 @@
           "version": "v1.6.3",
           "versionCode": 19,
           "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip",
-          "changelog": "## [1.6.3] - 2027-01-01\n\n### Fixed\n\n- 修复二进制服务无 CA 证书的问题，默认使用可信的系统 CA 证书\n- 修复重启后未解锁前服务自启动失败的问题\n\n",
+          "changelog": "## [1.6.3] - 2027-01-01 新年快乐！\r\n\r\n### Fixed\r\n\r\n- 修复二进制服务无 CA 证书的问题，默认使用可信的系统 CA 证书\r\n- 修复部分设备服务自启动失败的问题，优化启动判断逻辑\r\n\r\n",
           "size": 212815,
           "prerelease": false
         },
@@ -33218,8 +33218,8 @@
     {
       "id": "phdroid",
       "name": "phDroid",
-      "version": "v2.1.1",
-      "versionCode": 13,
+      "version": "v2.1.3",
+      "versionCode": 15,
       "author": "Dere3046 XiYueSauce",
       "description": "patchHarmony wrapper",
       "added": 1798631700,
@@ -33240,6 +33240,24 @@
         "name": "phdroid"
       },
       "versions": [
+        {
+          "timestamp": 1798761702,
+          "version": "v2.1.3",
+          "versionCode": 15,
+          "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.3/phDroid-2.1.3-native.zip",
+          "changelog": "**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.1.2...v2.1.3",
+          "size": 34585946,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798759202,
+          "version": "v2.1.2",
+          "versionCode": 212,
+          "zipUrl": "https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.2/phDroid-2.1.2.zip",
+          "changelog": "**Full Changelog**: https://github.com/Dere3046/_patchHarmony/compare/v2.1.1...v2.1.2",
+          "size": 33050578,
+          "prerelease": false
+        },
         {
           "timestamp": 1798756844,
           "version": "v2.1.1",
@@ -33295,7 +33313,7 @@
           "prerelease": false
         }
       ],
-      "size": 33120979,
+      "size": 34585946,
       "readme": "https://raw.githubusercontent.com/Dere3046/_patchHarmony/main/README.md",
       "support": "https://github.com/Dere3046/_patchHarmony/issues"
     },

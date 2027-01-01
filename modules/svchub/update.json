@@ -7,7 +7,7 @@
       "version": "v1.6.3",
       "versionCode": 19,
       "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip",
-      "changelog": "## [1.6.3] - 2027-01-01\n\n### Fixed\n\n- 修复二进制服务无 CA 证书的问题，默认使用可信的系统 CA 证书\n- 修复重启后未解锁前服务自启动失败的问题\n\n",
+      "changelog": "## [1.6.3] - 2027-01-01 新年快乐！\r\n\r\n### Fixed\r\n\r\n- 修复二进制服务无 CA 证书的问题，默认使用可信的系统 CA 证书\r\n- 修复部分设备服务自启动失败的问题，优化启动判断逻辑\r\n\r\n",
       "size": 212815,
       "prerelease": false
     },

@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798799717.0819337
+    "timestamp": 1798802703.429899
   },
   "modules": [
     {
@@ -17692,8 +17692,8 @@
     {
       "id": "magicnet",
       "name": "MagicNet",
-      "version": "v1.9.49",
-      "versionCode": 10667,
+      "version": "v1.9.50",
+      "versionCode": 10668,
       "author": "LIghtJUNction",
       "description": "Performance/Tweaks",
       "added": 1782357243,
@@ -17706,6 +17706,15 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798801335,
+          "version": "v1.9.50",
+          "versionCode": 10668,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.50/magicnet_installer.zip",
+          "changelog": "# MagicNet v1.9.50\n\nSource: [5135a12e8404a22d96197a7bb30bdceb7f693a75](https://github.com/LIghtJUNction/magicnet-android/commit/5135a12e8404a22d96197a7bb30bdceb7f693a75)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: 74600726eda4918c70ad8906fb9c2463717d2362\nSource commit: 5135a12e8404a22d96197a7bb30bdceb7f693a75\n\n<!-- magicnet-release run=53126813696 artifact=18396852438 snapshot=74600726eda4918c70ad8906fb9c2463717d2362 -->\n",
+          "size": 3490992,
+          "prerelease": false
+        },
         {
           "timestamp": 1798779835,
           "version": "v1.9.49",
@@ -18550,7 +18559,7 @@
         "type": "GIT",
         "name": "magicnet"
       },
-      "size": 3490994,
+      "size": 3490992,
       "readme": "https://raw.githubusercontent.com/LIghtJUNction/MagicNet/main/README.md",
       "support": "https://github.com/LIghtJUNction/MagicNet/issues",
       "arch": [

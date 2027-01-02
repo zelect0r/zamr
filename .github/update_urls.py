@@ -734,6 +734,37 @@ def normalize_index_entries(index, modules_dir):
                 "name": mid,
             }
         override = CANONICAL_OVERRIDES.get(mid) or {}
+        # Propagate upstream GitHub repo moves from track.json into homepage,
+        # track.source, support, and readme (only when those links still point
+        # at the previous GitHub repository, preserving custom links like Telegram).
+        track_file = Path(modules_dir) / str(mid) / "track.json"
+        if track_file.is_file():
+            try:
+                disk_track = json.loads(track_file.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                disk_track = {}
+            new_pair = (
+                repo_pair(disk_track.get("source") or "")
+                or repo_pair(disk_track.get("homepage") or "")
+                or repo_pair(disk_track.get("update_to") or "")
+            )
+            old_pair = repo_pair(mod.get("homepage") or "")
+            if new_pair and old_pair and (new_pair[0].lower(), new_pair[1].lower()) != (old_pair[0].lower(), old_pair[1].lower()):
+                new_base = f"https://github.com/{new_pair[0]}/{new_pair[1]}"
+                old_base = f"https://github.com/{old_pair[0]}/{old_pair[1]}"
+                new_raw = f"https://raw.githubusercontent.com/{new_pair[0]}/{new_pair[1]}/"
+                old_raw = f"https://raw.githubusercontent.com/{old_pair[0]}/{old_pair[1]}/"
+                mod["homepage"] = new_base
+                if isinstance(mod.get("track"), dict) and mod["track"].get("source", "").rstrip("/").lower() == old_base.lower():
+                    mod["track"]["source"] = new_base
+                sup = mod.get("support") or ""
+                if sup.lower().startswith(old_base.lower()):
+                    mod["support"] = new_base + sup[len(old_base):]
+                rdm = mod.get("readme") or ""
+                if rdm.lower().startswith(old_raw.lower()):
+                    mod["readme"] = new_raw + rdm[len(old_raw):]
+                changed = True
+        features = override.get("features")
         features = override.get("features")
         if features:
             features = dict(features)

@@ -1,5 +1,5 @@
 {
-  "updated": 1798883696,
+  "updated": 1798884689,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2871,103 +2871,103 @@
       "scanned_at": 1798880832,
       "checked_at": 1798883247
     },
-    "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0/rkp-mfr-auto-v0.5.0.zip": {
-      "status": "pending",
+    "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hamlwL1JLUC1NZnItQXV0by1NYXRjaC9yZWxlYXNlcy9kb3dubG9hZC92MC41LjAvcmtwLW1mci1hdXRvLXYwLjUuMC56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798883696
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hamlwL1JLUC1NZnItQXV0by1NYXRjaC9yZWxlYXNlcy9kb3dubG9hZC92MC40LjktY2FuYXJ5LTIzMy9ya3AtbWZyLWF1dG8tY2FuYXJ5LXYwLjQuOS1iOWE0ZGRiLnppcA",
+      "scanned_at": 1798420708,
+      "checked_at": 1798884689
     },
-    "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v250-ebe569a/FuseHide-1.250_250-ebe569a-release.zip": {
-      "status": "pending",
+    "https://github.com/XiaoTong6666/FuseHide/releases/download/v250/FuseHide-1.250_250-ebe569a-release.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni96eWdpc2tfZnVzZWhpZGUvcmVsZWFzZXMvZG93bmxvYWQvdjI1MC1lYmU1NjlhL0Z1c2VIaWRlLTEuMjUwXzI1MC1lYmU1NjlhLXJlbGVhc2Uuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798883712
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9GdXNlSGlkZS9yZWxlYXNlcy9kb3dubG9hZC92MjUwL0Z1c2VIaWRlLTEuMjUwXzI1MC1lYmU1NjlhLXJlbGVhc2Uuemlw",
+      "scanned_at": 1798482418,
+      "checked_at": 1798884705
     },
-    "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.8/NetProxy_v9.2.8_1356_android_arm64.zip": {
-      "status": "pending",
+    "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.7/NetProxy_v9.2.7_1353_android_arm64.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi44L05ldFByb3h5X3Y5LjIuOF8xMzU2X2FuZHJvaWRfYXJtNjQuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798883727
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi43L05ldFByb3h5X3Y5LjIuN18xMzUzX2FuZHJvaWRfYXJtNjQuemlw",
+      "scanned_at": 1798559739,
+      "checked_at": 1798884720
     },
-    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.52/magicnet_installer.zip": {
-      "status": "pending",
+    "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/magicnet_installer.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS41Mi9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798883743
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xJZ2h0SlVOY3Rpb24vTWFnaWNOZXQvcmVsZWFzZXMvZG93bmxvYWQvdjEuOS41MS9tYWdpY25ldF9pbnN0YWxsZXIuemlw",
+      "scanned_at": 1798836281,
+      "checked_at": 1798884735
     },
-    "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.80/BRENE-v0.0.80.zip": {
-      "status": "pending",
+    "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JycjMzM25ubjMzMy9CUkVORS9yZWxlYXNlcy9kb3dubG9hZC92MC4wLjgwL0JSRU5FLXYwLjAuODAuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798883758
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3JycjMzM25ubjMzMy9CUkVORS9yZWxlYXNlcy9kb3dubG9hZC92MC4wLjc5L0JSRU5FLXYwLjAuNzkuemlw",
+      "scanned_at": 1798552707,
+      "checked_at": 1798884750
     },
-    "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.7/KernelSUGrantToast.zip": {
-      "status": "pending",
+    "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 58,
+        "undetected": 35,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hdGl2ZVN0YXIvS2VybmVsU1VHcmFudFRvYXN0L3JlbGVhc2VzL2Rvd25sb2FkLzIuNy9LZXJuZWxTVUdyYW50VG9hc3Quemlw",
-      "scanned_at": 0,
-      "checked_at": 1798883774
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hdGl2ZVN0YXIvS2VybmVsU1VHcmFudFRvYXN0L3JlbGVhc2VzL2Rvd25sb2FkLzIuNi9LZXJuZWxTVUdyYW50VG9hc3Quemlw",
+      "scanned_at": 1798552816,
+      "checked_at": 1798884766
     },
-    "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.42/s23-ultra-tweaks-v1.8.42.zip": {
-      "status": "pending",
+    "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-228-pkgcache/s23-ultra-tweaks-v1.8.41-test-228-pkgcache-test.zip": {
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC92MS44LjQyL3MyMy11bHRyYS10d2Vha3MtdjEuOC40Mi56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798883790
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC90ZXN0LXRlc3QtMjI4LXBrZ2NhY2hlL3MyMy11bHRyYS10d2Vha3MtdjEuOC40MS10ZXN0LTIyOC1wa2djYWNoZS10ZXN0LnppcA",
+      "scanned_at": 1798837322,
+      "checked_at": 1798884781
     }
   }
 }

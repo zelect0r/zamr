@@ -5,27 +5,55 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 02 Jan 2027 09:35:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:00:57 +0000</lastBuildDate>
+    <item>
+      <title>KernelSU Grant Toast 2.7</title>
+      <link>https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.7/KernelSUGrantToast.zip</link>
+      <description>KernelSU-Tool</description>
+      <guid isPermaLink="false">kernelsu-grant-toast-2.7</guid>
+      <pubDate>Sat, 02 Jan 2027 09:37:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>RKP Manufacturer Auto-Match v0.5.0</title>
+      <link>https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0/rkp-mfr-auto-v0.5.0.zip</link>
+      <description>Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly</description>
+      <guid isPermaLink="false">rkp-mfr-auto-v0.5.0</guid>
+      <pubDate>Sat, 02 Jan 2027 08:41:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>S23 Ultra Tweaks v1.8.42</title>
+      <link>https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.42/s23-ultra-tweaks-v1.8.42.zip</link>
+      <description>S24 features on a rooted Galaxy S23 Ultra in six categories (connectivity, camera, display, Galaxy AI, battery, carrier); open the module page to choose.</description>
+      <guid isPermaLink="false">s23_ultra_tweaks-v1.8.42</guid>
+      <pubDate>Sat, 02 Jan 2027 07:37:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>NetProxy v9.2.8</title>
+      <link>https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.8/NetProxy_v9.2.8_1356_android_arm64.zip</link>
+      <description>Proxy/Netzwerk</description>
+      <guid isPermaLink="false">netproxy-v9.2.8</guid>
+      <pubDate>Sat, 02 Jan 2027 06:54:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>BRENE v0.0.80</title>
+      <link>https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.80/BRENE-v0.0.80.zip</link>
+      <description>Netzwerk/Optimierung</description>
+      <guid isPermaLink="false">brene-v0.0.80</guid>
+      <pubDate>Sat, 02 Jan 2027 06:16:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>MagicNet v1.9.52</title>
+      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.52/magicnet_installer.zip</link>
+      <description>Performance/Tweaks</description>
+      <guid isPermaLink="false">magicnet-v1.9.52</guid>
+      <pubDate>Sat, 02 Jan 2027 05:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>VDBackup v1.31</title>
       <link>https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-full.zip</link>
       <description>Full app and data backup &amp; restore.</description>
       <guid isPermaLink="false">vdbackup-v1.31</guid>
-      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>S23 Ultra Tweaks v1.8.41</title>
-      <link>https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-228-pkgcache/s23-ultra-tweaks-v1.8.41-test-228-pkgcache-test.zip</link>
-      <description>S24 features on a rooted Galaxy S23 Ultra in six categories (connectivity, camera, display, Galaxy AI, battery, carrier); open the module page to choose.</description>
-      <guid isPermaLink="false">s23_ultra_tweaks-v1.8.41</guid>
-      <pubDate>Fri, 01 Jan 2027 20:31:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>MagicNet v1.9.51</title>
-      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/magicnet_installer.zip</link>
-      <description>Performance/Tweaks</description>
-      <guid isPermaLink="false">magicnet-v1.9.51</guid>
-      <pubDate>Fri, 01 Jan 2027 17:03:28 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 02:46:49 +0000</pubDate>
     </item>
     <item>
       <title>IHateAds v1.0.187</title>
@@ -91,6 +119,13 @@
       <pubDate>Thu, 31 Dec 2026 17:57:29 +0000</pubDate>
     </item>
     <item>
+      <title>VD Google v1.23</title>
+      <link>https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip</link>
+      <description>Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.</description>
+      <guid isPermaLink="false">vdgoogle-v1.23</guid>
+      <pubDate>Thu, 31 Dec 2026 16:49:40 +0000</pubDate>
+    </item>
+    <item>
       <title>Compression Tools v2.1.0_beta</title>
       <link>https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.1.0_beta/compression_tools_2.1.0_beta.zip</link>
       <description>Compression Tools Magisk module</description>
@@ -119,6 +154,13 @@
       <pubDate>Thu, 31 Dec 2026 13:59:22 +0000</pubDate>
     </item>
     <item>
+      <title>Magic V2Ray v8.1.6</title>
+      <link>https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip</link>
+      <description>Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.</description>
+      <guid isPermaLink="false">magic_v2ray-v8.1.6</guid>
+      <pubDate>Thu, 31 Dec 2026 09:01:46 +0000</pubDate>
+    </item>
+    <item>
       <title>Meow Zygisk v6</title>
       <link>https://github.com/MeowDump/MeowZygisk/releases/download/v6/v6-MeowZygisk.zip</link>
       <description>Transparent Zygisk implementation (ReZygisk-based) for Magisk/KernelSU.</description>
@@ -131,20 +173,6 @@
       <description>Rooted Android hook framework (Zygisk).</description>
       <guid isPermaLink="false">lsposed-v2.2.3-log (7998)</guid>
       <pubDate>Thu, 31 Dec 2026 01:35:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>VD Google v1.23</title>
-      <link>https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip</link>
-      <description>Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.</description>
-      <guid isPermaLink="false">vdgoogle-v1.23</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Magic V2Ray v8.1.6</title>
-      <link>https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip</link>
-      <description>Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.</description>
-      <guid isPermaLink="false">magic_v2ray-v8.1.6</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Big Brother v0.8.2</title>
@@ -189,11 +217,11 @@
       <pubDate>Tue, 29 Dec 2026 21:21:45 +0000</pubDate>
     </item>
     <item>
-      <title>NetProxy v9.2.7</title>
-      <link>https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.7/NetProxy_v9.2.7_1353_android_arm64.zip</link>
-      <description>Proxy/Netzwerk</description>
-      <guid isPermaLink="false">netproxy-v9.2.7</guid>
-      <pubDate>Tue, 29 Dec 2026 15:11:55 +0000</pubDate>
+      <title>deadhand (panic wipe) v0.3.5</title>
+      <link>https://github.com/VD171/deadhand/releases/download/v0.3.5/deadhand-v0.3.5.zip</link>
+      <description>[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.</description>
+      <guid isPermaLink="false">deadhand-v0.3.5</guid>
+      <pubDate>Tue, 29 Dec 2026 16:12:48 +0000</pubDate>
     </item>
     <item>
       <title>OPCamera for OnePlus 8T / 9R v1.2.4</title>
@@ -238,13 +266,6 @@
       <pubDate>Tue, 29 Dec 2026 05:48:05 +0000</pubDate>
     </item>
     <item>
-      <title>deadhand (panic wipe) v0.3.5</title>
-      <link>https://github.com/VD171/deadhand/releases/download/v0.3.5/deadhand-v0.3.5.zip</link>
-      <description>[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.</description>
-      <guid isPermaLink="false">deadhand-v0.3.5</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Magisk SwapSpace 3.0</title>
       <link>https://github.com/chkndrp/magisk-swapspace/releases/download/3.0/magisk-swapspace-3.0.zip</link>
       <description>Create a persistent swap space on android (use action, or magiskswap in terminal)</description>
@@ -266,6 +287,27 @@
       <pubDate>Mon, 28 Dec 2026 21:47:43 +0000</pubDate>
     </item>
     <item>
+      <title>COPG-VD v6.27-vd</title>
+      <link>https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip</link>
+      <description>Spoof your device.</description>
+      <guid isPermaLink="false">COPG-VD-v6.27-vd</guid>
+      <pubDate>Mon, 28 Dec 2026 18:49:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>VD Dropbear v1.22</title>
+      <link>https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip</link>
+      <description>Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.</description>
+      <guid isPermaLink="false">vddropbear-v1.22</guid>
+      <pubDate>Mon, 28 Dec 2026 18:28:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>VDInstaller v1.13</title>
+      <link>https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip</link>
+      <description>Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.</description>
+      <guid isPermaLink="false">vdinstaller-v1.13</guid>
+      <pubDate>Mon, 28 Dec 2026 17:59:48 +0000</pubDate>
+    </item>
+    <item>
       <title>KHush v0.2-beta.4</title>
       <link>https://github.com/RabehX/KHush/releases/download/v0.2-beta.4/KHush-v0.2-beta.4-release.zip</link>
       <description>Privacy/Einstellungen</description>
@@ -274,10 +316,10 @@
     </item>
     <item>
       <title>Zygisk - FuseHide 1.250 (250-ebe569a-release)</title>
-      <link>https://github.com/XiaoTong6666/FuseHide/releases/download/v250/FuseHide-1.250_250-ebe569a-release.zip</link>
+      <link>https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v250-ebe569a/FuseHide-1.250_250-ebe569a-release.zip</link>
       <description>Hides /sdcard paths per-UID in MediaProvider&#x27;s FUSE filesystem</description>
       <guid isPermaLink="false">fusehide-1.250 (250-ebe569a-release)</guid>
-      <pubDate>Mon, 28 Dec 2026 17:35:22 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 17:35:37 +0000</pubDate>
     </item>
     <item>
       <title>Magisk NetBird v1.5.12</title>
@@ -301,32 +343,11 @@
       <pubDate>Mon, 28 Dec 2026 09:02:19 +0000</pubDate>
     </item>
     <item>
-      <title>COPG-VD v6.27-vd</title>
-      <link>https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip</link>
-      <description>Spoof your device.</description>
-      <guid isPermaLink="false">COPG-VD-v6.27-vd</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>VD Dropbear v1.22</title>
-      <link>https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip</link>
-      <description>Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.</description>
-      <guid isPermaLink="false">vddropbear-v1.22</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>VDInstaller v1.13</title>
-      <link>https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip</link>
-      <description>Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.</description>
-      <guid isPermaLink="false">vdinstaller-v1.13</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AZenith火 5.6.0 (3566-b3eeeb4c-MoonShot)</title>
+      <title>AZenith火 AZenith-5.6.0</title>
       <link>https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip</link>
       <description>One, Two, Three! AZenith has arrived!</description>
-      <guid isPermaLink="false">AZenith-5.6.0 (3566-b3eeeb4c-MoonShot)</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">AZenith-AZenith-5.6.0</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:54 +0000</pubDate>
     </item>
     <item>
       <title>Ruby Ultra Tune v3.4.0</title>
@@ -334,6 +355,13 @@
       <description>100% clean, zero-trade-off 120Hz smoothness, multitasking &amp; battery engine: Universal Zero-Floor Guard across Battery/Balanced/Snappy (500/650/385 MHz idle, never forces max clocks), cgroup v2 Cached Apps Freezer + 48 cached slots (instant resume at 0% idle CPU, zero aggressive a</description>
       <guid isPermaLink="false">ruby_ultra_tune-v3.4.0</guid>
       <pubDate>Sun, 27 Dec 2026 16:35:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>CRecord Evolution v1.4.5</title>
+      <link>https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip</link>
+      <description>电池健康与容量实时写入模块描述｜Battery health &amp; capacity live in the module description</description>
+      <guid isPermaLink="false">CRecordEvolution-v1.4.5</guid>
+      <pubDate>Sun, 27 Dec 2026 15:33:19 +0000</pubDate>
     </item>
     <item>
       <title>ADBlocker v0.1.27</title>
@@ -348,13 +376,6 @@
       <description>48mm (2x) lossless zoom, rear camera suite (1 VI/1 VII Zunda SR, OIS curves, 1 VII Auto-HDR, CAC23, Demosaic36, highlight-safe LTM/Marble HDR, MFNR/Night/ISP/video), opt-in native 4K display, wired Hi-Fi audio, and UFS/CPU/network/security tweaks for Xperia 1 V (stock Android 15 </description>
       <guid isPermaLink="false">x1v-inf-core-v0.5.21</guid>
       <pubDate>Sun, 27 Dec 2026 09:18:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>CRecord Evolution 1.4.5</title>
-      <link>https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip</link>
-      <description>电池健康与容量实时写入模块描述｜Battery health &amp; capacity live in the module description</description>
-      <guid isPermaLink="false">CRecordEvolution-1.4.5</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Magic Mount-rs v4.3.1</title>
@@ -539,13 +560,6 @@
       <pubDate>Mon, 21 Dec 2026 16:02:34 +0000</pubDate>
     </item>
     <item>
-      <title>BRENE v0.0.79</title>
-      <link>https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip</link>
-      <description>Netzwerk/Optimierung</description>
-      <guid isPermaLink="false">brene-v0.0.79</guid>
-      <pubDate>Mon, 21 Dec 2026 14:37:10 +0000</pubDate>
-    </item>
-    <item>
       <title>OPCamera for OnePlus 6 / 6T v1.1.2</title>
       <link>https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.1.2/OPCamera-v1.1.2-6-6T.zip</link>
       <description>OxygenOS Camera 3.14.40 for Android 15/17 on OnePlus 6 / 6T. Magisk / KernelSU / APatch.</description>
@@ -593,13 +607,6 @@
       <description>Manual and auto max brightness unlock only, for OnePlus/Realme/Oppo. Patches your own display config at install time. No other tweaks.</description>
       <guid isPermaLink="false">obu-v1.9</guid>
       <pubDate>Fri, 18 Dec 2026 22:18:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>RKP Manufacturer Auto-Match v0.4.9-canary-233</title>
-      <link>https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip</link>
-      <description>Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly</description>
-      <guid isPermaLink="false">rkp-mfr-auto-v0.4.9-canary-233</guid>
-      <pubDate>Fri, 18 Dec 2026 21:57:01 +0000</pubDate>
     </item>
     <item>
       <title>.𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦 v54</title>
@@ -721,6 +728,13 @@
       <pubDate>Sat, 12 Dec 2026 14:10:54 +0000</pubDate>
     </item>
     <item>
+      <title>Galaxy Watch NFC Provide v1.0.9</title>
+      <link>https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip</link>
+      <description>Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.</description>
+      <guid isPermaLink="false">galaxy_watch_nfc_provide-v1.0.9</guid>
+      <pubDate>Sat, 12 Dec 2026 13:35:49 +0000</pubDate>
+    </item>
+    <item>
       <title>Auto USB 1.1.2</title>
       <link>https://github.com/Shuos118/Auto-USB/releases/download/1.1.2/autousb-1.1.2.zip</link>
       <description>Plug in to automatically turn on USB Automatically turns off when unplugged</description>
@@ -735,25 +749,11 @@
       <pubDate>Sat, 12 Dec 2026 03:33:11 +0000</pubDate>
     </item>
     <item>
-      <title>Galaxy Watch NFC Provide 1.0.9</title>
-      <link>https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip</link>
-      <description>Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.</description>
-      <guid isPermaLink="false">galaxy_watch_nfc_provide-1.0.9</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>LMK Controller v1.5.0</title>
       <link>https://github.com/ferrdishx/LMK-Controller/releases/download/v1.5.0/LMK_Controller-v1.5.0.zip</link>
       <description>Control Android&#x27;s Low Memory Killer with profiles and a WebUI (KernelSU/Magisk).</description>
       <guid isPermaLink="false">lmk-controller-v1.5.0</guid>
       <pubDate>Fri, 11 Dec 2026 16:20:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>KernelSU Grant Toast 2.6</title>
-      <link>https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.6/KernelSUGrantToast.zip</link>
-      <description>KernelSU-Tool</description>
-      <guid isPermaLink="false">kernelsu-grant-toast-2.6</guid>
-      <pubDate>Fri, 11 Dec 2026 15:35:37 +0000</pubDate>
     </item>
     <item>
       <title>HMA-OSS Zygisk oss-179</title>
@@ -791,11 +791,11 @@
       <pubDate>Sun, 06 Dec 2026 04:34:43 +0000</pubDate>
     </item>
     <item>
-      <title>KernelWifi ath9k_htc - TECNO KJ6 1.3</title>
+      <title>KernelWifi ath9k_htc - TECNO KJ6 tecno-kj6-v1.3</title>
       <link>https://github.com/N3kkoD4rk/KernelWifi/releases/download/tecno-kj6-v1.3/ath9k-tecno-kj6-v1.3.zip</link>
       <description>ath9k_htc driver stack (cfg80211, mac80211, ath, ath9k) built for TECNO KJ6 kernel 5.10.226-android12-9-00047-g4968e29b7f92-ab12786767. For the Atheros AR9271 USB adapter. Lazy load: run kwifi.sh start as root.</description>
-      <guid isPermaLink="false">kernelwifi_ath9k_kj6-1.3</guid>
-      <pubDate>Sat, 05 Dec 2026 18:24:54 +0000</pubDate>
+      <guid isPermaLink="false">kernelwifi_ath9k_kj6-tecno-kj6-v1.3</guid>
+      <pubDate>Sat, 05 Dec 2026 19:24:54 +0000</pubDate>
     </item>
     <item>
       <title>Mount Mask For Userspace v2.0</title>

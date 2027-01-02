@@ -1,5 +1,5 @@
 {
-  "updated": 1798880690,
+  "updated": 1798882529,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2830,46 +2830,46 @@
       "checked_at": 1798848090
     },
     "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZEMTcxL0NPUEctVkQvcmVsZWFzZXMvZG93bmxvYWQvdjYuMjctdmQvQ09QRy1WRC12Ni4yNy12ZC56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798880691
+      "scanned_at": 1798880690,
+      "checked_at": 1798882529
     },
     "https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-full.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZEMTcxL1ZELUJhY2t1cC9yZWxlYXNlcy9kb3dubG9hZC92MS4zMS9WRC1CYWNrdXAtdjEuMzEtdW5pdmVyc2FsLWZ1bGwuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798880706
+      "scanned_at": 1798880706,
+      "checked_at": 1798882545
     },
     "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZEMTcxL1ZELWRyb3BiZWFyL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjIyL1ZELWRyb3BiZWFyLXYxLjIyLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798880722
+      "scanned_at": 1798880722,
+      "checked_at": 1798882561
     },
     "https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip": {
       "status": "pending",

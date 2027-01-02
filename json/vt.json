@@ -1,5 +1,5 @@
 {
-  "updated": 1798882529,
+  "updated": 1798883155,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2872,102 +2872,102 @@
       "checked_at": 1798882561
     },
     "https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZEMTcxL1ZELUluc3RhbGxlci9yZWxlYXNlcy9kb3dubG9hZC92MS4xMy9WRC1JbnN0YWxsZXItdjEuMTMtdW5pdmVyc2FsLnppcA",
-      "scanned_at": 0,
-      "checked_at": 1798880738
+      "scanned_at": 1798880738,
+      "checked_at": 1798883156
     },
     "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZEMTcxL1ZELUdvb2dsZS9yZWxlYXNlcy9kb3dubG9hZC92MS4yMy9WREdvb2dsZS1XZWJVSS12MS4yMy56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798880754
+      "scanned_at": 1798880754,
+      "checked_at": 1798883171
     },
     "https://github.com/VD171/deadhand/releases/download/v0.3.5/deadhand-v0.3.5.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1ZEMTcxL2RlYWRoYW5kL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjMuNS9kZWFkaGFuZC12MC4zLjUuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798880770
+      "scanned_at": 1798880769,
+      "checked_at": 1798883186
     },
     "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xpbGl5YTI3MjcvQVplbml0aC9yZWxlYXNlcy9kb3dubG9hZC9BWmVuaXRoLTUuNi4wL0FaZW5pdGgtNS42LjAtMzU2Ni1iM2VlZWI0Yy1Nb29uU2hvdC56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798880785
+      "scanned_at": 1798880785,
+      "checked_at": 1798883201
     },
     "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 58,
+        "undetected": 35,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2Yxb3drYW5nL0NSZWNvcmRFdm9sdXRpb24vcmVsZWFzZXMvZG93bmxvYWQvdjEuNC41L0NSZWNvcmRFdm9sdXRpb24tNDUtMS40LjUuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798880801
+      "scanned_at": 1798880801,
+      "checked_at": 1798883217
     },
     "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL3ZpbmNlbnRuZzI5NS9NYWdpY19WMlJheS9yZWxlYXNlcy9kb3dubG9hZC92OC4xLjYvbWFnaWNfdjJyYXktdjguMS42LXN0dWIuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798880816
+      "scanned_at": 1798880816,
+      "checked_at": 1798883232
     },
     "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2dvaGo5OS9nYWxheHlfd2F0Y2hfbmZjX3Byb3ZpZGUvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC45L2dhbGF4eV93YXRjaF9uZmNfcHJvdmlkZS12MS4wLjkuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798880832
+      "scanned_at": 1798880832,
+      "checked_at": 1798883247
     }
   }
 }

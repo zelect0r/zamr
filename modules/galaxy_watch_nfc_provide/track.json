@@ -3,13 +3,12 @@
   "enable": true,
   "verified": false,
   "update_to": "https://github.com/gohj99/galaxy_watch_nfc_provide.git",
-  "license": "Unknown",
+  "license": "GPL-3.0",
   "homepage": "https://github.com/gohj99/galaxy_watch_nfc_provide",
   "source": "https://github.com/gohj99/galaxy_watch_nfc_provide",
   "category": "Utility",
   "categories": [
     "Utility",
-    "Magisk",
     "KernelSU"
   ],
   "options": {

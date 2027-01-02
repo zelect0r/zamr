@@ -58,6 +58,25 @@ check("patch_versions newest", newest["version"], "v2.0.0")
 check("patch_versions order", [v["version"] for v in versions], ["v2.0.0", "v1.5.0", "v1.0.0"])
 check("patch_versions empty", u.patch_versions([]), None)
 
+# normalize_index_entries (mmrl-util ONLINE_JSON rebuild recovery)
+sample = {
+    "modules": [{
+        "id": "vdgoogle",
+        "metadata": {"license": "Unknown", "homepage": "https://github.com/VD171/VD-Google"},
+        "track": {"type": "ONLINE_JSON", "enable": True, "options": {"github": {"source": "releases"}},
+                  "source": "https://github.com/VD171/VD-Google", "added": 1798880579},
+    }]
+}
+changed = u.normalize_index_entries(sample, Path(__file__).resolve().parent.parent.parent / "modules")
+entry = sample["modules"][0]
+check("normalize changed", changed, True)
+check("normalize license", entry.get("license"), "AGPL-3.0")
+check("normalize top-level category", entry.get("category"), "Utilities")
+check("normalize compat tags", "KernelSU" in entry.get("categories", []), True)
+check("normalize webui feature", entry.get("features", {}).get("webroot"), True)
+check("normalize canonical track", "build_metadata" in entry.get("track", {}) and "options" not in entry.get("track", {}), True)
+check("normalize no nested metadata", "metadata" in entry, False)
+
 if FAILURES:
     print(f"\n{len(FAILURES)} failure(s)")
     sys.exit(1)

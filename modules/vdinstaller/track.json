@@ -3,14 +3,15 @@
   "enable": true,
   "verified": false,
   "update_to": "https://github.com/VD171/VD-Installer.git",
-  "license": "Unknown",
+  "license": "AGPL-3.0",
   "homepage": "https://github.com/VD171/VD-Installer",
   "source": "https://github.com/VD171/VD-Installer",
   "category": "Utilities",
   "categories": [
     "Utilities",
     "Magisk",
-    "KernelSU"
+    "KernelSU",
+    "APatch"
   ],
   "options": {
     "github": {

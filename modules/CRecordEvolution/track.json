@@ -3,7 +3,7 @@
   "enable": true,
   "verified": false,
   "update_to": "https://github.com/f1owkang/CRecordEvolution.git",
-  "license": "Unknown",
+  "license": "GPL-2.0",
   "homepage": "https://github.com/f1owkang/CRecordEvolution",
   "source": "https://github.com/f1owkang/CRecordEvolution",
   "category": "Utility",

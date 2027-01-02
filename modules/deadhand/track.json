@@ -3,14 +3,15 @@
   "enable": true,
   "verified": false,
   "update_to": "https://github.com/VD171/deadhand.git",
-  "license": "Unknown",
+  "license": "MIT",
   "homepage": "https://github.com/VD171/deadhand",
   "source": "https://github.com/VD171/deadhand",
   "category": "Security",
   "categories": [
     "Security",
     "Magisk",
-    "KernelSU"
+    "KernelSU",
+    "APatch"
   ],
   "options": {
     "github": {

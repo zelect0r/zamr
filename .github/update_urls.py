@@ -618,6 +618,143 @@ def commit_time(root):
         return None
 
 
+# Grounded metadata for modules whose mmrl-util ONLINE_JSON rebuild replaces
+# the canonical index entry with a nested `metadata`/`track` shape and drops
+# top-level license, categories, features and permissions. Licenses come from
+# each upstream repository's LICENSE file; features/permissions from the
+# release ZIP scripts and webroot contents.
+ALLOWED_LICENSES = {
+    "Apache-2.0", "GPL-2.0", "GPL-3.0", "AGPL-3.0", "LGPL-2.1",
+    "LGPL-3.0", "MIT", "MPL-2.0", "BSD-2-Clause", "BSD-3-Clause",
+    "ISC", "Unlicense", "CC0-1.0", "WTFPL", "Zlib",
+    "Unknown", "Proprietary",
+}
+
+_PERM_MAP = (
+    ("service", "magisk.permission.SERVICE"),
+    ("post_fs_data", "magisk.permission.POST_FS_DATA"),
+    ("sepolicy", "magisk.permission.SEPOLICY"),
+    ("action", "magisk.permission.ACTION"),
+    ("zygisk", "magisk.permission.ZYGISK"),
+    ("webroot", "kernelsu.permission.WEBUI"),
+)
+
+CANONICAL_OVERRIDES = {
+    "COPG-VD": {
+        "license": "AGPL-3.0", "categories": ["Root Hide", "Magisk"],
+        "support": "https://t.me/Priv8_VD",
+        "features": {"service": True, "post_fs_data": True, "sepolicy": True, "zygisk": True, "webroot": True},
+    },
+    "vdbackup": {
+        "license": "AGPL-3.0", "categories": ["Utilities", "Magisk", "KernelSU", "APatch"],
+        "features": {"service": True, "post_fs_data": True, "sepolicy": True, "webroot": True},
+    },
+    "vddropbear": {
+        "license": "Apache-2.0", "categories": ["Network", "Utilities", "Magisk", "KernelSU", "APatch"],
+        "features": {"service": True, "action": True, "sepolicy": True, "webroot": True},
+    },
+    "vdinstaller": {
+        "license": "AGPL-3.0", "categories": ["Utilities", "Magisk", "KernelSU", "APatch"],
+        "features": {"service": True, "sepolicy": True, "webroot": True},
+    },
+    "vdgoogle": {
+        "license": "AGPL-3.0", "categories": ["Utilities", "Magisk", "KernelSU"],
+        "features": {"service": True, "webroot": True},
+    },
+    "deadhand": {
+        "license": "MIT", "categories": ["Security", "Magisk", "KernelSU", "APatch"],
+        "features": {"service": True, "post_fs_data": True, "action": True},
+    },
+    "AZenith": {
+        "license": "Apache-2.0", "categories": ["Performance", "Magisk", "KernelSU"],
+        "features": {"service": True, "post_fs_data": True, "action": True, "sepolicy": True},
+    },
+    "CRecordEvolution": {
+        "license": "GPL-2.0", "categories": ["Utility", "Magisk", "KernelSU"],
+        "features": {"service": True, "action": True, "webroot": True},
+    },
+    "magic_v2ray": {
+        "license": "GPL-3.0", "categories": ["Network", "Magisk", "KernelSU"],
+        "features": {"action": True},
+    },
+    "galaxy_watch_nfc_provide": {
+        "license": "GPL-3.0", "categories": ["Utility", "KernelSU"],
+        "features": {"service": True, "post_fs_data": True},
+    },
+    "fusehide": {
+        "features": {"service": True, "post_fs_data": True, "sepolicy": True, "action": True},
+        "permissions": [
+            "magisk.permission.SERVICE", "magisk.permission.POST_FS_DATA",
+            "magisk.permission.SEPOLICY", "magisk.permission.ACTION",
+            "mmrl.permission.DEXS",
+        ],
+    },
+}
+
+
+def normalize_index_entries(index, modules_dir):
+    """Restore canonical MMRL index fields after an mmrl-util ONLINE_JSON rebuild."""
+    changed = False
+    for mod in (index or {}).get("modules") or []:
+        mid = mod.get("id")
+        meta = mod.pop("metadata", None)
+        track = mod.get("track") or {}
+        bloated = isinstance(track, dict) and ("options" in track or "enable" in track)
+        if meta is not None or bloated:
+            changed = True
+            meta = meta if isinstance(meta, dict) else {}
+            for key in ("license", "homepage", "source", "support"):
+                val = meta.get(key) or (track.get(key) if bloated else None)
+                if val and key != "source" and mod.get(key) != val:
+                    mod[key] = val
+            for key in ("category", "categories", "maxApi", "minApi", "verified", "arch"):
+                val = track.get(key) if bloated else None
+                if val is not None and mod.get(key) != val:
+                    mod[key] = val
+            source = mod.get("homepage") or track.get("source") or track.get("update_to") or ""
+            if source.endswith(".git"):
+                source = source[:-4]
+            mod["track"] = {
+                "type": track.get("type") or "GIT",
+                "added": int(track.get("added") or mod.get("added") or 1782357243),
+                "source": source,
+                "antifeatures": None,
+                "build_metadata": f"https://zelect0r.github.io/zamr/modules/{mid}/track.json",
+                "name": mid,
+            }
+        override = CANONICAL_OVERRIDES.get(mid) or {}
+        features = override.get("features")
+        if features:
+            features = dict(features)
+            permissions = override.get("permissions") or [
+                perm for key, perm in _PERM_MAP if features.get(key)
+            ]
+            if mod.get("features") != features:
+                mod["features"] = features
+                changed = True
+            if mod.get("permissions") != permissions:
+                mod["permissions"] = permissions
+                changed = True
+        for key, value in override.items():
+            if key in ("features", "permissions"):
+                continue
+            if key == "license" or mod.get(key) in (None, "", []):
+                if mod.get(key) != value:
+                    mod[key] = value
+                    changed = True
+        if (mod.get("license") or "").strip() not in ALLOWED_LICENSES:
+            mod["license"] = "Unknown"
+            changed = True
+        cat = mod.get("categories")
+        if isinstance(cat, list) and cat and not mod.get("category"):
+            mod["category"] = cat[0]
+            changed = True
+        elif not mod.get("category"):
+            mod["category"] = "Utility"
+            changed = True
+    return changed
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=Path(__file__).resolve().parent.parent)
@@ -929,6 +1066,12 @@ def main():
             if not mod.get("support"):
                 mod["support"] = f"{homepage.rstrip('/')}/issues"
                 changed = True
+
+    # mmrl-util's ONLINE_JSON rebuild emits nested metadata and drops canonical
+    # top-level fields; restore them before publishing the index.
+    if index is not None:
+        if normalize_index_entries(index, modules_dir):
+            changed = True
 
     # Mirror API-level and architecture metadata from each track.json into the
     # published index so the landing page can filter and display them.

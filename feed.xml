@@ -5,13 +5,111 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 07:29:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:18:28 +0000</lastBuildDate>
     <item>
-      <title>MagicNet v1.9.47</title>
-      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.47/magicnet_installer.zip</link>
+      <title>S23 Ultra Tweaks v1.8.41</title>
+      <link>https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-228-pkgcache/s23-ultra-tweaks-v1.8.41-test-228-pkgcache-test.zip</link>
+      <description>S24 features on a rooted Galaxy S23 Ultra in six categories (connectivity, camera, display, Galaxy AI, battery, carrier); open the module page to choose.</description>
+      <guid isPermaLink="false">s23_ultra_tweaks-v1.8.41</guid>
+      <pubDate>Fri, 01 Jan 2027 20:31:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>MagicNet v1.9.51</title>
+      <link>https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/magicnet_installer.zip</link>
       <description>Performance/Tweaks</description>
-      <guid isPermaLink="false">magicnet-v1.9.47</guid>
-      <pubDate>Thu, 31 Dec 2026 05:09:54 +0000</pubDate>
+      <guid isPermaLink="false">magicnet-v1.9.51</guid>
+      <pubDate>Fri, 01 Jan 2027 17:03:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>IHateAds v1.0.187</title>
+      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.187/ihateads-v1.0.187-universal.zip</link>
+      <description>Zero-reboot Rust ad blocker (DNS/HTTPS filtering, per-app firewall, DPI bypass, WireGuard) for rooted Android; keeps VPN slot free.</description>
+      <guid isPermaLink="false">ihateads-v1.0.187</guid>
+      <pubDate>Fri, 01 Jan 2027 16:15:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>NextBoard v1.1.0</title>
+      <link>https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip</link>
+      <description>More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.</description>
+      <guid isPermaLink="false">nextboard-v1.1.0</guid>
+      <pubDate>Fri, 01 Jan 2027 15:02:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Specter v2.1.0</title>
+      <link>https://github.com/dpejoh/specter/releases/download/v2.1.0/specter-v2.1.0.zip</link>
+      <description>Unified Play Integrity and root hiding stack for Android</description>
+      <guid isPermaLink="false">specter-v2.1.0</guid>
+      <pubDate>Fri, 01 Jan 2027 11:39:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>z-loader v0.6.5-139-b4038-release</title>
+      <link>https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.5-139-b4038-release/ZLoader-Vega-v0.6.5-139-b4038-release.zip</link>
+      <description>eBPF-based Zygote process injection framework (no ZygiskNext/ReZygisk required)</description>
+      <guid isPermaLink="false">zloader_core-v0.6.5-139-b4038-release</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>phDroid v2.1.3</title>
+      <link>https://github.com/Dere3046/_patchHarmony/releases/download/v2.1.3/phDroid-2.1.3-native.zip</link>
+      <description>patchHarmony wrapper</description>
+      <guid isPermaLink="false">phdroid-v2.1.3</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>-𝗔𝗦𝗕 🛸 67</title>
+      <link>https://github.com/krilikd-factory/AutoSystemBoost/releases/download/67/ASB-V67.zip</link>
+      <description>All-in-one system tweaker for OnePlus: CPU governor, thermal &amp; battery management, Wi-Fi/DSP/display optimizations, with a 13-language WebUI</description>
+      <guid isPermaLink="false">asb-67</guid>
+      <pubDate>Thu, 31 Dec 2026 21:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>YukiZygisk v0.7.0-10247</title>
+      <link>https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-53031289413/YukiZygisk-v0.7.0-10247-all-kmi-arm64-v8a.zip</link>
+      <description>Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)</description>
+      <guid isPermaLink="false">yukizygisk-v0.7.0-10247</guid>
+      <pubDate>Thu, 31 Dec 2026 20:16:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tosya v0.8.0-10228</title>
+      <link>https://github.com/Rouyashiki/Tosya/releases/download/ci-53014151835/Tosya-v0.8.0-10228-all-kmi-arm64.zip</link>
+      <description>Kernel-level app hiding companion for Hide My Applist (HMA / HMA-OSS)</description>
+      <guid isPermaLink="false">tosya-v0.8.0-10228</guid>
+      <pubDate>Thu, 31 Dec 2026 18:11:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>SvcHub v1.6.3</title>
+      <link>https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip</link>
+      <description>App-Manager</description>
+      <guid isPermaLink="false">svchub-v1.6.3</guid>
+      <pubDate>Thu, 31 Dec 2026 17:57:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compression Tools v2.1.0_beta</title>
+      <link>https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.1.0_beta/compression_tools_2.1.0_beta.zip</link>
+      <description>Compression Tools Magisk module</description>
+      <guid isPermaLink="false">compression-tools-v2.1.0_beta</guid>
+      <pubDate>Thu, 31 Dec 2026 15:19:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Debug Tools v9.3.4.21_beta</title>
+      <link>https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.21_beta/DebugTools_9.3.4.21_beta.zip</link>
+      <description>Debug Tools Magisk module</description>
+      <guid isPermaLink="false">debug-tools-v9.3.4.21_beta</guid>
+      <pubDate>Thu, 31 Dec 2026 15:18:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>DuckUSB (Zygisk) zygisk-v2.2.8</title>
+      <link>https://github.com/Bouteillepleine/DuckUSB/releases/download/zygisk-v2.2.8/DuckUSB-Zygisk-2.2.8-release.zip</link>
+      <description>Hides USB debugging, wireless debugging and Developer Options from chosen apps, and suppresses the USB debugging notification.</description>
+      <guid isPermaLink="false">duckusb_zygisk-zygisk-v2.2.8</guid>
+      <pubDate>Thu, 31 Dec 2026 14:28:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brutal Busybox v1.39.0.6</title>
+      <link>https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.6/Brutal_busybox_v1.39.0.6_feravolt_multiarch.zip</link>
+      <description>Static BusyBox for ARMv7, ARM64, x86 and x86-64. Android NDK Clang with LTO and Polly. Based on BusyBox development sources.</description>
+      <guid isPermaLink="false">busybox-brutal-v1.39.0.6</guid>
+      <pubDate>Thu, 31 Dec 2026 13:59:22 +0000</pubDate>
     </item>
     <item>
       <title>Meow Zygisk v6</title>
@@ -28,46 +126,11 @@
       <pubDate>Thu, 31 Dec 2026 01:35:05 +0000</pubDate>
     </item>
     <item>
-      <title>YukiZygisk v0.7.0-10246</title>
-      <link>https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip</link>
-      <description>Standalone kernel-level Zygisk implementation (no Magisk Zygisk required)</description>
-      <guid isPermaLink="false">yukizygisk-v0.7.0-10246</guid>
-      <pubDate>Wed, 30 Dec 2026 19:19:38 +0000</pubDate>
-    </item>
-    <item>
       <title>Big Brother v0.8.2</title>
       <link>https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip</link>
       <description>Records app access to private data and shows you what apps look at behind your back</description>
       <guid isPermaLink="false">big_brother-v0.8.2</guid>
       <pubDate>Wed, 30 Dec 2026 16:54:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tosya v0.8.0-10226</title>
-      <link>https://github.com/Rouyashiki/Tosya/releases/download/ci-52784898895/Tosya-v0.8.0-10226-all-kmi-arm64.zip</link>
-      <description>Kernel-level app hiding companion for Hide My Applist (HMA / HMA-OSS)</description>
-      <guid isPermaLink="false">tosya-v0.8.0-10226</guid>
-      <pubDate>Wed, 30 Dec 2026 15:53:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>SvcHub v1.6.2</title>
-      <link>https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip</link>
-      <description>App-Manager</description>
-      <guid isPermaLink="false">svchub-v1.6.2</guid>
-      <pubDate>Wed, 30 Dec 2026 15:47:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>NextBoard v1.0.8</title>
-      <link>https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip</link>
-      <description>More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.</description>
-      <guid isPermaLink="false">nextboard-v1.0.8</guid>
-      <pubDate>Wed, 30 Dec 2026 14:51:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>DuckUSB (Zygisk) zygisk-v2.2.7</title>
-      <link>https://github.com/Bouteillepleine/DuckUSB/releases/download/zygisk-v2.2.7/DuckUSB-Zygisk-2.2.7-release.zip</link>
-      <description>Hides USB debugging, wireless debugging and Developer Options from chosen apps, and suppresses the USB debugging notification.</description>
-      <guid isPermaLink="false">duckusb_zygisk-zygisk-v2.2.7</guid>
-      <pubDate>Wed, 30 Dec 2026 12:07:44 +0000</pubDate>
     </item>
     <item>
       <title>CZero v1.3.45</title>
@@ -103,13 +166,6 @@
       <description>Zygisk module for Magisk/KSU/APatch. Unlocks higher FPS via per-app device, GPU, and CPU spoofing with reversible performance daemon and WebUI.</description>
       <guid isPermaLink="false">Game-Unlocker-v2.3.0-beta.5</guid>
       <pubDate>Tue, 29 Dec 2026 21:21:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>IHateAds v1.0.180</title>
-      <link>https://github.com/ash-iir/ihateads/releases/download/v1.0.180/ihateads-v1.0.180-universal.zip</link>
-      <description>Zero-reboot Rust ad blocker (DNS/HTTPS filtering, per-app firewall, DPI bypass, WireGuard) for rooted Android; keeps VPN slot free.</description>
-      <guid isPermaLink="false">ihateads-v1.0.180</guid>
-      <pubDate>Tue, 29 Dec 2026 19:43:20 +0000</pubDate>
     </item>
     <item>
       <title>NetProxy v9.2.7</title>
@@ -182,13 +238,6 @@
       <pubDate>Mon, 28 Dec 2026 21:47:43 +0000</pubDate>
     </item>
     <item>
-      <title>z-loader v0.6.4-129-d53c7-release</title>
-      <link>https://github.com/wangxin3531/ZLoader-Vega/releases/download/v0.6.4-129-d53c7-release/ZLoader-Vega-v0.6.4-129-d53c7-release.zip</link>
-      <description>eBPF-based Zygote process injection framework (no ZygiskNext/ReZygisk required)</description>
-      <guid isPermaLink="false">zloader_core-v0.6.4-129-d53c7-release</guid>
-      <pubDate>Mon, 28 Dec 2026 18:32:20 +0000</pubDate>
-    </item>
-    <item>
       <title>KHush v0.2-beta.4</title>
       <link>https://github.com/RabehX/KHush/releases/download/v0.2-beta.4/KHush-v0.2-beta.4-release.zip</link>
       <description>Privacy/Einstellungen</description>
@@ -243,13 +292,6 @@
       <description>48mm (2x) lossless zoom, rear camera suite (1 VI/1 VII Zunda SR, OIS curves, 1 VII Auto-HDR, CAC23, Demosaic36, highlight-safe LTM/Marble HDR, MFNR/Night/ISP/video), opt-in native 4K display, wired Hi-Fi audio, and UFS/CPU/network/security tweaks for Xperia 1 V (stock Android 15 </description>
       <guid isPermaLink="false">x1v-inf-core-v0.5.21</guid>
       <pubDate>Sun, 27 Dec 2026 09:18:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>S23 Ultra Tweaks v1.8.39</title>
-      <link>https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.39/s23-ultra-tweaks-v1.8.39.zip</link>
-      <description>S24 features on a rooted Galaxy S23 Ultra in six categories (connectivity, camera, display, Galaxy AI, battery, carrier); open the module page to choose.</description>
-      <guid isPermaLink="false">s23_ultra_tweaks-v1.8.39</guid>
-      <pubDate>Sat, 26 Dec 2026 14:15:41 +0000</pubDate>
     </item>
     <item>
       <title>Magic Mount-rs v4.3.1</title>
@@ -378,13 +420,6 @@
       <pubDate>Wed, 23 Dec 2026 18:37:31 +0000</pubDate>
     </item>
     <item>
-      <title>Compression Tools v2.0.0</title>
-      <link>https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android/releases/download/v2.0.0/compression_tools_2.0.0.zip</link>
-      <description>Compression Tools Magisk module</description>
-      <guid isPermaLink="false">compression-tools-v2.0.0</guid>
-      <pubDate>Wed, 23 Dec 2026 18:22:11 +0000</pubDate>
-    </item>
-    <item>
       <title>Droidspaces Container Engine &amp; WebUI v7.6.0</title>
       <link>https://github.com/latifangren/droidspaces-webui/releases/download/v7.6.0/droidspaces-unified-v7.6.0.zip</link>
       <description>Headless Container Engine for Android (C Musl Daemon + Svelte 5 WebUI Dashboard on port 84) with App Marketplace, Multi-pane Terminal, and Live Resource Graph</description>
@@ -434,13 +469,6 @@
       <pubDate>Tue, 22 Dec 2026 06:16:09 +0000</pubDate>
     </item>
     <item>
-      <title>Debug Tools v9.3.4.20</title>
-      <link>https://github.com/bnsmb/Magisk-Module-with-Debug-tools/releases/download/v9.3.4.20/DebugTools_9.3.4.20.zip</link>
-      <description>Debug Tools Magisk module</description>
-      <guid isPermaLink="false">debug-tools-v9.3.4.20</guid>
-      <pubDate>Mon, 21 Dec 2026 20:23:04 +0000</pubDate>
-    </item>
-    <item>
       <title>Network Tools v2.0.0</title>
       <link>https://github.com/bnsmb/Magisk-Module-with-network-tools/releases/download/v2.0.0/network_tools_2.0.0.zip</link>
       <description>Tools</description>
@@ -455,13 +483,6 @@
       <pubDate>Mon, 21 Dec 2026 14:37:10 +0000</pubDate>
     </item>
     <item>
-      <title>OhMyKeymint-webui-addon v0.1.1-canary-c2252dd</title>
-      <link>https://github.com/Najip/OhMyKeymint-webui-addon/releases/download/canary/OhMyKeymint-webui-addon-canary-v0.1.1-c2252dd.zip</link>
-      <description>WebUI addon for OhMyKeymint. Installs fine even without OMK (greyed out until it is there).</description>
-      <guid isPermaLink="false">omk_control-v0.1.1-canary-c2252dd</guid>
-      <pubDate>Mon, 21 Dec 2026 02:13:52 +0000</pubDate>
-    </item>
-    <item>
       <title>OPCamera for OnePlus 6 / 6T v1.1.2</title>
       <link>https://github.com/juliazero/OPCamera-6-6t/releases/download/v1.1.2/OPCamera-v1.1.2-6-6T.zip</link>
       <description>OxygenOS Camera 3.14.40 for Android 15/17 on OnePlus 6 / 6T. Magisk / KernelSU / APatch.</description>
@@ -474,13 +495,6 @@
       <description>Enable &quot;USB debugging (Security settings)&quot; / &quot;USB install&quot; / fastboot on rooted MIUI without Mi account &amp; SIM. Sets persist.security.adbinstall, persist.security.adbinput, persist.fastboot.enable to 1 on every boot so scrcpy/Total Control etc. can inject input.</description>
       <guid isPermaLink="false">xiaomi_usb_sec_bypass-v1.1</guid>
       <pubDate>Sun, 20 Dec 2026 16:58:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Brutal Busybox v1.39.0.4</title>
-      <link>https://github.com/feravolt/Busybox-brutal/releases/download/v1.39.0.4/Brutal_busybox_v1.39.0.4_feravolt_multiarch.zip</link>
-      <description>Static BusyBox for ARMv7, ARM64, x86 and x86-64. Android NDK Clang with LTO and Polly. Based on BusyBox development sources.</description>
-      <guid isPermaLink="false">busybox-brutal-v1.39.0.4</guid>
-      <pubDate>Sun, 20 Dec 2026 11:33:20 +0000</pubDate>
     </item>
     <item>
       <title>SUSFS Guard LKM v2.4.0-r9</title>
@@ -567,13 +581,6 @@
       <pubDate>Thu, 17 Dec 2026 18:52:49 +0000</pubDate>
     </item>
     <item>
-      <title>-𝗔𝗦𝗕 🛸 66</title>
-      <link>https://github.com/krilikd-factory/AutoSystemBoost/releases/download/66/ASB-V66.zip</link>
-      <description>All-in-one system tweaker for OnePlus: CPU governor, thermal &amp; battery management, Wi-Fi/DSP/display optimizations, with a 13-language WebUI</description>
-      <guid isPermaLink="false">asb-66</guid>
-      <pubDate>Wed, 16 Dec 2026 14:49:51 +0000</pubDate>
-    </item>
-    <item>
       <title>Android USB RNDIS Transparent Gateway v1.6.10</title>
       <link>https://github.com/shao-ye/android-usb-gateway/releases/download/v1.6.10/android-usb-gateway-magisk-v1.6.10.zip</link>
       <description>Turn a rooted Android phone (e.g. Samsung Galaxy S8) into a plug-and-play USB RNDIS transparent proxy gateway with sing-box + Xray dual-core Web panel and zero-knowledge E2EE cloud sync.</description>
@@ -649,13 +656,6 @@
       <description>Composite USB gadget builder: bootable storage, USB tethering and HID from one cable.</description>
       <guid isPermaLink="false">usb-arsenal-v1.8.5</guid>
       <pubDate>Sat, 12 Dec 2026 14:10:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>phDroid v2.0.5</title>
-      <link>https://github.com/Dere3046/_patchHarmony/releases/download/v2.0.5/phDroid-2.0.5-main-native.zip</link>
-      <description>patchHarmony wrapper</description>
-      <guid isPermaLink="false">phdroid-v2.0.5</guid>
-      <pubDate>Sat, 12 Dec 2026 08:57:43 +0000</pubDate>
     </item>
     <item>
       <title>Auto USB 1.1.2</title>
@@ -943,13 +943,6 @@
       <description>Replaces Google Services with microG</description>
       <guid isPermaLink="false">noogle-microg-v2026.11.13</guid>
       <pubDate>Fri, 13 Nov 2026 03:07:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Specter v2.0.0</title>
-      <link>https://github.com/dpejoh/specter/releases/download/v2.0.0/specter-v2.0.0.zip</link>
-      <description>Unified Play Integrity and root hiding stack for Android</description>
-      <guid isPermaLink="false">specter-v2.0.0</guid>
-      <pubDate>Tue, 10 Nov 2026 08:16:54 +0000</pubDate>
     </item>
     <item>
       <title>device_faker v1.7.0</title>

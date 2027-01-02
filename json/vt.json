@@ -1737,20 +1737,6 @@
       "scanned_at": 1798633200,
       "checked_at": 1798830082
     },
-    "https://github.com/Najip/OhMyKeymint-webui-addon/releases/download/canary/OhMyKeymint-webui-addon-canary-v0.1.1-c2252dd.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 58,
-        "undetected": 35,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hamlwL09oTXlLZXltaW50LXdlYnVpLWFkZG9uL3JlbGVhc2VzL2Rvd25sb2FkL2NhbmFyeS9PaE15S2V5bWludC13ZWJ1aS1hZGRvbi1jYW5hcnktdjAuMS4xLWMyMjUyZGQuemlw",
-      "scanned_at": 1798633231,
-      "checked_at": 1798830113
-    },
     "https://github.com/CHERWING/xiaomi_usb_security_bypass/releases/download/v1.1/xiaomi_usb_security_bypass_v1.1.zip": {
       "status": "clean",
       "stats": {

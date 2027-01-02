@@ -31755,45 +31755,6 @@
       "support": "https://github.com/twoone-3/AdGuardHomeForRoot/issues"
     },
     {
-      "id": "omk_control",
-      "name": "OhMyKeymint-webui-addon",
-      "version": "v0.1.1-canary-c2252dd",
-      "versionCode": 1799958233,
-      "author": "Najip",
-      "description": "WebUI addon for OhMyKeymint. Installs fine even without OMK (greyed out until it is there).",
-      "added": 1798631700,
-      "category": "Root Hide",
-      "categories": [
-        "Root Hide",
-        "Magisk"
-      ],
-      "homepage": "https://github.com/Najip/OhMyKeymint-webui-addon",
-      "license": "Unknown",
-      "verified": true,
-      "track": {
-        "type": "GIT",
-        "added": 1798631700,
-        "source": "https://github.com/Najip/OhMyKeymint-webui-addon",
-        "antifeatures": null,
-        "build_metadata": "https://zelect0r.github.io/zamr/modules/omk_control/track.json",
-        "name": "omk_control"
-      },
-      "versions": [
-        {
-          "timestamp": 1797819232,
-          "version": "v0.1.1-canary-c2252dd",
-          "versionCode": 1799958233,
-          "zipUrl": "https://github.com/Najip/OhMyKeymint-webui-addon/releases/download/canary/OhMyKeymint-webui-addon-canary-v0.1.1-c2252dd.zip",
-          "changelog": "Rolling CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\n\nversion: v0.1.1-canary-c2252dd\nversionCode: 1799958233\ncommit: c2252ddd09b6b27f7cd7324a9534b206146725de\n",
-          "size": 319435,
-          "prerelease": true
-        }
-      ],
-      "size": 319435,
-      "readme": "https://raw.githubusercontent.com/Najip/OhMyKeymint-webui-addon/main/README.md",
-      "support": "https://github.com/Najip/OhMyKeymint-webui-addon/issues"
-    },
-    {
       "id": "xiaomi_usb_sec_bypass",
       "name": "Xiaomi USB Security Bypass",
       "version": "v1.1",

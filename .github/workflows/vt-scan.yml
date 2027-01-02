@@ -1,6 +1,12 @@
 name: VirusTotal scan
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "json/modules.json"
+      - ".github/vt_scan.py"
+      - ".github/workflows/vt-scan.yml"
   workflow_dispatch:
   schedule:
     # Run once daily after index updates have settled.
@@ -25,11 +31,19 @@ jobs:
           python-version: "3.12"
 
       - name: Submit latest release URLs to VirusTotal
+        id: scan
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
-        run: python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
+        run: |
+          python .github/vt_scan.py --root "$GITHUB_WORKSPACE"
+          if git diff --quiet -- json/vt.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Sign VirusTotal results
+        if: steps.scan.outputs.changed == 'true'
         env:
           FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
           FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
@@ -47,6 +61,7 @@ jobs:
           rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/vt.sig
 
       - name: Refresh badges from VirusTotal results
+        if: steps.scan.outputs.changed == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/gen_badges.py --status --root "$GITHUB_WORKSPACE"

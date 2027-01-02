@@ -57,7 +57,7 @@ jobs:
           # prepare_sync.py disabled tracks whose release asset is unchanged;
           # always restore them before validating the published index.
           set +e
-          mmrl-util sync --size 400
+          python3 .github/run_mmrl_sync.py sync --size 400
           sync_rc=$?
           set -e
           python .github/prepare_sync.py --restore --state /tmp/zamr-sync-disabled.json

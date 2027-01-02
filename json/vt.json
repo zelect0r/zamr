@@ -1,5 +1,5 @@
 {
-  "updated": 1798892293,
+  "updated": 1798900694,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2942,32 +2942,32 @@
       "checked_at": 1798885777
     },
     "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-913/Zygisk-Next-1.5.4-913-8337c42-release.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 60,
+        "undetected": 33,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RyLVRTTkcvWnlnaXNrTmV4dC9yZWxlYXNlcy9kb3dubG9hZC9jaS05MTMvWnlnaXNrLU5leHQtMS41LjQtOTEzLTgzMzdjNDItcmVsZWFzZS56aXA",
-      "scanned_at": 0,
-      "checked_at": 1798892293
+      "scanned_at": 1798892293,
+      "checked_at": 1798900694
     },
     "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v621-e79cb0c/Sui-v13.5.4.3_621-e79cb0c-release.zip": {
-      "status": "pending",
+      "status": "clean",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
-        "harmless": 0,
-        "undetected": 0,
+        "harmless": 59,
+        "undetected": 34,
         "timeout": 0,
-        "total": 0
+        "total": 93
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni96eWdpc2stc3VpL3JlbGVhc2VzL2Rvd25sb2FkL3Y2MjEtZTc5Y2IwYy9TdWktdjEzLjUuNC4zXzYyMS1lNzljYjBjLXJlbGVhc2Uuemlw",
-      "scanned_at": 0,
-      "checked_at": 1798892309
+      "scanned_at": 1798892308,
+      "checked_at": 1798900709
     }
   }
 }

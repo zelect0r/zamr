@@ -78,29 +78,30 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          files="json/vt.json json/vt.sig assets/badges/white README.md"
-          if [ -z "$(git status --porcelain -- $files)" ]; then
+          files=(json/vt.json json/vt.sig assets/badges/white README.md)
+          if [ -z "$(git status --porcelain -- "${files[@]}")" ]; then
             exit 0
           fi
           cp json/vt.json /tmp/vt.json
           cp json/vt.sig /tmp/vt.sig
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add $files
+          git add "${files[@]}"
           git commit -m "Update VirusTotal scan results"
           for attempt in 1 2 3; do
             if git push; then
               exit 0
             fi
+            echo "Push rejected (attempt $attempt); retrying on latest main."
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/vt.json json/vt.json
             cp /tmp/vt.sig json/vt.sig
             python .github/gen_badges.py --status --root "$GITHUB_WORKSPACE"
             python .github/update_readme_stats.py --root "$GITHUB_WORKSPACE"
-            if [ -z "$(git status --porcelain -- $files)" ]; then
+            if [ -z "$(git status --porcelain -- "${files[@]}")" ]; then
               exit 0
             fi
-            git add $files
+            git add "${files[@]}"
             git commit -m "Update VirusTotal scan results" || exit 0
           done

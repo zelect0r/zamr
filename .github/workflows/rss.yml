@@ -46,6 +46,7 @@ jobs:
             if git push; then
               exit 0
             fi
+            echo "Push rejected (attempt $attempt); retrying on latest main."
             git fetch origin main
             git reset --hard origin/main
             python .github/gen_rss.py --root "$GITHUB_WORKSPACE"

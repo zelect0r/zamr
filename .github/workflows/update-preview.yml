@@ -74,6 +74,7 @@ jobs:
             if git push; then
               exit 0
             fi
+            echo "Push rejected (attempt $attempt); retrying on latest main."
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/landing-preview-dark.png "$file"

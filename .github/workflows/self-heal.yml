@@ -37,10 +37,12 @@ jobs:
         id: repair
         run: |
           python3 .github/self_heal.py --root "$GITHUB_WORKSPACE" | tee /tmp/heal.json
-          echo "index_changed=$(jq -r .index_changed /tmp/heal.json)" >> "$GITHUB_OUTPUT"
-          echo "signature_ok=$(jq -r .signature_ok /tmp/heal.json)" >> "$GITHUB_OUTPUT"
-          echo "vt_signature_ok=$(jq -r .vt_signature_ok /tmp/heal.json)" >> "$GITHUB_OUTPUT"
-          echo "unresolved=$(jq -r '.unresolved | length' /tmp/heal.json)" >> "$GITHUB_OUTPUT"
+          {
+            echo "index_changed=$(jq -r .index_changed /tmp/heal.json)"
+            echo "signature_ok=$(jq -r .signature_ok /tmp/heal.json)"
+            echo "vt_signature_ok=$(jq -r .vt_signature_ok /tmp/heal.json)"
+            echo "unresolved=$(jq -r '.unresolved | length' /tmp/heal.json)"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Re-sign stale feed signatures
         if: steps.repair.outputs.signature_ok == 'false' || steps.repair.outputs.vt_signature_ok == 'false'
@@ -80,14 +82,14 @@ jobs:
       - name: Commit repairs
         id: commit
         run: |
-          files="json/modules.json json/modules.sig json/vt.sig keys assets/badges feed.xml"
+          files=(json/modules.json json/modules.sig json/vt.sig keys assets/badges feed.xml)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -z "$(git status --porcelain -- $files)" ]; then
+          if [ -z "$(git status --porcelain -- "${files[@]}")" ]; then
             echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git add $files
+          git add "${files[@]}"
           git commit -m "Self-heal: repair index, signature or derived artifacts"
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then
@@ -105,12 +107,12 @@ jobs:
             if [ -f /tmp/repaired-vt.sig ] && [ "$(jq -r .vt_signature_ok /tmp/heal_retry.json 2>/dev/null)" = "false" ]; then
               cp /tmp/repaired-vt.sig json/vt.sig
             fi
-            if [ -z "$(git status --porcelain -- $files)" ]; then
+            if [ -z "$(git status --porcelain -- "${files[@]}")" ]; then
               rm -f /tmp/repaired-modules.sig /tmp/repaired-vt.sig
               echo "pushed=false" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            git add $files
+            git add "${files[@]}"
             git commit -m "Self-heal: repair index, signature or derived artifacts"
           done
           rm -f /tmp/repaired-modules.sig /tmp/repaired-vt.sig

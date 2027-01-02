@@ -51,27 +51,28 @@ jobs:
 
       - name: Commit views count
         run: |
-          files="json/repo_views.json assets/badges README.md"
-          if [ -z "$(git status --porcelain -- $files)" ]; then
+          files=(json/repo_views.json assets/badges README.md)
+          if [ -z "$(git status --porcelain -- "${files[@]}")" ]; then
             exit 0
           fi
           cp json/repo_views.json /tmp/repo_views.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add $files
+          git add "${files[@]}"
           git commit -m "Update repository views count"
           for attempt in 1 2 3; do
             if git push; then
               exit 0
             fi
+            echo "Push rejected (attempt $attempt); retrying on latest main."
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/repo_views.json json/repo_views.json
             python .github/gen_badges.py --root "$GITHUB_WORKSPACE"
             python .github/update_readme_stats.py --root "$GITHUB_WORKSPACE"
-            if [ -z "$(git status --porcelain -- $files)" ]; then
+            if [ -z "$(git status --porcelain -- "${files[@]}")" ]; then
               exit 0
             fi
-            git add $files
+            git add "${files[@]}"
             git commit -m "Update repository views count" || exit 0
           done

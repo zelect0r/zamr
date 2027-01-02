@@ -3,43 +3,574 @@
   "timestamp": 1794069352.0,
   "versions": [
     {
-      "timestamp": 1794069352,
+      "timestamp": 1798856389,
+      "version": "1.5.4 (913-8337c42-release)",
+      "versionCode": 913,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-913/Zygisk-Next-1.5.4-913-8337c42-release.zip",
+      "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2027-01-02 02:19 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-913-8337c42-release.zip` | 6.90 MiB | `4ba32374500e2acab22c1a4015f0f4090b4f016198bb7500304a2cec1a45b86a` |\n",
+      "size": 7234566,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1798539991,
+      "version": "v1.5.4",
+      "versionCode": 154,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+      "changelog": "- 提升 root 实现最低要求：Magisk 31.1+；KernelSU 内核 UAPI 7+ （3.3.2+）\r\n- 支持 StepOS 16\r\n- 点击模块操作按钮可查看运行状态，30 秒内再次进入可收集并分享日志\r\n- 完善异常提示和日志收集，方便排查模块无法工作的问题\r\n- 修复其他一些问题\r\n\r\n---\r\n\r\n- Bump minimum root solution requirements: Magisk 31.1+; KernelSU kernel UAPI 7+ (3.3.2+)\r\n- Add support for StepOS 16\r\n- Tap the module action button to view its status; open it again within 30 seconds to collect and share logs\r\n- Improve error messages and log collection to help troubleshoot module issues\r\n- Fix some other issues\r\n\r\n---\r\n\r\nSHA256: da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+      "size": 7203196,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794069131,
       "version": "v1.5.3",
       "versionCode": 880,
-      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-      "changelog": "---\r\n\r\n- 适配 Android 17 QPR3\r\n- 修复一些死锁问题\r\n- 修复 16KB 页面兼容问题\r\n- 修复其他问题\r\n\r\n---\r\n\r\n- Added support for Android 17 QPR3\r\n- Fixed some deadlock issues\r\n- Fixed compatibility with 16 KB page sizes\r\n- Fixed some other issues\r\n\r\n---\r\n\r\nSHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
+      "changelog": "适配 Android 17 QPR3\r\n修复一些死锁问题\r\n修复 16KB 页面兼容问题\r\n修复其他问题\r\n\r\nAdded support for Android 17 QPR3\r\nFixed some deadlock issues\r\nFixed compatibility with 16 KB page sizes\r\nFixed some other issues\r\n\r\nSHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67\r\n",
       "size": 6638473,
       "prerelease": false,
       "sha256": "186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
     },
     {
-      "timestamp": 1791901486,
+      "timestamp": 1792026018,
       "version": "v1.5.2",
       "versionCode": 152,
-      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.2/Zygisk-Next-1.5.2-864-a4a72ce-release.zip",
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.2/Zygisk-Next-1.5.2-864-a4a72ce-release.zip",
       "changelog": "- 修复某些系统上导致应用崩溃的问题\r\n\r\n---\r\n\r\n- Fixed an issue that caused the app to crash on certain systems.\r\n\r\n---\r\n\r\nSHA256: ce50b13fecb9e4456db69ef17b715f7cfbc094004dd9f30f7d6348dfab619a96",
       "size": 6714344,
       "prerelease": false
     },
     {
-      "timestamp": 1791815695,
-      "version": "v1.5.1",
-      "versionCode": 151,
-      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.1/Zygisk-Next-1.5.1-862-56ae062-release.zip",
-      "changelog": "- 支持 riscv64 架构\r\n- 增加 zygote-blacklist ，允许停止注入某些 zygote （通过 WebUI 开关或 `znctl zygote-blacklist` 命令设置）\r\n- 修复 Android 17 QPR2 支持\r\n- 适配开启 CONFIG_PROC_MEM_FORCE_PTRACE 的内核\r\n- 修复一些其他问题\r\n\r\n---\r\n\r\n- Added support for the riscv64 architecture\r\n- Added a zygote blacklist to allow disabling injection into specific zygotes (configurable via the WebUI toggle or the `znctl zygote-blacklist` command)\r\n- Fixed support for Android 17 QPR2\r\n- Added compatibility for kernels with `CONFIG_PROC_MEM_FORCE_PTRACE` enabled\r\n- Fixed various other issues\r\n\r\n---\r\n\r\nSHA256: 17c506ffea119f03e5e9d9c70acd400efdd804f35d8968d0d56a5d66fea9f3ab",
-      "size": 6682412,
+      "timestamp": 1787705669,
+      "version": "v1.5.0",
+      "versionCode": 150,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.0/Zygisk-Next-1.5.0-843-5217106-release.zip",
+      "changelog": "- 适配 Android 17 QPR2 Beta 3\r\n- 新增 HyperOS Runtime 支持\r\n- 修复部分情况下 Zygisk 功能意外失效的问题\r\n- 修复 32 位 ARM 设备上的潜在异常\r\n- 调整 WebView 子进程 umount 方式，交由 Root 方案统一管理\r\n\r\n---\r\n\r\n- Supports Android 17 QPR2 Beta 3\r\n- Adds HyperOS Runtime support\r\n- Fixed an issue where Zygisk functionality would unexpectedly fail in some cases\r\n- Fixed potential anomalies on 32-bit ARM devices\r\n- Adjusted the WebView child process umount mechanism, now managed by Root solution.\r\n\r\n---\r\n\r\nSHA256: 474d58abc208c0779e7f8f1d8449db755a874d475c13b9cf8decf74bc171933b",
+      "size": 7529581,
       "prerelease": false
     },
     {
-      "timestamp": 1789877990,
-      "version": "v1.5.0",
-      "versionCode": 150,
-      "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.0/Zygisk-Next-1.5.0-843-5217106-release.zip",
-      "changelog": "2026.08.26\r\n\r\n---\r\n\r\n- 适配 Android 17 QPR2 Beta 3\r\n- 新增 [HyperOS Runtime 支持](https://github.com/LSPosed/ZygiskNext/blob/main/docs/hyos_runtime.md)\r\n- 修复部分情况下 Zygisk 功能意外失效的问题\r\n- 修复 32 位 ARM 设备上的潜在异常\r\n- 调整 WebView 子进程 umount 方式，交由 Root 方案统一管理\r\n\r\n---\r\n\r\n- Supports Android 17 QPR2 Beta 3\r\n- Adds [HyperOS Runtime support](https://github.com/LSPosed/ZygiskNext/blob/main/docs/hyos_runtime.md)\r\n- Fixed an issue where Zygisk functionality would unexpectedly fail in some cases\r\n- Fixed potential anomalies on 32-bit ARM devices\r\n- Adjusted the WebView child process umount mechanism, now managed by Root solution.\r\n\r\n---\r\n\r\nSHA256: 474d58abc208c0779e7f8f1d8449db755a874d475c13b9cf8decf74bc171933b",
-      "size": 7529581,
+      "timestamp": 1785905660,
+      "version": "v1.4.5",
+      "versionCode": 145,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.4.5/Zygisk-Next-1.4.5-836-b13d58a-release.zip",
+      "changelog": "- 支持 android 17 QPR2 Beta2\r\n- 修复一些其他兼容性问题\r\n\r\n---\r\n\r\n- Supports Android 17 QPR2 beta2\r\n- Fixed some other compatibility issues\r\n\r\n---\r\n\r\nSHA256: ac7be9b91c059586f268df73586752b2bd9eaeb3fac13b40cd85730c98428945",
+      "size": 7365185,
       "prerelease": false
+    },
+    {
+      "timestamp": 1785584587,
+      "version": "v1.4.4",
+      "versionCode": 144,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.4.4/Zygisk-Next-1.4.4-831-98fd9c6-release.zip",
+      "changelog": "- 适配 Meta Quest 的 stub zygote\r\n- 修复检测问题\r\n- 修复光速虚拟机 arm32 转译支持\r\n- 适配 KernelSU 的模拟软重启\r\n- 提升安全性\r\n\r\n感谢 @F-19-F 和 @grayawa 在 Meta Quest 3 上的测试\r\n\r\n---\r\n\r\n- Added support for Meta Quest stub zygote\r\n- Fixed detection issues\r\n- Fixed arm32 translation support for VPhone\r\n- Added support for KernelSU's emulated soft reboot\r\n- Enhanced security\r\n\r\nThanks to @F-19-F and @grayawa for testing on Meta Quest 3.\r\n\r\n---\r\n\r\nSHA256: 7b30d1d11e8fd18a9a971e8feee25e6e4d7e10d601f905ef4aacd806132df5bb\r\n",
+      "size": 7352670,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1784202679,
+      "version": "v1.4.3",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.4.3/Zygisk-Next-1.4.3-817-e815170-release.zip",
+      "changelog": "- 增加模块崩溃检查，如果模块导致系统崩溃，会尝试找出导致问题的模块并显示在 WebUI 和模块描述中\r\n- 增加导出 bugreport 功能，增加 action ，可通过 action 或 WebUI 导出并发送 bugreport\r\n- 提升安全性\r\n- WebUI 支持 RTL 布局\r\n- 更新 WebUI 翻译\r\n\r\n---\r\n\r\n- Added module crash checking. If a module causes a system crash, it will attempt to find the problematic module and display it in the WebUI and module description.\r\n- Added bug report export functionality and action. Bug reports can be exported and sent via action or WebUI.\r\n- Improved security.\r\n- WebUI supports RTL layout.\r\n- Update WebUI translations.\r\n\r\n---\r\n\r\nSHA256: 82fb9176037771a9ed4f6a530581c7826460dbc19ca5a6908b95c60b86903858",
+      "size": 7306746,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782134372,
+      "version": "v1.4.2",
+      "versionCode": 142,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.4.2/Zygisk-Next-1.4.2-789-119aaa0-release.zip",
+      "changelog": "- 修复一个崩溃问题\r\n- 修复与 Android 8 / 8.1 的兼容问题\r\n- WebUI 更新翻译\r\n\r\n---\r\n\r\n- Fixed a crash issue\r\n- Fixed compatibility issues with Android 8/8.1\r\n- WebUI translation update\r\n\r\n---\r\n\r\nSHA256: 44f17aacfc3e40747811445a8f3f627aba195115de2f9bcf2e6ed909a993fbab\r\n\r\n",
+      "size": 7032593,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782053198,
+      "version": "v1.4.1",
+      "versionCode": 141,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.4.1/Zygisk-Next-1.4.1-780-9d7024c-release.zip",
+      "changelog": "- 解决 ZN Linker 与某些模块的兼容性问题（[参见文档](https://github.com/Dr-TSNG/ZygiskNext/wiki/Zygisk-Next-Linker#141)）\r\n- 解决与光速虚拟机的兼容性问题\r\n- WebUI 补充翻译\r\n- 如果 zygisk 模块无法加载， WebUI 和模块状态会显示错误\r\n\r\n---\r\n\r\n- Resolved compatibility issues between ZN Linker and certain modules ([see documentation](https://github.com/Dr-TSNG/ZygiskNext/wiki/Zygisk-Next-Linker#141-1))\r\n- Resolved compatibility issues with VPhoneOS\r\n- Supplemented translation of WebUI\r\n- If zygisk modules fails to load, the WebUI and module status will display errors.\r\n\r\n---\r\n\r\nSHA256: 9bdc393f119c4b3bdad22701aeec04036ab4133e01453062e93a686922aa4a49",
+      "size": 5898969,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1781787077,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.4.0/Zygisk-Next-1.4.0-768-37ee2d5-release.zip",
+      "changelog": "- ZN Linker 支持使用线程本地存储 (TLS) 的模块\r\n- 修复一个崩溃问题\r\n- 修复一个检测问题\r\n- 调整 WebUI 模块列表对齐方式\r\n- 更新 WebUI 翻译\r\n\r\n---\r\n\r\n- ZN Linker now supports modules using Thread Local Storage (TLS)\r\n- Fixed a crash issue\r\n- Fixed a detection issue\r\n- Adjusted the alignment of the WebUI module list\r\n- Updated WebUI translations\r\n\r\n---\r\n\r\nSHA256: 97791423c705726478b95c2fb625af29f3899baff1a61e322f0977f0cb1141b1\r\n",
+      "size": 5844399,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1775635874,
+      "version": "v1.3.4",
+      "versionCode": 134,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.4/Zygisk-Next-1.3.4-746-d1b76b3-release.zip",
+      "changelog": "- 修复使用某些模块导致崩溃的问题\r\n- WebUI 增加 ZN 模块列表\r\n- 增加 Zygisk 模块错误检查机制，发现存在问题的模块会显示在 ZN 的模块状态和 WebUI 中（可检查的错误请参见[文档](https://github.com/Dr-TSNG/ZygiskNext/wiki/Module-issues)）\r\n- 补充 1.3.3 的更新：ZN 模块的 inline hook 功能无需额外在 sepolicy 增加 execmem 规则\r\n\r\n---\r\n\r\n- Fixed an issue that caused crashes when using certain modules.\r\n- Add ZN module list to the WebUI.\r\n- Add Zygisk module error checking mechanism. Modules with issues will be displayed in ZN's module status and WebUI (see [the documentation](https://github.com/Dr-TSNG/ZygiskNext/wiki/Module-issues) for checkable errors).\r\n- Supplemented the 1.3.3 update: ZN module inline hook functionality no longer requires adding an execmem rule to sepolicy.\r\n\r\n---\r\n\r\nSHA256: b330b368e6133b83c069c0ff1bb1bf81091afec5a8d6532d39c14bd1b7e5d367",
+      "size": 5704369,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1774139805,
+      "version": "v1.3.3",
+      "versionCode": 133,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.3/Zygisk-Next-1.3.3-731-1193e46-release.zip",
+      "changelog": "- 默认启用 ZN linker\r\n- 适配 Android Canary 2603 的相关改动\r\n- 提升对 nubia 系统、三星系统的兼容性\r\n- 修复某些情况下与 magisk 的兼容性问题\r\n- 修复其他小问题\r\n\r\n---\r\n\r\n- Enable ZN linker by default\r\n- Adapt to changes in Android Canary 2603\r\n- Improve compatibility with certain nubia and Samsung systems\r\n- Fix compatibility issues with Magisk in some cases\r\n- Fix other minor issues\r\n\r\n---\r\n\r\nSHA256: a528584874dd814423dece1a6bc734aee524886d74f4453f48af0715a7f0f5c4",
+      "size": 5663703,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766946709,
+      "version": "v1.3.2",
+      "versionCode": 132,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.2/Zygisk-Next-1.3.2-688-2c60cdd-release.zip",
+      "changelog": "- webui: 支持官方 KSU insets\r\n- webui: 增加内核卸载冲突提示\r\n- webui: 更新翻译\r\n- core: 支持 Android 16 QPR2\r\n- core: 更新 KernelSU 支持\r\n- core: 兼容更多虚拟机环境\r\n\r\n---\r\n\r\n- webui: Support official KSU insets\r\n- webui: Add alert info for kernel umount conflict\r\n- webui: Update translations\r\n- core: Support Android 16 QPR2\r\n- core: Update KernelSU support\r\n- core: Support more virtual machine environments\r\n\r\n---\r\n\r\nSHA256: 6eedf9401eeb0778febee48f08af8ea517208ceb31f644715e24ca2a57b59425",
+      "size": 5810459,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1763287328,
+      "version": "v1.3.1",
+      "versionCode": 131,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.1/Zygisk-Next-1.3.1-665-7e5b533-release.zip",
+      "changelog": "- 支持无 SELinux 环境（如 redroid）\r\n- 修复 ZN linker 对 libunwind 和 C++ 异常的支持\r\n- 修复 ZN module 定义多个作用域无效的问题\r\n- webui 增加更多翻译\r\n- 修复若干问题\r\n\r\n---\r\n\r\n- Supports SELinux-free environments (such as Redroid)\r\n- Fix ZN linker support for libunwind and C++ exceptions\r\n- Fix ZN module multiple scopes definition has no effect\r\n- Add more translation to the web UI\r\n- Fix several other issues\r\n\r\n---\r\n\r\nSHA256: 7ab5f6bb06c60c960f62fdbf2312e56b094ee91e44105a734a57c763c274b5c3",
+      "size": 6380762,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762252058,
+      "version": "v1.3.0",
+      "versionCode": 130,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.0/Zygisk-Next-1.3.0-648-4d40f10-release.zip",
+      "changelog": "- 推出内置的 Zygisk 模块加载器——Zygisk Next linker，详细介绍请参考 [Wiki](https://github.com/Dr-TSNG/ZygiskNext/wiki/Zygisk-Next-Linker#%E4%B8%AD%E6%96%87) ，建议启用以获得更好的隐蔽性；\r\n- 整合 Shamiko 的大部分功能，排除列表增加「仅还原挂载」模式，允许在对应用加载模块的同时还原挂载变更 ^1；\r\n- 允许以匿名内存形式加载模块；\r\n- 正确实现对多个 zygote 的支持（如一加 zygote_ocomp）；\r\n- 修复对低版本内核和部分 32 位设备的支持；\r\n- WebUI 增加更多语言翻译\r\n- 支持 KernelSU 新接口\r\n- 修复一些其他问题。\r\n\r\n注：\r\n\r\n^1: ZN 并未整合 Shamiko 的 prop 隐藏与字体模块处理功能。若需要 prop 隐藏，请自行提取 Shamiko 的 service.sh，并通过 service.d 等方式开机启动；若需要在 A12+ 设备上使用字体模块，请安装 [FontLoader](https://t.me/newqianzhuang/73) 。安装 ZN 前无需卸载 Shamiko，Shamiko 即使安装也不会被加载。对于 Magisk 用户，Shamiko 白名单对应于「将非 Root 应用视为排除列表」选项。\r\n\r\n可以使用 WebUI 或 CLI 配置新功能，CLI 命令如下：\r\n\r\n```\r\n/data/adb/modules/zygisksu/bin/zygiskd enforce-denylist <disabled|enabled|just_umount>\r\n/data/adb/modules/zygisksu/bin/zygiskd memory-type <default|anonymous>\r\n/data/adb/modules/zygisksu/bin/zygiskd linker <system|builtin>\r\n```\r\n\r\n所有选项即时生效。\r\n\r\n---\r\n\r\n- Introduce a built-in Zygisk module loader — Zygisk Next Linker. For detailed information, please refer to the [Wiki](https://github.com/Dr-TSNG/ZygiskNext/wiki/Zygisk-Next-Linker#english). It is recommended to enable for minimize detectable traces.\r\n- Integrate most of Shamiko’s functionality. Add a new “Unmount only” mode to the denylist, allowing module injection while restoring mount changes. ^1\r\n- Add support for loading modules to anonymous memory.\r\n- Properly implement multi-zygote support (e.g. OnePlus devices using zygote_ocomp).\r\n- Fix compatibility issues with older kernels and some 32-bit devices.\r\n- Add more translations to the WebUI\r\n- Support new interface of KernelSU\r\n- Fix several bugs and stability issues.\r\nNote:\r\n\r\n^1: ZN does not include Shamiko’s prop hiding or font module handling. If you need prop hiding, please extract service.sh from Shamiko and start it manually via service.d or similar methods. If you need to use font modules on Android 12+ devices, please install [FontLoader](https://t.me/newqianzhuang/73). You do not need to uninstall Shamiko before installing ZN — even if Shamiko is installed, it will not be loaded. For Magisk users, Shamiko whitelist is equalivant to the \"Treat non-root apps as denylist\" option.\r\n\r\nNew features can be configured with WebUI and CLI. CLI command is as follows:\r\n\r\n```\r\n/data/adb/modules/zygisksu/bin/zygiskd enforce-denylist <disabled|enabled|just_umount>\r\n/data/adb/modules/zygisksu/bin/zygiskd memory-type <default|anonymous>\r\n/data/adb/modules/zygisksu/bin/zygiskd linker <system|builtin>\r\n```\r\n\r\nAll changes will take effect immediately.\r\n\r\n---\r\n\r\nSHA256: 2863b9eb6f526eedf5f625c867fa66dcf3833ab38deec6fa83adfe355a95940e",
+      "size": 6347253,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1761488994,
+      "version": "v1.3.0-RC4",
+      "versionCode": 1304,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.0-RC4/Zygisk-Next-1.3.0-RC4-638-45eea2d-release.zip",
+      "changelog": "1. 修复一些模块与 ZN Linker 兼容性问题\r\n2. 修复一个导致进程挂起的问题\r\n3. WebUI 增加越南语、土耳其语、日语、印度尼西亚语翻译\r\n\r\n---\r\n\r\n1. Fixed some module compatibility issues with the ZN Linker\r\n2. Fixed an issue causing processes to hang\r\n3. Added Vietnamese, Turkish, Japanese, and Indonesian translations to the WebUI\r\n\r\n---\r\n\r\nSHA256: 79543f9ba0f1e243c404be07825fdfff8d5826c0055f2b12f55389e5dd3efdc9",
+      "size": 6346123,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1760111751,
+      "version": "v1.3.0-RC3",
+      "versionCode": 1303,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.0-RC3/Zygisk-Next-1.3.0-RC3-620-316eada-release.zip",
+      "changelog": "1. 增加 Magisk 排除列表白名单（Root 授权列表为白名单）\r\n2. 修复一些模块与 ZN Linker 兼容性问题\r\n3. WebUI 增加俄语翻译\r\n4. 修复 WebUI 显示问题\r\n5. 修复其他若干问题\r\n\r\n---\r\n\r\n1. Added Magisk denylist whitelist (root app list is whitelist)\r\n2. Fixed some module compatibility issues with the ZN Linker\r\n3. Added Russian translation to the WebUI\r\n4. Fixed WebUI display issues\r\n5. Fixed several other issues\r\n\r\n---\r\n\r\nSHA256: 5c51172a3ee221985d0f34637be18a3bb3983d0ee2c1143cd5b032d252aca0b7",
+      "size": 6298158,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1759842136,
+      "version": "v1.3.0-RC2",
+      "versionCode": 1302,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.0-RC2/Zygisk-Next-1.3.0-RC2-606-b6f3a4a-release.zip",
+      "changelog": "1. 正确处理隔离进程的 unmount\r\n2. 修复 Android 16 QPR2+ 版本上重启可能挂起的问题\r\n3. 尝试修复一些模块的兼容性问题\r\n\r\n注：正在使用 RC1 版本的 Android 16 QPR2+ 用户可以在更新后重启前使用如下命令避免重启被挂起\r\n\r\n```\r\nkill -9 $(pgrep -f zn-)\r\n```\r\n\r\n---\r\n\r\n1. Properly handle unmount for isolated processes\r\n2. Fix a potential hang issue during reboot on Android 16 QPR2+\r\n3. Attempt to improve compatibility with certain modules\r\n\r\nNote:\r\n\r\nUsers running the RC1 version on Android 16 QPR2+ can run the following command before rebooting after updating to prevent the reboot from hanging:\r\n\r\n```\r\nkill -9 $(pgrep -f zn-)\r\n```\r\n\r\n---\r\n\r\nSHA256: bfec1e12f25a5b561fd8f0d451b0bf15f8889afc235c345a450ec3e6646efb72\r\n",
+      "size": 6254071,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1759759674,
+      "version": "v1.3.0-RC1",
+      "versionCode": 1301,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.3.0-RC1/Zygisk-Next-1.3.0-RC1-599-21e857e-release.zip",
+      "changelog": "1. 推出内置的 Zygisk 模块加载器——Zygisk Next linker，详细介绍请参考 [Wiki](https://github.com/Dr-TSNG/ZygiskNext/wiki/Zygisk-Next-Linker#%E4%B8%AD%E6%96%87) ， **建议启用以获得更好的隐蔽性，但是可能有潜在的模块兼容性问题** ；\r\n2. 整合 Shamiko 的大部分功能，排除列表增加「仅还原挂载」模式，允许在对应用加载模块的同时还原挂载变更 ^1；\r\n3. 允许以匿名内存形式加载模块；\r\n4. 正确实现对多个 zygote 的支持（如一加 zygote_ocomp）；\r\n5. 修复对低版本内核和部分 32 位设备的支持；\r\n6. 修复一些其他问题。\r\n\r\n注：\r\n\r\n- ^1: ZN 并未整合 Shamiko 的 prop 隐藏与字体模块处理功能。若需要 prop 隐藏，请自行提取 Shamiko 的 service.sh，并通过 service.d 等方式开机启动；若需要在 A12+ 设备上使用字体模块，请安装 [FontLoader](https://t.me/newqianzhuang/58) 。安装 ZN 前无需卸载 Shamiko，Shamiko 即使安装也不会被加载。\r\n\r\n- 可以使用 WebUI 或 CLI 配置新功能，CLI 命令如下：\r\n\r\n```\r\n/data/adb/modules/zygisksu/bin/zygiskd enforce-denylist <disabled|enabled|just_umount>\r\n/data/adb/modules/zygisksu/bin/zygiskd memory-type <default|anonymous>\r\n/data/adb/modules/zygisksu/bin/zygiskd linker <system|builtin>\r\n```\r\n\r\n所有选项即时生效。\r\n\r\n---\r\n\r\n1. Introduce a built-in Zygisk module loader — Zygisk Next Linker. For detailed information, please refer to the [Wiki](https://github.com/Dr-TSNG/ZygiskNext/wiki/Zygisk-Next-Linker#english). **It is recommended to enable for minimize detectable traces, but there may be potential module compatibility issues.**\r\n2. Integrate most of Shamiko’s functionality. Add a new “Unmount only” mode to the denylist, allowing module injection while restoring mount changes. ^1\r\n3. Add support for loading modules to anonymous memory.\r\n4. Properly implement multi-zygote support (e.g. OnePlus devices using zygote_ocomp).\r\n5. Fix compatibility issues with older kernels and some 32-bit devices.\r\n6. Fix several bugs and stability issues.\r\n\r\nNote: \r\n\r\n- ^1: ZN does not include Shamiko’s prop hiding or font module handling. If you need prop hiding, please extract service.sh from Shamiko and start it manually via service.d or similar methods. If you need to use font modules on Android 12+ devices, please install [FontLoader](https://t.me/newqianzhuang/58). You do not need to uninstall Shamiko before installing ZN — even if Shamiko is installed, it will not be loaded.\r\n\r\n- New features can be configured with WebUI and CLI. CLI command is as follows:\r\n\r\n```\r\n/data/adb/modules/zygisksu/bin/zygiskd enforce-denylist <disabled|enabled|just_umount>\r\n/data/adb/modules/zygisksu/bin/zygiskd memory-type <default|anonymous>\r\n/data/adb/modules/zygisksu/bin/zygiskd linker <system|builtin>\r\n```\r\n\r\nAll changes will take effect immediately.\r\n\r\n---\r\n\r\nSHA256: c2dbd89a8d74b1ea2ed65d2f387728a2cc7f9a2d0f2bd80694c243579fccea55\r\n",
+      "size": 6198370,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1752661453,
+      "version": "v1.2.9.1",
+      "versionCode": 1291,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.9.1/Zygisk-Next-1.2.9.1-534-b8e7e21-release.zip",
+      "changelog": "- 使用 ksu 提供的 api 判断管理器\r\n- 在纯 64 位设备上不解压 32 位运行库\r\n- 修复一些其它问题\r\n- 暂未集成 Shamiko，敬请期待 1.3.0 版本\r\n\r\n---\r\n\r\n- Use the API provided by KSU to determine the manager\r\n- Don't ship 32 bit lib on pure 64 bit devices\r\n- Fix some other issues\r\n- Shamiko is not integrated yet — please wait for version 1.3.0.\r\n\r\n---\r\n\r\nSHA256: 3c91deee8b8359fc2b4d115939b4f993e0d34c38b41bf7cc2ae7db29d79d3638",
+      "size": 5072373,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1748603694,
+      "version": "v1.2.9",
+      "versionCode": 129,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.9/Zygisk-Next-1.2.9-521-e73dbfc-release.zip",
+      "changelog": "- 同步上游代码\r\n- 增加 frida 兼容：如 frida server 与 ZN 不兼容，可创建 `/data/adb/zygisksu/frida_compat` 启用兼容功能，重启生效\r\n- 修复一些其他问题\r\n\r\n---\r\n\r\n- Sync with upstream code\r\n- Add Frida compatibility: If Frida server is incompatible with ZN, you can create `/data/adb/zygisksu/frida_compat` to enable compatibility. Reboot to take effect.  \r\n- Fix some other issues\r\n\r\n---\r\n\r\nSHA256: 3dca8d3ba96259677d9af69212ba53dc82198f7c6d87f6a3872ec521dbfb76dc",
+      "size": 3561924,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743093784,
+      "version": "v1.2.8",
+      "versionCode": 128,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.8/Zygisk-Next-1.2.8-512-4b5d6ad-release.zip",
+      "changelog": "对 Magisk用户：创建 `/data/adb/zygisksu/no_mount_znctl` 可以跳过 cli 挂载，但后续调用时需手动输入完整路径\r\n修复一些其他问题\r\n\r\n---\r\n\r\nCreating `/data/adb/zygisksu/no_mount_znctl` allows skipping the CLI mount, but subsequent calls require manually entering the full path.\r\nFixed some other issues\r\n\r\n---\r\n\r\nSHA256: 18e8876e11f123d592082aea1f05f6423a64cf292c76a375b525bf1ba1e9bc20",
+      "size": 3519779,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1737269218,
+      "version": "v1.2.7",
+      "versionCode": 127,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.7/Zygisk-Next-1.2.7-497-b7796a7-release.zip",
+      "changelog": "- 修复一些兼容性问题\r\n- 修复可能导致系统卡死的问题\r\n\r\n---\r\n\r\n- Fixed some compatibility issues\r\n- Fixed issues that may cause the system to freeze\r\n\r\n---\r\n\r\nSHA256: 319d31624e748f19d9c4249a592195448c28106fe99c739bb78643eae9aee2c8",
+      "size": 3455869,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1735825842,
+      "version": "v1.2.6",
+      "versionCode": 126,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.6/Zygisk-Next-1.2.6-485-ca2c5c0-release.zip",
+      "changelog": "- 修复纯 32 位 arm 设备支持\r\n- 增加 MKSU 支持\r\n- WebUI 适配 MMRL\r\n- WebUI 显示是否使用 tango 转译\r\n- 其他细微变更\r\n\r\n---\r\n\r\n- Fixed pure 32-bit arm device support\r\n- Added MKSU support\r\n- WebUI adapted to MMRL\r\n- WebUI shows whether tango translator is used\r\n- Other minor changes\r\n\r\n---\r\n\r\nSHA256: c2a5d4b61aca9540586c43c3a93dc968c188c25bca5bc0440e996889a18eb37d",
+      "size": 3433554,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1733929500,
+      "version": "v1.2.5",
+      "versionCode": 125,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.5/Zygisk-Next-1.2.5-462-a698fda-release.zip",
+      "changelog": "- 支持纯 32 位 arm 设备\r\n- 调整 WebUI ，显示更多信息\r\n- 其他细微变更\r\n\r\n---\r\n\r\n- Support pure 32-bit arm devices\r\n- Adjust WebUI to display more information\r\n- Other minor changes\r\n\r\n---\r\n\r\nSHA256: 6dfb2a2491c332b262a96aa5cf31872b789cea03fd638d3ad24ad14695606bf2",
+      "size": 3242082,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1731507959,
+      "version": "v1.2.4",
+      "versionCode": 124,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.4/Zygisk-Next-1.2.4-445-031a64c-release.zip",
+      "changelog": "修复某些模块导致不能注入 init 的问题\r\n修复 zygote 死亡检测可能不生效的问题\r\n启用 16k 内存页支持\r\n\r\n---\r\n\r\nFix some modules caused fail to inject init\r\nFix zygote death detection may not work\r\nEnable 16k memory page support",
+      "size": 2974202,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729875137,
+      "version": "v1.2.3",
+      "versionCode": 123,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.3/Zygisk-Next-1.2.3-441-6843192-release.zip",
+      "changelog": "修复 magisk 上 overlay 模块导致无法开机的[问题](https://github.com/Dr-TSNG/ZygiskNext/issues/153) ^1\r\n优化 customize.sh\r\n\r\n^1: Magisk 用户可能会看到 ZN Magisk Compat 出现在模块列表中，这是 ZN 生成的临时模块，用于完成挂载 zygisk 模块包含的文件、加载 system.prop 以及挂载 znctl 等工作，该模块不会复制文件占用实际存储空间，并且随 ZN 的禁用 / 卸载而移除，请放心使用\r\n\r\n---\r\n\r\nFix the [problem](https://github.com/Dr-TSNG/ZygiskNext/issues/153) of overlay module on magisk causing the device to not boot ^1\r\nRefine customize.sh\r\n\r\n^1: Magisk users may see ZN Magisk Compat appear in the module list. This is a temporary module generated by ZN, which is used to complete tasks such as mounting files included in the zygisk module, loading system.prop, and mounting znctl. This module will not copy files to occupy actual storage space, and will be removed when ZN is disabled/uninstalled. Please feel free to use it.\r\n",
+      "size": 2970906,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729609582,
+      "version": "v1.2.2",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.2/Zygisk-Next-1.2.2-436-4d54a7c-release.zip",
+      "changelog": "改进 Root 实现为 KSU 的检测逻辑^1\r\n修复 Magisk 兼容模式的「执行 service 阶段脚本」功能被错误地在其他 Root 实现下执行了的问题\r\n修复 ZN 服务进程的路径解析问题\r\n修复 Zygisk Companion 的 fd 泄露问题\r\n\r\n^1: 现在 KSU 当且仅当被同时安装在内核与用户空间才会被视作存在（**用户空间安装了 KSU 的判断准则是文件 `/data/adb/ksud` 存在**）。这有助于解决某些第三方 ROM 的内核集成了 KSU 但是用户实际不使用 ksu 的场景下 ZN 误判 Root 实现为 Multiple 的问题。\r\n\r\n---\r\n\r\nImproved the detection logic of Root implementation as KSU^1\r\nFixed the problem that the \"Execute service stage script\" function of Magisk compatibility mode was mistakenly executed under other Root implementations\r\nFixed the path resolution problem of ZN service process\r\nFixed the fd leak problem of Zygisk Companion\r\n\r\n^1: Now KSU will be considered to exist only if it is installed in the kernel and user space at the same time (**KSU installation in user space means the file `/data/adb/ksud` exists**). This helps solve the problem that ZN mistakenly judges the Root implementation as Multiple in the scenario where the kernel of some third-party ROMs integrates KSU but the user does not actually use ksu.",
+      "size": 2959130,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729434208,
+      "version": "v1.2.1.1",
+      "versionCode": 1211,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.1.1/Zygisk-Next-1.2.1.1-430-34842cb-release.zip",
+      "changelog": "- 修复更多可能导致启动失败的问题\r\n- 稍微修改了模块状态显示\r\n\r\n---\r\n\r\n- Fixed more issues that could cause start failure\r\n- Slightly modified module status display",
+      "size": 2951658,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1729417651,
+      "version": "v1.2.1",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.1/Zygisk-Next-1.2.1-426-2ebc726-release.zip",
+      "changelog": "- 修复多个可能导致启动失败的问题\r\n\r\n---\r\n\r\n- Fixed several issues that could cause start failure\r\n\r\n",
+      "size": 2945819,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1728985726,
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.0/Zygisk-Next-1.2.0-414-e5b3c08-release.zip",
+      "changelog": "**新特性：推出 Zygisk Next 特有模块及 API**\r\n大量代码重构\r\n减少 sepolicy 数量\r\n修复 magisk 兼容的一些问题\r\nZygisk Next CLI 现在在 root shell 环境可用，命令为 `znctl` ，其中包含 Zygisk 及 Zygisk Next 模块的运行状态获取与控制等功能\r\n\r\n**New feature: Zygisk Next-specific modules and APIs**\r\nExtensive code refactoring\r\nReduce the number of sepolicy\r\nFix some issues in magisk compatibility\r\nThe Zygisk Next CLI is now available in the root shell environment. The command is znctl, which includes functions such as obtaining and controlling the running status of Zygisk and Zygisk Next modules.",
+      "size": 2921711,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1727708053,
+      "version": "v1.2.0-Preview3",
+      "versionCode": 1203,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.0-Preview3/Zygisk-Next-1.2.0-Preview3-408-552787c-release.zip",
+      "changelog": "Zygisk Next API：\r\n修复 ZNSymbolResolver 未正确解析 gnu_debugdata 的问题 / Fixed ZNSymbolResolver not resolving gnu_debugdata correctly\r\n增加 Companion API / Added Companion API\r\n\r\nCLI:\r\n将 CLI zygisk-ctl 重命名为 znctl / Rename CLI zygisk-ctl to znctl\r\n（调试功能）支持在 CLI 重新加载 ZN 模块 / (Debugging Feature) Support reload Zygisk Next Modules from CLI",
+      "size": 2888507,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1726667992,
+      "version": "v1.2.0-Preview2",
+      "versionCode": 1202,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.0-Preview2/Zygisk-Next-1.2.0-Preview2-391-adec5b7-release.zip",
+      "changelog": "Update Zygisk Next Module API\r\nFix the issue of executing stage scripts of zygisk module on magisk\r\n",
+      "size": 2050664,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1726580593,
+      "version": "v1.2.0-Preview1",
+      "versionCode": 1201,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.2.0-Preview1/Zygisk-Next-1.2.0-Preview1-388-661e6e6-release.zip",
+      "changelog": "Significant code refactoring\r\nNew Feature: Introducing the Zygisk Next module, supports injecting more processes, module example: [link](https://github.com/5ec1cff/ZygiskNextModuleSample)\r\n\r\nThe Zygisk Next module API is still in the draft stage, and developers are encouraged to provide valuable suggestions.",
+      "size": 2001429,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1721836535,
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.1.0/Zygisk-Next-1.1.0-330-a1b0e69-release.zip",
+      "changelog": "- Removed two dark clouds\r\n- Shamiko users please use [Shamiko 1.1.1](https://t.me/LSPosed/278)\r\n",
+      "size": 1783641,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1718957718,
+      "version": "v1.0.6-2",
+      "versionCode": 1062,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0.6-2/Zygisk-Next-1.0.6-2-317-645a9d7-release.zip",
+      "changelog": "- No need for temporary directory\r\n- Fixed maybe not working on latest ksu\r\n- Fixed translation in webui",
+      "size": 1759414,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1714988891,
+      "version": "v1.0.5",
+      "versionCode": 105,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0.5/Zygisk-Next-1.0.5-305-d463cbb-release.zip",
+      "changelog": "- Improve stability\r\n- More friendly WebUI interface",
+      "size": 1732024,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712498327,
+      "version": "v1.0.4",
+      "versionCode": 104,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0.4/Zygisk-Next-1.0.4-292-b36a0ad-release.zip",
+      "changelog": "- Remove unstable auto umount mode\r\n- Add enforce denylist mode\r\n- Clean up unused configuration items",
+      "size": 1760639,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712154802,
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0.3/Zygisk-Next-1.0.3-287-bd5b40a-release.zip",
+      "changelog": "- Officially supports APatch (Thanks to @Admirepowered for the collaboration)\r\n- Add auto umount module mode",
+      "size": 1796723,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1712123243,
+      "version": "v1.0.2",
+      "versionCode": 102,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0.2/Zygisk-Next-1.0.2-282-76fa553-release.zip",
+      "changelog": "- WebUI follows the system dark theme setting ([11703+ manager](https://github.com/tiann/KernelSU/actions/runs/8406546942) is required)\r\n- Unmount all ksu mount points\r\n- Remove useless code",
+      "size": 1705171,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1711268786,
+      "version": "v1.0.1",
+      "versionCode": 101,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0.1/Zygisk-Next-1.0.1-277-b9b9601-release.zip",
+      "changelog": "- Fix unexpected \"Module files corrupted\".",
+      "size": 1689305,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1711253165,
+      "version": "v1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.0/Zygisk-Next-1.0-271-2755a93-release.zip",
+      "changelog": "+ Monitor Zygote startup through hooking init process\r\n+ Enhanced Magisk compatibility\r\n+ Support KernelSU WebUI (Manager Release 0.9.0 / CI 11575 or above is required)\r\n+ Two daemons merged into one\r\n+ Simplified module status\r\n+ Automatic support for some 32-bit translation layers (such as tango)",
+      "size": 1684337,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1708099276,
+      "version": "v4-0.9.2.1",
+      "versionCode": 40921,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.9.2.1/Zygisk-Next-v4-0.9.2.1-204-release.zip",
+      "changelog": "+ Correctly check whether tango is enabled\r\n+ Fix a bug causing apps to crash",
+      "size": 1411524,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1707980274,
+      "version": "v4-0.9.2",
+      "versionCode": 4092,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.9.2/Zygisk-Next-v4-0.9.2-200-release.zip",
+      "changelog": "+ Copyright license change\r\n+ Minor bug fixes\r\n+ Experimental: Support Xiaomi tango translator. This function is enabled by default for supported devices (e.g. Xiaomi 14), however it will lead to some performance loss. To disable this function, write `0` to `/data/adb/zygisksu/tango`",
+      "size": 4591941,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704448959,
+      "version": "v4-0.9.1.1",
+      "versionCode": 40911,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.9.1.1/Symbols-Zygisk-Next-v4-0.9.1.1-189-698e6e6-release.zip",
+      "changelog": "+ Fix compatibility on Android 10 and some Magisk variants.\r\n+ Requires Magisk 26402+ / KernelSU 11425+.\r\n+ Technical details: Zygisk Next is incompatable with kitsune Magisk's \"sulist\" feature. This is because Zygisk Next rely on ptrace init to inject into zygote, but it has already been traced by magiskd.",
+      "size": 3818321,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1704291301,
+      "version": "v4-0.9.0",
+      "versionCode": 4090,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.9.0/Zygisk-Next-v4-0.9.0-178-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ No mount needed. Now Zygisk Next is more compatible with some modules. (e.g. systemless hosts)\r\n+ Recognize Magisk app correctly. Now Zygisk status and modules are no longer displayed as unloaded in Magisk Manager, and modules will not be injected into the Manager.\r\n+ Requires Magisk 26402+ / KernelSU 11412+.\r\n+ Guards the peace of Machikado.",
+      "size": 1027003,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1698140318,
+      "version": "v4-0.8.1",
+      "versionCode": 4081,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.8.1/Zygisk-Next-v4-0.8.1-111-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Rename module name to Zygisk Next\r\n+ Fix crash on Android 10\r\n+ Add 32 bit support back",
+      "size": 1486794,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1697909564,
+      "version": "v4-0.8.0",
+      "versionCode": 4080,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.8.0/Zygisk-on-KernelSU-v4-0.8.0-106-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ New mechanism for loading Zygisk without property modifying, in order to provide stronger hiding effects\r\n+ Drop support for 32 bit applications (zygote 32 will not be injected)\r\n+ Require **SELinux enforced** because it is necessary to prevent `vold` from aborting Zygisk fuse connection\r\n+ Fix compatibility for Magisk (minimal version 26300) and support reading Magisk denylist for `PROCESS_ON_DENYLIST` flag (currently isolated processes cannot be flagged properly)",
+      "size": 838898,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1687179485,
+      "version": "v4-0.7.1",
+      "versionCode": 4071,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.7.1/Zygisk-on-KernelSU-v4-0.7.1-89-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Fix random crash on zygiskd32",
+      "size": 2138149,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1685848886,
+      "version": "v4-0.7.0",
+      "versionCode": 4070,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.7.0/Zygisk-on-KernelSU-v4-0.7.0-85-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Require minimal KernelSU version 10940 (kernel) and 10942 (ksud)\r\n+ Support root profile feature for KernelSU\r\n+ No separated companion process\r\n+ Several fixes for async\r\n",
+      "size": 2281147,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1682065367,
+      "version": "v4-0.6.5",
+      "versionCode": 4065,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.6.5/Zygisk-on-KernelSU-v4-0.6.5-78-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Always add additional sepolicy\r\n+ Fix unmount after 10763\r\n+ Fix incorrect denylist acquirement\r\n+ Require minimal KernelSU version 10818",
+      "size": 1938236,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1679572856,
+      "version": "v4-0.6.4",
+      "versionCode": 4064,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.6.4/Zygisk-on-KernelSU-v4-0.6.4-73-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Fix a bug causing Shamiko being detected\r\n",
+      "size": 1936115,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1679411556,
+      "version": "v4-0.6.3",
+      "versionCode": 4063,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.6.3/Zygisk-on-KernelSU-v4-0.6.3-71-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Fix revert umount sepolicy\r\n+ Fix crashing on some devices\r\n+ Remove hex patch",
+      "size": 1935626,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677839127,
+      "version": "v4-0.6.2",
+      "versionCode": 4062,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.6.2/Zygisk-on-KernelSU-v4-0.6.2-66-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Fix 32 bit app lagging on start\r\n+ Fix unmount failure\r\n+ Auto add additional sepolicy for old kernel users\r\n",
+      "size": 1929358,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677645844,
+      "version": "v4-0.6.1",
+      "versionCode": 4061,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.6.1/Zygisk-on-KernelSU-v4-0.6.1-63-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ KernelSU module dir changed to /data/adb/modules\r\n",
+      "size": 1930835,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677591637,
+      "version": "v4-0.6.0",
+      "versionCode": 4060,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.6.0/Zygisk-on-KernelSU-v4-0.6.0-62-release.zip",
+      "changelog": "## Changelog\r\n\r\n+ Add support for Magisk 25208+\r\n+ Show running status message on module page\r\n+ Unmount everything under ksu loop\r\n+ Implement unmount Magisk\r\n+ Fix a bug of zygote restart\r\n+ Rename libraries\r\n+ Implement `PROCESS_GRANTED_ROOT` flag for Magisk (`PROCESS_ON_DENYLIST` is still unavailable for both KernelSU and Magisk)\r\n",
+      "size": 1930889,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1677248904,
+      "version": "v4-0.5.1",
+      "versionCode": 4051,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.5.1/Zygisk-on-KernelSU-v4-0.5.1-53-release.zip",
+      "changelog": "## Changelog\r\n+ Since this version, multiple root implementation is no longer allowed\r\n+ Fix umount and zygisk unload\r\n+ Read KernelSU allowlist and denylist for zygisk process flags (Reading Magisk's has not been implemented yet)\r\n+ Change memfd names to jit-cache\r\n+ Strict KernelSU version to prevent strange problems\r\n+ Fix a bug causing crash\r\n\r\n## Requirements\r\n+ Minimal KernelSU version: 10654\r\n+ Minimal ksud version: 10647\r\n+ Full SELinux patch support (If non-gki kernel)\r\n+ No multiple root implementation installed\r\n",
+      "size": 1904847,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1676641734,
+      "version": "v4-0.4.1",
+      "versionCode": 4041,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.4.1/Zygisk-on-KernelSU-v4-0.4.1-44-release.zip",
+      "changelog": "## Changelog\r\n\r\nSupport installing on Magisk.\r\n**DO NOT install Shamiko!!!**\r\n\r\n## Requirements\r\n\r\n+ Minimal KernelSU version: 10575\r\n+ Minimal ksud version: 10616\r\n+ Full SELinux patch support (If non-gki kernel)",
+      "size": 1886823,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1676438708,
+      "version": "v4-0.4.0",
+      "versionCode": 4040,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.4.0/Zygisk-on-KernelSU-v4-0.4.0-42-release.zip",
+      "changelog": "## Changelog\r\n\r\nHandle zygote death and fix a race condition.\r\n\r\n## Requirements\r\n\r\n+ Minimal KernelSU version: 10575\r\n+ Minimal ksud version: 10616\r\n+ Full SELinux patch support (If non-gki kernel)\r\n",
+      "size": 1886185,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1675917909,
+      "version": "v4-0.3.0",
+      "versionCode": 4030,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.3.0/Zygisk-on-KernelSU-v4-0.3.0-36-release.zip",
+      "changelog": "## Changelog\r\nFix race condition where 32 bit hook fails\r\n\r\n## Requirements\r\n\r\n+ Minimal KernelSU version: 10575\r\n+ Minimal ksud version: 102\r\n",
+      "size": 1884917,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1675859192,
+      "version": "v4-0.2.0",
+      "versionCode": 4020,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.2.0/Zygisk-on-KernelSU-v4-0.2.0-34-release.zip",
+      "changelog": "Warning: The current version of Zygisksu is UNSTABLE. You may suffer boot loop or even data loss so use with caution.\r\n\r\n## Requirements\r\n\r\n+ Minimal KernelSU version: 10575\r\n+ Minimal ksud version: 10200\r\n\r\n## Compatibility\r\n\r\nShould work with everything except those rely on Magisk internal behaviors.",
+      "size": 1881946,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1675349444,
+      "version": "v4-0.1.0",
+      "versionCode": 4010,
+      "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v4-0.1.0/Zygisk-on-KernelSU-v4-0.1.0-28-release.zip",
+      "changelog": "Warning: The current version of Zygisksu is UNSTABLE. You may suffer boot loop or even data loss so use with caution.\r\n\r\n## Requirements\r\n\r\n+ Minimal KernelSU version: 15\r\n+ Minimal ksud version: 7b32c0e\r\n\r\n## Compatibility\r\n\r\n- [x] LSPosed\r\n- [x] Storage Isolation\r\n- [ ] IFW Enhance\r\n- [ ] Universal SafetyNet Fix\r\n- [ ] Shamiko",
+      "size": 1336998,
+      "prerelease": true
     }
   ],
-  "version": "v1.5.3",
-  "versionCode": 880
+  "version": "1.5.4 (913-8337c42-release)",
+  "versionCode": 913
 }

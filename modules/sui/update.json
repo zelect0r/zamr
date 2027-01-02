@@ -3,12 +3,399 @@
   "timestamp": 1770354192.0,
   "versions": [
     {
-      "timestamp": 1770354192,
+      "timestamp": 1798545561,
       "version": "v13.5.4.3 (621-e79cb0c-release)",
       "versionCode": 621,
-      "zipUrl": "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_621-e79cb0c-release.zip",
-      "changelog": "# Nightly Build\n\n- **Version:** `v13.5.4.3 (621-e79cb0c-release)`\n- **VersionCode:** `621`\n- **Commit:** [`e79cb0c`](https://github.com/XiaoTong6666/Sui/commit/e79cb0c20832d881f16c24337cf77f8fc953758a)\n- **Build time:** `1m 56s`\n\n## Assets\n\n- `Sui-v13.5.4.3_621-e79cb0c-release.zip`\n- `Sui-v13.5.4.3_621-e79cb0c-debug.zip`\n\n## SHA256\n\n- Release: `832919931ed23a53d327deecd7765aa10283c741ea4fe81ca63b0a12315cf109`\n- Debug: `fa7dabb358a4effa229ff813f1c8043ad55ba24f89f59989894cb65b3f4be166`\n\n## Message\n\n```text\nfix(adb-root): Wait for system ADB before restarting adbd, Meow\n\n执行 `init restart` 也会启动已停止的服务，因此启用 Sui ADB Root 可能会唤醒系统级的 `adbd`\n\n在请求重启之前，应先检查 USB/无线调试意图（intent）以及当前运行的 `adbd` 身份。\n\n当系统 ADB 不可用时，将重启请求加入队列，且不计入重试次数，也不重复发起已挂起的重启请求。\n\n在报告状态时，将“等待中”与“成功”或“失败”区分开来，同时保留原有的回调事务值及后端错误语义。\n\n对属性写入操作进行约束；若监督进程（supervisor）退出，则终止其辅助进程，以确保所继承的锁不会在监督进程退出后依然存在。\n\n```\n",
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v621-e79cb0c/Sui-v13.5.4.3_621-e79cb0c-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (621-e79cb0c-release)`\n- **VersionCode:** `621`\n- **Commit:** [`e79cb0c`](https://github.com/XiaoTong6666/Sui/commit/e79cb0c20832d881f16c24337cf77f8fc953758a)\n- **Build time:** `1m 56s`\n- **SHA256:** `832919931ed23a53d327deecd7765aa10283c741ea4fe81ca63b0a12315cf109`\n\n## Message\n\n```text\nfix(adb-root): Wait for system ADB before restarting adbd, Meow\n\n执行 `init restart` 也会启动已停止的服务，因此启用 Sui ADB Root 可能会唤醒系统级的 `adbd`\n\n在请求重启之前，应先检查 USB/无线调试意图（intent）以及当前运行的 `adbd` 身份。\n\n当系统 ADB 不可用时，将重启请求加入队列，且不计入重试次数，也不重复发起已挂起的重启请求。\n\n在报告状态时，将“等待中”与“成功”或“失败”区分开来，同时保留原有的回调事务值及后端错误语义。\n\n对属性写入操作进行约束；若监督进程（supervisor）退出，则终止其辅助进程，以确保所继承的锁不会在监督进程退出后依然存在。\n\n```\n",
       "size": 1715311,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798165697,
+      "version": "v620-7e28ed4",
+      "versionCode": 6207284,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v620-7e28ed4/Sui-v13.5.4.3_620-7e28ed4-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (620-7e28ed4-release)`\n- **VersionCode:** `620`\n- **Commit:** [`7e28ed4`](https://github.com/XiaoTong6666/Sui/commit/7e28ed4dfdb06790dbee0ea11d179bd950f8884d)\n- **Build time:** `2m 05s`\n- **SHA256:** `2a73959c6daf2d9a972805aa575f022144979b750696c8614c0529162f4f20fb`\n\n## Message\n\n```text\nrefactor(storage): Consolidate Sui configuration and runtime files, Meow\n\n从旧版升级后请完整冷重启一次，热更新和软重启都无法保证旧进程退出并重新生成运行状态喵（认真地竖起耳朵）\n\n原本一次设置变更要分别写入好几个标记，Supervisor可能读到不同批次的开关和请求号喵 现在由root server把ADB Root开关、后端、请求号和KernelSU no-escape一起写进/data/adb/sui/settings.conf，同一次更新共用一份快照，临时文件同步到磁盘后再原子替换，Supervisor和shell子进程只读，Native和Java都能识别LF、CRLF和CR换行喵\n\n首次迁移按已发布版本的enable_adb_root、enable_adb_root_injection和ksu_no_escape标记恢复开关，已开启时生成新请求号，旧请求和回执都不沿用，新配置写入成功才清理旧标记喵 文件格式损坏时用默认设置重建，遇到I/O读取异常则保留原文件，查询暂用默认值并拒绝基于这次读取保存修改喵（小心地收好旧配置）\n\nsui_main探测到KernelSU不支持no-escape时通过启动参数通知root server关闭该选项，写回失败只记录警告，继续启动服务喵 Supervisor读不到有效配置时跳过本轮协调，确认ADB Root关闭且请求仍匹配后清理seclabel喵\n\nSystemUI和Settings的身份信息合并到/data/adb/sui/packages，Installer写入临时文件并回读校验后再原子替换喵 Supervisor定期检查磁盘文件，发现缺失、损坏或身份不一致时停止两个server并安排重建，保留上次确认的身份用于比较，重建失败就等待重试，正常后台刷新期间仍可用有效缓存拉起服务喵\n\n每次启动前清理旧的sui_shell运行目录，生成随机路径并通过参数交给root server，省去shell_dir_name喵 root server先给授权快照的临时文件设置0644权限再原子替换，避免shell收到通知时还读不了文件喵 shell server先注册FileObserver再读sui_uids.txt，核对切换编号、每行授权和末尾记录数后才替换内存快照，这样也能分清合法的空授权和被截断的文件喵（轻轻摇了摇尾巴）\n\n保留uid_configs表结构，把快捷方式Token迁入新增的metadata表，已有的非空Token优先，只有记录缺失或值为空时才补写，回读成功才缓存并删除旧文件，拿不到Token时跳过快捷方式创建，数据库损坏重建后原Token也会丢失喵\n\n日志采集器把PID写进持有的logcat.lock，启动时清理旧logcat.pid和shell_dir_name，旧固定运行目录清理成功或确认不存在后才删除install_boot_id喵 示例脚本post-install.example.sh随模块发布，用户自己的post-install.sh仍放在数据目录喵（收好工具）\n\n```\n",
+      "size": 1712683,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798111085,
+      "version": "v619-51e13db",
+      "versionCode": 6195113,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v619-51e13db/Sui-v13.5.4.3_619-51e13db-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (619-51e13db-release)`\n- **VersionCode:** `619`\n- **Commit:** [`51e13db`](https://github.com/XiaoTong6666/Sui/commit/51e13dbea5aececfb824d76fd7c2d95f2c9e9968)\n- **Build time:** `3m 16s`\n- **SHA256:** `873ccf685d4bcc82e5da1852231f7f6f518e66be8b351bf71fd844e4fb80f667`\n\n## Message\n\n```text\nbuild(deps): bump core from 1.19.1 to 1.20.0 (#169)\n\n* build(deps): bump core from 1.19.1 to 1.20.0\n\nBumps `core` from 1.19.1 to 1.20.0.\n\nUpdates `androidx.core:core` from 1.19.1 to 1.20.0\n\nUpdates `androidx.core:core-ktx` from 1.19.1 to 1.20.0\n\n---\nupdated-dependencies:\n- dependency-name: androidx.core:core\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: androidx.core:core-ktx\n  dependency-version: 1.20.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* fix(ui): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n* fix(module): preserve api 23 with androidx core 1.20.0\n\nmeow\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: XiaoTong6666 <xiaotong6666666666@gmail.com>\n```\n",
+      "size": 1706887,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798107243,
+      "version": "v618-0a0e9a7",
+      "versionCode": 6180097,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v618-0a0e9a7/Sui-v13.5.4.3_618-0a0e9a7-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (618-0a0e9a7-release)`\n- **VersionCode:** `618`\n- **Commit:** [`0a0e9a7`](https://github.com/XiaoTong6666/Sui/commit/0a0e9a7144165ccd3a3b5dd5c9170cb985ee263e)\n- **Build time:** `2m 02s`\n- **SHA256:** `cc0e39148fbb414cfa37366edae8b5c5fedff570bd7131655dc12d841c08f41e`\n\n## Message\n\n```text\nfeat(management): Drive runtime adb root switching from the UI, Meow\n\n保存ADB Root配置后，服务还需要一点时间才能确认是否生效，旋转屏幕或离开管理页时也要继续等这次操作的结果喵（轻轻摇尾巴）\n\n把等待回调和状态更新交给应用级的AdbRootController，切换开关和更换后端共用同一套结果处理逻辑，在主线程更新菜单状态，并丢弃操作前发起的过期查询喵\n\n菜单去掉仅下次开机生效的选项，只在服务确认后勾选始终启用或关闭，暂时无法确认时两项都不勾选喵\n每次操作只提示一次结果，旧服务需要重启时再提醒用户，单独保存后端偏好时只提示已保存喵（耳朵轻轻动了动）\n\nMaterial菜单只给可用的选项绑定点击监听，避免切换期间误触禁用项把菜单关掉喵\n过滤应用列表时也会先记下这次的搜索词，避免遍历到一半又读到已经清空的查询值喵\n\n```\n",
+      "size": 1704455,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798096514,
+      "version": "v613-ffd8bd9",
+      "versionCode": 61389,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v613-ffd8bd9/Sui-v13.5.4.3_613-ffd8bd9-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (613-ffd8bd9-release)`\n- **VersionCode:** `613`\n- **Commit:** [`ffd8bd9`](https://github.com/XiaoTong6666/Sui/commit/ffd8bd92484224313f4113bc6a3ed064fdd5a0cb)\n- **Build time:** `1m 59s`\n- **SHA256:** `cc570f7c19bcf7e652a6891f2fd481eae880bd2f71a953dcba8345f72f875079`\n\n## Message\n\n```text\nbuild(deps): bump androidx.fragment:fragment from 1.9.1 to 1.9.2 (#171)\n\nBumps androidx.fragment:fragment from 1.9.1 to 1.9.2.\n\n---\nupdated-dependencies:\n- dependency-name: androidx.fragment:fragment\n  dependency-version: 1.9.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+      "size": 1648017,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798037693,
+      "version": "v612-8f6fbde",
+      "versionCode": 61286,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v612-8f6fbde/Sui-v13.5.4.3_612-8f6fbde-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (612-8f6fbde-release)`\n- **VersionCode:** `612`\n- **Commit:** [`8f6fbde`](https://github.com/XiaoTong6666/Sui/commit/8f6fbdedbc63f5d643a00aa0401a2e5036f4d7f8)\n- **Build time:** `2m 28s`\n- **SHA256:** `adc121ed8eca3e2f2238aceda34b322d0d12e6e92d351cef92305f35f470e48f`\n\n## Message\n\n```text\nfix(supervisor): Restore missing Android runtime variables, Meow #168\n\nSupervisor在late load时可能只继承到部分Android运行时环境变量，软重启后即使再次执行service.sh，常驻的Supervisor也不会继承新进程的环境喵（轻轻摇尾巴）\n\n现在每次确认system_server就绪后，Supervisor都会在启动Installer和服务前检查六个运行时变量，只补齐缺失或为空的项喵\n运行时根目录从/init.environ.rc读取，三个classpath优先采用/data/system/environ/classpath里的有效值，找不到时再用init配置里的值喵\n\n重复启动时会核对实际持锁的进程，确认是同一份可执行文件就保留原来的Supervisor喵\n即使system_server在两次轮询之间已经完成重启和注入，也能通过PID和启动时间识别这次更替，等旧服务退出后再拉起新的Root和Shell服务喵\n\n调试日志会记录复用的Supervisor、补齐前后仍缺失的变量名和Java入口，配合Installer和服务进程的退出信息，就能看出启动停在哪一步喵\n\n```\n",
+      "size": 1647893,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797908711,
+      "version": "v611-3b34bc1",
+      "versionCode": 6113341,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v611-3b34bc1/Sui-v13.5.4.3_611-3b34bc1-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (611-3b34bc1-release)`\n- **VersionCode:** `611`\n- **Commit:** [`3b34bc1`](https://github.com/XiaoTong6666/Sui/commit/3b34bc11c548fd114a9d5daca0c04b1bb7d756d7)\n- **Build time:** `2m 51s`\n- **SHA256:** `b34abe26f97e90cee9530e28595d15a3a43cad5cf31967751795c5c5bc7a7f86`\n\n## Message\n\n```text\nfix(management): Guard menu callbacks after view teardown, Meow\n\n工具栏初始化完成后，按钮和菜单项的点击回调仍可能晚于页面销毁。用创建菜单时的视图生命周期和锚点挂载状态判断点击是否有效，避免旧回调访问已分离的 Fragment 喵。\n\n关闭菜单时不再通过 requireContext() 查询主题，销毁视图时关闭主菜单，并忽略旧界面的搜索、窗口边距和快速滚动回调。\n\n```\n",
+      "size": 1632309,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797907852,
+      "version": "v610-f695408",
+      "versionCode": 610695408,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v610-f695408/Sui-v13.5.4.3_610-f695408-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (610-f695408-release)`\n- **VersionCode:** `610`\n- **Commit:** [`f695408`](https://github.com/XiaoTong6666/Sui/commit/f6954089d16b308bf35d2aa2e64411710b2d8a00)\n- **Build time:** `2m 17s`\n- **SHA256:** `172f707e5ff9eb0e989733f409a9df55a80a339cf90036ea9f0571b47ec09082`\n\n## Message\n\n```text\nfix(management): Skip stale toolbar callbacks, Meow\n\n管理页销毁或重建后，之前投递到工具栏的回调仍可能执行，导致已分离的 Fragment 调用 requireActivity() 时崩溃。\n\n初始化菜单按钮前检查 Fragment 是否仍附着，并确认当前绑定的根视图就是投递回调时的视图喵\n\n```\n",
+      "size": 1632165,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797596417,
+      "version": "v609-8e2916f",
+      "versionCode": 60982916,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v609-8e2916f/Sui-v13.5.4.3_609-8e2916f-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (609-8e2916f-release)`\n- **VersionCode:** `609`\n- **Commit:** [`8e2916f`](https://github.com/XiaoTong6666/Sui/commit/8e2916f2691e3c347aafbd20d2abebce8780ad06)\n- **Build time:** `1m 06s`\n- **SHA256:** `3e4345f669e217b2028a2f2c05b0c8766988efcb469138ead2db6fb0c222d620`\n\n## Message\n\n```text\nbuild(deps): update Shizuku-API submodule, Meow (#160)\n\n```\n",
+      "size": 1632410,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797441103,
+      "version": "v608-17b6f49",
+      "versionCode": 60817649,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v608-17b6f49/Sui-v13.5.4.3_608-17b6f49-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (608-17b6f49-release)`\n- **VersionCode:** `608`\n- **Commit:** [`17b6f49`](https://github.com/XiaoTong6666/Sui/commit/17b6f49901130d6d8a750f6cc3eb40a901f9e125)\n- **Build time:** `5m 14s`\n- **SHA256:** `b798c5efff3cee3844e0b8b0ed07ab3346202ad3ccb6722c777c047707eaaf3f`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 (#166)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.3 to 9.9.4.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.3...v9.9.4)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+      "size": 1632531,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797209029,
+      "version": "v607-d550a7b",
+      "versionCode": 6075507,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v607-d550a7b/Sui-v13.5.4.3_607-d550a7b-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (607-d550a7b-release)`\n- **VersionCode:** `607`\n- **Commit:** [`d550a7b`](https://github.com/XiaoTong6666/Sui/commit/d550a7b7e0e3fc72cd7e53652112c8cfeeb399f3)\n- **Build time:** `2m 14s`\n- **SHA256:** `a18ebb1f9b42ae504e559cca252aff4a028e45102db02fa4a0871f4d407fe998`\n\n## Message\n\n```text\nfix(supervisor): Handle module lifecycle and Zygisk readiness, Meow\n\n模块禁用或标记卸载时，Supervisor 保持存活并停止 Root/Shell，方便重新启用或重新刷入后恢复管理喵（轻轻摇尾巴）\n\n通过 disable 和 remove 标记控制暂停状态，并比较运行中与已安装 Supervisor 的可执行文件身份，让新版实例在旧进程退出并释放锁后接管喵\n\n模块重新启用不代表当前 system_server 已经历 Sui 的 Zygisk 注入流程，因此复用 Companion 的 DEX 交接通道记录 boot ID、PID 和进程启动时间，在启动 Root/Shell 前核对当前进程身份喵\n\n将安装阶段同步查询系统包信息改为 Supervisor 运行期异步刷新，在暂停、注入状态失效或退出时终止并回收 Java Installer，清理对应的临时元数据文件喵\n\n统一复用文件读取与进程启动时间解析逻辑，并精简 Supervisor 接管时的重复身份检查，避免维护多套相同实现喵\n\n```\n",
+      "size": 1632526,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797182852,
+      "version": "v606-d6fb8b5",
+      "versionCode": 606685,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v606-d6fb8b5/Sui-v13.5.4.3_606-d6fb8b5-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (606-d6fb8b5-release)`\n- **VersionCode:** `606`\n- **Commit:** [`d6fb8b5`](https://github.com/XiaoTong6666/Sui/commit/d6fb8b57bebaae74428bb814e388c69b4af35d6c)\n- **Build time:** `2m 36s`\n- **SHA256:** `536083476b773d2a533e598e68d78b4c70ac127c40c4c9da11465c0ded399b3e`\n\n## Message\n\n```text\nfix(server): upgrade HiddenApi and retain package service fallback, Meow\n\n升级 HiddenApi compat/stub 到 JitPack 1b018df，适配 Android 17 的 PackageManager 和 UserManager 接口。\n\n将 compileSdk 提升到 37.2，满足新依赖的 AAR 元数据要求，保持 targetSdk 与最低系统版本不变。\n\n保留通过 ServiceManager 重新获取 PackageManager Binder 的回退逻辑，避免失效 Binder 被误判为应用列表为空。\n\n```\n",
+      "size": 1607468,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797179993,
+      "version": "v605-9e74267",
+      "versionCode": 605974267,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v605-9e74267/Sui-v13.5.4.3_605-9e74267-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (605-9e74267-release)`\n- **VersionCode:** `605`\n- **Commit:** [`9e74267`](https://github.com/XiaoTong6666/Sui/commit/9e74267e5581c80250ab484d376a7b76bfddfe13)\n- **Build time:** `2m 52s`\n- **SHA256:** `63edbeb7c8b9fc74c14dab6254a25788941916639f57c20debcee76cf5c207ad`\n\n## Message\n\n```text\nfix(server): handle PackageManager queries across Android versions, Meow\n\n修复软重启后 Sui 应用列表查询可能复用失效 PackageManager Binder 的问题，回退查询直接从 ServiceManager 获取当前服务\n\n```\n",
+      "size": 1608779,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797136854,
+      "version": "v604-513fc1b",
+      "versionCode": 6045131,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v604-513fc1b/Sui-v13.5.4.3_604-513fc1b-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (604-513fc1b-release)`\n- **VersionCode:** `604`\n- **Commit:** [`513fc1b`](https://github.com/XiaoTong6666/Sui/commit/513fc1b293970fbbd64ed6cbc706d0da02fe774e)\n- **Build time:** `1m 55s`\n- **SHA256:** `3019ba7e3f4cd8cda5b7bb7f87c81da91ae9b5b97e8d70985a555fd0ea189ac5`\n\n## Message\n\n```text\nfix(ui): correct popup placement near screen edges, Meow\n\n弹出菜单使用 WRAP_CONTENT 高度时，定位阶段无法可靠判断下方剩余空间，导致靠近屏幕底部的菜单被裁切。\n\n展示前测量菜单的实际高度，使 PopupWindow 在下方空间不足时自动选择上方位置。保留原有样式和操作逻辑。\n\n```\n",
+      "size": 1608723,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797094215,
+      "version": "v603-49a1fe5",
+      "versionCode": 6034915,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v603-49a1fe5/Sui-v13.5.4.3_603-49a1fe5-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (603-49a1fe5-release)`\n- **VersionCode:** `603`\n- **Commit:** [`49a1fe5`](https://github.com/XiaoTong6666/Sui/commit/49a1fe5528c4f7a2b1c9c71d60918baab83efd15)\n- **Build time:** `2m 09s`\n- **SHA256:** `4949f02898fa806df2b8c051367e4b86e2f2e6eeb259853a3aee4f5e42218d59`\n\n## Message\n\n```text\nfix(supervisor): avoid inheriting stale working directories, Meow\n\n模块更新或软重启后，Supervisor 可能保留已失效的工作目录。\n\n在 Spawn 的子进程执行 execv 前切换至根目录，避免 app_process 在初始化系统属性时因 getcwd 失败而崩溃。\n\n```\n",
+      "size": 1608237,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797071909,
+      "version": "v602-f394819",
+      "versionCode": 602394819,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v602-f394819/Sui-v13.5.4.3_602-f394819-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (602-f394819-release)`\n- **VersionCode:** `602`\n- **Commit:** [`f394819`](https://github.com/XiaoTong6666/Sui/commit/f3948198fc8b88ae6a1e279dd58cf2c02439521f)\n- **Build time:** `2m 56s`\n- **SHA256:** `f9f7a9353d6ad36c0d5fdfd8885764b27ec5e0a25cc251abbd629fe291731a75`\n\n## Message\n\n```text\nrefactor(server): extend default hidden packages\n\n```\n",
+      "size": 1608136,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797057796,
+      "version": "v601-5f7f753",
+      "versionCode": 60157753,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v601-5f7f753/Sui-v13.5.4.3_601-5f7f753-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (601-5f7f753-release)`\n- **VersionCode:** `601`\n- **Commit:** [`5f7f753`](https://github.com/XiaoTong6666/Sui/commit/5f7f7536b909e5e24d43de3a4cf984be04d7c4c3)\n- **Build time:** `3m 14s`\n- **SHA256:** `23e85e12a2a92cae73685a4164741f88ccd6813db0d793ca617be97e6bed68b7`\n\n## Message\n\n```text\nbuild(deps): bump org.jetbrains.kotlin.android from 2.4.21 to 2.5.0 (#163)\n\nBumps [org.jetbrains.kotlin.android](https://github.com/JetBrains/kotlin) from 2.4.21 to 2.5.0.\n- [Release notes](https://github.com/JetBrains/kotlin/releases)\n- [Changelog](https://github.com/JetBrains/kotlin/blob/master/ChangeLog.md)\n- [Commits](https://github.com/JetBrains/kotlin/compare/v2.4.21...v2.5.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.jetbrains.kotlin.android\n  dependency-version: 2.5.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+      "size": 1608113,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797050960,
+      "version": "v599-953efa3",
+      "versionCode": 5999533,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v599-953efa3/Sui-v13.5.4.3_599-953efa3-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (599-953efa3-release)`\n- **VersionCode:** `599`\n- **Commit:** [`953efa3`](https://github.com/XiaoTong6666/Sui/commit/953efa3f192f012aafcedeec25c37a4a0daa008f)\n- **Build time:** `1m 59s`\n- **SHA256:** `ea5a7c45255d2447353e55c2ec3c2ddd020bbd3ef6f9ae86d6fa59fc9c315687`\n\n## Message\n\n```text\nfix(database): preserve files when recovery fails, Meow\n\nStop recovery when quarantine or database closure fails. Restore earlier moves on partial quarantine failure and use a non-deleting corruption handler across supported Android versions.\n\n```\n",
+      "size": 1608937,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796004895,
+      "version": "v597-0a9f053",
+      "versionCode": 59709053,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v597-0a9f053/Sui-v13.5.4.3_597-0a9f053-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (597-0a9f053-release)`\n- **VersionCode:** `597`\n- **Commit:** [`0a9f053`](https://github.com/XiaoTong6666/Sui/commit/0a9f053da3c1592a52fa39ec2d0a2ae609af12bf)\n- **Build time:** `2m 54s`\n- **SHA256:** `d480a505f0a81bc11ee9c107013b94536d0d02d81e246fc5769fe04e1cdfb942`\n\n## Message\n\n```text\nbuild(deps): bump com.materialkolor:material-color-utilities-android (#159)\n\nBumps [com.materialkolor:material-color-utilities-android](https://github.com/jordond/materialkolor) from 6.0.0 to 6.1.0.\n- [Release notes](https://github.com/jordond/materialkolor/releases)\n- [Commits](https://github.com/jordond/materialkolor/compare/6.0.0...6.1.0)\n\n---\nupdated-dependencies:\n- dependency-name: com.materialkolor:material-color-utilities-android\n  dependency-version: 6.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+      "size": 1608662,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795954124,
+      "version": "v596-dfbb97c",
+      "versionCode": 59697,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v596-dfbb97c/Sui-v13.5.4.3_596-dfbb97c-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (596-dfbb97c-release)`\n- **VersionCode:** `596`\n- **Commit:** [`dfbb97c`](https://github.com/XiaoTong6666/Sui/commit/dfbb97c31edf29a63b67623f0f26aa86699fc6be)\n- **Build time:** `3m 11s`\n- **SHA256:** `2afccf08c6a46afcbfc6a527d9f6b07a0ae06fe32c2436b7d15da2ace824d2fd`\n\n## Message\n\n```text\nfix(server): back off bridge registration retries, Meow\n\n```\n",
+      "size": 1608430,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795757906,
+      "version": "v595-9857c07",
+      "versionCode": 595985707,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v595-9857c07/Sui-v13.5.4.3_595-9857c07-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (595-9857c07-release)`\n- **VersionCode:** `595`\n- **Commit:** [`9857c07`](https://github.com/XiaoTong6666/Sui/commit/9857c07c5e21bc7c74ab20691d1e628393821ad2)\n- **Build time:** `4m 22s`\n- **SHA256:** `98529a5faab1fd4af2eeeb6f5ce44c416e30142a0fccc041f8920e205e305059`\n\n## Message\n\n```text\nrefactor(module): replace boot scripts with native supervisor, Meow\n\n把原来 Shell 脚本里的启动和监控逻辑迁移到 Native Supervisor 了喵，日志采集和应用信息刷新还有 ADB Root 准备也一起接管了喵~\n\n移除了 post-fs-data.sh，service.sh 只保留启动入口喵（终于不用维护那么多 Shell 代码啦，开心地挥挥爪子）\n\nRoot 和 Shell Server 使用独立进程组管理，Supervisor 通过文件锁保证单实例运行喵，还加上了启动超时和退避重试喵，旧进程组没完全退出之前不会启动新的 Server Pair，也不会阻塞整个监控循环喵\n\n顺便整理了进程扫描和子进程回收逻辑，复用已有的 Helper，SystemUI 和 Settings 的应用信息发生变化时也会分别处理喵\n\n另外...整理了模块安装和卸载流程，调整了 Root 实现识别逻辑，模块模板目录也改成了 module 喵（收拾完一大堆代码后软趴趴地摊成猫饼喵~）\n\n```\n",
+      "size": 1608246,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795707772,
+      "version": "v590-6844d95",
+      "versionCode": 590684495,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v590-6844d95/Sui-v13.5.4.3_590-6844d95-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (590-6844d95-release)`\n- **VersionCode:** `590`\n- **Commit:** [`6844d95`](https://github.com/XiaoTong6666/Sui/commit/6844d95bd44deb17c4bd0119c816908c421c3562)\n- **Build time:** `2m 38s`\n- **SHA256:** `fc7363c6815b3f76ac7b55c0fc0b4687a858cea72269e9193f44af6ae3741c25`\n\n## Message\n\n```text\nbuild(deps): bump agp from 9.5.2 to 9.5.3 (#157)\n\nBumps `agp` from 9.5.2 to 9.5.3.\n\nUpdates `com.android.application` from 9.5.2 to 9.5.3\n\nUpdates `com.android.library` from 9.5.2 to 9.5.3\n\n---\nupdated-dependencies:\n- dependency-name: com.android.application\n  dependency-version: 9.5.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n- dependency-name: com.android.library\n  dependency-version: 9.5.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+      "size": 1505877,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795422896,
+      "version": "v589-cb157fa",
+      "versionCode": 589157,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v589-cb157fa/Sui-v13.5.4.3_589-cb157fa-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (589-cb157fa-release)`\n- **VersionCode:** `589`\n- **Commit:** [`cb157fa`](https://github.com/XiaoTong6666/Sui/commit/cb157fac663b6ff6f3b9bc58e75c07a8f76a1956)\n- **Build time:** `3m 27s`\n- **SHA256:** `58bd8a3e546da2e26994c7ea4d56eddd986552383ee179cd2debf37cf6b3e9a2`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.9.1 to 9.9.2 (#153)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.9.1 to 9.9.2.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.9.1...v9.9.2)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.9.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n```\n",
+      "size": 1505878,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795263497,
+      "version": "v587-f7dd660",
+      "versionCode": 5877660,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v587-f7dd660/Sui-v13.5.4.3_587-f7dd660-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (587-f7dd660-release)`\n- **VersionCode:** `587`\n- **Commit:** [`f7dd660`](https://github.com/XiaoTong6666/Sui/commit/f7dd6608f05288a237f0c5bd0d52f72803de114c)\n- **Build time:** `1m 41s`\n- **SHA256:** `1d6e9e5644df36ecb9444079acc6fd2158c298bc60ed4e5b146e77307e42c8c1`\n\n## Message\n\n```text\nfix: hide legacy Shizuku binder from isolated processes, Meow\n\n```\n",
+      "size": 1505875,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795099110,
+      "version": "v586-a672eb8",
+      "versionCode": 5866728,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v586-a672eb8/Sui-v13.5.4.3_586-a672eb8-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (586-a672eb8-release)`\n- **VersionCode:** `586`\n- **Commit:** [`a672eb8`](https://github.com/XiaoTong6666/Sui/commit/a672eb83d6d1ecb533a6d6e04e9f2ad3dec65bd9)\n- **Build time:** `1m 51s`\n- **SHA256:** `73fafcc49b0b061bf5b7c9f2eba0e0d110e25036dfd54b52b5012dd7cfa05e54`\n\n## Message\n\n```text\nfix(sui): handle missing SDK property during early boot, Meow\n\n```\n",
+      "size": 1505712,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795095418,
+      "version": "v585-2d81fb2",
+      "versionCode": 5852812,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v585-2d81fb2/Sui-v13.5.4.3_585-2d81fb2-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (585-2d81fb2-release)`\n- **VersionCode:** `585`\n- **Commit:** [`2d81fb2`](https://github.com/XiaoTong6666/Sui/commit/2d81fb28cadb4b1f13dc43611eeb82bc9c75e1a7)\n- **Build time:** `1m 58s`\n- **SHA256:** `25ac2787e0ffcdae460fb575352907075789476899861db7e745a79ba9c0934f`\n\n## Message\n\n```text\nfix(sui): correct SELinux policy checks and BusyBox watchdog handling, Meow\n\n```\n",
+      "size": 1505597,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795071135,
+      "version": "v584-6905910",
+      "versionCode": 2147483647,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v584-6905910/Sui-v13.5.4.3_584-6905910-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (584-6905910-release)`\n- **VersionCode:** `584`\n- **Commit:** [`6905910`](https://github.com/XiaoTong6666/Sui/commit/69059108b81f3494f9b552f51ef1f9133ed5607c)\n- **Build time:** `3m 18s`\n- **SHA256:** `38a278bed0a02609884319e62a5b53cfe56b69b3bb05c1861484f62ed48e9a54`\n\n## Message\n\n```text\nfix(build): Resolve Gradle 9.9.1 buildSrc dependencies, Meow\n\n给 buildSrc 单独配置插件仓库，让 Kotlin DSL 插件依赖优先从 Maven Central 解析，避免插件门户暂时无法提供 Kotlin BOM 时导致 CI 在配置阶段失败喵\n\n保留 Gradle 9.9.1，同时为 buildSrc 普通依赖添加 Maven Central；冷缓存验证和 Debug、Release 打包均通过喵\n\n```\n",
+      "size": 1505782,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795069227,
+      "version": "v578-95f3a92",
+      "versionCode": 57895392,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v578-95f3a92/Sui-v13.5.4.3_578-95f3a92-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (578-95f3a92-release)`\n- **VersionCode:** `578`\n- **Commit:** [`95f3a92`](https://github.com/XiaoTong6666/Sui/commit/95f3a92dd9699ddce90ef283b9f9859ef83d3fcb)\n- **Build time:** `2m 06s`\n- **SHA256:** `495331fc3860b3b7e044afda377e2f82031a0b9fa7f8cb7fa38761058b03dda7`\n\n## Message\n\n```text\nrefactor(logging): unify Sui logs with a native collector, Meow\n\n统一 Sui 自有 Java、Kotlin、Native 和 Shell 日志为 Sui Tag，并在消息中保留组件前缀，Shizuku API 和 Rish 继续使用原来的 Tag 喵\n\n接入独立的 liblog Native 采集器，适配 Android 6–17 的解码结构与日志缓冲区，保留旧 Tag、日志轮转和升级期间的采集器互斥，不再通过 Shell logcat 读取喵\n\n通过 Gradle 共享 Log.java，整理 Native applet 入口、安装器输出和启动脚本，清理冗余代码与重复日志前缀喵\n\n```\n",
+      "size": 1505774,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794077621,
+      "version": "v577-c5cbf06",
+      "versionCode": 577506,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v577-c5cbf06/Sui-v13.5.4.3_577-c5cbf06-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (577-c5cbf06-release)`\n- **VersionCode:** `577`\n- **Commit:** [`c5cbf06`](https://github.com/XiaoTong6666/Sui/commit/c5cbf06db2bacff2d6100ba7623051a91190aee5)\n- **Build time:** `2m 31s`\n- **SHA256:** `fbcc286344fdb729df42e834a7d7699356afc502e86ebdd207e83d2aca8048df`\n\n## Message\n\n```text\nfix(legacy): Harden Sui DEX directory permissions, Meow\n\n修复旧版 Android 首次启动时 /data/system/sui 权限异常导致 system_server DEX 注入失败的问题喵\n注入前校验工作目录的属主及类型，并在权限异常时自动恢复；将共享目录收紧为 0751、oat 收紧为 0700，同时清理缓存的组与其他用户权限，补充启动脚本的失败日志喵\n\n```\n",
+      "size": 1453631,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793949381,
+      "version": "v576-3af0920",
+      "versionCode": 57630920,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v576-3af0920/Sui-v13.5.4.3_576-3af0920-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (576-3af0920-release)`\n- **VersionCode:** `576`\n- **Commit:** [`3af0920`](https://github.com/XiaoTong6666/Sui/commit/3af0920efc8091ac11da9bdd0981357701c53c0b)\n- **Build time:** `4m 02s`\n- **SHA256:** `b402be4be3cb38a6b0c7310bbba2be7a08d863354ffcb78911ee44e8b636c2c4`\n\n## Message\n\n```text\nbuild(deps): bump com.diffplug.spotless from 8.10.4 to 8.11.0 (#143)\n\nBumps [com.diffplug.spotless](https://github.com/diffplug/spotless) from 8.10.4 to 8.11.0.\n- [Release notes](https://github.com/diffplug/spotless/releases)\n- [Changelog](https://github.com/diffplug/spotless/blob/main/CHANGES.md)\n- [Commits](https://github.com/diffplug/spotless/compare/gradle/8.10.4...gradle/8.11.0)\n\n---\nupdated-dependencies:\n- dependency-name: com.diffplug.spotless\n  dependency-version: 8.11.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\n```\n",
+      "size": 1452547,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793695454,
+      "version": "v574-746c06c",
+      "versionCode": 57474606,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v574-746c06c/Sui-v13.5.4.3_574-746c06c-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (574-746c06c-release)`\n- **VersionCode:** `574`\n- **Commit:** [`746c06c`](https://github.com/XiaoTong6666/Sui/commit/746c06c66a9fa19ba4bb469a0657c108a10e3fae)\n- **Build time:** `1m 33s`\n- **SHA256:** `047364c1f474cdc68e0f28ea2a71e872410395b310f8af9d860b4d9bf0b66637`\n\n## Message\n\n```text\nfix(bridge): Stop Zygote restarts, Meow #141\n\n删掉 Binder 注册失败自动重启 Zygote ，但保留重试\n\n```\n",
+      "size": 1452599,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793337827,
+      "version": "v573-cab27cf",
+      "versionCode": 57327,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v573-cab27cf/Sui-v13.5.4.3_573-cab27cf-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (573-cab27cf-release)`\n- **VersionCode:** `573`\n- **Commit:** [`cab27cf`](https://github.com/XiaoTong6666/Sui/commit/cab27cf1a4c019c9c7f52b15391eb91ae86ad2fb)\n- **Build time:** `4m 12s`\n- **SHA256:** `645aa8a50462774b9e67a8fb62f8b263d9457e83c8f2136771653cfb3046a99a`\n\n## Message\n\n```text\nbuild(deps): bump agp from 9.4.1 to 9.5.0 (#140)\n\nBumps `agp` from 9.4.1 to 9.5.0.\n\nUpdates `com.android.application` from 9.4.1 to 9.5.0\n\nUpdates `com.android.library` from 9.4.1 to 9.5.0\n\n---\nupdated-dependencies:\n- dependency-name: com.android.application\n  dependency-version: 9.5.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n- dependency-name: com.android.library\n  dependency-version: 9.5.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\n\n```\n",
+      "size": 1452813,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793080820,
+      "version": "v572-201b29a",
+      "versionCode": 57220129,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v572-201b29a/Sui-v13.5.4.3_572-201b29a-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (572-201b29a-release)`\n- **VersionCode:** `572`\n- **Commit:** [`201b29a`](https://github.com/XiaoTong6666/Sui/commit/201b29ad84aea4f6aa055140490b61db779cc79b)\n- **Build time:** `0m 53s`\n- **SHA256:** `e46a57aa27889de92c3dfb5e183a61ca172583876b95fb6596fde47b8477b492`\n\n## Message\n\n```text\nfix(installer): Guard metadata and log forwarding, Meow\n\n给日志转发加上 --，避免以 - 开头的输出被 log 当成参数喵（甩甩尾巴）\n\n安装时检查 Installer 退出状态和元数据格式，写入后再回读核对，不让失败悄悄混过去喵（认真检查）\n\n```\n",
+      "size": 1457158,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792923926,
+      "version": "v571-af5447f",
+      "versionCode": 5715447,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v571-af5447f/Sui-v13.5.4.3_571-af5447f-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (571-af5447f-release)`\n- **VersionCode:** `571`\n- **Commit:** [`af5447f`](https://github.com/XiaoTong6666/Sui/commit/af5447f4313e2abc15fc36e729ac0f296da95d2c)\n- **Build time:** `2m 33s`\n- **SHA256:** `fcf9ad2b3f9ff4ccee62d43bed4b6abe71ff71ddb89acbb1485148873bcb5270`\n\n## Message\n\n```text\nfix(native): Isolate C++ exit handlers from Bionic, Meow\n\n为 libsui.so 接入本地 __cxa_atexit/__cxa_finalize，避免将模块析构记录写入 Bionic 全局表喵（当然znlinker也会替我们处理这些了喵）\n\nCo-authored-by: 5ec1cff <56485584+5ec1cff@users.noreply.github.com>\n\n```\n",
+      "size": 1456818,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792923199,
+      "version": "v570-f81d431",
+      "versionCode": 57081431,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v570-f81d431/Sui-v13.5.4.3_570-f81d431-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (570-f81d431-release)`\n- **VersionCode:** `570`\n- **Commit:** [`f81d431`](https://github.com/XiaoTong6666/Sui/commit/f81d4312ba9b27f11229111ec5f4c8254f999e7b)\n- **Build time:** `1m 13s`\n- **SHA256:** `3855842020cab5e443c954bf888afd534eacd1d6f3a01eac0c6b3dadb443d7bf`\n\n## Message\n\n```text\nbuild(deps): bump gradle-wrapper from 9.8.1 to 9.8.2 (#138)\n\nBumps [gradle-wrapper](https://github.com/gradle/gradle) from 9.8.1 to 9.8.2.\n- [Release notes](https://github.com/gradle/gradle/releases)\n- [Commits](https://github.com/gradle/gradle/compare/v9.8.1...v9.8.2)\n\n---\nupdated-dependencies:\n- dependency-name: gradle-wrapper\n  dependency-version: 9.8.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <xiaotong6666@users.noreply.github.com>\n\n```\n",
+      "size": 1454707,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792659135,
+      "version": "v569-8d2392a",
+      "versionCode": 56982392,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v569-8d2392a/Sui-v13.5.4.3_569-8d2392a-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (569-8d2392a-release)`\n- **VersionCode:** `569`\n- **Commit:** [`8d2392a`](https://github.com/XiaoTong6666/Sui/commit/8d2392a9e4d8a079efa4badeb268c05501a48398)\n- **Build time:** `2m 40s`\n- **SHA256:** `00f17d6ae029be574fe714ffdcada92b003e3b56a38db65589d008a4415ec621`\n\n## Message\n\n```text\nfeat(adb): add selectable Zygisk Next injection backend, Meow\n\n给 ADB Root 菜单加了「ZN 注入」开关，勾选走 Zygisk Next，取消就继续用 Bind Mount，选择会保存到 /data/adb/sui 的标志文件里喵（轻轻拨动开关）\n\n通过官方 ZN API v4 给 adbd 安装 PLT Hook，保留 Root 上下文和 socket 标签处理，不再依赖替换 adbd 可执行文件喵（伸爪检查）\n\n初始化加入状态反馈和失败回滚，后端选择不再判断 Android 版本，注入失败也不会悄悄切回 Bind Mount 喵（收好小尾巴）\n\n```\n",
+      "size": 1454699,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792391613,
+      "version": "v568-d92eb95",
+      "versionCode": 5689295,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v568-d92eb95/Sui-v13.5.4.3_568-d92eb95-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (568-d92eb95-release)`\n- **VersionCode:** `568`\n- **Commit:** [`d92eb95`](https://github.com/XiaoTong6666/Sui/commit/d92eb95aed8854368497fa713aa80d2974a4bc91)\n- **Build time:** `2m 39s`\n- **SHA256:** `ad4746d41e9933fa3fb2a5235ed7348c0e28233e6cc64fa9436cd8dc2ff0d7a2`\n\n## Message\n\n```text\nbuild(deps): bump material-color-utilities-android to 6.0.0\n\nUpgrade MaterialKolor color utilities from 5.0.1 to 6.0.0.\n\nUpdate the DynamicScheme import to its new dynamiccolor package for 6.0 compatibility.\n```\n",
+      "size": 1438623,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792246988,
+      "version": "v567-ff78053",
+      "versionCode": 56778053,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v567-ff78053/Sui-v13.5.4.3_567-ff78053-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (567-ff78053-release)`\n- **VersionCode:** `567`\n- **Commit:** [`ff78053`](https://github.com/XiaoTong6666/Sui/commit/ff780530053b6a48a5cfd1c82d32a78b70bf3c91)\n- **Build time:** `1m 53s`\n- **SHA256:** `75adcf66efa22f08305bd438d639fc401ab2c8945298851375b0a21d7f2fcd42`\n\n## Message\n\n```text\nfix(rish): read synchronous Binder replies\n\n```\n",
+      "size": 1435612,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792121412,
+      "version": "v566-099cb89",
+      "versionCode": 56609989,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v566-099cb89/Sui-v13.5.4.3_566-099cb89-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (566-099cb89-release)`\n- **VersionCode:** `566`\n- **Commit:** [`099cb89`](https://github.com/XiaoTong6666/Sui/commit/099cb89c2258061558f5179d03e914a248afae15)\n- **Build time:** `2m 26s`\n- **SHA256:** `e707072bb0e624bed02a7a40b94a1430b4b376e85f147402621d00074219704d`\n\n## Message\n\n```text\nfeat(ui): add UI preview mode and MIUIX menu checkmarks, Meow\n\n```\n",
+      "size": 1435616,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792119424,
+      "version": "v565-241084a",
+      "versionCode": 565241084,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v565-241084a/Sui-v13.5.4.3_565-241084a-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (565-241084a-release)`\n- **VersionCode:** `565`\n- **Commit:** [`241084a`](https://github.com/XiaoTong6666/Sui/commit/241084acc3b9a8ea4be13bff3398cc5c1e1760c6)\n- **Build time:** `1m 28s`\n- **SHA256:** `25131644b3c3bea4608d3cf4b7a8254eafa1598ad08cbb06b4b62ec07388408b`\n\n## Message\n\n```text\nfeat(ui): add Material 3 Expressive appearance and permission dialogs, Meow\n\n这次给 Sui 接入了可切换的 MIUIX 和 Material 3 Expressive 界面喵。管理页新增 Material 应用卡片、Popup、二级菜单、下拉刷新和动态配色，同时保留 MIUIX 原有交互，关闭动态取色后仍使用固定配色喵\n\n授权弹窗也支持 M3E 了喵。Root、Shell、仅一次 Root 和拒绝分别使用对应的按钮样式，并加入按压圆角动画。由于授权窗口运行在 SystemUI，界面风格改由服务端同步；全局设置新增按掩码原子更新，避免与 ADB Root 等开关互相覆盖，也修复了 Debug 主题切换和快速按压的竞态喵\n\n```\n",
+      "size": 1436026,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792054513,
+      "version": "v564-e967423",
+      "versionCode": 564967423,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v564-e967423/Sui-v13.5.4.3_564-e967423-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (564-e967423-release)`\n- **VersionCode:** `564`\n- **Commit:** [`e967423`](https://github.com/XiaoTong6666/Sui/commit/e9674238a0dcfe13d9ea231cbdf866144e660db8)\n- **Build time:** `2m 14s`\n- **SHA256:** `d0dbcf10756697787ac3f030ded46877fc197a30da69594a791779cfc3de987d`\n\n## Message\n\n```text\nbuild(deps): sync Shizuku API Binder fixes, Meow\n\n更新 Shizuku-API 子模块引用，集成本地 Binder 转发的 Parcel 协议修复与异常资源清理。\n\n同步 Sui Binder 初始化、死亡回调及 Root/Shell 代际切换的防护改动，保持服务端与客户端的协议行为一致。\n\n```\n",
+      "size": 1364750,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792041159,
+      "version": "v563-a82856c",
+      "versionCode": 56382856,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v563-a82856c/Sui-v13.5.4.3_563-a82856c-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (563-a82856c-release)`\n- **VersionCode:** `563`\n- **Commit:** [`a82856c`](https://github.com/XiaoTong6666/Sui/commit/a82856cb9ea1d858437568ac930377c9df80a854)\n- **Build time:** `1m 47s`\n- **SHA256:** `d213e91586011f488f2f8b76142e93eb027786db638169d3529c46276dca6e13`\n\n## Message\n\n```text\nperf: optimize legacy Shizuku Binder compatibility and Hide, Meow\n\n为旧版 Shizuku Binder 兼容开关增加 Native 与 Java 缓存，避免每次请求都通过同步 Binder 查询全局设置。\n\n在 Native 层提前检查兼容开关和调用方 UID，减少无关广播及 Hidden 应用进入 Java 解析流程的开销。\n\n重构权限快照同步逻辑，统一管理 Hidden、Root、Denied、Shell 和默认权限状态，并保留原有 Java 权限复核。\n\n为 Bridge 权限同步增加结果确认与失败重试，降低服务重连或同步失败导致的状态不一致风险。\n\n优化旧版 Shizuku callback 处理流程，保留正常 Binder 返回功能，并阻止 Hidden 应用获取服务 Binder。\n\n优化 BinderHook 日志计数，避免超过采样次数后仍持续执行全局原子递增。\n\n```\n",
+      "size": 1364551,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791883105,
+      "version": "v562-b033d81",
+      "versionCode": 56203381,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v562-b033d81/Sui-v13.5.4.3_562-b033d81-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (562-b033d81-release)`\n- **VersionCode:** `562`\n- **Commit:** [`b033d81`](https://github.com/XiaoTong6666/Sui/commit/b033d813cad6362f14befd0d54fc1b5c822106cc)\n- **Build time:** `3m 43s`\n- **SHA256:** `2a3c0f220ba2e3343499cfa6b03ea5ee02e9521b892e34dd6910177954d9efdf`\n\n## Message\n\n```text\nbuild(deps): sync Gradle updates and Shizuku API, Meow\n\n```\n",
+      "size": 1360195,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791815704,
+      "version": "v561-ff124fb",
+      "versionCode": 561124,
+      "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v561-ff124fb/Sui-v13.5.4.3_561-ff124fb-release.zip",
+      "changelog": "同步自 [主仓库](https://github.com/XiaoTong6666/Sui) 构建产物喵\n\n- **Version:** `v13.5.4.3 (561-ff124fb-release)`\n- **VersionCode:** `561`\n- **Commit:** [`ff124fb`](https://github.com/XiaoTong6666/Sui/commit/ff124fb246a7c977980b14f644d11f26403bf035)\n- **Build time:** `2m 19s`\n- **SHA256:** `75ac1b9ac2d468fbfd8ea658aa9a59fef02fed6a834ecba3c2116d62287051b0`\n\n## Message\n\n```text\nci: redirect module publishing to owned repository, Meow\n\n```\n",
+      "size": 1360191,
       "prerelease": false
     }
   ],

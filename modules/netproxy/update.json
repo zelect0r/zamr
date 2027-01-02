@@ -168,9 +168,9 @@
       "timestamp": 1797488255,
       "version": "nightly",
       "versionCode": 0,
-      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.2.8_1357_android_arm64_lite.zip",
-      "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.2.8` (build 1357)\n构建时间: 2027-01-02 15:11:06\n构建源码: [7ad5722](https://github.com/NetProxy-Project/NetProxy/tree/7ad5722c6c00a10b4a509415cb25af2ddb326eda)\n\n## 提交记录\n\n- test(netproxyd): 修复订阅取消测试的并发时序问题 ([7ad5722](https://github.com/NetProxy-Project/NetProxy/commit/7ad5722c6c00a10b4a509415cb25af2ddb326eda))\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.2.8...7ad5722c6c00a10b4a509415cb25af2ddb326eda)\n",
-      "size": 21396260,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.3.0_1363_android_arm64.zip",
+      "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.3.0` (build 1363)\n构建时间: 2027-01-02 19:02:56\n构建源码: [b828f26](https://github.com/NetProxy-Project/NetProxy/tree/b828f26c369c66cf7f0c0b344d37f2a9e54d1315)\n\n## 提交记录\n\n- fix(manager): 调整入站设置顺序并统一代理链转场和策略组分栏 ([b828f26](https://github.com/NetProxy-Project/NetProxy/commit/b828f26c369c66cf7f0c0b344d37f2a9e54d1315))\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.3.0...b828f26c369c66cf7f0c0b344d37f2a9e54d1315)\n",
+      "size": 24426785,
       "prerelease": true
     },
     {

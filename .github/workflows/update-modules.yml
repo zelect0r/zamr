@@ -48,7 +48,8 @@ jobs:
           # to refresh update.json with the current version/versionCode. The
           # release ZIPs are not committed (several exceed GitHub's 100 MB
           # per-file limit), so they exist only transiently during this step.
-          mmrl-util sync --force --size 400 --single
+          # Run in parallel (default) instead of --single to reduce runtime.
+          mmrl-util sync --size 400
 
           # NOTE: we intentionally do NOT run `mmrl-util index` anymore. It
           # rebuilds json/modules.json from scratch but SKIPS every module whose

@@ -1345,20 +1345,6 @@
       "scanned_at": 1798628671,
       "checked_at": 1798804409
     },
-    "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases/download/V8/video-to-bootanimation-offline-V8.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL01hZ2lzay1Nb2R1bGVzLUFsdC1SZXBvL3ZpZGVvLXRvLWJvb3RhbmltYXRpb24vcmVsZWFzZXMvZG93bmxvYWQvVjgvdmlkZW8tdG8tYm9vdGFuaW1hdGlvbi1vZmZsaW5lLVY4LnppcA",
-      "scanned_at": 1798628687,
-      "checked_at": 1798804424
-    },
     "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.7/CarOS_Profile_Switcher-v0.2.7.zip": {
       "status": "clean",
       "stats": {

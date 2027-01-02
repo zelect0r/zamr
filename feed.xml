@@ -5,7 +5,7 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 02 Jan 2027 09:05:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:33:21 +0000</lastBuildDate>
     <item>
       <title>VDBackup v1.31</title>
       <link>https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-full.zip</link>
@@ -1461,13 +1461,6 @@
       <description>Modern superuser solution (fork of Sui), requires Magisk 24+ with Zygisk</description>
       <guid isPermaLink="false">sui-v13.5.4.3 (621-e79cb0c-release)</guid>
       <pubDate>Fri, 06 Feb 2026 05:03:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Video To Bootanimation V8</title>
-      <link>https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases/download/V8/video-to-bootanimation-offline-V8.zip</link>
-      <description>set Videos as Bootanimation</description>
-      <guid isPermaLink="false">video-to-bootanimation-V8</guid>
-      <pubDate>Sun, 09 Nov 2025 13:58:03 +0000</pubDate>
     </item>
     <item>
       <title>Tricky Store 1.4.1</title>

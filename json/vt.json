@@ -1,5 +1,5 @@
 {
-  "updated": 1798849899,
+  "updated": 1798851455,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -783,7 +783,7 @@
       },
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9GdXNlSGlkZS9yZWxlYXNlcy9kb3dubG9hZC92MjUwL0Z1c2VIaWRlLTEuMjUwXzI1MC1lYmU1NjlhLXJlbGVhc2Uuemlw",
       "scanned_at": 1798482418,
-      "checked_at": 1798764986
+      "checked_at": 1798851455
     },
     "https://gitlab.com/api/v4/projects/87739512/packages/generic/AlwaysStrong/v1.0.7/AlwaysStrong-v1.0.7.zip": {
       "status": "clean",

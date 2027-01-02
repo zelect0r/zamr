@@ -8,7 +8,7 @@
   "description": "Android root modules for APatch, KernelSU and Magisk • Available in MMRL",
   "metadata": {
     "version": 1,
-    "timestamp": 1798888058.523707
+    "timestamp": 1798900679.0039485
   },
   "modules": [
     {
@@ -10730,8 +10730,8 @@
     {
       "id": "rkp-mfr-auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.5.0",
-      "versionCode": 1799981321,
+      "version": "v0.5.1-canary-244",
+      "versionCode": 1799981627,
       "author": "Najip",
       "description": "Auto-detect the RKP keybox manufacturer (map[3]) and match properties accordingly",
       "added": 1797103924,
@@ -10746,7 +10746,7 @@
       "homepage": "https://github.com/Najip/RKP-Mfr-Auto-Match",
       "license": "GPL-3.0",
       "verified": true,
-      "size": 785249,
+      "size": 792357,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -10769,6 +10769,15 @@
       },
       "versions": [
         {
+          "timestamp": 1798897715,
+          "version": "v0.5.1-canary-244",
+          "versionCode": 1799981627,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.1-canary-244/rkp-mfr-auto-canary-v0.5.1-e019dd0.zip",
+          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.5.1-canary-244\nversionCode: 1799981627\ncommit: e019dd07d22f198d90f355d388a8c6ca3f6e5f1d\n",
+          "size": 792357,
+          "prerelease": true
+        },
+        {
           "timestamp": 1798879275,
           "version": "v0.5.0",
           "versionCode": 1799981321,
@@ -10784,15 +10793,6 @@
           "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-pre.1/rkp-mfr-auto-v0.5.0-pre.1.zip",
           "changelog": "The kernel part now needs [TeeKa](https://github.com/Najip/TeeKa/releases/latest): RKP loads it through TeeKa's loader and no longer brings its own. Without TeeKa, RKP falls back to Zygisk for the manufacturer and says so in the WebUI. It pairs with TeeKa instead of Oh My Keymint, and offers the switch when you come from Oh My Keymint with the OhMyKeymint-webui-addon. Coming from v0.4.8 and using the green boot state? Install TeeKa first.\n",
           "size": 785252,
-          "prerelease": true
-        },
-        {
-          "timestamp": 1798864728,
-          "version": "v0.5.0-canary-242",
-          "versionCode": 50242,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-canary-242/rkp-mfr-auto-canary-v0.5.0-2069b62.zip",
-          "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.5.0-canary-242\nversionCode: 1799981077\ncommit: 2069b621a0c086005ebc33c5c4c80a2c755da1ca\n",
-          "size": 785256,
           "prerelease": true
         },
         {
@@ -16937,8 +16937,8 @@
     {
       "id": "lsposed",
       "name": "LSPosed",
-      "version": "v2.2.3-log (7998)",
-      "versionCode": 7998,
+      "version": "v2.2.3-log (8013)",
+      "versionCode": 8013,
       "author": "LSPosed",
       "category": "Xposed",
       "categories": [
@@ -16952,12 +16952,12 @@
       "verified": true,
       "versions": [
         {
-          "timestamp": 1798680905,
-          "version": "v2.2.3-log (7998)",
-          "versionCode": 7998,
-          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7998/LSPosed-v2.2.3-7998-release-log.zip",
-          "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `7998` |\n| **Published (UTC)** | 2026-12-31 01:34 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-7998-release.zip` | 5.95 MiB | `f813898532f1dfbf281b5c6e6969c9014d2e5ed534a47dd04e172e0deadf7ecb` |\n| `LSPosed-v2.2.3-7998-release-log.zip` | 6.20 MiB | `5d195510fa51e1b6810f612ed1966099e73a0cff717c07b298090d7f7ac01cf4` |\n",
-          "size": 6505678,
+          "timestamp": 1798889127,
+          "version": "v2.2.3-log (8013)",
+          "versionCode": 8013,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-8013/LSPosed-v2.2.3-8013-release-log.zip",
+          "changelog": "Rolling automated CI pre-release of LSPosed. Historical CI builds are archived on [@LSPosedArchives](https://t.me/LSPosedArchives).\n\n| Field | Value |\n| --- | --- |\n| **Version** | `v2.2.3` |\n| **Build Number** | `8013` |\n| **Published (UTC)** | 2027-01-02 11:25 UTC |\n\n## Packages & SHA-256 Checksums\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `LSPosed-v2.2.3-8013-release.zip` | 14.67 MiB | `40d32cb0bd0bfa189a0a2212a380e1ca721185bde9a3c6f06ee3d600395ffefd` |\n| `LSPosed-v2.2.3-8013-release-log.zip` | 14.93 MiB | `12a0ddb1eae4d8e482b95fb1e6ed8b722613fae8538641c5caf2ba9973f0fd43` |\n",
+          "size": 15656565,
           "prerelease": true
         },
         {
@@ -17323,7 +17323,7 @@
       ],
       "readme": "https://raw.githubusercontent.com/LSPosed/LSPosed/main/README.md",
       "support": "https://github.com/LSPosed/LSPosed/issues",
-      "size": 6505678,
+      "size": 15656565,
       "track": {
         "type": "GIT",
         "added": 1782357243,
@@ -17336,8 +17336,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v9.2.8",
-      "versionCode": 1356,
+      "version": "v9.3.1",
+      "versionCode": 1365,
       "author": "NetProxy-Project",
       "description": "Proxy/Netzwerk",
       "added": 1782357243,
@@ -17350,6 +17350,24 @@
       "license": "Unknown",
       "verified": true,
       "versions": [
+        {
+          "timestamp": 1798891094,
+          "version": "v9.3.1",
+          "versionCode": 1365,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.3.1/NetProxy_v9.3.1_1365_android_arm64_lite.zip",
+          "changelog": "## 版本 9.3.1\n\n### 管理器\n\n- 「入站设置」将混合代理移至页面底部，所选 TUN 或 eBPF 的设置紧跟在「透明代理」下方。\n- 创建、编辑和复制代理链时，编辑页从侧面滑入，返回时保留列表位置。快速重复点击不会覆盖正在编辑的草稿。\n- 代理页的策略组栏与流量统计采用相同的分段样式。组名过长或分组较多时，可横向滑动切换。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+          "size": 21458146,
+          "prerelease": false
+        },
+        {
+          "timestamp": 1798890445,
+          "version": "v9.3.0",
+          "versionCode": 930,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.3.0/NetProxy_v9.3.0_1363_android_arm64.zip",
+          "changelog": "## 版本 9.3.0\n\n### 链式代理\n\n- Android、Windows、Linux 和 Web 面板均可在「代理 → 右上角菜单 → 代理链」创建多跳代理。也可以长按或右键节点，将它设为入口，再拖动调整各跳顺序。\n- 保存后可在 `Proxy` 中选择整条代理链，或通过代理规则指定哪些流量使用它。创建代理链不会自动切换当前节点。\n\n### 入站与系统代理\n\n- 「设置 → 入站设置」新增 MIXED 开关、监听地址、端口和认证设置。MIXED 可与 TUN 或 eBPF 共用，也可单独运行：启用 MIXED 后，将「接管方式」设为「关闭」即可。\n- 支持在 Android、Windows 和 Linux 上设置系统代理，仅影响遵循系统代理的应用。Linux 自动识别 GNOME 和 KDE，不支持时隐藏开关。\n- 新安装仍默认启用 TUN 和 MIXED，不修改系统代理。升级时，主配置中标签为 `mixed-in` 的 MIXED 入站会自动移至入站设置，其他自定义入站保留在原处。\n\n### 管理器\n\n- 统一四端列表间距、弹窗和表单操作。日志和流量统计改用分段控件，导航布局随界面缩放调整。\n- 流量排行和原始日志按需加载可见行，减少长列表刷新时的内存分配。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+          "size": 24425785,
+          "prerelease": false
+        },
         {
           "timestamp": 1798872849,
           "version": "v9.2.8",
@@ -17516,9 +17534,9 @@
           "timestamp": 1797488255,
           "version": "nightly",
           "versionCode": 0,
-          "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.3.0_1363_android_arm64.zip",
-          "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.3.0` (build 1363)\n构建时间: 2027-01-02 19:02:56\n构建源码: [b828f26](https://github.com/NetProxy-Project/NetProxy/tree/b828f26c369c66cf7f0c0b344d37f2a9e54d1315)\n\n## 提交记录\n\n- fix(manager): 调整入站设置顺序并统一代理链转场和策略组分栏 ([b828f26](https://github.com/NetProxy-Project/NetProxy/commit/b828f26c369c66cf7f0c0b344d37f2a9e54d1315))\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.3.0...b828f26c369c66cf7f0c0b344d37f2a9e54d1315)\n",
-          "size": 24426785,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.3.1_1365_android_arm64.zip",
+          "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.3.1` (build 1365)\n构建时间: 2027-01-02 19:56:21\n构建源码: [a67062c](https://github.com/NetProxy-Project/NetProxy/tree/a67062c2d1688242ca040bf6b87e4fde81a57ce2)\n\n## 提交记录\n\n\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.3.1...a67062c2d1688242ca040bf6b87e4fde81a57ce2)\n",
+          "size": 24427041,
           "prerelease": true
         },
         {
@@ -18032,7 +18050,7 @@
         "type": "GIT",
         "name": "netproxy"
       },
-      "size": 24307701,
+      "size": 21458146,
       "readme": "https://raw.githubusercontent.com/NetProxy-Project/NetProxy/main/README.md",
       "support": "https://github.com/NetProxy-Project/NetProxy/issues",
       "arch": [

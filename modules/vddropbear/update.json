@@ -3,13 +3,16 @@
   "timestamp": 1798416000.0,
   "versions": [
     {
-      "timestamp": 1798416000,
+      "timestamp": 1798482504,
       "version": "v1.22",
       "versionCode": 102200,
       "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip",
-      "changelog": "",
+      "changelog": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n**What is new in v1.22**\n\n- `rsync` 3.5.2 and OpenSSH 10.7p1 (`scp`, `sftp-server`), with the security fixes of those releases.\n- The daemon keeps trying at boot until every address is bound (Wi-Fi or tethering that comes up late).\n- The keys, passwords and host key follow the BFU setting instead of seeming to vanish.\n- Restart keeps open SSH sessions, Stop closes all of them.\n- Password login is two to nine times faster, most of all on older phones.\n- A setting the daemon cannot start with is rolled back to the last one that worked.\n- Many WebUI, updater and translation fixes. The updater itself is only replaced by installing the zip, so install this version that way once.\n\nFull list: https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.22.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\nd16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c  VD-dropbear-v1.22.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\na9d8d054a95733a95afd5aa1325a3e8cf4da37e2bc5253a92873150985b038c0  bin/arm64-v8a/rsync\n2d909db08969a09eef7c018f4b051a877e304954a77df66f878dca6c526e35c7  bin/arm64-v8a/scp\n25af6fb7117f02efcb81ebc048697eab968beb8e531af5a41be4b6abd72a1270  bin/arm64-v8a/sftp-server\nb5b3e042580432acc432ee043205dc5c2cf1f49f6c8f883d02c92cbceb92d9bd  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n21c37836ffc038176f9c1e3e1b8bf9efaacf8e48f36aa7e642695282c176e428  bin/armeabi-v7a/rsync\n20f68b21afa8fdf6d96a846cc71be577d25c8547adcafec9ed504ec78d4e8908  bin/armeabi-v7a/scp\n9380f752eb3bebc2e90547b77f597e623b427ac862fb49776072c156d7379f01  bin/armeabi-v7a/sftp-server\nccf04e631479963f6d7e075e33c0dfb9b6a85e8e0f0daf03e8d2aa8366e1ebc6  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n2d7a7afd21585b6ae5f6ba36ad633f4fd144db4fa7502209bc3b04c89f0dc94d  bin/x86/rsync\n13b99ebff5fbdb025c73acee9d5e25a0db11a174e96baa67ea4cc78db3dbaf80  bin/x86/scp\n02072bd051c9c94f56c51eb5a58f4eedb8b3b7e8ad1f72df2fdf628f6f86c68f  bin/x86/sftp-server\n19d227499e5685192000b47adbf7aa2a2ddec5ce45558d6f207de98dd4674397  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\n2eaef984a1a550f461bce258edc2e3d93883f2b15a0b923e58a22aa873465bc6  bin/x86_64/rsync\n9a310481860ee11d366b4772fef1fbeef898e1e7cfdea24c6da4abc0e4cddd12  bin/x86_64/scp\n3e17b952e5143f8d2764db64528edc4e7142f15e5994b8efbb86ac2a3992b110  bin/x86_64/sftp-server\n91165d122359150de3e5c36f3e4cc734b6d8d1096541fd45a18b9affc402e9fa  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
       "size": 3132071,
+      "prerelease": false,
       "sha256": "d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c"
     }
-  ]
+  ],
+  "version": "v1.22",
+  "versionCode": 102200
 }

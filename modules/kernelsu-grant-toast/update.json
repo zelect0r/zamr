@@ -3,6 +3,15 @@
   "timestamp": 1798552255.3600752,
   "versions": [
     {
+      "timestamp": 1798882635,
+      "version": "2.7",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.7/KernelSUGrantToast.zip",
+      "changelog": "在执行软重启时主动杀死旧进程\r\n修改模块崩溃时的WebUI弹窗文案\r\n修复特定情况下崩溃时未正确写入崩溃日志\r\n修复自定义提示消息中包含多个格式化占位符时崩溃\r\n\r\nProactively kill the old process when performing a soft reboot.\r\nChange the WebUI popup message shown when the module crashes.\r\nFix an issue where crash logs were not written correctly when the module crashes in certain cases.\r\nFix a crash when a custom toast message contains multiple format placeholders.",
+      "size": 643265,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797003337,
       "version": "2.6",
       "versionCode": 17,
@@ -166,6 +175,6 @@
       "prerelease": false
     }
   ],
-  "version": "2.6",
-  "versionCode": 17
+  "version": "2.7",
+  "versionCode": 18
 }

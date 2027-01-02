@@ -3,13 +3,42 @@
   "timestamp": 1797033600.0,
   "versions": [
     {
-      "timestamp": 1797033600,
-      "version": "1.0.9",
+      "timestamp": 1797082549,
+      "version": "v1.0.9",
       "versionCode": 109,
       "zipUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip",
-      "changelog": "",
+      "changelog": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/compare/v1.0.8...v1.0.9",
       "size": 27351,
-      "sha256": "4574050e9d865567a13d156886b1774cf8ec5506e61d581adc3c33cc191400ef"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794669522,
+      "version": "v1.0.8",
+      "versionCode": 108,
+      "zipUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.8/galaxy_watch_nfc_provide-v1.0.8.zip",
+      "changelog": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/compare/v1.0.7...v1.0.8",
+      "size": 27301,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794667319,
+      "version": "v1.0.7",
+      "versionCode": 107,
+      "zipUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.7/galaxy_watch_nfc_provide-v1.0.7.zip",
+      "changelog": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/compare/v1.0.6...v1.0.7",
+      "size": 25964,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794666218,
+      "version": "v1.0.6",
+      "versionCode": 106,
+      "zipUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.6/galaxy_watch_nfc_provide-v1.0.6.zip",
+      "changelog": "**Full Changelog**: https://github.com/gohj99/galaxy_watch_nfc_provide/commits/v1.0.6",
+      "size": 25920,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.0.9",
+  "versionCode": 109
 }

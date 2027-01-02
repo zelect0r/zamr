@@ -3,6 +3,15 @@
   "timestamp": 1798823008.0,
   "versions": [
     {
+      "timestamp": 1798866240,
+      "version": "v1.9.52",
+      "versionCode": 10670,
+      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.52/magicnet_installer.zip",
+      "changelog": "# MagicNet v1.9.52\n\nSource: [d9736007fe1a1daa82715312f219b7a74380f160](https://github.com/LIghtJUNction/magicnet-android/commit/d9736007fe1a1daa82715312f219b7a74380f160)\n\nBuilt and verified by the MagicNet release workflow.\n\n\nRecipe snapshot: e72e47cb6186426fcde827bc4583bee753d2b3db\nSource commit: d9736007fe1a1daa82715312f219b7a74380f160\n\n<!-- magicnet-release run=53249306133 artifact=18446357934 snapshot=e72e47cb6186426fcde827bc4583bee753d2b3db -->\n",
+      "size": 3490994,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798823008,
       "version": "v1.9.51",
       "versionCode": 10669,
@@ -822,15 +831,6 @@
       "prerelease": false
     },
     {
-      "timestamp": 1789303317,
-      "version": "magicnet-installer-v1.0.0",
-      "versionCode": 100,
-      "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/magicnet-installer-v1.0.0/magicnet_installer.zip",
-      "changelog": "Android arm64 downloader. Flash to download and install the latest stable MagicNet. Direct GitHub first, measured mirror fallback, GitHub SHA-256 and ZIP validation. Requires trusted GitHub API connectivity.",
-      "size": 2661067,
-      "prerelease": false
-    },
-    {
       "timestamp": 1789298833,
       "version": "v1.4.5",
       "versionCode": 145,
@@ -858,6 +858,6 @@
       "prerelease": true
     }
   ],
-  "version": "v1.9.51",
-  "versionCode": 10669
+  "version": "v1.9.52",
+  "versionCode": 10670
 }

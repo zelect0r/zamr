@@ -3,6 +3,15 @@
   "timestamp": 1798552255.3600752,
   "versions": [
     {
+      "timestamp": 1798870605,
+      "version": "v0.0.80",
+      "versionCode": 80,
+      "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.80/BRENE-v0.0.80.zip",
+      "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\r\n\r\n⚫ webui: add NM File Hide module to incompatible/untested modules\r\n⚫ add: \"Expose sus paths to root allowed apps\" toggle\r\n⚫ webui: drop BreWheel module\r\n⚫ improve: Hide KernelSU directories: add com.rrr333nnn333.breksu package name\r\n⚫ webui: move \"Hide OEM unlocking toggle\" to advanced section\r\n⚫ change: some default configs\r\n⚫ Revert \"add: \"Expose sus paths to root allowed apps\" toggle\"\r\n⚫ improve: update susfs binary\r\n⚫ drop: kernel umount support\r\n⚫ drop: Hide framework-res.apk\r\n⚫ webui: reduce md-switch scale\r\n\r\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.79...v0.0.80",
+      "size": 122228,
+      "prerelease": false
+    },
+    {
       "timestamp": 1797863830,
       "version": "v0.0.79",
       "versionCode": 79,
@@ -733,6 +742,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.0.79",
-  "versionCode": 79
+  "version": "v0.0.80",
+  "versionCode": 80
 }

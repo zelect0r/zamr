@@ -3,13 +3,240 @@
   "timestamp": 1798416000.0,
   "versions": [
     {
-      "timestamp": 1798416000,
-      "version": "5.6.0 (3566-b3eeeb4c-MoonShot)",
+      "timestamp": 1798442874,
+      "version": "AZenith-5.6.0",
       "versionCode": 3566,
       "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip",
-      "changelog": "https://raw.githubusercontent.com/Liliya2727/AZenith/main/changelog.md",
+      "changelog": "<img width=\"2560\" height=\"1152\" alt=\"IMG_20261228_142433_008\" src=\"https://github.com/user-attachments/assets/5908011c-6517-4062-b2fe-19c658012b53\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v5.6.0 Major Changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/AZenith/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/AZenith/compare/AZenith-5.3...AZenith-5.6.0",
       "size": 11010199,
-      "sha256": "f0ab4d2a3b8f767d170f015427f9f7b3bba31b4df278131229aea05080d806b8"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792766759,
+      "version": "AZenith-5.3",
+      "versionCode": 53,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.3/AZenith-5.3-2049-56aa3446-Stellars-Beta.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/a3ac7f35-ff7e-4d73-8952-0fcd985a6f26\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v5.3-Beta, Minor changes and some bug fixes from previous version!\r\n\r\n- Fixed an issue where daemon use 100% of cpu usage\r\n- Fixed an issue where Profile failed to rotate in many A16 Roms\r\n- Rewrite Preferenced settings to rust\r\n- Added new Bypass charging path \r\n- Small Optimization in backend flow",
+      "size": 9981861,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1787148392,
+      "version": "AZenith-5.2",
+      "versionCode": 52,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.2/AZenith-5.2-1823-bf02195-Dazzling.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/a3ac7f35-ff7e-4d73-8952-0fcd985a6f26\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v5.2 Minor changes and some bug fixes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/AZenith/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/AZenith/compare/AZenith-5.1...AZenith-5.2",
+      "size": 10510086,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1783235159,
+      "version": "AZenith-5.1",
+      "versionCode": 51,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.1/AZenith-5.1-1735-d249817-Bluerose.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/a3ac7f35-ff7e-4d73-8952-0fcd985a6f26\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v5.1 Minor changes and some bug fixes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/AZenith/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/AZenith/compare/AZenith-5.0.4...AZenith-5.1",
+      "size": 11286325,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782313482,
+      "version": "AZenith-5.0.4",
+      "versionCode": 504,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.0.4/AZenith-5.0.4-1702-ae37801-Andromeda.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/a3ac7f35-ff7e-4d73-8952-0fcd985a6f26\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v5.0.4! Minor changes and some bug fixes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/AZenith/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/AZenith/compare/AZenith-5.0...AZenith-5.0.4",
+      "size": 10857826,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1782055316,
+      "version": "AZenith-5.0",
+      "versionCode": 50,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.0/AZenith-5.0.3-1665-4084f84-Andromeda.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/a3ac7f35-ff7e-4d73-8952-0fcd985a6f26\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v5.0! Major changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/AZenith/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/AZenith/compare/AZenith-4.5...AZenith-5.0",
+      "size": 10888800,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771412408,
+      "version": "AZenith-4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-4.5/AZenith-4.5-1213-57ff2ab-release.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/05268454-2874-4901-895c-e9f7097db5f4\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v4.5! There's so many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md\r\n\r\n## New Contributors\r\n* @Gustyx-Power made their first contribution in https://github.com/Liliya2727/AZenith/pull/5\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/AZenith/compare/AZenith-4.3...AZenith-4.5",
+      "size": 5592478,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1764826981,
+      "version": "AZenith-4.3",
+      "versionCode": 43,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-4.3/AZenith-4.3-1070-b60aaa9-release.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/05268454-2874-4901-895c-e9f7097db5f4\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v4.3! There's so many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/Antares/compare/AZenith-4.2...AZenith-4.3",
+      "size": 600856,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1762066184,
+      "version": "AZenith-4.2",
+      "versionCode": 42,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-4.2/AZenith-4.2-760-87ce132-release.zip",
+      "changelog": "<img width=\"1280\" height=\"640\" alt=\"20251102_135027\" src=\"https://github.com/user-attachments/assets/05268454-2874-4901-895c-e9f7097db5f4\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v4.2! There's so many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 609206,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1760850102,
+      "version": "AZenith-4.0",
+      "versionCode": 40,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-4.0/AZenith-4.0-704-055ccb4-release.zip",
+      "changelog": "<img width=\"4096\" height=\"2048\" alt=\"20251014_232534\" src=\"https://github.com/user-attachments/assets/6ceae2e6-5418-4517-9ae4-67aec61c9a21\" />\r\n\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v4.0! There's so many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 392489,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1759577434,
+      "version": "AZenith-3.8",
+      "versionCode": 38,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-3.8/AZenith-3.8-622-777236c-release.zip",
+      "changelog": "![photo_6266958026690907566_w](https://github.com/user-attachments/assets/2f193bb4-aa29-4835-a39e-45de63cf1b67)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v3.8! There's many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 285725,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1758433094,
+      "version": "AZenith-3.6",
+      "versionCode": 36,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-3.6/AZenith-3.6-576-8e38b9c-release.zip",
+      "changelog": "![20250706_183541](https://github.com/user-attachments/assets/1ad9d0af-ed2e-4eab-be8a-78787d1562db)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v3.6! There's many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 284452,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1755508645,
+      "version": "AZenith-3.4",
+      "versionCode": 34,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-3.4/AZenith-Tweaks-3.4-3cb12df-Release.zip",
+      "changelog": "![20250706_183541](https://github.com/user-attachments/assets/1ad9d0af-ed2e-4eab-be8a-78787d1562db)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v3.4! There's many big changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/Antares/compare/AZenith-3.3...AZenith-3.4",
+      "size": 256997,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1754575206,
+      "version": "AZenith-3.3",
+      "versionCode": 33,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-3.3/AZenith-Tweaks-3.3-e607498-Release.zip",
+      "changelog": "![20250706_183541](https://github.com/user-attachments/assets/1ad9d0af-ed2e-4eab-be8a-78787d1562db)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v3.3! There's a few changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/Antares/compare/AZenith-3.1...AZenith-3.3",
+      "size": 241622,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1753592911,
+      "version": "AZenith-3.1",
+      "versionCode": 31,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-3.1/AZenith-3.1-3b0d742-Release.zip",
+      "changelog": "![20250706_183541](https://github.com/user-attachments/assets/1ad9d0af-ed2e-4eab-be8a-78787d1562db)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v3.1! There's a few changes from previous version!\r\n**Changelog:** https://github.com/Liliya2727/Antares/blob/main/changelog.md\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/Antares/compare/AZenith-3.0...AZenith-3.1",
+      "size": 2796454,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1752721846,
+      "version": "AZenith-3.0",
+      "versionCode": 30,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-3.0/AZenith.-3.0-df56e84-Release.zip",
+      "changelog": "![20250706_183541](https://github.com/user-attachments/assets/1ad9d0af-ed2e-4eab-be8a-78787d1562db)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v3.0! There's a few changes from previous version!\r\n**Read full changelog here** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 1682183,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751802463,
+      "version": "AZenith-2.8",
+      "versionCode": 28,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-2.8/AZenith-2.8.R2864.zip",
+      "changelog": "![20250706_183541](https://github.com/user-attachments/assets/1ad9d0af-ed2e-4eab-be8a-78787d1562db)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v2.8! There's a few changes from previous version!\r\n**Read full changelog here** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 1635726,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751423945,
+      "version": "AZenith-2.6",
+      "versionCode": 26,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-2.6/AZenith.2.6.R2648.zip",
+      "changelog": "![20250701_133842_0000](https://github.com/user-attachments/assets/1dec69e5-17dd-4568-a4cd-a16de4c5ee95)\r\n**One, Two, Three! AZenith has Arrived!**\r\nAZenith has updated to v2.6! There's a few changes from previous version!\r\n**Read full changelog here** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 1678274,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1751352152,
+      "version": "AZenith-2.5",
+      "versionCode": 25,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-2.5/AZenith-2.5.R2509.zip",
+      "changelog": "![20250701_133842_0000](https://github.com/user-attachments/assets/1dec69e5-17dd-4568-a4cd-a16de4c5ee95)\r\n**One, Two, Three! Guess who's back! AZenith has Arrived!**\r\nAZenith has updated to v2.5! There's so many changes from previous version!\r\n**Read full changelog here** https://github.com/Liliya2727/Antares/blob/main/changelog.md\r\n",
+      "size": 5335951,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1750421711,
+      "version": "AZenith-2.4",
+      "versionCode": 24,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-2.4/AZenith-2.4.R2467.zip",
+      "changelog": "![20250620_133727](https://github.com/user-attachments/assets/35796360-518c-4084-9835-475bef872d0b)\r\n**One, Two, Three! Guess who's back! AZenith is back!**\r\n**It's been 2 months since the last update, so here's the new update, this update will enhance stability and efficiency, fixes some bugs and more, I hope u guys will like it, anyway I still don't know how to make a Daemon**\r\n**Read full changelog here** https://github.com/Liliya2727/Antares/blob/main/changelog.md",
+      "size": 5975122,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743740303,
+      "version": "AZenith-2.0",
+      "versionCode": 20,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-2.0/AZenith-v2.0.V2044.zip",
+      "changelog": "![AZenith-20250329_063308](https://github.com/user-attachments/assets/30479e5f-aef0-402e-a62b-218d094264d2)\r\n\r\n**MediaTek Special Perf Modules!**\r\n## Changelog V2.0 (V2044)\r\n- Increase Loop delay to 35 Seconds when Using GamePreload to reduce usage\r\n- Fix bootloop issue on some devices\r\n- Fix Bypass Charge Checking when Installing Module\r\n- Adjust Surfaceflinger Value\r\n- Removed System.prop \r\n- Bypass charge now only supports Specific Devices!\r\n\r\n\r\n**Full Changelog**: https://github.com/Liliya2727/Antares/compare/AZenith-1.9...AZenith-2.0",
+      "size": 5736335,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1743017599,
+      "version": "AZenith-1.9",
+      "versionCode": 19,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-1.9/AZenith-v1.9.V1927.zip",
+      "changelog": "![20250327_015241](https://github.com/user-attachments/assets/9539ee58-7064-4e36-9b7c-ac6041f81bb2)\r\n**Special Performance Module for MediaTek!**\r\n## Changelog V1.9 (V1927)\r\n- Introducing Game Preload, Preload game libs to memory to reduce load time and minimize lag\r\n- Ram Freed, Kill background apps when entering performance profiles to reduce ram usage\r\n- WebUi: added loading screen on WebUI, let everything to load before accessing WebUI\r\n- WebUi: Now chipset automatically detect name, it'll use it's marketing name instead using the codename\r\n- Removed the script to kill mlbb when it's in the background for too long\r\n- Adjust the monitoring loops to 15 S\r\n- Drop PID detection and using dumpsys activity recents instead\r\n- Refining Module Logging, now it has 2 logging files, /data/AZenith/AZenith.log && /data/AZenith/AZenithMon.log thanks to @kanaochar",
+      "size": 5713051,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742728508,
+      "version": "AZenith-1.8",
+      "versionCode": 18,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-1.8/AZenith-v1.8.1825.zip",
+      "changelog": "![20250225_175212](https://github.com/user-attachments/assets/cd35856b-1cfc-4437-ba76-76b05dfb14ba)\r\n\r\n**This is a gaming module designed for  MTK devices**\r\n## Changelog V1.8 (1825)\r\n- Fix Profiler\r\n\r\n## Changelog V1.8 (1824)\r\n- Optimizing Script\r\n- Added a script to clear background apps on Performance Profiles",
+      "size": 4637619,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742664310,
+      "version": "AZenith-1.7",
+      "versionCode": 17,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-1.7/AZenith-v1.7.1723.zip",
+      "changelog": "![20250225_175212](https://github.com/user-attachments/assets/cd35856b-1cfc-4437-ba76-76b05dfb14ba)\r\n\r\n**This is a gaming module designed for  MTK devices**\r\n## Changelog V1.7 (1723)\r\n- Optimize Performance Script and Tweak\r\n- Added Feature to Underclock CPU Frequency\r\n- Rebrand to Universal Modules\r\n- Optimize Monitoring Service\r\n- Fix a bug where service won't start after being restarted\r\n- Added KillLogger\r\n- Fix a bug where ML High Prior always killed the Monitoring Service",
+      "size": 4634536,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1742140589,
+      "version": "AZenith-1.2",
+      "versionCode": 12,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-1.2/AZenith-v1.2Release.1216.zip",
+      "changelog": "![20250225_175212](https://github.com/user-attachments/assets/cd35856b-1cfc-4437-ba76-76b05dfb14ba)\r\n\r\n**This is a gaming module designed for MTK devices especially for D8050**\r\n## Changelog V1.2 Release (1216)\r\n- Fix a bug where service won't start again after being disabled\r\n- Fix Volt Opt wont save the Value before Disabling it\r\n- Adjust monitoring loop to 10 Seconds\r\n- Change some shell Notification\r\n- Reworked Something in WebUI\r\n- Droped Kill Logger\r\n- Some rework on Monitoring Service (Background Service)",
+      "size": 4628070,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1741940536,
+      "version": "AZenith-1.0",
+      "versionCode": 10,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-1.0/AZenith-v1.0Release.1014.zip",
+      "changelog": "\r\n![20250225_175212](https://github.com/user-attachments/assets/cd35856b-1cfc-4437-ba76-76b05dfb14ba)\r\n\r\n**This is a gaming module designed for MTK devices especially for D8050**\r\n## Changelog V1 Release (1014)\r\n- Initial Release on Github\r\n- Sync with Encore 2.3 WebUi\r\n- Added FSTrim (Adjustable in Webui)\r\n- Fixed Bypass Charge won't active in Perf Mode\r\n- Add Zenith Thermal (Adjustable in Webui)\r\n- Add Disable Vsync (Can be Applied in Webui)\r\n- Add Kill Logger\r\n- Adjustable Performance mode (Automatically kill the Service)\r\n- Fix a bug PID is running twice when restarting services\r\n- Restarting Service now will took 15 Seconds until its start the service.",
+      "size": 4631147,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "AZenith-5.6.0",
+  "versionCode": 3566
 }

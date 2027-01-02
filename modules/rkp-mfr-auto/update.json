@@ -3,14 +3,31 @@
   "timestamp": 1797631021.0,
   "versions": [
     {
-      "timestamp": 1797631021,
-      "version": "v0.4.9-canary-233",
-      "versionCode": 1799960515,
-      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip",
-      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.4.9-canary-233\nversionCode: 1799960515\ncommit: b9a4ddb6d42428bb26877cd40af161796c7ef2ff\n",
-      "size": 784089,
-      "prerelease": true,
-      "sha256": "b0ae4abf0b1998b396da97bea8bd2b1d8bb5c99187e84d86aac2deb87c0217f3"
+      "timestamp": 1798879275,
+      "version": "v0.5.0",
+      "versionCode": 1799981321,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0/rkp-mfr-auto-v0.5.0.zip",
+      "changelog": "- What's new: works with TeeKa. RKP reads the keybox TeeKa uses and matches the phone's manufacturer to it.\n- Fixed: with TeeKa installed, v0.4.8 could read an old keybox left by another module and show the wrong brand, for example OnePlus with a Xiaomi keybox.\n- Changed: the kernel part (green boot state) now loads through TeeKa. Without TeeKa, RKP uses Zygisk for the manufacturer and says so in the WebUI.\n- Needs: TeeKa for the kernel part. Using the green boot state on v0.4.8? Install TeeKa first: https://github.com/Najip/TeeKa/releases/latest\n- Tested on: Xiaomi 14T Pro, HyperOS 3, KernelSU. Not tested: the switch offered when you come from Oh My Keymint while it is still running.\n- Update: reboot after installing.\n",
+      "size": 785249,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798864858,
+      "version": "v0.5.0-pre.1",
+      "versionCode": 501,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-pre.1/rkp-mfr-auto-v0.5.0-pre.1.zip",
+      "changelog": "The kernel part now needs [TeeKa](https://github.com/Najip/TeeKa/releases/latest): RKP loads it through TeeKa's loader and no longer brings its own. Without TeeKa, RKP falls back to Zygisk for the manufacturer and says so in the WebUI. It pairs with TeeKa instead of Oh My Keymint, and offers the switch when you come from Oh My Keymint with the OhMyKeymint-webui-addon. Coming from v0.4.8 and using the green boot state? Install TeeKa first.\n",
+      "size": 785252,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1798864728,
+      "version": "v0.5.0-canary-242",
+      "versionCode": 50242,
+      "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0-canary-242/rkp-mfr-auto-canary-v0.5.0-2069b62.zip",
+      "changelog": "CI build of the main branch. It may be broken; use it only to test.\nInstalled from the WebUI (Settings > Updates > Canary), or flash the zip below.\nOnly the newest canary release is kept; older ones are deleted by the next build.\n\nversion: v0.5.0-canary-242\nversionCode: 1799981077\ncommit: 2069b621a0c086005ebc33c5c4c80a2c755da1ca\n",
+      "size": 785256,
+      "prerelease": true
     },
     {
       "timestamp": 1797484985,
@@ -112,6 +129,6 @@
       "prerelease": false
     }
   ],
-  "version": "v0.4.9-canary-233",
-  "versionCode": 1799960515
+  "version": "v0.5.0",
+  "versionCode": 1799981321
 }

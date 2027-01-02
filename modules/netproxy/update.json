@@ -3,6 +3,15 @@
   "timestamp": 1798557115.0,
   "versions": [
     {
+      "timestamp": 1798872849,
+      "version": "v9.2.8",
+      "versionCode": 1356,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.8/NetProxy_v9.2.8_1356_android_arm64.zip",
+      "changelog": "## 版本 9.2.8\n\n### 管理器\n\n- 修复「关于」页滚动时，顶部导航栏下方的彩色背景出现明显色带的问题。\n- Android、Windows、Linux 和 Web 面板统一升级至 Miuix `0.9.5-rc08`。新建本地分组和编辑 Wi-Fi 名称时，输入框采用统一的标签与占位提示。\n- 移除元旦限定主题和烟花彩蛋，保留原有外观设置。\n\n文件名含 `_lite` 的版本不附带原生管理器。两个版本均内置本机 Web 面板，默认地址为 http://127.0.0.1:9090/。\n",
+      "size": 24307701,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798557115,
       "version": "v9.2.7",
       "versionCode": 1353,
@@ -159,9 +168,9 @@
       "timestamp": 1797488255,
       "version": "nightly",
       "versionCode": 0,
-      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.2.7_1353_android_arm64.zip",
-      "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.2.7` (build 1353)\n构建时间: 2026-12-29 23:12:56\n构建源码: [dfa0788](https://github.com/NetProxy-Project/NetProxy/tree/dfa07887feae3994c6a1470ec9ed10461689054b)\n\n## 提交记录\n\n\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.2.7...dfa07887feae3994c6a1470ec9ed10461689054b)\n",
-      "size": 25127504,
+      "zipUrl": "https://github.com/NetProxy-Project/NetProxy/releases/download/nightly/NetProxy_v9.2.8_1357_android_arm64_lite.zip",
+      "changelog": "Android 请下载模块 ZIP，Windows x64 请下载 MSI，Linux x64 请下载 DEB 或 RPM。带 _lite 后缀的包不附带原生管理器，两个版本均内置本机 Web 面板。GitHub 自动生成的 Source code 压缩包不对应本次构建。\n\n版本: `v9.2.8` (build 1357)\n构建时间: 2027-01-02 15:11:06\n构建源码: [7ad5722](https://github.com/NetProxy-Project/NetProxy/tree/7ad5722c6c00a10b4a509415cb25af2ddb326eda)\n\n## 提交记录\n\n- test(netproxyd): 修复订阅取消测试的并发时序问题 ([7ad5722](https://github.com/NetProxy-Project/NetProxy/commit/7ad5722c6c00a10b4a509415cb25af2ddb326eda))\n\n[完整对比](https://github.com/NetProxy-Project/NetProxy/compare/v9.2.8...7ad5722c6c00a10b4a509415cb25af2ddb326eda)\n",
+      "size": 21396260,
       "prerelease": true
     },
     {
@@ -669,6 +678,6 @@
       "prerelease": false
     }
   ],
-  "version": "v9.2.7",
-  "versionCode": 1353
+  "version": "v9.2.8",
+  "versionCode": 1356
 }

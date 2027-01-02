@@ -3,21 +3,21 @@
   "timestamp": 1798781055.0,
   "versions": [
     {
+      "timestamp": 1798875424,
+      "version": "v1.8.42",
+      "versionCode": 1842,
+      "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/v1.8.42/s23-ultra-tweaks-v1.8.42.zip",
+      "changelog": "- **Fix: Quick Share's extension kept stopping with both `hideksu` and `airdrop` on** (#219). hideksu's mount-hiding daemon keeps the module's mounts for system apps, and takes the list of them before the apply's framework restart. Mosey, the system app that `airdrop` adds, only appears to the package manager after that restart, so it was missing from the list: the daemon hid the module's mounts from Mosey, Mosey found an empty `MoseyApp.apk`, started with no resources (`NullPointerException` in `handleBindApplication`) and crashed each time Quick Share opened it. The list now includes Mosey whenever `airdrop` is picked. The reporter (SCG20KDU1FZIF) confirmed the cause with hide-apps.txt's force-keep line `-com.google.android.mosey`, which has the same effect: Quick Share stopped crashing and \"Share with Apple devices\" appeared. Not tested on our phone.\n- **AirDrop and Wi-Fi 7 on SCG20KDU1FZIF** (Galaxy S23 Ultra au, KDI, #219). This is the first AirDrop/Wi-Fi 7 build for the SCG20. It runs the same GKI kernel build (34343818) as GZIF, so the existing modules are used unchanged: `tools/kocompat.py` found 0 symbol CRC mismatches for `kiwi_v2.ko`, `wonder.ko`, `mhifix.ko` and `bwfix.ko` against the reporter's stock modules, and their `amss20.bin` is the same as S918BXXSAGZK4's (5,890,112 bytes, md5 `a5a7b32b…`). `tools/modcmp.py` wasn't run. `SCG20KDU1FZIF` is added to `AIRDROP_FW`. The reporter's test build (SCG20KDU1FZIF, KDI) applied `airdrop` and `wifi7`, the phone stayed up, Wi-Fi reconnected, `wonder` loaded and `mosey_server` ran. With the Mosey fix above, Quick Share opened and offered \"Share with Apple devices\". No share with an Apple device has been tried yet. Not tested on our phone.\n\n",
+      "size": 1301412,
+      "prerelease": false
+    },
+    {
       "timestamp": 1798835487,
-      "version": "v1.8.41",
-      "versionCode": 1841,
+      "version": "test-test-228-pkgcache",
+      "versionCode": 228,
       "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-228-pkgcache/s23-ultra-tweaks-v1.8.41-test-228-pkgcache-test.zip",
       "changelog": "Test build for #228: Smart Suggestions (Now Brief) crashing in a loop after `galaxyai` is turned off.\n\n**For:** SM-S918B on `S918BXXUAGZIF`, but any S23 Ultra the module supports can run it. Not tested on our phone.\n\n## What changed\n\n- Android keeps each app's parsed manifest in `/data/system/package_cache`. With `galaxyai` on, a framework restart the module didn't make (Android's watchdog, a soft reboot) saves the S24 Smart Suggestions there under the stock app's name. After that, the stock app keeps running with the S24 manifest: no icon, \"App: 0 B\", and crashes that take down One UI Home.\n- Each framework restart the module makes now deletes those entries before it restarts, not only after. So turning `galaxyai` off and tapping Apply clears them.\n\nEverything else is the same as main (v1.8.41 plus the not yet released v1.8.42 fixes).\n\n## Steps\n\n1. If you already turned Smart Suggestions or SketchBook off, turn them back on in a root shell:\n   `pm enable --user 0 com.samsung.android.smartsuggestions`, `pm enable --user 150 com.samsung.android.smartsuggestions` and `pm enable --user 150 com.samsung.android.app.sketchbook`.\n2. Download `s23-ultra-tweaks-*.zip` below and install it in KernelSU. Reboot and wait for root.\n3. On the module page, turn `galaxyai` off (leave your other picks as they are) and tap Apply. Wait for `DONE`.\n4. Check Settings > Apps > Smart Suggestions: it should show its normal name and icon and a non-zero app size. Then try copy/paste, the home screen, and Gallery albums, My Files and Samsung Internet, in the main profile and in Secure Folder.\n5. If it still crashes: in Settings > Apps > Smart Suggestions, tap Storage > Clear data (the S24 build may have upgraded its data), and do the same inside Secure Folder.\n\n## How to back out\n\n- On the module page, turn off \"Turn features back on after a restart\" first.\n- Reinstall v1.8.41 from the releases page.\n- If the phone misbehaves (boot loop, no home screen), uninstall the module from KernelSU and reboot.\n\n## What to report in #228\n\n- Did the phone stay up after the apply?\n- After step 3 (and step 5 if you needed it), do Smart Suggestions, One UI Home, copy/paste and the Gallery, My Files and Internet apps work in both profiles?\n- Does that still hold after a full power off and a boot without root?\n- Paste the module page's \"Show log\", or `/data/adb/s23tweaks/tweaks.log`.\n\n---\nBuilt by the maintainer's bot from bf449bf5547f29b18e350cd61499359341cf8ecd (branch `bot/228-package-cache`). Not tested on the maintainer's phone.\n",
       "size": 1301652,
-      "prerelease": true
-    },
-    {
-      "timestamp": 1798782419,
-      "version": "test-test-scg20-airdrop",
-      "versionCode": 20,
-      "zipUrl": "https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-scg20-airdrop/s23-ultra-tweaks-v1.8.41-test-scg20-airdrop-test.zip",
-      "changelog": "Test build for #219: AirDrop and Wi-Fi 7 on the Galaxy S23 Ultra au (SCG20) on `SCG20KDU1FZIF`.\n\n**For:** SCG20 on `SCG20KDU1FZIF` (KDI). This is the first AirDrop/Wi-Fi 7 build for the SCG20. Not tested on our phone.\n\n## What changed\n\n- `SCG20KDU1FZIF` is added to the firmwares that AirDrop (`airdrop`) and Wi-Fi 7 (`wifi7`) accept.\n- Your phone runs the same kernel build (`5.15.197-android13-8-34343818`) as the firmwares already supported. The module's four Wi-Fi kernel modules match your phone's stock modules: 0 symbol version mismatches. Your `amss20.bin` is the same file as on S918BXXSAGZK4. So the existing AirDrop download is used unchanged.\n\nNothing else differs from v1.8.41.\n\n## Steps\n\n1. Download `s23-ultra-tweaks-*.zip` below and install it in KernelSU over v1.8.41. Reboot.\n2. Open the module page. AirDrop and Wi-Fi 7 should no longer say \"Not available\". Pick `airdrop` (and `wifi7` if you like) and tap Apply. Wait for `DONE`. Wi-Fi drops for a moment while the driver is swapped.\n3. Check that Wi-Fi reconnects and the internet works.\n4. If you have an Apple device nearby: on the phone, Quick Share > Share with Apple devices, then send a photo in each direction.\n\n## How to back out\n\n- On the module page, turn off \"Turn features back on after a restart\" first.\n- A reboot puts the stock Wi-Fi driver back. Unpick `airdrop`/`wifi7` and apply, or reinstall v1.8.41 from the releases page.\n- If the phone misbehaves (Wi-Fi won't come back, reboots), uninstall the module from KernelSU and reboot.\n\n## What to report in #219\n\n- Did the phone stay up, and did Wi-Fi reconnect after the apply?\n- Does AirDrop work (sending and receiving with an Apple device), if you can try it?\n- With `wifi7`: does Wi-Fi still connect? Say if you have a Wi-Fi 7 router.\n- Paste the module page's \"Show log\", or `/data/adb/s23tweaks/tweaks.log`.\n- If Wi-Fi fails: the output of `dmesg | grep -iE \"kiwi_v2|cnss|mhi|wonder\" | tail -40` in a root shell.\n\n---\nBuilt by the maintainer's bot from 74614ceb4ebd7460105bf8fb29bd7b5925cab848 (branch `bot/219-airdrop-scg20`). Not tested on the maintainer's phone.\n",
-      "size": 1301254,
       "prerelease": true
     },
     {
@@ -669,6 +669,6 @@
       "prerelease": true
     }
   ],
-  "version": "v1.8.41",
-  "versionCode": 1841
+  "version": "v1.8.42",
+  "versionCode": 1842
 }

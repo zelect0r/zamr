@@ -3,13 +3,340 @@
   "timestamp": 1798416000.0,
   "versions": [
     {
-      "timestamp": 1798416000,
+      "timestamp": 1798483798,
       "version": "v6.27-vd",
       "versionCode": 602700,
       "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip",
-      "changelog": "https://raw.githubusercontent.com/VD171/COPG-VD/main/CHANGELOG.md",
+      "changelog": "\n- Fix the boot auto-update and Analyze rejecting valid configurations, including the one shipped with the module: a compact value such as `\"process_overrides\": {}` was reported as a broken file, so the profile silently stopped updating. The check now parses the JSON properly and points at the exact line when something is really wrong.\n- The WebUI can no longer lose your configuration. Every change is applied on top of the file as it is on disk, written atomically, and refused when the file cannot be read, instead of replacing it with an almost empty one.\n- Until the configuration is read, the interface says it is loading (or that it failed) instead of showing an empty profile. Saving the Device tab at that moment could erase the real one.\n- Restoring a backup now checks that the file is a COPG-VD configuration first, and keeps a copy of the one it replaces.\n- Saving the Device tab writes only the fields you changed, so it no longer undoes a profile that was updated in the background.\n- The pending restart notice compares the configuration with the one applied at boot, so interface preferences no longer trigger it.\n- Changing the language, verbose logs or the boot auto-update no longer restarts Google Play.\n- Large logs are exported completely (they could be saved as an empty file), and viewing the live log no longer clears the device log.\n- Unsaved edits in the Device tab survive switching tabs and languages.\n- The interface stays responsive when the root manager does not answer.\n- The whole interface can be used from the keyboard and with a screen reader, with dialogs that keep and return the focus.\n- **Spoof Android version** was rebuilt. **Up to this ROM** now applies a complete version, the same or older, instead of mixing an old SDK with the current version. **Force** works after a reboot and asks for confirmation first. The Device tab shows what each choice would do. The SDK number still never goes above the real one.\n- If the phone softloops or does not finish starting with a changed Android version, the change is undone by itself.\n- Fix the version policy selector, which always showed \"Never\", and the links in the module information window.\n- `sys.oem_unlock_allowed` is now spoofed on devices that create it late in the boot, where it was skipped.\n- A power loss during an update can no longer leave the old library in place while the screen says it is up to date, and a file changed before the restart no longer undoes the whole update.\n- With the update at boot turned off, an update started by hand now finishes on the next boot. Its library used to stay waiting.\n- On phones that also run 32-bit apps, updating the module over the internet left those apps with the old library. Both are updated now. The updater itself is only replaced by installing the zip, so install this version that way once.\n- Files created by the module are no longer writable by other users, and existing ones are corrected at boot.\n- Analyze follows the same version rules as the module.\n- An option changed while an update is running shows that it is waiting to be saved.\n- The result of a tool scrolls into view when it opens below the edge of the screen.\n- Long operations (checking, updating, fetching a profile, listing the apps) no longer freeze the interface while they run.\n- The module updater keeps trying until the network is up after a boot on existing installs too. Before, only fresh installs did.\n- A pending update of the native library is now swapped in before Android starts loading it, so it always takes effect on that same boot.\n- A Pixel profile is updated within its own channel, looked up by its exact build instead of guessed. When the build is not in the list nothing is applied, and Tools says so.\n- A field set for one app in `process_overrides` no longer leaks into the properties of the whole device or confuses the profile updater. Only the profile itself counts there. An override now also covers the sub-processes of its app, the way the scope lists do.\n- The Android version is decided by one rule everywhere: a lowered SDK always takes its `sdk_full` along, numbers with a leading zero are refused, and `android.os.Build`, the property hook and the boot properties can no longer show different versions.\n- The property hook leaves removed fields alone and reports `ro.soc.model` the way the rest of the module does.\n- The boot auto-update no longer rewrites the copy of what this boot applied, so the pending restart notice shows after it changes the profile.\n- Saving the Device tab with nothing changed no longer restarts Google Play, and changing the version policy does not either, since it only applies on the next boot.\n- A link to a section inside the module information window scrolls to it instead of opening a browser.\n- WebUI: after the version guard turns a changed version off, a \"Try again\" button retries the same choice. Picking the option already shown did nothing.\n- WebUI: a profile fetch or update that finishes while the page was paused no longer leaves the screen showing the old profile, and one failed status check no longer reports the whole command as failed.\n- WebUI: saving, typing on while it saves and then undoing the edit now saves the undo. Reloading the configuration keeps what you are typing. The scope switches stay disabled until the configuration was read.\n- Updating the profile no longer deletes properties the ROM is using. The cleanup group removes the ones that name a custom ROM at boot only, everything else is still re-applied right away.\n- Fix a rare corruption of the property memory on KernelSU and APatch, after which nothing could list the system properties until a restart. The memory is now compacted at boot only, and only in the areas where the module deleted something.\n- WebUI: dropdown lists stay within the screen when the phone is in landscape, and dragging past their end no longer closes them.\n- WebUI: when the list of installed apps cannot be read, the app picker says so instead of opening with only the apps already chosen.\n- WebUI: works again on the older WebViews that Android 9 to 11 phones may still have. The dialogs were drawn off the screen, the backup file picker, the README and the licenses did not open, and changing tabs raised an error.\n- WebUI: the backup file search lists the folder once and filters as you type.\n- Nothing is left in `/data/local/tmp`: the installer's headless markers are read once and removed, and the feed signature is checked in the module's private folder.\n- Uninstalling the module also removes what its updater left on the phone (download cache, rollback copies, logs). Your configuration and the updater choices stay.\n- Analyze no longer warns that the fingerprint is missing from the device properties in the scoped modes, where it is delivered to each app and never goes there.\n- Revise the translations in all 21 languages: restore lost accents, fix wrong or inverted meanings, and name each button the way it appears on screen.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
       "size": 971654,
+      "prerelease": false,
       "sha256": "dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36"
+    },
+    {
+      "timestamp": 1798018288,
+      "version": "v6.26.1-vd",
+      "versionCode": 6261,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
+      "changelog": "\n- Packaging: the signed update baseline now matches the shipped build, so a fresh install no longer performs a one-time redundant self-update.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 927299,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1798017200,
+      "version": "v6.26-vd",
+      "versionCode": 626,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip",
+      "changelog": "\n- The Settings scale control now shows a live percentage as you drag the slider.\n- The themed dropdowns are fully keyboard-navigable (arrow keys and Enter) with a visible focus style.\n- The Updates tab is more reliable: it no longer stalls while checking for updates, and the in-app updater can reach its feed.\n- Fetch Pixel profile classifies the release, beta, or canary channel by the build itself, not the product name.\n- The About tab lists the full contact chain.\n- Internal robustness and build-tooling fixes.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 927290,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797652780,
+      "version": "v6.25-vd",
+      "versionCode": 625,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
+      "changelog": "\n- Fix the English label of the build selector, which showed the raw key instead of \"Build\".\n- Fix inconsistent German umlauts across the translations.\n- An unrecognized or \"auto\" language setting now auto-detects the device language instead of falling back to English.\n- The updater config selects (channel, profile, network) now use the same themed dropdown as the rest of the app.\n- The updater no longer offers the non-hardened signature profile, so manifest verification can no longer be weakened by a tap.\n- Internal consistency fixes to the version-spoofing logic.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 919533,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797363455,
+      "version": "v6.24.1-vd",
+      "versionCode": 6241,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
+      "changelog": "\n- Fix the Fetch Pixel profile selectors: the device and build dropdowns could close themselves the moment the list scrolled, so a long list such as the device picker would not stay open. They now open and scroll normally.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 916568,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797360912,
+      "version": "v6.24-vd",
+      "versionCode": 624,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip",
+      "changelog": "\n- Fetch Pixel profile now lets you choose a specific build, not only the newest. Pick device, channel and then a build from the recent history (the newest one is marked), and the module fetches exactly that profile. The channel list shows just the channel name (Release, Beta or Canary), with the dates moved into the build list.\n- The selection menus across the WebUI are now themed dropdowns that match the rest of the module, in place of the device's native picker.\n- A device fingerprint stored with escaped slashes is now read and written with clean slashes, so the spoofed fingerprint is always well-formed no matter how the profile was saved.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 916552,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797252658,
+      "version": "v6.23-vd",
+      "versionCode": 623,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip",
+      "changelog": "\n- The WebUI now follows a language switch everywhere. The Updates panel and the live progress toast re-render in the language you pick, instead of staying on the one that was active when the panel opened.\n- New interface-scale control in the System tab, so you can size the WebUI to your screen.\n- The fingerprint auto-update is sturdier at boot. A process wedged elsewhere on the device can no longer stall the once-per-boot profile refresh, and the environment read it depends on is hardened against unusual values.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 909454,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797027157,
+      "version": "v6.22-vd",
+      "versionCode": 622,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip",
+      "changelog": "\n- The fingerprint auto-update is now signed end to end. The feed publishes a detached signature for every resource, and the module verifies it before applying anything, refusing an unsigned or tampered profile (fail-closed). The feed has its own signing key, separate from the module-release key, so a compromise of one never forges the other.\n- The WebUI moves to the shared look used across the modules: a three-way theme (automatic, dark or light) that can follow your system, self-hosted fonts, and a cleaner, consistent interface.\n- The \"restart Play Services\" action now also restarts the Play Store, matching what saving your configuration already did, so a fresh integrity check sees the current profile everywhere.\n- Coherence: the verified-boot state and API-level properties are adjusted only when your device already exposes them, mirroring a stock device instead of adding values stock would not have.\n- The self-updater is sturdier: it no longer resumes an outdated or downgrade update after you reflash a newer build, even before the next reboot.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 906970,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796836579,
+      "version": "v6.21-vd",
+      "versionCode": 621,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.21-vd/COPG-VD-v6.21-vd.zip",
+      "changelog": "\n- The Android version spoof now applies reliably in the scoped modes (Play Store, whitelist, blacklist). Before, in those modes the version policy was read from a place the app process cannot reach, so the version fields were silently left unspoofed and the attempt could leave a detectable trace; the policy is now resolved once up front, in a context that can read it, and reused.\n- Coherence: in global mode the board-level first-API-level property is adjusted only when your device already exposes it, matching the many stock devices that do not (creating it where stock has none was itself a giveaway). The product-level first-API-level is still set as before.\n- The WebUI now saves configuration values that contain backslashes or other special characters without corrupting them on write.\n- The bundled example configuration shows process_overrides as an object, which is what the module reads (an array was silently ignored).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 899197,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796168420,
+      "version": "v6.20-vd",
+      "versionCode": 620,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
+      "changelog": "\n- The VDLU self-updater moves to engine v9, in step with the rest of the fleet. An update check now always returns promptly with a clear state (up to date, busy, offline, or failed) instead of ever stalling on an empty response, and a per-ABI install trims to the files that ABI needs rather than refetching the whole package.\n- Security: the bundled build-provenance metadata no longer names specific test devices; it records only the tested architecture.\n- The upstream project's Apache-2.0 license text now ships as LICENSE-APACHE. COPG-VD forks the upstream COPG under the GNU AGPL-3.0-or-later, and the bundled upstream code keeps its original Apache-2.0 license.\n- Documentation: the WebUI's network behavior is now described accurately across the README, the docs and the About tab. The module runs on your device, and only its update features reach the internet, and only when you use them. No functionality changed.\n- Housekeeping: refreshed the bundled update widget and its translations, code comments and project metadata to the shared fleet conventions.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 898504,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795713102,
+      "version": "v6.19-vd",
+      "versionCode": 619,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.19-vd/COPG-VD-v6.19-vd.zip",
+      "changelog": "\n- The spoofed Android version can no longer raise the SDK above your device's real framework version, even when the version policy is set to Force. Claiming a higher SDK than the framework actually is makes apps call APIs that do not exist and softloops the device, so the module now caps the SDK at the real value under every policy (the other version fields, such as the release name, are still forced). If forcing the version left you stuck in a softloop, this removes the cause.\n- COPG-VD is now licensed under the GNU AGPL-3.0-or-later (previously Apache-2.0). Bundled upstream components keep their original licenses.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 892267,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795547554,
+      "version": "v6.18-vd",
+      "versionCode": 618,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.18-vd/COPG-VD-v6.18-vd.zip",
+      "changelog": "\n- A malformed or very deeply nested configuration file can no longer crash the module. The config reader now caps how deep it will parse and rejects pathological input safely, instead of overflowing the stack.\n- The in-place self-updater is more reliable: it no longer trips over its own trust anchor, waits cleanly instead of colliding when an update is already running, and reports a network problem more clearly.\n\n### Checksums (sha256)\n\n```\nff4c7084c8135ee6b0a3b9886b7f6bfddc39bca8312d8083964240999297c8b0  COPG-VD-v6.18-vd.zip\n4cdb7975d1ef810eadbe279b9dd8a7cee976122c0d0fbc39440b382ea0c64a8a  arm64-v8a.so\nbbbf8096d379ffb7cf6bd2fced88bd779549d2e41630abb76861404526c61504  armeabi-v7a.so\nd8d5f876e5df08af3a926423b7457db58960a70b9453d973ecf641b98e04b806  x86.so\n0804b1702f73c4be3710a759887a98e7383b316b1ba87fa2ebff3cf6e07c6a58  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 873287,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795281992,
+      "version": "v6.17-vd",
+      "versionCode": 617,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.17-vd/COPG-VD-v6.17-vd.zip",
+      "changelog": "\n- The About page no longer opens a web browser on its own. On some manager/WebView setups, opening the module's documentation (or tapping a link inside it) could launch the browser and start opening GitHub pages by itself. Links in the docs now open only on a deliberate tap, and never automatically.\n- The installer now checks the flashable zip before it installs anything: every shipped file carries a checksum, and if the download arrived corrupted or truncated the install stops with a clear message instead of flashing a broken module. On an installer that has no checksum tool it simply skips the check, so a normal install is never blocked.\n- COPG-VD is now built for 32-bit x86 too: the module and its self-updater cover all four ABIs (arm64-v8a, armeabi-v7a, x86, x86_64), including x86 emulators.\n\n### Checksums (sha256)\n\n```\n09afa99b242efda33bf9d3557e3e2e89e5a61f4710ba358cef07e622ffc87c7e  COPG-VD-v6.17-vd.zip\nc103bd81b6045c47c51bf65aa61c2269b796f74f51961f1f33fb2e77bc557da6  arm64-v8a.so\nf251e33841c9def957816e6b9e53ddc61e4176f5eb733c3c967450a2f317a22d  armeabi-v7a.so\neb4addb1021538a87526692ec7c49a1b5f5ac7e55951963d714c0cc48a50a1b4  x86.so\n037d7245ceec5f275955c4ff84e1eac553a8f41a330543be990094dfac9db8a5  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 872194,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794957853,
+      "version": "v6.16-vd",
+      "versionCode": 616,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.16-vd/COPG-VD-v6.16-vd.zip",
+      "changelog": "- Backup and Restore work again. The configuration moved into its own folder a few versions back, but the Backup/Restore tool was still looking for it in the old location, so both failed. It now reads from and writes to the current location (with a fallback to the old one). Thanks to tahsinahmed2 for the report (#29).\n\n### Checksums (sha256)\n\n```\n1daa77433a0f06945a6fb3ead48df5fb8ca3ac5057fdbbf40db5ec1d0ac336e3  COPG-VD-v6.16-vd.zip\nc103bd81b6045c47c51bf65aa61c2269b796f74f51961f1f33fb2e77bc557da6  arm64-v8a.so\nf251e33841c9def957816e6b9e53ddc61e4176f5eb733c3c967450a2f317a22d  armeabi-v7a.so\n037d7245ceec5f275955c4ff84e1eac553a8f41a330543be990094dfac9db8a5  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 735837,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794943621,
+      "version": "v6.15-vd",
+      "versionCode": 615,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.15-vd/COPG-VD-v6.15-vd.zip",
+      "changelog": "- Security hardening of the self-updater: if the setting that controls signature verification is ever garbled (a typo, stray whitespace or odd casing), the updater now refuses the update instead of quietly trusting it. The default install was always safe; this closes the door on a hand-edited config being tricked into accepting a tampered update.\n- The in-app Updates panel is more polished: the Portuguese translation is complete, the boot-retry input fields are readable again, and a pending reboot no longer interrupts a download that is already running.\n\n### Checksums (sha256)\n\n```\na74627ce1c28b73039490a3b5d228261dff27b2ec40d299a505103eb224eeb35  COPG-VD-v6.15-vd.zip\nc103bd81b6045c47c51bf65aa61c2269b796f74f51961f1f33fb2e77bc557da6  arm64-v8a.so\nf251e33841c9def957816e6b9e53ddc61e4176f5eb733c3c967450a2f317a22d  armeabi-v7a.so\n037d7245ceec5f275955c4ff84e1eac553a8f41a330543be990094dfac9db8a5  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 735701,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794924015,
+      "version": "v6.14-vd",
+      "versionCode": 614,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.14-vd/COPG-VD-v6.14-vd.zip",
+      "changelog": "- The scope picker (whitelist and blacklist) now lists every target on the device: the installed apps with their icon and real name, plus the actual process names, including an app's hidden sub-processes that are not listed while they are not running. There is a search box to find any of them fast, so a scoped list can target exactly what the Google Play mode targets. Thanks to wfire06100 for the request (#26).\n- The in-app Updates panel is now translated into every language the WebUI supports, instead of staying in English.\n- Profile updates are more reliable: the step that merges a fetched profile into your local config now uses a real JSON parser, so an unusual but valid config layout can no longer make an update fail. The full flashable zip and your own settings are untouched.\n- The in-app Updates panel now works out of the box on a device that never fetched the updater downloader before: it downloads and verifies the downloader on first use, so the incremental self-update no longer needs the toolchain to be present already (v6.13 shipped a WebUI that assumed it was). The full flashable zip was never affected.\n- The Updates panel recovers if an update is interrupted: a run that dies midway no longer leaves the panel stuck on \"updating\" - it detects the stalled state and offers Resume.\n- When your device is already newer than what the feed offers, the panel now says so plainly instead of showing an error.\n- COPG-VD keeps itself current without getting in your way: it checks quietly when you open its page in the manager (a progress toast only shows up if there is an actual download), and if you booted with no network it waits patiently and fetches once you are back online.\n- That boot-time wait is battery-safe by design: it sleeps instead of holding a wakelock, never wakes the radio just to look, and only makes a real request once the network has actually returned.\n\n### Checksums (sha256)\n\n```\nb551aed736d6ed4eba02c6695e5081dafa3d84cbb1b19f3ed6768a0c583b056c  COPG-VD-v6.14-vd.zip\nc103bd81b6045c47c51bf65aa61c2269b796f74f51961f1f33fb2e77bc557da6  arm64-v8a.so\nf251e33841c9def957816e6b9e53ddc61e4176f5eb733c3c967450a2f317a22d  armeabi-v7a.so\n037d7245ceec5f275955c4ff84e1eac553a8f41a330543be990094dfac9db8a5  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n\n",
+      "size": 732910,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794783899,
+      "version": "v6.13-vd",
+      "versionCode": 613,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.13-vd/COPG-VD-v6.13-vd.zip",
+      "changelog": "\n- The flashable zip is a fraction of its former size (about 2 MB, down from ~13 MB). COPG-VD no longer bundles the update toolchain inside the module: the signature check is a tiny embedded verifier, and the downloader is fetched once over HTTPS, checked against a signed and pinned hash before it is ever run, and kept outside the module so it is never fetched again unless you fully reinstall. Updates are gzip-based now, so no compressor ships either.\n- Profile updates are device-aware: a Pixel profile you fetched yourself (any device, not only the one that ships in the box) now updates to its own newest build, instead of refusing because it is not the bundled profile. Thanks to wfire06100 for the report (#28).\n\n### Checksums (sha256)\n\n```\n92aa869c3d756113869317f2dc87b503badff51b1296ff83d5725c0b587365c8  COPG-VD-v6.13-vd.zip\nc103bd81b6045c47c51bf65aa61c2269b796f74f51961f1f33fb2e77bc557da6  arm64-v8a.so\nf251e33841c9def957816e6b9e53ddc61e4176f5eb733c3c967450a2f317a22d  armeabi-v7a.so\n037d7245ceec5f275955c4ff84e1eac553a8f41a330543be990094dfac9db8a5  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 676571,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794363698,
+      "version": "v6.11-vd",
+      "versionCode": 611,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.11-vd/COPG-VD-v6.11-vd.zip",
+      "changelog": "\n- Fixed a regression from v6.10 that could break hardware-backed integrity and WebView on some setups: a module file descriptor is now released before the app starts, instead of lingering in the target process.\n- Configuration, logs and state now live in their own `/data/adb/COPG-VD/` directory; an existing `/data/adb/COPG-VD.json` is moved there automatically and keeps working.\n- Settings (resetprop, auto-update, manufacturer, version policy) are kept in the config file, so they survive a module update.\n- The boot-time profile auto-update now reports its result and fails visibly instead of silently when the source cannot be reached.\n- A minified config file no longer trips the analyzer or the updater.\n- The README tab in the WebUI renders cleanly, and the bundled fonts and library now ship their licenses.\n\n### Checksums (sha256)\n\n```\na3516b1b2c293337f0ad69d9713fd9666859796bf749bd8b9e3345b90c86a427  COPG-VD-v6.11-vd.zip\n3474fb977357b24ea0f0421c99615504910e8825a16c96cf97b1ee20f3900880  arm64-v8a.so\n6a14e72b7e3fa66f3710900414d39a4963985ab13f4ffdf209161a87da6f6158  armeabi-v7a.so\n44d71b24c8b8374da69f4fe2aff823c1235d9ccb1313d284e55963064a223d48  x86_64.so\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 599062,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794167273,
+      "version": "v6.10-vd",
+      "versionCode": 610,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.10-vd/COPG-VD-v6.10-vd.zip",
+      "changelog": "**COPG-VD v6.10-vd**\n\nCOPG-VD is a device spoofer: it rewrites the device fingerprint and build so apps see the device you choose. By default it scopes the spoof to the Google Play stack - a lighter, more robust alternative to PlayIntegrityFix.\n\n- **Scopes, not just global.** Target processes instead of the whole system - Google Play (the default), Global, Whitelist or Blacklist. In a scoped mode the identity reaches only the apps you choose, through Zygisk, and is not leaked to the rest of the system.\n- **Three engines, each switchable.** The Build fields (JNI), a per-process property hook, and resetprop managed by group - identity, version, boot state, SELinux, adb/usb, anti-emulator and a cleanup pass.\n- **DRM / Widevine, now with its own target list.** Off by default; reports a chosen Widevine security level, L1 or L3. A new `drm_targets` list applies the DRM spoof to its own set of apps, independent of the main scope.\n- **Fetch Pixel profiles.** Pick any Pixel device and a release channel (canary / beta / release) and apply its latest profile in one step. The shipped profile is the newest Pixel 9a.\n- **Changes apply without a reboot.** The module re-reads the profile per targeted process, so a newly started or reopened app picks up a changed profile right away; \"Restart Play Services\" applies it to the Play Integrity stack on its next attestation.\n- **Fields: set, empty, delete or skip.** A `global_fields` list keeps a chosen value - the security patch - consistent device-wide even in a scoped mode, and `process_overrides` can give a field a different value in a specific process.\n- **Diagnostics and clearer errors.** One button under Tools reads and exports module, config, logs and load status for a bug report, and the profile fetch and updater now show the real reason instead of a generic exit code.\n- **A WebUI, docs and wiki in 21 languages.** A fully localized device-identity console, plus a `docs/` folder and a project wiki - with a contributing guide, code of conduct and security policy - all in 21 languages.\n\n**Install:** flash the zip in KernelSU, APatch or Magisk and reboot. Magisk users: open the WebUI with [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases).\n\nFull changelog: https://github.com/VD171/COPG-VD/blob/main/CHANGELOG.md\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 593514,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793893686,
+      "version": "v6.9.9-vd",
+      "versionCode": 699,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.9.9-vd/COPG-VD-v6.9.9-vd.zip",
+      "changelog": "- Updated FINGERPRINT and Build info to: ZP11.261016.008 (security patch 2026-11-05).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 580637,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793540689,
+      "version": "v6.9.7-vd",
+      "versionCode": 697,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.9.7-vd/COPG-VD-v6.9.7-vd.zip",
+      "changelog": "**COPG-VD v6.9.7-vd**\n\nCOPG-VD is a device spoofer: it rewrites the device fingerprint and build so apps see the device you choose. By default it scopes the spoof to the Google Play stack - a lighter, more robust alternative to PlayIntegrityFix.\n\n- **Scopes, not just global.** Target processes instead of the whole system - Google Play (the default), Global, Whitelist or Blacklist. In a scoped mode the identity reaches only the apps you choose, through Zygisk, and is not leaked to the rest of the system.\n- **Three engines, each switchable.** The Build fields (JNI), a per-process property hook, and resetprop managed by group - identity, version, boot state, SELinux, adb/usb, anti-emulator and a cleanup pass.\n- **Fetch Pixel profiles.** Pick any Pixel device and a release channel (canary / beta / release) and apply its latest profile in one step, from [github.com/VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop).\n- **Changes apply without a reboot.** The module re-reads the profile per targeted process, so a newly started or reopened app picks up a changed profile right away; \"Restart Play Services\" applies it to the Play Integrity stack on its next attestation.\n- **DRM / Widevine.** Off by default; reports a chosen Widevine security level, L1 or L3, to the apps that read it.\n- **Fields: set, empty, delete or skip.** Set a value, set it empty, delete it, or skip it to keep the ROM's. A `global_fields` list keeps a chosen value - the security patch - consistent device-wide even in a scoped mode, and `process_overrides` can give a field a different value in a specific process.\n- **A WebUI in 21 languages.** A device identity console with five tabs - About, Device, Spoofing, System and Tools - light and dark, fully localized, and no network.\n- **Lighter and current.** The zygisk library is less than half the size; the shipped profile is the Pixel 9a, refreshed daily from the newest Google factory image.\n\n**Install:** flash the zip in KernelSU, APatch or Magisk and reboot. Magisk users: open the WebUI with [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases).\n\nFull changelog: https://github.com/VD171/COPG-VD/blob/main/CHANGELOG.md\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 577440,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793540422,
+      "version": "v6.9.8-vd",
+      "versionCode": 698,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.9.8-vd/COPG-VD-v6.9.8-vd.zip",
+      "changelog": "**COPG-VD v6.9.8-vd**\n\nCOPG-VD is a device spoofer: it rewrites the device fingerprint and build so apps see the device you choose. By default it scopes the spoof to the Google Play stack - a lighter, more robust alternative to PlayIntegrityFix.\n\n- **Scopes, not just global.** Target processes instead of the whole system - Google Play (the default), Global, Whitelist or Blacklist. In a scoped mode the identity reaches only the apps you choose, through Zygisk, and is not leaked to the rest of the system.\n- **Three engines, each switchable.** The Build fields (JNI), a per-process property hook, and resetprop managed by group - identity, version, boot state, SELinux, adb/usb, anti-emulator and a cleanup pass.\n- **Fetch Pixel profiles.** Pick any Pixel device and a release channel (canary / beta / release) and apply its latest profile in one step, from [github.com/VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop).\n- **Changes apply without a reboot.** The module re-reads the profile per targeted process, so a newly started or reopened app picks up a changed profile right away; \"Restart Play Services\" applies it to the Play Integrity stack on its next attestation.\n- **DRM / Widevine.** Off by default; reports a chosen Widevine security level, L1 or L3, to the apps that read it.\n- **Fields: set, empty, delete or skip.** Set a value, set it empty, delete it, or skip it to keep the ROM's. A `global_fields` list keeps a chosen value - the security patch - consistent device-wide even in a scoped mode, and `process_overrides` can give a field a different value in a specific process.\n- **A WebUI in 21 languages.** A device identity console with five tabs - About, Device, Spoofing, System and Tools - light and dark, fully localized, and no network.\n- **Lighter and current.** The zygisk library is less than half the size; the shipped profile is the Pixel 9a, refreshed daily from the newest Google factory image.\n\n**Install:** flash the zip in KernelSU, APatch or Magisk and reboot. Magisk users: open the WebUI with [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases).\n\nFull changelog: https://github.com/VD171/COPG-VD/blob/main/CHANGELOG.md\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 580223,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792627000,
+      "version": "v6.6.5-vd",
+      "versionCode": 665,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.6.5-vd/COPG-VD-v6.6.5-vd.zip",
+      "changelog": "**COPG-VD v6.6.5-vd**\n\nCOPG-VD is a device spoofer: it rewrites the device fingerprint and build so apps see the device you choose. By default it scopes the spoof to the Google Play stack - a lighter, more robust alternative to PlayIntegrityFix.\n\n- **Scopes, not just global.** Target processes instead of the whole system - Google Play (the new default), Global, Whitelist or Blacklist. In a scoped mode the identity reaches only the apps you choose, through Zygisk, and is not leaked to the rest of the system.\n- **Three engines, each switchable.** The Build fields (JNI), a per-process property hook, and resetprop managed by group - identity, version, boot state, SELinux, adb/usb, anti-emulator and a cleanup pass.\n- **DRM / Widevine.** Off by default; reports a chosen Widevine security level, L1 or L3, to the apps that read it.\n- **Fields: set, empty, delete or skip.** Set a value, set it empty, delete it, or skip it to keep the ROM's. A `global_fields` list keeps a chosen value - the security patch - consistent device-wide even in a scoped mode.\n- **A rebuilt WebUI.** A device identity console with five tabs - About, Device, Spoofing, System and Tools - light and dark, 21 languages, and no network.\n- **Lighter and current.** The zygisk library is less than half the size; the shipped profile is the Pixel 9a, refreshed daily from the newest Google factory image.\n\n**Install:** flash the zip in KernelSU, APatch or Magisk and reboot. Magisk users: open the WebUI with [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases).\n\nFull changelog: https://github.com/VD171/COPG-VD/blob/main/CHANGELOG.md\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 527263,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791471292,
+      "version": "v5.2.1-vd",
+      "versionCode": 521,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v5.2.1-vd/COPG-VD-v5.2.1-vd.zip",
+      "changelog": "- Updated FINGERPRINT and Build info to: ZP11.260918.007 (security patch 2026-10-05).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 748105,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791158536,
+      "version": "v5.2.0-vd",
+      "versionCode": 520,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v5.2.0-vd/COPG-VD-v5.2.0-vd.zip",
+      "changelog": "- The WebUI and README are now available in 21 languages (English plus ar cs de es fa fr hi in it ja ko nl pl pt ru sv th tr vi zh). A language selector sits in Settings; English is embedded, so a blocked fetch falls back to English instead of showing raw keys.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 748108,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1789977484,
+      "version": "v5.1.1-vd",
+      "versionCode": 511,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v5.1.1-vd/COPG-VD-v5.1.1-vd.zip",
+      "changelog": "- Updated FINGERPRINT and Build info to: ZP11.260821.010 (security patch 2026-09-05).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 688972,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1786311209,
+      "version": "v5.1.0-vd",
+      "versionCode": 510,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v5.1.0-vd/COPG-VD-v5.1.0-vd.zip",
+      "changelog": "- The Android version is no longer spoofed. ANDROID_VERSION, SDK_INT, SDK_FULL and CODENAME describe the ROM, not the build being spoofed. A device told its SDK is newer than it really is has apps calling APIs its framework does not have: Google's apps crash, the phone reboots, and it starts over. That is a softloop - the boot itself completes, so nothing shows up in the boot logs and nobody finds the cause.\n . They are gone from the config the module ships, and the daily job never writes them again.\n . A config that already carries them is cleaned when you update, keeping a .bak.\n . A three-state selector in the WebUI decides whether they are applied at all: Never (default), Up to this ROM (only what does not exceed it), Force (as written - this is what causes the softloop).\n . The real version is read from /system/build.prop. Never from getprop, which is the very thing this module falsifies.\n- Fixed ro.build.version.release_or_codename being given the literal string \"REL\". By AOSP it holds the release number when the codename is REL, so the module was publishing a combination no real device reports.\n- Added Analyze to the WebUI: checks the config against the ROM and against itself - version vs ROM, whether the file still parses (a broken one makes the module spoof nothing, and only logcat says so), whether the fingerprint agrees with the fields around it, keys the module does not read, dates, and whether the props already carry what the config asks for.\n- Settings can now be declared in COPG-VD.json, in a COPG-VD-Settings object: resetprop, autoupdate, spoof_manufacturer and spoof_version. The WebUI writes both the config and the flag files.\n . \"spoof_version\": \"force\" is refused from the config and downgraded to \"rom\" - restoring an old backup must not re-arm the dangerous mode behind your back. Arm it in the WebUI.\n- \"Spoof ro.product.manufacturer\" no longer edits service.sh, so it survives module updates. If you had it off, set it again after updating.\n- Fixed the prop reader taking several lines at once when the config holds more than one object.\n- Fixed updates failing on the device while passing on a PC: the field list was written across two lines, and Android's awk refuses a newline inside a -v assignment. Half the fields were never refreshed, silently.\n\n_The version group only reaches apps after a reboot. If you came from v5.0.x and the phone kept rebooting on its own, this is the update that stops it._\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 688693,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785995616,
+      "version": "v5.0.1-vd",
+      "versionCode": 501,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v5.0.1-vd/COPG-VD-v5.0.1-vd.zip",
+      "changelog": "- The WebUI content security policy is now declared in the page itself, not only in config.json. KsuWebUIStandalone, which is what Magisk users run, does not read config.json - so on Magisk there was no policy at all.\n- The daily job that refreshes COPG-VD.json.example will never replace a build with an older one, the same rule the on-device updater already followed.\n\n_No change to the spoofing itself. Coming from v5.0.0-vd is optional; coming from anything older is not._\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 670386,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1785994223,
+      "version": "v5.0.0-vd",
+      "versionCode": 500,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v5.0.0-vd/COPG-VD-v5.0.0-vd.zip",
+      "changelog": "- Added COPG-VD.json auto-update, from the WebUI (Check Update / Update Now) or once per boot.\n . Only the build fields are rewritten, everything else you customized is kept: extra keys, custom BOOTLOADER/BOARD/HARDWARE, other objects, key order and formatting.\n . Nothing is applied if your config spoofs another device.\n . Never goes backwards: a build older than the one installed is refused.\n . Updates /data/adb/COPG-VD.json and the copy in the module folder when both exist, keeping the previous content as .bak.\n . At boot it runs in background and retries for ~10 minutes, because wifi is usually not up yet. It never delays the boot.\n . Can be turned off in the WebUI: \"Auto-update JSON on boot\".\n- Added uninstall.sh: removes what the module generates and keeps your config file.\n- Updated FINGERPRINT and Build info to: ZP11.260618.005.\n- The module is now built for armeabi-v7a and x86_64 too, not only arm64-v8a.\n- A daily workflow keeps COPG-VD.json.example on the newest Google build.\n- The version now lives only in module.prop, and the build workflow derives versionCode from it.\n- Fixed updateJson pointing to a branch that does not exist, so checking for updates works now.\n- Fixed a crash inside zygote in the atexit shim: the index could run past the array, and the memory was used again after being freed.\n- Fixed Build.TIME and Build.VERSION.SDK_INT_FULL getting garbage when the config has no TIMESTAMP, SDK_FULL or SDK_INT.\n- The WebUI no longer loads anything from the internet: marked, the fonts, the readme and the license are inside the module.\n- The WebUI no longer builds shell commands out of file names. A crafted file name on shared storage could run commands as root through the file picker.\n- The WebUI content security policy went from default-src * to default-src 'none'.\n\n_The new build only reaches android.os.Build after a reboot: resetprop is re-applied right away, but zygisk reads the config when zygote starts._\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 670139,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1771039706,
+      "version": "v4.9.3-vd",
+      "versionCode": 493,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.9.3-vd/COPG-VD-v4.9.3-vd.zip",
+      "changelog": "- Updated FINGERPRINT and Build info to: ZP11.260123.011.\r\n\r\n_If google app crashes, remove the \"SDK_FULL\" from COPG-VD.json config file._\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 302870,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1769488957,
+      "version": "v4.9.2-vd",
+      "versionCode": 492,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.9.2-vd/COPG-VD-v4.9.2-vd.zip",
+      "changelog": "- Updated FINGERPRINT and Build info to: ZP11.251212.007.\r\n- Fixed SDK_FULL.\r\n\r\n_If google app crashes, remove the \"SDK_FULL\" from COPG-VD.json config file._\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 302818,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767323079,
+      "version": "v4.9.1-vd",
+      "versionCode": 491,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.9.1-vd/COPG-VD-v4.9.1-vd.zip",
+      "changelog": "Normalized Pixel props based on ZP11.251121.010.\r\nRemoved default spoof value for: Build.VERSION.CODENAME.\r\nWebUI updated.\r\nSpoofing 42 new props using resetprop and fixed some wrong.\r\nSpoofing new system Build property using zygisk:\r\n. Build.USER\r\nUpdated existent system Build properties:\r\n. Build.VERSION.CODENAME\r\n. Build.VERSION.SDK_INT_FULL\r\n. Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 302994,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1767033742,
+      "version": "v4.9.0-vd",
+      "versionCode": 490,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.9.0-vd/COPG-VD-v4.9.0-vd.zip",
+      "changelog": "- The module is now fully renamed to COPG-VD.\r\n- Moved the config file to /data/adb/COPG-VD.json\r\n- Default spoof values applied for: Build.TAGS: release-keys, Build.TYPE: user and Build.VERSION.CODENAME: REL.\r\n- Fully spoofing Android/SDK version.\r\n- Google Integrity apps are now killed when saving another device on WebUI.\r\n- Config file is now reloaded on each app launch.\r\n- WebUI cleanup.\r\n- Suppressed info logs.\r\n- Resetprop is now applied only if the prop already exists.\r\n- Spoofing using resetprop can now be disabled.\r\n- Spoofing 77 new props using resetprop and fixed some wrong.\r\n- Spoofing 12 new system Build properties using zygisk:\r\n . Build.TAGS\r\n . Build.TIME\r\n . Build.TYPE\r\n . Build.ODM_SKU\r\n . Build.SKU\r\n . Build.VERSION.CODENAME\r\n . Build.VERSION.INCREMENTAL\r\n . Build.VERSION.RELEASE_OR_CODENAME\r\n . Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY\r\n . Build.VERSION.SDK\r\n . Build.VERSION.SDK_INT_FULL\r\n . Build.VERSION.SECURITY_PATCH\r\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 301605,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766472428,
+      "version": "v4.8.1-vd",
+      "versionCode": 481,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.8.1-vd/COPG-VD-v4.8.1-vd.zip",
+      "changelog": "v4.8.1-VD171\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 701888,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766399586,
+      "version": "v4.8.0-vd",
+      "versionCode": 480,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.8.0-vd/COPG-VD-v4.8.0-vd.zip",
+      "changelog": "v4.8.0-VD171\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 774028,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766366613,
+      "version": "v4.7.4-vd",
+      "versionCode": 474,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.7.4-vd/COPG-VD-v4.7.4-vd.zip",
+      "changelog": "v4.7.4-VD171\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 776970,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1766284102,
+      "version": "v4.7.3",
+      "versionCode": 473,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v4.7.3/COPG-VD171-v4.7.3.zip",
+      "changelog": "v4.7.3-VD171\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 932505,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v6.27-vd",
+  "versionCode": 602700
 }

@@ -3,13 +3,240 @@
   "timestamp": 1798329600.0,
   "versions": [
     {
-      "timestamp": 1798329600,
-      "version": "1.4.5",
+      "timestamp": 1798385599,
+      "version": "v1.4.5",
       "versionCode": 45,
       "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip",
-      "changelog": "",
+      "changelog": "- chore(release): 升级至 1.4.5，曲线页多轨与电芯手动设置\n- fix(webui): 补齐设备自检下拉在折叠分组里的留白\n- fix(webui): 概览走势改为叠加显示避免首读高度抖动\n- fix(webui): 会话曲线按真实时间定位并修正读数精度\n- fix(webui): 窄屏记录卡与横屏会话布局对齐\n- fix(webui): 趋势图轴字号按实际宽度补偿并填充默认读数\n- feat(webui): 概览主卡增加容量走势并修正实时读数去重\n- fix(webui): 历史查询失败时隐藏旧记录与摘要\n- fix(tooling): 体积检查统计全部交付资源\n- fix(installer): 按键确认按真实时钟超时并忽略重复事件\n- fix(battery): 电量计末段缺测改用全程积分并拒收非正容量\n- docs: 同步多轨曲线页结构与刻度约定\n- feat(webui): 会话曲线改为单张多轨图并吸顶检查器\n- docs: 同步双风格界面、体积上限与电芯配置约定\n- feat(webui): 设置页加入电芯数与电压口径手动设置\n- feat(battery): 拆分电芯拓扑依据并支持分别恢复自动识别\n- chore(tooling): 升级 Vite 至 7.3.8\n- docs(webui): 更新双语 README 界面截图\n\n`CRecordEvolution_ML-45-1.4.5.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
       "size": 3463918,
-      "sha256": "998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318"
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797397623,
+      "version": "v1.4.4",
+      "versionCode": 144,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.4/CRecordEvolution-44-1.4.4.zip",
+      "changelog": "- chore(release): 升级至 1.4.4，HyperOS 风格仍在迭代中\n- fix(battery): 补全真我 GT7 Pro 物理双电芯识别并修正容量分歧误报\n- docs(webui): 补充贡献者与关于页第三方组件\n- feat(webui): 为澎湃悬浮底栏加入玻璃背景与跟手指示器\n- fix(webui): 为窄屏健康档案图注预留两行空间\n- test(battery): 回归单芯电压下的双电芯手动设置\n- fix(webui): 改用悬浮式澎湃底栏并验证手势区\n- feat(webui): 按需加载双风格界面并统一读数表格\n- fix(webui): 恢复四页触摸横滑切换\n- fix(tooling): 更新选择器解析依赖修复安全告警\n- fix(webui): 修正窄屏筛选与会话曲线布局\n- fix(webui): 按记录标识加载详情并缩小历史查询\n- fix(battery): 统一会话结算事务与查询快照\n- fix(battery): 兼容 battery_cycle 循环次数节点 (#19)\n- fix(webui): 窄屏趋势读数行按固定行高兜住英文换行\n- refactor(webui): 清理未引用的样式变量与文案键\n- fix(battery): 电池技术按内核 ABI 归一并修正字体生效\n- fix(webui): 按 Material 3 规范校正排版、颜色与图表\n- docs: 写入 Material 3 界面规范与卡片表面层级\n- fix(webui): 关闭底栏 elevation 消除手势条区域的阴影分层\n- fix(webui): 修正底栏滑动、展开卡圆角与采样曲线弹层\n- docs: 同步 Material 3 界面与设计约定\n- feat(webui): 落地 Material 3 设计改造\n- add(webui): 抽出 Material 组件封装与共享页面模型\n- fix(webui): 同步会话按钮英文冒烟断言\n- fix(webui): 稳定窄屏会话入口旁的读数布局\n- fix(webui): 补齐查看对应会话的按钮样式\n- feat(webui): 支持输入自定义强调色色号\n- fix(webui): 用虚线连接短间隔的放电采样缺口\n- fix(battery): 记录放电样本的逐点温度\n- perf(installer): 加快升级前的旧采集器检查\n- fix(webui): 修复移动视口与底栏错位\n- fix(webui): 改善跨平台首读占位尺寸\n- docs(webui): 同步诊断与历史读数说明\n- perf(webui): 减少首次取数时的布局跳动\n- feat(battery): 支持按需观测电源轨能耗\n- fix(webui): 显示健康档案最新实测估算\n- fix(webui): 区分会话缺测与实测零值\n- fix(installer): 确认旧采集器停止后再迁移\n- fix(battery): 将暂停息屏状态归入 AOD\n- fix(battery): 在诊断中列出各字段读取节点\n- ci(webui): 将离线产物体积上限调至 64 KiB\n- docs(webui): 同步四页功能与维护说明\n- feat(webui): 区分健康走势与概览实时状态\n- feat(webui): 展开历史记录时预览五项采样\n- feat(webui): 联动横滑导航并扩展外观设置\n- feat(battery): 输出设备与电池型号信息\n- fix(battery): 换入前关闭 SQLite 独占连接\n- docs(battery): 同步数据验收与宿主行为约定\n- chore(stats): 增加设备隔离的容量估算回放\n- fix(webui): 防止导出重发并标记未确认回执\n- fix(stats): 修正趋势自相关并暂停寿命预测\n- fix(webui): 隔离换电池后的健康证据\n- fix(webui): 按原始样本汇总屏幕能量和缺口\n- fix(calib): 限定中段校准的档案与样本范围\n- fix(battery): 原子结算放电并隔离旧档案写入\n- fix(installer): 升级备份失败时恢复旧采集器\n- fix(battery): 保护数据库快照与恢复回滚\n- docs(webui): 更新双语界面展示图\n\n`CRecordEvolution_ML-44-1.4.4.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3455977,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797394790,
+      "version": "issue18-test-20261216",
+      "versionCode": 1820261216,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue18-test-20261216/CRecordEvolution-test-1.4.3-issue18-20261216.zip",
+      "changelog": "Updated WebUI preview for #18, built from `6373183`. This Stable 1.4.3 (43) ZIP is for Android arm64 and supersedes `issue18-test-20261213b`.\n\n- Adds an optional HyperOS 4 interface under Settings → Appearance → Interface style. It is loaded on demand alongside the default Material 3 WebUI, and both share the same data and interactions.\n- The HyperOS 4 floating bottom navigation bar now has a glass background and a two-sided spring indicator that follows the drag. Dragging previews the navigation position and switches the page on release; swiping pages keeps the indicator in sync. AMOLED and reduced-motion preferences are respected.\n- Captions in the health archive reserve two lines on narrow screens, avoiding the layout shift that occurred after the webfont loaded.\n- Capacity cross-check, power-rail and session readings now use native tables and description lists.\n\nFlash the ZIP over Stable 1.4.3 in your root manager and reboot. To roll back, re-flash [the official Stable 1.4.3 build](https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.3).\n\nSHA-256 `733d7b2586c988e468524eab00d059b2498bd45768a1dc5464195a548a21d28d`\n",
+      "size": 3451084,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797140321,
+      "version": "issue18-test-20261213b",
+      "versionCode": 1820261213,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue18-test-20261213b/CRecordEvolution-test-1.4.3-issue18-20261213b.zip",
+      "changelog": "Updated WebUI preview for #18, built from `ccbbe80`. This Stable 1.4.3 (43) ZIP is for Android arm64 and supersedes `issue18-test-20261213`.\n\n- Restores horizontal swiping in both directions across Overview, Health, History, and Settings. Chromium touch tests cover all four tabs and vertical scrolling within a tab.\n- This preview uses the reworked Material 3 WebUI. Miuix is temporarily removed while I work on improving the experience of the Compose-based implementation.\n\nFlash the ZIP over Stable 1.4.3 in your root manager and reboot. To roll back, re-flash [the official Stable 1.4.3 build](https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.3).\n\nSHA-256 `e0ef8b175807a8ad3007a09662d80175c191f8175656055f15c45a830a730f66`\n",
+      "size": 3436037,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1797139910,
+      "version": "issue18-test-20261213",
+      "versionCode": 1820261213,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue18-test-20261213/CRecordEvolution-test-1.4.3-issue18-20261213.zip",
+      "changelog": "WebUI preview for #18, built from `beffc13`. The ZIP is for Android arm64 and uses the Stable channel, version 1.4.3 (43).\n\n- The WebUI was reworked around Material 3. This build improves narrow-screen history filters and chart labels, and gives the session detail sheet more room around system insets in landscape.\n- Miuix is temporarily removed from this build. The Compose-based implementation did not feel good enough in use. I’m still working on it and trying ways to improve the experience before bringing it back.\n- The system font setting now uses the WebView’s system font stack, and battery technology reporting follows the kernel’s reported value. I’d appreciate another check of both on your device.\n\nFlash the ZIP over Stable 1.4.3 in your root manager and reboot. To roll back, re-flash [Stable 1.4.3](https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.3). Browser checks passed. Feedback from Android devices is welcome.\n\nSHA-256 `b69c617e975b0248a39ace0a1ab461e4448b429967799b41aec436fc8cc40160`\n",
+      "size": 3436048,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796452474,
+      "version": "issue18-test-20261205",
+      "versionCode": 1820261205,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue18-test-20261205/CRecordEvolution-test-1.4.3-issue18-20261205.zip",
+      "changelog": "WebUI test build for #18, based on `dd67426`. The ZIP is for arm64 and uses the stable channel, version 1.4.3 (43).\n\n- Overview shows the phone model and any battery technology or model the device reports. In Miuix, the current charge sits beside its status, leaving the larger readout for battery health.\n- Line charts have a soft fill underneath. Settings → Appearance has accent presets, a custom color picker and hex input, and a system font option.\n- The Health icon fills when selected, and the title and bottom bar follow the swipe as you move between tabs.\n\nInstall the ZIP over stable 1.4.3 from your root manager and reboot. To go back, re-flash [stable 1.4.3](https://github.com/f1owkang/CRecordEvolution/releases/tag/v1.4.3). This build also includes other changes currently on `main`. Desktop checks passed. Flashing and WebUI behavior on Android still need a device test.\n\nSHA-256 `950e4ca4d25390148b1d524e693eed9eb3b70ef1e8ecec69d9db4663eaec0e29`\n",
+      "size": 3353664,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1796299370,
+      "version": "v1.4.3",
+      "versionCode": 143,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.3/CRecordEvolution_ML-43-1.4.3.zip",
+      "changelog": "- fix(webui): 修正窄屏证据链与选点回归\n- docs(webui): 精简双语主页并归档设计原则\n- chore(release): 升级版本至 1.4.3\n- docs(webui): 同步使用说明、截图与论文索引\n- ci(release): 固定构建动作并生成校验和\n- chore(release): 升级版本至 1.4.2\n- feat(webui): 增加健康档案与会话曲线\n- chore(tooling): 将离线前端体积上限调至 60 KB\n- chore(release): 升级版本至 1.4.1\n- fix(installer): 保全升级数据并恢复异常采样\n- feat(battery): 完善会话结算与健康证据\n- feat(webui): 图表选中后可横向拖动切换数据点\n- docs: 记录 ICA 基准重基准与档案修复约定\n- fix(battery): 迁移旧 ICA 基准并修复历史档案空洞\n- fix(calib): 离群自愈并入历史并设最小带宽\n- docs: 同步本轮修复与复用约定\n- fix(tooling): 加固离线扫描与脚本根路径\n- fix(installer): 恢复模式防护与语言兜底\n- fix(webui): 底栏 snap 恢复与诊断提示语言\n- fix(webui): 历史分页竞态与错误展示\n- feat(webui): 会话柱选中态与图表健壮性\n- fix(webui): 修复取数传输与轮询并发并复用偏好读写\n- add(battery): 补充本轮修复的回归用例\n- fix(battery): 单实例回收排除同二进制子命令\n- fix(battery): 统一管理器探测与多进程安全写入\n- fix(battery): 结算即时刷新描述并同步配置重检\n- refactor(battery): 复用存储扫描与 JSON 转换\n- fix(battery): 估算离群自愈与特征采集守卫\n- fix(battery): 放电回修跳变与电量计差分方向\n- fix(battery): 修正会话状态机与静置观测\n- fix(battery): 存储事务、回填幂等与迁移错误\n- chore(tooling): 升级 vitest 至 4.1.12 清除依赖告警\n- docs: 补齐 GitHub 社区健康文件与贡献入口\n\n`CRecordEvolution_ML-43-1.4.3.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3273602,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796127847,
+      "version": "issue13-test-20261201",
+      "versionCode": 1320261201,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue13-test-20261201/CRecordEvolution-test-1.4.0-issue13-20261201.zip",
+      "changelog": "issue #13 test build (1.4.0(40), arm64 only, 2026-12-01).\n\nNew since the previous test build:\n\n- **Drag to scrub**: after selecting a point or bar, drag horizontally to move the selection to the nearest point/bar like a seekbar, instead of swiping to another page. It works on the Overview capacity chart and on History (capacity, archive, sessions, and the expanded small charts). Tap blank space (or the same bar again) to clear.\n- **Shared ChartSurface**: Overview and History charts now share one tap/drag state machine. Horizontal drag is only captured while something is selected (`touch-action: pan-y`, vertical scrolling still works). Unselected charts still let you swipe pages.\n- **Filter chips**: the History range/type chips scroll horizontally inside their own strip; reaching the end no longer passes the gesture to the pager.\n- Includes the previous fixes: the Monochrome contrast guard, session bar selection (no bubble, computed low-emphasis tone, 75%-slot density, 4dp corners), and the unreleased main changes since 1.4.0.\n\nHow to verify:\n\n1. Overview → Capacity trend: tap a point, then drag left/right; the readout should follow the nearest point and the page should not switch. Tap blank to clear.\n2. History → Trends: drag on capacity/archive/sessions and on an expanded small chart; the selected bar/point follows, the expanded tile stays open, and the page does not switch.\n3. With nothing selected, swipe horizontally on a chart: page switching should still work. Vertical scrolling should work in both states.\n4. Drag the History range/type chips to the end; the page should not switch.\n\nSame version as stable (1.4.0(40)); roll back by re-flashing stable 1.4.0. If KernelSU reports a metamodule with pending changes, reboot first and then retry the install.\n",
+      "size": 3180345,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795867913,
+      "version": "issue13-test-20261128",
+      "versionCode": 1320261128,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue13-test-20261128/CRecordEvolution-test-1.4.0-issue13-20261128.zip",
+      "changelog": "issue #13 test build (1.4.0(40), arm64 only, 2026-11-28).\n\nWhat changed for this issue since the previous test build:\n\n- **Session bar selection**: the white highlight ring is gone. The selected bar keeps the series color; the other bars switch to a computed low-emphasis tone (`--chart-dim`). Dark / Pure black dims them to the 3:1 non-text contrast floor; light theme uses a lighter 1.8:1 container tone so the selected bar is the only focal point.\n- **Deselect**: tap the same bar again to clear the selection. The bar chart has no empty area (hit targets cover the whole plot), so this replaces \"tap blank space\".\n- **Density**: bar width is 75% of each slot (was 62%), so 14/23/120 sessions render denser with consistent gaps; bar corners are 4dp (M3 extra-small).\n- The **Monochrome contrast fix** from the previous build is included (host `--tertiary`/`--secondary` are contrast-guarded against the card background).\n\nAlso includes the unreleased main changes since 1.4.0 (22 commits: WebUI concurrency/request reuse and history pagination fixes, battery state-machine/calibration/archive repairs, installer hardening). Those are unrelated to this issue and can be ignored.\n\nHow to verify:\n\n1. Keep the system theme style on Monochrome, Monet enabled in KernelSU, WebUI Theme = Dynamic (check with Pure black both on and off). Open History → Trends and tap a session bar: only that bar keeps the accent color, the rest are dimmed, and there is no ring. Tap the same bar again: the selection clears and all bars return to the accent color.\n2. Switch to the built-in Light theme: unselected bars should be a light tint and the selected bar the dark accent; in the built-in Dark theme they should be a darker tone.\n3. Check density with your 14 sessions (and the 7/30/90-day ranges): gaps should be smaller than in the previous build and the corners slightly rounder.\n4. With no selection at all, every bar is the full series color.\n\nSame version as stable (1.4.0(40)); roll back by re-flashing stable 1.4.0.\n",
+      "size": 3179548,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795706503,
+      "version": "v1.4.0",
+      "versionCode": 140,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.0/CRecordEvolution-40-1.4.0.zip",
+      "changelog": "- chore: 提升版本至 1.4.0(40)\n- docs: 简化特性并同步记录条与注意事项\n- feat(webui): 记录页 SOC 条与摘要设置项精简\n- fix(battery): 重复清理按被删会话扣回充入\n- feat(battery): 设计容量支持 design 子命令覆盖\n- fix(battery): 设计容量口径按设备树与实测锚裁决\n- fix(webui): 取色主题对宿主调色板做对比度纠偏\n- docs: 同步重复清理与旁路放电约定\n- feat(battery): 满电旁路放电按电量计方向记账\n- fix(battery): 重复记录清理改为可重跑并展示结果\n- fix(battery): 守护进程单实例并清理重复记录\n\n`CRecordEvolution_ML-40-1.4.0.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3174952,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795606542,
+      "version": "issue13-test-20261125",
+      "versionCode": 1320261125,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue13-test-20261125/CRecordEvolution-test-1.3.10-issue13-20261125.zip",
+      "changelog": "issue #13 test build (1.3.10(39), arm64 only, 2026-11-25).\n\nFixes:\n\n- **Black charts under the Monochrome theme**: Under the system Monochrome style, KernelSU (Miuix) injects `--tertiary` as `#000000` and `--secondary` as `#474747`. The Dynamic theme used those roles directly as chart series colors, so the Sessions bars and the CCCT/ICA lines were nearly the same color as the card background (`#0b0b0d` with Pure black), a contrast of only ~1.02:1 — the charts looked black.\n- **Contrast guard**: When applying the Dynamic theme, `--accent/--blue/--purple/--orange/--rest-dot` are blended toward the host `--onSurface` until they reach at least 4.5:1 against `--card` (hue preserved; host values that already pass are left untouched). Switching back to the built-in Light/Dark themes removes the overrides. The \"Kernel\" badge and the timeline dots, which share `--blue`, are fixed as well.\n- **Regression coverage**: a new `contrast.test.js` unit suite and a Monochrome palette scenario in the smoke test assert that the actual Sessions bars reach at least 4.5:1 against the card; normal dynamic palettes (~5.6:1 / ~9.6:1) are left unchanged.\n\nHow to verify after flashing:\n\n1. Set the system theme style to **Monochrome**, enable Monet / dynamic color in KernelSU, and set WebUI Theme to **Dynamic** (check with Pure black both on and off).\n2. History → **Trends**: the Sessions bars, CCCT line, ICA peak line and resting-voltage scatter should be clearly visible (gray around `#797979`, at least 4.5:1 against the card) instead of black.\n3. The \"Kernel\" badge on the Overview page and the timeline dots on History should also be visible.\n4. Regression: switch back to the built-in **Light/Dark** themes; charts should return to their original green/blue/purple/orange. Try a non-Monochrome dynamic color; chart colors should match the previous build.\n\nSame version as the stable release (1.3.10(39)); this build is only for verifying this issue. Roll back by re-flashing stable 1.3.10. It also contains the unreleased main changes since 1.3.10 (duplicate-record cleanup, full-charge bypass discharge accounting, design-capacity resolution).\n",
+      "size": 3167852,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1795606065,
+      "version": "issue14-test-20261125b",
+      "versionCode": 1420261125,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue14-test-20261125b/CRecordEvolution-test-1.3.10-issue14-20261125b.zip",
+      "changelog": "issue #14 测试包（1.3.10(39)，仅 arm64，2026-11-25b）。\n\n主要修复：\n\n- 健康度偏低：vivo/iQOO 双电芯的 `charge_full_design` 是电池标签容量（4508mAh），而 `charge_full`/`charge_counter`/各路估算都是同一块电池的单芯口径（3220mAh），直接相除得到 ~60%。本包会把 sysfs 值与设备树 `vivo,bat-capacity-mah` 交叉校验（根目录改用真实路径 `/sys/firmware/devicetree/base`，find 带 `-H`），分歧超过 20% 时取更接近实测满充的一侧，并拒绝会推出 >110% 健康度的设计值。\n- 设计容量统一：健康度百分比、容量窗口、循环当量、weeks_to_80、倍率与 ETA 共用同一个可信设计容量；手动覆盖写 `data/design_mah`（mAh，纯数字）即可强制指定。\n- 诊断可见：`diag` 新增 `design=` 裁决行，带采纳来源（`src=dtb/sysfs/manual`）与 sysfs / dtb / 实测锚三个原始读数；事件 `design_pick` 只在结果变化时写。\n- 本包同时包含 1.3.10 之后 main 上未发版的改动：daemon 单实例锁与历史重复会话/放电自动清理（issue #12）、满电旁路放电记账、取色主题对比度纠偏。\n\n刷入后的验证：\n\n1. 刷入后重启（或重新执行一次 `service.sh`），让旧 daemon 退出。\n2. `batteryd diag | grep -E 'kernel=|^design='`：应看到 `design=src=dtb design=3220mAh mismatch=1 sysfs=4508mAh dtb=3220mAh anchor=2825mAh`，`kernel` 行的 `design=` 变成 3220mAh。\n3. `batteryd once`：出厂设计容量 3220 mAh，内核健康 87%~88%，实测估算健康 ~83%~84%。\n4. WebUI 概览的实测健康同步到 83%~84%，不再是 60%。\n5. 顺手确认：`pidof batteryd` 只剩一个 pid；历史页那 3 条 11-23 18:14 的重复会话通常会在首次 `json`/`diag` 调用时被清理。\n\n如果健康度还是偏低，把 `data/design_mah` 写成 3220 再重启一次，`diag` 应变成 `src=manual`；仍不对就把新的 `diag` 发到 issue #14。\n\n本包版本号与正式版相同（1.3.10(39)），仅供本 issue 验证；回滚重刷正式版 1.3.10 即可。",
+      "size": 3247067,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794759429,
+      "version": "issue12-test-20261116",
+      "versionCode": 1220261116,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue12-test-20261116/CRecordEvolution-test-1.3.10-issue12-20261116.zip",
+      "changelog": "issue #12 测试包（1.3.10(39)，仅 arm64，2026-11-16）。\n\n主要修复：\n\n- 重复数据的根因是多个 \batteryd daemon 同时写同一个库：升级后旧进程仍驻留，service.sh 再次执行时又起一个新进程，两边各自把同一段充电会话/放电结算一次。\n- daemon 启动先抢 data/batteryd.lock 的文件锁，拿不到锁直接退出；随后按 /proc 把本模块其它 \batteryd daemon 收掉，旧版本没有锁也能被清理。\n- 首次打开（任意 json/diag 调用）会做一次历史清理：按「起止电量 + 起止时刻窗」配对，删掉重复的充电会话与放电记录，保留最后写入的一条。只执行一次（kv duplicate_repair），失败不阻断采样。\n\n刷入后的验证：\n\n1. 刷入后重新执行一次 service.sh（或重启），让旧 daemon 退出；之后 daemon.json 里的版本才会变成 1.3.10(39)。\n2. pidof batteryd 应该只有一个 pid。\n3. 历史页里 11-15 05:05 / 05:06 那两条放电、01:28 那两条充电会话，应该各只剩一条。\n4. 再充一次电，新会话不应再成对重复。\n\n本包版本号与正式版相同（1.3.10(39)），仅供本 issue 验证；回滚重刷正式版 1.3.10 即可。",
+      "size": 3234957,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794659818,
+      "version": "v1.3.10",
+      "versionCode": 1310,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.3.10/CRecordEvolution-39-1.3.10.zip",
+      "changelog": "- chore: 发布 1.3.10(39)\n- docs: 同步长期容量档案与摘要统计约定\n- ci(webui): 引入 vitest 覆盖派生模型并接入 CI\n- feat(ui): 历史页长期档案与充入统计、概览终点预测\n- feat(battery): 新增长期容量档案与衰减终点预测\n- docs(ui): 更新顶栏标题轨道与阴影分层说明及截图\n- test(ui): 覆盖顶栏标题跟随、淡出与折叠可见性\n- feat(ui): 顶栏标题改为随页滑动的三标题轨道\n- docs(ui): 记录底栏弹簧切页与触摸事件约定\n- test(ui): 补充触摸点按与底栏拖动回归\n- fix(ui): 修复底栏点按并改用 Miuix 弹簧切页\n- docs(ui): 更新横向切页与底栏拖动说明及截图\n- feat(ui): 改为横向 pager 并支持底栏拖动切页\n- fix(ui): 修复取色主题状态栏色同步\n- feat(ui): 展示名改为 CRecord Evolution\n- feat(ui): 顶栏折叠、Material Symbols 与滚动性能优化\n- docs: ML 通道改由 Version 后缀标识\n- feat(battery): ML 通道标识移到 module.prop 版本后缀\n- docs: 安装确认风险分级与刷错版本恢复说明\n- feat(installer): 安装确认改为降级与跨通道风险分级\n- docs: 英文首页与安装、主题约定同步\n- feat(ui): 新增 AMOLED、管理器取色与 Material 3 传统底栏\n- feat(installer): 安装器移除语言选择并跟随系统语言\n\n`CRecordEvolution_ML-39-1.3.10.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3149975,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794402532,
+      "version": "issue11-test-20261111b",
+      "versionCode": 1120261111,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue11-test-20261111b/CRecordEvolution-test-1.3.8-issue11-20261111b.zip",
+      "changelog": "issue #11 test build b (1.3.8(37), arm64, 2026-11-11).\n\n- **Top app bar title attached to tabs**: the header now holds a three-title track driven by the pager's raw scroll progress. Titles slide with their pages during a swipe instead of waiting for the tab selection to commit; the outgoing/incoming titles cross-fade.\n- **Smoother vertical collapse**: the title wrapper and top-bar background receive direct transforms; the per-frame `:root` CSS-variable writes were removed, cutting style recalculation during vertical scrolling.\n- **Shadow**: attached back to the top-bar background (not a separate 1px layer), with the top edge clipped so it stays connected to the bar without a status-bar divider.\n- **Title clipping**: horizontal clipping at the content box and vertical overflow reserved for the collapse, so collapsed titles stay visible and adjacent titles do not leak at the right edge.\n- Taps, bottom-bar drag and the Miuix-speed spring paging from the previous build are unchanged.\n\nSame version as stable 1.3.8(37), for testing only — flashing stable 1.3.8 rolls back. This asset is stable channel only (no ML).\r\n",
+      "size": 3142184,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794327883,
+      "version": "issue11-test-20261111",
+      "versionCode": 1120261111,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue11-test-20261111/CRecordEvolution-test-1.3.8-issue11-20261111.zip",
+      "changelog": "> **Superseded by [issue11-test-20261111b](https://github.com/f1owkang/CRecordEvolution/releases/tag/issue11-test-20261111b).**\n\nissue #11 test build (1.3.8(37), arm64, 2026-11-11).  - **Horizontal pager**: the content area is a native `scroll-snap` pager; pages follow the finger, then snap/rebound on release. Each page keeps its own vertical scroll position. - **Bottom bar drag**: drag left/right directly on the floating or classic bottom bar. Pages and indicator follow the finger live; release snaps to the nearest page. Normal taps still work after dragging. - **Motion**: tab clicks and drag release use an equivalent of Miuix `PagerNavigationSpringSpec` (stiffness 322.2, damping 32.31, mass 1, ~0.4s) instead of the WebView's fixed smooth-scroll duration. - **Top/status bar**: status area is painted with the page background; the top bar's downward shadow is clipped at its top edge so it no longer creates a faint divider under the status bar. - Reduced-motion preferences are respected.  Same version as stable 1.3.8(37), for testing only — flashing stable 1.3.8 rolls back. This test asset is stable channel only (no ML). \r\n",
+      "size": 3142116,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794235003,
+      "version": "issue10-test-20261109",
+      "versionCode": 1020261109,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue10-test-20261109/CRecordEvolution-test-1.3.8-issue10-20261109.zip",
+      "changelog": "issue #10 test build (1.3.8(37), arm64, 2026-11-09).\n\n- **Material You**: extra \"Dynamic\" theme option when the manager exposes `/internal/colors.css`; light/dark derived from the palette background.\n- **AMOLED**: independent pure-black background switch (dark mode only).\n- **Bottom bar**: floating pill or Material 3 navigation bar, with Material Symbols icons (filled active state).\n- **Top app bar**: M3 large title (28px) that collapses while scrolling; no refresh button and no divider. Motion is transform-only and uses CSS scroll-driven animations where supported.\n- **Smoothness**: the page scrolls in an internal `#app` container (fixed top bar/dock, no WebView rubber-band), no backdrop-filter, short 120–160ms press/page/detail animations, reduced-motion respected.\n- **Installer**: no language prompt; confirmation is risk-based (normal upgrade / same-build reinstall direct; downgrade or stable↔ML switch asks for volume-key confirmation).\n- **ML builds** use `version=1.3.8-ML`; name/id/versionCode are unchanged.\n\nSame version as stable 1.3.8(37), for testing only. Flashing stable 1.3.8 rolls back.\r\n",
+      "size": 3140991,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794128496,
+      "version": "issue10-test-20261108b",
+      "versionCode": 1020261108,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue10-test-20261108b/CRecordEvolution-test-1.3.8-issue10-20261108b.zip",
+      "changelog": "Superseded by the 2026-11-09 test build: https://github.com/f1owkang/CRecordEvolution/releases/tag/issue10-test-20261109\r\n",
+      "size": 3135438,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794062968,
+      "version": "issue10-test-20261107",
+      "versionCode": 1020261107,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue10-test-20261107/CRecordEvolution-test-1.3.8-issue10-20261107.zip",
+      "changelog": "Superseded by the 2026-11-08 test build: https://github.com/f1owkang/CRecordEvolution/releases/tag/issue10-test-20261108b\r\n",
+      "size": 3135110,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1794021876,
+      "version": "v1.3.8",
+      "versionCode": 138,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.3.8/CRecordEvolution-37-1.3.8.zip",
+      "changelog": "- chore: 发布 1.3.8(37)\n- docs: 同步实时数据、历史页与元数据约定\n- add: README 截图脚本与重新生成的界面截图\n- ci: 新增元数据守卫并过滤自动化提交\n- docs: 清理代码注释中的实测与过程叙事\n- feat(webui): 概览充电实时卡、历史页状态与无障碍修整\n- feat(battery): 概览实时数据与守护进程心跳\n- docs: 同步两行状态卡约定、README 与模块初始描述\n- feat(battery): 模块描述改两行状态卡并按宽度自适应\n- fix(calib): charge_counter 单位归一，修复 mAh 机型估算始终 learning\n- docs: 统一项目叫法并压缩 AGENTS.md\n\n`CRecordEvolution_ML-37-1.3.8.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3135517,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793975840,
+      "version": "issue7-test-20261106",
+      "versionCode": 720261106,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue7-test-20261106/CRecordEvolution-test-1.3.7-issue7-20261106.zip",
+      "changelog": "issue #7 测试包（1.3.7(36)，仅 arm64，2026-11-06）。\n\n主要修复：\n- 该机型内核 `charge_counter` 按 mAh、`current_now` 按 mA 报数，而 `charge_full`/`charge_full_design` 仍是 µAh。旧实现把电量计读数当 µAh 直通，会话隐含容量小 1000 倍被 `out_of_window` 拒收。\n- 现在所有电量计读取按「`charge_full` 量纲 + 显示电量」双锚点归一为 µAh（低电量/读数不齐时不缩放）；归一后电流自校准可正常学到 ×1000，估算不会再永久停在 learning。\n- 放电路径、`samples.cc`/`sessions.cc`、诊断里的实时 cc 展示同步修正。\n- 升级时按「新二进制首次启动时刻」截止迁移历史 cc 数据（samples/sessions/discharge 含 implied），重试不会二次放大。\n\n安装：管理器刷入 → 重启（必须重启，旧 daemon 仍在内存里运行旧口径）。\n\n验证：完整充一次电后复制诊断，预期：\n- `est=` 不再是 learning、`samples`≥1；\n- `live ... cc=` 为几千 mAh 量级；\n- `last_event` 可能为 `cc_unit_repair`（历史数据迁移）或 `cur_cal`（电流刻度校准 ×1000）；\n- 新会话 `valid=1`、`src=cc`，不再长期 `out_of_window`。\n\n本包版本号与正式版相同（1.3.7(36)），仅供本 issue 验证；回滚重刷正式版 1.3.7 即可。\r\n",
+      "size": 3108090,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793365896,
+      "version": "v1.3.7",
+      "versionCode": 137,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.3.7/CRecordEvolution-36-1.3.7.zip",
+      "changelog": "- chore(git): .release-baseline 固定 LF\n- chore: 发布 1.3.7(36)\n- feat(webui): 概览温度行与趋势图点按读数，修正高亮圈裁切和双重分割线\n- feat(battery): 校准会话回填样本与 ICA 基准，互检口径加时效\n- fix(release): 更新日志基线改用 .release-baseline 并在发版后回写\n- docs: 同步校准重算、安装器排版与趋势图约定\n- fix(ui): 概览估算趋势图与趋势拟合共用窗口\n- fix(installer): 语言选择改为中英双语分行\n- fix(calib): 学到刻度时重算本会话积分与倍率\n- docs: 精简 README 并同步校准/安装器说明\n- fix(installer): 语言选择步固定中英双语输出\n- fix(calib): 放宽电流刻度吸附容差并记录异常比值\n- fix(stats): 会话总数与 SOC 区间语义\n- ci(actions): 升级到 Node 24 运行时的 action 版本\n- chore(issue): 精简反馈模板字段\n- chore(issue): 添加问题反馈与功能建议模板\n- docs: 同步校准、诊断与安装说明\n- fix(installer): 精简安装交互并修复按键抬起误触发\n- feat(webui): 设置页诊断复制与关于页改版\n- feat(battery): 自校准电流刻度并新增脱敏诊断\n- refactor(webui): 修复轮询去重并拆解百行函数\n- refactor(go): 泛型化 SQL 扫描并拆解超长函数\n- refactor(webui): 抽取数与偏好 hook 并拆分概览\n- refactor(webui): 组件改为 JSX 并拆分历史页\n- chore(tooling): 引入 Prettier 与格式化/CI 守卫\n- refactor(go): 统一微单位命名并补充 Go CI\n- feat(webui): 迁移到 Preact + Vite 构建\n- docs: 补充 WebUI 截图与工作原理流程图\n- design: 重绘为亮色电池健康脉冲图标\n- add: update.json 更新至 v1.3.6\n\n`CRecordEvolution_ML-36-1.3.7.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3098213,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793201317,
+      "version": "issue6-test-20261028b",
+      "versionCode": 620261028,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue6-test-20261028b/CRecordEvolution-test-1.3.6-issue6-20261028b.zip",
+      "changelog": "issue #6 测试包（1.3.6(35)，仅 arm64，2026-10-28）。\n\n主要修复：\n- 电流刻度自校准：吸附容差由 0.15 decade 放宽到 0.4 decade。当电量计差分与原始积分比值偏大（例如 1.93×10³，即积分只有电量计一半的机型）时，旧容差会永远学不出刻度，导致 avgI、实时电流与会话倍率恒为 0。\n- 学不出刻度时记录带原始比值的 cur_cal_fail 事件；诊断增加 cur_cal_fail 计数，被拒会话行补 ua/cc。\n- 安装器选语言一步固定中英双语输出。\n- 同时包含此前本地测试版的修复：设置页会话总数、历史 SOC 区间显示。\n\n安装：管理器刷入 → 按两次音量键（选语言 → 确认）→ 重启。\n验证：完整充一次电后，设置 → 数据 → 电流刻度应显示「已按电量计校准 ×1000（mA）」；历史新会话平均倍率不再恒为 0.00C；复制诊断应显示 calib=x1000 且 cur_cal=1。\n",
+      "size": 3088969,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1793190096,
+      "version": "issue6-test-20261028",
+      "versionCode": 620261028,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/issue6-test-20261028/CRecordEvolution-test-1.3.6-issue6-20261028.zip",
+      "changelog": "用于 issue #6 真机验证的测试包，包含电流刻度自校准、会话 cc、脱敏诊断与安装器修复。安装后请按 issue 评论中的步骤验证并回报诊断文本。",
+      "size": 3088055,
+      "prerelease": true
+    },
+    {
+      "timestamp": 1792823340,
+      "version": "v1.3.6",
+      "versionCode": 136,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.3.6/CRecordEvolution-35-1.3.6.zip",
+      "changelog": "- chore: 发布 1.3.6(35)\n- docs: 更新双语文档、历史/WebUI 说明与模块摘要\n- feat: 中英双语、Preact 三页 WebUI 与完整历史页\n- chore: 统一脚本 LF 换行并忽略本地构建产物\n\n`CRecordEvolution_ML-35-1.3.6.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3076988,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792338984,
+      "version": "v1.3.5",
+      "versionCode": 135,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.3.5/CRecordEvolution-29-1.3.5.zip",
+      "changelog": "- chore: 发布 1.3.5(29)\n- feat: 描述行并列内核/实测健康，WebUI 补退避与平滑曲线\n- fix: 中段校准跳过无 cc 旧行，修正系统性偏低 366mAh\n- feat: 补齐 KernelSU Modules 上架元数据与发布前预检\n- docs: 作者改为仓库贡献者并修订 README\n- fix: 补齐 KernelSU Modules 预检查要求\n- add: update.json 更新至 v1.3.4\n\n`CRecordEvolution_ML-29-1.3.5.zip` 为实验通道（在线学习算法），手动刷入，不提供应用内更新。\n",
+      "size": 3033358,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.4.5",
+  "versionCode": 45
 }

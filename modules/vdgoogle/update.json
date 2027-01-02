@@ -3,13 +3,205 @@
   "timestamp": 1798675200.0,
   "versions": [
     {
-      "timestamp": 1798675200,
+      "timestamp": 1798735780,
       "version": "v1.23",
       "versionCode": 102300,
       "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip",
-      "changelog": "",
+      "changelog": "\n- Google Pay: when it has blocked your device, the Wallet tab now shows the reason and the time it saved. It also explains that the block can come back without a new check, and that it is separate from the Wallet attestation. Both values go into the exported report.\n- A reading that fails says Unknown on every row, in the app and in the WebUI, and a slow answer no longer counts as a failed one.\n- RCS: the carrier entitlement is read from the package manager and shown as Yes or No. In the exported report it is now true or false.\n- The Wallet reset keeps your other settings even when Play services stops in the middle of a write.\n- Screen readers now read each row in one stop, with the answer before the explanation, and section titles are announced as headings.\n- The app: colours, scrolling and system bars follow the chosen theme, and swiping between tabs follows right-to-left languages. Its root helper is aligned for 16 KB memory pages.\n- The WebUI: a long name wraps instead of covering its value, dialogs fit low screens, and spacing is correct on older WebViews.\n- The self-update also works on devices without curl, and on a full disk it changes nothing instead of stopping halfway. New update settings are filled in when the module is installed. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The new texts are in all 22 languages, and Arabic and Persian documents keep their direction on GitHub.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
       "size": 4241615,
+      "prerelease": false,
       "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b"
+    },
+    {
+      "timestamp": 1798481652,
+      "version": "v1.22",
+      "versionCode": 122,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
+      "changelog": "\n- An app that already had root on a recent KernelSU could still open without it. It now asks for root through the current KernelSU interface as well.\n- A value that cannot be read says Unknown, with a retry, instead of an endless spinner or a No that was never read. This also applies to the exported report.\n- The Wallet reset confirms its own result: it checks that the old attestation did not come back before it reports success, in the app and in the WebUI.\n- The WebUI stays responsive while it reads, exports or resets, and a page closed halfway leaves no database copy behind.\n- The self-update is more careful. It recovers from an interrupted update or a full disk, never goes back to an older version, and with the boot check turned off it only finishes what was already prepared. The verification of each update is stricter too. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The bundled sqlite3 is now compiled from the official SQLite source and carries no extra libraries. The module and the app read the same databases with a smaller, reproducible and auditable binary that also runs on Android 8.\n- Installing stops when the zip is cut short or the integrity check cannot run, and files written by the module are never writable by other users.\n- The WebUI fits narrow and low screens in every language, works on older WebViews, and can be used with a keyboard or a screen reader. The app now appears in the per-app language settings of Android 13 and later.\n- All 22 languages were reviewed, in the app, the WebUI and the documentation, and the user guide now quotes the labels exactly as the screen shows them.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4227158,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797991809,
+      "version": "v1.21",
+      "versionCode": 121,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
+      "changelog": "\n- The WebUI now has an interface-scale control, so you can adjust the display size (DPI) to taste.\n- The payment-app rows (Google Wallet, Google Pay, Quick Access Wallet) are shown in a neutral tone rather than red: having only one of them is normal (it varies by country), not an error.\n- Status colours now follow a forced light or dark theme correctly.\n- More reliable reads and self-update: RCS data falls back correctly when the database journal is stale, the WebUI update no longer hangs on \"diffing\", and a stuck root command is no longer left running.\n- Internal hardening and documentation tidy-up.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4995345,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797511370,
+      "version": "v1.20",
+      "versionCode": 120,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.20/VDGoogle-WebUI-v1.20.zip",
+      "changelog": "\n- VD Google now covers Google Pay, not just Google Wallet. Google splits payments between the two apps by country, so the Wallet tab shows which payment app is installed (Google Wallet, Google Pay, or both) and reads the per-app payment allowlist verdict Google cached on this device, summarised as whether the device is allowlisted for payments and how many apps were allowed.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4991563,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797431573,
+      "version": "v1.19.2",
+      "versionCode": 1192,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.2/VDGoogle-WebUI-v1.19.2.zip",
+      "changelog": "\n- Fixed: on some root setups the app could wrongly report Google Wallet (and the Gemini-in-Messages components) as not installed, even when they were. It now detects installed apps through the package service, which is reliable across root solutions and matches the WebUI.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4983043,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797398866,
+      "version": "v1.19.1",
+      "versionCode": 1191,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip",
+      "changelog": "\n- The Updates check now works right after a fresh install, without needing a reboot first. The update settings are now prepared when the module installs, instead of only on the next boot.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4983043,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797396167,
+      "version": "v1.19",
+      "versionCode": 119,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip",
+      "changelog": "\n- The attestations list in the WebUI now shows each app's real icon and name, matching the native app.\n- The exported report now carries a one-line verdict (rcsConnected, walletAttested), a schema version, and the surface it came from (app or WebUI), so a tool reads the answer without re-deriving it.\n- More robust reads: concurrent refreshes no longer race the database copy into an empty result, large system files are no longer cut off by a transfer size limit, a stuck root call now times out instead of spinning forever, and on a dual-SIM device the RCS provisioning reads the active data SIM.\n- The Wallet attestation reset writes its result more safely (content validated, written in place, ownership and security context preserved), and the local action log now survives a corrupt entry.\n- Privacy wording reconciled with the self-update. The WebUI and the catalog summary now match the app: reads happen on-device, there is zero telemetry, your readings and the export never leave the device, and the module only fetches its own signed updates.\n- The Updates \"trusted\" profile is no longer a one-tap choice in the WebUI, because it disables update signature verification. It stays available only for a configuration that is already trusted.\n- Interface polish: themed dropdowns, no stale version string without root, the RCS number re-hides when you leave the tab, and the Updates tab is reachable by swipe.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4982972,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797244480,
+      "version": "v1.18.1",
+      "versionCode": 1181,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.18.1/VDGoogle-WebUI-v1.18.1.zip",
+      "changelog": "\n- The WebUI module now updates itself. A new Updates tab checks a signed feed and applies incremental, flashless updates in place, no reflash needed; each update is verified against a bundled key and a downgrade is refused.\n- With this, VD Google is no longer fully offline: the module reaches the network to fetch its own signed updates. Your readings and the exported report still never leave the device, the app still declares no permissions at all, and there is still no telemetry.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4973999,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1797025346,
+      "version": "v1.17",
+      "versionCode": 117,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.17/VDGoogle-WebUI-v1.17.zip",
+      "changelog": "\n- The About screen's \"See also\" now lists every sibling project with a short description of each, in the app and the WebUI.\n- Exporting the report now asks you to confirm first and records the action in the local on-device log, the same as the WebUI.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4832338,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796836447,
+      "version": "v1.16.3",
+      "versionCode": 1163,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.3/VDGoogle-WebUI-v1.16.3.zip",
+      "changelog": "\n- Fixed a regression in 1.16.2 where the app could fail to get root on some setups; root access is restored.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4812702,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1796762358,
+      "version": "v1.16.2",
+      "versionCode": 1162,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip",
+      "changelog": "\n- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4812700,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795971578,
+      "version": "v1.16.1",
+      "versionCode": 1161,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
+      "changelog": "\n- Maintenance release: no functional changes.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4812447,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1795556295,
+      "version": "v1.16",
+      "versionCode": 116,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16/VDGoogle-WebUI-v1.16.zip",
+      "changelog": "\n- VD Google now runs on x86 and x86_64 devices (emulators, ChromeOS, Intel tablets), not only ARM: the bundled sqlite3 ships for all four architectures.\n- The WebUI module now checks every bundled file against a recorded checksum while flashing, and stops the install if the zip was corrupted or truncated.\n\n\n---\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 4812154,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794920622,
+      "version": "v1.15",
+      "versionCode": 115,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.15/VDGoogle-WebUI-v1.15.zip",
+      "changelog": "## VD Google v1.15\n\n- Exporting the report from the WebUI now asks for confirmation first: the file is saved to your Downloads folder and, while it never leaves your device, any app with storage access can read it there. The action log entry is base64-encoded.\n- Indonesian migrated to the standard \"id\" language code across the WebUI and docs.\n\n---\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 2378100,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1794483935,
+      "version": "v1.14",
+      "versionCode": 114,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.14/VDGoogle-WebUI-v1.14.zip",
+      "changelog": "## VD Google v1.14\n\n- The RCS carrier lines (carrier entitlement, presence/UCE, IMS service, configuration version) now explain that a No or 0 there is normal when your RCS runs through Google's own backend instead of your carrier.\n- The WebUI module is now simply named \"VD Google\" in your root manager.\n- Full documentation and a project wiki are now available in 21 languages.\n- The bundled sqlite3 is now fetched from the official Termux packages, for a fully auditable build (every shipped file has a recorded checksum).\n- The installer now checks every bundled binary against its recorded checksum before installing, and stops with a clear message on an unsupported CPU instead of installing the wrong build.\n\n---\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD\n",
+      "size": 2372375,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793804770,
+      "version": "v1.13",
+      "versionCode": 113,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.13/VDGoogle-WebUI-v1.13.zip",
+      "changelog": "- RCS and Google service details now read reliably on more phones; on some devices every value could come up blank before.\n- Swipe left or right to move between tabs.\n- RCS connection status is correct on newer Android and Google Messages (such as Android 17); the RCS-capable contacts count is fixed.\n- The RCS availability, state and feature lines are labeled as cached flags, so a stale value there is not mistaken for the live status.\n- The app and WebUI exports match exactly and now include an optional diagnostics section with no personal data.\n- The Priv8_VD Telegram channel is listed in the contacts and VD Backup appears in \"See also\".\n\nInstall the **APK** as an app, or flash the **WebUI** zip as a KernelSU/Magisk/APatch module.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2103952,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793710910,
+      "version": "v1.12",
+      "versionCode": 112,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.12/VDGoogle-WebUI-v1.12.zip",
+      "changelog": "- On dual-SIM phones, the carrier and RCS details now follow your data SIM, instead of sometimes showing another SIM's. The app and the WebUI now always agree.\n- The WebUI module now works right after you flash it, with no reboot: VD Google mounts nothing, so it is placed live and your root manager can list it and open its WebUI at once.\n- Fixed the module update in your root manager failing with a \"Fetch changelog failed\" error.\n\nTwo editions, both read on-device with no internet:\n- **VDGoogle-v1.12-release.apk** - the app.\n- **VDGoogle-WebUI-v1.12.zip** - flashable WebUI module (KernelSU, Magisk or APatch); open it from your root manager.\n\nAvailable in 22 languages. License: GNU AGPL-3.0-or-later.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2100532,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793556023,
+      "version": "v1.11",
+      "versionCode": 111,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.11/VDGoogle-WebUI-v1.11.zip",
+      "changelog": "- New Gemini section in the RCS tab, with Gemini and Magic Compose status chips at the top: whether Magic Compose is available in Google Messages, whether the on-device AI engine (AICore) is present, and whether Gemini chat (delivered over RCS) works. It lives under RCS because Gemini in Messages rides RCS.\n- The top bar and the About header now show the version on its own line under the name, so a longer version like v1.10.1 no longer wraps or overlaps the title.\n- The bottom tab labels now stay on one line instead of wrapping (DroidGuard, Attestations).\n- The Wallet \"Clear\" button now also drops the saved attestation result, not just its time, so the status reads Unknown instead of a stale No until Google re-checks on its own.\n\nTwo editions, both read on-device with no internet:\n- **VDGoogle-v1.11-release.apk** - the app.\n- **VDGoogle-WebUI-v1.11.zip** - flashable WebUI module (KernelSU, Magisk or APatch); open it from your root manager.\n\nAvailable in 22 languages. License: GNU AGPL-3.0-or-later.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2100091,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1793050063,
+      "version": "v1.10.1",
+      "versionCode": 1101,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.10.1/VDGoogle-WebUI-v1.10.1.zip",
+      "changelog": "Patch release over v1.10.\n\n- The Wallet \"Device attested\" status now reads Unknown, not No, when this device has no saved attestation result, so a device whose Wallet works is never shown as not attested.\n- Fixed the Reload button icon briefly stretching into an oval when tapped.\n\nAlso in 1.10:\n\n- VD Google now speaks Ukrainian, for 22 languages in all.\n- New Reload button in the top bar: it refreshes everything on screen without reopening the app, with a one-second spin so the refresh is clearly visible.\n- New light/dark theme toggle in the top bar.\n- The Wallet \"Device attested\" status and its \"Last checked\" time now come from the same place, so they always match. The status is the last result Google saved on this device, so it can lag the Wallet app until Google re-checks.\n- The RCS tab reads right when RCS is connected: the backend shows green, and signals that do not apply to a Google-provisioned line (UCE, Carrier Services and a couple of cached flags) stay neutral instead of looking like errors.\n\nAssets:\n- `VDGoogle-v1.10.1-release.apk` - the app.\n- `VDGoogle-WebUI-v1.10.1.zip` - the WebUI module; flash it in your root manager, then open it from there.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2094182,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1792081885,
+      "version": "v1.09",
+      "versionCode": 109,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.09/VDGoogle-WebUI-v1.09.zip",
+      "changelog": "- New DroidGuard tab. It shows your device's Play Protect certification: whether Google Play recognizes this device as certified, the same state shown in the Play Store. Read on-device, no internet.\n- The DroidGuard tab also lists the attestations your device has cached for Play Integrity and DroidGuard, with when each one expires.\n\nAssets:\n- `VDGoogle-v1.09-release.apk` - the app.\n- `VDGoogle-WebUI-v1.09.zip` - the WebUI module; flash it in your root manager, then open it from there.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2088459,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791986067,
+      "version": "v1.08.1",
+      "versionCode": 1081,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.08.1/VDGoogle-WebUI-v1.08.1.zip",
+      "changelog": "- The Wallet security-check reset now restores the file's original security context (SELinux type and MCS categories) after it clears the last-checked time, so the file is left exactly as the system labels it.\n\nAssets:\n- `VDGoogle-v1.08.1-release.apk` - the app.\n- `VDGoogle-WebUI-v1.08.1.zip` - the WebUI module; flash it in your root manager, then open it from there.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2084376,
+      "prerelease": false
+    },
+    {
+      "timestamp": 1791983404,
+      "version": "v1.08",
+      "versionCode": 108,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.08/VDGoogle-WebUI-v1.08.zip",
+      "changelog": "- New WebUI edition. Every release now ships two ways to use VD Google: the app (APK) and a flashable WebUI module (ZIP) you open from your root manager (KernelSU, Magisk or APatch). Both read the same RCS, Google Wallet and Play Integrity state on-device, in the same 21 languages, and neither uses the internet.\n\nAssets:\n- `VDGoogle-v1.08-release.apk` - the app.\n- `VDGoogle-WebUI-v1.08.zip` - the WebUI module; flash it in your root manager, then open it from there.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+      "size": 2084311,
+      "prerelease": false
     }
-  ]
+  ],
+  "version": "v1.23",
+  "versionCode": 102300
 }

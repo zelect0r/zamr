@@ -1,0 +1,15 @@
+{
+  "id": "magic_v2ray",
+  "timestamp": 1798675200.0,
+  "versions": [
+    {
+      "timestamp": 1798675200,
+      "version": "v8.1.6",
+      "versionCode": 269,
+      "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip",
+      "changelog": "",
+      "size": 3451,
+      "sha256": "ddf392f3abdb861aadd1dabc922edb96ec375e813bb69ec2d3ce31744569da18"
+    }
+  ]
+}

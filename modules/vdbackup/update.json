@@ -1,0 +1,15 @@
+{
+  "id": "vdbackup",
+  "timestamp": 1798848000.0,
+  "versions": [
+    {
+      "timestamp": 1798848000,
+      "version": "v1.31",
+      "versionCode": 103100,
+      "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-full.zip",
+      "changelog": "",
+      "size": 267997546,
+      "sha256": "13a8cd6182a8ac281d73078a0435b5768fc3b3e0c18ebb7c4afbd2622664b987"
+    }
+  ]
+}

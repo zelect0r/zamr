@@ -1,0 +1,15 @@
+{
+  "id": "CRecordEvolution",
+  "timestamp": 1798329600.0,
+  "versions": [
+    {
+      "timestamp": 1798329600,
+      "version": "1.4.5",
+      "versionCode": 45,
+      "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip",
+      "changelog": "",
+      "size": 3463918,
+      "sha256": "998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318"
+    }
+  ]
+}

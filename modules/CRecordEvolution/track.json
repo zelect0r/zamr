@@ -1,0 +1,23 @@
+{
+  "id": "CRecordEvolution",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/f1owkang/CRecordEvolution.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/f1owkang/CRecordEvolution",
+  "source": "https://github.com/f1owkang/CRecordEvolution",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798329600.0,
+  "versions": 1
+}

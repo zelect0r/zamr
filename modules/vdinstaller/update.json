@@ -1,0 +1,15 @@
+{
+  "id": "vdinstaller",
+  "timestamp": 1798416000.0,
+  "versions": [
+    {
+      "timestamp": 1798416000,
+      "version": "v1.13",
+      "versionCode": 101300,
+      "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip",
+      "changelog": "",
+      "size": 4200449,
+      "sha256": "230ecb2d351f2f40050289de85eaa77552c6edea9c3d6b6cb7bbed10ef071128"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "galaxy_watch_nfc_provide",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/gohj99/galaxy_watch_nfc_provide.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/gohj99/galaxy_watch_nfc_provide",
+  "source": "https://github.com/gohj99/galaxy_watch_nfc_provide",
+  "category": "Utility",
+  "categories": [
+    "Utility",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1797033600.0,
+  "versions": 1
+}

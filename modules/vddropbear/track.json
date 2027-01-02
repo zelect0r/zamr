@@ -1,0 +1,24 @@
+{
+  "id": "vddropbear",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/VD171/VD-dropbear.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VD171/VD-dropbear",
+  "source": "https://github.com/VD171/VD-dropbear",
+  "category": "Network",
+  "categories": [
+    "Network",
+    "Utilities",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798416000.0,
+  "versions": 1
+}

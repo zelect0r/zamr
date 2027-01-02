@@ -1,0 +1,23 @@
+{
+  "id": "AZenith",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/Liliya2727/AZenith.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/Liliya2727/AZenith",
+  "source": "https://github.com/Liliya2727/AZenith",
+  "category": "Performance",
+  "categories": [
+    "Performance",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798416000.0,
+  "versions": 1
+}

@@ -2,10 +2,10 @@
   "id": "fusehide",
   "enable": true,
   "verified": true,
-  "update_to": "https://github.com/XiaoTong6666/FuseHide.git",
+  "update_to": "https://github.com/XiaoTong6666/zygisk_fusehide.git",
   "license": "Apache-2.0",
-  "homepage": "https://github.com/XiaoTong6666/FuseHide",
-  "source": "https://github.com/XiaoTong6666/FuseHide",
+  "homepage": "https://github.com/XiaoTong6666/zygisk_fusehide",
+  "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
   "maxApi": 36,
   "category": "Zygisk",
   "categories": [

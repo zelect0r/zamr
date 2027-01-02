@@ -1,0 +1,23 @@
+{
+  "id": "vdbackup",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/VD171/VD-Backup.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VD171/VD-Backup",
+  "source": "https://github.com/VD171/VD-Backup",
+  "category": "Utilities",
+  "categories": [
+    "Utilities",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798848000.0,
+  "versions": 1
+}

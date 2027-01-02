@@ -1,0 +1,23 @@
+{
+  "id": "COPG-VD",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/VD171/COPG-VD.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VD171/COPG-VD",
+  "source": "https://github.com/VD171/COPG-VD",
+  "support": "https://t.me/Priv8_VD",
+  "category": "Root Hide",
+  "categories": [
+    "Root Hide",
+    "Magisk"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798416000.0,
+  "versions": 1
+}

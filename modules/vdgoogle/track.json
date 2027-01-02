@@ -1,0 +1,23 @@
+{
+  "id": "vdgoogle",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/VD171/VD-Google.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VD171/VD-Google",
+  "source": "https://github.com/VD171/VD-Google",
+  "category": "Utilities",
+  "categories": [
+    "Utilities",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798675200.0,
+  "versions": 1
+}

@@ -1,0 +1,15 @@
+{
+  "id": "vdgoogle",
+  "timestamp": 1798675200.0,
+  "versions": [
+    {
+      "timestamp": 1798675200,
+      "version": "v1.23",
+      "versionCode": 102300,
+      "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip",
+      "changelog": "",
+      "size": 4241615,
+      "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b"
+    }
+  ]
+}

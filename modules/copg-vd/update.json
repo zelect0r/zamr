@@ -1,0 +1,15 @@
+{
+  "id": "COPG-VD",
+  "timestamp": 1798416000.0,
+  "versions": [
+    {
+      "timestamp": 1798416000,
+      "version": "v6.27-vd",
+      "versionCode": 602700,
+      "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip",
+      "changelog": "https://raw.githubusercontent.com/VD171/COPG-VD/main/CHANGELOG.md",
+      "size": 971654,
+      "sha256": "dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "AZenith",
+  "timestamp": 1798416000.0,
+  "versions": [
+    {
+      "timestamp": 1798416000,
+      "version": "5.6.0 (3566-b3eeeb4c-MoonShot)",
+      "versionCode": 3566,
+      "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip",
+      "changelog": "https://raw.githubusercontent.com/Liliya2727/AZenith/main/changelog.md",
+      "size": 11010199,
+      "sha256": "f0ab4d2a3b8f767d170f015427f9f7b3bba31b4df278131229aea05080d806b8"
+    }
+  ]
+}

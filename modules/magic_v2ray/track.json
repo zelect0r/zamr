@@ -1,0 +1,23 @@
+{
+  "id": "magic_v2ray",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/vincentng295/Magic_V2Ray.git",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/vincentng295/Magic_V2Ray",
+  "source": "https://github.com/vincentng295/Magic_V2Ray",
+  "category": "Network",
+  "categories": [
+    "Network",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798675200.0,
+  "versions": 1
+}

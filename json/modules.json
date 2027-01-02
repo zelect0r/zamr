@@ -12590,7 +12590,7 @@
         "Magisk",
         "KernelSU"
       ],
-      "homepage": "https://github.com/XiaoTong6666/FuseHide",
+      "homepage": "https://github.com/XiaoTong6666/zygisk_fusehide",
       "license": "Apache-2.0",
       "verified": true,
       "size": 9307505,
@@ -12610,10 +12610,12 @@
       "track": {
         "type": "GIT",
         "added": 1797103924,
-        "source": "https://github.com/XiaoTong6666/FuseHide",
+        "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": "https://zelect0r.github.io/zamr/modules/fusehide/track.json",
-        "name": "fusehide"
+        "name": "fusehide",
+        "update_to": "https://github.com/XiaoTong6666/zygisk_fusehide.git",
+        "homepage": "https://github.com/XiaoTong6666/zygisk_fusehide"
       },
       "versions": [
         {
@@ -13251,7 +13253,11 @@
       "readme": "https://raw.githubusercontent.com/XiaoTong6666/FuseHide/main/README.md",
       "arch": [
         "arm64-v8a"
-      ]
+      ],
+      "metadata": {
+        "homepage": "https://github.com/XiaoTong6666/zygisk_fusehide",
+        "source": "https://github.com/XiaoTong6666/zygisk_fusehide"
+      }
     },
     {
       "id": "sui",
@@ -39870,6 +39876,538 @@
       "size": 396040,
       "readme": "https://raw.githubusercontent.com/fatalcoder524/TCP_Optimiser_Module/main/README.md",
       "support": "https://github.com/fatalcoder524/TCP_Optimiser_Module/issues"
+    },
+    {
+      "id": "COPG-VD",
+      "name": "COPG-VD",
+      "version": "v6.27-vd",
+      "versionCode": 602700,
+      "author": "fork by VD171",
+      "description": "Spoof your device.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/VD171/COPG-VD",
+        "source": "https://github.com/VD171/COPG-VD",
+        "support": "https://t.me/Priv8_VD"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/VD171/COPG-VD.git",
+        "source": "https://github.com/VD171/COPG-VD",
+        "homepage": "https://github.com/VD171/COPG-VD",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798416000.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Root Hide",
+        "categories": [
+          "Root Hide",
+          "Magisk"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": [],
+        "support": "https://t.me/Priv8_VD"
+      },
+      "versions": [
+        {
+          "timestamp": 1798416000,
+          "version": "v6.27-vd",
+          "versionCode": 602700,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/VD171/COPG-VD/main/CHANGELOG.md",
+          "size": 971654,
+          "sha256": "dcabaf4c7880dfc3535f4dfbd54580bc9fa6cce46db79b0ea1ee9ba47a844e36"
+        }
+      ]
+    },
+    {
+      "id": "vdbackup",
+      "name": "VDBackup",
+      "version": "v1.31",
+      "versionCode": 103100,
+      "author": "VD171",
+      "description": "Full app and data backup & restore.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/VD171/VD-Backup",
+        "source": "https://github.com/VD171/VD-Backup"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/VD171/VD-Backup.git",
+        "source": "https://github.com/VD171/VD-Backup",
+        "homepage": "https://github.com/VD171/VD-Backup",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798848000.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Utilities",
+        "categories": [
+          "Utilities",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798848000,
+          "version": "v1.31",
+          "versionCode": 103100,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-full.zip",
+          "changelog": "",
+          "size": 267997546,
+          "sha256": "13a8cd6182a8ac281d73078a0435b5768fc3b3e0c18ebb7c4afbd2622664b987"
+        }
+      ]
+    },
+    {
+      "id": "vddropbear",
+      "name": "VD Dropbear",
+      "version": "v1.22",
+      "versionCode": 102200,
+      "author": "VD171",
+      "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/VD171/VD-dropbear",
+        "source": "https://github.com/VD171/VD-dropbear"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/VD171/VD-dropbear.git",
+        "source": "https://github.com/VD171/VD-dropbear",
+        "homepage": "https://github.com/VD171/VD-dropbear",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798416000.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Network",
+        "categories": [
+          "Network",
+          "Utilities",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798416000,
+          "version": "v1.22",
+          "versionCode": 102200,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip",
+          "changelog": "",
+          "size": 3132071,
+          "sha256": "d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c"
+        }
+      ]
+    },
+    {
+      "id": "vdinstaller",
+      "name": "VDInstaller",
+      "version": "v1.13",
+      "versionCode": 101300,
+      "author": "VD171",
+      "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/VD171/VD-Installer",
+        "source": "https://github.com/VD171/VD-Installer"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/VD171/VD-Installer.git",
+        "source": "https://github.com/VD171/VD-Installer",
+        "homepage": "https://github.com/VD171/VD-Installer",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798416000.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Utilities",
+        "categories": [
+          "Utilities",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798416000,
+          "version": "v1.13",
+          "versionCode": 101300,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip",
+          "changelog": "",
+          "size": 4200449,
+          "sha256": "230ecb2d351f2f40050289de85eaa77552c6edea9c3d6b6cb7bbed10ef071128"
+        }
+      ]
+    },
+    {
+      "id": "vdgoogle",
+      "name": "VD Google",
+      "version": "v1.23",
+      "versionCode": 102300,
+      "author": "VD171",
+      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/VD171/VD-Google",
+        "source": "https://github.com/VD171/VD-Google"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/VD171/VD-Google.git",
+        "source": "https://github.com/VD171/VD-Google",
+        "homepage": "https://github.com/VD171/VD-Google",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798675200.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Utilities",
+        "categories": [
+          "Utilities",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798675200,
+          "version": "v1.23",
+          "versionCode": 102300,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip",
+          "changelog": "",
+          "size": 4241615,
+          "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b"
+        }
+      ]
+    },
+    {
+      "id": "deadhand",
+      "name": "deadhand (panic wipe)",
+      "version": "v0.3.5",
+      "versionCode": 8,
+      "author": "VD171 (fork of nedorazrab0/abootloop)",
+      "description": "[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/VD171/deadhand",
+        "source": "https://github.com/VD171/deadhand"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/VD171/deadhand.git",
+        "source": "https://github.com/VD171/deadhand",
+        "homepage": "https://github.com/VD171/deadhand",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798502400.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Security",
+        "categories": [
+          "Security",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798502400,
+          "version": "v0.3.5",
+          "versionCode": 8,
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.5/deadhand-v0.3.5.zip",
+          "changelog": "https://raw.githubusercontent.com/VD171/deadhand/main/CHANGELOG.md",
+          "size": 108723,
+          "sha256": "0a39f3193885f4d3c213f05e6221ed1b22368cfb6de99060ae1f3f3e2c8c0a27"
+        }
+      ]
+    },
+    {
+      "id": "AZenith",
+      "name": "AZenith火",
+      "version": "5.6.0 (3566-b3eeeb4c-MoonShot)",
+      "versionCode": 3566,
+      "author": "ArchHaven Developers",
+      "description": "One, Two, Three! AZenith has arrived!",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/Liliya2727/AZenith",
+        "source": "https://github.com/Liliya2727/AZenith"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/Liliya2727/AZenith.git",
+        "source": "https://github.com/Liliya2727/AZenith",
+        "homepage": "https://github.com/Liliya2727/AZenith",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798416000.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Performance",
+        "categories": [
+          "Performance",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798416000,
+          "version": "5.6.0 (3566-b3eeeb4c-MoonShot)",
+          "versionCode": 3566,
+          "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip",
+          "changelog": "https://raw.githubusercontent.com/Liliya2727/AZenith/main/changelog.md",
+          "size": 11010199,
+          "sha256": "f0ab4d2a3b8f767d170f015427f9f7b3bba31b4df278131229aea05080d806b8"
+        }
+      ]
+    },
+    {
+      "id": "CRecordEvolution",
+      "name": "CRecord Evolution",
+      "version": "1.4.5",
+      "versionCode": 45,
+      "author": "f1owkang、hcnk3HrzQe",
+      "description": "电池健康与容量实时写入模块描述｜Battery health & capacity live in the module description",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/f1owkang/CRecordEvolution",
+        "source": "https://github.com/f1owkang/CRecordEvolution"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/f1owkang/CRecordEvolution.git",
+        "source": "https://github.com/f1owkang/CRecordEvolution",
+        "homepage": "https://github.com/f1owkang/CRecordEvolution",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798329600.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Utility",
+        "categories": [
+          "Utility",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798329600,
+          "version": "1.4.5",
+          "versionCode": 45,
+          "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip",
+          "changelog": "",
+          "size": 3463918,
+          "sha256": "998b077119ebf86afa3cb6d2bf4a1546305bcd29c770a742f13d76f1393bf318"
+        }
+      ]
+    },
+    {
+      "id": "magic_v2ray",
+      "name": "Magic V2Ray",
+      "version": "v8.1.6",
+      "versionCode": 269,
+      "author": "HuskyDG @vincentng295",
+      "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+      "metadata": {
+        "license": "GPL-3.0",
+        "homepage": "https://github.com/vincentng295/Magic_V2Ray",
+        "source": "https://github.com/vincentng295/Magic_V2Ray"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/vincentng295/Magic_V2Ray.git",
+        "source": "https://github.com/vincentng295/Magic_V2Ray",
+        "homepage": "https://github.com/vincentng295/Magic_V2Ray",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1798675200.0,
+        "license": "GPL-3.0",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Network",
+        "categories": [
+          "Network",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1798675200,
+          "version": "v8.1.6",
+          "versionCode": 269,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip",
+          "changelog": "",
+          "size": 3451,
+          "sha256": "ddf392f3abdb861aadd1dabc922edb96ec375e813bb69ec2d3ce31744569da18"
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch_nfc_provide",
+      "name": "Galaxy Watch NFC Provide",
+      "version": "1.0.9",
+      "versionCode": 109,
+      "author": "gohj99",
+      "description": "Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.",
+      "metadata": {
+        "license": "Unknown",
+        "homepage": "https://github.com/gohj99/galaxy_watch_nfc_provide",
+        "source": "https://github.com/gohj99/galaxy_watch_nfc_provide"
+      },
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798880579.0,
+        "enable": true,
+        "options": {
+          "github": {
+            "source": "releases"
+          }
+        },
+        "update_to": "https://github.com/gohj99/galaxy_watch_nfc_provide.git",
+        "source": "https://github.com/gohj99/galaxy_watch_nfc_provide",
+        "homepage": "https://github.com/gohj99/galaxy_watch_nfc_provide",
+        "verified": false,
+        "antifeatures": [],
+        "last_update": 1797033600.0,
+        "license": "Unknown",
+        "max_num": 3,
+        "maxApi": null,
+        "minApi": null,
+        "category": "Utility",
+        "categories": [
+          "Utility",
+          "Magisk",
+          "KernelSU"
+        ],
+        "arch": [],
+        "devices": [],
+        "require": []
+      },
+      "versions": [
+        {
+          "timestamp": 1797033600,
+          "version": "1.0.9",
+          "versionCode": 109,
+          "zipUrl": "https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip",
+          "changelog": "",
+          "size": 27351,
+          "sha256": "4574050e9d865567a13d156886b1774cf8ec5506e61d581adc3c33cc191400ef"
+        }
+      ]
     }
   ]
 }

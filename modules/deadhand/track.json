@@ -1,0 +1,23 @@
+{
+  "id": "deadhand",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/VD171/deadhand.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VD171/deadhand",
+  "source": "https://github.com/VD171/deadhand",
+  "category": "Security",
+  "categories": [
+    "Security",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798502400.0,
+  "versions": 1
+}

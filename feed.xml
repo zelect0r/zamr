@@ -5,7 +5,14 @@
     <link>https://zelect0r.github.io/zamr/</link>
     <description>Android root modules for APatch, KernelSU and Magisk • Available in MMRL</description>
     <atom:link href="https://zelect0r.github.io/zamr/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 02 Jan 2027 08:22:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:04:35 +0000</lastBuildDate>
+    <item>
+      <title>VDBackup v1.31</title>
+      <link>https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-full.zip</link>
+      <description>Full app and data backup &amp; restore.</description>
+      <guid isPermaLink="false">vdbackup-v1.31</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>S23 Ultra Tweaks v1.8.41</title>
       <link>https://github.com/dtechterminal/s23-ultra-tweaks/releases/download/test-test-228-pkgcache/s23-ultra-tweaks-v1.8.41-test-228-pkgcache-test.zip</link>
@@ -126,6 +133,20 @@
       <pubDate>Thu, 31 Dec 2026 01:35:05 +0000</pubDate>
     </item>
     <item>
+      <title>VD Google v1.23</title>
+      <link>https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip</link>
+      <description>Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.</description>
+      <guid isPermaLink="false">vdgoogle-v1.23</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Magic V2Ray v8.1.6</title>
+      <link>https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip</link>
+      <description>Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.</description>
+      <guid isPermaLink="false">magic_v2ray-v8.1.6</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Big Brother v0.8.2</title>
       <link>https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip</link>
       <description>Records app access to private data and shows you what apps look at behind your back</description>
@@ -217,6 +238,13 @@
       <pubDate>Tue, 29 Dec 2026 05:48:05 +0000</pubDate>
     </item>
     <item>
+      <title>deadhand (panic wipe) v0.3.5</title>
+      <link>https://github.com/VD171/deadhand/releases/download/v0.3.5/deadhand-v0.3.5.zip</link>
+      <description>[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.</description>
+      <guid isPermaLink="false">deadhand-v0.3.5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Magisk SwapSpace 3.0</title>
       <link>https://github.com/chkndrp/magisk-swapspace/releases/download/3.0/magisk-swapspace-3.0.zip</link>
       <description>Create a persistent swap space on android (use action, or magiskswap in terminal)</description>
@@ -273,6 +301,34 @@
       <pubDate>Mon, 28 Dec 2026 09:02:19 +0000</pubDate>
     </item>
     <item>
+      <title>COPG-VD v6.27-vd</title>
+      <link>https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip</link>
+      <description>Spoof your device.</description>
+      <guid isPermaLink="false">COPG-VD-v6.27-vd</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VD Dropbear v1.22</title>
+      <link>https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip</link>
+      <description>Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.</description>
+      <guid isPermaLink="false">vddropbear-v1.22</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VDInstaller v1.13</title>
+      <link>https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip</link>
+      <description>Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.</description>
+      <guid isPermaLink="false">vdinstaller-v1.13</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AZenith火 5.6.0 (3566-b3eeeb4c-MoonShot)</title>
+      <link>https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip</link>
+      <description>One, Two, Three! AZenith has arrived!</description>
+      <guid isPermaLink="false">AZenith-5.6.0 (3566-b3eeeb4c-MoonShot)</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ruby Ultra Tune v3.4.0</title>
       <link>https://github.com/official-Arvind/ruby-ultra-tune/releases/download/v3.4.0/ruby-ultra-tune-v3.4.0.zip</link>
       <description>100% clean, zero-trade-off 120Hz smoothness, multitasking &amp; battery engine: Universal Zero-Floor Guard across Battery/Balanced/Snappy (500/650/385 MHz idle, never forces max clocks), cgroup v2 Cached Apps Freezer + 48 cached slots (instant resume at 0% idle CPU, zero aggressive a</description>
@@ -292,6 +348,13 @@
       <description>48mm (2x) lossless zoom, rear camera suite (1 VI/1 VII Zunda SR, OIS curves, 1 VII Auto-HDR, CAC23, Demosaic36, highlight-safe LTM/Marble HDR, MFNR/Night/ISP/video), opt-in native 4K display, wired Hi-Fi audio, and UFS/CPU/network/security tweaks for Xperia 1 V (stock Android 15 </description>
       <guid isPermaLink="false">x1v-inf-core-v0.5.21</guid>
       <pubDate>Sun, 27 Dec 2026 09:18:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>CRecord Evolution 1.4.5</title>
+      <link>https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.5/CRecordEvolution-45-1.4.5.zip</link>
+      <description>电池健康与容量实时写入模块描述｜Battery health &amp; capacity live in the module description</description>
+      <guid isPermaLink="false">CRecordEvolution-1.4.5</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Magic Mount-rs v4.3.1</title>
@@ -670,6 +733,13 @@
       <description>Blocks adb,dev options,OEM unlock at boot</description>
       <guid isPermaLink="false">adbdisabler-1.1.4</guid>
       <pubDate>Sat, 12 Dec 2026 03:33:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Galaxy Watch NFC Provide 1.0.9</title>
+      <link>https://github.com/gohj99/galaxy_watch_nfc_provide/releases/download/v1.0.9/galaxy_watch_nfc_provide-v1.0.9.zip</link>
+      <description>Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.</description>
+      <guid isPermaLink="false">galaxy_watch_nfc_provide-1.0.9</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>LMK Controller v1.5.0</title>

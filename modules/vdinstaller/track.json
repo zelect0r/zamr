@@ -1,0 +1,23 @@
+{
+  "id": "vdinstaller",
+  "enable": true,
+  "verified": false,
+  "update_to": "https://github.com/VD171/VD-Installer.git",
+  "license": "Unknown",
+  "homepage": "https://github.com/VD171/VD-Installer",
+  "source": "https://github.com/VD171/VD-Installer",
+  "category": "Utilities",
+  "categories": [
+    "Utilities",
+    "Magisk",
+    "KernelSU"
+  ],
+  "options": {
+    "github": {
+      "source": "releases"
+    }
+  },
+  "added": 1798880579,
+  "last_update": 1798416000.0,
+  "versions": 1
+}

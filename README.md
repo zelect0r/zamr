@@ -104,7 +104,7 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 | --- | --- |
 | Modules published | 212 |
 | Modules with tracked downloads | 209 |
-| Total downloads (latest releases) | 3,984,298 |
+| Total downloads (latest releases) | 3,984,741 |
 | Total views (cumulative since 28 Dec 2026) | 134 |
 | VirusTotal clean / flagged | 211 / 1 (0 pending) |
 <!-- STATS:END -->

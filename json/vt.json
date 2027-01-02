@@ -1,5 +1,5 @@
 {
-  "updated": 1798885684,
+  "updated": 1798892293,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -266,20 +266,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2otaGMvenlnaXNrLWRldGFjaC9yZWxlYXNlcy9kb3dubG9hZC92MS4yNC4wL3p5Z2lzay1kZXRhY2gtdjEuMjQuMC56aXA",
       "scanned_at": 1798419913,
       "checked_at": 1798793070
-    },
-    "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvWnlnaXNrTmV4dC9yZWxlYXNlcy9kb3dubG9hZC92MS41LjMvWnlnaXNrLU5leHQtMS41LjMtODgwLTIyYTFiZjUtcmVsZWFzZS56aXA",
-      "scanned_at": 1798419928,
-      "checked_at": 1798793085
     },
     "https://github.com/Drsexo/Frosty/releases/download/4.7/Frosty-4.7.zip": {
       "status": "clean",
@@ -798,20 +784,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRsYWIuY29tL2FwaS92NC9wcm9qZWN0cy84NzczOTUxMi9wYWNrYWdlcy9nZW5lcmljL0Fsd2F5c1N0cm9uZy92MS4wLjcvQWx3YXlzU3Ryb25nLXYxLjAuNy1ub3BpZi56aXA",
       "scanned_at": 1798549967,
       "checked_at": 1798829469
-    },
-    "https://github.com/XiaoTong6666/Sui/releases/download/nightly/Sui-v13.5.4.3_621-e79cb0c-release.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni9TdWkvcmVsZWFzZXMvZG93bmxvYWQvbmlnaHRseS9TdWktdjEzLjUuNC4zXzYyMS1lNzljYjBjLXJlbGVhc2Uuemlw",
-      "scanned_at": 1798549999,
-      "checked_at": 1798829531
     },
     "https://github.com/kanaodnd/Stellar-Tweaks/releases/download/23.0/Stellar-V23.0-release-Ataraxia-181226.zip": {
       "status": "clean",
@@ -2968,6 +2940,34 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL2R0ZWNodGVybWluYWwvczIzLXVsdHJhLXR3ZWFrcy9yZWxlYXNlcy9kb3dubG9hZC92MS44LjQyL3MyMy11bHRyYS10d2Vha3MtdjEuOC40Mi56aXA",
       "scanned_at": 1798883790,
       "checked_at": 1798885777
+    },
+    "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-913/Zygisk-Next-1.5.4-913-8337c42-release.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0RyLVRTTkcvWnlnaXNrTmV4dC9yZWxlYXNlcy9kb3dubG9hZC9jaS05MTMvWnlnaXNrLU5leHQtMS41LjQtOTEzLTgzMzdjNDItcmVsZWFzZS56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798892293
+    },
+    "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v621-e79cb0c/Sui-v13.5.4.3_621-e79cb0c-release.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni96eWdpc2stc3VpL3JlbGVhc2VzL2Rvd25sb2FkL3Y2MjEtZTc5Y2IwYy9TdWktdjEzLjUuNC4zXzYyMS1lNzljYjBjLXJlbGVhc2Uuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798892309
     }
   }
 }

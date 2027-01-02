@@ -1,5 +1,5 @@
 {
-  "updated": 1798900694,
+  "updated": 1798901707,
   "results": {
     "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip": {
       "status": "clean",
@@ -2493,20 +2493,6 @@
       "scanned_at": 1798699851,
       "checked_at": 1798792824
     },
-    "https://github.com/LSPosed/LSPosed/releases/download/ci-7998/LSPosed-v2.2.3-7998-release-log.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS03OTk4L0xTUG9zZWQtdjIuMi4zLTc5OTgtcmVsZWFzZS1sb2cuemlw",
-      "scanned_at": 1798700173,
-      "checked_at": 1798793636
-    },
     "https://github.com/MeowDump/MeowZygisk/releases/download/v6/v6-MeowZygisk.zip": {
       "status": "clean",
       "stats": {
@@ -2843,20 +2829,6 @@
       "scanned_at": 1798880832,
       "checked_at": 1798883247
     },
-    "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.0/rkp-mfr-auto-v0.5.0.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 60,
-        "undetected": 33,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hamlwL1JLUC1NZnItQXV0by1NYXRjaC9yZWxlYXNlcy9kb3dubG9hZC92MC41LjAvcmtwLW1mci1hdXRvLXYwLjUuMC56aXA",
-      "scanned_at": 1798883696,
-      "checked_at": 1798885685
-    },
     "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v250-ebe569a/FuseHide-1.250_250-ebe569a-release.zip": {
       "status": "clean",
       "stats": {
@@ -2870,20 +2842,6 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni96eWdpc2tfZnVzZWhpZGUvcmVsZWFzZXMvZG93bmxvYWQvdjI1MC1lYmU1NjlhL0Z1c2VIaWRlLTEuMjUwXzI1MC1lYmU1NjlhLXJlbGVhc2Uuemlw",
       "scanned_at": 1798883711,
       "checked_at": 1798885700
-    },
-    "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.2.8/NetProxy_v9.2.8_1356_android_arm64.zip": {
-      "status": "clean",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 59,
-        "undetected": 34,
-        "timeout": 0,
-        "total": 93
-      },
-      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMi44L05ldFByb3h5X3Y5LjIuOF8xMzU2X2FuZHJvaWRfYXJtNjQuemlw",
-      "scanned_at": 1798883727,
-      "checked_at": 1798885715
     },
     "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.52/magicnet_installer.zip": {
       "status": "clean",
@@ -2968,6 +2926,48 @@
       "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL1hpYW9Ub25nNjY2Ni96eWdpc2stc3VpL3JlbGVhc2VzL2Rvd25sb2FkL3Y2MjEtZTc5Y2IwYy9TdWktdjEzLjUuNC4zXzYyMS1lNzljYjBjLXJlbGVhc2Uuemlw",
       "scanned_at": 1798892308,
       "checked_at": 1798900709
+    },
+    "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.5.1-canary-244/rkp-mfr-auto-canary-v0.5.1-e019dd0.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05hamlwL1JLUC1NZnItQXV0by1NYXRjaC9yZWxlYXNlcy9kb3dubG9hZC92MC41LjEtY2FuYXJ5LTI0NC9ya3AtbWZyLWF1dG8tY2FuYXJ5LXYwLjUuMS1lMDE5ZGQwLnppcA",
+      "scanned_at": 0,
+      "checked_at": 1798901707
+    },
+    "https://github.com/LSPosed/LSPosed/releases/download/ci-8013/LSPosed-v2.2.3-8013-release-log.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL0xTUG9zZWQvTFNQb3NlZC9yZWxlYXNlcy9kb3dubG9hZC9jaS04MDEzL0xTUG9zZWQtdjIuMi4zLTgwMTMtcmVsZWFzZS1sb2cuemlw",
+      "scanned_at": 0,
+      "checked_at": 1798901723
+    },
+    "https://github.com/NetProxy-Project/NetProxy/releases/download/v9.3.1/NetProxy_v9.3.1_1365_android_arm64_lite.zip": {
+      "status": "pending",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 0,
+        "timeout": 0,
+        "total": 0
+      },
+      "url": "https://www.virustotal.com/gui/url/aHR0cHM6Ly9naXRodWIuY29tL05ldFByb3h5LVByb2plY3QvTmV0UHJveHkvcmVsZWFzZXMvZG93bmxvYWQvdjkuMy4xL05ldFByb3h5X3Y5LjMuMV8xMzY1X2FuZHJvaWRfYXJtNjRfbGl0ZS56aXA",
+      "scanned_at": 0,
+      "checked_at": 1798901739
     }
   }
 }

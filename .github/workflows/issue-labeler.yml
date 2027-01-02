@@ -14,36 +14,38 @@ concurrency:
 jobs:
   label:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-
       - name: Apply labels by content
         env:
           GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           TITLE: ${{ github.event.issue.title }}
           BODY: ${{ github.event.issue.body }}
         run: |
           python3 - <<'PY'
           import os
+          import re
           import subprocess
-
-          def add_label(label):
-              subprocess.run(
-                  ["gh", "issue", "edit", os.environ["ISSUE_NUMBER"], "--add-label", label],
-                  check=False,
-              )
 
           text = (os.environ.get("TITLE", "") + " " + os.environ.get("BODY", "")).lower()
           rules = [
-              ("bug", "bug"),
-              ("module", "module request"),
-              ("landing page", "landing page"),
-              ("badge", "badges"),
-              ("workflow", "workflows"),
-              ("readme", "readme"),
+              (r"\bbugs?\b", "bug"),
+              (r"\bmodules?\b", "module request"),
+              (r"\blanding page\b", "landing page"),
+              (r"\bbadges?\b", "badges"),
+              (r"\bworkflows?\b", "workflows"),
+              (r"\breadme\b", "readme"),
           ]
-          for token, label in rules:
-              if token in text:
-                  add_label(label)
+          labels = [label for pattern, label in rules if re.search(pattern, text)]
+          if labels:
+              subprocess.run(
+                  [
+                      "gh", "issue", "edit", os.environ["ISSUE_NUMBER"],
+                      "--repo", os.environ["GITHUB_REPOSITORY"],
+                      "--add-label", ",".join(labels),
+                  ],
+                  check=False,
+              )
           PY

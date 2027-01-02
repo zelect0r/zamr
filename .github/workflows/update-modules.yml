@@ -25,6 +25,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     outputs:
       index_changed: ${{ steps.commit.outputs.index_changed }}
     steps:
@@ -37,6 +38,11 @@ jobs:
       - name: Install MMRL-Util
         run: pip install --disable-pip-version-check mmrl-util==2.15.24
 
+      - name: Disable unchanged tracks for sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python .github/prepare_sync.py --root "$GITHUB_WORKSPACE" --state /tmp/zamr-sync-disabled.json
+
       - name: Fetch releases and rebuild the MMRL index
         env:
           # MMRL-Util versions use both names internally for GitHub release
@@ -48,8 +54,14 @@ jobs:
           # to refresh update.json with the current version/versionCode. The
           # release ZIPs are not committed (several exceed GitHub's 100 MB
           # per-file limit), so they exist only transiently during this step.
-          # Run in parallel (default) instead of --single to reduce runtime.
+          # prepare_sync.py disabled tracks whose release asset is unchanged;
+          # always restore them before validating the published index.
+          set +e
           mmrl-util sync --size 400
+          sync_rc=$?
+          set -e
+          python .github/prepare_sync.py --restore --state /tmp/zamr-sync-disabled.json
+          if [ "$sync_rc" -ne 0 ]; then exit "$sync_rc"; fi
 
           # NOTE: we intentionally do NOT run `mmrl-util index` anymore. It
           # rebuilds json/modules.json from scratch but SKIPS every module whose
@@ -125,114 +137,44 @@ jobs:
           # Assert that MMRL will install the current artifact for every module
           # and that the published index and each per-module update.json agree
           # on the newest version (version string, URL, sha256, version code).
-          # Report the exact difference instead of failing silently, so a bad
-          # module is identifiable in the log.
-          failed=0
-          for update_file in modules/*/update.json; do
-            module_id="$(jq -r '.id' "$update_file")"
-            uver="$(jq -r '.versions[0].version // ""' "$update_file")"
-            uzip="$(jq -r '.versions[0].zipUrl // ""' "$update_file")"
-            usha="$(jq -r '.versions[0].sha256 // ""' "$update_file")"
-            uvc="$(jq -r '.versions[0].versionCode // ""' "$update_file")"
-            row="$(jq -c --arg id "$module_id" \
-              '[.modules[] | select(.id == $id)][0] | {
-                 ver: .versions[0].version // "",
-                 zip: .versions[0].zipUrl // "",
-                 sha: .versions[0].sha256 // "",
-                 vc: .versions[0].versionCode // ""
-               }' json/modules.json)"
-            if [ -z "$row" ] || [ "$row" = "null" ]; then
-              echo "::error::Module $module_id is missing from json/modules.json"
-              failed=1
-              continue
-            fi
-            mver="$(jq -r '.ver' <<< "$row")"
-            mzip="$(jq -r '.zip' <<< "$row")"
-            msha="$(jq -r '.sha' <<< "$row")"
-            mvc="$(jq -r '.vc' <<< "$row")"
-            if [ "$uver" != "$mver" ] || [ "$uzip" != "$mzip" ] || \
-               [ "$usha" != "$msha" ] || [ "$uvc" != "$mvc" ]; then
-              echo "::error::Module $module_id out of sync with json/modules.json:"
-              echo "::error::  update.json: version=$uver zip=$uzip sha256=$usha versionCode=$uvc"
-              echo "::error::  modules.json: version=$mver zip=$mzip sha256=$msha versionCode=$mvc"
-              failed=1
-            fi
-          done
-          exit "$failed"
+          python3 .github/verify_index_sync.py --root "$GITHUB_WORKSPACE"
 
       - name: Verify published download links resolve
         # MMRL installs versions[0], if that upstream link is dead (repository
         # moved or release deleted), the module cannot be installed at all and
         # no other assertion in this workflow would notice. Fail before the
         # commit so a broken index never reaches GitHub Pages.
-        shell: bash
-        run: |
-          # Capture the list first: inside `bash -e` a failing jq must fail
-          # this step, otherwise a broken index would silently verify nothing.
-          entries=$(jq -r '.modules[] | [.id, .versions[0].zipUrl] | @tsv' json/modules.json)
-          if [ -z "$entries" ]; then
-            echo "::error::json/modules.json contains no modules to verify"
-            exit 1
-          fi
-          failed=0
-          while IFS=$'\t' read -r id url; do
-            code="000"
-            code=$(curl -sSIL -o /dev/null -w '%{http_code}' \
-              --retry 3 --retry-delay 5 --connect-timeout 15 --max-time 90 \
-              "$url") || code="000"
-            case "$code" in
-              200|206) echo "$id: HTTP $code" ;;
-              *)
-                echo "::error::Module $id: download link not reachable (HTTP $code): $url"
-                failed=1
-                ;;
-            esac
-          done <<< "$entries"
-          exit "$failed"
+        run: python .github/check_links.py --root "$GITHUB_WORKSPACE" --workers 16
 
-      - name: Sign module index
+      - name: Sign and verify module index
         # Signs json/modules.json with the feed private key so the ZAMR app
-        # can verify the index before trusting it. The signature is committed
-        # next to the index (json/modules.sig, base64 of the raw signature).
+        # can verify the index before trusting it. Decrypts the keystore once,
+        # updates keys/feed-public.pem if needed, and verifies the committed
+        # signature against json/modules.json.
         env:
           FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
           FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
           FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
         run: |
+          trap 'rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/feed-public.pem /tmp/modules.sig /tmp/verify.sig' EXIT
           printf '%s' "$FEED_KEYSTORE_B64" | base64 -d > /tmp/feed.jks
           openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
             -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
           openssl dgst -sha256 -sign /tmp/feed-key.pem -out /tmp/modules.sig json/modules.json
           base64 -w0 /tmp/modules.sig > json/modules.sig
-          rm -f /tmp/feed-key.pem
-
-      - name: Verify module index signature
-        # Extracts the matching public key (committed under keys/ so anyone can
-        # verify the index) and checks the committed signature. Fails the
-        # build if the signature does not match the index content.
-        env:
-          FEED_KEYSTORE_B64: ${{ secrets.ZAMR_FEED_KEYSTORE_B64 }}
-          FEED_KEYSTORE_PASSWORD: ${{ secrets.ZAMR_FEED_KEYSTORE_PASSWORD }}
-          FEED_KEY_ALIAS: ${{ secrets.ZAMR_FEED_KEY_ALIAS }}
-        run: |
           # The keystore may contain only the private key (no certificate), so
-          # derive the public key from the private key instead of extracting a
-          # certificate. The signature step above already proved the private
-          # key is readable; this yields the matching public key reliably.
-          openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
-            -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
+          # derive the public key from the private key directly.
           openssl pkey -in /tmp/feed-key.pem -pubout -out /tmp/feed-public.pem
           mkdir -p keys
           if [ ! -f keys/feed-public.pem ] || ! cmp -s /tmp/feed-public.pem keys/feed-public.pem; then
             cp /tmp/feed-public.pem keys/feed-public.pem
           fi
-          base64 -d json/modules.sig > /tmp/modules.sig
+          base64 -d json/modules.sig > /tmp/verify.sig
           if ! openssl dgst -sha256 -verify keys/feed-public.pem \
-               -signature /tmp/modules.sig json/modules.json > /dev/null 2>&1; then
+               -signature /tmp/verify.sig json/modules.json > /dev/null 2>&1; then
             echo "::error::Module index signature does not match json/modules.json"
             exit 1
           fi
-          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/feed-public.pem /tmp/modules.sig
 
       - name: Commit updated modules
         id: commit
@@ -243,7 +185,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add json/modules.json json/modules.sig keys modules .github/update_urls.py
+          git add json/modules.json json/modules.sig keys modules
           git commit -m "Update module releases"
 
           # Several runs can finish around the same time (schedule/manual).

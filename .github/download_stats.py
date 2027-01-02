@@ -20,6 +20,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -27,7 +28,23 @@ API = "https://api.github.com"
 
 
 def gh_api(path, token):
-    """Return parsed JSON from the GitHub REST API (gh CLI preferred)."""
+    """Return parsed JSON from the GitHub REST API (direct HTTP, gh fallback)."""
+    req = urllib.request.Request(f"{API}/{path}", headers={
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "zamr-download-stats",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode())
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        if e.code in (403, 429):
+            time.sleep(2)
+            raise
+        if not shutil_which("gh"):
+            raise
     if shutil_which("gh"):
         p = subprocess.run(
             ["gh", "api", "--jq", ".", path],
@@ -37,27 +54,11 @@ def gh_api(path, token):
         )
         if p.returncode == 0:
             return json.loads(p.stdout or "null")
-        # gh exits 1 for 404; try to get the status
         err = p.stderr.strip()
         if "404" in err:
             return None
         raise RuntimeError(f"gh api failed for {path}: {err}")
-    # Fallback: direct HTTP
-    req = urllib.request.Request(f"{API}/{path}", headers={
-        "Authorization": f"Bearer {token}",
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "zamr-download-stats",
-    })
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            return json.loads(resp.read().decode())
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return None
-        if e.code in (403, 429):
-            time.sleep(60)
-            raise
-        raise
+    return None
 
 
 def shutil_which(name):
@@ -97,14 +98,16 @@ def release_downloads(repo, tag, token):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=Path(__file__).resolve().parent.parent)
+    parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
     root = Path(args.root)
 
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     index = json.loads((root / "json/modules.json").read_text())
 
-    results = {}
-    errors = []
+    # Map each module to its (repo, tag); deduplicate API calls for modules
+    # sharing a release and fetch them concurrently.
+    targets = {}
     for mod in index.get("modules", []):
         mid = mod.get("id")
         if not mid:
@@ -119,27 +122,37 @@ def main():
         if not source:
             source = mod.get("homepage") or (mod.get("track") or {}).get("source")
         repo = extract_repo(source)
-        if not repo:
-            continue  # GitLab or other non-GitHub host
         versions = mod.get("versions") or []
-        if not versions:
-            continue
+        if not repo or not versions:
+            continue  # GitLab or other non-GitHub host / no versions
         tag = release_tag_from_zip(versions[0].get("zipUrl") or "")
+        targets[mid] = (repo, tag)
+
+    def fetch_key(key):
+        repo, tag = key
         try:
             count = release_downloads(repo, tag, token)
-        except Exception as e:
-            errors.append(f"{mid}: {e}")
-            continue
+        except Exception:
+            count = None
         if count is None:
             # No release found at that tag/latest -> try latest as fallback
             try:
                 count = release_downloads(repo, None, token)
-            except Exception as e:
-                errors.append(f"{mid}: {e}")
-                continue
-        if count is not None:
-            results[mid] = count
-        time.sleep(0.4)
+            except Exception:
+                count = None
+        return key, count
+
+    unique_keys = list(dict.fromkeys(targets.values()))
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        counts = dict(pool.map(fetch_key, unique_keys))
+
+    results = {}
+    errors = []
+    for mid, key in targets.items():
+        if counts.get(key) is not None:
+            results[mid] = counts[key]
+        else:
+            errors.append(f"{mid}: release not found for {key[0]} ({key[1] or 'latest'})")
 
     out = {"updated": int(time.time()), "downloads": results}
     out["total_downloads"] = sum(results.values())

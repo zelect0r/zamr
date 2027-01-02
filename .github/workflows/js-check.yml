@@ -5,6 +5,13 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "sw.js"
+      - ".github/workflows/js-check.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "sw.js"
       - ".github/workflows/js-check.yml"
   workflow_dispatch:
 
@@ -12,12 +19,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: js-check
+  group: js-check-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -25,14 +33,34 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Extract and syntax-check inline script
+      - name: Extract and syntax-check inline scripts and service worker
         run: |
           python3 - <<'PY'
-          import re, pathlib
-          html = pathlib.Path("index.html").read_text()
-          m = re.search(r"<script>(.*?)</script>", html, re.S)
-          if not m:
-              raise SystemExit("no <script> block found in index.html")
-          pathlib.Path("/tmp/app.js").write_text(m.group(1))
+          import json
+          import pathlib
+          import re
+          import subprocess
+          import sys
+
+          html = pathlib.Path("index.html").read_text(encoding="utf-8")
+          blocks = re.findall(r"<script\b([^>]*)>(.*?)</script>", html, re.S | re.I)
+          if not blocks:
+              raise SystemExit("no <script> blocks found in index.html")
+          js_checked = 0
+          for i, (attrs, body) in enumerate(blocks):
+              if "application/ld+json" in attrs.lower():
+                  json.loads(body)
+                  continue
+              if re.search(r"\bsrc\s*=", attrs, re.I):
+                  continue
+              out = pathlib.Path(f"/tmp/app_{i}.js")
+              out.write_text(body, encoding="utf-8")
+              proc = subprocess.run(["node", "--check", str(out)], check=False)
+              if proc.returncode != 0:
+                  sys.exit(proc.returncode)
+              js_checked += 1
+          if js_checked == 0:
+              raise SystemExit("no inline JS <script> block found in index.html")
+          print(f"checked {js_checked} inline JS block(s) in index.html")
           PY
-          node --check /tmp/app.js
+          node --check sw.js

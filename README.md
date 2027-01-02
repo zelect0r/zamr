@@ -99,15 +99,17 @@ Do not enter `repo.json` or `json/modules.json`. MMRL loads the module index fro
 
 ## Statistics
 
+<!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Modules published | 204 |
-| Modules with tracked downloads | 201 |
-| Total downloads (latest releases) | 3,831,075 |
-| Total views (cumulative since 28 Dec 2026) | 109 |
-| VirusTotal clean / flagged | 195 / 1 (8 pending) |
+| Modules published | 212 |
+| Modules with tracked downloads | 209 |
+| Total downloads (latest releases) | 3,984,298 |
+| Total views (cumulative since 28 Dec 2026) | 134 |
+| VirusTotal clean / flagged | 211 / 1 (0 pending) |
+<!-- STATS:END -->
 
-Download counts reflect GitHub-hosted modules only; GitLab-hosted modules (AlwaysStrong variants) do not expose public download counters. Live values are always in the badges above; this table is refreshed manually along with releases.
+Download counts reflect GitHub-hosted modules only; GitLab-hosted modules (AlwaysStrong variants) do not expose public download counters. Live values are always in the badges above; this table is refreshed automatically when stats or VirusTotal results change.
 
 ---
 

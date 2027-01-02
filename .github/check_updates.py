@@ -11,6 +11,7 @@ in modules/<id>/update.json. It covers every enabled track, not just rdes.
 import json
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -57,20 +58,19 @@ def watchdog_findings(token: str) -> list:
     """Report multi-app tracks that have a newer matching upstream asset but
     were not offered an update (e.g. the newest release contains only a
     sibling app, or asset matching silently stopped working)."""
-    findings = []
-    for track_file in sorted((ROOT / "modules").glob("*/track.json")):
+    def check_one(track_file):
         try:
             track = json.load(track_file.open("r", encoding="utf-8"))
         except (OSError, ValueError):
-            continue
+            return None
         module_id = track.get("id")
         options = track.get("options") or {}
         github_options = options.get("github") or {}
         if not module_id or not github_options.get("multi_app"):
-            continue
+            return None
         pair = repo_pair(track.get("update_to") or "")
         if not pair:
-            continue
+            return None
         url = (
             f"https://api.github.com/repos/{pair[0]}/{pair[1]}/releases"
             "?per_page=10"
@@ -79,19 +79,19 @@ def watchdog_findings(token: str) -> list:
             releases = api_get(url, token)
         except (HTTPError, URLError, OSError, ValueError) as exc:
             print(f"[{module_id}] watchdog: cannot fetch releases: {exc}")
-            continue
+            return None
         update_file = track_file.parent / "update.json"
         if not update_file.is_file():
-            continue
+            return None
         try:
             current = (
                 json.load(update_file.open("r", encoding="utf-8")).get("versions") or [{}]
             )[0]
         except (OSError, ValueError):
-            continue
+            return None
         tracked_version = (current.get("version") or "").strip()
         if not tracked_version:
-            continue
+            return None
         matched = None
         for release in releases:
             asset = pick_asset(
@@ -101,26 +101,28 @@ def watchdog_findings(token: str) -> list:
                 matched = (release, asset)
                 break
         if matched is None:
-            continue
+            return None
         release, asset = matched
         available = (version_token_from_name(asset.get("name") or "") or "").strip()
         if not available:
-            continue
+            return None
         tracked_tuple = _version_tuple(tracked_version)
         available_tuple = _version_tuple(available)
         if tracked_tuple is None or available_tuple is None:
-            continue
+            return None
         if available_tuple > tracked_tuple:
-            findings.append(
-                {
-                    "module_id": module_id,
-                    "tracked": tracked_version,
-                    "available": available,
-                    "tag": release.get("tag_name") or release.get("name") or "",
-                    "url": asset.get("browser_download_url") or "",
-                }
-            )
-    return findings
+            return {
+                "module_id": module_id,
+                "tracked": tracked_version,
+                "available": available,
+                "tag": release.get("tag_name") or release.get("name") or "",
+                "url": asset.get("browser_download_url") or "",
+            }
+        return None
+
+    files = sorted((ROOT / "modules").glob("*/track.json"))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return [f for f in pool.map(check_one, files) if f]
 
 
 def _gh_request(method: str, url: str, payload: dict, token: str):
@@ -323,17 +325,21 @@ def main() -> None:
     token = os.getenv("GITHUB_TOKEN") or os.getenv("GITHUB_API_TOKEN") or ""
     repository = os.getenv("GITHUB_REPOSITORY") or "zelect0r/zamr"
 
-    stale = []
-    for track_file in sorted((ROOT / "modules").glob("*/track.json")):
-        track = json.load(track_file.open("r", encoding="utf-8"))
+    def check_track(track_file):
+        try:
+            track = json.load(track_file.open("r", encoding="utf-8"))
+        except (OSError, ValueError):
+            return None
         module_id = track.get("id")
         if not module_id or track.get("enable") is False:
-            continue
+            return None
 
         update_file = track_file.parent / "update.json"
         if not update_file.is_file():
-            continue
+            return None
         current_url = tracked_zip_url(update_file)
+        if not current_url:
+            return None
         hint = current_url.rstrip("/").rsplit("/", 1)[-1]
         if hint.lower().endswith(".zip"):
             hint = hint[:-4]
@@ -341,12 +347,17 @@ def main() -> None:
         latest_url, error = latest_zip_url(track, module_id, hint, token)
         if error:
             print(f"[{module_id}] {error}")
-            continue
+            return None
         if not latest_url:
-            continue
+            return None
         if latest_url != current_url:
-            stale.append((module_id, current_url, latest_url))
             print(f"[{module_id}] new release asset: {latest_url.rsplit('/', 1)[-1]}")
+            return (module_id, current_url, latest_url)
+        return None
+
+    files = sorted((ROOT / "modules").glob("*/track.json"))
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        stale = [entry for entry in pool.map(check_track, files) if entry]
 
     if watchdog_enabled():
         findings = watchdog_findings(token)

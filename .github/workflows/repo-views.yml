@@ -20,6 +20,7 @@ concurrency:
 jobs:
   views:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -40,21 +41,21 @@ jobs:
             "https://api.github.com/repos/$GITHUB_REPOSITORY/traffic/views" \
             -o /tmp/traffic.json
           python .github/repo_views.py --input /tmp/traffic.json --output json/repo_views.json
-          cat json/repo_views.json
           test -s json/repo_views.json || { echo "::error::repo_views.json was empty; aborting"; exit 1; }
           cat json/repo_views.json
 
-      - name: Refresh badge SVGs
-        run: python .github/gen_badges.py --root "$GITHUB_WORKSPACE"
+      - name: Refresh badge SVGs and README stats
+        run: |
+          python .github/gen_badges.py --root "$GITHUB_WORKSPACE"
+          python .github/update_readme_stats.py --root "$GITHUB_WORKSPACE"
 
       - name: Commit views count
         run: |
-          files="json/repo_views.json assets/badges"
+          files="json/repo_views.json assets/badges README.md"
           if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi
           cp json/repo_views.json /tmp/repo_views.json
-          cp -r assets/badges /tmp/badges
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $files
@@ -66,7 +67,8 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/repo_views.json json/repo_views.json
-            cp -r /tmp/badges/. assets/badges/
+            python .github/gen_badges.py --root "$GITHUB_WORKSPACE"
+            python .github/update_readme_stats.py --root "$GITHUB_WORKSPACE"
             if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi

@@ -1,0 +1,37 @@
+name: Check archived upstreams
+
+on:
+  schedule:
+    # Daily after the release sync has settled.
+    - cron: "23 5 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/check_archived.py"
+      - ".github/workflows/archived-upstreams.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: archived-upstreams
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
+      - name: Detect archived or missing upstream repositories
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python .github/check_archived.py --root "$GITHUB_WORKSPACE" --issue

@@ -7,11 +7,14 @@ failures raise an error for CI.
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 LIMIT = 60
 TIMEOUT = 20
+WORKERS = 8
 UA = "Mozilla/5.0 (compatible; zamr-link-check/1.0)"
 # Our own Pages deployment is already verified by the GitHub Pages build.
 SKIP_HOSTS = {"zelect0r.github.io"}
@@ -62,8 +65,14 @@ def main():
     unique = unique[:LIMIT]
     failed = []
     warnings = []
-    for i, u in enumerate(unique, 1):
-        ok, transient = check(u)
+    results = {}
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = {pool.submit(check, u): (i, u) for i, u in enumerate(unique, 1)}
+        for fut in as_completed(futures):
+            i, u = futures[fut]
+            results[i] = (u, *fut.result())
+    for i in sorted(results):
+        u, ok, transient = results[i]
         print(f"[{i}/{len(unique)}] {'ok ' if ok else 'warn' if transient else 'BAD'} {u[:110]}")
         if not ok:
             (warnings if transient else failed).append(u)

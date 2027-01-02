@@ -21,6 +21,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -37,7 +38,6 @@ jobs:
           if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi
-          cp feed.xml /tmp/feed.xml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $files
@@ -48,7 +48,7 @@ jobs:
             fi
             git fetch origin main
             git reset --hard origin/main
-            cp /tmp/feed.xml feed.xml
+            python .github/gen_rss.py --root "$GITHUB_WORKSPACE"
             if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi

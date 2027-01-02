@@ -171,9 +171,20 @@ def main() -> None:
     parser.add_argument("--output", default=None)
     parser.add_argument("--width", type=int, default=VIEWPORT_W)
     parser.add_argument("--crop-pad", type=int, default=CROP_PAD)
+    parser.add_argument(
+        "--refresh-readme-only",
+        action="store_true",
+        help="Only refresh the ?v=<sha> cache-buster in README.md from the existing preview PNG.",
+    )
     args = parser.parse_args()
     root = Path(args.root).resolve()
     output = Path(args.output).resolve() if args.output else root / "assets/landing-preview-dark.png"
+    if args.refresh_readme_only:
+        if not output.is_file():
+            raise SystemExit(f"preview image not found: {output}")
+        digest = hashlib.sha256(output.read_bytes()).hexdigest()[:8]
+        update_readme_cache_buster(root, digest)
+        return
     capture(root, output, width=args.width, crop_pad=args.crop_pad)
 
 

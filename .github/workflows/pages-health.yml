@@ -1,0 +1,33 @@
+name: Pages health check
+
+on:
+  schedule:
+    # Daily after stats, preview, and CI watchdog runs have settled.
+    - cron: "50 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/check_pages.py"
+      - ".github/workflows/pages-health.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-health
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
+      - name: Verify live GitHub Pages endpoints and signatures
+        run: python3 .github/check_pages.py --root "$GITHUB_WORKSPACE"

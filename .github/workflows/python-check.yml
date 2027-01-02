@@ -5,6 +5,33 @@ on:
     branches: [main]
     paths:
       - ".github/*.py"
+      - ".github/tests/*.py"
+      - "json/modules.json"
+      - "json/modules.sig"
+      - "json/vt.json"
+      - "json/vt.sig"
+      - "modules/*/track.json"
+      - "manifest.webmanifest"
+      - "sitemap.xml"
+      - "feed.xml"
+      - "README.md"
+      - "docs/weekly/*.md"
+      - ".github/workflows/python-check.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/*.py"
+      - ".github/tests/*.py"
+      - "json/modules.json"
+      - "json/modules.sig"
+      - "json/vt.json"
+      - "json/vt.sig"
+      - "modules/*/track.json"
+      - "manifest.webmanifest"
+      - "sitemap.xml"
+      - "feed.xml"
+      - "README.md"
+      - "docs/weekly/*.md"
       - ".github/workflows/python-check.yml"
   workflow_dispatch:
 
@@ -12,21 +39,27 @@ permissions:
   contents: read
 
 concurrency:
-  group: python-check
-  cancel-in-progress: false
+  group: python-check-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
 
       - name: Compile all repository scripts
-        run: python3 -m py_compile .github/*.py
+        run: python3 -m py_compile .github/*.py .github/tests/*.py
+
+      - name: Validate canonical index schema
+        run: python3 .github/tests/test_index_schema.py
 
       - name: Smoke-run generators against checked out data
         run: |
@@ -40,5 +73,18 @@ jobs:
       - name: Validate module licenses
         run: python3 .github/tests/test_licenses.py
 
+      - name: Validate static web assets and detached signatures
+        run: python3 .github/tests/test_static_assets.py
+
       - name: Check README and weekly digest links
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
         run: python3 .github/tests/test_readme_links.py
+
+      - name: Check README and weekly digest links (on doc changes)
+        if: github.event_name == 'push'
+        run: |
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -Eq '^(README\.md|docs/weekly/.*\.md|\.github/tests/test_readme_links\.py)$'; then
+            python3 .github/tests/test_readme_links.py
+          else
+            echo "Skipping README link check (no doc changes in HEAD commit)."
+          fi

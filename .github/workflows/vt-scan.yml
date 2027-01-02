@@ -3,8 +3,10 @@ name: VirusTotal scan
 on:
   push:
     branches: [main]
+    # Index changes already dispatch this workflow via workflow_call from
+    # update-modules.yml; triggering on json/modules.json too queued a
+    # duplicate run on every index commit.
     paths:
-      - "json/modules.json"
       - ".github/vt_scan.py"
       - ".github/workflows/vt-scan.yml"
   workflow_dispatch:
@@ -23,6 +25,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -53,22 +56,29 @@ jobs:
             echo "No VirusTotal results to sign."
             exit 0
           fi
+          trap 'rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/vt.sig /tmp/verify.sig' EXIT
           printf '%s' "$FEED_KEYSTORE_B64" | base64 -d > /tmp/feed.jks
           openssl pkcs12 -in /tmp/feed.jks -passin pass:"$FEED_KEYSTORE_PASSWORD" \
             -nocerts -nodes -out /tmp/feed-key.pem 2>/dev/null
           openssl dgst -sha256 -sign /tmp/feed-key.pem -out /tmp/vt.sig json/vt.json
           base64 -w0 /tmp/vt.sig > json/vt.sig
-          rm -f /tmp/feed.jks /tmp/feed-key.pem /tmp/vt.sig
+          base64 -d json/vt.sig > /tmp/verify.sig
+          openssl dgst -sha256 -verify keys/feed-public.pem \
+            -signature /tmp/verify.sig json/vt.json > /dev/null
 
-      - name: Refresh badges from VirusTotal results
+      - name: Refresh badges and README stats from VirusTotal results
         if: steps.scan.outputs.changed == 'true'
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python .github/gen_badges.py --status --root "$GITHUB_WORKSPACE"
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python .github/gen_badges.py --status --root "$GITHUB_WORKSPACE"
+          python .github/update_readme_stats.py --root "$GITHUB_WORKSPACE"
 
       - name: Commit VirusTotal results
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          files="json/vt.json json/vt.sig assets/badges/white"
+          files="json/vt.json json/vt.sig assets/badges/white README.md"
           if [ -z "$(git status --porcelain -- $files)" ]; then
             exit 0
           fi
@@ -86,6 +96,8 @@ jobs:
             git reset --hard origin/main
             cp /tmp/vt.json json/vt.json
             cp /tmp/vt.sig json/vt.sig
+            python .github/gen_badges.py --status --root "$GITHUB_WORKSPACE"
+            python .github/update_readme_stats.py --root "$GITHUB_WORKSPACE"
             if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi

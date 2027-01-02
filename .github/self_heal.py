@@ -211,26 +211,28 @@ def repair_index(root, index_path, fixes, dry_run=False):
     return False
 
 
-def check_signature(root, fixes):
-    sig, pub = root / "json/modules.sig", root / "keys/feed-public.pem"
+def check_signature(root, fixes, data_rel="json/modules.json", sig_rel="json/modules.sig"):
+    sig, pub = root / sig_rel, root / "keys/feed-public.pem"
+    if not (root / data_rel).exists():
+        return True
     if not sig.exists() or not pub.exists():
-        fixes.append("UNRESOLVED: missing json/modules.sig or keys/feed-public.pem")
+        fixes.append(f"UNRESOLVED: missing {sig_rel} or keys/feed-public.pem")
         return False
     try:
         raw = base64.b64decode(sig.read_text().strip(), validate=True)
     except Exception:
-        fixes.append("UNRESOLVED: json/modules.sig is not valid base64")
+        fixes.append(f"UNRESOLVED: {sig_rel} is not valid base64")
         return False
     with tempfile.NamedTemporaryFile(prefix="self_heal_sig_", delete=True) as tmp:
         tmp.write(raw)
         tmp.flush()
         ok = subprocess.run(
             ["openssl", "dgst", "-sha256", "-verify", str(pub),
-             "-signature", tmp.name, str(root / "json/modules.json")],
+             "-signature", tmp.name, str(root / data_rel)],
             capture_output=True, check=False,
         ).returncode == 0
     if not ok:
-        fixes.append("stale json/modules.sig (workflow will re-sign)")
+        fixes.append(f"stale {sig_rel} (workflow will re-sign)")
     return ok
 
 
@@ -262,12 +264,14 @@ def main():
             "enabled_tracks": len(tracks),
             "invalid_track_objects": bad_tracks,
             "signature_ok": check_signature(root, fixes),
+            "vt_signature_ok": check_signature(root, fixes, "json/vt.json", "json/vt.sig"),
             "fixes": fixes,
         }, indent=2))
         return 0 if valid_index(data) and not bad_tracks and not fixes else 1
 
     changed = repair_index(root, index_path, fixes)
     sig_ok = check_signature(root, fixes)
+    vt_sig_ok = check_signature(root, fixes, "json/vt.json", "json/vt.sig")
     broken_json = [str(p.relative_to(root))
                    for p in sorted(root.glob("modules/*/*.json")) + sorted((root / "json").glob("*.json"))
                    if p.name != "modules.json" and load_json(p) is None]
@@ -285,6 +289,7 @@ def main():
 
     unresolved = [f for f in fixes if f.startswith("UNRESOLVED")]
     print(json.dumps({"index_changed": changed, "signature_ok": sig_ok,
+                      "vt_signature_ok": vt_sig_ok,
                       "fixes": fixes, "unresolved": unresolved}, indent=2))
     return 1 if unresolved else 0
 

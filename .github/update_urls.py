@@ -62,8 +62,19 @@ def api_get(url: str, token: str):
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = Request(url, headers=headers)
-    with urlopen(req, timeout=60) as resp:
-        return json.load(resp)
+    for attempt in range(3):
+        try:
+            with urlopen(req, timeout=60) as resp:
+                return json.load(resp)
+        except HTTPError as exc:
+            if exc.code in (403, 429) and attempt < 2:
+                try:
+                    delay = float(exc.headers.get("Retry-After") or 0)
+                except (TypeError, ValueError):
+                    delay = 0.0
+                time.sleep(max(delay, 2.0 * (attempt + 1)))
+                continue
+            raise
 
 
 def repo_pair(update_to: str):

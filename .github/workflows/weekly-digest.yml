@@ -16,6 +16,7 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -42,6 +43,7 @@ jobs:
             fi
             git fetch origin main
             git reset --hard origin/main
+            python .github/weekly_digest.py --root "$GITHUB_WORKSPACE"
             if [ -z "$(git status --porcelain -- $files)" ]; then
               exit 0
             fi

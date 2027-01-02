@@ -2,6 +2,7 @@ name: Dependabot auto-merge
 
 on:
   pull_request_target:
+    types: [opened, reopened]
 
 permissions:
   contents: write
@@ -15,12 +16,12 @@ jobs:
   auto-merge:
     if: github.event.pull_request.user.login == 'dependabot[bot]' && startsWith(github.event.pull_request.head.ref, 'dependabot/')
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-
       - name: Enable auto-merge for Dependabot PR
         env:
           GH_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          gh pr merge --auto --squash "$PR_NUMBER"
+          gh pr merge --repo "$GITHUB_REPOSITORY" --auto --squash "$PR_NUMBER"
